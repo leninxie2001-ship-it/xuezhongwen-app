@@ -1,0 +1,33 @@
+import * as Notifications from 'expo-notifications';
+import { Stack, router } from 'expo-router';
+import { StatusBar } from 'expo-status-bar';
+import { useEffect } from 'react';
+import { StoreProvider } from '../lib/store';
+
+Notifications.setNotificationHandler({
+  handleNotification: async () => ({ shouldShowBanner: true, shouldShowList: true, shouldPlaySound: true, shouldSetBadge: false }),
+});
+
+export default function Root() {
+  useEffect(() => {
+    // Opening the alarm notification goes straight to the quiz that stops it.
+    const open = (r: Notifications.NotificationResponse | null) => {
+      if (r?.notification.request.content.data?.kind === 'alarm') router.push('/ring');
+    };
+    open(Notifications.getLastNotificationResponse());
+    const sub = Notifications.addNotificationResponseReceivedListener(open);
+    return () => sub.remove();
+  }, []);
+
+  return (
+    <StoreProvider>
+      <StatusBar style="light" />
+      <Stack screenOptions={{ headerShown: false }}>
+        <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="lesson/[unit]" />
+        <Stack.Screen name="review-quiz" />
+        <Stack.Screen name="ring" options={{ gestureEnabled: false, presentation: 'fullScreenModal' }} />
+      </Stack>
+    </StoreProvider>
+  );
+}

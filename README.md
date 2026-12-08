@@ -1,0 +1,32 @@
+# 学中文 · Chinese learning app
+
+Expo (React Native) app for Android and iPhone: HSK 1 path (150 words, 15 units), flashcards with audio,
+quizzes, review of missed words, weekly friends leaderboard (sample friends for now), quiz alarm, and
+speaking practice with pronunciation scores from Azure AI Speech.
+
+## Try it on your phone
+
+1. Install **Expo Go** from the App Store or Google Play.
+2. On a computer with Node.js 22: `npm install` then `npx expo start`.
+3. Scan the QR code with the phone camera (iPhone) or Expo Go (Android).
+
+## Turn on pronunciation scoring
+
+The Azure key never goes in the app. A small Firebase function trades it for a 10-minute token.
+
+1. In the Azure portal, create a **Speech** resource (the free F0 tier gives 5 audio hours a month). Copy its key and region.
+2. In `server/`: `firebase functions:secrets:set AZURE_SPEECH_KEY`, then `AZURE_SPEECH_REGION`, then `firebase deploy --only functions --project <your-project>`.
+3. Copy `.env.example` to `.env` and set `EXPO_PUBLIC_SPEECH_TOKEN_URL` to the deployed `speechToken` URL. Restart `npx expo start`.
+
+Without it, the Speak tab still records and plays back your voice next to the model voice.
+
+## Layout
+
+- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `review-quiz`, `ring`.
+- `src/lib/` data (word list), i18n (English and Spanish), store (progress saved on the phone), quiz helpers, `pron.ts` (Azure scoring).
+- `server/functions/` the token function.
+
+## Known limits
+
+- The alarm is a daily notification; tapping it opens the quiz that stops it. A full-screen alarm that can't be swiped away needs a development build with native alarm code (Android) or AlarmKit (iOS 26), planned next.
+- Friends are samples until accounts are added (Firebase Auth + Firestore).

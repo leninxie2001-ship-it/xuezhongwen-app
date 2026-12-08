@@ -1,0 +1,108 @@
+import { router, useLocalSearchParams } from 'expo-router';
+import { useEffect, useMemo, useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { Quiz } from '../../components/Quiz';
+import { UNITS } from '../../lib/data';
+import { makeItems, meaning, QType, say } from '../../lib/quiz';
+import { useStore } from '../../lib/store';
+import { C, S } from '../../lib/theme';
+
+export default function Lesson() {
+  const unit = Number(useLocalSearchParams<{ unit: string }>().unit) || 0;
+  const u = UNITS[unit];
+  const { s, t, addXP, missed, finishLesson, streakNow } = useStore();
+  const [phase, setPhase] = useState<'cards' | 'quiz' | 'result'>('cards');
+  const [i, setI] = useState(0);
+  const [run, setRun] = useState(0);
+  const [res, setRes] = useState({ ok: 0, gain: 0, pct: 0, newUnlock: false });
+  const missedSet = useMemo(() => new Set<string>(), [run]);
+  const stats = useMemo(() => ({ ok: 0, gain: 0 }), [run]);
+  const items = useMemo(() => makeItems(u.words, ['mean', 'hanzi', 'listen', 'py'] as QType[], s.lang), [run, unit]);
+  const w = u.words[i];
+
+  useEffect(() => { if (phase === 'cards') say(w.h); }, [i, phase]);
+
+  if (phase === 'quiz') return (
+    <SafeAreaView style={S.screen}>
+      <Quiz key={run} items={items} onQuit={() => router.back()}
+        onAnswer={(it, good) => {
+          if (good) { if (!missedSet.has(it.w.h)) stats.ok++; stats.gain += addXP(10); return false; }
+          missedSet.add(it.w.h); missed(it.w.h); return true;
+        }}
+        onDone={() => {
+          const pct = Math.round((stats.ok / u.words.length) * 100);
+          const f = finishLesson(unit, pct);
+          setRes({ ok: stats.ok, gain: stats.gain + f.gain, pct, newUnlock: f.newUnlock });
+          setPhase('result');
+        }} />
+    </SafeAreaView>
+  );
+
+  if (phase === 'result') {
+    const pass = res.pct >= 80;
+    return (
+      <SafeAreaView style={S.screen}>
+        <ScrollView contentContainerStyle={[S.pad, { alignItems: 'center' }]}>
+          <View style={[st.stamp, !pass && { borderColor: C.mute }]}><Text style={[st.stampT, !pass && { color: C.mute }]}>{u.words[0].h.slice(0, 1)}</Text></View>
+          <Text style={S.h2}>{t.done}</Text>
+          <Text style={S.sub}>{u.zh} · {s.lang === 'en' ? u.en : u.es}</Text>
+          <View style={st.stats}>
+            {[[`${res.pct}%`, t.acc], [`+${res.gain}`, t.xpE], [String(streakNow()), t.streak]].map(([b, l]) => (
+              <View key={l} style={st.stat}><Text style={st.statB}>{b}</Text><Text style={st.statL}>{l}</Text></View>
+            ))}
+          </View>
+          <View style={[pass ? S.tip : S.note, { alignSelf: 'stretch' }]}><Text style={pass ? S.tipT : S.noteT}>{res.newUnlock ? t.unlock : pass ? t.goalDone : t.need80}</Text></View>
+          <View style={[S.row, { alignSelf: 'stretch' }]}>
+            <Pressable style={[S.btn, S.ghost, { flex: 1 }]} onPress={() => { setRun(run + 1); setPhase('quiz'); }}><Text style={S.ghostT}>{t.retry}</Text></Pressable>
+            <Pressable style={[S.btn, { flex: 1 }]} onPress={() => router.back()}><Text style={S.btnT}>{t.home}</Text></Pressable>
+          </View>
+        </ScrollView>
+      </SafeAreaView>
+    );
+  }
+
+  return (
+    <SafeAreaView style={S.screen}>
+      <ScrollView contentContainerStyle={S.pad}>
+        <View style={st.head}>
+          <Pressable onPress={() => router.back()} hitSlop={12}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
+          <View style={[S.bar, { flex: 1 }]}><View style={[S.barFill, { width: `${((i + 1) / u.words.length) * 100}%` }]} /></View>
+          <Text style={{ fontWeight: '800' }}>{i + 1}/{u.words.length}</Text>
+        </View>
+        <View style={S.card}>
+          <Text style={S.sub}>{u.zh} · {s.lang === 'en' ? u.en : u.es}</Text>
+          <Text style={st.big}>{w.h}</Text>
+          <Text style={st.py}>{w.p}</Text>
+          <Text style={st.mean}>{meaning(w, s.lang)}</Text>
+          <Pressable style={st.spk} onPress={() => say(w.h)}><Text style={{ fontWeight: '700' }}>🔊 {t.listen}</Text></Pressable>
+          <Pressable style={st.ex} onPress={() => say(w.ex)}>
+            <Text style={{ fontSize: 20, color: C.ink }}>{w.ex}  🔊</Text>
+            <Text style={{ color: C.mute, marginTop: 2 }}>{s.lang === 'en' ? w.xen : w.xes}</Text>
+          </Pressable>
+        </View>
+        <View style={S.row}>
+          <Pressable style={[S.btn, S.ghost, { flex: 1 }, i === 0 && { opacity: 0.4 }]} disabled={i === 0} onPress={() => setI(i - 1)}><Text style={S.ghostT}>{t.back}</Text></Pressable>
+          {i < u.words.length - 1
+            ? <Pressable style={[S.btn, { flex: 1 }]} onPress={() => setI(i + 1)}><Text style={S.btnT}>{t.next}</Text></Pressable>
+            : <Pressable style={[S.btn, { flex: 1, backgroundColor: C.jade, borderBottomColor: '#08553e' }]} onPress={() => setPhase('quiz')}><Text style={S.btnT}>{t.practice}</Text></Pressable>}
+        </View>
+      </ScrollView>
+    </SafeAreaView>
+  );
+}
+
+const st = StyleSheet.create({
+  head: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 16 },
+  big: { fontSize: 96, fontWeight: '900', color: C.ink },
+  py: { fontSize: 22, color: C.red, fontWeight: '600' },
+  mean: { fontSize: 20, fontWeight: '800', color: C.ink, marginTop: 6, marginBottom: 14, textAlign: 'center' },
+  spk: { borderWidth: 2, borderColor: C.line, borderRadius: 12, paddingVertical: 8, paddingHorizontal: 14 },
+  ex: { backgroundColor: C.soft, borderRadius: 14, padding: 12, marginTop: 16, alignSelf: 'stretch' },
+  stamp: { width: 150, height: 150, borderWidth: 6, borderColor: C.red, borderRadius: 22, alignItems: 'center', justifyContent: 'center', transform: [{ rotate: '-8deg' }], marginVertical: 12 },
+  stampT: { fontSize: 84, fontWeight: '900', color: C.red },
+  stats: { flexDirection: 'row', gap: 10, marginVertical: 12, alignSelf: 'stretch' },
+  stat: { flex: 1, borderWidth: 2, borderColor: C.line, borderRadius: 14, padding: 10, alignItems: 'center' },
+  statB: { fontSize: 24, fontWeight: '800', color: C.ink },
+  statL: { fontSize: 13, color: C.mute },
+});

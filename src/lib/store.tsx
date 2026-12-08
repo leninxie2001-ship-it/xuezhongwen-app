@@ -1,0 +1,109 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import { ALL, UNITS, Word } from './data';
+import { Lang, STRINGS, Strings } from './i18n';
+
+const KEY = 'xuezhongwen-v1';
+const DAY_CAP = 300;
+
+const pad = (n: number) => String(n).padStart(2, '0');
+export const dkey = (d: Date) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+export const today = () => dkey(new Date());
+export const yday = () => { const d = new Date(); d.setDate(d.getDate() - 1); return dkey(d); };
+export const monday = () => { const d = new Date(); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return dkey(d); };
+
+export type State = {
+  lang: Lang; xp: number; streak: number; last: string;
+  best: Record<number, number>;
+  wrong: Record<string, number>; // hanzi -> right answers in a row since last mistake
+  day: { d: string; xp: number; lessons: number };
+  week: { k: string; xp: number };
+  alarm: { time: string; on: boolean; need: number; notifId?: string };
+};
+
+const DEF: State = {
+  lang: 'en', xp: 0, streak: 0, last: '', best: {}, wrong: {},
+  day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 },
+  alarm: { time: '07:00', on: false, need: 3 },
+};
+
+function roll(s: State): State {
+  let n = s;
+  if (n.day.d !== today()) n = { ...n, day: { d: today(), xp: 0, lessons: 0 } };
+  if (n.week.k !== monday()) n = { ...n, week: { k: monday(), xp: 0 } };
+  return n;
+}
+function withXP(s: State, amount: number): [State, number] {
+  const r = roll(s);
+  const g = Math.max(0, Math.min(amount, DAY_CAP - r.day.xp));
+  return [{ ...r, xp: r.xp + g, day: { ...r.day, xp: r.day.xp + g }, week: { ...r.week, xp: r.week.xp + g } }, g];
+}
+
+type Ctx = {
+  s: State; t: Strings; ready: boolean;
+  set: (f: (s: State) => State) => void;
+  addXP: (n: number) => number;
+  missed: (h: string) => void;
+  reviewRight: (h: string) => boolean;
+  finishLesson: (unit: number, pct: number) => { gain: number; newUnlock: boolean };
+  streakNow: () => number;
+  unlocked: (i: number) => boolean;
+  learned: () => Word[];
+};
+const C = createContext<Ctx | null>(null);
+
+export function StoreProvider({ children }: { children: React.ReactNode }) {
+  const [s, setS] = useState<State>(DEF);
+  const [ready, setReady] = useState(false);
+  const ref = useRef(s);
+  ref.current = s;
+
+  useEffect(() => {
+    AsyncStorage.getItem(KEY)
+      .then((v) => { if (v) setS(roll({ ...DEF, ...JSON.parse(v) })); else setS(roll(DEF)); })
+      .catch(() => setS(roll(DEF)))
+      .finally(() => setReady(true));
+  }, []);
+  useEffect(() => { if (ready) AsyncStorage.setItem(KEY, JSON.stringify(s)).catch(() => {}); }, [s, ready]);
+
+  const set = useCallback((f: (s: State) => State) => { ref.current = f(ref.current); setS(ref.current); }, []);
+
+  const addXP = useCallback((n: number) => { const [ns, g] = withXP(ref.current, n); set(() => ns); return g; }, [set]);
+  const missed = useCallback((h: string) => set((x) => ({ ...x, wrong: { ...x.wrong, [h]: 0 } })), [set]);
+  const reviewRight = useCallback((h: string) => {
+    const c = (ref.current.wrong[h] ?? 0) + 1;
+    const w = { ...ref.current.wrong };
+    if (c >= 3) delete w[h]; else w[h] = c;
+    set((x) => ({ ...x, wrong: w }));
+    return c >= 3;
+  }, [set]);
+  const finishLesson = useCallback((unit: number, pct: number) => {
+    let x = roll(ref.current);
+    const prev = x.best[unit];
+    x = { ...x, best: { ...x.best, [unit]: Math.max(prev ?? 0, pct) } };
+    let gain = 0;
+    if (x.day.lessons === 0) [x, gain] = withXP(x, 20);
+    x = { ...x, day: { ...x.day, lessons: x.day.lessons + 1 } };
+    if (x.last !== today()) x = { ...x, streak: x.last === yday() ? x.streak + 1 : 1, last: today() };
+    set(() => x);
+    return { gain, newUnlock: pct >= 80 && !((prev ?? 0) >= 80) && unit < UNITS.length - 1 };
+  }, [set]);
+
+  const value = useMemo<Ctx>(() => ({
+    s, t: STRINGS[s.lang], ready, set, addXP, missed, reviewRight, finishLesson,
+    streakNow: () => (s.last === today() || s.last === yday() ? s.streak : 0),
+    unlocked: (i) => i === 0 || (s.best[i - 1] ?? 0) >= 80,
+    learned: () => {
+      const ws = ALL.filter((w) => s.best[w.u] != null);
+      return ws.length >= 8 ? ws : UNITS.slice(0, 3).flatMap((u) => u.words);
+    },
+  }), [s, ready, set, addXP, missed, reviewRight, finishLesson]);
+
+  return <C.Provider value={value}>{children}</C.Provider>;
+}
+
+export function useStore() {
+  const c = useContext(C);
+  if (!c) throw new Error('useStore outside StoreProvider');
+  return c;
+}

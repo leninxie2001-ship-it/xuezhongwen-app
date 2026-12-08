@@ -1,0 +1,28 @@
+import { StyleSheet } from 'react-native';
+
+export const C = {
+  bg: '#ffffff', ink: '#1d1613', mute: '#6b5f58', red: '#cf3427', redd: '#9e2318',
+  jade: '#0c7a58', jadebg: '#e3f5ec', bad: '#b3261e', badbg: '#fdeceb', gold: '#f0b429',
+  line: '#ece2dc', soft: '#fbf2ef', card: '#ffffff',
+};
+export const HZ = { fontFamily: undefined as string | undefined }; // system CJK font
+
+export const S = StyleSheet.create({
+  screen: { flex: 1, backgroundColor: C.bg },
+  pad: { padding: 16, paddingBottom: 32 },
+  h2: { fontSize: 28, fontWeight: '800', color: C.ink, marginTop: 4, marginBottom: 6 },
+  sub: { color: C.mute, fontSize: 15, lineHeight: 22, marginBottom: 14 },
+  card: { backgroundColor: C.card, borderWidth: 2, borderColor: C.line, borderRadius: 22, padding: 20, alignItems: 'center' },
+  panel: { backgroundColor: C.card, borderWidth: 2, borderColor: C.line, borderRadius: 18, padding: 16, marginBottom: 14 },
+  btn: { backgroundColor: C.red, borderRadius: 14, minHeight: 52, paddingHorizontal: 16, alignItems: 'center', justifyContent: 'center', borderBottomWidth: 4, borderBottomColor: C.redd },
+  btnT: { color: '#fff', fontWeight: '800', fontSize: 17 },
+  ghost: { backgroundColor: C.card, borderWidth: 2, borderColor: C.line, borderBottomWidth: 4 },
+  ghostT: { color: C.ink, fontWeight: '800', fontSize: 17 },
+  row: { flexDirection: 'row', gap: 10, marginTop: 16 },
+  bar: { height: 12, borderRadius: 99, backgroundColor: C.line, overflow: 'hidden' },
+  barFill: { height: '100%', backgroundColor: C.gold, borderRadius: 99 },
+  tip: { backgroundColor: C.jadebg, borderRadius: 14, padding: 12, marginVertical: 12 },
+  tipT: { color: C.jade, fontWeight: '700', fontSize: 15 },
+  note: { backgroundColor: C.soft, borderRadius: 12, padding: 12, marginTop: 10 },
+  noteT: { color: C.mute, fontSize: 14, lineHeight: 20 },
+});

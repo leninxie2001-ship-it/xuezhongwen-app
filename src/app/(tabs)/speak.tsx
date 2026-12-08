@@ -1,0 +1,124 @@
+import { requestRecordingPermissionsAsync, setAudioModeAsync, useAudioPlayer, useAudioStream } from 'expo-audio';
+import { useMemo, useRef, useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { assess, PronResult, scoringEnabled } from '../../lib/pron';
+import { meaning, say, shuffle } from '../../lib/quiz';
+import { useStore } from '../../lib/store';
+import { C, S } from '../../lib/theme';
+
+type Mode = 'word' | 'sentence';
+const color = (n: number) => (n >= 80 ? C.jade : n >= 60 ? '#b7791f' : C.bad);
+
+export default function Speak() {
+  const { s, t, learned, addXP, missed } = useStore();
+  const [mode, setMode] = useState<Mode>('word');
+  const deck = useMemo(() => shuffle(learned()), [s.best]);
+  const [i, setI] = useState(0);
+  const w = deck[i % deck.length];
+  const text = mode === 'word' ? w.h : w.ex;
+  const sub = mode === 'word' ? `${w.p} · ${meaning(w, s.lang)}` : s.lang === 'en' ? w.xen : w.xes;
+
+  const { stream } = useAudioStream({ sampleRate: 16000, channels: 1, encoding: 'int16' });
+  const player = useAudioPlayer(null);
+  const [state, setState] = useState<'idle' | 'rec' | 'scoring'>('idle');
+  const [res, setRes] = useState<PronResult | null>(null);
+  const [mine, setMine] = useState<string | null>(null);
+  const [err, setErr] = useState('');
+  const recording = useRef(false);
+
+  const start = async () => {
+    setErr(''); setRes(null);
+    const p = await requestRecordingPermissionsAsync();
+    if (!p.granted) { setErr(t.spMic); return; }
+    await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true });
+    await stream.start();
+    await stream.startFileRecordingAsync({ format: 'wav' });
+    recording.current = true;
+    setState('rec');
+  };
+  const stop = async () => {
+    if (!recording.current) return;
+    recording.current = false;
+    const file = await stream.stopFileRecordingAsync();
+    stream.stop();
+    await setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true });
+    setMine(file.uri);
+    if (!scoringEnabled) { setState('idle'); return; }
+    setState('scoring');
+    try {
+      const r = await assess(file.uri, text);
+      setRes(r);
+      if (r.overall >= 80) addXP(5); else if (mode === 'word') missed(w.h);
+    } catch {
+      setErr(t.spErr);
+    }
+    setState('idle');
+  };
+  const playMine = () => { if (!mine) return; player.replace({ uri: mine }); player.play(); };
+  const next = () => { setI(i + 1); setRes(null); setMine(null); setErr(''); };
+
+  return (
+    <ScrollView style={S.screen} contentContainerStyle={S.pad}>
+      <Text style={S.h2}>{t.spT}</Text>
+      <Text style={S.sub}>{t.spS}</Text>
+
+      <View style={st.seg}>
+        {(['word', 'sentence'] as Mode[]).map((m) => (
+          <Pressable key={m} onPress={() => { setMode(m); setRes(null); setMine(null); }} style={[st.segB, mode === m && st.segOn]}>
+            <Text style={[st.segT, mode === m && { color: '#fff' }]}>{m === 'word' ? t.spWord : t.spSentence}</Text>
+          </Pressable>
+        ))}
+      </View>
+
+      <View style={S.card}>
+        {res ? (
+          <View style={st.chars}>
+            {res.chars.map((c, k) => <Text key={k} style={[st.text, { color: color(c.score) }]}>{c.ch}</Text>)}
+          </View>
+        ) : <Text style={[st.text, mode === 'sentence' && { fontSize: 32 }]}>{text}</Text>}
+        <Text style={[S.sub, { textAlign: 'center', marginBottom: 10 }]}>{sub}</Text>
+        <View style={{ flexDirection: 'row', gap: 10 }}>
+          <Pressable style={st.spk} onPress={() => say(text)}><Text style={{ fontWeight: '700' }}>🔊 {t.listen}</Text></Pressable>
+          {mine && <Pressable style={st.spk} onPress={playMine}><Text style={{ fontWeight: '700' }}>▶ {t.spMine}</Text></Pressable>}
+        </View>
+      </View>
+
+      {res && (
+        <View style={st.scores}>
+          {[[t.spOverall, res.overall], [t.spAccuracy, res.accuracy], [t.spFluency, res.fluency], [t.spComplete, res.completeness]].map(([l, n]) => (
+            <View key={String(l)} style={st.score}>
+              <Text style={[st.scoreN, { color: color(Number(n)) }]}>{n}</Text>
+              <Text style={st.scoreL}>{l}</Text>
+            </View>
+          ))}
+        </View>
+      )}
+
+      <Pressable onPressIn={start} onPressOut={stop} disabled={state === 'scoring'}
+        style={[st.mic, state === 'rec' && { backgroundColor: C.redd, transform: [{ scale: 1.04 }] }]}>
+        <Text style={st.micT}>{state === 'rec' ? t.spRec : state === 'scoring' ? t.spScoring : `🎤 ${t.spHold}`}</Text>
+      </Pressable>
+
+      {!!err && <View style={S.note}><Text style={[S.noteT, { color: C.bad }]}>{err}</Text></View>}
+      {!scoringEnabled && <View style={S.note}><Text style={S.noteT}>{t.spNoServer}</Text></View>}
+
+      <Pressable style={[S.btn, S.ghost, { marginTop: 14 }]} onPress={next}><Text style={S.ghostT}>{t.spNext}</Text></Pressable>
+    </ScrollView>
+  );
+}
+
+const st = StyleSheet.create({
+  seg: { flexDirection: 'row', backgroundColor: C.soft, borderRadius: 14, padding: 4, marginBottom: 14 },
+  segB: { flex: 1, minHeight: 44, borderRadius: 10, alignItems: 'center', justifyContent: 'center' },
+  segOn: { backgroundColor: C.red },
+  segT: { fontWeight: '800', color: C.ink },
+  text: { fontSize: 64, fontWeight: '900', color: C.ink, textAlign: 'center' },
+  chars: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center' },
+  spk: { borderWidth: 2, borderColor: C.line, borderRadius: 12, paddingVertical: 8, paddingHorizontal: 14 },
+  scores: { flexDirection: 'row', gap: 8, marginTop: 14 },
+  score: { flex: 1, borderWidth: 2, borderColor: C.line, borderRadius: 14, paddingVertical: 10, alignItems: 'center' },
+  scoreN: { fontSize: 24, fontWeight: '800' },
+  scoreL: { fontSize: 12, color: C.mute, textAlign: 'center' },
+  mic: { marginTop: 18, minHeight: 84, borderRadius: 42, backgroundColor: C.red, alignItems: 'center', justifyContent: 'center', borderBottomWidth: 5, borderBottomColor: C.redd },
+  micT: { color: '#fff', fontSize: 18, fontWeight: '800' },
+});

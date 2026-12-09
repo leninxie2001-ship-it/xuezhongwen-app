@@ -7,6 +7,8 @@ import { useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 
 type Mode = 'word' | 'sentence';
+const STREAM_OPTS = { sampleRate: 16000, channels: 1, encoding: 'int16' } as const;
+const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const color = (n: number) => (n >= 80 ? C.jade : n >= 60 ? '#b7791f' : C.bad);
 
 export default function Speak() {
@@ -18,7 +20,7 @@ export default function Speak() {
   const text = mode === 'word' ? w.h : w.ex;
   const sub = mode === 'word' ? `${w.p} · ${meaning(w, s.lang)}` : s.lang === 'en' ? w.xen : w.xes;
 
-  const { stream } = useAudioStream({ sampleRate: 16000, channels: 1, encoding: 'int16' });
+  const { stream } = useAudioStream(STREAM_OPTS);
   const player = useAudioPlayer(null);
   const [state, setState] = useState<'idle' | 'rec' | 'scoring'>('idle');
   const [res, setRes] = useState<PronResult | null>(null);
@@ -30,18 +32,37 @@ export default function Speak() {
     setErr(''); setRes(null);
     const p = await requestRecordingPermissionsAsync();
     if (!p.granted) { setErr(t.spMic); return; }
-    await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true });
-    await stream.start();
-    await stream.startFileRecordingAsync({ format: 'wav' });
-    recording.current = true;
-    setState('rec');
+    try {
+      await setAudioModeAsync({ allowsRecording: true, playsInSilentMode: true });
+      await stream.start();
+      // The microphone can take a moment to really start; file recording needs it running.
+      for (let k = 0; k < 40 && !stream.isStreaming; k++) await wait(50);
+      let ok = false;
+      for (let k = 0; k < 5 && !ok; k++) {
+        try { await stream.startFileRecordingAsync({ format: 'wav' }); ok = true; } catch (e) { if (k === 4) throw e; await wait(150); }
+      }
+      recording.current = true;
+      setState('rec');
+    } catch (e) {
+      try { stream.stop(); } catch {}
+      setErr(`${t.spErr} (${String((e as Error)?.message ?? e).slice(0, 120)})`);
+      setState('idle');
+    }
   };
   const stop = async () => {
     if (!recording.current) return;
     recording.current = false;
-    const file = await stream.stopFileRecordingAsync();
-    stream.stop();
-    await setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true });
+    let file;
+    try {
+      file = await stream.stopFileRecordingAsync();
+    } catch (e) {
+      setErr(`${t.spErr} (${String((e as Error)?.message ?? e).slice(0, 120)})`);
+      setState('idle');
+      return;
+    } finally {
+      try { stream.stop(); } catch {}
+      await setAudioModeAsync({ allowsRecording: false, playsInSilentMode: true }).catch(() => {});
+    }
     setMine(file.uri);
     if (!scoringEnabled) { setState('idle'); return; }
     setState('scoring');

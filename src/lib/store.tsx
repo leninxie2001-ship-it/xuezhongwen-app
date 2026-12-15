@@ -14,7 +14,8 @@ export const monday = () => { const d = new Date(); d.setDate(d.getDate() - ((d.
 
 export type State = {
   lang: Lang; xp: number; streak: number; last: string;
-  best: Record<number, number>;
+  best: Record<string, number>; // unit id ("lv-n") -> best %
+  level: number;
   wrong: Record<string, number>; // hanzi -> right answers in a row since last mistake
   day: { d: string; xp: number; lessons: number };
   week: { k: string; xp: number };
@@ -22,10 +23,17 @@ export type State = {
 };
 
 const DEF: State = {
-  lang: 'en', xp: 0, streak: 0, last: '', best: {}, wrong: {},
+  lang: 'en', xp: 0, streak: 0, last: '', best: {}, level: 1, wrong: {},
   day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 },
   alarm: { time: '07:00', on: false, need: 3 },
 };
+
+// Version 1 stored HSK 1 progress by unit number ("0".."14"); now ids are "1-0".."1-14".
+function migrate(s: State): State {
+  const best: Record<string, number> = {};
+  for (const [k, v] of Object.entries(s.best ?? {})) best[k.includes('-') ? k : `1-${k}`] = v;
+  return { ...s, best, level: s.level ?? 1 };
+}
 
 function roll(s: State): State {
   let n = s;
@@ -46,6 +54,7 @@ type Ctx = {
   missed: (h: string) => void;
   reviewRight: (h: string) => boolean;
   finishLesson: (unit: number, pct: number) => { gain: number; newUnlock: boolean };
+  bestOf: (unit: number) => number | undefined;
   streakNow: () => number;
   unlocked: (i: number) => boolean;
   learned: () => Word[];
@@ -60,7 +69,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     AsyncStorage.getItem(KEY)
-      .then((v) => { if (v) setS(roll({ ...DEF, ...JSON.parse(v) })); else setS(roll(DEF)); })
+      .then((v) => { if (v) setS(roll(migrate({ ...DEF, ...JSON.parse(v) }))); else setS(roll(DEF)); })
       .catch(() => setS(roll(DEF)))
       .finally(() => setReady(true));
   }, []);
@@ -79,22 +88,25 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   }, [set]);
   const finishLesson = useCallback((unit: number, pct: number) => {
     let x = roll(ref.current);
-    const prev = x.best[unit];
-    x = { ...x, best: { ...x.best, [unit]: Math.max(prev ?? 0, pct) } };
+    const id = UNITS[unit].id;
+    const prev = x.best[id];
+    x = { ...x, best: { ...x.best, [id]: Math.max(prev ?? 0, pct) } };
     let gain = 0;
     if (x.day.lessons === 0) [x, gain] = withXP(x, 20);
     x = { ...x, day: { ...x.day, lessons: x.day.lessons + 1 } };
     if (x.last !== today()) x = { ...x, streak: x.last === yday() ? x.streak + 1 : 1, last: today() };
     set(() => x);
-    return { gain, newUnlock: pct >= 80 && !((prev ?? 0) >= 80) && unit < UNITS.length - 1 };
+    return { gain, newUnlock: pct >= 80 && !((prev ?? 0) >= 80) && UNITS[unit + 1]?.lv === UNITS[unit].lv };
   }, [set]);
 
   const value = useMemo<Ctx>(() => ({
     s, t: STRINGS[s.lang], ready, set, addXP, missed, reviewRight, finishLesson,
     streakNow: () => (s.last === today() || s.last === yday() ? s.streak : 0),
-    unlocked: (i) => i === 0 || (s.best[i - 1] ?? 0) >= 80,
+    bestOf: (i) => s.best[UNITS[i].id],
+    // The first lesson of every level is open, so learners can start at their own level.
+    unlocked: (i) => UNITS[i].n === 0 || (s.best[UNITS[i - 1].id] ?? 0) >= 80,
     learned: () => {
-      const ws = ALL.filter((w) => s.best[w.u] != null);
+      const ws = ALL.filter((w) => s.best[UNITS[w.u].id] != null);
       return ws.length >= 8 ? ws : UNITS.slice(0, 3).flatMap((u) => u.words);
     },
   }), [s, ready, set, addXP, missed, reviewRight, finishLesson]);

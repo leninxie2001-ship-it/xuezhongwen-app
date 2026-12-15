@@ -19,7 +19,7 @@ export function label(w: Word, type: QType, lang: Lang) {
 }
 
 export function options(w: Word, type: QType, lang: Lang): Opt[] {
-  const pool = shuffle(ALL.filter((x) => x.h !== w.h && (x.u === w.u || Math.random() < 0.25)));
+  const pool = shuffle(ALL.filter((x) => x.h !== w.h && (x.u === w.u || (x.lv === w.lv && Math.random() < 0.3))));
   const seen = new Set([label(w, type, lang)]);
   const o: Opt[] = [{ l: label(w, type, lang), ok: true }];
   for (const x of pool) {

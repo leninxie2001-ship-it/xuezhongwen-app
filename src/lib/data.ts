@@ -165,20 +165,46 @@ export const RAW = `#问候|Greetings|Saludos
 呢|ne|(what about…? particle)|(partícula "¿y…?")|我很好，你呢？|I'm fine, and you?|Estoy bien, ¿y tú?
 您|nín|you (polite)|usted|您好！|Hello! (polite)|¡Hola! (formal)`;
 
-export type Word = { h: string; p: string; en: string; es: string; ex: string; xen: string; xes: string; u: number };
-export type Unit = { zh: string; en: string; es: string; words: Word[] };
+import { LEVEL_RAW } from './content';
+
+/** u = index into UNITS (all levels), lv = HSK level, id = stable unit id like "3-12" */
+export type Word = { h: string; p: string; en: string; es: string; ex: string; xen: string; xes: string; u: number; lv: number };
+export type Unit = { id: string; lv: number; n: number; zh: string; en: string; es: string; words: Word[] };
 
 export const UNITS: Unit[] = [];
+const seen = new Set<string>();
+const addWord = (unit: Unit, f: string[]) => {
+  const [h, p, en, es, ex, xen, xes] = f;
+  if (seen.has(h)) return;
+  seen.add(h);
+  unit.words.push({ h, p, en, es, ex, xen, xes, u: UNITS.indexOf(unit), lv: unit.lv });
+};
+
+// HSK 1: themed units from RAW above.
 for (const line of RAW.split('\n')) {
   const l = line.trim();
   if (!l) continue;
   if (l[0] === '#') {
     const [zh, en, es] = l.slice(1).split('|');
-    UNITS.push({ zh, en, es, words: [] });
-  } else {
-    const [h, p, en, es, ex, xen, xes] = l.split('|');
-    UNITS[UNITS.length - 1].words.push({ h, p, en, es, ex, xen, xes, u: UNITS.length - 1 });
+    const n = UNITS.length;
+    UNITS.push({ id: `1-${n}`, lv: 1, n, zh, en, es, words: [] });
+  } else addWord(UNITS[UNITS.length - 1], l.split('|'));
+}
+
+// HSK 2-6: lessons of 10 words, most frequent words first.
+const PER_UNIT = 10;
+for (const [lvS, raw] of Object.entries(LEVEL_RAW)) {
+  const lv = Number(lvS);
+  const lines = raw.split('\n').filter((l) => !seen.has(l.split('|')[0]));
+  for (let i = 0; i < lines.length; i += PER_UNIT) {
+    const n = i / PER_UNIT;
+    const unit: Unit = { id: `${lv}-${n}`, lv, n, zh: `第${n + 1}课`, en: `Lesson ${n + 1}`, es: `Lección ${n + 1}`, words: [] };
+    UNITS.push(unit);
+    for (const l of lines.slice(i, i + PER_UNIT)) addWord(unit, l.split('|'));
   }
 }
+
+export const LEVELS = [...new Set(UNITS.map((u) => u.lv))].sort((a, b) => a - b);
+export const unitsOf = (lv: number) => UNITS.filter((u) => u.lv === lv);
 export const ALL: Word[] = UNITS.flatMap((u) => u.words);
 export const BY: Record<string, Word> = Object.fromEntries(ALL.map((w) => [w.h, w]));

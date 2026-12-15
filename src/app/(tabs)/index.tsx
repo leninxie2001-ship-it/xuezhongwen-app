@@ -1,19 +1,31 @@
 import { router } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { UNITS } from '../../lib/data';
+import { LEVELS, UNITS } from '../../lib/data';
 import { today, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 
 export default function Learn() {
-  const { s, t, unlocked } = useStore();
+  const { s, t, set, unlocked, bestOf } = useStore();
+  const lv = LEVELS.includes(s.level) ? s.level : 1;
+  const idx = UNITS.map((u, i) => (u.lv === lv ? i : -1)).filter((i) => i >= 0);
+  const doneIn = idx.filter((i) => bestOf(i) != null).length;
+  const wordsIn = idx.reduce((a, i) => a + UNITS[i].words.length, 0);
   const doneToday = s.last === today();
-  const nextI = UNITS.findIndex((_, i) => unlocked(i) && s.best[i] == null);
+  const nextI = idx.find((i) => unlocked(i) && bestOf(i) == null) ?? -1;
   const dayXP = s.day.d === today() ? s.day.xp : 0;
 
   return (
     <ScrollView style={S.screen} contentContainerStyle={S.pad}>
-      <Text style={S.h2}>{t.pathT}</Text>
-      <Text style={S.sub}>{t.pathS}</Text>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingBottom: 12 }}>
+        {LEVELS.map((l) => (
+          <Pressable key={l} onPress={() => set((x) => ({ ...x, level: l }))}
+            style={[st.lv, l === lv && { backgroundColor: C.red, borderColor: C.redd }]}>
+            <Text style={[st.lvT, l === lv && { color: '#fff' }]}>HSK {l}</Text>
+          </Pressable>
+        ))}
+      </ScrollView>
+      <Text style={S.h2}>{t.pathT(lv)}</Text>
+      <Text style={S.sub}>{t.pathS(wordsIn, idx.length, doneIn)}</Text>
 
       <View style={st.today}>
         <View style={[st.seal, st.small, doneToday && st.open]}><Text style={[st.sealT, { fontSize: 24 }, doneToday && { color: '#fff' }]}>{doneToday ? '印' : '今'}</Text></View>
@@ -24,17 +36,19 @@ export default function Learn() {
         </View>
       </View>
 
-      {UNITS.map((u, i) => {
-        const open = unlocked(i), done = s.best[i] != null;
+      {idx.map((i) => {
+        const u = UNITS[i];
+        const open = unlocked(i), done = bestOf(i) != null;
         const off = Math.round((Math.sin(i * 1.1) + 1) * 14);
         return (
           <Pressable key={i} disabled={!open} onPress={() => router.push(`/lesson/${i}`)} style={[st.node, { marginLeft: `${off}%` }]}>
             <View style={[st.seal, open && !done && st.open, done && st.done, i === nextI && { transform: [{ scale: 1.06 }] }]}>
-              <Text style={[st.sealT, open && !done && { color: '#fff' }, done && { color: C.red }]}>{u.words[0].h.slice(0, 1)}</Text>
+              <Text style={[st.sealT, open && !done && { color: '#fff' }, done && { color: C.red }]}>{u.lv === 1 ? u.words[0].h.slice(0, 1) : u.n + 1}</Text>
             </View>
             <View style={{ flexShrink: 1 }}>
               <Text style={st.nt}>{u.zh} · {s.lang === 'en' ? u.en : u.es}</Text>
-              <Text style={st.nd}>{done ? `${t.best} ${s.best[i]}%` : open ? `10 ${t.words}` : t.locked}</Text>
+              {u.lv > 1 && <Text style={st.nd} numberOfLines={1}>{u.words.slice(0, 5).map((w) => w.h).join(' ')}…</Text>}
+              <Text style={st.nd}>{done ? `${t.best} ${bestOf(i)}%` : open ? `${u.words.length} ${t.words}` : t.locked}</Text>
             </View>
           </Pressable>
         );
@@ -51,6 +65,8 @@ const st = StyleSheet.create({
   open: { backgroundColor: C.red, borderColor: C.redd },
   done: { borderColor: C.red, borderRadius: 14, transform: [{ rotate: '-6deg' }] },
   sealT: { fontSize: 34, fontWeight: '900', color: C.mute },
+  lv: { borderWidth: 2, borderColor: C.line, borderRadius: 12, paddingVertical: 8, paddingHorizontal: 14, minHeight: 44, justifyContent: 'center' },
+  lvT: { fontWeight: '800', color: C.ink },
   nt: { fontWeight: '800', fontSize: 17, color: C.ink },
   nd: { color: C.mute, fontSize: 14 },
 });

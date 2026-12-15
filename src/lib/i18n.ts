@@ -2,7 +2,7 @@ export type Lang = 'en' | 'es';
 
 const en = {
   learn: 'Learn', review: 'Review', speak: 'Speak', friends: 'Friends', alarm: 'Alarm',
-  pathT: 'HSK 1 path', pathS: '150 words in 15 units. Finish a unit with 80% to unlock the next.',
+  pathT: (lv: number) => `HSK ${lv} path`, pathS: (w: number, u: number, d: number) => `${w} words in ${u} lessons · ${d} done. Score 80% to unlock the next lesson.`,
   today: 'Today', goalDone: 'Done for today. Streak safe!', goalTodo: 'Finish one lesson to keep your streak.',
   words: 'words', best: 'Best', locked: 'Locked', listen: 'Listen', back: 'Back', next: 'Next',
   practice: 'Start practice', qMean: 'What does this mean?', qHanzi: 'Pick the characters for',
@@ -36,7 +36,7 @@ export type Strings = typeof en;
 
 const es: Strings = {
   learn: 'Aprender', review: 'Repasar', speak: 'Hablar', friends: 'Amigos', alarm: 'Alarma',
-  pathT: 'Ruta HSK 1', pathS: '150 palabras en 15 unidades. Termina una unidad con 80% para abrir la siguiente.',
+  pathT: (lv) => `Ruta HSK ${lv}`, pathS: (w, u, d) => `${w} palabras en ${u} lecciones · ${d} hechas. Saca 80% para abrir la siguiente.`,
   today: 'Hoy', goalDone: 'Listo por hoy. ¡Racha a salvo!', goalTodo: 'Termina una lección para mantener tu racha.',
   words: 'palabras', best: 'Mejor', locked: 'Bloqueada', listen: 'Escuchar', back: 'Atrás', next: 'Siguiente',
   practice: 'Empezar práctica', qMean: '¿Qué significa?', qHanzi: 'Elige los caracteres de',

@@ -1,8 +1,17 @@
 # 学中文 · Chinese learning app
 
-Expo (React Native) app for Android and iPhone: HSK 1 path (150 words, 15 units), flashcards with audio,
+Expo (React Native) app for Android and iPhone: full HSK 1–6 word paths (about 5,000 words; HSK 1 in 15 themed
+units, HSK 2–6 in lessons of 10 words), each word with pinyin, English and Spanish meaning and an example
+sentence; flashcards with audio,
 quizzes, review of missed words, weekly friends leaderboard (sample friends for now), quiz alarm, and
 speaking practice with pronunciation scores from Azure AI Speech.
+
+## Content
+
+Word lists live in `content/hsk2.txt` … `content/hsk6.txt`, one word per line:
+`hanzi|pinyin|english|spanish|example|example English|example Spanish`. HSK 1 is in `src/lib/data.ts`.
+The headword lists follow the HSK 2.0 syllabus (word order by frequency); all meanings and examples were
+written for this app. After editing, run `node scripts/build-content.mjs` to regenerate `src/lib/content.ts`.
 
 ## Try it on your phone
 

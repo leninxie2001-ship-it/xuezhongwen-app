@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { LEVELS, UNITS } from '../../lib/data';
 import { today, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
@@ -14,8 +14,8 @@ export default function Learn() {
   const nextI = idx.find((i) => unlocked(i) && bestOf(i) == null) ?? -1;
   const dayXP = s.day.d === today() ? s.day.xp : 0;
 
-  return (
-    <ScrollView style={S.screen} contentContainerStyle={S.pad}>
+  const header = (
+    <View>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingBottom: 12 }}>
         {LEVELS.map((l) => (
           <Pressable key={l} onPress={() => set((x) => ({ ...x, level: l }))}
@@ -35,13 +35,24 @@ export default function Learn() {
           <View style={S.bar}><View style={[S.barFill, { width: `${dayXP / 3}%` }]} /></View>
         </View>
       </View>
+    </View>
+  );
 
-      {idx.map((i) => {
+  return (
+    <FlatList
+      style={S.screen}
+      contentContainerStyle={S.pad}
+      data={idx}
+      keyExtractor={(i) => String(i)}
+      ListHeaderComponent={header}
+      initialNumToRender={12}
+      windowSize={7}
+      renderItem={({ item: i }) => {
         const u = UNITS[i];
         const open = unlocked(i), done = bestOf(i) != null;
         const off = Math.round((Math.sin(i * 1.1) + 1) * 14);
         return (
-          <Pressable key={i} disabled={!open} onPress={() => router.push(`/lesson/${i}`)} style={[st.node, { marginLeft: `${off}%` }]}>
+          <Pressable disabled={!open} onPress={() => router.push(`/lesson/${i}`)} style={[st.node, { marginLeft: `${off}%` }]}>
             <View style={[st.seal, open && !done && st.open, done && st.done, i === nextI && { transform: [{ scale: 1.06 }] }]}>
               <Text style={[st.sealT, open && !done && { color: '#fff' }, done && { color: C.red }]}>{u.lv === 1 ? u.words[0].h.slice(0, 1) : u.n + 1}</Text>
             </View>
@@ -52,8 +63,8 @@ export default function Learn() {
             </View>
           </Pressable>
         );
-      })}
-    </ScrollView>
+      }}
+    />
   );
 }
 

@@ -1,0 +1,47 @@
+# Store listing (English)
+
+Texts for Google Play and the App Store. Character limits in brackets.
+
+## App name (30)
+学中文: Learn Chinese HSK
+
+## App Store subtitle (30)
+HSK 1–6 vocabulary
+
+## Google Play short description (80)
+Learn Chinese step by step: 5,000 HSK words with pinyin, audio and examples.
+
+## App Store promotional text (170)
+From HSK 1 to HSK 6 in short lessons. Every word comes with pinyin, audio, an English meaning and an example sentence.
+
+## App Store keywords (100)
+chinese,mandarin,HSK,pinyin,hanzi,vocabulary,language,learn chinese,characters,pronunciation
+
+## Full description (4000)
+Want to learn Mandarin Chinese? 学中文 takes you from HSK 1 to HSK 6 in short lessons that fit into your day.
+
+THE FULL HSK VOCABULARY
+• About 5,000 words, levels 1 to 6.
+• Every word has pinyin, an English meaning and a translated example sentence.
+• Hear every word and sentence spoken.
+
+LESSONS THAT UNLOCK STEP BY STEP
+• HSK 1 in 15 themed units: greetings, numbers, family, food…
+• HSK 2 to 6 in lessons of 10 words.
+• Score 80% to unlock the next lesson.
+• Mixed questions: meaning, characters, pinyin and listening.
+
+SMART REVIEW
+• Words you miss come back in Review.
+• Get a word right 3 times in a row to clear it.
+
+PRONUNCIATION PRACTICE
+• Listen to the model voice, record yourself and compare.
+
+QUIZ ALARM
+• Set a daily alarm. When it rings, open the app and answer Chinese questions to stop it.
+
+STREAKS AND DAILY GOALS
+• Earn XP for every right answer and keep your streak going.
+
+Interface in Spanish and English. The app opens in Spanish if your phone is set to Spanish.

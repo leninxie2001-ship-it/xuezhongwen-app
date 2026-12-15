@@ -1,0 +1,9 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Learn Chinese",
+    "NSMicrophoneUsageDescription": "Allow Learn Chinese to use the microphone so you can practise speaking Chinese."
+  },
+  "android": {
+    "app_name": "Learn Chinese"
+  }
+}

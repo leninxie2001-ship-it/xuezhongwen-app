@@ -1,0 +1,9 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Aprende Chino",
+    "NSMicrophoneUsageDescription": "Permite que Aprende Chino use el micrófono para practicar la pronunciación en chino."
+  },
+  "android": {
+    "app_name": "Aprende Chino"
+  }
+}

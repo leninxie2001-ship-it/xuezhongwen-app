@@ -13,6 +13,12 @@ Word lists live in `content/hsk2.txt` … `content/hsk6.txt`, one word per line:
 The headword lists follow the HSK 2.0 syllabus (word order by frequency); all meanings and examples were
 written for this app. After editing, run `node scripts/build-content.mjs` to regenerate `src/lib/content.ts`.
 
+## Languages
+
+Spanish first: the app opens in Spanish when the phone is set to Spanish, otherwise in English (switch any
+time in the header). The home-screen name is localized through `locales/es.json` and `locales/en.json`
+("Aprende Chino" / "Learn Chinese"). Store listing texts are in `store/listing-es.md` and `store/listing-en.md`.
+
 ## Try it on your phone
 
 1. Install **Expo Go** from the App Store or Google Play.

@@ -1,4 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { getLocales } from 'expo-localization';
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { ALL, UNITS, Word } from './data';
 import { Lang, STRINGS, Strings } from './i18n';
@@ -22,8 +23,13 @@ export type State = {
   alarm: { time: string; on: boolean; need: number; notifId?: string };
 };
 
+// Spanish first: a phone set to Spanish opens in Spanish, everything else in English.
+function deviceLang(): Lang {
+  try { return getLocales()[0]?.languageCode === 'es' ? 'es' : 'en'; } catch { return 'es'; }
+}
+
 const DEF: State = {
-  lang: 'en', xp: 0, streak: 0, last: '', best: {}, level: 1, wrong: {},
+  lang: deviceLang(), xp: 0, streak: 0, last: '', best: {}, level: 1, wrong: {},
   day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 },
   alarm: { time: '07:00', on: false, need: 3 },
 };

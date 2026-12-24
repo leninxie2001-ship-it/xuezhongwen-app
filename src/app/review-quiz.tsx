@@ -1,4 +1,4 @@
-import { router } from 'expo-router';
+import { router, Stack } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -27,6 +27,7 @@ export default function ReviewQuiz() {
   );
   return (
     <SafeAreaView style={S.screen}>
+      <Stack.Screen options={{ gestureEnabled: false }} />
       <Quiz items={items} onQuit={() => router.back()} onDone={() => setDone(true)}
         onAnswer={(it, good) => {
           if (good) { stats.current.gain += addXP(5); if (reviewRight(it.w.h)) stats.current.cleared++; } else missed(it.w.h);

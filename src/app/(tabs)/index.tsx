@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
 import { LEVELS, UNITS } from '../../lib/data';
 import { today, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
@@ -11,30 +11,39 @@ export default function Learn() {
   const doneIn = idx.filter((i) => bestOf(i) != null).length;
   const wordsIn = idx.reduce((a, i) => a + UNITS[i].words.length, 0);
   const doneToday = s.last === today();
-  const nextI = idx.find((i) => unlocked(i) && bestOf(i) == null) ?? -1;
+  // The lesson to do now: not tried yet, or tried but below the 80% that opens the next one.
+  const nextI = idx.find((i) => unlocked(i) && (bestOf(i) ?? 0) < 80) ?? -1;
   const dayXP = s.day.d === today() ? s.day.xp : 0;
 
   const header = (
     <View>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingBottom: 12 }}>
+      <View style={st.lvRow}>
+        <Text style={st.lvL}>HSK</Text>
         {LEVELS.map((l) => (
-          <Pressable key={l} onPress={() => set((x) => ({ ...x, level: l }))}
+          <Pressable key={l} onPress={() => set((x) => ({ ...x, level: l }))} accessibilityLabel={`HSK ${l}`}
             style={[st.lv, l === lv && { backgroundColor: C.red, borderColor: C.redd }]}>
-            <Text style={[st.lvT, l === lv && { color: '#fff' }]}>HSK {l}</Text>
+            <Text style={[st.lvT, l === lv && { color: '#fff' }]}>{l}</Text>
           </Pressable>
         ))}
-      </ScrollView>
+      </View>
+
+      {nextI >= 0 && (
+        <View style={st.next}>
+          <View style={st.nextTop}>
+            <Text style={st.nextHz}>{UNITS[nextI].words[0].h.slice(0, 1)}</Text>
+            <View style={{ flex: 1 }}>
+              <Text style={st.nextT}>{UNITS[nextI].zh} · {s.lang === 'en' ? UNITS[nextI].en : UNITS[nextI].es}</Text>
+              <Text style={st.nd}>{UNITS[nextI].words.length} {t.words}</Text>
+              <Text style={[st.goal, doneToday && { color: C.jade }]}>{doneToday ? `✓ ${t.goalOk} · ${dayXP} XP` : t.goalLeft}</Text>
+            </View>
+          </View>
+          <Pressable style={S.btn} onPress={() => router.push(`/lesson/${nextI}`)}>
+            <Text style={S.btnT}>{doneIn ? t.contL : t.startL}</Text>
+          </Pressable>
+        </View>
+      )}
       <Text style={S.h2}>{t.pathT(lv)}</Text>
       <Text style={S.sub}>{t.pathS(wordsIn, idx.length, doneIn)}</Text>
-
-      <View style={st.today}>
-        <View style={[st.seal, st.small, doneToday && st.open]}><Text style={[st.sealT, { fontSize: 24 }, doneToday && { color: '#fff' }]}>{doneToday ? '印' : '今'}</Text></View>
-        <View style={{ flex: 1 }}>
-          <Text style={{ fontWeight: '800', fontSize: 17, color: C.ink }}>{t.today} · {dayXP}/300 XP</Text>
-          <Text style={[S.sub, { marginBottom: 6, marginTop: 2 }]}>{doneToday ? t.goalDone : t.goalTodo}</Text>
-          <View style={S.bar}><View style={[S.barFill, { width: `${dayXP / 3}%` }]} /></View>
-        </View>
-      </View>
     </View>
   );
 
@@ -69,14 +78,19 @@ export default function Learn() {
 }
 
 const st = StyleSheet.create({
-  today: { flexDirection: 'row', gap: 12, alignItems: 'center', backgroundColor: C.soft, borderRadius: 16, padding: 14, marginBottom: 18 },
+  lvRow: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 14 },
+  lvL: { fontWeight: '800', color: C.mute, marginRight: 4 },
+  next: { backgroundColor: C.soft, borderRadius: 20, padding: 16, gap: 14, marginBottom: 20 },
+  nextTop: { flexDirection: 'row', alignItems: 'center', gap: 16 },
+  nextHz: { fontSize: 60, fontWeight: '900', color: C.red },
+  nextT: { fontWeight: '800', fontSize: 19, color: C.ink },
+  goal: { fontWeight: '700', fontSize: 14, color: C.redd, marginTop: 6 },
   node: { flexDirection: 'row', alignItems: 'center', gap: 14, marginBottom: 16 },
   seal: { width: 72, height: 72, borderRadius: 36, alignItems: 'center', justifyContent: 'center', backgroundColor: C.card, borderWidth: 3, borderColor: C.line, borderBottomWidth: 7 },
-  small: { width: 52, height: 52, borderRadius: 26, borderBottomWidth: 3 },
   open: { backgroundColor: C.red, borderColor: C.redd },
   done: { borderColor: C.red, borderRadius: 14, transform: [{ rotate: '-6deg' }] },
   sealT: { fontSize: 34, fontWeight: '900', color: C.mute },
-  lv: { borderWidth: 2, borderColor: C.line, borderRadius: 12, paddingVertical: 8, paddingHorizontal: 14, minHeight: 44, justifyContent: 'center' },
+  lv: { borderWidth: 2, borderColor: C.line, borderRadius: 12, flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center' },
   lvT: { fontWeight: '800', color: C.ink },
   nt: { fontWeight: '800', fontSize: 17, color: C.ink },
   nd: { color: C.mute, fontSize: 14 },

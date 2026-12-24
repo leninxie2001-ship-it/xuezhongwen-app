@@ -1,4 +1,4 @@
-import { router, useLocalSearchParams } from 'expo-router';
+import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -25,6 +25,7 @@ export default function Lesson() {
 
   if (phase === 'quiz') return (
     <SafeAreaView style={S.screen}>
+      <Stack.Screen options={{ gestureEnabled: false }} />
       <Quiz key={run} items={items} onQuit={() => router.back()}
         onAnswer={(it, good) => {
           if (good) { if (!missedSet.has(it.w.h)) stats.ok++; stats.gain += addXP(10); return false; }
@@ -43,6 +44,7 @@ export default function Lesson() {
     const pass = res.pct >= 80;
     return (
       <SafeAreaView style={S.screen}>
+        <Stack.Screen options={{ gestureEnabled: true }} />
         <ScrollView contentContainerStyle={[S.pad, { alignItems: 'center' }]}>
           <View style={[st.stamp, !pass && { borderColor: C.mute }]}><Text style={[st.stampT, !pass && { color: C.mute }]}>{u.words[0].h.slice(0, 1)}</Text></View>
           <Text style={S.h2}>{t.done}</Text>
@@ -64,13 +66,13 @@ export default function Lesson() {
 
   return (
     <SafeAreaView style={S.screen}>
-      <ScrollView contentContainerStyle={S.pad}>
+      <ScrollView contentContainerStyle={[S.pad, { flexGrow: 1, paddingBottom: 8 }]}>
         <View style={st.head}>
           <Pressable onPress={() => router.back()} hitSlop={12}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
           <View style={[S.bar, { flex: 1 }]}><View style={[S.barFill, { width: `${((i + 1) / u.words.length) * 100}%` }]} /></View>
           <Text style={{ fontWeight: '800' }}>{i + 1}/{u.words.length}</Text>
         </View>
-        <View style={S.card}>
+        <View style={[S.card, { flexGrow: 1, justifyContent: 'center' }]}>
           <Text style={S.sub}>{u.zh} · {s.lang === 'en' ? u.en : u.es}</Text>
           <Text style={st.big}>{w.h}</Text>
           <Text style={st.py}>{w.p}</Text>
@@ -81,13 +83,15 @@ export default function Lesson() {
             <Text style={{ color: C.mute, marginTop: 2 }}>{s.lang === 'en' ? w.xen : w.xes}</Text>
           </Pressable>
         </View>
-        <View style={S.row}>
+      </ScrollView>
+      <View style={S.foot}>
+        <View style={[S.row, { marginTop: 0 }]}>
           <Pressable style={[S.btn, S.ghost, { flex: 1 }, i === 0 && { opacity: 0.4 }]} disabled={i === 0} onPress={() => setI(i - 1)}><Text style={S.ghostT}>{t.back}</Text></Pressable>
           {i < u.words.length - 1
             ? <Pressable style={[S.btn, { flex: 1 }]} onPress={() => setI(i + 1)}><Text style={S.btnT}>{t.next}</Text></Pressable>
             : <Pressable style={[S.btn, { flex: 1, backgroundColor: C.jade, borderBottomColor: '#08553e' }]} onPress={() => setPhase('quiz')}><Text style={S.btnT}>{t.practice}</Text></Pressable>}
         </View>
-      </ScrollView>
+      </View>
     </SafeAreaView>
   );
 }

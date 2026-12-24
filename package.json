@@ -14,6 +14,7 @@
     "expo-router": "~58.0.34",
     "expo-speech": "~58.0.4",
     "expo-status-bar": "~58.0.5",
+    "firebase": "^13.5.1",
     "react": "19.3.0",
     "react-native": "0.88.1",
     "react-native-safe-area-context": "~5.11.1",

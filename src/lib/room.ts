@@ -1,0 +1,139 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { FirebaseApp, initializeApp } from 'firebase/app';
+// @ts-expect-error getReactNativePersistence is only in the React Native build, which the shared types leave out.
+import { Auth, connectAuthEmulator, getAuth, getReactNativePersistence, initializeAuth, signInAnonymously } from 'firebase/auth';
+import { connectDatabaseEmulator, Database, get, getDatabase, onDisconnect, onValue, ref, remove, runTransaction, serverTimestamp, set, update } from 'firebase/database';
+import { Platform } from 'react-native';
+import { contentPrint, LIMIT, ROUNDS } from './duel';
+
+// Live PK rooms in Firebase Realtime Database. Rules: server/database.rules.json.
+
+export type RoomPlayer = { name: string; here: boolean; left?: boolean };
+/** n = game number in this room, i = question number, at = server time when question i was called. */
+export type Game = { n: number; seed: number; i: number; at: number };
+export type Room = {
+  lv: number; print: number; created: number; host: string; guest?: string;
+  players: Record<string, RoomPlayer>;
+  ready?: Record<string, number>; // the game number each player is ready for
+  game?: Game;
+  pts?: Record<string, Record<string, Record<string, number>>>; // game -> player -> question -> points
+};
+export type RoomError = 'offline' | 'missing' | 'full' | 'version';
+
+const cfg = {
+  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
+  databaseURL: process.env.EXPO_PUBLIC_FIREBASE_DATABASE_URL,
+  projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID,
+  appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID,
+};
+const EMULATOR = process.env.EXPO_PUBLIC_FIREBASE_EMULATOR; // host name, for local testing only
+export const pkConfigured = !!(cfg.apiKey && cfg.databaseURL);
+
+/** Time between calling a question and starting its clock: a countdown first, later the previous answer. */
+export const lead = (i: number) => (i === 0 ? 3000 : 2000);
+const GRACE = 1000; // lets an answer from the last second arrive
+const STALE = 3 * 3600_000;
+
+let conn: { db: Database; auth: Auth } | null = null;
+let offset = 0;
+export const serverNow = () => Date.now() + offset;
+
+function connect() {
+  if (conn) return conn;
+  const app: FirebaseApp = initializeApp(cfg);
+  const auth: Auth = Platform.OS === 'web' ? getAuth(app) : initializeAuth(app, { persistence: getReactNativePersistence(AsyncStorage) });
+  const db = getDatabase(app);
+  if (EMULATOR) {
+    connectAuthEmulator(auth, `http://${EMULATOR}:9099`, { disableWarnings: true });
+    connectDatabaseEmulator(db, EMULATOR, 9000);
+  }
+  onValue(ref(db, '.info/serverTimeOffset'), (v) => { offset = v.val() ?? 0; });
+  conn = { db, auth };
+  return conn;
+}
+
+async function signIn() {
+  const { auth, db } = connect();
+  await auth.authStateReady();
+  const user = auth.currentUser ?? (await signInAnonymously(auth)).user;
+  return { db, uid: user.uid };
+}
+
+const fail = (e: RoomError) => Promise.reject(Object.assign(new Error(e), { room: e }));
+/** Firebase waits forever without a connection, so give up after a while. */
+async function guarded<T>(work: Promise<T>): Promise<T> {
+  let id: ReturnType<typeof setTimeout> | undefined;
+  try {
+    return await Promise.race([work, new Promise<never>((_, no) => { id = setTimeout(() => no(new Error('timeout')), 12_000); })]);
+  } finally { clearTimeout(id); }
+}
+export const roomError = (e: unknown): RoomError => (e as { room?: RoomError })?.room ?? 'offline';
+
+export type Seat = { code: string; uid: string };
+
+export const createRoom = (lv: number, name: string) => guarded((async (): Promise<Seat> => {
+  const { db, uid } = await signIn();
+  for (let tries = 0; tries < 8; tries++) {
+    const code = String(Math.floor(Math.random() * 1e6)).padStart(6, '0');
+    const old = (await get(ref(db, `rooms/${code}`))).val() as Room | null;
+    if (old && old.created > serverNow() - STALE) continue;
+    try {
+      await set(ref(db, `rooms/${code}`), { lv, print: contentPrint(lv), created: serverTimestamp(), host: uid, players: { [uid]: { name, here: true } } });
+      return { code, uid };
+    } catch { /* someone took this code first: try another */ }
+  }
+  return fail('offline');
+})());
+
+export const joinRoom = (code: string, name: string) => guarded((async (): Promise<Seat> => {
+  const { db, uid } = await signIn();
+  const room = (await get(ref(db, `rooms/${code}`))).val() as Room | null;
+  if (!room || room.created < serverNow() - STALE || Object.values(room.players ?? {}).some((p) => p.left)) return fail('missing');
+  if (room.print !== contentPrint(room.lv)) return fail('version');
+  if (room.host !== uid && room.guest !== uid) {
+    if (room.guest) return fail('full');
+    try { await set(ref(db, `rooms/${code}/guest`), uid); } catch { return fail('full'); }
+  }
+  await set(ref(db, `rooms/${code}/players/${uid}`), { name, here: true });
+  return { code, uid };
+})());
+
+/** Follows the room and keeps my "here" flag right through lost connections. */
+export function watchRoom({ code, uid }: Seat, onRoom: (r: Room | null) => void, onOnline: (on: boolean) => void) {
+  const { db } = connect();
+  const here = ref(db, `rooms/${code}/players/${uid}/here`);
+  const off = [
+    onValue(ref(db, `rooms/${code}`), (v) => onRoom(v.val()), () => onRoom(null)),
+    onValue(ref(db, '.info/connected'), (v) => {
+      onOnline(!!v.val());
+      if (v.val()) onDisconnect(here).set(false).then(() => set(here, true)).catch(() => {});
+    }),
+  ];
+  return () => { off.forEach((f) => f()); onDisconnect(here).cancel().catch(() => {}); };
+}
+
+export const setReady = ({ code, uid }: Seat, n: number) => set(ref(connect().db, `rooms/${code}/ready/${uid}`), n).catch(() => {});
+export const sendPoints = ({ code, uid }: Seat, g: Game, pts: number) =>
+  set(ref(connect().db, `rooms/${code}/pts/${g.n}/${uid}/${g.i}`), pts).catch(() => {}); // too late: counts as 0
+
+// Either phone may move the game on; the transaction lets only the first one through.
+const moveGame = (code: string, f: (g: Game | null) => object | undefined) =>
+  runTransaction(ref(connect().db, `rooms/${code}/game`), f, { applyLocally: false }).then(() => {}, () => {});
+export const startGame = (code: string, n: number) => moveGame(code, (g) =>
+  (g?.n ?? 0) === n - 1 && (!g || g.i >= ROUNDS) ? { n, seed: Math.floor(Math.random() * 0x100000000), i: 0, at: serverTimestamp() } : undefined);
+export const nextQuestion = (code: string, from: Game) => moveGame(code, (g) =>
+  // null = not loaded yet; returning it makes Firebase fetch the real value and ask again
+  g === null ? (null as never) : g.n === from.n && g.i === from.i ? { ...g, i: g.i + 1, at: serverTimestamp() } : undefined);
+export const timeUp = (g: Game) => serverNow() > g.at + lead(g.i) + LIMIT + GRACE;
+
+export function leaveRoom({ code, uid }: Seat, room: Room | null) {
+  const { db } = connect();
+  const opp = room && oppOf(room, uid);
+  const alone = !opp || !room.players[opp] || room.players[opp].left;
+  return (alone ? remove(ref(db, `rooms/${code}`)) : update(ref(db, `rooms/${code}/players/${uid}`), { here: false, left: true })).catch(() => {});
+}
+
+export const oppOf = (r: Room, uid: string) => (r.host === uid ? r.guest : r.host);
+export const ptsOf = (r: Room, n: number, uid: string | undefined): (number | undefined)[] =>
+  Array.from({ length: ROUNDS }, (_, i) => (uid ? r.pts?.[n]?.[uid]?.[i] : undefined) ?? undefined);
+export const sum = (pts: (number | undefined)[]) => pts.reduce<number>((a, b) => a + (b ?? 0), 0);

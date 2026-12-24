@@ -25,6 +25,20 @@ time in the header). The home-screen name is localized through `locales/es.json`
 2. On a computer with Node.js 22: `npm install` then `npx expo start`.
 3. Scan the QR code with the phone camera (iPhone) or Expo Go (Android).
 
+## Live PK
+
+Friends > Start a PK: one player creates a room, the other joins with the 6-digit code, and both answer the same 10
+questions at the same moment. It uses Firebase Realtime Database with anonymous sign-in (no accounts).
+
+1. In the [Firebase console](https://console.firebase.google.com), create a project and add a **Web app** to it.
+2. Authentication > Sign-in method: turn on **Anonymous**.
+3. Realtime Database: create a database in locked mode, then publish `server/database.rules.json` in its Rules tab
+   (or run `firebase deploy --only database --project <your-project>` in `server/`).
+4. Copy the web app's `apiKey`, `databaseURL`, `projectId` and `appId` into `.env` (see `.env.example`). Restart `npx expo start`.
+
+Each phone works out its own points; the rules only check that they are in range and sent once per question, in time.
+That is fine between friends, but a public ranking would need scoring on a server.
+
 ## Turn on pronunciation scoring
 
 The Azure key never goes in the app. A small Firebase function trades it for a 10-minute token.
@@ -37,7 +51,7 @@ Without it, the Speak tab still records and plays back your voice next to the mo
 
 ## Layout
 
-- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `review-quiz`, `ring`.
+- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `review-quiz`, `duel` (PK), `ring`.
 - `src/lib/` data (word list), i18n (English and Spanish), store (progress saved on the phone), quiz helpers, `pron.ts` (Azure scoring).
 - `server/functions/` the token function.
 

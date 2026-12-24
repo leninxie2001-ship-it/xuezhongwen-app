@@ -1,4 +1,5 @@
-import { ScrollView, Text, View } from 'react-native';
+import { router } from 'expo-router';
+import { Pressable, ScrollView, Text, View } from 'react-native';
 import { today, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 
@@ -19,6 +20,11 @@ export default function Friends() {
 
   return (
     <ScrollView style={S.screen} contentContainerStyle={S.pad}>
+      <View style={[S.panel, { borderColor: C.red }]}>
+        <Text style={{ fontWeight: '800', fontSize: 18, color: C.ink }}>{t.pkT}</Text>
+        <Text style={[S.sub, { marginTop: 4 }]}>{t.pkS}</Text>
+        <Pressable style={S.btn} accessibilityRole="button" onPress={() => router.push('/duel')}><Text style={S.btnT}>{t.pkGo}</Text></Pressable>
+      </View>
       <Text style={S.h2}>{t.frT}</Text>
       <Text style={S.sub}>{t.frS}</Text>
       <View style={S.tip}><Text style={S.tipT}>{above ? t.beat(above.xp - s.week.xp + 1, above.n) : t.lead}</Text></View>

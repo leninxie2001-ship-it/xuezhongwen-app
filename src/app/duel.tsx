@@ -1,15 +1,13 @@
-import AsyncStorage from '@react-native-async-storage/async-storage';
 import { router } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackHandler, KeyboardAvoidingView, Platform, Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { DuelRound } from '../components/DuelRound';
-import { cleanName, LIMIT, NAME_MAX, packUnits, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
-import { addWin, createRoom, joinRoom, leaveRoom, loadWins, Me, oppOf, pkConfigured, ptsOf, Room, roomError, Seat, setReady, startGame, sum, watchRoom } from '../lib/room';
+import { cleanName, LIMIT, NAME_MAX, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
+import { canPlay, PkSeat, useFriends } from '../lib/friends';
+import { addWin, leaveRoom, oppOf, pkConfigured, ptsOf, Room, setReady, startGame, sum, watchRoom } from '../lib/room';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
-
-const NAME_KEY = 'xuezhongwen-pk-name';
 
 const Close = ({ onPress, label }: { onPress: () => void; label: string }) => (
   <Pressable onPress={onPress} hitSlop={12} accessibilityRole="button" accessibilityLabel={label} style={{ alignSelf: 'flex-start' }}>
@@ -18,80 +16,93 @@ const Close = ({ onPress, label }: { onPress: () => void; label: string }) => (
 );
 
 export default function DuelScreen() {
-  const [seat, setSeat] = useState<Seat | null>(null);
+  const { seat, leave } = useFriends();
   return (
     <SafeAreaView style={S.screen}>
-      {seat ? <RoomView seat={seat} onExit={() => setSeat(null)} /> : <Entry onSeat={setSeat} />}
+      {seat ? <RoomView key={seat.code} seat={seat} onExit={() => leave(seat.code)} /> : <Lobby />}
     </SafeAreaView>
   );
 }
 
-/** Create a room or join one. */
-function Entry({ onSeat }: { onSeat: (s: Seat) => void }) {
-  const { s, t } = useStore();
+/** Friends, who is online, and the invite button. */
+function Lobby() {
+  const { t } = useStore();
+  const { me, friends, notice, busy, clearNotice, saveName, addFriend, removeFriend, sendInvite } = useFriends();
   const [name, setName] = useState('');
   const [code, setCode] = useState('');
-  const [busy, setBusy] = useState(false);
-  const [err, setErr] = useState('');
-  const alive = useRef(true);
-  const me = cleanName(name);
-  const off = !me || busy || !pkConfigured;
-
-  useEffect(() => {
-    AsyncStorage.getItem(NAME_KEY).then((v) => { if (v) setName((x) => x || v); }).catch(() => {});
-    return () => { alive.current = false; };
-  }, []);
-
-  const go = async (work: (me: Me) => Promise<Seat>) => {
-    setBusy(true); setErr('');
-    AsyncStorage.setItem(NAME_KEY, me).catch(() => {});
-    try {
-      const seat = await work({ name: me, units: packUnits((id) => s.best[id] != null), wins: await loadWins() });
-      if (alive.current) onSeat(seat); else leaveRoom(seat, null);
-    } catch (e) {
-      setErr({ offline: t.pkNoNet, missing: t.pkMissing, full: t.pkFull, version: t.pkVersion }[roomError(e)]);
-      setBusy(false);
-    }
-  };
+  const [open, setOpen] = useState(''); // friend whose row is unfolded
+  const clean = cleanName(name);
+  useEffect(() => { if (me) setName(me.name); }, [me]);
+  useEffect(() => clearNotice, []);
 
   return (
     <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
       <ScrollView contentContainerStyle={S.pad} keyboardShouldPersistTaps="handled">
         <Close onPress={() => router.back()} label={t.back} />
         <Text style={S.h2}>{t.pkT}</Text>
-        <Text style={S.sub}>{t.pkS} {t.pkRules(ROUNDS, LIMIT / 1000)}</Text>
+        <Text style={S.sub}>{t.pkRules(ROUNDS, LIMIT / 1000)} {t.pkShared}</Text>
         {!pkConfigured && <View style={[S.note, { marginTop: 0, marginBottom: 14 }]}><Text style={S.noteT}>{t.pkNoServer}</Text></View>}
-        {!!err && <View style={[S.note, { marginTop: 0, marginBottom: 14, backgroundColor: C.badbg }]} accessibilityLiveRegion="polite"><Text style={[S.noteT, { color: C.bad }]}>{err}</Text></View>}
+        {!!notice && <View style={[S.note, { marginTop: 0, marginBottom: 14 }]} accessibilityLiveRegion="polite"><Text style={[S.noteT, { color: C.ink }]}>{notice}</Text></View>}
+
+        {me && (
+          <View style={S.panel}>
+            <Text style={st.label}>{t.friends}</Text>
+            {!friends.length && <Text style={[S.sub, { marginBottom: 0 }]}>{t.pkNoFriends}</Text>}
+            {friends.map((f) => {
+              const ok = f.online && !f.busy && canPlay(f);
+              return (
+                <View key={f.uid}>
+                  <View style={st.item}>
+                    <View style={[st.on, { backgroundColor: f.online ? C.jade : C.line }]} />
+                    <Pressable style={{ flex: 1 }} accessibilityRole="button" onPress={() => setOpen(open === f.uid ? '' : f.uid)}>
+                      <Text style={{ fontWeight: '800', color: C.ink }} numberOfLines={1}>{f.name}</Text>
+                      <Text style={{ color: C.mute, fontSize: 13 }}>{t.pkWins(f.wins)} · {!f.online ? t.pkAway : f.busy ? t.pkBusy : canPlay(f) ? t.pkOnline : t.pkNoCommon}</Text>
+                    </Pressable>
+                    <Pressable style={[S.btn, { minHeight: 44 }, (!ok || busy) && st.off]} disabled={!ok || busy} accessibilityRole="button" accessibilityLabel={`${t.pkInvite} ${f.name}`} onPress={() => sendInvite(f)}>
+                      <Text style={[S.btnT, { fontSize: 15 }]}>{t.pkInvite}</Text>
+                    </Pressable>
+                  </View>
+                  {open === f.uid && <Pressable style={{ paddingVertical: 10, paddingLeft: 20 }} accessibilityRole="button" onPress={() => removeFriend(f.uid)}><Text style={{ color: C.bad, fontWeight: '700' }}>{t.pkRemove}</Text></Pressable>}
+                </View>
+              );
+            })}
+          </View>
+        )}
+
+        {me && (
+          <View style={S.panel}>
+            <Text style={st.label}>{t.pkAdd}</Text>
+            <Text style={S.sub}>{t.pkAddS}</Text>
+            <View style={{ flexDirection: 'row', gap: 8 }}>
+              <TextInput style={[st.input, { flex: 1, minWidth: 0 }]} value={code} maxLength={9} keyboardType="number-pad" placeholder={t.pkTheirCode} placeholderTextColor={C.mute}
+                accessibilityLabel={t.pkTheirCode} onChangeText={(v) => setCode(v.replace(/\D/g, '').slice(0, 8))} />
+              <Pressable style={[S.btn, S.ghost, (code.length < 8 || busy) && st.off]} disabled={code.length < 8 || busy} accessibilityRole="button"
+                onPress={async () => { if (await addFriend(code)) setCode(''); }}><Text style={S.ghostT}>{t.pkAddBtn}</Text></Pressable>
+            </View>
+            <View style={[st.item, { marginTop: 10 }]}>
+              <Text style={{ flex: 1, color: C.ink }}>{t.pkMyCode} <Text testID="mycode" style={{ fontWeight: '900' }} selectable>{me.code}</Text></Text>
+              <Pressable hitSlop={10} accessibilityRole="button" onPress={() => { Share.share({ message: t.pkShareMsg(me.code) }).catch(() => {}); }}><Text style={{ color: C.red, fontWeight: '800' }}>{t.pkShare}</Text></Pressable>
+            </View>
+          </View>
+        )}
 
         <View style={S.panel}>
           <Text style={st.label}>{t.pkName}</Text>
           <TextInput style={st.input} value={name} maxLength={NAME_MAX} autoCorrect={false} placeholder={t.pkNameHint} placeholderTextColor={C.mute}
             accessibilityLabel={t.pkName} onChangeText={setName} />
-        </View>
-
-        <View style={S.panel}>
-          <Text style={st.label}>{t.pkCreateT}</Text>
-          <Text style={[S.sub, { marginBottom: 0 }]}>{t.pkShared}</Text>
-          <Pressable style={[S.btn, { marginTop: 14 }, off && st.off]} disabled={off} accessibilityRole="button" onPress={() => go(createRoom)}>
-            <Text style={S.btnT}>{busy ? t.pkConnecting : t.pkCreate}</Text>
-          </Pressable>
-        </View>
-
-        <View style={S.panel}>
-          <Text style={st.label}>{t.pkJoinT}</Text>
-          <TextInput style={[st.input, st.codeIn]} value={code} maxLength={6} keyboardType="number-pad" placeholder="000000" placeholderTextColor={C.line}
-            accessibilityLabel={t.pkJoinT} onChangeText={(v) => setCode(v.replace(/\D/g, ''))} />
-          <Pressable style={[S.btn, S.ghost, { marginTop: 14 }, (off || code.length < 6) && st.off]} disabled={off || code.length < 6} accessibilityRole="button" onPress={() => go((m) => joinRoom(code, m))}>
-            <Text style={S.ghostT}>{t.pkJoin}</Text>
-          </Pressable>
+          {clean !== (me?.name ?? '') && (
+            <Pressable style={[S.btn, { marginTop: 12 }, (!clean || busy || !pkConfigured) && st.off]} disabled={!clean || busy || !pkConfigured} accessibilityRole="button" onPress={() => saveName(clean)}>
+              <Text style={S.btnT}>{busy ? t.pkConnecting : me ? t.pkSave : t.pkJoinIn}</Text>
+            </Pressable>
+          )}
         </View>
       </ScrollView>
     </KeyboardAvoidingView>
   );
 }
 
-/** Lobby, game and result for one room. */
-function RoomView({ seat, onExit }: { seat: Seat; onExit: () => void }) {
+/** Waiting for the answer, then game and result. */
+function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   const { t, addXP, missed } = useStore();
   const [room, setRoom] = useState<Room | null>(null);
   const [online, setOnline] = useState(true);
@@ -105,8 +116,8 @@ function RoomView({ seat, onExit }: { seat: Seat; onExit: () => void }) {
       if (r?.players?.[seat.uid]) { last.current = r; setRoom(r); }
       else if (last.current) onExit(); // the room is gone
     }, setOnline);
-    return () => { stop(); leaveRoom(seat, last.current); };
-  }, [seat]);
+    return () => { stop(); leaveRoom(seat, last.current); onExit(); };
+  }, [seat.code]);
   useEffect(() => {
     const sub = BackHandler.addEventListener('hardwareBackPress', () => { setQuitting(true); return true; });
     return () => sub.remove();
@@ -188,33 +199,17 @@ function RoomView({ seat, onExit }: { seat: Seat; onExit: () => void }) {
     );
   }
 
+  // No game yet: waiting for the answer. Both are ready as soon as the friend accepts.
   return (
-    <ScrollView contentContainerStyle={S.pad}>
-      <Close onPress={onExit} label={t.pkQuit} />
-      <View style={[S.card, { marginTop: 8 }]}>
-        <Text style={S.sub}>{t.pkCode}</Text>
-        <Text testID="code" style={st.code} selectable>{seat.code}</Text>
-        {!opp && (
-          <Pressable style={[S.btn, { alignSelf: 'stretch', marginTop: 12 }]} accessibilityRole="button"
-            onPress={() => { Share.share({ message: t.pkInvite(seat.code) }).catch(() => {}); }}><Text style={S.btnT}>{t.pkShare}</Text></Pressable>
-        )}
-      </View>
-      <View style={[S.panel, { marginTop: 14 }]}>
-        {[{ p: room.players[seat.uid], r: iAmReady, me: true }, { p: opp, r: oppReady, me: false }].map(({ p, r, me }) => (
-          <View key={String(me)} style={st.item}>
-            <View style={{ flex: 1 }}>
-              <Text style={{ fontWeight: '800', color: p ? C.ink : C.mute }} numberOfLines={1}>{p ? p.name : t.pkWaitJoin}{me ? ` (${t.you})` : ''}</Text>
-              {p && <Text style={{ color: C.mute, fontSize: 13 }}>{t.pkWins(p.wins)}</Text>}
-            </View>
-            {p && <Text style={{ fontWeight: '700', color: r && !p.left ? C.jade : C.mute }}>{p.left ? t.pkGone : !p.here ? t.pkAway : r ? t.pkReady : t.pkNotReady}</Text>}
-          </View>
-        ))}
-      </View>
+    <View style={[S.pad, { flex: 1, justifyContent: 'center', alignItems: 'center' }]}>
+      <Text style={st.mark}>战</Text>
+      <Text style={[S.h2, { textAlign: 'center' }]}>{opp ? t.pkSoon : t.pkWaitAccept(seat.to?.name ?? '')}</Text>
       {!online && <Text style={S.sub}>{t.pkOffline}</Text>}
-      {opp && !opp.left && <View style={enough ? S.tip : S.note}><Text style={enough ? S.tipT : S.noteT}>{enough ? t.pkCommon(units.length, wordCount(units)) : t.pkNoCommon}</Text></View>}
-      {opp && !opp.left && enough && readyBtn(t.pkGoReady)}
-      {opp?.left && <View style={S.note}><Text style={S.noteT}>{t.pkLeft(opp.name)}</Text></View>}
-    </ScrollView>
+      {(!opp || opp.left || !enough) && (<>
+        {opp && <Text style={[S.sub, { textAlign: 'center' }]}>{opp.left ? t.pkLeft(opp.name) : t.pkNoCommon}</Text>}
+        <Pressable style={[S.btn, S.ghost, { marginTop: 16, alignSelf: 'stretch' }]} accessibilityRole="button" onPress={onExit}><Text style={S.ghostT}>{t.pkCancel}</Text></Pressable>
+      </>)}
+    </View>
   );
 }
 
@@ -222,12 +217,11 @@ const st = StyleSheet.create({
   mark: { fontSize: 84, fontWeight: '900', color: C.red, textAlign: 'center' },
   label: { fontWeight: '800', color: C.ink, marginBottom: 8 },
   input: { borderWidth: 2, borderColor: C.line, borderRadius: 12, padding: 12, fontSize: 16, color: C.ink },
-  codeIn: { fontSize: 26, fontWeight: '800', letterSpacing: 6, textAlign: 'center' },
-  code: { fontSize: 48, fontWeight: '900', letterSpacing: 6, color: C.red },
+  on: { width: 10, height: 10, borderRadius: 5 },
   off: { opacity: 0.4 },
   side: { flex: 1, borderWidth: 2, borderColor: C.line, borderRadius: 18, padding: 14, alignItems: 'center' },
   total: { fontSize: 38, fontWeight: '900', color: C.ink },
   dots: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 4, marginTop: 10 },
   dot: { width: 9, height: 9, borderRadius: 5 },
-  item: { flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 52 },
+  item: { flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 60 },
 });

@@ -2,6 +2,49 @@
   "rules": {
     ".read": false,
     ".write": false,
+    "codes": {
+      "$code": {
+        ".read": "auth != null",
+        ".write": "auth != null && !data.exists()",
+        ".validate": "$code.matches(/^[0-9]{8}$/) && newData.val() === auth.uid"
+      }
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null",
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.hasChildren(['name', 'code', 'units', 'wins', 'online', 'busy'])",
+        "name": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 24" },
+        "code": { ".validate": "root.child('codes').child(newData.val()).val() === auth.uid" },
+        "units": { ".validate": "newData.isString() && newData.val().matches(/^[0-9a-f]+$/) && newData.val().length <= 300" },
+        "wins": { ".validate": "newData.isNumber() && newData.val() >= 0" },
+        "online": { ".validate": "newData.isBoolean()" },
+        "busy": { ".validate": "newData.isBoolean()" },
+        "$other": { ".validate": false }
+      }
+    },
+    "friends": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        "$friend": {
+          ".write": "auth != null && (auth.uid === $uid || auth.uid === $friend)",
+          ".validate": "newData.val() === true && $uid !== $friend && root.child('users').child($uid).exists() && root.child('users').child($friend).exists()"
+        }
+      }
+    },
+    "invites": {
+      "$to": {
+        ".read": "auth != null && auth.uid === $to",
+        "$from": {
+          ".read": "auth != null && auth.uid === $from",
+          ".write": "auth != null && ((auth.uid === $from && (!newData.exists() || root.child('friends').child($to).child($from).exists())) || (auth.uid === $to && !newData.exists()))",
+          ".validate": "newData.hasChildren(['room', 'at']) && root.child('rooms').child(newData.child('room').val()).child('host').val() === auth.uid",
+          "room": { ".validate": "newData.isString() && newData.val().matches(/^[0-9]{6}$/)" },
+          "at": { ".validate": "newData.val() === now" },
+          "$other": { ".validate": false }
+        }
+      }
+    },
     "rooms": {
       "$code": {
         ".read": "auth != null",
@@ -11,7 +54,7 @@
         "created": { ".validate": "newData.val() === now" },
         "host": { ".validate": "newData.val() === auth.uid" },
         "guest": {
-          ".write": "auth != null && !data.exists() && data.parent().child('host').exists() && data.parent().child('host').val() !== auth.uid",
+          ".write": "auth != null && !data.exists() && data.parent().child('host').exists() && data.parent().child('host').val() !== auth.uid && root.child('invites').child(auth.uid).child(data.parent().child('host').val()).child('room').val() === $code",
           ".validate": "newData.val() === auth.uid"
         },
         "players": {

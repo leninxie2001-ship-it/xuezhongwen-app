@@ -40,7 +40,7 @@ let conn: { db: Database; auth: Auth } | null = null;
 let offset = 0;
 export const serverNow = () => Date.now() + offset;
 
-function connect() {
+export function connect() {
   if (conn) return conn;
   const app: FirebaseApp = initializeApp(cfg);
   const auth: Auth = Platform.OS === 'web' ? getAuth(app) : initializeAuth(app, { persistence: getReactNativePersistence(AsyncStorage) });
@@ -54,7 +54,7 @@ function connect() {
   return conn;
 }
 
-async function signIn() {
+export async function signIn() {
   const { auth, db } = connect();
   await auth.authStateReady();
   const user = auth.currentUser ?? (await signInAnonymously(auth)).user;
@@ -63,7 +63,7 @@ async function signIn() {
 
 const fail = (e: RoomError) => Promise.reject(Object.assign(new Error(e), { room: e }));
 /** Firebase waits forever without a connection, so give up after a while. */
-async function guarded<T>(work: Promise<T>): Promise<T> {
+export async function guarded<T>(work: Promise<T>): Promise<T> {
   let id: ReturnType<typeof setTimeout> | undefined;
   try {
     return await Promise.race([work, new Promise<never>((_, no) => { id = setTimeout(() => no(new Error('timeout')), 12_000); })]);
@@ -92,13 +92,8 @@ export const joinRoom = (code: string, me: Me) => guarded((async (): Promise<Sea
   const room = (await get(ref(db, `rooms/${code}`))).val() as Room | null;
   if (!room || room.created < serverNow() - STALE || Object.values(room.players ?? {}).some((p) => p.left)) return fail('missing');
   if (room.print !== contentPrint()) return fail('version');
-  if (room.host !== uid && room.guest !== uid) {
-    if (room.guest) return fail('full');
-    try { await set(ref(db, `rooms/${code}/guest`), uid); } catch { return fail('full'); }
-  }
-  // Coming back to a room keeps the lessons as they were, or the questions of a running game would change.
-  const units = room.players[uid]?.units ?? me.units;
-  await set(ref(db, `rooms/${code}/players/${uid}`), { ...me, units, here: true });
+  try { await set(ref(db, `rooms/${code}/guest`), uid); } catch { return fail('full'); }
+  await set(ref(db, `rooms/${code}/players/${uid}`), { ...me, here: true });
   return { code, uid };
 })());
 
@@ -142,7 +137,7 @@ export async function addWin({ code, uid }: Seat, room: Room, n: number) {
   const id = `${code}-${room.created}-${n}`;
   if (w.last === id) return;
   await AsyncStorage.setItem(WINS_KEY, JSON.stringify({ wins: w.wins + 1, last: id })).catch(() => {});
-  await set(ref(connect().db, `rooms/${code}/players/${uid}/wins`), w.wins + 1).catch(() => {});
+  for (const at of [`rooms/${code}/players/${uid}`, `users/${uid}`]) await set(ref(connect().db, `${at}/wins`), w.wins + 1).catch(() => {});
 }
 
 export function leaveRoom({ code, uid }: Seat, room: Room | null) {

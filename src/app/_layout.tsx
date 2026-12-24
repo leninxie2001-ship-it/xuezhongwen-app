@@ -2,6 +2,8 @@ import * as Notifications from 'expo-notifications';
 import { Stack, router } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
+import { InviteBanner } from '../components/InviteBanner';
+import { FriendsProvider } from '../lib/friends';
 import { StoreProvider } from '../lib/store';
 
 Notifications.setNotificationHandler({
@@ -21,6 +23,7 @@ export default function Root() {
 
   return (
     <StoreProvider>
+      <FriendsProvider>
       <StatusBar style="light" />
       <Stack screenOptions={{ headerShown: false }}>
         <Stack.Screen name="(tabs)" />
@@ -29,6 +32,8 @@ export default function Root() {
         <Stack.Screen name="duel" options={{ gestureEnabled: false }} />
         <Stack.Screen name="ring" options={{ gestureEnabled: false, presentation: 'fullScreenModal' }} />
       </Stack>
+      <InviteBanner />
+      </FriendsProvider>
     </StoreProvider>
   );
 }

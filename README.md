@@ -27,8 +27,11 @@ time in the header). The home-screen name is localized through `locales/es.json`
 
 ## Live PK
 
-Friends > Start a PK: one player creates a room, the other joins with the 6-digit code, and both answer the same 10
-questions at the same moment. Questions come only from lessons both players have finished, and each player's PK wins are shown. It uses Firebase Realtime Database with anonymous sign-in (no accounts).
+Friends > Start a PK shows your PK friends and who is online. Tap Invite; the friend gets a pop-up on whatever screen is
+open, and accepting starts the game on both phones: the same 10 questions at the same moment, only from lessons both have
+finished. Friends are added once with a friend code. Invitations reach friends who have the app open; waking a closed app
+would need push notifications. It uses Firebase Realtime Database with anonymous sign-in (no accounts), so reinstalling
+the app means a new friend code.
 
 1. In the [Firebase console](https://console.firebase.google.com), create a project and add a **Web app** to it.
 2. Authentication > Sign-in method: turn on **Anonymous**.

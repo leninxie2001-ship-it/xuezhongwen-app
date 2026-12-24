@@ -2,6 +2,7 @@ import * as Notifications from 'expo-notifications';
 import { Stack, router } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
+import { Platform } from 'react-native';
 import { InviteBanner } from '../components/InviteBanner';
 import { FriendsProvider } from '../lib/friends';
 import { StoreProvider } from '../lib/store';
@@ -12,6 +13,7 @@ Notifications.setNotificationHandler({
 
 export default function Root() {
   useEffect(() => {
+    if (Platform.OS === 'web') return; // browsers have no alarm notifications
     // Opening the alarm notification goes straight to the quiz that stops it.
     const open = (r: Notifications.NotificationResponse | null) => {
       if (r?.notification.request.content.data?.kind === 'alarm') router.push('/ring');

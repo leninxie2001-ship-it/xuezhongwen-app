@@ -25,6 +25,13 @@ time in the header). The home-screen name is localized through `locales/es.json`
 2. On a computer with Node.js 22: `npm install` then `npx expo start`.
 3. Scan the QR code with the phone camera (iPhone) or Expo Go (Android).
 
+## Let friends try it in a browser
+
+`npm run build:web`, then in `server/`: `firebase deploy --only hosting --project <your-project>`. Friends open the link on
+any phone. The browser version has lessons, review and PK; recording and the alarm need the installed app. Progress is kept
+in that browser. Set up Live PK first, so its settings are in the build. (Expo Go on an iPhone only opens a project when
+phone and computer use the same Expo account, so it does not work for sharing with friends.)
+
 ## Live PK
 
 Friends > Start a PK shows your PK friends and who is online. Tap Invite; the friend gets a pop-up on whatever screen is

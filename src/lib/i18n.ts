@@ -31,6 +31,10 @@ const en = {
   spMine: 'My recording', spNoServer: 'Scoring is not connected yet. You can still record and compare with the model voice.',
   spErr: 'Could not score this time. Try again.', spMic: 'Allow the microphone in Settings to practise speaking.',
   spTip: (w: string) => `Practise again: ${w}`,
+  startL: 'Start lesson', contL: 'Continue', goalLeft: '1 lesson to go today', goalOk: 'Daily goal reached',
+  quitT: 'Leave this practice?', quitS: 'You will have to start this practice again.', quitStay: 'Keep going', quitGo: 'Leave',
+  alTap: 'Tap to change the time', alDone: 'Done', alCancel: 'Cancel', testMode: 'Test', testEnd: 'End test',
+  spS0: 'Listen, record yourself and compare with the model voice.', spNextW: 'Next word',
 };
 export type Strings = typeof en;
 
@@ -65,6 +69,10 @@ const es: Strings = {
   spMine: 'Mi grabación', spNoServer: 'La calificación aún no está conectada. Puedes grabar y comparar con la voz modelo.',
   spErr: 'No se pudo calificar. Inténtalo otra vez.', spMic: 'Permite el micrófono en Ajustes para practicar.',
   spTip: (w) => `Practica otra vez: ${w}`,
+  startL: 'Empezar lección', contL: 'Continuar', goalLeft: 'Te falta 1 lección hoy', goalOk: 'Meta de hoy cumplida',
+  quitT: '¿Salir de la práctica?', quitS: 'Tendrás que empezar esta práctica de nuevo.', quitStay: 'Seguir practicando', quitGo: 'Salir',
+  alTap: 'Toca para cambiar la hora', alDone: 'Listo', alCancel: 'Cancelar', testMode: 'Prueba', testEnd: 'Terminar prueba',
+  spS0: 'Escucha, grábate y compara con la voz modelo.', spNextW: 'Siguiente palabra',
 };
 
 export const STRINGS: Record<Lang, Strings> = { en, es };

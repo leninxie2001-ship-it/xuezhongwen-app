@@ -14,10 +14,13 @@
     "expo-router": "~58.0.34",
     "expo-speech": "~58.0.4",
     "expo-status-bar": "~58.0.5",
+    "firebase": "^13.5.1",
     "react": "19.3.0",
+    "react-dom": "19.3.0",
     "react-native": "0.88.1",
     "react-native-safe-area-context": "~5.11.1",
-    "react-native-screens": "~4.30.1"
+    "react-native-screens": "~4.30.1",
+    "react-native-web": "^0.22.0"
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
@@ -27,7 +30,8 @@
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "build:web": "expo export -p web --output-dir server/web"
   },
   "private": true
 }

@@ -1,1 +1,28 @@
-{ "functions": [{ "source": "functions", "codebase": "xuezhongwen" }] }
+{
+  "auth": {
+    "providers": {
+      "anonymous": true
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "xuezhongwen"
+    }
+  ],
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "hosting": {
+    "public": "web",
+    "ignore": [
+      "**/.*"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

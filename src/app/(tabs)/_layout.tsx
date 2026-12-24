@@ -1,5 +1,5 @@
 import { Tabs } from 'expo-router/js-tabs';
-import { ColorValue, Pressable, Text, View } from 'react-native';
+import { ColorValue, Platform, Pressable, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useStore } from '../../lib/store';
 import { C } from '../../lib/theme';
@@ -21,6 +21,9 @@ function Header() {
   );
 }
 
+// The browser version is for friends to try the app: recording and alarms need the installed app.
+const appOnly = Platform.OS === 'web' ? { href: null } : {};
+
 const icon = (ch: string) => ({ color }: { color: ColorValue }) => <Text style={{ fontSize: 20, color }}>{ch}</Text>;
 
 export default function TabsLayout() {
@@ -29,9 +32,9 @@ export default function TabsLayout() {
     <Tabs screenOptions={{ header: () => <Header />, tabBarActiveTintColor: C.red, tabBarInactiveTintColor: C.mute, tabBarLabelStyle: { fontWeight: '600' } }}>
       <Tabs.Screen name="index" options={{ title: t.learn, tabBarIcon: icon('学') }} />
       <Tabs.Screen name="review" options={{ title: t.review, tabBarIcon: icon('复') }} />
-      <Tabs.Screen name="speak" options={{ title: t.speak, tabBarIcon: icon('说') }} />
+      <Tabs.Screen name="speak" options={{ ...appOnly, title: t.speak, tabBarIcon: icon('说') }} />
       <Tabs.Screen name="friends" options={{ title: t.friends, tabBarIcon: icon('友') }} />
-      <Tabs.Screen name="alarm" options={{ title: t.alarm, tabBarIcon: icon('钟') }} />
+      <Tabs.Screen name="alarm" options={{ ...appOnly, title: t.alarm, tabBarIcon: icon('钟') }} />
     </Tabs>
   );
 }

@@ -1,0 +1,224 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update } from 'firebase/database';
+import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import { AppState } from 'react-native';
+import { packUnits, ROUNDS, sharedUnits, wordCount } from './duel';
+import { connect, createRoom, guarded, joinRoom, loadWins, Me, pkConfigured, roomError, Seat, serverNow, setReady, signIn } from './room';
+import { useStore } from './store';
+
+// PK friends: who is online, and invitations. Rules: server/database.rules.json.
+//   codes/{friend code} = uid      users/{uid} = profile and presence
+//   friends/{uid}/{friend} = true  invites/{to}/{from} = { room, at }
+
+export type Friend = Me & { uid: string; online: boolean; busy: boolean; common: number };
+export type Invite = { from: string; name: string; wins: number; room: string; at: number };
+type Saved = { uid: string; name: string; code: string };
+type User = Me & { code: string; online: boolean; busy: boolean };
+/** to: the friend I invited, while I wait for the answer. */
+export type PkSeat = Seat & { to?: { uid: string; name: string } };
+
+const KEY = 'xuezhongwen-pk-me';
+export const INVITE_MS = 30_000;
+
+type Ctx = {
+  me: Saved | null; friends: Friend[]; invite: Invite | null; seat: PkSeat | null;
+  notice: string; busy: boolean; clearNotice: () => void;
+  saveName: (name: string) => Promise<void>;
+  addFriend: (code: string) => Promise<boolean>;
+  removeFriend: (uid: string) => void;
+  sendInvite: (f: Friend) => Promise<void>;
+  accept: (i: Invite) => Promise<void>;
+  decline: (i: Invite) => void;
+  leave: (room: string) => void;
+};
+const C = createContext<Ctx | null>(null);
+
+export function FriendsProvider({ children }: { children: React.ReactNode }) {
+  const { s, t, ready } = useStore();
+  const [me, setMe] = useState<Saved | null>(null);
+  const [ids, setIds] = useState<string[]>([]);
+  const [users, setUsers] = useState<Record<string, User>>({});
+  const [invites, setInvites] = useState<Invite[]>([]);
+  const [seat, setSeat] = useState<PkSeat | null>(null);
+  const [notice, setNotice] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [, redraw] = useState(0);
+  const units = useMemo(() => packUnits((id) => s.best[id] != null), [s.best]);
+  const live = useRef({ units, seat, t });
+  live.current = { units, seat, t };
+  const uid = me?.uid;
+
+  const myself = async (name: string): Promise<Me> => ({ name, units: live.current.units, wins: await loadWins() });
+  const failed = (e: unknown) => {
+    const { t: x } = live.current;
+    setNotice({ offline: x.pkNoNet, missing: x.pkGoneInvite, full: x.pkGoneInvite, version: x.pkVersion }[roomError(e)]);
+  };
+
+  // Someone who has set up PK before is online as soon as the app opens.
+  useEffect(() => {
+    if (!pkConfigured) return;
+    (async () => {
+      const saved: Saved | null = JSON.parse((await AsyncStorage.getItem(KEY)) ?? 'null');
+      if (saved && (await signIn()).uid === saved.uid) setMe(saved);
+    })().catch(() => {});
+  }, []);
+
+  const saveName = async (name: string) => {
+    setBusy(true); setNotice('');
+    try {
+      const next = await guarded((async (): Promise<Saved> => {
+        const { db, uid: id } = await signIn();
+        if (me?.uid === id) return { ...me, name };
+        for (;;) {
+          const code = String(Math.floor(1e7 + Math.random() * 9e7));
+          if ((await get(ref(db, `codes/${code}`))).exists()) continue;
+          await set(ref(db, `codes/${code}`), id);
+          return { uid: id, name, code };
+        }
+      })());
+      await AsyncStorage.setItem(KEY, JSON.stringify(next));
+      setMe(next);
+    } catch (e) { failed(e); }
+    setBusy(false);
+  };
+
+  // Profile and presence: online only while the app is open in front.
+  useEffect(() => {
+    if (!me || !ready) return;
+    const { db } = connect();
+    const mine = ref(db, `users/${me.uid}`);
+    let connected = false;
+    const publish = async () => {
+      if (!connected) return;
+      const front = AppState.currentState !== 'background';
+      try {
+        await update(mine, { ...(await myself(me.name)), code: me.code, online: front, busy: !!live.current.seat });
+        await onDisconnect(ref(db, `users/${me.uid}/online`)).set(false);
+      } catch { /* sent again on the next connection */ }
+    };
+    const off = onValue(ref(db, '.info/connected'), (v) => { connected = !!v.val(); publish(); });
+    const sub = AppState.addEventListener('change', (st) => { if (st !== 'inactive') publish(); });
+    return () => { off(); sub.remove(); };
+  }, [me, ready, units, !!seat]);
+
+  useEffect(() => {
+    if (!uid) return;
+    const { db } = connect();
+    return onValue(ref(db, `friends/${uid}`), (v) => setIds(Object.keys(v.val() ?? {})), () => setIds([]));
+  }, [uid]);
+  const idKey = ids.join();
+  useEffect(() => {
+    const { db } = ids.length ? connect() : { db: null };
+    const offs = ids.map((id) => onValue(ref(db!, `users/${id}`), (v) => setUsers((u) => ({ ...u, [id]: v.val() })), () => {}));
+    return () => offs.forEach((f) => f());
+  }, [idKey]);
+
+  const friends = useMemo(() => ids.filter((id) => users[id]).map((id): Friend => {
+    const u = users[id];
+    return { ...u, uid: id, common: wordCount(sharedUnits(units, u.units)) };
+  }).sort((a, b) => Number(b.online) - Number(a.online) || a.name.localeCompare(b.name)), [ids, users, units]);
+
+  // Invitations to me.
+  useEffect(() => {
+    if (!uid) return;
+    const { db } = connect();
+    return onValue(ref(db, `invites/${uid}`), (v) => {
+      const all = Object.entries((v.val() ?? {}) as Record<string, { room: string; at: number }>);
+      setInvites(all.map(([from, i]) => ({ from, name: '', wins: 0, ...i })));
+    }, () => setInvites([]));
+  }, [uid]);
+  const fresh = invites.filter((i) => users[i.from] && serverNow() - i.at < INVITE_MS).sort((a, b) => a.at - b.at)
+    .map((i) => ({ ...i, name: users[i.from].name, wins: users[i.from].wins }));
+  useEffect(() => {
+    if (!fresh.length) return;
+    const id = setTimeout(() => redraw((n) => n + 1), Math.max(0, fresh[0].at + INVITE_MS - serverNow()) + 50);
+    return () => clearTimeout(id);
+  }, [fresh[0]?.room]);
+
+  const dropInvite = (to: string, from: string) => remove(ref(connect().db, `invites/${to}/${from}`)).catch(() => {});
+
+  const accept = async (i: Invite) => {
+    if (!me || busy) return;
+    setBusy(true); setNotice('');
+    try {
+      const got = await joinRoom(i.room, await myself(me.name));
+      await setReady(got, 1); // accepting starts the game
+      setSeat(got);
+    } catch (e) { failed(e); }
+    dropInvite(me.uid, i.from);
+    setBusy(false);
+  };
+
+  const sendInvite = async (f: Friend) => {
+    if (!me || busy || seat) return;
+    setBusy(true); setNotice('');
+    try {
+      const got = await createRoom(await myself(me.name));
+      await setReady(got, 1);
+      const inv = ref(connect().db, `invites/${f.uid}/${me.uid}`);
+      await guarded(onDisconnect(inv).remove().then(() => set(inv, { room: got.code, at: serverTimestamp() })));
+      setSeat({ ...got, to: { uid: f.uid, name: f.name } });
+    } catch (e) { failed(e); }
+    setBusy(false);
+  };
+
+  // Waiting for an answer: the invitation disappears when it is accepted, declined or too old.
+  useEffect(() => {
+    if (!seat?.to || !uid) return;
+    const { db } = connect();
+    const { to, code } = seat;
+    let late = false, over = false;
+    const id = setTimeout(() => { late = true; dropInvite(to.uid, uid); }, INVITE_MS);
+    const off = onValue(ref(db, `invites/${to.uid}/${uid}`), async (v) => {
+      if (v.exists()) return;
+      const joined = await get(ref(db, `rooms/${code}/guest`)).then((g) => g.exists(), () => false);
+      if (joined || over) return;
+      setNotice(late ? live.current.t.pkNoAnswer(to.name) : live.current.t.pkDeclined(to.name));
+      setSeat((x) => (x?.code === code ? null : x));
+    });
+    return () => { over = true; clearTimeout(id); off(); dropInvite(to.uid, uid); };
+  }, [seat, uid]);
+
+  // Two friends inviting each other at the same moment: one of the phones simply accepts.
+  const crossed = seat?.to && uid && uid > seat.to.uid ? fresh.find((i) => i.from === seat.to!.uid) : undefined;
+  useEffect(() => { if (crossed && !busy) accept(crossed); }, [crossed?.room, busy]);
+
+  const addFriend = async (code: string) => {
+    if (!me) return false;
+    setBusy(true); setNotice('');
+    let ok = false;
+    try {
+      const { db } = connect();
+      const id = (await guarded(get(ref(db, `codes/${code}`)))).val() as string | null;
+      if (!id || id === me.uid) setNotice(live.current.t.pkNoFriend);
+      else {
+        await guarded(Promise.all([set(ref(db, `friends/${me.uid}/${id}`), true), set(ref(db, `friends/${id}/${me.uid}`), true)]));
+        ok = true;
+      }
+    } catch (e) { failed(e); }
+    setBusy(false);
+    return ok;
+  };
+  const removeFriend = (id: string) => {
+    if (!me) return;
+    const { db } = connect();
+    remove(ref(db, `friends/${id}/${me.uid}`)).catch(() => {});
+    remove(ref(db, `friends/${me.uid}/${id}`)).catch(() => {});
+  };
+
+  return (
+    <C.Provider value={{
+      me, friends, seat, notice, busy, invite: seat ? null : fresh[0] ?? null,
+      clearNotice: () => setNotice(''), saveName, addFriend, removeFriend, sendInvite, accept,
+      decline: (i) => { if (me) dropInvite(me.uid, i.from); },
+      leave: (room) => setSeat((x) => (x?.code === room ? null : x)),
+    }}>{children}</C.Provider>
+  );
+}
+
+export function useFriends() {
+  const c = useContext(C);
+  if (!c) throw new Error('useFriends outside FriendsProvider');
+  return c;
+}
+export const canPlay = (f: Friend) => f.common >= ROUNDS;

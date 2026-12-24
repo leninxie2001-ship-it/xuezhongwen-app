@@ -1,4 +1,4 @@
-import { ALL, Word } from './data';
+import { ALL, UNITS, Word } from './data';
 
 // Questions and scoring for PK. Both phones build the same questions from the room's seed.
 
@@ -33,12 +33,26 @@ function shuffled<T>(a: T[], rand: () => number): T[] {
   return b;
 }
 
-const wordsOf = (lv: number) => ALL.filter((w) => w.lv === lv);
+/** The lessons a player has finished, as one bit per lesson in hex, so it stays small in the room. */
+export function packUnits(done: (id: string) => boolean) {
+  let out = '';
+  for (let i = 0; i < UNITS.length; i += 4) {
+    let v = 0;
+    for (let k = 0; k < 4; k++) if (UNITS[i + k] && done(UNITS[i + k].id)) v |= 1 << k;
+    out += v.toString(16);
+  }
+  return out;
+}
+/** PK only asks about lessons both players have finished. */
+export const sharedUnits = (a: string, b: string) =>
+  UNITS.filter((_, i) => (parseInt(a[i >> 2] ?? '0', 16) & parseInt(b[i >> 2] ?? '0', 16)) & (1 << (i & 3)));
+export const wordCount = (units: typeof UNITS) => units.reduce((n, u) => n + u.words.length, 0);
+
 const clash = (a: Word, b: Word) => a.h === b.h || a.p === b.p || a.en === b.en || a.es === b.es;
 
-export function questions(lv: number, seed: number): Question[] {
+export function questions(units: typeof UNITS, seed: number): Question[] {
   const rand = rng(seed);
-  const pool = shuffled(wordsOf(lv), rand);
+  const pool = shuffled(units.flatMap((u) => u.words), rand);
   return pool.slice(0, ROUNDS).map((w, i) => {
     const opts = [w];
     for (const x of shuffled(pool, rand)) {
@@ -49,9 +63,11 @@ export function questions(lv: number, seed: number): Question[] {
   });
 }
 
-/** Fingerprint of a level's word list: different lists would give the two players different questions. */
-export function contentPrint(lv: number) {
+/** Fingerprint of the word list: different lists would give the two players different questions. */
+let print = 0;
+export function contentPrint() {
+  if (print) return print;
   let h = 0x811c9dc5;
-  for (const w of wordsOf(lv)) for (const c of `${w.h}|${w.p}|${w.en}|${w.es}\n`) h = Math.imul(h ^ c.codePointAt(0)!, 0x01000193);
-  return h >>> 0;
+  for (const w of ALL) for (const c of `${w.u}|${w.h}|${w.p}|${w.en}|${w.es}\n`) h = Math.imul(h ^ c.codePointAt(0)!, 0x01000193);
+  return (print = h >>> 0);
 }

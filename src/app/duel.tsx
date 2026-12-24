@@ -1,12 +1,11 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { router } from 'expo-router';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackHandler, KeyboardAvoidingView, Platform, Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { DuelRound } from '../components/DuelRound';
-import { LEVELS } from '../lib/data';
-import { cleanName, LIMIT, NAME_MAX, ROUNDS } from '../lib/duel';
-import { createRoom, joinRoom, leaveRoom, oppOf, pkConfigured, ptsOf, Room, roomError, Seat, setReady, startGame, sum, watchRoom } from '../lib/room';
+import { cleanName, LIMIT, NAME_MAX, packUnits, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
+import { addWin, createRoom, joinRoom, leaveRoom, loadWins, Me, oppOf, pkConfigured, ptsOf, Room, roomError, Seat, setReady, startGame, sum, watchRoom } from '../lib/room';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
@@ -31,7 +30,6 @@ export default function DuelScreen() {
 function Entry({ onSeat }: { onSeat: (s: Seat) => void }) {
   const { s, t } = useStore();
   const [name, setName] = useState('');
-  const [lv, setLv] = useState(s.level);
   const [code, setCode] = useState('');
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
@@ -44,11 +42,11 @@ function Entry({ onSeat }: { onSeat: (s: Seat) => void }) {
     return () => { alive.current = false; };
   }, []);
 
-  const go = async (work: () => Promise<Seat>) => {
+  const go = async (work: (me: Me) => Promise<Seat>) => {
     setBusy(true); setErr('');
     AsyncStorage.setItem(NAME_KEY, me).catch(() => {});
     try {
-      const seat = await work();
+      const seat = await work({ name: me, units: packUnits((id) => s.best[id] != null), wins: await loadWins() });
       if (alive.current) onSeat(seat); else leaveRoom(seat, null);
     } catch (e) {
       setErr({ offline: t.pkNoNet, missing: t.pkMissing, full: t.pkFull, version: t.pkVersion }[roomError(e)]);
@@ -73,13 +71,8 @@ function Entry({ onSeat }: { onSeat: (s: Seat) => void }) {
 
         <View style={S.panel}>
           <Text style={st.label}>{t.pkCreateT}</Text>
-          <View style={{ flexDirection: 'row', gap: 6 }}>
-            {LEVELS.map((n) => (
-              <Pressable key={n} onPress={() => setLv(n)} accessibilityRole="button" accessibilityLabel={`HSK ${n}`} accessibilityState={{ selected: n === lv }}
-                style={[st.lv, n === lv && { backgroundColor: C.red, borderColor: C.red }]}><Text style={{ fontWeight: '800', fontSize: 16, color: n === lv ? '#fff' : C.ink }}>{n}</Text></Pressable>
-            ))}
-          </View>
-          <Pressable style={[S.btn, { marginTop: 14 }, off && st.off]} disabled={off} accessibilityRole="button" onPress={() => go(() => createRoom(lv, me))}>
+          <Text style={[S.sub, { marginBottom: 0 }]}>{t.pkShared}</Text>
+          <Pressable style={[S.btn, { marginTop: 14 }, off && st.off]} disabled={off} accessibilityRole="button" onPress={() => go(createRoom)}>
             <Text style={S.btnT}>{busy ? t.pkConnecting : t.pkCreate}</Text>
           </Pressable>
         </View>
@@ -88,7 +81,7 @@ function Entry({ onSeat }: { onSeat: (s: Seat) => void }) {
           <Text style={st.label}>{t.pkJoinT}</Text>
           <TextInput style={[st.input, st.codeIn]} value={code} maxLength={6} keyboardType="number-pad" placeholder="000000" placeholderTextColor={C.line}
             accessibilityLabel={t.pkJoinT} onChangeText={(v) => setCode(v.replace(/\D/g, ''))} />
-          <Pressable style={[S.btn, S.ghost, { marginTop: 14 }, (off || code.length < 6) && st.off]} disabled={off || code.length < 6} accessibilityRole="button" onPress={() => go(() => joinRoom(code, me))}>
+          <Pressable style={[S.btn, S.ghost, { marginTop: 14 }, (off || code.length < 6) && st.off]} disabled={off || code.length < 6} accessibilityRole="button" onPress={() => go((m) => joinRoom(code, m))}>
             <Text style={S.ghostT}>{t.pkJoin}</Text>
           </Pressable>
         </View>
@@ -126,8 +119,17 @@ function RoomView({ seat, onExit }: { seat: Seat; onExit: () => void }) {
   const nextN = (game?.n ?? 0) + 1;
   const iAmReady = room?.ready?.[seat.uid] === nextN;
   const oppReady = !!oppId && room?.ready?.[oppId] === nextN;
-  const canStart = iAmReady && oppReady && !opp?.left && (!game || over);
+  const mineU = room?.players[seat.uid]?.units, oppU = opp?.units;
+  const units = useMemo(() => (mineU && oppU ? sharedUnits(mineU, oppU) : []), [mineU, oppU]);
+  const enough = wordCount(units) >= ROUNDS;
+  const qs = useMemo(() => (game && enough ? questions(units, game.seed) : []), [units, enough, game?.seed]);
+  const canStart = enough && iAmReady && oppReady && !opp?.left && (!game || over);
   useEffect(() => { if (canStart) startGame(seat.code, nextN); }, [canStart, nextN]);
+
+  const diff = room && game ? sum(ptsOf(room, game.n, seat.uid)) - sum(ptsOf(room, game.n, oppId)) : 0;
+  const finished = !!game && (over ? doneN >= game.n || !!opp?.left : !!opp?.left);
+  const won = finished && ((!!opp?.left && !over) || diff > 0); // leaving in the middle gives the game away
+  useEffect(() => { if (won && room && game) addWin(seat, room, game.n); }, [won, game?.n]);
 
   if (!room) return <View style={S.pad}><Close onPress={onExit} label={t.pkQuit} /><Text style={S.sub}>{t.pkConnecting}</Text></View>;
 
@@ -143,7 +145,7 @@ function RoomView({ seat, onExit }: { seat: Seat; onExit: () => void }) {
 
   if (game && doneN < game.n && !opp?.left) return (<>
     {quitBox}
-    <DuelRound key={game.n} room={room} game={game} seat={seat} online={online}
+    <DuelRound key={game.n} room={room} game={game} qs={qs} seat={seat} online={online}
       onAnswer={(h, right) => {
         if (gain.current.n !== game.n) gain.current = { n: game.n, xp: 0 };
         if (right) gain.current.xp += addXP(5); else missed(h);
@@ -158,9 +160,7 @@ function RoomView({ seat, onExit }: { seat: Seat; onExit: () => void }) {
   );
 
   if (game) {
-    const sides = [{ name: t.you, pts: ptsOf(room, game.n, seat.uid) }, { name: opp?.name ?? '', pts: ptsOf(room, game.n, oppId) }];
-    const diff = sum(sides[0].pts) - sum(sides[1].pts);
-    const won = (opp?.left && !over) || diff > 0; // leaving in the middle gives the game away
+    const sides = [{ name: t.you, wins: room.players[seat.uid].wins, pts: ptsOf(room, game.n, seat.uid) }, { name: opp?.name ?? '', wins: opp?.wins ?? 0, pts: ptsOf(room, game.n, oppId) }];
     const tie = !won && diff === 0;
     return (
       <ScrollView contentContainerStyle={S.pad}>
@@ -173,6 +173,7 @@ function RoomView({ seat, onExit }: { seat: Seat; onExit: () => void }) {
               <Text style={st.label} numberOfLines={1}>{p.name}</Text>
               <Text style={st.total}>{sum(p.pts)}</Text>
               <Text style={{ color: C.mute }}>{t.pkRight(p.pts.filter((x) => x).length, ROUNDS)}</Text>
+              <Text style={{ color: C.mute }}>{t.pkWins(p.wins)}</Text>
               <View style={st.dots}>{p.pts.map((x, i) => <View key={i} style={[st.dot, { backgroundColor: x ? C.jade : C.line }]} />)}</View>
             </View>
           ))}
@@ -191,7 +192,7 @@ function RoomView({ seat, onExit }: { seat: Seat; onExit: () => void }) {
     <ScrollView contentContainerStyle={S.pad}>
       <Close onPress={onExit} label={t.pkQuit} />
       <View style={[S.card, { marginTop: 8 }]}>
-        <Text style={S.sub}>{t.pkCode} · HSK {room.lv}</Text>
+        <Text style={S.sub}>{t.pkCode}</Text>
         <Text testID="code" style={st.code} selectable>{seat.code}</Text>
         {!opp && (
           <Pressable style={[S.btn, { alignSelf: 'stretch', marginTop: 12 }]} accessibilityRole="button"
@@ -201,13 +202,17 @@ function RoomView({ seat, onExit }: { seat: Seat; onExit: () => void }) {
       <View style={[S.panel, { marginTop: 14 }]}>
         {[{ p: room.players[seat.uid], r: iAmReady, me: true }, { p: opp, r: oppReady, me: false }].map(({ p, r, me }) => (
           <View key={String(me)} style={st.item}>
-            <Text style={{ flex: 1, fontWeight: '800', color: p ? C.ink : C.mute }} numberOfLines={1}>{p ? p.name : t.pkWaitJoin}{me ? ` (${t.you})` : ''}</Text>
+            <View style={{ flex: 1 }}>
+              <Text style={{ fontWeight: '800', color: p ? C.ink : C.mute }} numberOfLines={1}>{p ? p.name : t.pkWaitJoin}{me ? ` (${t.you})` : ''}</Text>
+              {p && <Text style={{ color: C.mute, fontSize: 13 }}>{t.pkWins(p.wins)}</Text>}
+            </View>
             {p && <Text style={{ fontWeight: '700', color: r && !p.left ? C.jade : C.mute }}>{p.left ? t.pkGone : !p.here ? t.pkAway : r ? t.pkReady : t.pkNotReady}</Text>}
           </View>
         ))}
       </View>
       {!online && <Text style={S.sub}>{t.pkOffline}</Text>}
-      {opp && !opp.left && readyBtn(t.pkGoReady)}
+      {opp && !opp.left && <View style={enough ? S.tip : S.note}><Text style={enough ? S.tipT : S.noteT}>{enough ? t.pkCommon(units.length, wordCount(units)) : t.pkNoCommon}</Text></View>}
+      {opp && !opp.left && enough && readyBtn(t.pkGoReady)}
       {opp?.left && <View style={S.note}><Text style={S.noteT}>{t.pkLeft(opp.name)}</Text></View>}
     </ScrollView>
   );
@@ -219,11 +224,10 @@ const st = StyleSheet.create({
   input: { borderWidth: 2, borderColor: C.line, borderRadius: 12, padding: 12, fontSize: 16, color: C.ink },
   codeIn: { fontSize: 26, fontWeight: '800', letterSpacing: 6, textAlign: 'center' },
   code: { fontSize: 48, fontWeight: '900', letterSpacing: 6, color: C.red },
-  lv: { flex: 1, minHeight: 44, borderWidth: 2, borderColor: C.line, borderRadius: 12, alignItems: 'center', justifyContent: 'center' },
   off: { opacity: 0.4 },
   side: { flex: 1, borderWidth: 2, borderColor: C.line, borderRadius: 18, padding: 14, alignItems: 'center' },
   total: { fontSize: 38, fontWeight: '900', color: C.ink },
   dots: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 4, marginTop: 10 },
   dot: { width: 9, height: 9, borderRadius: 5 },
-  item: { flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 44 },
+  item: { flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 52 },
 });

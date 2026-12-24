@@ -28,7 +28,7 @@ time in the header). The home-screen name is localized through `locales/es.json`
 ## Live PK
 
 Friends > Start a PK: one player creates a room, the other joins with the 6-digit code, and both answer the same 10
-questions at the same moment. It uses Firebase Realtime Database with anonymous sign-in (no accounts).
+questions at the same moment. Questions come only from lessons both players have finished, and each player's PK wins are shown. It uses Firebase Realtime Database with anonymous sign-in (no accounts).
 
 1. In the [Firebase console](https://console.firebase.google.com), create a project and add a **Web app** to it.
 2. Authentication > Sign-in method: turn on **Anonymous**.
@@ -37,7 +37,7 @@ questions at the same moment. It uses Firebase Realtime Database with anonymous 
 4. Copy the web app's `apiKey`, `databaseURL`, `projectId` and `appId` into `.env` (see `.env.example`). Restart `npx expo start`.
 
 Each phone works out its own points; the rules only check that they are in range and sent once per question, in time.
-That is fine between friends, but a public ranking would need scoring on a server.
+PK wins are counted on the phone too. That is fine between friends, but a public ranking would need scoring on a server.
 
 ## Turn on pronunciation scoring
 

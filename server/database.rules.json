@@ -6,8 +6,7 @@
       "$code": {
         ".read": "auth != null",
         ".write": "auth != null && ((newData.exists() && (!data.exists() || data.child('created').val() < now - 10800000) && newData.child('host').val() === auth.uid && !newData.child('guest').exists() && !newData.child('game').exists() && !newData.child('ready').exists() && !newData.child('pts').exists()) || (!newData.exists() && (data.child('host').val() === auth.uid || data.child('guest').val() === auth.uid)))",
-        ".validate": "$code.matches(/^[0-9]{6}$/) && newData.hasChildren(['lv', 'print', 'created', 'host', 'players'])",
-        "lv": { ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 6" },
+        ".validate": "$code.matches(/^[0-9]{6}$/) && newData.hasChildren(['print', 'created', 'host', 'players'])",
         "print": { ".validate": "newData.isNumber()" },
         "created": { ".validate": "newData.val() === now" },
         "host": { ".validate": "newData.val() === auth.uid" },
@@ -18,8 +17,10 @@
         "players": {
           "$uid": {
             ".write": "auth != null && auth.uid === $uid && newData.exists() && (data.parent().parent().child('host').val() === $uid || data.parent().parent().child('guest').val() === $uid)",
-            ".validate": "$uid === auth.uid && newData.hasChildren(['name', 'here'])",
+            ".validate": "$uid === auth.uid && newData.hasChildren(['name', 'here', 'units', 'wins'])",
             "name": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 24" },
+            "units": { ".validate": "newData.isString() && newData.val().matches(/^[0-9a-f]+$/) && newData.val().length <= 300" },
+            "wins": { ".validate": "newData.isNumber() && newData.val() >= 0" },
             "here": { ".validate": "newData.isBoolean()" },
             "left": { ".validate": "newData.isBoolean()" },
             "$other": { ".validate": false }

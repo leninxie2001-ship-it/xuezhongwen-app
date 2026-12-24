@@ -1,13 +1,13 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { LIMIT, points, questions, ROUNDS } from '../lib/duel';
+import { LIMIT, points, Question, ROUNDS } from '../lib/duel';
 import { label, meaning } from '../lib/quiz';
 import { Game, lead, nextQuestion, oppOf, ptsOf, Room, Seat, sendPoints, serverNow, sum, timeUp } from '../lib/room';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
 type Props = {
-  room: Room; game: Game; seat: Seat; online: boolean;
+  room: Room; game: Game; qs: Question[]; seat: Seat; online: boolean;
   onAnswer: (hanzi: string, right: boolean) => void;
   /** The last answer has been shown. */
   onDone: () => void;
@@ -15,9 +15,8 @@ type Props = {
 };
 
 /** One live game. Everything shown follows from the room and the server clock, so both phones stay in step. */
-export function DuelRound({ room, game, seat, online, onAnswer, onDone, onQuit }: Props) {
+export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQuit }: Props) {
   const { t, s } = useStore();
-  const qs = useMemo(() => questions(room.lv, game.seed), [room.lv, game.seed]);
   const [now, setNow] = useState(serverNow);
   const [picks, setPicks] = useState<Record<number, number>>({}); // question -> option, -1 = time ran out
 

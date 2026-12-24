@@ -8,11 +8,13 @@ import { contentPrint, LIMIT, ROUNDS } from './duel';
 
 // Live PK rooms in Firebase Realtime Database. Rules: server/database.rules.json.
 
-export type RoomPlayer = { name: string; here: boolean; left?: boolean };
+export type Me = { name: string; units: string; wins: number };
+/** units: finished lessons, see packUnits. wins: PKs won so far, on this phone. */
+export type RoomPlayer = Me & { here: boolean; left?: boolean };
 /** n = game number in this room, i = question number, at = server time when question i was called. */
 export type Game = { n: number; seed: number; i: number; at: number };
 export type Room = {
-  lv: number; print: number; created: number; host: string; guest?: string;
+  print: number; created: number; host: string; guest?: string;
   players: Record<string, RoomPlayer>;
   ready?: Record<string, number>; // the game number each player is ready for
   game?: Game;
@@ -71,30 +73,32 @@ export const roomError = (e: unknown): RoomError => (e as { room?: RoomError })?
 
 export type Seat = { code: string; uid: string };
 
-export const createRoom = (lv: number, name: string) => guarded((async (): Promise<Seat> => {
+export const createRoom = (me: Me) => guarded((async (): Promise<Seat> => {
   const { db, uid } = await signIn();
   for (let tries = 0; tries < 8; tries++) {
     const code = String(Math.floor(Math.random() * 1e6)).padStart(6, '0');
     const old = (await get(ref(db, `rooms/${code}`))).val() as Room | null;
     if (old && old.created > serverNow() - STALE) continue;
     try {
-      await set(ref(db, `rooms/${code}`), { lv, print: contentPrint(lv), created: serverTimestamp(), host: uid, players: { [uid]: { name, here: true } } });
+      await set(ref(db, `rooms/${code}`), { print: contentPrint(), created: serverTimestamp(), host: uid, players: { [uid]: { ...me, here: true } } });
       return { code, uid };
     } catch { /* someone took this code first: try another */ }
   }
   return fail('offline');
 })());
 
-export const joinRoom = (code: string, name: string) => guarded((async (): Promise<Seat> => {
+export const joinRoom = (code: string, me: Me) => guarded((async (): Promise<Seat> => {
   const { db, uid } = await signIn();
   const room = (await get(ref(db, `rooms/${code}`))).val() as Room | null;
   if (!room || room.created < serverNow() - STALE || Object.values(room.players ?? {}).some((p) => p.left)) return fail('missing');
-  if (room.print !== contentPrint(room.lv)) return fail('version');
+  if (room.print !== contentPrint()) return fail('version');
   if (room.host !== uid && room.guest !== uid) {
     if (room.guest) return fail('full');
     try { await set(ref(db, `rooms/${code}/guest`), uid); } catch { return fail('full'); }
   }
-  await set(ref(db, `rooms/${code}/players/${uid}`), { name, here: true });
+  // Coming back to a room keeps the lessons as they were, or the questions of a running game would change.
+  const units = room.players[uid]?.units ?? me.units;
+  await set(ref(db, `rooms/${code}/players/${uid}`), { ...me, units, here: true });
   return { code, uid };
 })());
 
@@ -125,6 +129,21 @@ export const nextQuestion = (code: string, from: Game) => moveGame(code, (g) =>
   // null = not loaded yet; returning it makes Firebase fetch the real value and ask again
   g === null ? (null as never) : g.n === from.n && g.i === from.i ? { ...g, i: g.i + 1, at: serverTimestamp() } : undefined);
 export const timeUp = (g: Game) => serverNow() > g.at + lead(g.i) + LIMIT + GRACE;
+
+const WINS_KEY = 'xuezhongwen-pk-wins';
+type Wins = { wins: number; last: string };
+const readWins = async (): Promise<Wins> => {
+  try { return { wins: 0, last: '', ...JSON.parse((await AsyncStorage.getItem(WINS_KEY)) ?? '{}') }; } catch { return { wins: 0, last: '' }; }
+};
+export const loadWins = async () => (await readWins()).wins;
+/** Counts a won game once, even if the result screen opens again. */
+export async function addWin({ code, uid }: Seat, room: Room, n: number) {
+  const w = await readWins();
+  const id = `${code}-${room.created}-${n}`;
+  if (w.last === id) return;
+  await AsyncStorage.setItem(WINS_KEY, JSON.stringify({ wins: w.wins + 1, last: id })).catch(() => {});
+  await set(ref(connect().db, `rooms/${code}/players/${uid}/wins`), w.wins + 1).catch(() => {});
+}
 
 export function leaveRoom({ code, uid }: Seat, room: Room | null) {
   const { db } = connect();

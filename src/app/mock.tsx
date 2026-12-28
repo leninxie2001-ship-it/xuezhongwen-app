@@ -2,6 +2,7 @@ import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { BackHandler, Pressable, ScrollView, type ScrollViewInstance, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { Pic } from '../components/Pic';
 import { Course, levelTitle } from '../lib/data';
 import { Answer, Exam, examOf, isListening, isRight, isSpoken, lengthOf, Line, maxOf, MOCK_TEXT, mockId, MockOpt, MockQ, openOk, passOf, playMock, quiet, Rates, score, sectionOf, sectionsOf } from '../lib/mock';
 import { useStore } from '../lib/store';
@@ -158,8 +159,18 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
                 {y.q && <Hz l={y.q} star />}
                 {y.m ? <Text style={[S.sub, { marginTop: 6, marginBottom: 8 }]}>{y.m[L]}</Text> : <View style={{ height: 8 }} />}
                 {y.open && <OpenResult y={y} a={a} ok={openOk(y, a, c)} x={x} rate={rates[k]} onRate={(v) => rate(k, v)} />}
-                {!y.open && !good && <Text style={{ color: C.bad, fontSize: 15 }}>{x.yours}: {a == null ? x.noAns : typeof a === 'string' ? a : `${ABC[a]} ${name(y.opts[a])}`}</Text>}
-                {!y.open && <Text style={{ color: C.jade, fontSize: 15, fontWeight: '700' }}>{x.right}: {y.typed ? y.typed.join(' / ') : `${y.part === 'W2' ? '' : `${ABC[y.ok]} `}${name(y.opts[y.ok])}`}</Text>}
+                {!y.open && !good && (
+                  <View style={st.told}>
+                    <Text style={{ color: C.bad, fontSize: 15 }}>{x.yours}: {a == null ? x.noAns : typeof a === 'string' ? a : `${ABC[a]} ${y.opts[a].s ?? ''}`}</Text>
+                    {typeof a === 'number' && y.opts[a].pic && <Pic e={y.opts[a].pic} size={36} />}
+                  </View>
+                )}
+                {!y.open && (
+                  <View style={st.told}>
+                    <Text style={{ color: C.jade, fontSize: 15, fontWeight: '700' }}>{x.right}: {y.typed ? y.typed.join(' / ') : `${y.part === 'W2' ? '' : `${ABC[y.ok]} `}${y.opts[y.ok].s ?? ''}`}</Text>
+                    {y.opts[y.ok]?.pic && <Pic e={y.opts[y.ok].pic!} size={36} />}
+                  </View>
+                )}
                 <View style={S.note}><Text style={[S.noteT, { color: C.ink }]}>{y.why[L]}</Text></View>
               </View>
             );
@@ -246,7 +257,7 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
               <Pressable key={k} accessibilityRole="radio" accessibilityState={{ checked: on }} accessibilityLabel={q.part === 'W2' ? o.s! : `${ABC[k]} ${name(o)}`}
                 onPress={() => answer(mine)} style={[st.opt, pics && st.pic, on && st.on]}>
                 {q.part !== 'W2' && <Text style={[st.abc, on && { color: C.red }]}>{ABC[k]}</Text>}
-                {o.pic ? <Text style={{ fontSize: /^(.)\1/u.test(o.pic) ? 28 : 46, textAlign: 'center' }}>{o.pic}</Text> : pics ? <Text style={{ fontSize: 36, color: C.ink }}>{o.s}</Text> : <View style={{ flex: 1 }}><Hz l={{ s: o.s!, p: o.p }} long={q.opts.some((y) => (y.s?.length ?? 0) > 60)} /></View>}
+                {o.pic ? <Pic e={o.pic} size={74} /> : pics ? <Text style={{ fontSize: 36, color: C.ink }}>{o.s}</Text> : <View style={{ flex: 1 }}><Hz l={{ s: o.s!, p: o.p }} long={q.opts.some((y) => (y.s?.length ?? 0) > 60)} /></View>}
               </Pressable>
             );
           })}
@@ -334,6 +345,7 @@ const st = StyleSheet.create({
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
   opt: { flexDirection: 'row', alignItems: 'center', gap: 12, borderWidth: 2, borderColor: C.line, borderRadius: 16, paddingVertical: 10, paddingHorizontal: 14, minHeight: 60 },
   pic: { width: '30%', flexGrow: 1, flexDirection: 'column', paddingHorizontal: 4, minHeight: 104, justifyContent: 'center', gap: 4 },
+  told: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 6 },
   on: { borderColor: C.red, backgroundColor: C.soft },
   abc: { fontWeight: '900', fontSize: 16, color: C.mute },
   cell: { width: 88, height: 88, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: C.line, borderRadius: 12 },

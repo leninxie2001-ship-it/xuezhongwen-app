@@ -206,7 +206,7 @@
 有点儿|yǒudiǎnr|somewhat, a bit (too)|algo, un tanto|今天有点儿冷。|It's a bit cold today.|Hoy hace algo de frío.
 #学校|School|La escuela
 学校|xuéxiào|school|escuela|我在学校学习汉语。|I study Chinese at school.|Estudio chino en la escuela.
-学生|xuésheng|student|estudiante|我们是学生。|We are students.|Somos estudiantes.
+学生|xuéshēng|student|estudiante|我们是学生。|We are students.|Somos estudiantes.
 老师|lǎoshī|teacher|profesor|老师，你好！|Hello, teacher!|¡Hola, profesor!
 同学|tóngxué|classmate|compañero de clase|他是我的同学。|He is my classmate.|Él es mi compañero de clase.
 小学|xiǎoxué|elementary school|escuela primaria|小学在我家前面。|The elementary school is in front of my house.|La primaria está enfrente de mi casa.
@@ -255,7 +255,7 @@
 病|bìng|illness; to be ill|enfermedad; enfermar|他病了，今天没来。|He's ill, so he didn't come today.|Está enfermo; hoy no vino.
 生病|shēngbìng|to get sick|enfermarse|他生病了，没来上课。|He got sick and didn't come to class.|Se enfermó y no vino a clase.
 看病|kànbìng|to see a doctor|ir al médico|我下午去医院看病。|I'm going to see a doctor this afternoon.|Esta tarde voy al médico.
-看|kàn|to look, to read|mirar, leer|我在看书。|I'm reading a book.|Estoy leyendo un libro.
+看|kàn|to look, to read; (kān) to look after|mirar, leer; (kān) cuidar|我在看书。|I'm reading a book.|Estoy leyendo un libro.
 看见|kànjiàn|to see|ver|你看见我的猫了吗？|Did you see my cat?|¿Viste a mi gato?
 见|jiàn|to see, to meet|ver (a alguien)|我们明天见！|See you tomorrow!|¡Nos vemos mañana!
 觉得|juéde|to think, to feel|creer, sentir|我觉得这个很好。|I think this is good.|Creo que esto está bien.

@@ -9,7 +9,7 @@ Texts for Google Play and the App Store. Character limits in brackets.
 HSK 1–6 vocabulary
 
 ## Google Play short description (80)
-Learn Chinese step by step: 5,000 HSK words with pinyin, audio and examples.
+Learn Chinese step by step: 5,000 new HSK words with pinyin and audio.
 
 ## App Store promotional text (170)
 From HSK 1 to HSK 6 in short lessons. Every word comes with pinyin, audio, an English meaning and an example sentence.
@@ -21,12 +21,12 @@ chinese,mandarin,HSK,pinyin,hanzi,vocabulary,language,learn chinese,characters,p
 Want to learn Mandarin Chinese? 学中文 takes you from HSK 1 to HSK 6 in short lessons that fit into your day.
 
 THE FULL HSK VOCABULARY
-• About 5,000 words, levels 1 to 6.
+• More than 5,000 words, levels 1 to 6 of the new HSK syllabus.
 • Every word has pinyin, an English meaning and a translated example sentence.
 • Hear every word and sentence spoken.
 
 LESSONS THAT UNLOCK STEP BY STEP
-• HSK 1 in 15 themed units: greetings, numbers, family, food…
+• HSK 1 in 29 themed units: greetings, numbers, family, food…
 • HSK 2 to 6 in lessons of 10 words.
 • Score 80% to unlock the next lesson.
 • Mixed questions: meaning, characters, pinyin and listening.

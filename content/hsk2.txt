@@ -1,7 +1,7 @@
 前面|qiánmiàn|in front|delante|医院在前面。|The hospital is up ahead.|El hospital está adelante.
 后面|hòumiàn|behind|detrás|商店在学校后面。|The shop is behind the school.|La tienda está detrás de la escuela.
 就|jiù|right away; just|enseguida; justo|我马上就来。|I'm coming right away.|Ya voy enseguida.
-着|zhe|(ongoing state particle)|(partícula de estado continuo)|门开着。|The door is open.|La puerta está abierta.
+着|zhe|(ongoing state particle); (zháo) to touch, to catch|(partícula de estado continuo); (zháo) tocar, alcanzar|门开着。|The door is open.|La puerta está abierta.
 让|ràng|to let; to make (someone do)|dejar; hacer que|妈妈让我早点睡觉。|Mom makes me go to bed early.|Mamá me hace dormir temprano.
 得|de|(complement particle); (děi) must|(partícula de complemento); (děi) tener que|他跑得很快。|He runs fast.|Él corre rápido.
 从|cóng|from|desde, de|我从中国来。|I come from China.|Vengo de China.
@@ -186,7 +186,7 @@
 洗手间|xǐshǒujiān|restroom|baño|请问，洗手间在哪儿？|Excuse me, where's the restroom?|Disculpe, ¿dónde está el baño?
 过|guo|(experience particle); (guò) to pass|(partícula de experiencia); (guò) pasar|你去过中国吗？|Have you been to China?|¿Has ido a China?
 等|děng|to wait; etc.|esperar; etcétera|请等我一下。|Please wait for me.|Espérame un momento.
-起来|qǐlai|to get up; (start of action)|levantarse; (inicio de acción)|他笑起来了。|He started laughing.|Se echó a reír.
+起来|qǐlái|to get up; (start of action)|levantarse; (inicio de acción)|他笑起来了。|He started laughing.|Se echó a reír.
 往|wǎng|towards|hacia|往前走就到了。|Go straight ahead and you're there.|Sigue adelante y llegas.
 没意思|méi yìsi|boring|aburrido|这个电影没意思。|This movie is boring.|Esta película es aburrida.
 忘|wàng|to forget|olvidar|别忘了明天有考试。|Don't forget there's a test tomorrow.|No olvides que mañana hay examen.

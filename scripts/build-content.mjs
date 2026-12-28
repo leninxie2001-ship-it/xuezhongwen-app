@@ -5,7 +5,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const levels = {};
 const where = new Map();
-for (let n = 1; n <= 6; n++) {
+for (let n = 1; n <= 7; n++) {
   const f = `content/hsk${n}.txt`;
   if (!existsSync(f)) continue;
   const lines = readFileSync(f, 'utf8').split('\n').map((l) => l.trim()).filter(Boolean);

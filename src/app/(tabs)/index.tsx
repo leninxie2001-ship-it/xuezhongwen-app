@@ -1,6 +1,6 @@
 import { router } from 'expo-router';
 import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { LEVELS, UNITS } from '../../lib/data';
+import { LEVELS, levelName, UNITS } from '../../lib/data';
 import { today, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 
@@ -20,7 +20,7 @@ export default function Learn() {
         {LEVELS.map((l) => (
           <Pressable key={l} onPress={() => set((x) => ({ ...x, level: l }))}
             style={[st.lv, l === lv && { backgroundColor: C.red, borderColor: C.redd }]}>
-            <Text style={[st.lvT, l === lv && { color: '#fff' }]}>HSK {l}</Text>
+            <Text style={[st.lvT, l === lv && { color: '#fff' }]}>HSK {levelName(l)}</Text>
           </Pressable>
         ))}
       </ScrollView>

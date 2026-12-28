@@ -1,4 +1,4 @@
-为|wèi|for|para, por|为我们的友谊干杯！|To our friendship!|¡Por nuestra amistad!
+为|wèi|for; (wéi) to be, to act as|para, por; (wéi) ser, actuar como|为我们的友谊干杯！|To our friendship!|¡Por nuestra amistad!
 向|xiàng|towards|hacia|向左走。|Go to the left.|Ve hacia la izquierda.
 张|zhāng|(measure word for flat things)|(clasificador para cosas planas)|请给我一张纸。|Please give me a sheet of paper.|Dame una hoja de papel, por favor.
 女人|nǚrén|woman|mujer|那个女人是医生。|That woman is a doctor.|Esa mujer es médica.
@@ -43,7 +43,7 @@
 认为|rènwéi|to think, to believe|creer, opinar|我认为他是对的。|I think he's right.|Creo que tiene razón.
 应该|yīnggāi|should|deber|你应该多休息。|You should rest more.|Deberías descansar más.
 带|dài|to bring, to take|llevar, traer|别忘了带伞。|Don't forget to bring an umbrella.|No olvides llevar paraguas.
-种|zhǒng|kind, type|tipo, clase|你喜欢哪种水果？|What kind of fruit do you like?|¿Qué tipo de fruta te gusta?
+种|zhǒng|kind, type; (zhòng) to plant|tipo, clase; (zhòng) plantar|你喜欢哪种水果？|What kind of fruit do you like?|¿Qué tipo de fruta te gusta?
 发现|fāxiàn|to discover, to notice|descubrir, darse cuenta|我发现他不在家。|I noticed he wasn't home.|Me di cuenta de que no estaba en casa.
 一定|yídìng|surely, must|seguro, sin falta|你一定要来！|You must come!|¡Tienes que venir sin falta!
 一直|yìzhí|always; straight|siempre; todo recto|一直往前走。|Go straight ahead.|Sigue todo recto.
@@ -216,7 +216,7 @@
 变化|biànhuà|change|cambio|这几年北京变化很大。|Beijing has changed a lot in recent years.|Pekín ha cambiado mucho estos años.
 周末|zhōumò|weekend|fin de semana|周末你做什么？|What do you do on weekends?|¿Qué haces el fin de semana?
 忘记|wàngjì|to forget|olvidar|我忘记他的名字了。|I forgot his name.|Olvidé su nombre.
-打算|dǎsuan|to plan|planear|你周末打算做什么？|What are you planning to do this weekend?|¿Qué piensas hacer el fin de semana?
+打算|dǎsuàn|to plan|planear|你周末打算做什么？|What are you planning to do this weekend?|¿Qué piensas hacer el fin de semana?
 极|jí|extremely|sumamente|这个菜好吃极了！|This dish is extremely tasty!|¡Este plato está riquísimo!
 得到|dédào|to get, to obtain|obtener|她得到了一个好机会。|She got a good opportunity.|Ella obtuvo una buena oportunidad.
 得分|défēn|to score; score|marcar puntos; puntuación|这次比赛谁得分最高？|Who scored highest in this match?|¿Quién obtuvo la mayor puntuación en este partido?
@@ -262,7 +262,7 @@
 见面|jiànmiàn|to meet|verse, encontrarse|我们明天见面吧。|Let's meet tomorrow.|Veámonos mañana.
 成绩|chéngjì|grade, result|nota, resultado|他的考试成绩很好。|His exam results are good.|Sus notas del examen son buenas.
 中间|zhōngjiān|middle|en medio|他坐在我们中间。|He sits between us.|Se sienta entre nosotros.
-聪明|cōngming|clever|inteligente|这个孩子很聪明。|This child is very clever.|Este niño es muy inteligente.
+聪明|cōngmíng|clever|inteligente|这个孩子很聪明。|This child is very clever.|Este niño es muy inteligente.
 灯|dēng|lamp, light|lámpara, luz|请把灯关了。|Please turn off the light.|Apaga la luz, por favor.
 太阳|tàiyáng|sun|sol|太阳出来了。|The sun has come out.|Salió el sol.
 方便|fāngbiàn|convenient|conveniente|坐地铁很方便。|Taking the subway is convenient.|Ir en metro es muy práctico.
@@ -390,12 +390,12 @@
 查|chá|to look up, to check|buscar, consultar|不认识的词可以查词典。|You can look up unknown words in a dictionary.|Las palabras que no conozcas búscalas en el diccionario.
 发生|fāshēng|to happen|suceder|发生了什么事？|What happened?|¿Qué pasó?
 最后|zuìhòu|last, finally|último, finalmente|最后一个问题。|One last question.|Una última pregunta.
-行|xíng|OK; capable|vale; capaz|行，没问题。|OK, no problem.|Vale, no hay problema.
+行|xíng|OK; capable; (háng) row, trade|vale; capaz; (háng) fila, oficio|行，没问题。|OK, no problem.|Vale, no hay problema.
 安全|ānquán|safe; safety|seguro; seguridad|开车要注意安全。|Drive safely.|Conduce con cuidado.
 发|fā|to send; to issue|enviar; emitir|我给你发了一个短信。|I sent you a text.|Te envié un mensaje.
 可是|kěshì|but|pero|我想去，可是没钱。|I want to go, but I have no money.|Quiero ir, pero no tengo dinero.
 只要|zhǐyào|as long as|siempre que|只要努力，就能成功。|As long as you work hard, you'll succeed.|Si te esfuerzas, lo lograrás.
-干|gàn|to do|hacer|你在干什么？|What are you doing?|¿Qué estás haciendo?
+干|gàn|to do; (gān) dry|hacer; (gān) seco|你在干什么？|What are you doing?|¿Qué estás haciendo?
 方法|fāngfǎ|method|método|学汉语有什么好方法？|What's a good way to learn Chinese?|¿Qué buen método hay para aprender chino?
 刚刚|gānggāng|just now|recién|他刚刚走。|He just left.|Se acaba de ir.
 选|xuǎn|to choose, to pick|elegir|你选哪一个？|Which one do you choose?|¿Cuál eliges?
@@ -482,7 +482,7 @@
 以上|yǐshàng|above, over (an amount)|más de, superior a|这里六十岁以上的老人很多。|There are many people over sixty here.|Aquí hay muchas personas de más de sesenta años.
 以下|yǐxià|below, under (an amount)|menos de, inferior a|六岁以下的孩子不用买票。|Children under six don't need a ticket.|Los niños menores de seis años no pagan.
 以外|yǐwài|outside of, other than|fuera de, aparte de|除了星期天以外，我每天上班。|I work every day except Sunday.|Trabajo todos los días aparte del domingo.
-中|zhōng|in, among; middle|en, entre; medio|这些菜中，我最喜欢这个。|Of these dishes, I like this one best.|Entre estos platos, este es el que más me gusta.
+中|zhōng|in, among; middle; (zhòng) to hit (a target)|en, entre; medio; (zhòng) acertar|这些菜中，我最喜欢这个。|Of these dishes, I like this one best.|Entre estos platos, este es el que más me gusta.
 子|zi|(noun suffix)|(sufijo de sustantivo)|“桌子”和“椅子”都有“子”。|"Zhuōzi" and "yǐzi" both end in "zi".|"Zhuōzi" y "yǐzi" terminan en "zi".
 学期|xuéqī|semester, term|semestre|新学期开始了。|The new semester has started.|Ha empezado el nuevo semestre.
 卫生间|wèishēngjiān|bathroom, restroom|baño, aseo|请问卫生间在哪儿？|Excuse me, where's the restroom?|Disculpe, ¿dónde está el baño?

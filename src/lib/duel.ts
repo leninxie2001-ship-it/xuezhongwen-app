@@ -52,10 +52,10 @@ export const wordCount = (units: typeof UNITS) => units.reduce((n, u) => n + u.w
 
 const clash = (a: Word, b: Word) => a.h === b.h || a.p === b.p || a.en === b.en || a.es === b.es;
 
-export function questions(units: typeof UNITS, seed: number): Question[] {
+export function questions(units: typeof UNITS, seed: number, count = ROUNDS): Question[] {
   const rand = rng(seed);
   const pool = shuffled(units.flatMap((u) => u.words), rand);
-  return pool.slice(0, ROUNDS).map((w, i) => {
+  return pool.slice(0, count).map((w, i) => {
     const opts = [w];
     for (const x of shuffled(pool, rand)) {
       if (opts.length >= 4) break;

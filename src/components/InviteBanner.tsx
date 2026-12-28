@@ -12,11 +12,15 @@ export function InviteBanner() {
   const path = usePathname();
   const top = useSafeAreaInsets().top;
   if (!invite || path === '/ring') return null; // the alarm comes first
-  const yes = async () => { await accept(invite); if (path !== '/duel') router.push('/duel'); };
+  const yes = async () => {
+    if (invite.party) { decline(invite); router.push({ pathname: '/party', params: { pin: invite.party, join: '1' } }); return; }
+    await accept(invite);
+    if (path !== '/duel') router.push('/duel');
+  };
   return (
     <View style={[st.box, { top: top + 8 }]} accessibilityRole="alert" accessibilityLiveRegion="assertive">
-      <Text style={st.title}>{t.pkInvited(invite.name)}</Text>
-      <Text style={{ color: C.mute }}>{t.pkWins(invite.wins)}</Text>
+      <Text style={st.title}>{invite.party ? t.gmInvited(invite.name) : t.pkInvited(invite.name)}</Text>
+      {!invite.party && <Text style={{ color: C.mute }}>{t.pkWins(invite.wins)}</Text>}
       <View style={[S.row, { marginTop: 12 }]}>
         <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => decline(invite)}><Text style={S.ghostT}>{t.pkDecline}</Text></Pressable>
         <Pressable style={[S.btn, { flex: 1 }, busy && { opacity: 0.4 }]} disabled={busy} accessibilityRole="button" onPress={yes}><Text style={S.btnT}>{t.pkAccept}</Text></Pressable>

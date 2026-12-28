@@ -32,6 +32,7 @@ export default function Root() {
         <Stack.Screen name="lesson/[unit]" />
         <Stack.Screen name="review-quiz" />
         <Stack.Screen name="duel" options={{ gestureEnabled: false }} />
+        <Stack.Screen name="party" options={{ gestureEnabled: false }} />
         <Stack.Screen name="ring" options={{ gestureEnabled: false, presentation: 'fullScreenModal' }} />
       </Stack>
       <InviteBanner />

@@ -8,11 +8,12 @@ import { monday, useStore } from './store';
 
 // PK friends: who is online, and invitations. Rules: server/database.rules.json.
 //   codes/{friend code} = uid      users/{uid} = profile, presence and this week's XP
-//   friends/{uid}/{friend} = true  invites/{to}/{from} = { room, at }
+//   friends/{uid}/{friend} = true  invites/{to}/{from} = { room, at }, or { party, at } for a game room
 
 /** common: words in lessons both finished. lessons: lessons the friend finished. xp: earned since Monday. */
 export type Friend = Me & { uid: string; online: boolean; busy: boolean; common: number; lessons: number; xp: number };
-export type Invite = { from: string; name: string; wins: number; room: string; at: number };
+/** room: a PK. party: a game room for a group. */
+export type Invite = { from: string; name: string; wins: number; room?: string; party?: string; at: number };
 type Saved = { uid: string; name: string; code: string };
 type Week = { k: string; xp: number }; // k = the Monday it started
 type User = Me & { code: string; online: boolean; busy: boolean; week?: Week };
@@ -32,6 +33,9 @@ type Ctx = {
   removeFriend: (uid: string) => void;
   /** True when the invitation went out. */
   sendInvite: (f: Friend) => Promise<boolean>;
+  inviteToParty: (f: Friend, pin: string) => Promise<boolean>;
+  /** In a game room: friends see me as busy and no PK invitation pops up. */
+  setInParty: (on: boolean) => void;
   accept: (i: Invite) => Promise<void>;
   decline: (i: Invite) => void;
   leave: (room: string) => void;
@@ -45,13 +49,15 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   const [users, setUsers] = useState<Record<string, User>>({});
   const [invites, setInvites] = useState<Invite[]>([]);
   const [seat, setSeat] = useState<PkSeat | null>(null);
+  const [inParty, setInParty] = useState(false);
   const [notice, setNotice] = useState('');
   const [busy, setBusy] = useState(false);
   const [, redraw] = useState(0);
   const units = useMemo(() => packUnits((id) => s.best[id] != null), [s.best]);
   const week: Week = { k: s.week.k, xp: Math.min(WEEK_MAX, s.week.xp) };
-  const live = useRef({ units, seat, t, week });
-  live.current = { units, seat, t, week };
+  const away = !!seat || inParty;
+  const live = useRef({ units, away, t, week });
+  live.current = { units, away, t, week };
   const uid = me?.uid;
 
   const myself = async (name: string): Promise<Me> => ({ name, units: live.current.units, wins: await loadWins() });
@@ -98,14 +104,14 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
       if (!connected) return;
       const front = AppState.currentState !== 'background';
       try {
-        await update(mine, { ...(await myself(me.name)), code: me.code, online: front, busy: !!live.current.seat, ...(live.current.week.k && { week: live.current.week }) });
+        await update(mine, { ...(await myself(me.name)), code: me.code, online: front, busy: live.current.away, ...(live.current.week.k && { week: live.current.week }) });
         await onDisconnect(ref(db, `users/${me.uid}/online`)).set(false);
       } catch { /* sent again on the next connection */ }
     };
     const off = onValue(ref(db, '.info/connected'), (v) => { connected = !!v.val(); publish(); });
     const sub = AppState.addEventListener('change', (st) => { if (st !== 'inactive') publish(); });
     return () => { off(); sub.remove(); };
-  }, [me, ready, units, !!seat]);
+  }, [me, ready, units, away]);
 
   // Weekly XP for the friends ranking.
   useEffect(() => {
@@ -138,7 +144,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     if (!uid) return;
     const { db } = connect();
     return onValue(ref(db, `invites/${uid}`), (v) => {
-      const all = Object.entries((v.val() ?? {}) as Record<string, { room: string; at: number }>);
+      const all = Object.entries((v.val() ?? {}) as Record<string, Pick<Invite, 'room' | 'party' | 'at'>>);
       setInvites(all.map(([from, i]) => ({ from, name: '', wins: 0, ...i })));
     }, () => setInvites([]));
   }, [uid]);
@@ -148,12 +154,12 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     if (!fresh.length) return;
     const id = setTimeout(() => redraw((n) => n + 1), Math.max(0, fresh[0].at + INVITE_MS - serverNow()) + 50);
     return () => clearTimeout(id);
-  }, [fresh[0]?.room]);
+  }, [fresh[0]?.at]);
 
   const dropInvite = (to: string, from: string) => remove(ref(connect().db, `invites/${to}/${from}`)).catch(() => {});
 
   const accept = async (i: Invite) => {
-    if (!me || busy) return;
+    if (!me || busy || !i.room) return;
     setBusy(true); setNotice('');
     try {
       const got = await joinRoom(i.room, await myself(me.name));
@@ -180,6 +186,16 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     return ok;
   };
 
+  const inviteToParty = async (f: Friend, pin: string) => {
+    if (!me) return false;
+    try {
+      const inv = ref(connect().db, `invites/${f.uid}/${me.uid}`);
+      await guarded(onDisconnect(inv).remove().then(() => set(inv, { party: pin, at: serverTimestamp() })));
+      setTimeout(() => dropInvite(f.uid, me.uid), INVITE_MS);
+      return true;
+    } catch { return false; }
+  };
+
   // Waiting for an answer: the invitation disappears when it is accepted, declined or too old.
   useEffect(() => {
     if (!seat?.to || !uid) return;
@@ -198,7 +214,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   }, [seat, uid]);
 
   // Two friends inviting each other at the same moment: one of the phones simply accepts.
-  const crossed = seat?.to && uid && uid > seat.to.uid ? fresh.find((i) => i.from === seat.to!.uid) : undefined;
+  const crossed = seat?.to && uid && uid > seat.to.uid ? fresh.find((i) => i.room && i.from === seat.to!.uid) : undefined;
   useEffect(() => { if (crossed && !busy) accept(crossed); }, [crossed?.room, busy]);
 
   const addFriend = async (code: string) => {
@@ -226,8 +242,8 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
 
   return (
     <C.Provider value={{
-      me, friends, seat, notice, busy, invite: seat ? null : fresh[0] ?? null,
-      clearNotice: () => setNotice(''), saveName, addFriend, removeFriend, sendInvite, accept,
+      me, friends, seat, notice, busy, invite: away ? null : fresh[0] ?? null,
+      clearNotice: () => setNotice(''), saveName, addFriend, removeFriend, sendInvite, inviteToParty, setInParty, accept,
       decline: (i) => { if (me) dropInvite(me.uid, i.from); },
       leave: (room) => setSeat((x) => (x?.code === room ? null : x)),
     }}>{children}</C.Provider>

@@ -1,0 +1,78 @@
+BANK 🚲 ; 🐼 ; 🎂 ; ☂️ ; 🏥 ; 📷
+L3 男：外面下雨了，你带伞了吗？ 女：带了，就在我包里。 | D | 伞 | 伞 is umbrella, and it is raining. | 伞 es paraguas, y está lloviendo.
+L3 女：周末我们带孩子去动物园吧？ 男：好啊，他一直想看大熊猫。 | B | 大熊猫 | The child wants to see 大熊猫 (giant pandas) at the zoo. | El niño quiere ver 大熊猫 (pandas gigantes) en el zoológico.
+L3 男：这个蛋糕是谁送来的？ 女：是我同事，今天是我生日。 | C | 蛋糕 | 蛋糕 is cake, and 生日 is birthday. | 蛋糕 es pastel y 生日, cumpleaños.
+L3 女：你每天怎么去学校？ 男：我家离学校很近，骑自行车去。 | A | 自行车 | 骑自行车 is to ride a bicycle. | 骑自行车 es ir en bicicleta.
+L3 男：你昨天怎么没来上班？ 女：我妈妈住院了，我得去照顾她。 | E | 住院 | 住院 is to be in hospital. | 住院 es estar internado en el hospital.
+BANK 🧳 ; 👗 ; 🛗 ; 🍉 ; 🎧 ; 🦷
+L3 女：你的牙怎么了？ 男：昨天晚上开始疼的，我下午去看医生。 | F | 牙 | 牙 is tooth, and it has hurt since last night. | 牙 es diente, y le duele desde anoche.
+L3 男：行李都准备好了吗？ 女：准备好了，我们出发吧。 | A | 行李 | 行李 is luggage. | 行李 es equipaje.
+L3 女：这条裙子有点儿短，有长一点儿的吗？ 男：有，我给您拿。 | B | 裙子 | 裙子 is skirt or dress. She wants a longer one. | 裙子 es falda o vestido. Quiere una más larga.
+L3 男：天气太热了，吃块西瓜吧。 女：谢谢，真甜！ | D | 西瓜 | 西瓜 is watermelon. | 西瓜 es sandía.
+L3 女：你在听什么？ 男：听音乐呢，这个新耳机的声音特别好。 | E | 耳机 | 耳机 is headphones. | 耳机 son auriculares.
+L4 男：你的汉语提高得真快！ 女：谢谢，我每天都听中文新闻。 ? 女的怎么学习汉语？ | 看电影 ; 听新闻 ; 写作业 | B | 新闻 | She listens to 新闻 (the news) in Chinese every day. | Escucha 新闻 (las noticias) en chino todos los días.
+L4 女：经理，今天下午的会议几点开始？ 男：三点，但是小王还没到，我们等他十分钟。 ? 会议什么时候开始？ | 两点五十 ; 三点 ; 三点十分 | C | 会议 | The plan was 三点, but they wait ten minutes: 三点十分. | Era a las 三点, pero esperan diez minutos: 三点十分.
+L4 男：听说你搬家了？ 女：对，以前的房子离公司太远了。 ? 女的为什么搬家？ | 房子太小 ; 邻居不好 ; 离公司远 | C | 搬家 | 搬家 is to move house. The old one was too far from work: 离公司太远. | 搬家 es mudarse. La casa anterior estaba muy lejos del trabajo: 离公司太远.
+L4 女：这双鞋多少钱？ 男：三百二，如果您买两双，一共六百。 ? 买一双鞋要多少钱？ | 三百块 ; 三百二十块 ; 六百块 | B | 双 | 三百二 is short for 320. 600 is the price for two pairs. | 三百二 es la forma corta de 320. 600 es el precio de dos pares.
+L4 男：晚上一起去看足球比赛吗？ 女：我感冒了，想在家休息。 ? 女的晚上打算做什么？ | 在家休息 ; 去看比赛 ; 去图书馆 | A | 感冒 | She has a cold (感冒), so she stays at home. | Está resfriada (感冒), así que se queda en casa.
+L4 女：喂，你到哪儿了？ 男：我刚下地铁，再走五分钟就到饭馆了。 女：别着急，他们也还没来。 男：好，那你先看看菜单。 ? 他们要在哪儿见面？ | 地铁站 ; 饭馆 ; 办公室 | B | 菜单 | He is walking from the metro to the 饭馆, and she can look at the menu (菜单). | Va caminando del metro al 饭馆, y ella puede mirar el menú (菜单).
+L4 男：请问，我能换一个房间吗？ 女：您的房间有什么问题？ 男：空调坏了，晚上太热。 女：对不起，我马上给您换。 ? 男的为什么要换房间？ | 空调坏了 ; 房间太小 ; 声音太大 | A | 空调 | 空调坏了: the air conditioning is broken. | 空调坏了: el aire acondicionado no funciona.
+L4 女：这张照片上的人是谁？ 男：左边是我叔叔，右边是我爸爸。 女：他们两个长得真像！ 男：是啊，大家都这么说。 ? 照片右边的人是谁？ | 男的的叔叔 ; 男的的爸爸 ; 男的的爷爷 | B | 照片 | The uncle (叔叔) is on the left, the father on the right (右边). | El tío (叔叔) está a la izquierda y el padre a la derecha (右边).
+L4 男：你的护照找到了吗？ 女：没有，桌子上、包里都没有。 男：你看看那本词典下面。 女：啊，真的在这儿！ ? 护照在哪儿？ | 包里 ; 箱子里 ; 词典下面 | C | 护照 | She looks under the dictionary and says 真的在这儿 (it really is here). | Mira debajo del diccionario y dice 真的在这儿 (de verdad está aquí).
+L4 女：周末的天气怎么样？ 男：星期六刮风，星期天是晴天。 女：那我们星期天去爬山吧。 男：好，我来准备吃的。 ? 他们打算哪天去爬山？ | 星期五 ; 星期六 ; 星期天 | C | 爬 | It is windy on Saturday (刮风), so they go on Sunday. | El sábado hay viento (刮风), así que van el domingo.
+L4 我家楼下有一个小公园，每天早上都有很多老人在那里锻炼身体，晚上也有人跳舞，人特别多。 ? 老人早上在公园做什么？ | 锻炼 ; 聊天儿 ; 唱歌 | A | 锻炼 | In the morning the old people 锻炼身体 (exercise). | Por la mañana los mayores 锻炼身体 (hacen ejercicio).
+L4 以前我觉得茶不好喝。来中国以后，我几乎每天都要喝一杯绿茶。 ? 他现在怎么样？ | 不爱喝茶 ; 每天喝茶 ; 只喝咖啡 | B | 几乎 | 以前 is before. Now it is 几乎每天 (almost every day). | 以前 es antes. Ahora es 几乎每天 (casi todos los días).
+L4 大家注意，我们坐的高铁还有十分钟到北京，请拿好自己的行李，准备下车。 ? 说话人让大家做什么？ | 检票 ; 拿好行李 ; 上车 | B | 高铁 | 拿好行李 is take your luggage. They are getting off (下车), not on. | 拿好行李 es tomar el equipaje. Van a bajar (下车), no a subir.
+L4 小李的儿子今年三岁，非常可爱。他最爱和邻居家的小狗玩，每天都要去看它。 ? 小李的儿子最喜欢做什么？ | 和小狗玩 ; 看电视 ; 学画画 | A | 邻居 | He loves playing with the neighbour's little dog (邻居家的小狗). | Le encanta jugar con el perrito del vecino (邻居家的小狗).
+L4 我昨天借了三本书，两本是关于历史的，一本是关于音乐的，下个月要还。 ? 关于音乐的书有几本？ | 一本 ; 两本 ; 三本 | A | 关于 | 关于 means about: two books about history, one about music. | 关于 significa sobre: dos libros sobre historia y uno sobre música.
+L4 我姐姐是小学数学老师。她说，教学生的时候不能着急，要让他们自己想办法解决问题。 ? 姐姐认为应该怎么教学生？ | 多写作业 ; 让他们自己想办法 ; 多考试 | B | 解决 | 自己想办法 is to find a way by oneself. | 自己想办法 es buscar una solución uno mismo.
+L4 昨天我把手机忘在出租车上了。司机发现以后，马上给我送了回来。我真不知道怎么谢他才好。 ? 谁送回了手机？ | 同事 ; 邻居 ; 司机 | C | 司机 | 司机 is driver. The driver found the phone and brought it back. | 司机 es conductor. Encontró el teléfono y lo devolvió.
+L4 我们学校附近新开了一家面包店，面包又新鲜又便宜。因为买的人太多，去晚了就没有了。 ? 那家店的面包怎么样？ | 很贵 ; 很新鲜 ; 不好吃 | B | 新鲜 | 又新鲜又便宜: both fresh and cheap. | 又新鲜又便宜: fresco y además barato.
+L4 我弟弟比我高，也比我瘦。很多人第一次见到我们，都以为他是我哥哥。 ? 关于弟弟，可以知道什么？ | 比他高 ; 比他胖 ; 比他大 | A | 以为 | 以为 is to think something that is not true. The brother is taller, not older. | 以为 es creer algo que no es cierto. El hermano es más alto, no mayor.
+L4 冬天去北方旅游，一定要带大衣。外面虽然很冷，但是房间里很热，所以里面不用穿太多。 ? 去北方旅游要注意什么？ | 带大衣 ; 带雨衣 ; 多带吃的 | A | 大衣 | 一定要带大衣: be sure to bring a coat. | 一定要带大衣: hay que llevar abrigo sin falta.
+BANK 没关系，我也刚到。 ; 除了小张，我们都去。 ; 你先吃点儿药，再睡一会儿。 ; 是啊，比上次住的那家好多了。 ; 有，在冰箱里，你自己拿吧。 ; 我每天六点半起床。
+R2 对不起，我迟到了。 | A | 迟到 | Someone says sorry for being late, and the reply is 没关系, I just got here too. | Alguien se disculpa por llegar tarde, y la respuesta es 没关系, yo también acabo de llegar.
+R2 家里还有啤酒吗？ | E | 冰箱 | 还有……吗 is answered with 有, and the beer is in the fridge (冰箱). | 还有……吗 se responde con 有, y la cerveza está en el refrigerador (冰箱).
+R2 我发烧了，头特别疼。 | C | 发烧 | 发烧 is to have a fever, so the advice is to take medicine and sleep. | 发烧 es tener fiebre, así que el consejo es tomar medicina y dormir.
+R2 这家宾馆又干净又安静。 | D | 宾馆 | 那家 stands for another 宾馆 (hotel) they stayed in before. | 那家 se refiere a otro 宾馆 (hotel) donde se alojaron antes.
+R2 你们班的同学都去爬山吗？ | B | 除了 | 除了……都…… is everyone except. | 除了……都…… es todos menos.
+BANK 当然可以，你什么时候还我？ ; 那就坐船去吧，还能看看海。 ; 因为明天有数学考试。 ; 他正在跟客人见面，请等一会儿。 ; 左边穿蓝色衬衫的那个。 ; 我的箱子里都是书。
+R2 我能借一下你的自行车吗？ | A | 借 | 借 is to borrow, 还 (huán) is to give back. | 借 es pedir prestado y 还 (huán), devolver.
+R2 照片上哪个是你丈夫？ | E | 衬衫 | 哪个 asks which one: the one in the blue shirt. | 哪个 pregunta cuál: el de la camisa azul.
+R2 机票太贵了，怎么办？ | B | 船 | 怎么办 asks what to do. The idea is to go by boat (坐船). | 怎么办 pregunta qué hacer. La idea es ir en barco (坐船).
+R2 这么晚了，你怎么还在复习？ | C | 复习 | The question asks why, and 因为 gives the reason: an exam tomorrow. | Pregunta por qué, y 因为 da la razón: un examen mañana.
+R2 请问，张经理在办公室吗？ | D | 办公室 | 他 is 张经理, who is with a visitor (客人) now. | 他 es 张经理, que ahora está con una visita (客人).
+BANK 历史 ; 把 ; 其实 ; 辆 ; 影响 ; 才
+R3 请（___）黑板上的句子写在本子上。 | B | 把 | 把 puts the object before the verb: 把句子写在本子上. | 把 pone el objeto delante del verbo: 把句子写在本子上.
+R3 别太晚睡觉，会（___）身体健康的。 | E | 影响 | 影响健康 is to affect your health. | 影响健康 es afectar la salud.
+R3 他看起来很年轻，（___）已经四十多岁了。 | C | 其实 | 其实 (in fact) shows that the truth is different. | 其实 (en realidad) muestra que la verdad es otra.
+R3 昨天的作业太多了，我十一点（___）做完。 | F | 才 | 才 says that it was later than expected. | 才 indica que fue más tarde de lo esperado.
+R3 楼下有一（___）黄色的汽车。 | D | 辆 | 辆 is the measure word for vehicles. | 辆 es el clasificador de los vehículos.
+BANK 习惯 ; 遇到 ; 满意 ; 一定 ; 层 ; 检票
+R3 A：你在这儿生活得怎么样？¶B：刚来的时候觉得很难，现在已经（___）了。 | A | 习惯 | 习惯 is to get used to something. | 习惯 es acostumbrarse.
+R3 A：请问，数学老师的办公室在几（___）？¶B：三楼，电梯旁边。 | E | 层 | 几层 asks for the floor, and the answer is 三楼. | 几层 pregunta el piso, y la respuesta es 三楼.
+R3 A：你今天怎么这么高兴？¶B：我在街上（___）了一个好久没见的老同学。 | B | 遇到 | 遇到 is to run into someone. | 遇到 es encontrarse con alguien por casualidad.
+R3 A：这次考试的成绩你（___）吗？¶B：还可以，但是我想做得更好。 | C | 满意 | 满意 is to be satisfied. | 满意 es estar satisfecho.
+R3 A：明天的晚会你能来吗？¶B：放心吧，我（___）去。 | D | 一定 | 放心 (don't worry) goes with a promise: 一定 (for sure). | 放心 (no te preocupes) va con una promesa: 一定 (seguro).
+R4 我把会议的时间换到星期四下午了，地点没有变，还是在三层。请大家别迟到。 ? 会议的什么变了？ | 时间 ; 地点 ; 参加的人 | A | 变 | 地点没有变: the place is the same. The time moved to Thursday. | 地点没有变: el lugar es el mismo. La hora pasó al jueves.
+R4 很多人认为水果吃得越多越好，其实不是这样。有些水果特别甜，吃多了会变胖。 ? 这段话主要想告诉我们： | 水果很贵 ; 甜的水果别吃太多 ; 不要吃水果 | B | 甜 | 其实不是这样 rejects the first idea. Too much sweet fruit makes you gain weight. | 其实不是这样 rechaza la primera idea. Demasiada fruta dulce engorda.
+R4 李阿姨五十岁才开始学画画，现在画得非常好，还有人想买她的画。 ? 李阿姨： | 从小学画画 ; 画得很好 ; 在学校教画画 | B | 阿姨 | 画得非常好 says that she paints very well. 五十岁才开始 rules out A. | 画得非常好 dice que pinta muy bien. 五十岁才开始 descarta A.
+R4 小张，我明天要去外地开会，家里的猫没有人照顾，你能帮我照顾它两天吗？猫吃的东西我都准备好了。 ? 他想请小张： | 照顾猫 ; 去开会 ; 买东西 | A | 照顾 | 你能帮我照顾它 asks 小张 to look after the cat. | 你能帮我照顾它 le pide a 小张 que cuide al gato.
+R4 这个手机游戏虽然很有意思，但是玩久了眼睛会不舒服，所以我要求儿子每天只能玩半个小时。 ? 他儿子每天： | 不能玩游戏 ; 只能玩一会儿 ; 玩两个小时 | B | 游戏 | 只能玩半个小时: only half an hour. | 只能玩半个小时: solo media hora.
+R4 为了提高汉语水平，安娜除了上课，还经常和中国朋友聊天儿。她说，只有多说，才能学好一种语言。 ? 安娜认为学好语言要： | 多写 ; 多看 ; 多说 | C | 语言 | 只有……才……: only by speaking a lot can you learn a language. | 只有……才……: solo hablando mucho se aprende un idioma.
+T 我和丈夫是在飞机上认识的。那天他坐在我旁边，一直在看一本关于中国文化的书。我对中国文化也很感兴趣，就跟他聊了起来。下飞机以前，他要了我的电话号码。两年以后，我们结婚了。
+R4 @ ? 他们是在哪儿认识的？ | 书店里 ; 飞机上 ; 学校里 | B | 结婚 | The first sentence says 在飞机上认识. | La primera frase dice 在飞机上认识.
+R4 @ ? 他们为什么聊了起来？ | 都对中国文化感兴趣 ; 在一个公司工作 ; 都喜欢坐飞机 | A | 感兴趣 | 我……也很感兴趣: she was interested in it too. | 我……也很感兴趣: a ella también le interesaba.
+T 我家附近有一条小河，以前河边又脏又难看，没有人愿意去那儿。前年，人们在河边种了很多树和花，环境变化非常大。现在，每到周末就有很多人来这里骑车、拍照，我也习惯了晚饭后去河边走一走。
+R4 @ ? 以前的河边： | 不干净 ; 树很多 ; 人很多 | A | 脏 | 脏 is dirty, the same as 不干净. | 脏 es sucio, lo mismo que 不干净.
+R4 @ ? 他晚饭后经常： | 骑车 ; 拍照 ; 去河边走走 | C | 环境 | Other people cycle and take photos. He walks by the river. | Otros van en bici y toman fotos. Él camina junto al río.
+W2 外面在刮风，你（把）门关上吧。 | 把 ; 巴 ; 爸 ; 吧 ; 打 ; 托 | A | 把 | 把 has the hand 扌 on the left. | 把 tiene la mano 扌 a la izquierda.
+W2 妹妹比我（矮）一点儿。 | 短 ; 知 ; 矮 ; 委 ; 高 ; 姨 | C | 矮 | 矮 is short in height. 短 is short in length. | 矮 es bajo de estatura. 短 es corto de largo.
+W2 弟弟（饿）了，想吃面包。 | 饭 ; 我 ; 饱 ; 饿 ; 俄 ; 饼 | D | 饿 | 饿 is hungry: 饣 (food) and 我 for the sound. | 饿 es tener hambre: 饣 (comida) y 我 para el sonido.
+W2 我上个月学会了（骑）马。 | 奇 ; 椅 ; 寄 ; 骄 ; 骑 ; 倚 | E | 骑 | 骑 is to ride: 马 (horse) and 奇 for the sound. | 骑 es montar: 马 (caballo) y 奇 para el sonido.
+W2 这个西瓜真（甜）！ | 甘 ; 甜 ; 舌 ; 话 ; 香 ; 辣 | B | 甜 | 甜 is sweet: 舌 (tongue) and 甘 (sweet). | 甜 es dulce: 舌 (lengua) y 甘 (dulce).
+W3 🧹 | 打扫 | 6 | 妈妈每个星期都打扫房间。 | 打扫 is to clean. Say who cleans what. | 打扫 es limpiar. Di quién limpia qué.
+W3 📱 | 聊天儿 | 6 | 他喜欢用手机跟朋友聊天儿。 | 跟……聊天儿 is to chat with someone. | 跟……聊天儿 es charlar con alguien.
+W3 ⛰️ | 爬 | 6 | 上个周末我们一起去爬山了。 | 爬山 is to climb a mountain. | 爬山 es subir una montaña.
+W3 🤧 | 感冒 | 6 | 他感冒了，今天没去上班。 | 感冒 can be a verb: 他感冒了. | 感冒 puede ser verbo: 他感冒了.
+W3 🎁 | 礼物 | 6 | 这是我送给你的生日礼物。 | 送给你的礼物 is a present for you. | 送给你的礼物 es un regalo para ti.

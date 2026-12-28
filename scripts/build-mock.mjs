@@ -1,17 +1,26 @@
-// Turns content/mock/hskN.txt into src/lib/mockData.ts and adds the pinyin. Run: node scripts/build-mock.mjs
-// Words are separated by spaces. One question per line, fields separated by |, answers by ;
-//   L1, L2, L4, R4: part text ? question | answers | right | word | en | es | why en | why es
-//   L3, R1, R2, R3: the same without answers: they come from the last BANK line
-//   W1: a word with a piece missing, 亻? (left and right) or 艹/? (top and bottom); the pieces come from the BANK line
+// Turns content/mock/*.txt into src/lib/mockData.ts. Run: node scripts/build-mock.mjs [-v]
+// Files: hskN.txt (HSK), deleN.txt (DELE) and engN.txt (Cambridge, IELTS), N = level in the course.
+// One question per line, fields separated by |, answers by ;
+//   part text ? question | answers | right | word | explanation
+//   L3, L5, R1, R2, R3, R6, R7, W1: the same without answers: they come from the last BANK line
+//   W1: a word with a piece missing, 亻? (left and right) or 艹/? (top and bottom)
 //   W2: a sentence with the character to write as （茶）; the six answers are for learners without a Chinese keyboard
+//   W3, W4, R8, T1, T2, S1 (open answers, rated by the learner): part task | word to use or - | shortest answer | example answer | explanation
+// "T text" is a text for several questions, which then start with @. ¶ is a new line.
+// Explanations are "en | es" in the Chinese course and Chinese in the others.
+// HSK 1 and 2 also have the translation "en | es" before the explanation, and spaces between words, for the pinyin.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
-// The parts of each level in the official order, with their number of questions.
-const PARTS = {
-  1: { L1: 5, L2: 5, L3: 5, L4: 5, R1: 5, R2: 5, R3: 5, R4: 5 },
-  2: { L1: 5, L3: 10, L4: 10, R1: 5, R3: 5, R2: 10, R4: 5, W1: 5, W2: 5 },
+// The exams: sections with their minutes, and the parts in order with their number of questions (and points, if not 1 each).
+// plays = how often a recording is played.
+const EXAMS = {
+  'zh-1': { file: 'hsk1', plays: 2, min: { L: 12, R: 20 }, parts: [['L1', 5], ['L2', 5], ['L3', 5], ['L4', 5], ['R1', 5], ['R2', 5], ['R3', 5], ['R4', 5]] },
+  'zh-2': { file: 'hsk2', plays: 2, min: { L: 17, R: 25, W: 10 }, parts: [['L1', 5], ['L3', 10], ['L4', 10], ['R1', 5], ['R3', 5], ['R2', 10], ['R4', 5], ['W1', 5], ['W2', 5]] },
+  'zh-3': { file: 'hsk3', plays: 2, min: { L: 23, R: 30, W: 20 }, parts: [['L3', 10], ['L4', 20], ['R2', 10], ['R3', 10], ['R4', 10], ['W2', 5], ['W3', 5, 3]] },
+  'zh-4': { file: 'hsk4', plays: 1, min: { L: 20, R: 30, W: 25 }, parts: [['L4', 32], ['R3', 10], ['R4', 15], ['R6', 7], ['W3', 5, 1], ['W4', 1, 5]] },
 };
-const BANKED = ['L3', 'R1', 'R2', 'R3', 'W1'];
+const BANKED = ['L3', 'L5', 'R1', 'R2', 'R3', 'R6', 'R7', 'W1'];
+const OPEN = ['W3', 'W4', 'R8', 'T1', 'T2', 'S1'];
 const NAMES = { 安娜: 'Ānnà', 李明: 'Lǐ Míng' };
 const MARKS = { '。': '.', '，': ',', '？': '?', '！': '!', '：': ':' };
 
@@ -56,41 +65,81 @@ function pinyin(s, f, lv) {
   return out;
 }
 
+/** Words above the level, found by taking the longest known word each time. */
+const longest = Math.max(...Object.keys(level).map((w) => w.length));
+function above(s, lv) {
+  const out = [];
+  for (let i = 0; i < s.length;) {
+    let k = Math.min(longest, s.length - i);
+    while (k > 1 && !level[s.slice(i, i + k)]) k--;
+    const w = s.slice(i, i + k);
+    if (/\p{Script=Han}/u.test(w) && !(level[w] <= lv)) out.push(w);
+    i += k;
+  }
+  return out;
+}
+
 const all = {};
-for (let lv = 1; lv <= 7; lv++) {
-  const f = `content/mock/hsk${lv}.txt`;
+for (const [id, exam] of Object.entries(EXAMS)) {
+  const f = `content/mock/${exam.file}.txt`;
   if (!existsSync(f)) continue;
-  const text = (x) => ({ s: x.replace(/ /g, '').replace(/（___）|（.）/, '（　）'), p: pinyin(x, f, lv) });
-  const opt = (x) => (/\p{Script=Han}/u.test(x) ? text(x) : { pic: x });
-  let bank;
-  const order = Object.entries(PARTS[lv]).flatMap(([p, n]) => Array(n).fill(p));
-  const qs = [];
+  const [c, n] = id.split('-');
+  const zh = c === 'zh', lv = Number(n), spaced = zh && lv <= 2;
+  const gap = (x) => (zh ? x.replace(/（___）|（\p{Script=Han}）/u, '（　）') : x.replace('（___）', '_____'));
+  const text = (x) => (spaced ? { s: gap(x.replace(/ /g, '')), p: pinyin(x, f, lv) } : { s: gap(x).replace(/ ?¶ ?/g, '\n') });
+  const opt = (x) => (/[\p{L}\p{N}]/u.test(x) ? text(x) : { pic: x });
+  const order = exam.parts.flatMap(([p, k, pts]) => Array(k).fill([p, pts]));
+  const qs = [], hard = {};
+  let bank, shared;
   for (const l of readFileSync(f, 'utf8').split('\n').filter(Boolean)) {
     const at = l.indexOf(' ');
-    const part = l.slice(0, at), x = l.slice(at + 1).split('|').map((y) => y.trim());
+    const part = l.slice(0, at), rest = l.slice(at + 1), x = rest.split('|').map((y) => y.trim());
     const bad = (why) => { throw new Error(`${f}: ${why}: ${l}`); };
-    if (part === 'BANK') { bank = l.slice(at + 1).split(';').map((y) => y.trim());  if (bank.length !== 6) bad('needs 6 answers'); continue; }
-    if (part !== order[qs.length]) bad('part out of order');
-    const banked = BANKED.includes(part);
-    if (x.length !== (banked ? 7 : 8) || x.some((y) => !y)) bad('wrong number of fields');
-    const raw = banked ? bank : x[1].split(';').map((y) => y.trim());
-    if (new Set(raw).size !== raw.length) bad('same answer twice');
-    const opts = raw.map(part[0] === 'W' ? (y) => ({ s: y }) : opt);
-    const [ok, word, en, es, whyEn, whyEs] = x.slice(banked ? 1 : 2);
-    if (!opts[ok.charCodeAt(0) - 65] || opts.length !== (banked || part === 'W2' ? 6 : 3)) bad('answers');
-    if (level[word] !== lv) bad('word is not in this level');
+    if (zh && !spaced) for (const w of above(part === 'BANK' || part === 'T' ? rest : OPEN.includes(part) ? x[0] + x[3] : BANKED.includes(part) ? x[0] : x[0] + x[1], lv)) hard[w] = (hard[w] ?? 0) + 1;
+    if (part === 'BANK') { bank = rest.split(';').map((y) => y.trim()); continue; }
+    if (part === 'T') { shared = rest; continue; }
+    const [want, pts] = order[qs.length] ?? [];
+    if (part !== want) bad(`part out of order, expected ${want}`);
+    if (x.some((y) => !y)) bad('empty field');
+    const extra = spaced ? 4 : zh ? 2 : 1; // translation and explanation
+    const add = (q, tail) => {
+      if (tail.length !== extra) bad('wrong number of fields');
+      qs.push({ part, ...(pts && { pts }), ...q, ...(spaced && { m: tail.slice(0, 2) }), why: tail.slice(-(zh ? 2 : 1)) });
+    };
     if (part === 'W1') {
-      if (!/^(\S )?\S\/?\?( \S)?$/.test(x[0])) bad('word with a missing piece');
-      qs.push({ part, lines: [{ s: word, p: P[word] }], shape: x[0].split(' '), opts, ok: ok.charCodeAt(0) - 65, word, m: [en, es], why: [whyEn, whyEs] });
+      const [right, word, ...tail] = x.slice(1);
+      if (!/^(\S )?\S\/?\?( \S)?$/.test(x[0]) || !P[word]) bad('word with a missing piece');
+      add({ lines: [{ s: word, p: P[word] }], shape: x[0].split(' '), opts: bank.map((y) => ({ s: y })), ok: right.charCodeAt(0) - 65, word }, tail);
       continue;
     }
-    if (part === 'W2' && x[0].match(/（(.)）/)?.[1] !== opts[ok.charCodeAt(0) - 65].s) bad('the right answer is another character');
-    const [body, q] = x[0].split(' ? ');
+    const [body, q] = x[0].replace(/^@/, () => shared ?? bad('no text')).split(' ? ');
     const lines = body.split(/ (?=[男女]：)/).map((y) => { const who = y.match(/^([男女])：/)?.[1]; return { ...(who && { who: who === '女' ? 'f' : 'm' }), ...text(y.replace(/^[男女]：/, '')) }; });
-    qs.push({ part, lines, ...(q && { q: text(q) }), opts, ok: ok.charCodeAt(0) - 65, word, m: [en, es], why: [whyEn, whyEs] });
+    const ask = q && { q: text(q) };
+    if (OPEN.includes(part)) {
+      const [need, min, sample, ...tail] = x.slice(1);
+      if (!(Number(min) > 0) || (need !== '-' && !sample.includes(need))) bad('open answer');
+      add({ lines, ...ask, opts: [], ok: -1, word: '', open: { ...(need !== '-' && { need }), min: Number(min), sample: sample.replace(/ ?¶ ?/g, '\n') } }, tail);
+      continue;
+    }
+    const banked = BANKED.includes(part);
+    const raw = banked ? bank : x[1].split(';').map((y) => y.trim());
+    if (new Set(raw).size !== raw.length) bad('same answer twice');
+    const opts = raw.map(part[0] === 'W' && zh ? (y) => ({ s: y }) : opt);
+    const [right, word, ...tail] = x.slice(banked ? 1 : 2);
+    const ok = right.charCodeAt(0) - 65;
+    if (!opts[ok] || right.length > 1 || opts.length < 2) bad('answers');
+    if (zh && (spaced ? level[word] !== lv : !(level[word] <= lv))) bad('word is not in this level');
+    if (part === 'W2') {
+      const ch = x[0].match(/（(.)）/)?.[1];
+      if (ch !== opts[ok].s) bad('the right answer is another character');
+      if (!spaced) lines[0].s = x[0].replace(/（.）/, `（ ${P[ch]} ）`);
+    }
+    add({ lines, ...ask, opts, ok, word }, tail);
   }
-  if (qs.length !== order.length) throw new Error(`${f}: ${qs.length} questions`);
-  all[lv] = qs;
-  console.log(f, qs.length, 'questions');
+  if (qs.length !== order.length) throw new Error(`${f}: ${qs.length} questions, expected ${order.length}`);
+  all[id] = { plays: exam.plays, sections: Object.entries(exam.min).map(([k, min]) => ({ k, min })), qs };
+  const count = qs.reduce((a, q) => (q.ok < 0 ? a : { ...a, [q.ok]: (a[q.ok] ?? 0) + 1 }), {});
+  console.log(f, qs.length, 'questions, right answers', Object.entries(count).map(([k, v]) => 'ABCDEFGHIJ'[k] + v).join(' '));
+  if (process.argv.includes('-v')) console.log('  above the level:', Object.entries(hard).map(([w, k]) => w + (k > 1 ? k : '')).join(' '));
 }
-writeFileSync('src/lib/mockData.ts', `// Generated by scripts/build-mock.mjs from content/mock/*.txt. Do not edit by hand.\nimport type { MockQ } from './mock';\n\nexport const MOCKS: Record<number, MockQ[]> = ${JSON.stringify(all, null, 1)};\n`);
+writeFileSync('src/lib/mockData.ts', `// Generated by scripts/build-mock.mjs from content/mock/*.txt. Do not edit by hand.\nimport type { Exam } from './mock';\n\nexport const MOCKS: Record<string, Exam> = {\n${Object.entries(all).map(([k, v]) => `  '${k}': ${JSON.stringify(v)},\n`).join('')}};\n`);

@@ -74,7 +74,7 @@ export default function Learn() {
         </Pressable>
       )}
       <Pressable style={st.place} accessibilityRole="button" onPress={() => router.push('/place')}><Text style={{ color: C.red, fontWeight: '800' }}>{t.place}</Text></Pressable>
-      {c === 'zh' && <MockEntry lv={lv} />}
+      <MockEntry c={c} lv={lv} />
       <Text style={S.h2}>{t.pathT(levelTitle(c, lv))}</Text>
       <Text style={S.sub}>{t.pathS(wordsIn, idx.length, doneIn)}</Text>
     </View>

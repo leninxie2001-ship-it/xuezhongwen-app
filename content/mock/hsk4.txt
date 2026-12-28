@@ -1,0 +1,85 @@
+L4 男：小王，这份材料你检查过了吗？ 女：检查了两遍，但是第三页的数字好像有问题。 ? 女的觉得哪儿有问题？ | 第一页 ; 第三页的数字 ; 材料的顺序 ; 材料的题目 | B | 材料 | 第三页的数字好像有问题: the numbers on page three seem wrong. | 第三页的数字好像有问题: los números de la página tres parecen estar mal.
+L4 女：您好，我想申请奖学金，需要准备什么？ 男：先填写申请表，再请两位教授写推荐信。 ? 女的想做什么？ | 申请奖学金 ; 找工作 ; 换专业 ; 办签证 | A | 奖学金 | She says 申请奖学金 (apply for a scholarship). | Dice 申请奖学金 (solicitar una beca).
+L4 男：飞机怎么还没起飞？都过去四十分钟了。 女：广播里刚通知，因为大雾，航班推迟到下午两点。 ? 航班为什么推迟了？ | 飞机坏了 ; 乘客迟到了 ; 天气不好 ; 机场太忙 | C | 推迟 | 因为大雾: because of thick fog, so the weather is the reason. | 因为大雾: por la niebla, así que la causa es el tiempo.
+L4 女：听说你最近在减肥，效果怎么样？ 男：每天跑五公里，一个月瘦了三公斤。 ? 男的是怎么减肥的？ | 不吃晚饭 ; 跑步 ; 游泳 ; 打篮球 | B | 效果 | 每天跑五公里: he runs five kilometres a day. | 每天跑五公里: corre cinco kilómetros al día.
+L4 男：这个沙发挺舒服的，就是颜色太深了。 女：那我们再去别的家具店看看吧。 ? 男的对沙发的什么不满意？ | 价格 ; 大小 ; 质量 ; 颜色 | D | 家具 | 就是颜色太深了: the only problem is that the colour is too dark. | 就是颜色太深了: lo único malo es que el color es muy oscuro.
+L4 女：你的普通话说得真标准，学了多久了？ 男：其实我小时候跟父母在北京住过八年。 ? 关于男的，可以知道什么？ | 在北京住过 ; 是汉语老师 ; 刚开始学汉语 ; 没去过中国 | A | 普通话 | 在北京住过八年: he lived in Beijing for eight years. | 在北京住过八年: vivió ocho años en Pekín.
+L4 男：麻烦您帮我看看，我的信用卡取不出钱来。 女：密码输错三次，卡会暂时停止使用。 ? 男的的卡怎么了？ | 丢了 ; 过期了 ; 不能用了 ; 借给别人了 | C | 密码 | 暂时停止使用: the card is blocked for now after three wrong passwords. | 暂时停止使用: la tarjeta queda bloqueada por ahora tras tres contraseñas erróneas.
+L4 女：师傅，去火车站大概要多长时间？ 男：平时二十分钟，现在是下班时间，肯定堵车。 女：我的火车六点半开，来得及吗？ 男：别担心，我走另一条路，保证让您准时到。 ? 女的担心什么？ | 走错路 ; 来不及坐火车 ; 车费太贵 ; 忘带票 | B | 来得及 | 来得及吗 asks if there is enough time to catch the train. | 来得及吗 pregunta si alcanza el tiempo para tomar el tren.
+L4 男：祝贺你！听说你的小说出版了。 女：谢谢，写了整整三年，中间差点儿就放弃了。 男：是什么让你坚持下来的？ 女：是我丈夫一直在鼓励我。 ? 女的为什么能坚持写完小说？ | 奖金很高 ; 时间很多 ; 读者喜欢 ; 丈夫鼓励她 | D | 鼓励 | 是我丈夫一直在鼓励我: her husband kept encouraging her. | 是我丈夫一直在鼓励我: su marido siempre la animó.
+L4 女：房东说下个月开始房租要增加五百块。 男：这么多？那我们还是搬走吧。 女：可是这儿离公司近，搬走的话上班不方便。 男：我先跟房东谈谈，看能不能少加一点儿。 ? 男的打算先做什么？ | 跟房东谈 ; 马上搬家 ; 换工作 ; 买房子 | A | 房东 | 我先跟房东谈谈: first he will talk to the landlord. | 我先跟房东谈谈: primero hablará con el casero.
+L4 男：您好，我昨天在你们这儿买的毛衣，回家发现有个小洞。 女：真抱歉，您带购物小票了吗？ 男：带了，给您。我想换一件新的。 女：没问题，请稍等，我去给您拿。 ? 男的为什么来商店？ | 买毛巾 ; 退钱 ; 换毛衣 ; 找工作 | C | 毛衣 | 我想换一件新的: he wants to exchange the sweater, not get his money back. | 我想换一件新的: quiere cambiar el suéter, no que le devuelvan el dinero.
+L4 女：这次招聘，你觉得哪个人更合适？ 男：第二位虽然经验少，但是态度认真，回答也很有想法。 女：我同意，经验可以慢慢积累。 男：那就通知他下星期一来上班吧。 ? 他们为什么选择第二个人？ | 经验丰富 ; 态度认真 ; 专业符合 ; 要求的工资低 | B | 态度 | 经验少 rules out A. They like that 态度认真 (he is serious). | 经验少 descarta A. Les gusta su 态度认真 (actitud seria).
+L4 男：你脸色不太好，是不是昨晚没睡好？ 女：楼上的邻居半夜还在弹钢琴，吵死了。 男：你应该上去跟他们说一声。 女：我敲了门，可能他们没听见。 ? 女的昨晚为什么没睡好？ | 工作压力大 ; 身体不舒服 ; 天气太热 ; 邻居太吵 | D | 弹 | 邻居半夜还在弹钢琴: the neighbours were playing the piano at midnight. | 邻居半夜还在弹钢琴: los vecinos tocaban el piano a medianoche.
+L4 女：你去过西安吗？我打算放寒假的时候去玩。 男：去年去过，那儿的历史景点特别多，小吃也很有名。 女：冬天去会不会太冷？ 男：多穿点儿就行，而且冬天游客少，不用排队。 ? 男的认为冬天去西安有什么好处？ | 游客少 ; 机票便宜 ; 天气暖和 ; 小吃更多 | A | 寒假 | 冬天游客少，不用排队: fewer tourists and no queues in winter. | 冬天游客少，不用排队: en invierno hay menos turistas y no se hace cola.
+L4 各位同学请注意，明天上午的羽毛球比赛因为下雨改在体育馆举行，时间不变，还是九点开始。请参加比赛的同学提前半小时到。 ? 参加比赛的同学应该几点到？ | 八点 ; 八点半 ; 九点 ; 九点半 | B | 提前 | The match is at nine, and players come half an hour early: 提前半小时. | El partido es a las nueve y los jugadores llegan media hora antes: 提前半小时.
+L4 我爷爷今年七十五岁了，每天早上都去公园打太极拳。他常说，身体健康比什么都重要，有了健康，才能享受生活。 ? 爷爷认为什么最重要？ | 金钱 ; 工作 ; 健康 ; 朋友 | C | 生命 | 比什么都重要: more important than anything. He means 健康 (health). | 比什么都重要: más importante que todo. Habla de 健康 (la salud).
+L4 小李，明天有几位客人要来公司参观，我得去外地出差，你替我去机场接一下他们吧。他们的航班号和电话我一会儿发给你。 ? 说话人请小李做什么？ | 去机场接人 ; 去外地出差 ; 买飞机票 ; 打印材料 | A | 参观 | 你替我去机场接一下他们: please meet them at the airport for me. | 你替我去机场接一下他们: ve por mí a recibirlos al aeropuerto.
+L4 很多人喜欢边吃饭边看手机，其实这是一个坏习惯。它不仅会影响我们对食物味道的感觉，还容易让人越吃越多。 ? 边吃饭边看手机会怎么样？ | 吃得太快 ; 浪费时间 ; 影响睡觉 ; 容易吃多 | D | 食物 | 容易让人越吃越多: it easily makes people eat more and more. | 容易让人越吃越多: hace que se coma cada vez más.
+L4 我和妻子是大学同学。毕业的时候，我们都没有钱，结婚那天只请了几个好朋友吃饭。现在回忆起来，那仍然是我最幸福的一天。 ? 他们的婚礼怎么样？ | 非常热闹 ; 很简单 ; 花了很多钱 ; 在国外举行 | B | 回忆 | 只请了几个好朋友吃饭: only a meal with a few friends, so it was simple. | 只请了几个好朋友吃饭: solo una comida con unos amigos, así que fue sencilla.
+T 上个月，我儿子参加了学校的演讲比赛。比赛以前，他紧张得吃不下饭。我告诉他，成绩不重要，重要的是敢站在大家面前说话。结果他得了第二名。回家以后，他高兴地对我说，下次他还要参加。
+L4 @ ? 比赛以前，儿子怎么样？ | 很紧张 ; 很兴奋 ; 生病了 ; 想放弃 | A | 紧张 | 紧张得吃不下饭: so nervous that he couldn't eat. | 紧张得吃不下饭: tan nervioso que no podía comer.
+L4 @ ? 说话人认为什么重要？ | 得第一名 ; 获得奖金 ; 敢在大家面前说话 ; 认识新朋友 | C | 敢 | 重要的是敢站在大家面前说话: what matters is daring to speak in front of people. | 重要的是敢站在大家面前说话: lo importante es atreverse a hablar en público.
+T 现在越来越多的城市开始对垃圾进行分类。很多人一开始觉得很麻烦，不知道什么垃圾应该扔到哪儿。后来，社区里的老师教大家怎么分，还给每家发了说明书。慢慢地，大家都养成了习惯，环境也比以前干净多了。
+L4 @ ? 人们开始时觉得垃圾分类怎么样？ | 很有趣 ; 很麻烦 ; 没有用 ; 很浪费 | B | 垃圾 | 一开始觉得很麻烦: at first they found it a nuisance. | 一开始觉得很麻烦: al principio les parecía una molestia.
+L4 @ ? 现在那里的环境怎么样？ | 跟以前一样 ; 更脏了 ; 没有人关心 ; 比以前干净 | D | 养成 | 比以前干净多了: much cleaner than before. | 比以前干净多了: mucho más limpio que antes.
+T 有个年轻人去公司应聘，经理问他有没有工作经验。他说：“没有，但是我学得很快。”经理笑了笑，请他第二天早上七点再来。第二天，他六点半就到了，发现门口很脏，就主动把地扫干净了。经理看见以后，马上决定让他来上班。
+L4 @ ? 年轻人第二天几点到的？ | 六点 ; 七点 ; 六点半 ; 七点半 | C | 应聘 | The manager said seven, but he came at 六点半. | El gerente dijo a las siete, pero llegó a las 六点半.
+L4 @ ? 经理为什么决定让他来上班？ | 他主动扫地 ; 他很有经验 ; 他是经理的亲戚 ; 他会说外语 | A | 招聘 | The manager saw that he had swept the floor without being asked. | El gerente vio que había barrido sin que se lo pidieran.
+T 听众朋友们，大家晚上好！欢迎收听今天的《健康生活》。最近天气变化大，早晚温度比较低，很多人感冒了。医生提醒大家，除了多穿衣服，还要多喝水、多休息，家里的窗户每天也要打开一会儿，让空气流通。如果发烧超过三天，应该及时去医院。
+L4 @ ? 最近的天气怎么样？ | 每天下雨 ; 早晚很冷 ; 非常干燥 ; 一直很热 | B | 温度 | 早晚温度比较低: it is rather cold in the morning and evening. | 早晚温度比较低: hace bastante frío por la mañana y por la noche.
+L4 @ ? 什么情况应该去医院？ | 咳嗽一天 ; 觉得很累 ; 不想吃饭 ; 发烧超过三天 | D | 及时 | 发烧超过三天，应该及时去医院. | Si la fiebre dura más de tres días (发烧超过三天), hay que ir al hospital.
+T 我是一名导游，做这份工作已经十年了。很多人羡慕我可以免费旅行，其实导游非常辛苦，每天要走很多路，还要解决各种问题。但是，每次听到客人说“谢谢”，看到他们满意的样子，我就觉得一切都值得。
+L4 @ ? 说话人做什么工作？ | 导游 ; 司机 ; 演员 ; 记者 | A | 导游 | 我是一名导游: I am a tour guide. | 我是一名导游: soy guía turístico.
+L4 @ ? 说话人觉得自己的工作怎么样？ | 工资太低 ; 很无聊 ; 辛苦但是值得 ; 又轻松又有趣 | C | 值得 | 非常辛苦, but 一切都值得 (it is all worth it). | 非常辛苦 (muy duro), pero 一切都值得 (todo vale la pena).
+T 我以前总觉得时间不够用，后来朋友教了我一个方法：每天晚上把第二天要做的事情写下来，按照重要的程度排好顺序，先做最重要的。用了这个方法以后，我的工作效率提高了，周末也不用加班了。
+L4 @ ? 朋友教他的方法是什么？ | 早点儿起床 ; 每天写日记 ; 请别人帮忙 ; 提前安排第二天的事 | D | 安排 | 把第二天要做的事情写下来: write down the tasks of the next day. | 把第二天要做的事情写下来: anotar las tareas del día siguiente.
+L4 @ ? 用了这个方法以后，他怎么样？ | 周末不用加班了 ; 换了工作 ; 每天都很困 ; 收入增加了 | A | 加班 | 周末也不用加班了: no more overtime at the weekend. | 周末也不用加班了: ya no hace horas extra el fin de semana.
+L4 这个箱子里装的都是玻璃杯，搬的时候千万要小心。放到车上以后，上面别再放其他东西了。 ? 说话人提醒别人什么？ | 快点儿搬 ; 搬的时候要小心 ; 把杯子洗干净 ; 买个新箱子 | B | 千万 | 千万要小心: be very careful, whatever you do. | 千万要小心: ten muchísimo cuidado.
+BANK 态度 ; 顺便 ; 估计 ; 禁止 ; 丰富 ; 否则
+R3 你去超市的时候，（___）帮我买一瓶酱油吧。 | B | 顺便 | 顺便 is to do something else while you are at it. | 顺便 es hacer algo de paso.
+R3 图书馆里（___）大声说话，请安静。 | D | 禁止 | 禁止 is to forbid. | 禁止 es prohibir.
+R3 这位老师的教学经验非常（___），学生们都喜欢上她的课。 | E | 丰富 | 经验丰富 is to have a lot of experience. | 经验丰富 es tener mucha experiencia.
+R3 快点儿出门吧，（___）就赶不上飞机了。 | F | 否则 | 否则 is otherwise. | 否则 significa si no, de lo contrario.
+R3 现在路上堵车，我（___）八点以前到不了。 | C | 估计 | 估计 is to estimate or guess. | 估计 es calcular, suponer.
+BANK 弄 ; 羡慕 ; 究竟 ; 趟 ; 打折 ; 咸
+R3 A：这双皮鞋多少钱？¶B：现在商场（___），只要三百块。 | E | 打折 | 打折 is to give a discount. | 打折 es hacer descuento.
+R3 A：这个汤怎么样？¶B：盐放多了，有点儿（___）。 | F | 咸 | 盐 is salt, so the soup is 咸 (salty). | 盐 es sal, así que la sopa está 咸 (salada).
+R3 A：你昨天说有事找我，（___）是什么事？¶B：没什么，已经解决了。 | C | 究竟 | 究竟 asks for the real answer: what exactly? | 究竟 pide la respuesta exacta: ¿qué es, al final?
+R3 A：真（___）你，每年都能出国旅行。¶B：其实我是去工作的。 | B | 羡慕 | 羡慕 is to envy in a friendly way. | 羡慕 es envidiar con buena intención.
+R3 A：你下午在办公室吗？¶B：不在，我得去（___）银行。 | D | 趟 | 去趟 is short for 去一趟, to make a trip somewhere. | 去趟 es la forma corta de 去一趟, ir a un lugar y volver.
+R4 有些人总是羡慕别人的生活，却看不到自己已经拥有的幸福。其实，每个人都有自己的烦恼，只是别人没有告诉你。 ? 这段话主要告诉我们： | 不要总是羡慕别人 ; 要多交朋友 ; 要努力赚钱 ; 有烦恼要告诉别人 | A | 烦恼 | The text says that everyone has worries, so there is no need to envy others. | El texto dice que todos tienen problemas, así que no hace falta envidiar a otros.
+R4 这种植物很容易养，不需要太多阳光，一个星期浇一次水就行。放在办公室里，不仅好看，还能让空气变得更好。 ? 关于这种植物，可以知道： | 需要很多阳光 ; 每天要浇水 ; 可以放在办公室 ; 价格很高 | C | 植物 | 放在办公室里 says where it can go. It needs little sun and water once a week. | 放在办公室里 dice dónde se puede poner. Necesita poco sol y agua una vez por semana.
+R4 小时候，我的理想是当一名警察。后来因为眼睛不好，没有通过体检，我就选择了学法律。现在我是一名律师，同样可以帮助别人。 ? 他现在的职业是： | 警察 ; 律师 ; 医生 ; 老师 | B | 律师 | 现在我是一名律师. The police was his childhood dream. | 现在我是一名律师. Ser policía era su sueño de niño.
+R4 研究发现，经常笑的人身体更健康。笑可以减轻压力，让人心情愉快，睡得也更好。所以，不管遇到什么困难，都别忘了笑一笑。 ? 笑有什么好处？ | 让人聪明 ; 让人变瘦 ; 提高成绩 ; 减轻压力 | D | 压力 | 笑可以减轻压力: laughing reduces stress. | 笑可以减轻压力: reír reduce el estrés.
+R4 这家餐厅的菜味道一般，价格也不便宜，但是每天都有很多人来排队。原来，餐厅在二十八层，坐在窗户旁边可以看见整个城市的夜景。 ? 人们为什么喜欢来这家餐厅？ | 菜很好吃 ; 价格便宜 ; 能看到美丽的夜景 ; 服务很热情 | C | 原来 | 原来 introduces the reason: from the 28th floor you see the whole city at night. | 原来 presenta la razón: desde el piso 28 se ve toda la ciudad de noche.
+R4 和朋友约会，准时是一种礼貌。如果你迟到了，应该先道歉，然后再解释原因。如果路上堵车，最好提前给朋友打个电话。 ? 根据这段话，迟到以后应该先： | 道歉 ; 请客 ; 打电话 ; 解释原因 | A | 道歉 | 应该先道歉，然后再解释: first say sorry, then explain. | 应该先道歉，然后再解释: primero disculparse y luego explicar.
+R4 我妹妹性格活泼，见到谁都能聊几句。我正好相反，比较安静，不太爱说话。虽然我们性格不同，但是感情非常好。 ? 关于妹妹，可以知道： | 很安静 ; 性格活泼 ; 不爱说话 ; 跟“我”关系不好 | B | 性格 | 妹妹性格活泼: the sister is lively. 我正好相反 says that the writer is the opposite. | 妹妹性格活泼: la hermana es alegre. 我正好相反 dice que quien escribe es lo contrario.
+R4 这份工作的收入虽然不高，但是能学到很多专业知识，对我将来的发展很有帮助，所以我决定再干两年。 ? 他为什么不换工作？ | 收入很高 ; 离家很近 ; 同事友好 ; 能学到东西 | D | 知识 | 能学到很多专业知识: he can learn a lot. | 能学到很多专业知识: puede aprender mucho.
+T 很多人以为，睡觉的时间越长越好，其实并不是这样。睡得太多，人反而会觉得累。对大多数成年人来说，每天睡七到八个小时就够了。另外，睡觉的质量比时间更重要。睡觉前一个小时最好不要看手机，也不要喝咖啡，可以听听音乐或者洗个热水澡，这样更容易睡着。
+R4 @ ? 睡得太多，人会： | 变聪明 ; 变胖 ; 觉得累 ; 心情好 | C | 够 | 睡得太多，人反而会觉得累. | Dormir demasiado cansa: 人反而会觉得累.
+R4 @ ? 睡觉前应该做什么？ | 听听音乐 ; 喝杯咖啡 ; 看手机 ; 做运动 | A | 质量 | 可以听听音乐或者洗个热水澡. The phone and coffee are what to avoid. | 可以听听音乐或者洗个热水澡. El móvil y el café hay que evitarlos.
+T 小林大学毕业后没有留在大城市，而是回到了自己的家乡。他发现家乡的茶叶质量很好，可是因为没有广告，知道的人很少，常常卖不出去。于是，他开始在网上介绍家乡的茶叶，把怎么种茶、怎么做茶都拍成视频。没想到，视频受到了很多网友的欢迎，茶叶很快就卖完了。现在，村里的收入比以前增加了一倍，不少年轻人也回来跟他一起干。
+R4 @ ? 以前家乡的茶叶为什么卖不出去？ | 质量不好 ; 知道的人少 ; 价格太高 ; 数量太少 | B | 广告 | 因为没有广告，知道的人很少: few people knew about it. | 因为没有广告，知道的人很少: poca gente lo conocía.
+R4 @ ? 小林用什么方法卖茶叶？ | 开茶馆 ; 降低价格 ; 去大城市卖 ; 在网上发视频 | D | 视频 | He filmed how the tea is grown and made, and put it online. | Grabó cómo se cultiva y se hace el té y lo puso en internet.
+R4 @ ? 这段话主要讲的是： | 小林帮助家乡卖茶叶 ; 怎么种茶 ; 大学生找工作难 ; 喝茶的好处 | A | 家乡 | The whole text tells how 小林 helped to sell the tea of his home town. | Todo el texto cuenta cómo 小林 ayudó a vender el té de su pueblo.
+T 人们常说“失败是成功之母”，但是只有认真总结经验的人，才能从失败中学到东西。如果失败以后只是伤心，或者总说自己运气不好，那么下次很可能还会犯同样的错误。正确的做法是冷静下来，想一想问题究竟出在哪儿，然后改变方法，重新开始。
+R4 @ ? 什么样的人能从失败中学到东西？ | 运气好的人 ; 不怕辛苦的人 ; 会总结经验的人 ; 有很多朋友的人 | C | 总结 | 只有认真总结经验的人，才能……: only people who look back carefully. | 只有认真总结经验的人，才能……: solo quien analiza bien su experiencia.
+R4 @ ? 失败以后，正确的做法是： | 马上放弃 ; 找出问题，改变方法 ; 等别人来帮忙 ; 忘掉这件事 | B | 失败 | 想一想问题究竟出在哪儿，然后改变方法. | Pensar dónde estuvo el problema y cambiar de método: 改变方法.
+T 骑自行车上班正在成为一种流行的生活方式。它不仅环保，（1），一举两得。不过，骑车的时候一定要注意安全，（2），也不要一边骑车一边打电话。如果下雨或者下雪，（3），因为路面很滑，容易发生危险。
+BANK 最好换别的交通工具 ; 还能锻炼身体 ; 千万不要闯红灯
+R6 @ ? （1） | B | 不仅 | 不仅……还……: not only green, but also exercise. | 不仅……还……: no solo ecológico, también ejercicio.
+R6 @ ? （2） | C | 安全 | After 注意安全 come two rules with 不要. | Después de 注意安全 vienen dos reglas con 不要.
+R6 @ ? （3） | A | 交通 | In rain or snow it is best (最好) to go another way. | Con lluvia o nieve lo mejor (最好) es ir de otra forma.
+T 去年夏天，我一个人去云南旅行。到了那儿我才发现，（4），里面有我的护照和钱。我急得差点儿哭了。这时，一位老奶奶走过来，问我怎么了。听完我的话，（5），还给我做了一碗热面条。第二天，司机给我打来电话，说包找到了。我想给老奶奶一些钱，（6）。她笑着说：“谁都有遇到困难的时候。”直到现在，（7）。
+BANK 可是她怎么也不愿意收 ; 我还经常给她打电话 ; 我把包忘在出租车上了 ; 她让我先住在她家
+R6 @ ? （4） | C | 发现 | 里面有我的护照 needs a bag before it: 包. | 里面有我的护照 necesita antes un bolso: 包.
+R6 @ ? （5） | D | 碗 | 还给我做了……: she also cooked, so before that she did something kind: 住在她家. | 还给我做了……: además cocinó, así que antes hizo otra cosa amable: 住在她家.
+R6 @ ? （6） | A | 愿意 | After 我想给钱 comes the turn: 可是 she would not take it. | Después de 我想给钱 viene el giro: 可是 ella no quiso aceptarlo.
+R6 @ ? （7） | B | 直到 | 直到现在 (until today) goes with something that still goes on: 还经常. | 直到现在 (hasta hoy) va con algo que sigue: 还经常.
+W3 🧾 | 打折 | 8 | 这家商店的衣服正在打折，我们去看看吧。 | 打折 is to be on sale. Say what is on sale and where. | 打折 es estar de rebajas. Di qué está rebajado y dónde.
+W3 🎹 | 弹 | 8 | 她每天晚上都要弹一个小时钢琴。 | 弹 goes with 钢琴 (piano) and 吉他 (guitar). | 弹 va con 钢琴 (piano) y 吉他 (guitarra).
+W3 🧑‍⚕️ | 护士 | 8 | 那位护士对病人非常耐心。 | 对……耐心 is to be patient with someone. | 对……耐心 es ser paciente con alguien.
+W3 🗑️ | 垃圾 | 8 | 请不要把垃圾扔在地上。 | 把垃圾扔在…… says where rubbish is thrown. | 把垃圾扔在…… dice dónde se tira la basura.
+W3 ✈️ | 推迟 | 8 | 因为天气不好，我们的航班推迟了两个小时。 | 推迟了 + time says by how much it is late. | 推迟了 + tiempo dice cuánto se retrasa.
+W4 请写一篇不少于80字的短文，介绍一位对你影响很大的人。 | - | 80 | 对我影响最大的人是我的中学老师。他姓王，个子不高，说话很幽默。那时候我的数学成绩很差，我差点儿就放弃了。王老师没有批评我，而是每天放学以后留下来帮我复习。他常说：“别怕错，怕的是不敢试。”后来我不但通过了考试，而且变得更有信心了。现在每次遇到困难，我都会想起他的话。 | Say who it is, what they are like, one thing they did and what changed for you. | Di quién es, cómo es, algo que hizo y qué cambió en ti.

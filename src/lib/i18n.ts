@@ -1,8 +1,10 @@
+import { levelName } from './data';
+
 export type Lang = 'en' | 'es';
 
 const en = {
   learn: 'Learn', review: 'Review', speak: 'Speak', friends: 'Friends', alarm: 'Alarm',
-  pathT: (lv: number) => `HSK ${lv} path`, pathS: (w: number, u: number, d: number) => `${w} words in ${u} lessons · ${d} done. Score 80% to unlock the next lesson.`,
+  pathT: (lv: number) => `HSK ${levelName(lv)} path`, pathS: (w: number, u: number, d: number) => `${w} words in ${u} lessons · ${d} done. Score 80% to unlock the next lesson.`,
   today: 'Today', goalDone: 'Done for today. Streak safe!', goalTodo: 'Finish one lesson to keep your streak.',
   words: 'words', best: 'Best', locked: 'Locked', listen: 'Listen', back: 'Back', next: 'Next',
   practice: 'Start practice', qMean: 'What does this mean?', qHanzi: 'Pick the characters for',
@@ -78,12 +80,15 @@ const en = {
   spOut: (n: string) => `${n} is out`, spWasSpy: 'and was undercover!', spWasCiv: 'but had the normal word.', spTie: 'It is a tie. Nobody is out.', spNextRound: 'Next round',
   spCivWin: 'The undercover was found!', spSpyWin: 'The undercover wins!', spSpies: 'Undercover', spCivWord: 'Normal word', spSpyWord: 'Undercover word',
   pkAgain: 'Play again', pkOppAgain: (n: string) => `${n} wants to play again!`, pkLeft: (n: string) => `${n} left.`,
+  sfReport: 'Report a player', sfClose: 'Close', sfOne: 'Report and block', sfSure: (n: string) => `Report ${n}? You will not see anything from them again.`, sfDone: 'Reported and blocked. Thank you.', sfFail: 'Blocked. The report could not be sent, check your internet.',
+  sfAgree: 'Play fair and be kind: offensive names, words or drawings are not allowed. By playing you accept the rules and the privacy policy.', sfPrivacy: 'Rules and privacy policy',
+  sfDelete: 'Delete my online data', sfDeleteS: 'This deletes your name, friend code, friends and weekly XP from the server. Your lessons and XP stay on this phone.', sfDeleted: 'Your online data was deleted.',
 };
 export type Strings = typeof en;
 
 const es: Strings = {
   learn: 'Aprender', review: 'Repasar', speak: 'Hablar', friends: 'Amigos', alarm: 'Alarma',
-  pathT: (lv) => `Ruta HSK ${lv}`, pathS: (w, u, d) => `${w} palabras en ${u} lecciones · ${d} hechas. Saca 80% para abrir la siguiente.`,
+  pathT: (lv) => `Ruta HSK ${levelName(lv)}`, pathS: (w, u, d) => `${w} palabras en ${u} lecciones · ${d} hechas. Saca 80% para abrir la siguiente.`,
   today: 'Hoy', goalDone: 'Listo por hoy. ¡Racha a salvo!', goalTodo: 'Termina una lección para mantener tu racha.',
   words: 'palabras', best: 'Mejor', locked: 'Bloqueada', listen: 'Escuchar', back: 'Atrás', next: 'Siguiente',
   practice: 'Empezar práctica', qMean: '¿Qué significa?', qHanzi: 'Elige los caracteres de',
@@ -159,6 +164,9 @@ const es: Strings = {
   spOut: (n) => `${n} queda fuera`, spWasSpy: '¡y era infiltrado!', spWasCiv: 'pero tenía la palabra normal.', spTie: 'Hay empate. Nadie queda fuera.', spNextRound: 'Siguiente ronda',
   spCivWin: '¡Descubrieron al infiltrado!', spSpyWin: '¡Gana el infiltrado!', spSpies: 'Infiltrado', spCivWord: 'Palabra normal', spSpyWord: 'Palabra del infiltrado',
   pkAgain: 'Jugar otra vez', pkOppAgain: (n) => `¡${n} quiere jugar otra vez!`, pkLeft: (n) => `${n} se fue.`,
+  sfReport: 'Denunciar a un jugador', sfClose: 'Cerrar', sfOne: 'Denunciar y bloquear', sfSure: (n) => `¿Denunciar a ${n}? No volverás a ver nada suyo.`, sfDone: 'Denunciado y bloqueado. Gracias.', sfFail: 'Bloqueado. No se pudo enviar la denuncia, revisa tu internet.',
+  sfAgree: 'Juega limpio y con respeto: no se permiten nombres, palabras ni dibujos ofensivos. Al jugar aceptas las reglas y la política de privacidad.', sfPrivacy: 'Reglas y política de privacidad',
+  sfDelete: 'Borrar mis datos en línea', sfDeleteS: 'Esto borra del servidor tu nombre, tu código, tus amigos y tus XP de la semana. Tus lecciones y XP siguen en este teléfono.', sfDeleted: 'Tus datos en línea se borraron.',
 };
 
 export const STRINGS: Record<Lang, Strings> = { en, es };

@@ -11,6 +11,10 @@
       "bundleIdentifier": "com.siyuan.xuezhongwen",
       "infoPlist": {
         "CFBundleAllowMixedLocalizations": true
+      },
+      "buildNumber": "1",
+      "config": {
+        "usesNonExemptEncryption": false
       }
     },
     "android": {
@@ -36,7 +40,8 @@
       [
         "expo-audio",
         {
-          "microphonePermission": "Allow 学中文 to use the microphone so you can practise speaking Chinese."
+          "microphonePermission": "Allow 学中文 to use the microphone so you can practise speaking Chinese.",
+          "enableBackgroundPlayback": false
         }
       ],
       "expo-router",
@@ -48,7 +53,9 @@
           ]
         }
       ],
-      "expo-localization"
+      "expo-localization",
+      "expo-asset",
+      "expo-status-bar"
     ],
     "scheme": "xuezhongwen",
     "locales": {

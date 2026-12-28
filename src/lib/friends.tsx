@@ -3,7 +3,8 @@ import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update }
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { AppState } from 'react-native';
 import { packUnits, ROUNDS, sharedUnits, unitCount, wordCount } from './duel';
-import { connect, createRoom, guarded, joinRoom, loadWins, Me, pkConfigured, roomError, Seat, serverNow, setReady, signIn } from './room';
+import { connect, createRoom, forgetUser, guarded, joinRoom, loadWins, Me, pkConfigured, roomError, Seat, serverNow, setReady, signIn } from './room';
+import { mask, useBlocked } from './safety';
 import { monday, useStore } from './store';
 
 // PK friends: who is online, and invitations. Rules: server/database.rules.json.
@@ -31,6 +32,8 @@ type Ctx = {
   saveName: (name: string) => Promise<void>;
   addFriend: (code: string) => Promise<boolean>;
   removeFriend: (uid: string) => void;
+  /** Deletes everything about me that is online. Lessons and XP stay on the phone. */
+  deleteOnline: () => Promise<boolean>;
   /** True when the invitation went out. */
   sendInvite: (f: Friend) => Promise<boolean>;
   inviteToParty: (f: Friend, pin: string) => Promise<boolean>;
@@ -45,7 +48,9 @@ const C = createContext<Ctx | null>(null);
 export function FriendsProvider({ children }: { children: React.ReactNode }) {
   const { s, t, ready } = useStore();
   const [me, setMe] = useState<Saved | null>(null);
-  const [ids, setIds] = useState<string[]>([]);
+  const [allIds, setIds] = useState<string[]>([]);
+  const blocked = useBlocked();
+  const ids = useMemo(() => allIds.filter((id) => !blocked.has(id)), [allIds, blocked]);
   const [users, setUsers] = useState<Record<string, User>>({});
   const [invites, setInvites] = useState<Invite[]>([]);
   const [seat, setSeat] = useState<PkSeat | null>(null);
@@ -75,7 +80,8 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     })().catch(() => {});
   }, []);
 
-  const saveName = async (name: string) => {
+  const saveName = async (typed: string) => {
+    const name = mask(typed);
     setBusy(true); setNotice('');
     try {
       const next = await guarded((async (): Promise<Saved> => {
@@ -136,7 +142,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     const u = users[id];
     // Someone who has not opened the app since Monday still has last week's number there.
     const xp = u.week && u.week.k >= monday() ? u.week.xp : 0;
-    return { ...u, uid: id, common: wordCount(sharedUnits(units, u.units)), lessons: unitCount(u.units), xp };
+    return { ...u, name: mask(u.name), uid: id, common: wordCount(sharedUnits(units, u.units)), lessons: unitCount(u.units), xp };
   }).sort((a, b) => Number(b.online) - Number(a.online) || a.name.localeCompare(b.name)), [ids, users, units]);
 
   // Invitations to me.
@@ -148,8 +154,8 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
       setInvites(all.map(([from, i]) => ({ from, name: '', wins: 0, ...i })));
     }, () => setInvites([]));
   }, [uid]);
-  const fresh = invites.filter((i) => users[i.from] && serverNow() - i.at < INVITE_MS).sort((a, b) => a.at - b.at)
-    .map((i) => ({ ...i, name: users[i.from].name, wins: users[i.from].wins }));
+  const fresh = invites.filter((i) => users[i.from] && !blocked.has(i.from) && serverNow() - i.at < INVITE_MS).sort((a, b) => a.at - b.at)
+    .map((i) => ({ ...i, name: mask(users[i.from].name), wins: users[i.from].wins }));
   useEffect(() => {
     if (!fresh.length) return;
     const id = setTimeout(() => redraw((n) => n + 1), Math.max(0, fresh[0].at + INVITE_MS - serverNow()) + 50);
@@ -240,10 +246,34 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     remove(ref(db, `friends/${me.uid}/${id}`)).catch(() => {});
   };
 
+  const deleteOnline = async () => {
+    setBusy(true); setNotice('');
+    let ok = false;
+    try {
+      const mine = me;
+      setMe(null); setSeat(null); // stops publishing my profile
+      if (mine) {
+        const { db } = connect();
+        await guarded((async () => {
+          await onDisconnect(ref(db, `users/${mine.uid}/online`)).cancel();
+          await Promise.all(allIds.flatMap((id) => [`friends/${id}/${mine.uid}`, `friends/${mine.uid}/${id}`, `invites/${id}/${mine.uid}`]).map((x) => remove(ref(db, x))));
+          await remove(ref(db, `codes/${mine.code}`));
+          await remove(ref(db, `users/${mine.uid}`));
+        })()).catch((e) => { setMe(mine); throw e; });
+        await AsyncStorage.removeItem(KEY);
+      }
+      await guarded(forgetUser());
+      setIds([]); setUsers({}); setInvites([]);
+      ok = true;
+    } catch (e) { failed(e); }
+    setBusy(false);
+    return ok;
+  };
+
   return (
     <C.Provider value={{
       me, friends, seat, notice, busy, invite: away ? null : fresh[0] ?? null,
-      clearNotice: () => setNotice(''), saveName, addFriend, removeFriend, sendInvite, inviteToParty, setInParty, accept,
+      clearNotice: () => setNotice(''), saveName, addFriend, removeFriend, deleteOnline, sendInvite, inviteToParty, setInParty, accept,
       decline: (i) => { if (me) dropInvite(me.uid, i.from); },
       leave: (room) => setSeat((x) => (x?.code === room ? null : x)),
     }}>{children}</C.Provider>

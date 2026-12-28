@@ -3,11 +3,13 @@ import { Keyboard, Pressable, ScrollView, StyleSheet, Text, TextInput, View } fr
 import { clearInk, drawChoices, DrawGame, drawOptions, dropInk, Ink, isMeaning, isWord, nextDrawing, Party, PartySeat, PICK_MS, quizPoints, ranking, sendInk, sendPick, sendQuizPoints, sendTry, setGame, TRY_MAX, watchInk, wipeInk } from '../lib/party';
 import { meaning } from '../lib/quiz';
 import { serverNow } from '../lib/room';
+import { useBlocked } from '../lib/safety';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 import { DrawBoard, ERASER, PENS } from './DrawBoard';
 import { Podium, RankLine } from './PartyRank';
 
+const NO_INK: Ink = {};
 const GRACE = 1000; // lets a guess from the last second arrive
 
 /** One player draws a word, the others guess it in characters or pinyin. The host's phone moves it on. */
@@ -19,7 +21,8 @@ export function PartyDraw({ party, game, seat, status, onQuit }: { party: Party;
   const [now, setNow] = useState(serverNow);
   const [box, setBox] = useState({ w: 0, h: 0 }); // the whole screen, smaller while the keyboard is open
   const [area, setArea] = useState({ w: 0, h: 0 }); // the space for the board
-  const [ink, setInk] = useState<Ink>({});
+  const [drawn, setInk] = useState<Ink>({});
+  const ink = useBlocked().has(game.turn) ? NO_INK : drawn;
   const [pen, setPen] = useState(0);
   const [text, setText] = useState('');
   const [note, setNote] = useState('');

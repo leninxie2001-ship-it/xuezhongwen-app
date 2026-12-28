@@ -1,17 +1,25 @@
 # 学中文 · Chinese learning app
 
-Expo (React Native) app for Android and iPhone: full HSK 1–6 word paths (about 5,000 words; HSK 1 in 15 themed
-units, HSK 2–6 in lessons of 10 words), each word with pinyin, English and Spanish meaning and an example
+Expo (React Native) app for Android and iPhone: word paths for the whole new HSK, levels 1–9 (10,896 words; HSK 1
+in 29 themed units, the rest in lessons of 10 words), each word with
+pinyin, English and Spanish meaning and an example
 sentence; flashcards with audio,
 quizzes, review of missed words, weekly friends ranking, live PK, group game rooms, quiz alarm, and
 speaking practice with pronunciation scores from Azure AI Speech.
 
 ## Content
 
-Word lists live in `content/hsk2.txt` … `content/hsk6.txt`, one word per line:
-`hanzi|pinyin|english|spanish|example|example English|example Spanish`. HSK 1 is in `src/lib/data.ts`.
-The headword lists follow the HSK 2.0 syllabus (word order by frequency); all meanings and examples were
-written for this app. After editing, run `node scripts/build-content.mjs` to regenerate `src/lib/content.ts`.
+The headword lists follow the new HSK syllabus (中文水平考试 HSK 考试大纲, published November 2025, in use since
+July 2026). `content/syllabus/hsk1.txt` … `hsk6.txt` and `hsk7-9.txt` hold its headwords per level in the official order.
+
+The lessons are in `content/hsk1.txt` … `content/hsk7.txt` (7 is the joint 7–9 band), one word per line:
+`hanzi|pinyin|english|spanish|example|example English|example Spanish`. A line `#zh|en|es` starts a named lesson.
+A word that the syllabus lists more than once (another reading or a later level) has one card, at its first level.
+All meanings and examples were written for this app. After editing, run `node scripts/build-content.mjs` to
+regenerate `src/lib/content.ts`.
+
+Progress is saved by lesson id. `src/lib/legacy.ts` keeps the lessons of the old HSK 2.0 course so that
+`src/lib/migrate.ts` can carry old progress over. If words move between lessons again, that needs a new migration.
 
 ## Languages
 
@@ -69,6 +77,13 @@ others join with a name, no friend code needed. Up to 30 players. The host can a
 The host's phone moves the game on, so it pauses while the host is offline and the room closes when the host leaves. Secret
 words are stored apart from the room (`partySecrets`), where each player can read only their own. The host's phone deals
 the words, so it can read them all. The drawing on screen is in `partyInk` and is deleted with each new turn. A room is good for 3 hours; after that its number can be used again. These rooms need the current `server/database.rules.json`.
+
+### Reporting, blocking and deleting data
+
+Names, clues and guesses pass a word filter (`src/lib/safety.ts`). Players can report and block from every room and from the
+Friends tab: blocks stay on the phone, reports go to `reports` in the database, which only the project owner can read, in the
+Firebase console. "Delete my online data" on the Friends tab removes the profile, friend code and friendships. The privacy policy
+is `public/privacy.html`; set its contact address before publishing. App Store steps are in `store/app-store.md` (Chinese).
 
 ## Turn on pronunciation scoring
 

@@ -1,22 +1,53 @@
-对|duì|correct; towards; to|correcto; hacia; para|你说得对。|You're right.|Tienes razón.
-过|guo|(experience particle)|(partícula de experiencia)|你去过中国吗？|Have you been to China?|¿Has ido a China?
+出现|chūxiàn|to appear|aparecer|问题出现了。|A problem came up.|Surgió un problema.
+使|shǐ|to make, to cause|hacer que|这个消息使他很高兴。|This news made him happy.|La noticia lo puso contento.
+表示|biǎoshì|to express, to show|expresar, mostrar|我表示感谢。|I'd like to express my thanks.|Quiero expresar mi agradecimiento.
+敢|gǎn|to dare|atreverse|我不敢一个人去。|I don't dare go alone.|No me atrevo a ir solo.
+低|dī|low|bajo|今天温度很低。|The temperature is low today.|Hoy la temperatura es baja.
+作用|zuòyòng|effect, function|efecto, función|这个药有什么作用？|What does this medicine do?|¿Para qué sirve esta medicina?
+祝|zhù|to wish|desear|祝你生日快乐！|Happy birthday to you!|¡Te deseo feliz cumpleaños!
+举行|jǔxíng|to hold (an event)|celebrar (un evento)|比赛在下午举行。|The match is held in the afternoon.|El partido se celebra por la tarde.
+多么|duōme|how (very)|qué (tan)|这里多么漂亮啊！|How beautiful it is here!|¡Qué bonito es esto!
+相同|xiāngtóng|the same|igual|我们的爱好相同。|We have the same hobbies.|Tenemos los mismos pasatiempos.
+学费|xuéfèi|tuition fee|matrícula, colegiatura|这所大学的学费不高。|This university's tuition is not high.|La matrícula de esta universidad no es cara.
+生|shēng|to give birth; raw|dar a luz; crudo|她生了一个女儿。|She gave birth to a daughter.|Dio a luz a una niña.
+城|chéng|city, town|ciudad|他每天进城上班。|He goes into the city to work every day.|Va a la ciudad a trabajar todos los días.
+获奖|huòjiǎng|to win a prize|ganar un premio|他的电影获奖了。|His film won an award.|Su película ganó un premio.
+身份证|shēnfènzhèng|ID card|documento de identidad|请出示您的身份证。|Please show your ID card.|Muestre su documento de identidad, por favor.
+远离|yuǎnlí|to stay away from|mantenerse alejado de|请远离危险的地方。|Please stay away from dangerous places.|Manténgase alejado de los lugares peligrosos.
+奖|jiǎng|prize, award|premio|她得了第一名的奖。|She won the first-place prize.|Ganó el premio del primer lugar.
+从中|cóngzhōng|from it, out of it|de ello, de ahí|我从中学到了很多。|I learned a lot from it.|Aprendí mucho de ello.
+快递|kuàidì|express delivery, parcel|envío exprés, paquete|你的快递到了。|Your parcel has arrived.|Llegó tu paquete.
+并|bìng|and, also; (not) at all|y además; (no) en absoluto|这件事并不难。|This isn't difficult at all.|Esto no es nada difícil.
+厨房|chúfáng|kitchen|cocina|妈妈在厨房做饭。|Mom is cooking in the kitchen.|Mamá cocina en la cocina.
+云|yún|cloud|nube|天上有很多云。|There are many clouds in the sky.|Hay muchas nubes en el cielo.
+鼻子|bízi|nose|nariz|大象的鼻子很长。|An elephant's nose is long.|La trompa del elefante es larga.
+帽子|màozi|hat|sombrero, gorra|你的帽子很好看。|Your hat looks nice.|Tu gorra se ve bien.
+街道|jiēdào|street|calle|这条街道很干净。|This street is clean.|Esta calle está limpia.
+眼镜|yǎnjìng|glasses|gafas, lentes|我的眼镜在哪儿？|Where are my glasses?|¿Dónde están mis lentes?
+葡萄|pútao|grape|uva|这些葡萄很甜。|These grapes are sweet.|Estas uvas son dulces.
+果汁|guǒzhī|fruit juice|jugo de fruta|我要一杯果汁。|I'd like a glass of juice.|Quiero un vaso de jugo.
+词语|cíyǔ|word, expression|palabra, expresión|这个词语是什么意思？|What does this expression mean?|¿Qué significa esta expresión?
+普通话|pǔtōnghuà|Mandarin (standard Chinese)|mandarín (chino estándar)|他的普通话说得很好。|He speaks Mandarin very well.|Habla muy bien el mandarín.
+乘客|chéngkè|passenger|pasajero|乘客们请注意安全。|Passengers, please mind your safety.|Pasajeros, cuiden su seguridad, por favor.
+教师|jiàoshī|teacher (profession)|docente|她是一名中学教师。|She is a middle school teacher.|Es docente de secundaria.
+千克|qiānkè|kilogram|kilogramo|这个箱子重二十千克。|This suitcase weighs twenty kilograms.|Esta maleta pesa veinte kilogramos.
+时间表|shíjiānbiǎo|schedule, timetable|horario, calendario|这是我们的考试时间表。|This is our exam schedule.|Este es nuestro horario de exámenes.
+表|biǎo|watch; form, table|reloj; formulario, tabla|请先填一下这张表。|Please fill in this form first.|Primero rellene este formulario, por favor.
+转|zhuǎn|to turn; to transfer; (zhuàn) to revolve|girar; transferir; (zhuàn) dar vueltas|到了路口向左转。|Turn left when you get to the intersection.|Al llegar al cruce, gira a la izquierda.
+换乘|huànchéng|to transfer (trains, buses)|hacer transbordo|在下一站换乘二号线。|Transfer to Line 2 at the next station.|Haga transbordo a la línea 2 en la próxima estación.
+支付|zhīfù|to pay (formal)|abonar, efectuar un pago|您可以用手机支付。|You can pay with your phone.|Puede abonar con el celular.
+准|zhǔn|accurate; to allow|exacto; permitir|这个手表走得很准。|This watch keeps accurate time.|Este reloj es muy exacto.
+改|gǎi|to change, to correct|modificar, corregir|会议改到星期五了。|The meeting has been moved to Friday.|La reunión se cambió al viernes.
 而|ér|and; but|y; pero|他聪明而努力。|He's smart and hardworking.|Es listo y trabajador.
-等|děng|to wait; etc.|esperar; etcétera|请等我一下。|Please wait for me.|Espérame un momento.
 与|yǔ|and; with|y; con|我与他是同学。|He and I are classmates.|Él y yo somos compañeros de clase.
 当|dāng|to serve as; when|ser, trabajar de; cuando|我想当老师。|I want to be a teacher.|Quiero ser profesor.
 之|zhī|of (literary)|de (literario)|三分之一|one third|un tercio
-以|yǐ|with; in order to|con; para|以后再说吧。|Let's talk about it later.|Lo hablamos después.
-起来|qǐlai|to get up; (start of action)|levantarse; (inicio de acción)|他笑起来了。|He started laughing.|Se echó a reír.
 死|sǐ|to die; extremely|morir; extremadamente|我饿死了！|I'm starving!|¡Me muero de hambre!
 却|què|but, yet|sin embargo|他很累，却不想休息。|He's tired yet doesn't want to rest.|Está cansado, pero no quiere descansar.
-生活|shēnghuó|life; to live|vida; vivir|我很喜欢这里的生活。|I really like life here.|Me gusta mucho la vida aquí.
-发生|fāshēng|to happen|suceder|发生了什么事？|What happened?|¿Qué pasó?
 不过|búguò|but, however|pero, sin embargo|这件衣服很好看，不过有点儿贵。|It looks nice, but it's a bit pricey.|Se ve bien, pero es algo cara.
 所有|suǒyǒu|all|todos|所有的人都到了。|Everyone has arrived.|Ya llegaron todos.
 情况|qíngkuàng|situation|situación|现在情况怎么样？|How's the situation now?|¿Cómo está la situación ahora?
-最后|zuìhòu|last, finally|último, finalmente|最后一个问题。|One last question.|Una última pregunta.
 成为|chéngwéi|to become|convertirse en|她成为了一名医生。|She became a doctor.|Se convirtió en médica.
-行|xíng|OK; capable|vale; capaz|行，没问题。|OK, no problem.|Vale, no hay problema.
 感觉|gǎnjué|to feel; feeling|sentir; sensación|我感觉有点儿冷。|I feel a bit cold.|Siento un poco de frío.
 继续|jìxù|to continue|continuar|请继续说。|Please go on.|Continúa, por favor.
 场|chǎng|(measure for events)|(clasificador de eventos)|昨天下了一场大雨。|There was a heavy rain yesterday.|Ayer cayó un aguacero.
@@ -27,22 +58,36 @@
 一切|yíqiè|everything|todo|一切都会好的。|Everything will be fine.|Todo va a salir bien.
 由|yóu|by; from|por; desde|这件事由我负责。|I'm responsible for this.|Yo me encargo de esto.
 任何|rènhé|any|cualquier|有任何问题都可以问我。|Ask me any questions.|Puedes preguntarme cualquier duda.
-安全|ānquán|safe; safety|seguro; seguridad|开车要注意安全。|Drive safely.|Conduce con cuidado.
+友情|yǒuqíng|friendship (feeling)|amistad (sentimiento)|他们的友情很深。|Their friendship is deep.|Su amistad es muy profunda.
+少见|shǎojiàn|rare, seldom seen|poco común|这种花在这里很少见。|This flower is rare here.|Esta flor es poco común aquí.
+说明书|shuōmíngshū|instructions, manual|manual de instrucciones|用之前先看说明书。|Read the instructions before using it.|Lee el manual de instrucciones antes de usarlo.
+赢得|yíngdé|to win, to gain|ganarse, obtener|他的努力赢得了大家的尊重。|His hard work won everyone's respect.|Su esfuerzo le ganó el respeto de todos.
+上门|shàngmén|to come to one's door|ir a domicilio|他们可以上门修空调。|They can come to your home to fix the air conditioner.|Pueden ir a domicilio a reparar el aire acondicionado.
+背包|bēibāo|backpack|mochila de viaje|他背着一个大背包去旅行。|He went traveling with a big backpack.|Se fue de viaje con una mochila grande.
+琴|qín|(stringed or keyboard instrument)|(instrumento de cuerda o teclado)|她每天练两个小时琴。|She practices her instrument two hours a day.|Practica su instrumento dos horas al día.
+吸|xī|to breathe in, to suck|aspirar, inhalar|深深地吸一口气。|Take a deep breath.|Inhala profundamente.
+美景|měijǐng|beautiful scenery|hermoso paisaje|山上的美景让人难忘。|The scenery on the mountain is unforgettable.|El hermoso paisaje de la montaña es inolvidable.
+人数|rénshù|number of people|número de personas|今年报名的人数更多。|More people signed up this year.|Este año el número de inscritos es mayor.
 结果|jiéguǒ|result|resultado|考试结果出来了。|The exam results are out.|Salieron los resultados del examen.
 完全|wánquán|completely|completamente|我完全同意。|I completely agree.|Estoy totalmente de acuerdo.
-发|fā|to send; to issue|enviar; emitir|我给你发了一个短信。|I sent you a text.|Te envié un mensaje.
 计划|jìhuà|plan; to plan|plan; planear|你有什么计划？|What are your plans?|¿Qué planes tienes?
-可是|kěshì|but|pero|我想去，可是没钱。|I want to go, but I have no money.|Quiero ir, pero no tengo dinero.
 连|lián|even; to connect|incluso; conectar|他连饭都没吃就走了。|He left without even eating.|Se fue sin siquiera comer.
-呀|ya|(exclamation particle)|(partícula exclamativa)|快来呀！|Come on, hurry!|¡Ven rápido!
 原因|yuányīn|reason|razón, causa|你迟到的原因是什么？|Why were you late?|¿Por qué llegaste tarde?
 消息|xiāoxi|news, message|noticia, mensaje|我有一个好消息。|I have good news.|Tengo una buena noticia.
-只要|zhǐyào|as long as|siempre que|只要努力，就能成功。|As long as you work hard, you'll succeed.|Si te esfuerzas, lo lograrás.
-干|gàn|to do|hacer|你在干什么？|What are you doing?|¿Qué estás haciendo?
 接受|jiēshòu|to accept|aceptar|我接受你的道歉。|I accept your apology.|Acepto tus disculpas.
 其中|qízhōng|among (which)|entre ellos|我有三个朋友，其中一个是中国人。|I have three friends; one is Chinese.|Tengo tres amigos; uno de ellos es chino.
 成功|chénggōng|success; to succeed|éxito; tener éxito|祝你成功！|Wishing you success!|¡Te deseo mucho éxito!
 甚至|shènzhì|even|incluso|他甚至不知道我的名字。|He doesn't even know my name.|Ni siquiera sabe mi nombre.
+普通|pǔtōng|ordinary, common|común, corriente|我只是一个普通人。|I'm just an ordinary person.|Solo soy una persona común.
+例子|lìzi|example|ejemplo|老师给我们举了一个例子。|The teacher gave us an example.|El profesor nos puso un ejemplo.
+登机|dēngjī|to board a plane|embarcar, abordar|我们八点开始登机。|We start boarding at eight.|Empezamos a embarcar a las ocho.
+大巴|dàbā|coach, bus|autocar, autobús grande|我们坐大巴去机场。|We're taking a coach to the airport.|Vamos al aeropuerto en autocar.
+首|shǒu|(measure word for songs, poems); first|(clasificador de canciones, poemas); primero|这首歌我听过很多遍。|I've listened to this song many times.|He escuchado esta canción muchas veces.
+加上|jiāshàng|to add on; plus the fact that|añadir; sumado a que|他很累，加上感冒，就没去。|He was tired, and with a cold on top, so he didn't go.|Estaba cansado y, sumado al resfriado, no fue.
+毕业生|bìyèshēng|graduate|graduado|今年的毕业生很多。|There are many graduates this year.|Este año hay muchos graduados.
+将要|jiāngyào|to be going to|estar por|他们将要离开这个城市。|They are going to leave this city.|Están por dejar esta ciudad.
+道|dào|(measure word for dishes, questions); road|(clasificador de platos, preguntas); camino|这道菜很好吃。|This dish is delicious.|Este plato está muy rico.
+暂停|zàntíng|to pause, to suspend|pausar, suspender|比赛因为下雨暂停了。|The match was suspended because of rain.|El partido se suspendió por la lluvia.
 拉|lā|to pull|jalar, tirar|请拉门。|Please pull the door.|Jale la puerta, por favor.
 肯定|kěndìng|certainly; to affirm|seguramente; afirmar|他肯定知道。|He certainly knows.|Seguro que lo sabe.
 当时|dāngshí|at that time|en aquel momento|当时我不在家。|I wasn't home at the time.|En ese momento no estaba en casa.
@@ -54,10 +99,8 @@
 支持|zhīchí|to support|apoyar|谢谢你的支持。|Thanks for your support.|Gracias por tu apoyo.
 掉|diào|to fall, to drop|caer|我的手机掉了。|I dropped my phone.|Se me cayó el teléfono.
 改变|gǎibiàn|to change|cambiar|我改变了主意。|I changed my mind.|Cambié de opinión.
-方法|fāngfǎ|method|método|学汉语有什么好方法？|What's a good way to learn Chinese?|¿Qué buen método hay para aprender chino?
 保证|bǎozhèng|to guarantee|garantizar|我保证明天不迟到。|I promise I won't be late tomorrow.|Te prometo que mañana no llego tarde.
 直接|zhíjiē|direct(ly)|directamente|你直接告诉我吧。|Just tell me directly.|Dímelo directamente.
-组织|zǔzhī|to organize; organization|organizar; organización|他组织了一次活动。|He organized an event.|Organizó una actividad.
 永远|yǒngyuǎn|forever|para siempre|我永远不会忘记你。|I'll never forget you.|Nunca te olvidaré.
 方面|fāngmiàn|aspect|aspecto|在这方面他很有经验。|He's experienced in this area.|Tiene mucha experiencia en este aspecto.
 也许|yěxǔ|perhaps|tal vez|也许明天会下雨。|Maybe it'll rain tomorrow.|Tal vez llueva mañana.
@@ -65,10 +108,18 @@
 考虑|kǎolǜ|to consider|considerar|让我考虑一下。|Let me think about it.|Déjame pensarlo.
 份|fèn|portion; copy|porción; copia|我要一份米饭。|One portion of rice, please.|Quiero una porción de arroz.
 提供|tígōng|to provide|proporcionar|宾馆提供早饭。|The hotel provides breakfast.|El hotel ofrece desayuno.
+垃圾|lājī|garbage|basura|请不要乱扔垃圾。|Please don't litter.|No tire basura, por favor.
+聚|jù|to get together|juntarse|我们周末聚一聚吧。|Let's get together this weekend.|Juntémonos el fin de semana.
+江|jiāng|river|río grande|江上有很多船。|There are many boats on the river.|Hay muchos barcos en el río.
+减轻|jiǎnqīng|to lighten, to ease|aliviar, aligerar|吃药可以减轻疼痛。|Medicine can ease the pain.|La medicina puede aliviar el dolor.
+午餐|wǔcān|lunch (formal)|almuerzo (formal)|公司提供免费午餐。|The company provides free lunch.|La empresa ofrece almuerzo gratis.
+卫生|wèishēng|hygiene; hygienic|higiene; higiénico|这家饭馆很卫生。|This restaurant is very hygienic.|Este restaurante es muy higiénico.
+通|tōng|to lead to; to get through|comunicar con; tener paso|电话打不通。|The call won't go through.|La llamada no entra, no hay comunicación.
+查看|chákàn|to check, to look over|revisar, consultar|请查看你的邮箱。|Please check your mailbox.|Revise su correo, por favor.
+北部|běibù|northern part|parte norte|中国北部冬天很冷。|Northern China is cold in winter.|El norte de China es frío en invierno.
+食堂|shítáng|canteen, cafeteria|comedor (escolar, de empresa)|我中午在食堂吃饭。|I eat in the canteen at noon.|Al mediodía como en el comedor.
 指|zhǐ|to point; finger|señalar; dedo|他指着地图说话。|He talked pointing at the map.|Habló señalando el mapa.
-精神|jīngshen|energetic; spirit|animado; espíritu|你今天很精神！|You look full of energy today!|¡Hoy te ves con mucha energía!
 使用|shǐyòng|to use|usar|请正确使用电梯。|Please use the elevator properly.|Use el ascensor correctamente.
-代表|dàibiǎo|to represent; representative|representar; representante|他代表我们班发言。|He spoke on behalf of our class.|Habló en nombre de nuestra clase.
 任务|rènwu|task|tarea, misión|我完成了任务。|I completed the task.|Cumplí la tarea.
 联系|liánxì|to contact|contactar|我们保持联系吧。|Let's keep in touch.|Mantengámonos en contacto.
 因此|yīncǐ|therefore|por lo tanto|他病了，因此没来。|He was sick, so he didn't come.|Estaba enfermo, por eso no vino.
@@ -79,48 +130,57 @@
 生命|shēngmìng|life (existence)|vida|生命很宝贵。|Life is precious.|La vida es valiosa.
 交|jiāo|to hand in; to make (friends)|entregar; hacer (amigos)|我交了很多中国朋友。|I've made many Chinese friends.|Hice muchos amigos chinos.
 全部|quánbù|all, whole|todo|我全部做完了。|I've finished everything.|Lo terminé todo.
-刚刚|gānggāng|just now|recién|他刚刚走。|He just left.|Se acaba de ir.
 正常|zhèngcháng|normal|normal|一切正常。|Everything is normal.|Todo normal.
 另外|lìngwài|in addition; other|además; otro|另外，我还想说一件事。|Also, I want to say one more thing.|Además, quiero decir otra cosa.
 血|xuè|blood|sangre|他的手流血了。|His hand is bleeding.|Le sangra la mano.
-挺|tǐng|quite, rather|bastante|这个电影挺好看的。|This movie is pretty good.|Esta película está bastante bien.
-好像|hǎoxiàng|to seem|parecer|他好像不太高兴。|He doesn't seem very happy.|Parece que no está muy contento.
 到底|dàodǐ|after all; on earth|al fin y al cabo; ¿de verdad?|你到底去不去？|Are you going or not?|¿Al final vas o no?
 感谢|gǎnxiè|to thank|agradecer|非常感谢你的帮助。|Thank you so much for your help.|Muchas gracias por tu ayuda.
-坚持|jiānchí|to persist|perseverar|学汉语要坚持。|Learning Chinese takes persistence.|Aprender chino requiere constancia.
 座|zuò|(measure for buildings, mountains)|(clasificador de edificios, montañas)|这座山很高。|This mountain is high.|Esta montaña es alta.
 技术|jìshù|technology, skill|tecnología, técnica|这家公司的技术很好。|This company's technology is good.|La tecnología de esta empresa es buena.
-往|wǎng|towards|hacia|往前走就到了。|Go straight ahead and you're there.|Sigue adelante y llegas.
 严重|yánzhòng|serious, severe|grave|他的病很严重。|His illness is serious.|Su enfermedad es grave.
-包括|bāokuò|to include|incluir|价格包括早饭。|The price includes breakfast.|El precio incluye el desayuno.
+心|xīn|heart, mind|corazón, mente|他的心很好。|He has a good heart.|Tiene buen corazón.
+发出|fāchū|to send out, to give off|emitir, enviar|冰箱发出奇怪的声音。|The fridge is making a strange noise.|El refrigerador emite un ruido extraño.
+南部|nánbù|southern part|parte sur|他的老家在南部。|His hometown is in the south.|Su tierra natal está en la parte sur.
+各地|gèdì|various places|distintos lugares|游客来自世界各地。|The tourists come from all over the world.|Los turistas vienen de distintos lugares del mundo.
+提到|tídào|to mention|mencionar|她常常提到你。|She often mentions you.|Ella te menciona a menudo.
+打败|dǎbài|to defeat|derrotar|我们队打败了他们。|Our team defeated them.|Nuestro equipo los derrotó.
+厂|chǎng|factory|fábrica|这家厂生产自行车。|This factory makes bicycles.|Esta fábrica produce bicicletas.
+笔试|bǐshì|written exam|examen escrito|笔试以后还有面试。|After the written exam there is also an interview.|Después del examen escrito hay una entrevista.
+网页|wǎngyè|web page|página web|这个网页打不开。|This web page won't open.|Esta página web no se abre.
+最终|zuìzhōng|final; in the end|final; al final|他们最终同意了。|They agreed in the end.|Al final aceptaron.
 原来|yuánlái|originally; so it turns out|originalmente; resulta que|原来是你！|Oh, it's you!|¡Ah, eras tú!
 光|guāng|light; only; used up|luz; solo; agotado|钱都花光了。|All the money's spent.|Se gastó todo el dinero.
 法律|fǎlǜ|law|ley|每个人都要遵守法律。|Everyone must obey the law.|Todos deben respetar la ley.
 父亲|fùqīn|father|padre|我父亲是工程师。|My father is an engineer.|Mi padre es ingeniero.
 并且|bìngqiě|and, moreover|y además|他会说汉语，并且说得很好。|He speaks Chinese, and well too.|Habla chino, y además muy bien.
-收|shōu|to receive|recibir|你收到我的信了吗？|Did you get my letter?|¿Recibiste mi carta?
 社会|shèhuì|society|sociedad|社会在不断发展。|Society keeps developing.|La sociedad avanza sin parar.
 证明|zhèngmíng|to prove; certificate|demostrar; certificado|你能证明吗？|Can you prove it?|¿Puedes demostrarlo?
 记者|jìzhě|journalist|periodista|她是一名记者。|She's a journalist.|Ella es periodista.
 底|dǐ|bottom|fondo|杯子底有一点儿水。|There's a little water at the bottom of the cup.|Hay un poco de agua en el fondo del vaso.
 确实|quèshí|indeed|de verdad|这个菜确实好吃。|This dish really is good.|Este plato de verdad está rico.
+到来|dàolái|to arrive (seasons, moments)|llegar (época, momento)|春天到来了。|Spring has arrived.|Ha llegado la primavera.
+路过|lùguò|to pass by|pasar por|我每天路过那家书店。|I pass by that bookstore every day.|Paso por esa librería todos los días.
+十字路口|shízì lùkǒu|crossroads|cruce de caminos|在十字路口向右转。|Turn right at the crossroads.|En el cruce, gira a la derecha.
+队长|duìzhǎng|team captain|capitán del equipo|他是足球队的队长。|He is the captain of the soccer team.|Es el capitán del equipo de fútbol.
+早餐|zǎocān|breakfast (formal)|desayuno (formal)|房费包括早餐。|Breakfast is included in the room price.|El precio de la habitación incluye el desayuno.
+转发|zhuǎnfā|to forward, to repost|reenviar, compartir|请把这封邮件转发给我。|Please forward this e-mail to me.|Reenvíame este correo, por favor.
+话剧|huàjù|stage play|obra de teatro|我们昨晚看了一场话剧。|We watched a play last night.|Anoche vimos una obra de teatro.
+网址|wǎngzhǐ|web address|dirección web|请把网址发给我。|Please send me the web address.|Envíame la dirección web, por favor.
+此次|cǐ cì|this time (formal)|esta ocasión (formal)|此次活动很成功。|This event was a success.|La actividad de esta ocasión fue un éxito.
+道路|dàolù|road, path|camino, vía|前面的道路很窄。|The road ahead is narrow.|El camino de adelante es estrecho.
 不管|bùguǎn|no matter|no importa|不管多忙，他都去锻炼。|No matter how busy, he exercises.|Por ocupado que esté, hace ejercicio.
-受到|shòudào|to receive (praise, etc.)|recibir|他受到了老师的表扬。|He was praised by the teacher.|Recibió elogios del profesor.
-发展|fāzhǎn|to develop; development|desarrollar; desarrollo|这个城市发展得很快。|This city is developing quickly.|Esta ciudad se desarrolla rápido.
 谈|tán|to talk|hablar, conversar|我们谈谈吧。|Let's talk.|Hablemos.
 至少|zhìshǎo|at least|al menos|至少需要三天。|It takes at least three days.|Se necesitan al menos tres días.
 解释|jiěshì|to explain|explicar|请你解释一下。|Please explain.|Explícalo, por favor.
 负责|fùzé|to be responsible for|ser responsable de|谁负责这件事？|Who's in charge of this?|¿Quién es responsable de esto?
 首先|shǒuxiān|first of all|primero|首先，我要谢谢大家。|First, I want to thank everyone.|Primero, quiero agradecer a todos.
 理解|lǐjiě|to understand|comprender|我理解你的意思。|I understand what you mean.|Entiendo lo que quieres decir.
-报道|bàodào|to report; news report|informar; reportaje|报纸报道了这件事。|The newspaper reported this.|El periódico informó sobre esto.
 安排|ānpái|to arrange; plan|organizar; plan|明天的工作我已经安排好了。|I've arranged tomorrow's work.|Ya organicé el trabajo de mañana.
 梦|mèng|dream|sueño|我昨天做了一个梦。|I had a dream last night.|Anoche tuve un sueño.
 重新|chóngxīn|again, anew|de nuevo|请重新写一遍。|Please write it again.|Escríbelo de nuevo, por favor.
 幸福|xìngfú|happy; happiness|feliz; felicidad|祝你们幸福！|Wishing you happiness!|¡Que sean felices!
 自然|zìrán|nature; natural|naturaleza; natural|我喜欢大自然。|I love nature.|Me encanta la naturaleza.
 责任|zérèn|responsibility|responsabilidad|这是我的责任。|This is my responsibility.|Es mi responsabilidad.
-试|shì|to try|probar|我可以试试这件衣服吗？|Can I try on this clothing?|¿Puedo probarme esta ropa?
 弄|nòng|to do, to make|hacer, arreglar|我把电脑弄坏了。|I broke the computer.|Estropeé la computadora.
 赢|yíng|to win|ganar|我们赢了！|We won!|¡Ganamos!
 满|mǎn|full|lleno|杯子满了。|The cup is full.|El vaso está lleno.
@@ -128,6 +188,16 @@
 许多|xǔduō|many|muchos|我有许多朋友。|I have many friends.|Tengo muchos amigos.
 压力|yālì|pressure, stress|presión, estrés|最近工作压力很大。|Work has been stressful lately.|Últimamente hay mucha presión en el trabajo.
 由于|yóuyú|due to|debido a|由于下雨，比赛推迟了。|Due to rain, the match was postponed.|Debido a la lluvia, se aplazó el partido.
+老是|lǎoshì|always (complaint)|siempre (queja)|他老是忘记带钥匙。|He's always forgetting his keys.|Siempre se le olvidan las llaves.
+节假日|jiéjiàrì|holidays and festivals|días festivos y feriados|节假日银行不上班。|Banks are closed on public holidays.|Los bancos no abren los días festivos.
+收费|shōufèi|to charge a fee|cobrar una tarifa|这个停车场不收费。|This parking lot is free of charge.|Este estacionamiento no cobra.
+使馆|shǐguǎn|embassy|embajada|他去使馆办签证。|He went to the embassy to get a visa.|Fue a la embajada a tramitar la visa.
+推出|tuīchū|to launch, to release|lanzar (un producto)|公司推出了一款新手机。|The company launched a new phone.|La empresa lanzó un nuevo celular.
+之中|zhīzhōng|in the midst of, among (formal)|en medio de, dentro de|他是三人之中最高的。|He is the tallest of the three.|Es el más alto de los tres.
+男性|nánxìng|male (sex)|varón, sexo masculino|这种病多见于男性。|This illness is more common in men.|Esta enfermedad es más común en los varones.
+既|jì|both (… and …)|tanto (… como …)|她既聪明又努力。|She is both smart and hardworking.|Es tanto inteligente como trabajadora.
+坏处|huàichù|harm, disadvantage|perjuicio, desventaja|抽烟有很多坏处。|Smoking does a lot of harm.|Fumar tiene muchos perjuicios.
+身|shēn|body; (measure word for outfits)|cuerpo; (clasificador de trajes)|他买了一身新衣服。|He bought a new outfit.|Se compró un conjunto de ropa nuevo.
 母亲|mǔqīn|mother|madre|我母亲是医生。|My mother is a doctor.|Mi madre es médica.
 放弃|fàngqì|to give up|rendirse, abandonar|不要放弃！|Don't give up!|¡No te rindas!
 意见|yìjiàn|opinion; objection|opinión; objeción|你有什么意见？|What's your opinion?|¿Qué opinas?
@@ -137,13 +207,21 @@
 深|shēn|deep|profundo|这条河很深。|This river is deep.|Este río es profundo.
 各|gè|each|cada|各位同学，早上好！|Good morning, everyone!|¡Buenos días a todos!
 仍然|réngrán|still|todavía|他仍然住在那里。|He still lives there.|Todavía vive allí.
-值得|zhíde|to be worth|valer la pena|这本书值得一看。|This book is worth reading.|Este libro vale la pena.
+值得|zhídé|to be worth|valer la pena|这本书值得一看。|This book is worth reading.|Este libro vale la pena.
+期末|qīmò|end of term|fin de curso|期末考试快到了。|Final exams are coming up.|Se acercan los exámenes finales.
+少数|shǎoshù|a small number, minority|minoría, unos pocos|只有少数人知道这件事。|Only a small number of people know this.|Solo unos pocos saben de esto.
+女性|nǚxìng|female, woman|mujer, sexo femenino|这本书的读者多数是女性。|Most readers of this book are women.|La mayoría de los lectores de este libro son mujeres.
+起到|qǐdào|to play (a role), to have (an effect)|desempeñar (un papel), surtir (efecto)|这种药起到了作用。|This medicine had an effect.|Esta medicina surtió efecto.
+无法|wúfǎ|unable to|no poder, ser imposible|我无法回答这个问题。|I am unable to answer this question.|Me es imposible responder a esta pregunta.
+大量|dàliàng|a large amount of|gran cantidad de|他读了大量的书。|He has read a large number of books.|Ha leído una gran cantidad de libros.
+扫码|sǎomǎ|to scan a QR code|escanear un código|你可以扫码付款。|You can scan the code to pay.|Puedes pagar escaneando el código.
+作家|zuòjiā|writer|escritor|他想当一名作家。|He wants to be a writer.|Quiere ser escritor.
+今后|jīnhòu|from now on|de ahora en adelante|今后我会更努力。|I will work harder from now on.|De ahora en adelante me esforzaré más.
+少年|shàonián|teenager, young boy|adolescente|那个少年跑得真快。|That teenage boy runs really fast.|Ese adolescente corre rapidísimo.
 经历|jīnglì|experience; to go through|experiencia; vivir|这是一次难忘的经历。|It was an unforgettable experience.|Fue una experiencia inolvidable.
 讨论|tǎolùn|to discuss|discutir, debatir|我们讨论了这个问题。|We discussed this issue.|Debatimos este tema.
 超过|chāoguò|to exceed|superar|温度超过了三十度。|The temperature passed thirty degrees.|La temperatura superó los treinta grados.
 假|jiǎ|fake, false|falso|这是假的。|This is fake.|Esto es falso.
-后来|hòulái|later, afterwards|después, más tarde|后来我们成了好朋友。|Later we became good friends.|Después nos hicimos buenos amigos.
-嘴|zuǐ|mouth|boca|张开嘴。|Open your mouth.|Abre la boca.
 地址|dìzhǐ|address|dirección|请告诉我你的地址。|Please tell me your address.|Dime tu dirección, por favor.
 无论|wúlùn|no matter|no importa|无论怎样，我都支持你。|Whatever happens, I support you.|Pase lo que pase, te apoyo.
 紧张|jǐnzhāng|nervous|nervioso|考试前我很紧张。|I'm nervous before exams.|Me pongo nervioso antes de los exámenes.
@@ -160,18 +238,36 @@
 困难|kùnnan|difficulty; difficult|dificultad; difícil|有困难就告诉我。|Tell me if you have difficulties.|Si tienes dificultades, dímelo.
 专业|zhuānyè|major (subject); professional|carrera; profesional|你学什么专业？|What's your major?|¿Qué carrera estudias?
 难道|nándào|could it be that…?|¿acaso…?|难道你不知道吗？|Don't you know?|¿Acaso no lo sabes?
+茶叶|cháyè|tea leaves|hojas de té|他送给我一盒茶叶。|He gave me a box of tea leaves.|Me regaló una caja de té en hojas.
+办事|bànshì|to run errands, to get things done|hacer gestiones|我去市里办事。|I'm going into the city to run errands.|Voy a la ciudad a hacer unas gestiones.
+等到|děngdào|by the time, wait until|esperar hasta, cuando|等到他来了，我们再走。|Let's wait until he comes before we leave.|Esperemos hasta que llegue y luego nos vamos.
+约|yuē|to arrange to meet; about|quedar, citarse; aproximadamente|我约了朋友去看电影。|I've arranged to see a movie with a friend.|Quedé con un amigo para ir al cine.
+高于|gāoyú|to be higher than|ser superior a|今年的收入高于去年。|This year's income is higher than last year's.|Los ingresos de este año son superiores a los del año pasado.
+公路|gōnglù|highway|carretera|这条公路通往海边。|This highway leads to the seaside.|Esta carretera lleva a la playa.
+气温|qìwēn|air temperature|temperatura del aire|今天最高气温三十度。|Today's highest temperature is thirty degrees.|La temperatura máxima de hoy es de treinta grados.
+之前|zhīqián|before, prior to (formal)|antes de, previo a|睡觉之前别喝咖啡。|Don't drink coffee before going to bed.|No tomes café antes de dormir.
+末|mò|end, final part|final, fin|他三月末回国。|He is going back home at the end of March.|Regresa a su país a fines de marzo.
+列|liè|row; (measure word for trains)|hilera; (clasificador de trenes)|这列火车开往北京。|This train is bound for Beijing.|Este tren va a Pekín.
 规定|guīdìng|rule; to stipulate|regla; estipular|学校规定不能带手机。|School rules forbid phones.|La escuela prohíbe traer teléfonos.
 于是|yúshì|so, thereupon|así que, entonces|天黑了，于是我们回家了。|It got dark, so we went home.|Oscureció, así que volvimos a casa.
 正确|zhèngquè|correct|correcto|你的答案是正确的。|Your answer is correct.|Tu respuesta es correcta.
 爱情|àiqíng|romantic love|amor (romántico)|这是一个关于爱情的故事。|This is a love story.|Es una historia de amor.
-群|qún|group, crowd|grupo, multitud|一群孩子在玩。|A group of kids is playing.|Un grupo de niños está jugando.
 够|gòu|enough|suficiente|钱够不够？|Is there enough money?|¿Alcanza el dinero?
 火|huǒ|fire|fuego|小心火！|Watch out for fire!|¡Cuidado con el fuego!
-方向|fāngxiàng|direction|dirección|你走错方向了。|You're going the wrong way.|Vas en la dirección equivocada.
 市场|shìchǎng|market|mercado|我去市场买菜。|I go to the market for groceries.|Voy al mercado a comprar verduras.
 教育|jiàoyù|education; to educate|educación; educar|父母很重视教育。|Parents value education highly.|Los padres valoran mucho la educación.
 取|qǔ|to take, to get|sacar, recoger|我去银行取钱。|I'm going to the bank to withdraw money.|Voy al banco a sacar dinero.
 危险|wēixiǎn|dangerous; danger|peligroso; peligro|这里很危险。|It's dangerous here.|Aquí es peligroso.
+全球|quánqiú|the whole world, global|mundial, global|这个问题影响全球。|This problem affects the whole world.|Este problema tiene un impacto global.
+环保|huánbǎo|environmental protection; eco-friendly|protección ambiental; ecológico|骑自行车又健康又环保。|Cycling is both healthy and eco-friendly.|Andar en bicicleta es saludable y ecológico.
+汽水|qìshuǐ|soda, soft drink|refresco, gaseosa|孩子们都想喝汽水。|The kids all want soda.|Todos los niños quieren refresco.
+叫作|jiàozuò|to be known as|denominarse|这种茶叫作龙井。|This tea is known as Longjing.|Este té se denomina Longjing.
+答|dá|to answer (a question)|contestar (una pregunta)|这道题我不会答。|I can't answer this question.|No sé contestar esta pregunta.
+再说|zàishuō|besides; to talk about it later|además; hablarlo después|太晚了，明天再说吧。|It's late, let's talk about it tomorrow.|Es tarde, lo hablamos mañana.
+费|fèi|fee; to consume, to cost (effort)|tarifa; gastar, costar (esfuerzo)|这个工作很费时间。|This work takes a lot of time.|Este trabajo lleva mucho tiempo.
+钢琴|gāngqín|piano|piano|她从五岁开始学钢琴。|She has been learning piano since she was five.|Estudia piano desde los cinco años.
+土|tǔ|earth, soil; unfashionable|tierra; anticuado|花要种在土里。|Flowers should be planted in soil.|Las flores se plantan en la tierra.
+用来|yònglái|to be used for|usarse para|这个盒子用来放笔。|This box is used for holding pens.|Esta caja se usa para guardar bolígrafos.
 管理|guǎnlǐ|to manage|gestionar, administrar|他负责管理这个公司。|He manages this company.|Él se encarga de administrar la empresa.
 乱|luàn|messy|desordenado|你的房间太乱了。|Your room is too messy.|Tu cuarto está muy desordenado.
 适合|shìhé|to suit|ser adecuado para|这个工作很适合你。|This job suits you.|Este trabajo te va muy bien.
@@ -192,15 +288,23 @@
 推|tuī|to push|empujar|请推门。|Please push the door.|Empuje la puerta, por favor.
 刀|dāo|knife|cuchillo|小心，这把刀很快。|Careful, this knife is sharp.|Cuidado, este cuchillo está afilado.
 科学|kēxué|science; scientific|ciencia; científico|他对科学很感兴趣。|He's very interested in science.|Le interesa mucho la ciencia.
+加油|jiāyóu|to refuel; come on!|echar gasolina; ¡ánimo!|加油！你一定行！|Come on! You can do it!|¡Ánimo! ¡Tú puedes!
+期|qī|period; issue (of a magazine)|periodo; número (de una revista)|这期杂志很好看。|This issue of the magazine is good.|Este número de la revista está muy bueno.
+中年|zhōngnián|middle age|mediana edad|来的是一位中年男人。|A middle-aged man came.|Vino un hombre de mediana edad.
+厨师|chúshī|chef, cook|cocinero, chef|他爸爸是一名厨师。|His dad is a chef.|Su papá es cocinero.
+做法|zuòfǎ|way of doing; recipe|modo de hacer; receta|这个菜的做法很简单。|This dish is very simple to make.|La receta de este plato es muy sencilla.
+整|zhěng|whole; exactly, sharp|entero; en punto|他睡了一整天。|He slept the whole day.|Durmió un día entero.
+目的地|mùdìdì|destination|destino (lugar)|我们终于到了目的地。|We finally reached our destination.|Por fin llegamos a nuestro destino.
+全|quán|whole, complete|entero, completo|我们全家都去了。|Our whole family went.|Fue toda la familia entera.
+咳|ké|to cough|toser|他昨晚咳了一夜。|He coughed all night.|Anoche tosió toda la noche.
+晚安|wǎn’ān|good night|buenas noches (al dormir)|晚安，明天见。|Good night, see you tomorrow.|Buenas noches, hasta mañana.
 心情|xīnqíng|mood|estado de ánimo|今天我心情很好。|I'm in a good mood today.|Hoy estoy de buen humor.
 标准|biāozhǔn|standard|estándar|他的普通话很标准。|His Mandarin is very standard.|Su mandarín es muy correcto.
 职业|zhíyè|occupation|profesión|你的职业是什么？|What's your occupation?|¿Cuál es tu profesión?
 精彩|jīngcǎi|wonderful, brilliant|estupendo, brillante|昨天的比赛很精彩。|Yesterday's match was brilliant.|El partido de ayer fue estupendo.
-范围|fànwéi|scope, range|alcance, rango|考试范围是第一到第五课。|The exam covers lessons one to five.|El examen abarca de la lección uno a la cinco.
 速度|sùdù|speed|velocidad|车的速度太快了。|The car is going too fast.|El coche va demasiado rápido.
 实在|shízài|really, truly|de verdad|我实在太累了。|I'm really exhausted.|De verdad estoy agotado.
 效果|xiàoguǒ|effect, result|efecto, resultado|这个方法效果很好。|This method works well.|Este método da buenos resultados.
-遍|biàn|time (from start to finish)|vez (completa)|这本书我看了三遍。|I've read this book three times.|He leído este libro tres veces.
 经济|jīngjì|economy|economía|中国经济发展很快。|China's economy is growing fast.|La economía china crece rápido.
 按照|ànzhào|according to|según, de acuerdo con|请按照老师说的做。|Do as the teacher said.|Haz lo que dijo el profesor.
 反对|fǎnduì|to oppose|oponerse|我反对这个计划。|I'm against this plan.|Me opongo a este plan.
@@ -210,11 +314,20 @@
 醒|xǐng|to wake up|despertarse|我六点就醒了。|I woke up at six.|Me desperté a las seis.
 讨厌|tǎoyàn|to dislike|odiar, detestar|我讨厌下雨天。|I hate rainy days.|Odio los días de lluvia.
 输|shū|to lose (a game)|perder (un partido)|我们输了比赛。|We lost the match.|Perdimos el partido.
-咱们|zánmen|we (incl. listener)|nosotros (incluye al oyente)|咱们一起去吧。|Let's go together.|Vamos juntos.
 否则|fǒuzé|otherwise|de lo contrario|快走，否则要迟到了。|Hurry, or we'll be late.|Date prisa, si no llegaremos tarde.
 免费|miǎnfèi|free (of charge)|gratis|这个博物馆免费参观。|This museum is free.|La entrada a este museo es gratis.
 动作|dòngzuò|movement, action|movimiento|这个动作很难。|This move is hard.|Este movimiento es difícil.
 俩|liǎ|two (people)|los dos|我们俩是好朋友。|We two are good friends.|Los dos somos buenos amigos.
+体重|tǐzhòng|body weight|peso corporal|我的体重增加了两公斤。|I have put on two kilos.|Mi peso aumentó dos kilos.
+入住|rùzhù|to check in, to move in|registrarse, alojarse|我们下午三点可以入住酒店。|We can check in to the hotel at three.|Podemos registrarnos en el hotel a las tres de la tarde.
+体检|tǐjiǎn|physical examination|chequeo médico|公司每年组织体检。|The company arranges a checkup every year.|La empresa organiza un chequeo médico cada año.
+办公|bàngōng|to do office work|trabajar en la oficina|他今天在家办公。|He is working from home today.|Hoy trabaja desde casa.
+气|qì|air, gas; to be angry|aire, gas; enojarse|车胎没气了。|The tire has no air in it.|La llanta no tiene aire.
+歌手|gēshǒu|singer|cantante|他是我最喜欢的歌手。|He is my favorite singer.|Es mi cantante favorito.
+景区|jǐngqū|scenic area|zona turística|景区早上八点开门。|The scenic area opens at eight.|La zona turística abre a las ocho.
+高价|gāojià|high price|precio alto|这幅画卖出了高价。|The painting sold at a high price.|El cuadro se vendió a un precio alto.
+想法|xiǎngfǎ|idea, opinion|idea, opinión|你的想法很有意思。|Your idea is very interesting.|Tu idea es muy interesante.
+中餐|zhōngcān|Chinese food (cuisine)|cocina china|你会做中餐吗？|Can you cook Chinese food?|¿Sabes preparar cocina china?
 增加|zēngjiā|to increase|aumentar|学生人数增加了。|The number of students has increased.|Aumentó el número de estudiantes.
 著名|zhùmíng|famous|famoso|他是一位著名的作家。|He's a famous writer.|Es un escritor famoso.
 拒绝|jùjué|to refuse|rechazar|他拒绝了我的邀请。|He declined my invitation.|Rechazó mi invitación.
@@ -225,15 +338,21 @@
 麻烦|máfan|trouble; to bother|problema; molestar|麻烦你帮我一下。|Sorry to trouble you, could you help?|¿Te molesto un momento para que me ayudes?
 申请|shēnqǐng|to apply|solicitar|我申请了一个工作。|I applied for a job.|Solicité un trabajo.
 演出|yǎnchū|performance; to perform|función; actuar|今晚有一场演出。|There's a performance tonight.|Esta noche hay una función.
-猪|zhū|pig|cerdo|猪肉很好吃。|Pork is tasty.|La carne de cerdo está rica.
+定|dìng|to decide, to set|fijar, decidir|开会的时间定了吗？|Has the meeting time been set?|¿Ya se fijó la hora de la reunión?
+差点儿|chàdiǎnr|almost, nearly|casi, por poco|我今天差点儿迟到。|I was almost late today.|Hoy por poco llego tarde.
+线下|xiànxià|offline, in person|presencial, fuera de internet|我更喜欢线下上课。|I prefer in-person classes.|Prefiero las clases presenciales.
+下降|xiàjiàng|to decline, to go down|descender, disminuir|这个月的销量下降了。|Sales went down this month.|Las ventas disminuyeron este mes.
+西部|xībù|western part|parte oeste|西部有很多高山。|There are many high mountains in the west.|En la parte oeste hay muchas montañas altas.
+健身|jiànshēn|to work out|hacer ejercicio, entrenar|他每天下班后去健身。|He works out after work every day.|Todos los días entrena después del trabajo.
+教学|jiàoxué|teaching|enseñanza|这位老师的教学方法很好。|This teacher's teaching methods are good.|Los métodos de enseñanza de este profesor son buenos.
+奖学金|jiǎngxuéjīn|scholarship|beca|他拿到了学校的奖学金。|He got a scholarship from the school.|Obtuvo una beca de la escuela.
+小组|xiǎozǔ|group (small)|grupo pequeño|我们分小组讨论吧。|Let's discuss in small groups.|Discutamos en grupos pequeños.
+值|zhí|to be worth|valer|这块手表值很多钱。|This watch is worth a lot of money.|Este reloj vale mucho dinero.
 竞争|jìngzhēng|competition; to compete|competencia; competir|现在工作竞争很大。|Job competition is fierce now.|Ahora hay mucha competencia laboral.
 估计|gūjì|to estimate, to reckon|calcular, suponer|我估计他不会来了。|I reckon he won't come.|Supongo que no vendrá.
 失败|shībài|to fail; failure|fracasar; fracaso|失败是成功之母。|Failure is the mother of success.|El fracaso es la madre del éxito.
 世纪|shìjì|century|siglo|这座桥有一个世纪了。|This bridge is a century old.|Este puente tiene un siglo.
-制造|zhìzào|to manufacture|fabricar|这台机器是中国制造的。|This machine is made in China.|Esta máquina es de fabricación china.
 不得不|bùdébù|have to|no tener más remedio que|下雨了，我不得不回家。|It rained, so I had to go home.|Llovió y tuve que volver a casa.
-当地|dāngdì|local|local|我们尝了当地的菜。|We tried the local food.|Probamos la comida local.
-大概|dàgài|probably; roughly|probablemente; aproximadamente|他大概不来了。|He probably isn't coming.|Probablemente no venga.
 允许|yǔnxǔ|to allow|permitir|这里不允许拍照。|Photos aren't allowed here.|Aquí no se permite tomar fotos.
 教授|jiàoshòu|professor|profesor universitario|他是大学教授。|He's a university professor.|Es profesor universitario.
 顿|dùn|(measure for meals)|(clasificador de comidas)|我请你吃一顿饭。|Let me treat you to a meal.|Te invito a comer.
@@ -244,27 +363,41 @@
 停止|tíngzhǐ|to stop|detener, parar|雨停止了。|The rain stopped.|Dejó de llover.
 提醒|tíxǐng|to remind|recordar (a alguien)|请提醒我明天开会。|Please remind me about tomorrow's meeting.|Recuérdame la reunión de mañana.
 演员|yǎnyuán|actor|actor, actriz|她是一个有名的演员。|She's a famous actress.|Es una actriz famosa.
-态度|tàidu|attitude|actitud|他的学习态度很好。|He has a good attitude to study.|Tiene buena actitud en los estudios.
+态度|tàidù|attitude|actitud|他的学习态度很好。|He has a good attitude to study.|Tiene buena actitud en los estudios.
 周围|zhōuwéi|surroundings|alrededor|学校周围有很多商店。|There are many shops around the school.|Hay muchas tiendas alrededor de la escuela.
-丢|diū|to lose|perder|我把钥匙丢了。|I lost my keys.|Perdí las llaves.
 复杂|fùzá|complicated|complicado|这个问题很复杂。|This problem is complicated.|Este problema es complicado.
-表达|biǎodá|to express|expresar|我不知道怎么表达。|I don't know how to express it.|No sé cómo expresarlo.
 数字|shùzì|number, digit|número, cifra|请写下这些数字。|Please write down these numbers.|Escribe estos números, por favor.
 邀请|yāoqǐng|to invite; invitation|invitar; invitación|谢谢你的邀请。|Thanks for the invitation.|Gracias por la invitación.
+图|tú|picture, chart|imagen, gráfico|请看图回答问题。|Look at the picture and answer the questions.|Mire la imagen y responda las preguntas.
+烟|yān|smoke; cigarette|humo; cigarrillo|这里不能抽烟。|You can't smoke here.|Aquí no se puede fumar cigarrillos.
+日子|rìzi|day; life|día; vida cotidiana|今天是个特别的日子。|Today is a special day.|Hoy es un día especial.
+性|xìng|nature, -ness (suffix); sex|carácter, -idad (sufijo); sexo|安全性是最重要的。|Safety is the most important thing.|La seguridad es lo más importante.
+熟|shú|familiar; ripe; cooked|conocido; maduro; cocido|我跟他不太熟。|I don't know him very well.|No lo conozco muy bien.
+证|zhèng|certificate, card (suffix)|certificado, carné (sufijo)|我的学生证丢了。|I lost my student card.|Perdí mi carné de estudiante.
+期中|qīzhōng|midterm|mitad del curso|期中考试我考得不错。|I did well in the midterm exam.|Me fue bien en el examen de mitad de curso.
+晚餐|wǎncān|dinner (formal)|cena (formal)|酒店的晚餐很丰富。|The hotel's dinner was plentiful.|La cena del hotel fue abundante.
+货|huò|goods|mercancía|商店今天进了新货。|The shop got new goods in today.|Hoy llegó mercancía nueva a la tienda.
+将|jiāng|will; (formal 把)|(futuro); (把 formal)|比赛将在明天开始。|The competition will begin tomorrow.|La competencia comenzará mañana.
 交通|jiāotōng|traffic, transportation|tráfico, transporte|这里交通很方便。|Transportation here is convenient.|Aquí el transporte es muy cómodo.
 优秀|yōuxiù|excellent|excelente|她是一个优秀的学生。|She's an excellent student.|Es una estudiante excelente.
 亮|liàng|bright|brillante, iluminado|天亮了。|It's daybreak.|Ya amaneció.
 篇|piān|(measure for articles)|(clasificador de textos)|我写了一篇文章。|I wrote an article.|Escribí un artículo.
 儿童|értóng|children|niños|今天是儿童节。|Today is Children's Day.|Hoy es el Día del Niño.
-最好|zuìhǎo|best; had better|lo mejor; mejor que|你最好早点儿来。|You'd better come early.|Mejor ven temprano.
-味道|wèidao|taste, flavor|sabor|这个菜味道很好。|This dish tastes great.|Este plato tiene muy buen sabor.
-断|duàn|to break|romper(se)|他的腿断了。|He broke his leg.|Se rompió la pierna.
+味道|wèidào|taste, flavor|sabor|这个菜味道很好。|This dish tastes great.|Este plato tiene muy buen sabor.
 千万|qiānwàn|by all means; must|sin falta, por nada del mundo|千万别忘了！|Whatever you do, don't forget!|¡No lo olvides por nada del mundo!
-出发|chūfā|to set off|salir, partir|我们早上八点出发。|We set off at eight a.m.|Salimos a las ocho de la mañana.
 距离|jùlí|distance|distancia|这两个城市距离很远。|These two cities are far apart.|Estas dos ciudades están muy lejos.
 轻松|qīngsōng|relaxed, easy|relajado, fácil|今天的工作很轻松。|Today's work is easy.|El trabajo de hoy es tranquilo.
-墙|qiáng|wall|pared|墙上有一张画。|There's a painting on the wall.|Hay un cuadro en la pared.
 毕业|bìyè|to graduate|graduarse|他去年大学毕业。|He graduated from university last year.|Se graduó de la universidad el año pasado.
+说法|shuōfǎ|way of saying; statement|manera de decirlo; versión|我不同意这种说法。|I don't agree with this statement.|No estoy de acuerdo con esa versión.
+前后|qiánhòu|around (a time); front and back|alrededor de (una fecha); delante y detrás|春节前后火车票很难买。|Train tickets are hard to get around Spring Festival.|Alrededor del Año Nuevo chino es difícil conseguir boletos de tren.
+课堂|kètáng|classroom, class|aula, clase|课堂上大家都很认真。|Everyone is attentive in class.|En clase todos están muy atentos.
+会员|huìyuán|member (of a club)|socio, miembro|会员买东西可以打折。|Members get a discount.|Los socios tienen descuento.
+队员|duìyuán|team member|miembro del equipo|队员们每天训练。|The team members train every day.|Los miembros del equipo entrenan todos los días.
+之后|zhīhòu|after, afterwards (formal)|después de, tras|毕业之后他去了上海。|After graduating he went to Shanghai.|Después de graduarse se fue a Shanghái.
+分为|fēnwéi|to divide into|dividirse en|考试分为三个部分。|The exam is divided into three parts.|El examen se divide en tres partes.
+全身|quánshēn|the whole body|todo el cuerpo|运动以后我全身都疼。|My whole body aches after exercising.|Después del ejercicio me duele todo el cuerpo.
+有效|yǒuxiào|effective, valid|eficaz, válido|这种方法很有效。|This method is very effective.|Este método es muy eficaz.
+外出|wàichū|to go out (formal)|ausentarse, salir fuera|经理外出开会了。|The manager is out at a meeting.|El gerente salió a una reunión.
 怀疑|huáiyí|to doubt, to suspect|dudar, sospechar|我怀疑他说的不是真的。|I doubt what he said is true.|Dudo que sea verdad lo que dijo.
 修|xiū|to repair|reparar|我要修自行车。|I need to fix my bike.|Tengo que arreglar la bicicleta.
 价格|jiàgé|price|precio|这个价格太高了。|This price is too high.|Este precio es demasiado alto.
@@ -283,61 +416,76 @@
 厉害|lìhai|awesome; severe|increíble; fuerte|你真厉害！|You're amazing!|¡Eres increíble!
 尊重|zūnzhòng|to respect|respetar|我们要尊重老人。|We should respect the elderly.|Debemos respetar a los mayores.
 激动|jīdòng|excited|emocionado|听到这个消息，她很激动。|She was excited to hear the news.|Se emocionó al oír la noticia.
-骗|piàn|to deceive|engañar|别骗我！|Don't lie to me!|¡No me engañes!
-可怜|kělián|pitiful|pobre, digno de lástima|这只小狗真可怜。|This puppy is so pitiful.|Pobre perrito.
-语言|yǔyán|language|idioma, lengua|你会说几种语言？|How many languages do you speak?|¿Cuántos idiomas hablas?
 擦|cā|to wipe|limpiar, secar|请把桌子擦一下。|Please wipe the table.|Limpia la mesa, por favor.
 香|xiāng|fragrant; tasty|aromático; sabroso|这花真香。|This flower smells lovely.|Esta flor huele muy bien.
-成熟|chéngshú|mature; ripe|maduro|他比以前成熟了。|He's more mature than before.|Está más maduro que antes.
+好笑|hǎoxiào|funny|gracioso|这个笑话一点儿也不好笑。|This joke isn't funny at all.|Este chiste no es nada gracioso.
+一生|yìshēng|one's whole life|toda la vida|他一生都在当老师。|He was a teacher all his life.|Fue profesor toda la vida.
+全都|quándōu|all, without exception|absolutamente todos|苹果全都吃完了。|The apples have all been eaten.|Se comieron absolutamente todas las manzanas.
+公共|gōnggòng|public|público|公共场所不能抽烟。|Smoking is not allowed in public places.|No se puede fumar en lugares públicos.
+再次|zàicì|once more (formal)|una vez más|欢迎您再次光临。|We look forward to seeing you again.|Lo esperamos una vez más.
+同样|tóngyàng|the same, equally|igual, del mismo modo|我们遇到了同样的问题。|We ran into the same problem.|Nos encontramos con el mismo problema.
+待|dāi|to stay|quedarse|我今天想待在家里。|I want to stay home today.|Hoy quiero quedarme en casa.
+度假|dùjià|to go on vacation|ir de vacaciones|他们去海边度假了。|They went on vacation to the seaside.|Se fueron de vacaciones a la playa.
+举例|jǔlì|to give an example|poner un ejemplo|请举例说明。|Please explain with an example.|Explíquelo poniendo un ejemplo.
+院长|yuànzhǎng|director (of a hospital, college)|director (de un hospital, instituto)|院长亲自给我们介绍情况。|The director briefed us in person.|El director nos informó en persona.
 无聊|wúliáo|bored, boring|aburrido|这个电影很无聊。|This movie is boring.|Esta película es aburrida.
 文章|wénzhāng|article, essay|artículo|这篇文章写得很好。|This article is well written.|Este artículo está muy bien escrito.
-信任|xìnrèn|to trust|confiar|我信任你。|I trust you.|Confío en ti.
-网站|wǎngzhàn|website|sitio web|这个网站很有用。|This website is useful.|Este sitio web es útil.
 地球|dìqiú|the Earth|la Tierra|我们只有一个地球。|We only have one Earth.|Solo tenemos una Tierra.
 实际|shíjì|actual, practical|real, práctico|实际情况不一样。|The actual situation is different.|La situación real es distinta.
 年龄|niánlíng|age|edad|你的年龄是多少？|What's your age?|¿Cuál es tu edad?
-差不多|chàbuduō|almost; about the same|casi; más o menos|我们差不多高。|We're about the same height.|Somos más o menos igual de altos.
 可惜|kěxī|it's a pity|es una lástima|你没来，真可惜。|Too bad you didn't come.|Qué lástima que no viniste.
 阳光|yángguāng|sunlight|luz del sol|今天阳光很好。|There's lovely sunshine today.|Hoy hace un sol estupendo.
 回忆|huíyì|to recall; memory|recordar; recuerdo|那是一段美好的回忆。|That's a lovely memory.|Es un bonito recuerdo.
 空气|kōngqì|air|aire|这里的空气很新鲜。|The air here is fresh.|Aquí el aire es puro.
 材料|cáiliào|material|material|这些是会议的材料。|These are the meeting materials.|Estos son los materiales de la reunión.
+低温|dīwēn|low temperature|baja temperatura|这种菜要低温保存。|This vegetable should be kept at a low temperature.|Esta verdura se conserva a baja temperatura.
+法|fǎ|law; method|ley; método|这个字有两种写法。|There are two ways to write this character.|Este carácter tiene dos formas de escribirse.
+父子|fùzǐ|father and son|padre e hijo|父子两个人长得很像。|The father and son look very alike.|El padre y el hijo se parecen mucho.
+景点|jǐngdiǎn|tourist attraction|atracción turística|这个城市有很多景点。|This city has many attractions.|Esta ciudad tiene muchas atracciones turísticas.
+进入|jìnrù|to enter|ingresar en, entrar en|请不要进入这个房间。|Please do not enter this room.|No entre en esta habitación, por favor.
+出租|chūzū|to rent out|alquilar, dar en alquiler|这套房子出租吗？|Is this apartment for rent?|¿Este departamento está en alquiler?
+仅|jǐn|only (formal)|solo (formal)|这家店仅收现金。|This shop takes cash only.|Esta tienda solo acepta efectivo.
+按|àn|to press; according to|presionar; según|请按一下这个按钮。|Please press this button.|Presiona este botón, por favor.
+有着|yǒuzhe|to have, to possess (formal)|poseer, contar con|这座城市有着悠久的历史。|This city has a long history.|Esta ciudad posee una larga historia.
+牌子|páizi|brand; sign|marca; cartel|这个牌子的鞋很舒服。|This brand of shoes is comfortable.|Los zapatos de esta marca son cómodos.
 熟悉|shúxi|familiar|familiarizado|我对这里很熟悉。|I know this place well.|Conozco bien este lugar.
 随便|suíbiàn|as you like; casual|como quieras; informal|随便坐。|Sit anywhere.|Siéntate donde quieras.
-撞|zhuàng|to collide|chocar|两辆车撞了。|Two cars collided.|Chocaron dos coches.
 互相|hùxiāng|mutually, each other|mutuamente|我们应该互相帮助。|We should help each other.|Debemos ayudarnos mutuamente.
-合适|héshì|suitable|adecuado|这双鞋大小很合适。|These shoes fit well.|Estos zapatos me quedan bien.
 失望|shīwàng|disappointed|decepcionado|我对结果很失望。|I'm disappointed with the result.|Estoy decepcionado con el resultado.
 印象|yìnxiàng|impression|impresión|我对他印象很好。|I have a good impression of him.|Tengo buena impresión de él.
-号码|hàomǎ|number|número|你的电话号码是多少？|What's your phone number?|¿Cuál es tu número de teléfono?
-出生|chūshēng|to be born|nacer|我出生在北京。|I was born in Beijing.|Nací en Pekín.
 桥|qiáo|bridge|puente|河上有一座桥。|There's a bridge over the river.|Hay un puente sobre el río.
 基础|jīchǔ|foundation, basis|base|他的汉语基础很好。|He has a solid foundation in Chinese.|Tiene una buena base de chino.
 适应|shìyìng|to adapt|adaptarse|我已经适应这里的生活了。|I've adapted to life here.|Ya me adapté a la vida aquí.
 赚|zhuàn|to earn|ganar (dinero)|他赚了很多钱。|He earned a lot of money.|Ganó mucho dinero.
 猜|cāi|to guess|adivinar|你猜我几岁？|Guess how old I am.|Adivina cuántos años tengo.
-到处|dàochù|everywhere|por todas partes|到处都是人。|There are people everywhere.|Hay gente por todas partes.
 食品|shípǐn|food (product)|alimento|这家超市的食品很新鲜。|This supermarket's food is fresh.|Los alimentos de este súper son frescos.
 大约|dàyuē|about, approximately|aproximadamente|大约需要两个小时。|It takes about two hours.|Se necesitan unas dos horas.
 提前|tíqián|in advance|con antelación|请提前告诉我。|Please tell me in advance.|Avísame con antelación, por favor.
 暂时|zànshí|temporarily|temporalmente|我暂时住在朋友家。|I'm staying at a friend's for now.|Por ahora me quedo en casa de un amigo.
 积极|jījí|active, positive|activo, positivo|他上课很积极。|He's very active in class.|Participa mucho en clase.
-高级|gāojí|advanced; high-grade|avanzado; de alta categoría|这是一家高级饭店。|This is an upscale restaurant.|Es un restaurante de categoría.
 汤|tāng|soup|sopa|这个汤很好喝。|This soup is tasty.|Esta sopa está rica.
 响|xiǎng|to ring; loud|sonar; fuerte|电话响了。|The phone is ringing.|Está sonando el teléfono.
 收入|shōurù|income|ingresos|他的收入很高。|He has a high income.|Tiene buenos ingresos.
 恐怕|kǒngpà|I'm afraid (that)|me temo que|恐怕他今天不能来。|I'm afraid he can't come today.|Me temo que hoy no puede venir.
 仔细|zǐxì|careful|cuidadoso|请仔细检查。|Please check carefully.|Revísalo con cuidado.
+感|gǎn|sense, feeling (suffix)|sentido, sensación (sufijo)|他很有幽默感。|He has a good sense of humor.|Tiene mucho sentido del humor.
+读者|dúzhě|reader|lector|这位作家有很多读者。|This writer has many readers.|Este escritor tiene muchos lectores.
+演唱|yǎnchàng|to sing (in a performance)|cantar (en un espectáculo)|她为大家演唱了一首歌。|She sang a song for everyone.|Cantó una canción para todos.
+车位|chēwèi|parking space|lugar de estacionamiento|这里没有车位了。|There are no parking spaces left here.|Aquí ya no hay lugares de estacionamiento.
+不满|bùmǎn|dissatisfied|descontento|顾客对服务很不满。|The customer was dissatisfied with the service.|El cliente quedó descontento con el servicio.
+难忘|nánwàng|unforgettable|inolvidable|这是一次难忘的旅行。|This was an unforgettable trip.|Fue un viaje inolvidable.
+假日|jiàrì|holiday|día festivo|假日里公园人很多。|The park is crowded on holidays.|En los días festivos hay mucha gente en el parque.
+零下|líng xià|below zero|bajo cero|外面零下十度。|It's ten below zero outside.|Afuera hace diez grados bajo cero.
+大赛|dàsài|major contest|gran concurso|她参加了唱歌大赛。|She took part in a singing contest.|Participó en un gran concurso de canto.
+口语|kǒuyǔ|spoken language|lengua oral|我想提高汉语口语。|I want to improve my spoken Chinese.|Quiero mejorar mi chino oral.
 严格|yángé|strict|estricto|我们的老师很严格。|Our teacher is strict.|Nuestro profesor es estricto.
 及时|jíshí|timely; in time|a tiempo, oportuno|谢谢你及时帮助我。|Thanks for helping me in time.|Gracias por ayudarme a tiempo.
 知识|zhīshi|knowledge|conocimiento|读书可以学到很多知识。|Reading teaches you a lot.|Leyendo se aprende mucho.
 专门|zhuānmén|specially|especialmente|我专门来看你。|I came specially to see you.|Vine especialmente a verte.
-工具|gōngjù|tool|herramienta|你有修车的工具吗？|Do you have tools to fix the bike?|¿Tienes herramientas para arreglar la bici?
 脱|tuō|to take off|quitarse|进门请脱鞋。|Please take off your shoes inside.|Quítate los zapatos al entrar.
 苦|kǔ|bitter; hard (life)|amargo; duro|这个药很苦。|This medicine is bitter.|Esta medicina es amarga.
 租|zū|to rent|alquilar|我租了一个房子。|I rented a house.|Alquilé una casa.
 尤其|yóuqí|especially|sobre todo|我喜欢水果，尤其是苹果。|I like fruit, especially apples.|Me gusta la fruta, sobre todo las manzanas.
-页|yè|page|página|请打开第十页。|Please open to page ten.|Abran en la página diez, por favor.
 扔|rēng|to throw|tirar|别乱扔垃圾。|Don't litter.|No tires basura en cualquier sitio.
 信心|xìnxīn|confidence|confianza|我对考试很有信心。|I'm confident about the exam.|Tengo confianza para el examen.
 博士|bóshì|doctorate, PhD|doctorado, doctor|她是历史博士。|She has a PhD in history.|Es doctora en historia.
@@ -348,36 +496,47 @@
 辛苦|xīnkǔ|hard, toilsome|duro, cansado|你辛苦了！|Thanks for your hard work!|¡Gracias por tu esfuerzo!
 剩|shèng|to remain, left over|sobrar, quedar|只剩下五块钱了。|Only five yuan left.|Solo quedan cinco yuanes.
 正好|zhènghǎo|just right; happen to|justo; casualmente|你来得正好！|You came just in time!|¡Llegaste justo a tiempo!
-主动|zhǔdòng|on one's own initiative|por iniciativa propia|他主动帮助别人。|He helps others on his own initiative.|Ayuda a los demás por iniciativa propia.
-硬|yìng|hard|duro|这张床太硬了。|This bed is too hard.|Esta cama es demasiado dura.
-限制|xiànzhì|to limit; restriction|limitar; restricción|这里有速度限制。|There's a speed limit here.|Aquí hay límite de velocidad.
 判断|pànduàn|to judge; judgment|juzgar; juicio|很难判断谁对谁错。|It's hard to tell who's right.|Es difícil juzgar quién tiene razón.
-现代|xiàndài|modern|moderno|这是一座现代城市。|This is a modern city.|Es una ciudad moderna.
 弹|tán|to play (piano, guitar)|tocar (piano, guitarra)|她会弹钢琴。|She can play the piano.|Sabe tocar el piano.
+眼前|yǎnqián|before one's eyes; at present|ante los ojos; el momento actual|眼前的景色让我很惊讶。|The view before my eyes amazed me.|El paisaje ante mis ojos me asombró.
+相比|xiāngbǐ|to compare with|en comparación con|和去年相比，今年更冷。|Compared with last year, this year is colder.|En comparación con el año pasado, este año hace más frío.
+美|měi|beautiful (formal)|bello, hermoso|这里的风景真美。|The scenery here is really beautiful.|El paisaje de aquí es realmente bello.
+已|yǐ|already (formal)|ya (formal)|会议已结束。|The meeting has already ended.|La reunión ya terminó.
+负责人|fùzérén|person in charge|responsable, encargado|请问谁是负责人？|Excuse me, who is in charge?|Disculpe, ¿quién es el responsable?
+迟|chí|late, delayed|tarde, retrasado|对不起，我来迟了。|Sorry, I'm late.|Perdón, llegué tarde.
+东部|dōngbù|eastern part|parte este|上海在中国东部。|Shanghai is in eastern China.|Shanghái está en el este de China.
+实际上|shíjìshàng|actually, in fact|en realidad|实际上，他并不喜欢这份工作。|Actually, he doesn't like this job.|En realidad, no le gusta este trabajo.
+生意|shēngyi|business, trade|negocio, comercio|最近生意怎么样？|How has business been lately?|¿Cómo va el negocio últimamente?
+订|dìng|to book, to order|reservar, encargar|我想订一个房间。|I'd like to book a room.|Quiero reservar una habitación.
 有趣|yǒuqù|interesting, fun|interesante, divertido|这个游戏很有趣。|This game is fun.|Este juego es divertido.
 公里|gōnglǐ|kilometer|kilómetro|我家离学校三公里。|My home is three km from school.|Mi casa está a tres kilómetros de la escuela.
 工资|gōngzī|salary|salario|他的工资很高。|His salary is high.|Su salario es alto.
-好处|hǎochu|benefit|ventaja, beneficio|运动对身体有好处。|Exercise is good for you.|El ejercicio es bueno para el cuerpo.
+好处|hǎochù|benefit|ventaja, beneficio|运动对身体有好处。|Exercise is good for you.|El ejercicio es bueno para el cuerpo.
 伤心|shāngxīn|sad, heartbroken|triste, dolido|她很伤心。|She's heartbroken.|Está muy triste.
 区别|qūbié|difference|diferencia|这两个词有什么区别？|What's the difference between these two words?|¿Qué diferencia hay entre estas dos palabras?
-暗|àn|dark, dim|oscuro|房间里太暗了。|It's too dark in the room.|La habitación está demasiado oscura.
 将来|jiānglái|the future|el futuro|将来你想做什么？|What do you want to do in the future?|¿Qué quieres hacer en el futuro?
-聊天|liáotiān|to chat|charlar|我们一边喝茶一边聊天。|We chat over tea.|Charlamos mientras tomamos té.
 小说|xiǎoshuō|novel|novela|我在看一本中文小说。|I'm reading a Chinese novel.|Estoy leyendo una novela en chino.
 鼓励|gǔlì|to encourage|animar|老师鼓励我多说汉语。|The teacher encourages me to speak more Chinese.|El profesor me anima a hablar más chino.
 理想|lǐxiǎng|ideal; dream|ideal; sueño|你的理想是什么？|What's your dream?|¿Cuál es tu sueño?
+考生|kǎoshēng|exam candidate|examinando|考生请带好身份证。|Candidates, please bring your ID cards.|Los examinandos deben traer su identificación.
+男士|nánshì|gentleman|caballero|那位男士是我们的经理。|That gentleman is our manager.|Ese caballero es nuestro gerente.
+出行|chūxíng|to go out, to travel|desplazarse, viajar|周末出行的人很多。|Many people travel on weekends.|Mucha gente viaja los fines de semana.
+入|rù|to enter (formal)|ingresar (formal)|入口在左边。|The entrance is on the left.|La entrada está a la izquierda.
+父女|fùnǚ|father and daughter|padre e hija|他们父女都喜欢音乐。|The father and daughter both love music.|A padre e hija les gusta la música.
+用于|yòngyú|to be used in (formal)|emplearse en (formal)|这些钱将用于教育。|This money will be used for education.|Este dinero se empleará en la educación.
+排|pái|row; to line up|fila; ponerse en fila|我们坐在第一排。|We are sitting in the first row.|Estamos sentados en la primera fila.
+剧院|jùyuàn|theater|teatro|剧院里坐满了观众。|The theater was full of spectators.|El teatro estaba lleno de público.
+提出|tíchū|to put forward|plantear, proponer|他提出了一个好办法。|He put forward a good idea.|Propuso una buena solución.
+停|tíng|to stop|parar, detenerse|雨停了，我们走吧。|The rain has stopped, let's go.|Paró la lluvia, vámonos.
 后悔|hòuhuǐ|to regret|arrepentirse|我很后悔没去。|I regret not going.|Me arrepiento de no haber ido.
 举办|jǔbàn|to hold, to host|organizar|学校举办了运动会。|The school held a sports day.|La escuela organizó una jornada deportiva.
 感动|gǎndòng|to be moved|conmover(se)|这个故事很感动人。|This story is very moving.|Esta historia es muy conmovedora.
 顾客|gùkè|customer|cliente|顾客是上帝。|The customer is king.|El cliente siempre tiene la razón.
-组成|zǔchéng|to compose|formar, componer|我们班由二十人组成。|Our class is made up of twenty people.|Nuestra clase está formada por veinte personas.
 流行|liúxíng|popular, trendy|de moda|这首歌现在很流行。|This song is popular now.|Esta canción está de moda.
 整理|zhěnglǐ|to organize|ordenar|我在整理书。|I'm organizing my books.|Estoy ordenando los libros.
-吵|chǎo|noisy; to quarrel|ruidoso; discutir|外面太吵了。|It's too noisy outside.|Afuera hay demasiado ruido.
 丰富|fēngfù|rich, abundant|rico, abundante|他的经验很丰富。|He has a wealth of experience.|Tiene mucha experiencia.
 原谅|yuánliàng|to forgive|perdonar|请原谅我。|Please forgive me.|Perdóname, por favor.
 肚子|dùzi|belly|barriga, estómago|我肚子疼。|My stomach hurts.|Me duele la barriga.
-平时|píngshí|usually, normally|normalmente|我平时七点起床。|I usually get up at seven.|Normalmente me levanto a las siete.
 辣|là|spicy|picante|四川菜很辣。|Sichuan food is spicy.|La comida de Sichuan es picante.
 作者|zuòzhě|author|autor|这本书的作者是谁？|Who's the author of this book?|¿Quién es el autor de este libro?
 质量|zhìliàng|quality|calidad|这个东西质量很好。|This is good quality.|Esto es de buena calidad.
@@ -386,40 +545,48 @@
 准确|zhǔnquè|accurate|preciso|他的发音很准确。|His pronunciation is accurate.|Su pronunciación es precisa.
 详细|xiángxì|detailed|detallado|请详细介绍一下。|Please explain in detail.|Explícalo en detalle, por favor.
 禁止|jìnzhǐ|to prohibit|prohibir|这里禁止停车。|No parking here.|Prohibido estacionar aquí.
-圆|yuán|round|redondo|月亮很圆。|The moon is round.|La luna está redonda.
 冷静|lěngjìng|calm|tranquilo, sereno|遇到问题要冷静。|Stay calm when problems come up.|Mantén la calma ante los problemas.
 购物|gòuwù|to shop|ir de compras|周末我喜欢去购物。|I like shopping on weekends.|Los fines de semana me gusta ir de compras.
 数量|shùliàng|quantity|cantidad|数量不够。|The quantity isn't enough.|La cantidad no es suficiente.
+细|xì|thin, fine; careful|delgado, fino; detallado|这根线太细了。|This thread is too thin.|Este hilo es demasiado fino.
+家长|jiāzhǎng|parent (of a student)|padre o madre (de un alumno)|老师明天要见家长。|The teacher is meeting the parents tomorrow.|Mañana el profesor se reúne con los padres.
+落|luò|to fall, to drop; (là) to leave behind|caer; (là) olvidar|树叶落了一地。|Leaves have fallen all over the ground.|Las hojas cayeron por todo el suelo.
+桶|tǒng|bucket, barrel|cubo, barril|桶里装满了水。|The bucket is full of water.|El cubo está lleno de agua.
+线上|xiànshàng|online (not in person)|en línea, virtual|这次会议在线上进行。|This meeting is held online.|Esta reunión se hace de manera virtual.
+不光|bùguāng|not only (spoken)|no solo (coloquial)|他不光会唱歌，还会跳舞。|He can not only sing but also dance.|No solo sabe cantar, también baila.
+动车|dòngchē|bullet train|tren rápido|坐动车只要两个小时。|It only takes two hours by bullet train.|En tren rápido son solo dos horas.
+父母|fùmǔ|parents|padres|我每个周末去看父母。|I visit my parents every weekend.|Visito a mis padres todos los fines de semana.
+获取|huòqǔ|to obtain (information)|obtener (información)|人们从网上获取信息。|People obtain information from the internet.|La gente obtiene información de internet.
+暑假|shǔjià|summer vacation|vacaciones de verano|暑假我要去西班牙。|I'm going to Spain for summer vacation.|En las vacaciones de verano voy a España.
 勇敢|yǒnggǎn|brave|valiente|他是一个勇敢的孩子。|He's a brave kid.|Es un niño valiente.
 巧克力|qiǎokèlì|chocolate|chocolate|我最喜欢吃巧克力。|I love chocolate the most.|El chocolate es lo que más me gusta.
-富|fù|rich|rico|他家很富。|His family is rich.|Su familia es rica.
 骄傲|jiāo'ào|proud; arrogant|orgulloso; arrogante|我为你感到骄傲。|I'm proud of you.|Estoy orgulloso de ti.
 性格|xìnggé|personality|personalidad|她性格很好。|She has a great personality.|Tiene muy buena personalidad.
 降低|jiàngdī|to lower|bajar, reducir|价格降低了。|The price has dropped.|El precio bajó.
-果然|guǒrán|as expected|tal como se esperaba|他果然来了。|Sure enough, he came.|Tal como pensaba, vino.
 随着|suízhe|along with|a medida que|随着时间过去，我们成了朋友。|As time passed, we became friends.|Con el tiempo nos hicimos amigos.
 只好|zhǐhǎo|to have no choice but|no tener más remedio que|没有车了，只好走回家。|No more buses, so we had to walk home.|No había transporte, tuvimos que volver caminando.
 密码|mìmǎ|password|contraseña|我忘了密码。|I forgot my password.|Olvidé la contraseña.
 亚洲|Yàzhōu|Asia|Asia|中国在亚洲。|China is in Asia.|China está en Asia.
 道歉|dàoqiàn|to apologize|disculparse|你应该向他道歉。|You should apologize to him.|Deberías pedirle disculpas.
+高温|gāowēn|high temperature|alta temperatura|高温天气要多喝水。|Drink plenty of water in hot weather.|Con altas temperaturas hay que beber mucha agua.
+赶上|gǎnshàng|to catch up with; to be in time for|alcanzar; llegar a tiempo|我们赶上了最后一班车。|We made it in time for the last bus.|Llegamos a tiempo al último autobús.
+试题|shìtí|test question|pregunta de examen|今年的试题很难。|This year's test questions were hard.|Las preguntas del examen de este año fueron difíciles.
+留下|liúxia|to leave behind; to stay|dejar; quedarse|请留下您的电话号码。|Please leave your phone number.|Deje su número de teléfono, por favor.
+旅客|lǚkè|traveler, passenger|viajero|旅客们请到三号门登机。|Passengers, please board at gate three.|Los viajeros deben embarcar por la puerta tres.
+熊|xióng|bear|oso|动物园里有两只熊。|There are two bears in the zoo.|En el zoológico hay dos osos.
+面试|miànshì|interview (for a job)|entrevista (de trabajo)|我明天有一个面试。|I have an interview tomorrow.|Mañana tengo una entrevista.
+学院|xuéyuàn|college, institute|instituto, facultad|她在音乐学院学习。|She studies at a music college.|Estudia en un instituto de música.
+白酒|báijiǔ|baijiu, Chinese liquor|baijiu, licor chino|爷爷吃饭时喜欢喝点儿白酒。|Grandpa likes a little baijiu with his meal.|Al abuelo le gusta tomar un poco de baijiu con la comida.
+师生|shīshēng|teachers and students|profesores y alumnos|全校师生都参加了活动。|All the teachers and students took part.|Participaron todos los profesores y alumnos.
 趟|tàng|(measure for trips)|(clasificador de viajes)|我去了一趟上海。|I made a trip to Shanghai.|Hice un viaje a Shanghái.
-软|ruǎn|soft|blando, suave|这张床很软。|This bed is soft.|Esta cama es blanda.
-访问|fǎngwèn|to visit (formally)|visitar (oficialmente)|总统访问了中国。|The president visited China.|El presidente visitó China.
 森林|sēnlín|forest|bosque|森林里有很多动物。|There are many animals in the forest.|En el bosque hay muchos animales.
 友好|yǒuhǎo|friendly|amistoso|这里的人很友好。|People here are friendly.|La gente aquí es amable.
-尝|cháng|to taste|probar|你尝一下这个菜。|Taste this dish.|Prueba este plato.
-亿|yì|hundred million|cien millones|中国有十四亿人。|China has 1.4 billion people.|China tiene 1.400 millones de habitantes.
-对话|duìhuà|dialogue|diálogo|请读一下这个对话。|Please read this dialogue.|Lee este diálogo, por favor.
 收拾|shōushi|to tidy up|ordenar, recoger|快收拾一下房间。|Tidy up your room.|Ordena tu cuarto.
 广播|guǎngbō|broadcast, radio|radio, emisión|我每天早上听广播。|I listen to the radio every morning.|Escucho la radio cada mañana.
-逐渐|zhújiàn|gradually|poco a poco|天气逐渐变冷了。|The weather is gradually getting colder.|El tiempo se está enfriando poco a poco.
 钥匙|yàoshi|key|llave|我找不到钥匙了。|I can't find my keys.|No encuentro las llaves.
 酸|suān|sour|ácido, agrio|这个苹果有点儿酸。|This apple is a bit sour.|Esta manzana está un poco ácida.
 污染|wūrǎn|pollution; to pollute|contaminación; contaminar|空气污染很严重。|Air pollution is serious.|La contaminación del aire es grave.
 温度|wēndù|temperature|temperatura|今天温度是多少？|What's the temperature today?|¿Qué temperatura hace hoy?
-孤单|gūdān|lonely|solo, solitario|一个人在国外有时候很孤单。|Living abroad alone can be lonely.|Vivir solo en el extranjero a veces es solitario.
-饮料|yǐnliào|beverage|bebida|你要什么饮料？|What drink would you like?|¿Qué bebida quieres?
-宽|kuān|wide|ancho|这条路很宽。|This road is wide.|Esta calle es ancha.
 例如|lìrú|for example|por ejemplo|我喜欢运动，例如游泳和跑步。|I like sports, like swimming and running.|Me gustan los deportes, por ejemplo nadar y correr.
 祝贺|zhùhè|to congratulate|felicitar|祝贺你！|Congratulations!|¡Felicidades!
 批评|pīpíng|to criticize|criticar|老师批评了他。|The teacher criticized him.|El profesor lo regañó.
@@ -428,10 +595,19 @@
 相反|xiāngfǎn|opposite|contrario|结果正好相反。|The result was the exact opposite.|El resultado fue justo lo contrario.
 抬|tái|to lift|levantar|请帮我抬一下桌子。|Please help me lift the table.|Ayúdame a levantar la mesa.
 主意|zhǔyi|idea|idea|这是个好主意！|That's a good idea!|¡Es una buena idea!
-扩大|kuòdà|to expand|ampliar|公司在扩大。|The company is expanding.|La empresa se está ampliando.
 奖金|jiǎngjīn|bonus, prize money|bono, premio|年底公司发奖金。|The company pays bonuses at year end.|La empresa paga bonos a fin de año.
 盐|yán|salt|sal|菜里放点儿盐。|Put some salt in the dish.|Ponle un poco de sal a la comida.
 难受|nánshòu|uncomfortable; upset|mal, incómodo|我头疼，很难受。|I have a headache and feel awful.|Me duele la cabeza, me siento fatal.
+月饼|yuèbing|mooncake|pastel de luna|中秋节要吃月饼。|People eat mooncakes at Mid-Autumn Festival.|En la Fiesta del Medio Otoño se comen pasteles de luna.
+味|wèi|flavor, smell (suffix)|sabor, olor (sufijo)|我喜欢草莓味的酸奶。|I like strawberry-flavored yogurt.|Me gusta el yogur con sabor a fresa.
+快餐|kuàicān|fast food|comida rápida|中午我只吃了快餐。|I only had fast food at noon.|Al mediodía solo comí comida rápida.
+老年|lǎonián|old age|vejez, tercera edad|老年人要注意身体。|Elderly people should look after their health.|Las personas de la tercera edad deben cuidar su salud.
+巧|qiǎo|skillful; coincidental|hábil; casual, oportuno|真巧，在这儿遇到你！|What a coincidence to meet you here!|¡Qué casualidad encontrarte aquí!
+纸巾|zhǐjīn|tissue, paper napkin|pañuelo de papel, servilleta|你有纸巾吗？|Do you have a tissue?|¿Tienes un pañuelo de papel?
+另|lìng|another, separately|otro, aparte|他住在另一个城市。|He lives in another city.|Vive en otra ciudad.
+相互|xiānghù|mutual, each other|mutuo, recíproco|朋友之间应该相互帮助。|Friends should help each other.|Los amigos deben ayudarse mutuamente.
+分数|fēnshù|score, grade|nota, calificación|她考试的分数很高。|Her exam score was high.|Sacó una nota muy alta en el examen.
+管|guǎn|to be in charge of; to mind|encargarse de; meterse en|别管我，你先走吧。|Don't mind me, you go first.|No te ocupes de mí, ve tú primero.
 民族|mínzú|ethnic group, nation|etnia, nación|中国有五十六个民族。|China has 56 ethnic groups.|China tiene 56 etnias.
 航班|hángbān|flight|vuelo|我的航班晚点了。|My flight is delayed.|Mi vuelo está retrasado.
 偶尔|ǒu'ěr|occasionally|de vez en cuando|我偶尔喝咖啡。|I drink coffee occasionally.|Tomo café de vez en cuando.
@@ -442,16 +618,21 @@
 参观|cānguān|to visit (a place)|visitar|我们参观了博物馆。|We visited the museum.|Visitamos el museo.
 顺便|shùnbiàn|on the way, in passing|de paso|你去超市的时候顺便买点儿牛奶。|Grab some milk while at the supermarket.|Cuando vayas al súper, compra leche de paso.
 友谊|yǒuyì|friendship|amistad|我们的友谊很深。|Our friendship is deep.|Nuestra amistad es profunda.
+老家|lǎojiā|hometown|tierra natal|他春节回老家了。|He went back to his hometown for Spring Festival.|Volvió a su tierra natal para el Año Nuevo chino.
+电动车|diàndòngchē|electric vehicle, e-bike|vehículo eléctrico|她骑电动车上班。|She rides an e-bike to work.|Va al trabajo en bicicleta eléctrica.
+错过|cuòguò|to miss (a chance, a train)|perderse, dejar pasar|别错过这个机会。|Don't miss this chance.|No dejes pasar esta oportunidad.
+价钱|jiàqián|price (spoken)|precio (coloquial)|价钱合适我就买。|If the price is right, I'll buy it.|Si el precio me conviene, lo compro.
+入学|rùxué|to start school|ingresar a la escuela|孩子六岁入学。|Children start school at six.|Los niños ingresan a la escuela a los seis años.
+参赛|cānsài|to enter a competition|participar en una competencia|这次有二十个国家参赛。|Twenty countries are competing this time.|Esta vez compiten veinte países.
+大厅|dàtīng|hall, lobby|vestíbulo, salón|我在酒店大厅等你。|I'll wait for you in the hotel lobby.|Te espero en el vestíbulo del hotel.
+内心|nèixīn|heart, inner self|interior, fuero interno|他的内心非常感动。|He was deeply moved inside.|En su interior estaba muy conmovido.
+回复|huífù|to reply (to a message)|responder (un mensaje)|请尽快回复我的邮件。|Please reply to my e-mail as soon as possible.|Responda a mi correo lo antes posible, por favor.
+之间|zhījiān|between, among|entre (dos cosas)|我们之间没有秘密。|There are no secrets between us.|Entre nosotros no hay secretos.
 笨|bèn|stupid, clumsy|tonto, torpe|我真笨，又忘了。|How silly of me, I forgot again.|Qué tonto soy, lo olvidé otra vez.
-沙发|shāfā|sofa|sofá|他在沙发上睡着了。|He fell asleep on the sofa.|Se quedó dormido en el sofá.
 耐心|nàixīn|patient; patience|paciente; paciencia|老师对学生很有耐心。|The teacher is patient with students.|El profesor es muy paciente con los alumnos.
 开玩笑|kāi wánxiào|to joke|bromear|别开玩笑了！|Stop joking!|¡Deja de bromear!
-反映|fǎnyìng|to reflect; to report|reflejar; informar|这本书反映了当时的生活。|This book reflects life back then.|Este libro refleja la vida de la época.
 植物|zhíwù|plant|planta|植物需要水和阳光。|Plants need water and sunlight.|Las plantas necesitan agua y sol.
-笔记本|bǐjìběn|notebook; laptop|cuaderno; portátil|我买了一个笔记本电脑。|I bought a laptop.|Compré una computadora portátil.
 对面|duìmiàn|opposite|enfrente|银行在超市对面。|The bank is across from the supermarket.|El banco está enfrente del supermercado.
-信用卡|xìnyòngkǎ|credit card|tarjeta de crédito|可以用信用卡吗？|Can I pay by credit card?|¿Se puede pagar con tarjeta de crédito?
-减肥|jiǎnféi|to lose weight|adelgazar|她在减肥。|She's trying to lose weight.|Está a dieta para adelgazar.
 其次|qícì|secondly|en segundo lugar|首先要努力，其次要坚持。|First work hard, second keep at it.|Primero esfuérzate, luego persevera.
 敲|qiāo|to knock|tocar, golpear|有人在敲门。|Someone's knocking on the door.|Alguien está tocando la puerta.
 脾气|píqi|temper|carácter, genio|他脾气很好。|He's good-tempered.|Tiene muy buen carácter.
@@ -463,28 +644,40 @@
 笑话|xiàohua|joke|chiste|他讲了一个笑话。|He told a joke.|Contó un chiste.
 海洋|hǎiyáng|ocean|océano|海洋里有很多鱼。|There are many fish in the ocean.|Hay muchos peces en el océano.
 窗户|chuānghu|window|ventana|请打开窗户。|Please open the window.|Abre la ventana, por favor.
-不但|búdàn|not only|no solo|他不但聪明，而且很努力。|He's not only smart but hardworking.|No solo es listo, sino también trabajador.
-代替|dàitì|to replace|sustituir|今天我代替王老师上课。|Today I'm teaching in place of Teacher Wang.|Hoy sustituyo al profesor Wang.
 家具|jiājù|furniture|muebles|我们买了新家具。|We bought new furniture.|Compramos muebles nuevos.
 棵|kē|(measure for trees)|(clasificador de árboles)|门口有一棵大树。|There's a big tree by the door.|Hay un árbol grande en la entrada.
 商量|shāngliang|to discuss|consultar, hablar|我们商量一下吧。|Let's talk it over.|Hablémoslo un momento.
-狮子|shīzi|lion|león|动物园里有两只狮子。|There are two lions at the zoo.|En el zoológico hay dos leones.
 稍微|shāowēi|slightly|un poco|请稍微等一下。|Please wait a moment.|Espere un momentito, por favor.
+就是|jiùshì|exactly; it's just that|precisamente; solo que|这就是我想要的。|This is exactly what I want.|Esto es precisamente lo que quiero.
+低于|dīyú|to be lower than|ser inferior a|今天的气温低于零度。|Today's temperature is below zero.|La temperatura de hoy es inferior a cero.
+青年|qīngnián|young person, youth|joven, juventud|这些青年都很有理想。|These young people all have ideals.|Todos estos jóvenes tienen ideales.
+稍|shāo|slightly, a moment|ligeramente, un momento|请稍等。|Please wait a moment.|Espere un momento, por favor.
+油|yóu|oil; oily|aceite; grasoso|这个菜的油太多了。|This dish has too much oil.|Este plato tiene demasiado aceite.
+星星|xīngxing|star (in the sky)|estrella (del cielo)|今晚能看到很多星星。|You can see many stars tonight.|Esta noche se ven muchas estrellas.
+旅行|lǚxíng|to travel; trip|viajar; viaje|我喜欢一个人旅行。|I like traveling alone.|Me gusta viajar solo.
+客气|kèqi|polite|cortés, cumplido|你太客气了！|You're too polite!|¡Es usted muy amable!
+夜晚|yèwǎn|night, nighttime|noche|城市的夜晚很热闹。|The city is lively at night.|La noche de la ciudad es muy animada.
+塑料|sùliào|plastic|plástico|少用塑料袋可以保护环境。|Using fewer plastic bags protects the environment.|Usar menos bolsas de plástico protege el medio ambiente.
 汗|hàn|sweat|sudor|跑完步我出了很多汗。|I sweated a lot after running.|Sudé mucho después de correr.
 缺少|quēshǎo|to lack|faltar|我们缺少经验。|We lack experience.|Nos falta experiencia.
 阅读|yuèdú|to read|leer|阅读对学习很重要。|Reading is important for learning.|Leer es importante para aprender.
-穷|qióng|poor|pobre|他小时候家里很穷。|His family was poor when he was young.|De niño su familia era pobre.
-打扮|dǎban|to dress up|arreglarse|她打扮得很漂亮。|She's dressed up beautifully.|Se arregló muy bonita.
 座位|zuòwèi|seat|asiento|这个座位有人吗？|Is this seat taken?|¿Está ocupado este asiento?
 首都|shǒudū|capital city|capital|北京是中国的首都。|Beijing is China's capital.|Pekín es la capital de China.
 吃惊|chījīng|surprised|sorprendido|听到这个消息，我很吃惊。|I was surprised by the news.|Me sorprendió la noticia.
 忽然|hūrán|suddenly|de repente|天忽然黑了。|It suddenly got dark.|De repente oscureció.
 羡慕|xiànmù|to envy, to admire|envidiar (sanamente)|我很羡慕你。|I envy you.|Te envidio.
 报名|bàomíng|to sign up|inscribirse|我报名参加了比赛。|I signed up for the competition.|Me inscribí en la competencia.
-脏|zāng|dirty|sucio|你的鞋很脏。|Your shoes are dirty.|Tus zapatos están sucios.
-极其|jíqí|extremely|extremadamente|这件事极其重要。|This is extremely important.|Esto es extremadamente importante.
 日记|rìjì|diary|diario|我每天写日记。|I write in my diary every day.|Escribo en mi diario todos los días.
-同情|tóngqíng|to sympathize|compadecerse|我很同情他。|I feel sorry for him.|Me da mucha pena.
+科技|kējì|science and technology|ciencia y tecnología|科技改变了我们的生活。|Technology has changed our lives.|La ciencia y la tecnología cambiaron nuestra vida.
+基本上|jīběnshàng|basically|básicamente|工作基本上完成了。|The work is basically finished.|El trabajo está básicamente terminado.
+自学|zìxué|to teach oneself|aprender de forma autodidacta|他自学了西班牙语。|He taught himself Spanish.|Aprendió español de forma autodidacta.
+多数|duōshù|majority, most|la mayoría|多数人同意这个办法。|Most people agree with this approach.|La mayoría está de acuerdo con este método.
+各位|gèwèi|everybody (polite address)|todos ustedes (cortés)|各位朋友，晚上好！|Good evening, dear friends!|¡Buenas noches a todos, amigos!
+强|qiáng|strong|fuerte, potente|他的能力很强。|He is very capable.|Tiene una capacidad muy fuerte.
+大自然|dàzìrán|nature|la naturaleza|孩子们喜欢大自然。|Children love nature.|A los niños les gusta la naturaleza.
+报考|bàokǎo|to register for an exam|inscribirse en un examen|她打算报考北京大学。|She plans to apply to Peking University.|Piensa presentarse al examen de la Universidad de Pekín.
+早晨|zǎochen|early morning, dawn hours|primeras horas de la mañana|早晨的空气很新鲜。|The air is fresh in the early morning.|El aire de la mañana es muy fresco.
+减|jiǎn|to subtract; to reduce|restar; reducir|十减三等于七。|Ten minus three equals seven.|Diez menos tres es siete.
 逛|guàng|to stroll|pasear|我们去逛街吧。|Let's go window-shopping.|Vamos a pasear por las tiendas.
 总结|zǒngjié|to summarize; summary|resumir; resumen|请总结一下。|Please summarize.|Resúmelo, por favor.
 打扰|dǎrǎo|to disturb|molestar|对不起，打扰一下。|Sorry to bother you.|Perdón por molestar.
@@ -492,25 +685,29 @@
 误会|wùhuì|misunderstanding|malentendido|这是一个误会。|It's a misunderstanding.|Es un malentendido.
 抱歉|bàoqiàn|sorry|lamentar, perdón|很抱歉，我来晚了。|Sorry I'm late.|Perdón por llegar tarde.
 师傅|shīfu|master (skilled worker)|maestro (artesano), señor|师傅，去机场。|Driver, to the airport please.|Señor, al aeropuerto, por favor.
-朵|duǒ|(measure for flowers, clouds)|(clasificador de flores, nubes)|她送我一朵花。|She gave me a flower.|Me regaló una flor.
 镜子|jìngzi|mirror|espejo|她在照镜子。|She's looking in the mirror.|Se está mirando al espejo.
 合格|hégé|qualified; to pass|apto; aprobar|他的考试合格了。|He passed the exam.|Aprobó el examen.
 亲戚|qīnqi|relative|pariente|春节我去看亲戚。|I visit relatives at Spring Festival.|En Año Nuevo chino visito a mis parientes.
 力气|lìqi|strength|fuerza|他力气很大。|He's very strong.|Tiene mucha fuerza.
 缺点|quēdiǎn|shortcoming|defecto|每个人都有缺点。|Everyone has flaws.|Todos tenemos defectos.
-抽烟|chōuyān|to smoke|fumar|这里不能抽烟。|No smoking here.|Aquí no se puede fumar.
-起飞|qǐfēi|to take off|despegar|飞机马上要起飞了。|The plane is about to take off.|El avión está por despegar.
-网球|wǎngqiú|tennis|tenis|他每周打网球。|He plays tennis every week.|Juega al tenis cada semana.
 老虎|lǎohǔ|tiger|tigre|动物园里有老虎。|There are tigers at the zoo.|En el zoológico hay tigres.
 乘坐|chéngzuò|to ride, to take (transport)|tomar (transporte)|欢迎乘坐本次航班。|Welcome aboard this flight.|Bienvenidos a bordo de este vuelo.
 诚实|chéngshí|honest|honesto|他是一个诚实的人。|He's an honest person.|Es una persona honesta.
-集合|jíhé|to gather|reunirse|我们八点在门口集合。|We'll meet at the entrance at eight.|Nos reunimos en la entrada a las ocho.
 孙子|sūnzi|grandson|nieto|奶奶很爱她的孙子。|Grandma loves her grandson.|La abuela quiere mucho a su nieto.
 优点|yōudiǎn|strength, merit|virtud, ventaja|他的优点是很认真。|His strength is being conscientious.|Su virtud es ser muy responsable.
-猴子|hóuzi|monkey|mono|猴子很聪明。|Monkeys are clever.|Los monos son listos.
 来不及|láibují|not enough time|no dar tiempo|快点，来不及了！|Hurry, there's no time!|¡Rápido, no nos da tiempo!
 普遍|pǔbiàn|widespread|común, general|这个问题很普遍。|This problem is very common.|Este problema es muy común.
 入口|rùkǒu|entrance|entrada|入口在哪儿？|Where's the entrance?|¿Dónde está la entrada?
+烦|fán|annoyed; to bother|harto; molestar|别烦我，我在工作。|Don't bother me, I'm working.|No me molestes, estoy trabajando.
+区|qū|district, area|distrito, zona|他住在北京的朝阳区。|He lives in Chaoyang District in Beijing.|Vive en el distrito de Chaoyang, en Pekín.
+多样|duōyàng|diverse|variado, diverso|这里的饮食很多样。|The food here is very diverse.|La comida de aquí es muy variada.
+好好|hǎohǎo|properly, well|bien, como es debido|你应该好好休息。|You should have a good rest.|Debes descansar bien.
+共|gòng|altogether; to share|en total; compartir|我们班共有三十人。|There are thirty people altogether in our class.|En nuestra clase hay treinta personas en total.
+头痛|tóutòng|headache|dolor de cabeza|我头痛，想休息一会儿。|I have a headache and want to rest a while.|Tengo dolor de cabeza, quiero descansar un rato.
+购买|gòumǎi|to purchase|adquirir, comprar|门票可以在网上购买。|Tickets can be purchased online.|Las entradas se pueden adquirir en línea.
+以内|yǐnèi|within, less than|dentro de, menos de|我一个小时以内能到。|I can get there within an hour.|Puedo llegar dentro de una hora.
+牌|pái|brand; card; sign|marca; naipe; letrero|他们在玩牌。|They are playing cards.|Están jugando a las cartas.
+市区|shìqū|downtown, urban area|zona urbana, centro|从机场到市区要一个小时。|It takes an hour from the airport to downtown.|Del aeropuerto al centro se tarda una hora.
 加班|jiābān|to work overtime|hacer horas extra|他今天又加班了。|He worked overtime again today.|Hoy hizo horas extra otra vez.
 热闹|rènao|lively, bustling|animado, bullicioso|春节的时候很热闹。|It's very lively at Spring Festival.|En Año Nuevo chino hay mucho ambiente.
 散步|sànbù|to take a walk|pasear|晚饭后我们去散步。|We take a walk after dinner.|Después de cenar salimos a pasear.
@@ -523,76 +720,271 @@
 礼貌|lǐmào|courtesy; polite|cortesía; educado|这个孩子很有礼貌。|This child is very polite.|Este niño es muy educado.
 推迟|tuīchí|to postpone|aplazar|会议推迟到明天。|The meeting is postponed to tomorrow.|La reunión se aplazó a mañana.
 饼干|bǐnggān|cookie, cracker|galleta|孩子喜欢吃饼干。|Kids like cookies.|A los niños les gustan las galletas.
-中文|Zhōngwén|Chinese (language)|chino (idioma)|你会写中文吗？|Can you write Chinese?|¿Sabes escribir chino?
 性别|xìngbié|gender|sexo, género|请填写你的性别。|Please fill in your gender.|Indique su sexo, por favor.
 袜子|wàzi|socks|calcetines|我买了三双袜子。|I bought three pairs of socks.|Compré tres pares de calcetines.
 气候|qìhòu|climate|clima|这里的气候很好。|The climate here is nice.|Aquí el clima es bueno.
 毛巾|máojīn|towel|toalla|请给我一条毛巾。|Please give me a towel.|Dame una toalla, por favor.
-鼓掌|gǔzhǎng|to applaud|aplaudir|大家都为他鼓掌。|Everyone applauded him.|Todos lo aplaudieron.
-瓶子|píngzi|bottle|botella|瓶子里没有水了。|The bottle is empty.|La botella ya no tiene agua.
-传真|chuánzhēn|fax|fax|请把文件传真给我。|Please fax me the document.|Envíame el documento por fax.
 害羞|hàixiū|shy|tímido|她很害羞，不太说话。|She's shy and doesn't talk much.|Es tímida y habla poco.
-握手|wòshǒu|to shake hands|darse la mano|他们见面握手。|They shook hands when they met.|Se dieron la mano al verse.
 来得及|láidejí|there's still time|dar tiempo|别着急，还来得及。|Don't worry, there's still time.|Tranquilo, todavía da tiempo.
 咳嗽|késou|to cough|toser|我感冒了，一直咳嗽。|I have a cold and keep coughing.|Estoy resfriado y no dejo de toser.
 研究生|yánjiūshēng|graduate student|estudiante de posgrado|她是北京大学的研究生。|She's a grad student at Peking University.|Es estudiante de posgrado en la Universidad de Pekín.
+不便|búbiàn|inconvenient|incómodo, poco práctico|这里交通不便。|Transport here is inconvenient.|El transporte aquí es poco práctico.
+聚餐|jùcān|to have a group meal|comer en grupo|公司今晚聚餐。|The company is having a group dinner tonight.|Esta noche la empresa tiene una cena de grupo.
+加入|jiārù|to join|unirse a|欢迎你加入我们。|Welcome to join us.|Bienvenido a unirte a nosotros.
+售票员|shòupiàoyuán|ticket seller|vendedor de boletos|你可以问一下售票员。|You can ask the ticket seller.|Puedes preguntarle al vendedor de boletos.
+凉|liáng|cool, cold (food, water)|fresco, frío (comida, agua)|菜都凉了，快吃吧。|The food is getting cold, eat up.|La comida se enfría, come ya.
+母子|mǔzǐ|mother and son|madre e hijo|母子二人都平安。|Both mother and son are safe.|Madre e hijo están a salvo.
+视频|shìpín|video|video|我给你发了一个视频。|I sent you a video.|Te envié un video.
+房租|fángzū|rent|alquiler, renta|这里的房租很贵。|Rent here is expensive.|El alquiler aquí es caro.
+着火|zháohuǒ|to catch fire|incendiarse|快跑，厨房着火了！|Run, the kitchen is on fire!|¡Corre, se incendia la cocina!
+体温|tǐwēn|body temperature|temperatura corporal|护士给我量了体温。|The nurse took my temperature.|La enfermera me tomó la temperatura.
 出差|chūchāi|to go on a business trip|viajar por trabajo|爸爸去上海出差了。|Dad is on a business trip to Shanghai.|Papá está de viaje de trabajo en Shanghái.
 按时|ànshí|on time|a tiempo|请按时完成作业。|Please finish your homework on time.|Termina la tarea a tiempo, por favor.
-流泪|liúlèi|to shed tears|derramar lágrimas|看电影的时候她流泪了。|She cried during the movie.|Lloró viendo la película.
 咸|xián|salty|salado|这个菜太咸了。|This dish is too salty.|Este plato está demasiado salado.
 加油站|jiāyóuzhàn|gas station|gasolinera|附近有加油站吗？|Is there a gas station nearby?|¿Hay una gasolinera cerca?
 节约|jiéyuē|to save, to economize|ahorrar|我们要节约用水。|We should save water.|Debemos ahorrar agua.
 招聘|zhāopìn|to recruit|contratar, reclutar|这家公司在招聘。|This company is hiring.|Esta empresa está contratando.
 活泼|huópō|lively|vivaz, alegre|这个孩子很活泼。|This child is very lively.|Este niño es muy alegre.
-干燥|gānzào|dry|seco|北方冬天很干燥。|Northern winters are very dry.|Los inviernos del norte son muy secos.
 签证|qiānzhèng|visa|visa|我的签证下来了。|My visa came through.|Ya me dieron la visa.
 暖和|nuǎnhuo|warm|templado, cálido|今天很暖和。|It's warm today.|Hoy hace un tiempo templado.
 打印|dǎyìn|to print|imprimir|请帮我打印这个文件。|Please print this file for me.|Imprime este archivo, por favor.
+听众|tīngzhòng|listener, audience|oyente, público|听众都站起来鼓掌。|The audience all stood up and clapped.|Todo el público se puso de pie y aplaudió.
+零花钱|línghuāqián|pocket money|dinero para gastos, mesada|妈妈每周给我二十块零花钱。|Mom gives me twenty yuan pocket money a week.|Mamá me da veinte yuanes de mesada por semana.
+自|zì|from, since (formal)|desde (formal)|这家店自去年开业以来生意很好。|This shop has done well since it opened last year.|Esta tienda va muy bien desde que abrió el año pasado.
+网购|wǎnggòu|online shopping|comprar en línea|现在很多人喜欢网购。|Many people like shopping online now.|Ahora a mucha gente le gusta comprar en línea.
+现有|xiànyǒu|existing, currently available|existente, disponible actualmente|现有的房间都住满了。|All the existing rooms are full.|Todas las habitaciones existentes están ocupadas.
+降|jiàng|to fall, to lower|bajar, descender|今晚气温会降到零度。|The temperature will drop to zero tonight.|Esta noche la temperatura bajará a cero.
+游玩|yóuwán|to go sightseeing, to play|pasear, divertirse|很多家庭来这里游玩。|Many families come here for fun.|Muchas familias vienen aquí a pasear.
+降价|jiàngjià|to cut prices|rebajar el precio|这款手机降价了。|This phone has gone down in price.|Este celular bajó de precio.
+发送|fāsòng|to send (a message)|enviar (un mensaje)|邮件已经发送了。|The e-mail has been sent.|El correo ya fue enviado.
+做梦|zuòmèng|to dream|soñar|我昨晚做梦了。|I had a dream last night.|Anoche soñé.
 农村|nóngcūn|countryside|campo, zona rural|我爷爷住在农村。|My grandpa lives in the countryside.|Mi abuelo vive en el campo.
-排列|páiliè|to arrange in order|ordenar|请按顺序排列。|Please arrange them in order.|Ordénalos, por favor.
-窄|zhǎi|narrow|estrecho|这条路很窄。|This road is narrow.|Esta calle es estrecha.
 积累|jīlěi|to accumulate|acumular|学语言要积累词汇。|Learning a language means building vocabulary.|Aprender un idioma exige acumular vocabulario.
-整齐|zhěngqí|neat, tidy|ordenado|房间很整齐。|The room is tidy.|La habitación está ordenada.
 表格|biǎogé|form, table|formulario, tabla|请填一下这张表格。|Please fill out this form.|Llene este formulario, por favor.
 表扬|biǎoyáng|to praise|elogiar|老师表扬了他。|The teacher praised him.|El profesor lo elogió.
 硕士|shuòshì|master's degree|máster|她在读硕士。|She's doing a master's.|Está haciendo un máster.
 牙膏|yágāo|toothpaste|pasta de dientes|牙膏用完了。|We're out of toothpaste.|Se acabó la pasta de dientes.
-长城|Chángchéng|the Great Wall|la Gran Muralla|我想去爬长城。|I want to climb the Great Wall.|Quiero subir a la Gran Muralla.
-做生意|zuò shēngyi|to do business|hacer negocios|他在中国做生意。|He does business in China.|Hace negocios en China.
-请客|qǐngkè|to treat (someone)|invitar (pagar)|今天我请客。|It's my treat today.|Hoy invito yo.
-请假|qǐngjià|to ask for leave|pedir permiso (para faltar)|我生病了，要请假。|I'm sick and need to take leave.|Estoy enfermo y tengo que pedir permiso.
 乒乓球|pīngpāngqiú|table tennis|tenis de mesa|中国人喜欢打乒乓球。|Chinese people like table tennis.|A los chinos les gusta el tenis de mesa.
 导游|dǎoyóu|tour guide|guía turístico|我们的导游很热情。|Our tour guide is very friendly.|Nuestro guía es muy amable.
 叶子|yèzi|leaf|hoja|秋天叶子变黄了。|Leaves turn yellow in autumn.|En otoño las hojas se ponen amarillas.
 打折|dǎzhé|to give a discount|hacer descuento|这些衣服打八折。|These clothes are 20% off.|Esta ropa tiene un 20% de descuento.
-洗衣机|xǐyījī|washing machine|lavadora|洗衣机坏了。|The washing machine is broken.|La lavadora se averió.
 堵车|dǔchē|traffic jam|atasco|上班的时候经常堵车。|There are often traffic jams at rush hour.|En la hora punta suele haber atascos.
 西红柿|xīhóngshì|tomato|tomate|我喜欢西红柿炒鸡蛋。|I like tomato and egg stir-fry.|Me gusta el tomate salteado con huevo.
-个子|gèzi|height, build|estatura|他个子很高。|He's very tall.|Es muy alto.
-大使馆|dàshǐguǎn|embassy|embajada|我去大使馆办签证。|I'm going to the embassy for a visa.|Voy a la embajada a tramitar la visa.
-饺子|jiǎozi|dumpling|empanadilla china (jiaozi)|春节我们吃饺子。|We eat dumplings at Spring Festival.|En Año Nuevo chino comemos jiaozi.
-垃圾桶|lājītǒng|trash can|bote de basura|请把垃圾扔进垃圾桶。|Please put trash in the bin.|Tira la basura al bote, por favor.
-塑料袋|sùliàodài|plastic bag|bolsa de plástico|少用塑料袋。|Use fewer plastic bags.|Usa menos bolsas de plástico.
 养成|yǎngchéng|to form (a habit)|adquirir (un hábito)|要养成早睡的习惯。|Form a habit of sleeping early.|Hay que adquirir el hábito de dormir temprano.
 打针|dǎzhēn|to give/get an injection|poner una inyección|孩子怕打针。|The child is afraid of shots.|Al niño le dan miedo las inyecciones.
 理发|lǐfà|to get a haircut|cortarse el pelo|我明天去理发。|I'm getting a haircut tomorrow.|Mañana voy a cortarme el pelo.
 语法|yǔfǎ|grammar|gramática|汉语语法不太难。|Chinese grammar isn't too hard.|La gramática china no es tan difícil.
 干杯|gānbēi|cheers!|¡salud!|为我们的友谊干杯！|Cheers to our friendship!|¡Salud por nuestra amistad!
 复印|fùyìn|to photocopy|fotocopiar|请复印两份。|Please make two copies.|Haz dos fotocopias, por favor.
-留学|liúxué|to study abroad|estudiar en el extranjero|她在中国留学。|She's studying in China.|Ella estudia en China.
-湿润|shīrùn|moist, humid|húmedo|南方的空气很湿润。|The air in the south is humid.|En el sur el aire es húmedo.
-羽毛球|yǔmáoqiú|badminton|bádminton|我们去打羽毛球吧。|Let's play badminton.|Vamos a jugar bádminton.
 流利|liúlì|fluent|fluido|他的汉语说得很流利。|He speaks Chinese fluently.|Habla chino con fluidez.
-词典|cídiǎn|dictionary|diccionario|这本词典很有用。|This dictionary is very useful.|Este diccionario es muy útil.
-凉快|liángkuai|cool (pleasantly)|fresco|秋天很凉快。|Autumn is nice and cool.|El otoño es fresco.
-售货员|shòuhuòyuán|salesperson|vendedor|售货员很热情。|The salesperson is friendly.|El vendedor es muy amable.
-长江|Chángjiāng|Yangtze River|río Yangtsé|长江是中国最长的河。|The Yangtze is China's longest river.|El Yangtsé es el río más largo de China.
-马虎|mǎhu|careless|descuidado|做作业不能马虎。|Don't be sloppy with homework.|No seas descuidado con la tarea.
 寒假|hánjià|winter vacation|vacaciones de invierno|寒假你打算做什么？|What are your plans for winter break?|¿Qué planeas hacer en vacaciones de invierno?
-人民币|rénmínbì|renminbi (RMB)|renminbi (moneda china)|这个多少人民币？|How much RMB is this?|¿Cuántos renminbis cuesta esto?
+村|cūn|village|aldea, pueblo|我们村有两百多人。|Our village has over two hundred people.|En nuestra aldea viven más de doscientas personas.
+旅馆|lǚguǎn|inn, guesthouse|hostal, posada|我们找了一家小旅馆。|We found a small inn.|Encontramos un pequeño hostal.
+仅仅|jǐnjǐn|merely, only|apenas, tan solo|他仅仅用了一天就写完了。|He finished writing it in merely one day.|Lo terminó de escribir en tan solo un día.
+鲜|xiān|fresh; delicious|fresco; sabroso|这碗鱼汤真鲜！|This fish soup is delicious!|¡Qué sabrosa está esta sopa de pescado!
+交警|jiāojǐng|traffic police|policía de tránsito|交警在路口指挥交通。|A traffic officer is directing traffic at the intersection.|Un policía de tránsito dirige el tráfico en el cruce.
+付|fù|to pay|pagar|我来付钱吧。|Let me pay.|Déjame pagar a mí.
+烤|kǎo|to roast, to bake|asar, hornear|妈妈烤了一个蛋糕。|Mom baked a cake.|Mamá horneó un pastel.
+孙女|sūnnǚ|granddaughter|nieta|爷爷很爱他的孙女。|Grandpa loves his granddaughter dearly.|El abuelo quiere mucho a su nieta.
+填写|tiánxiě|to fill in (a form)|completar (un formulario)|请填写您的姓名和地址。|Please fill in your name and address.|Complete su nombre y dirección, por favor.
+月份|yuèfèn|month (of the year)|mes (del año)|八月份天气最热。|August is the hottest month.|Agosto es el mes más caluroso.
 粗心|cūxīn|careless|descuidado|我太粗心了，写错了字。|I was careless and wrote it wrong.|Fui descuidado y lo escribí mal.
 预习|yùxí|to prepare (a lesson)|preparar (la lección)|上课前要预习。|Preview the lesson before class.|Hay que preparar la lección antes de clase.
 京剧|jīngjù|Peking opera|ópera de Pekín|你看过京剧吗？|Have you seen Peking opera?|¿Has visto la ópera de Pekín?
-分之|fēnzhī|(fraction marker)|(marcador de fracción)|三分之一的学生是女生。|A third of the students are girls.|Un tercio de los estudiantes son chicas.
-填空|tiánkòng|to fill in the blank|rellenar huecos|请填空。|Please fill in the blanks.|Rellena los huecos, por favor.
-放暑假|fàng shǔjià|to start summer vacation|empezar las vacaciones de verano|七月我们放暑假。|We start summer vacation in July.|En julio empiezan las vacaciones de verano.
+作为|zuòwéi|as, in the capacity of|como, en calidad de|作为学生，你要好好学习。|As a student, you should study hard.|Como estudiante, debes estudiar mucho.
+表现|biǎoxiàn|performance; to show|desempeño; mostrar|他在比赛中表现很好。|He performed well in the match.|Tuvo un buen desempeño en el partido.
+对于|duìyú|regarding|en cuanto a|对于这个问题，我没有意见。|I have no opinion on this issue.|En cuanto a este tema, no tengo opinión.
+方式|fāngshì|way, manner|manera|这是最好的学习方式。|This is the best way to learn.|Es la mejor manera de aprender.
+是否|shìfǒu|whether or not|si (o no)|我不知道他是否会来。|I don't know whether he'll come.|No sé si vendrá.
+片|piàn|slice, piece, film|rebanada, trozo, película|我吃了两片面包。|I ate two slices of bread.|Comí dos rebanadas de pan.
+同时|tóngshí|at the same time|al mismo tiempo|他们同时到达。|They arrived at the same time.|Llegaron al mismo tiempo.
+量|liáng|quantity; (liáng) to measure|cantidad; (liáng) medir|这家饭馆的菜量很大。|The portions at this restaurant are big.|Las porciones de este restaurante son grandes.
+加强|jiāqiáng|to strengthen|reforzar|两国要加强合作。|The two countries should strengthen cooperation.|Los dos países deben reforzar la cooperación.
+快速|kuàisù|fast, rapid|rápido, veloz|城市在快速发展。|The city is developing rapidly.|La ciudad se desarrolla a un ritmo veloz.
+者|zhě|-er, person who (suffix)|persona que (sufijo)|他是一位爱好者。|He is an enthusiast.|Es un aficionado.
+研究|yánjiū|to research; research|investigar; investigación|他研究中国历史。|He researches Chinese history.|Investiga la historia china.
+前方|qiánfāng|ahead, the front|más adelante, al frente|前方五百米有加油站。|There's a gas station five hundred meters ahead.|A quinientos metros más adelante hay una gasolinera.
+痛|tòng|painful, sore|dolorido, doler|我的脚很痛。|My foot hurts a lot.|Me duele mucho el pie.
+粗|cū|thick; rough|grueso; tosco|这棵树很粗。|This tree has a thick trunk.|Este árbol es muy grueso.
+能够|nénggòu|to be able to (formal)|ser capaz de|我相信你能够做到。|I believe you are able to do it.|Creo que eres capaz de lograrlo.
+缺|quē|to lack, to be short of|carecer de, faltar|我们还缺一把椅子。|We are still one chair short.|Todavía nos falta una silla.
+拍|pāi|to pat, to take (photo), to shoot (film)|dar palmadas, sacar (foto), rodar|我们在海边拍了很多照片。|We took lots of photos at the beach.|Sacamos muchas fotos en la playa.
+整个|zhěnggè|whole, entire|entero, todo|整个晚上我都在学习。|I studied the whole evening.|Estudié toda la noche.
+目前|mùqián|at present, currently|actualmente|目前我住在北京。|I currently live in Beijing.|Actualmente vivo en Pekín.
+重|zhòng|heavy, important; (chóng) again|pesado, importante; (chóng) de nuevo|这个箱子很重。|This box is heavy.|Esta caja pesa mucho.
+信息|xìnxī|information, message|información, mensaje|我给你发了一条信息。|I sent you a message.|Te mandé un mensaje.
+目标|mùbiāo|goal, target|objetivo, meta|我的目标是通过HSK五级。|My goal is to pass HSK 5.|Mi meta es aprobar el HSK 5.
+人员|rényuán|staff, personnel|personal|工作人员在门口等你。|Staff are waiting for you at the door.|El personal te espera en la puerta.
+家庭|jiātíng|family, household|familia, hogar|他有一个幸福的家庭。|He has a happy family.|Tiene una familia feliz.
+克|kè|gram|gramo|这块巧克力一百克。|This chocolate bar is 100 grams.|Esta tableta de chocolate pesa cien gramos.
+装|zhuāng|to install, to load, to pretend|instalar, cargar, fingir|我在电脑上装了新软件。|I installed new software on my computer.|Instalé un programa nuevo en el ordenador.
+倒|dào|to pour; upside down; (dǎo) to fall over|servir; al revés; (dǎo) caerse|请给我倒杯水。|Please pour me a glass of water.|Sírveme un vaso de agua.
+建议|jiànyì|suggestion, to suggest|sugerencia, sugerir|我建议你早点睡。|I suggest you go to bed early.|Te sugiero que te acuestes temprano.
+项|xiàng|item, measure word for tasks|clasificador para tareas o puntos|这是一项重要的工作。|This is an important task.|Es una tarea importante.
+提|tí|to carry, to raise, to mention|llevar, plantear, mencionar|他提着一个大包。|He's carrying a big bag.|Lleva una bolsa grande.
+人生|rénshēng|life (human)|vida|人生很短，要开心。|Life is short, be happy.|La vida es corta, hay que ser feliz.
+失去|shīqù|to lose|perder|他失去了工作。|He lost his job.|Perdió su trabajo.
+面对|miànduì|to face|enfrentar, afrontar|我们要勇敢面对困难。|We must face difficulties bravely.|Debemos afrontar las dificultades con valor.
+部门|bùmén|department|departamento|你在哪个部门工作？|Which department do you work in?|¿En qué departamento trabajas?
+秒|miǎo|second (time)|segundo|一分钟有六十秒。|There are 60 seconds in a minute.|Un minuto tiene sesenta segundos.
+兄弟|xiōngdì|brothers|hermanos|我们是好兄弟。|We're like brothers.|Somos como hermanos.
+抬头|táitóu|to raise one's head|levantar la cabeza|抬头看，天上有月亮。|Look up, the moon is in the sky.|Levanta la cabeza, hay luna en el cielo.
+取得|qǔdé|to achieve, to gain|lograr, conseguir|她取得了很好的成绩。|She achieved very good results.|Logró muy buenos resultados.
+自习|zìxí|to study on one's own (at school)|estudiar por cuenta propia (en la escuela)|晚上我们在教室自习。|In the evening we study by ourselves in the classroom.|Por la noche estudiamos por nuestra cuenta en el aula.
+空|kōng|empty; (kòng) free time|vacío; (kòng) tiempo libre|这个箱子是空的。|This box is empty.|Esta caja está vacía.
+感人|gǎnrén|moving, touching|conmovedor|这个故事非常感人。|This story is very touching.|Esta historia es muy conmovedora.
+外套|wàitào|coat, jacket|chaqueta, saco|外面冷，带件外套吧。|It's cold outside, bring a jacket.|Afuera hace frío, lleva una chaqueta.
+球队|qiúduì|ball team|equipo (de un deporte de pelota)|我喜欢的球队赢了。|The team I like won.|Ganó el equipo que me gusta.
+降温|jiàngwēn|to drop in temperature|bajar la temperatura|明天要降温，多穿点儿。|It's getting colder tomorrow, dress warmly.|Mañana baja la temperatura, abrígate.
+院子|yuànzi|courtyard, yard|patio|院子里有一棵苹果树。|There is an apple tree in the yard.|En el patio hay un manzano.
+网友|wǎngyǒu|internet user, online friend|internauta, amigo de internet|很多网友喜欢这个视频。|Many internet users like this video.|A muchos internautas les gusta este video.
+夜|yè|night|noche|他工作到深夜。|He works late into the night.|Trabaja hasta altas horas de la noche.
+基本|jīběn|basic, basically|básico, básicamente|工作基本完成了。|The work is basically done.|El trabajo está básicamente terminado.
+资料|zīliào|materials, data|material, datos|我在找相关资料。|I'm looking for relevant materials.|Estoy buscando material relacionado.
+产生|chǎnshēng|to produce, to arise|producir, surgir|他们之间产生了误会。|A misunderstanding arose between them.|Surgió un malentendido entre ellos.
+对方|duìfāng|the other party|la otra parte|我们要尊重对方。|We should respect the other side.|Debemos respetar a la otra parte.
+更加|gèngjiā|even more|aún más|天气更加冷了。|It's even colder.|Hace aún más frío.
+棒|bàng|great, excellent|genial|你做得真棒！|You did great!|¡Lo hiciste genial!
+达到|dádào|to reach, to achieve|alcanzar|他达到了目标。|He reached his goal.|Alcanzó su meta.
+不断|búduàn|continuously|sin cesar|科学在不断发展。|Science keeps advancing.|La ciencia avanza sin cesar.
+感受|gǎnshòu|to feel; experience|sentir; vivencia|说说你的感受。|Tell me how you feel.|Cuéntame cómo te sientes.
+大大|dàdà|greatly|enormemente|他的汉语水平大大提高了。|His Chinese has greatly improved.|Su nivel de chino mejoró enormemente.
+毛衣|máoyī|sweater|suéter|这件毛衣是奶奶织的。|Grandma knitted this sweater.|Este suéter lo tejió mi abuela.
+停车|tíngchē|to park|estacionar, aparcar|这里可以停车吗？|Can I park here?|¿Se puede estacionar aquí?
+队|duì|team; line|equipo; fila|我们队赢了！|Our team won!|¡Ganó nuestro equipo!
+底下|dǐxia|underneath (spoken)|debajo (coloquial)|小狗在床底下睡觉。|The puppy is sleeping under the bed.|El perrito duerme debajo de la cama.
+部|bù|part; (measure word for films)|parte; (clasificador de películas)|这部电影很感人。|This film is very moving.|Esta película es muy conmovedora.
+细心|xìxīn|careful, attentive|cuidadoso, atento|护士照顾病人很细心。|The nurse looks after patients attentively.|La enfermera cuida a los pacientes con mucha atención.
+加快|jiākuài|to speed up|acelerar (el ritmo)|我们要加快速度。|We need to speed up.|Tenemos que acelerar el ritmo.
+电视剧|diànshìjù|TV series|serie de televisión|妈妈每天晚上看电视剧。|Mom watches TV series every evening.|Mamá ve series todas las noches.
+观看|guānkàn|to watch (a show, a match)|presenciar, ver (un espectáculo)|很多人来现场观看比赛。|Many people came to watch the match live.|Mucha gente vino a presenciar el partido.
+错误|cuòwù|mistake|error|这句话有一个错误。|This sentence has a mistake.|Esta oración tiene un error.
+接着|jiēzhe|next, then, to continue|a continuación, seguir|你接着说吧。|Go on, keep talking.|Sigue hablando.
+文件|wénjiàn|document, file|documento, archivo|请把文件发给我。|Please send me the file.|Envíame el archivo, por favor.
+作品|zuòpǐn|work (of art, literature)|obra|这是他最有名的作品。|This is his most famous work.|Es su obra más famosa.
+要是|yàoshi|if|si|要是你有时间，就来吧。|If you have time, come over.|Si tienes tiempo, ven.
+受伤|shòushāng|to be injured|herirse, lesionarse|他踢足球时受伤了。|He got injured playing soccer.|Se lesionó jugando al fútbol.
+姑娘|gūniang|girl, young woman|chica, muchacha|那个姑娘唱歌很好听。|That girl sings beautifully.|Esa chica canta muy bien.
+背|bèi|back; to memorize; (bēi) to carry on the back|espalda; memorizar; (bēi) cargar a la espalda|我每天背二十个生词。|I memorize twenty new words a day.|Memorizo veinte palabras nuevas al día.
+幅|fú|(measure for paintings)|(clasificador de cuadros)|墙上挂着一幅画。|A painting hangs on the wall.|En la pared cuelga un cuadro.
+出口|chūkǒu|exit; to export|salida; exportar|出口在左边。|The exit is on the left.|La salida está a la izquierda.
+食物|shíwù|food|comida, alimento|冰箱里有很多食物。|There's a lot of food in the fridge.|Hay mucha comida en la nevera.
+信号|xìnhào|signal|señal|这里手机没有信号。|There's no phone signal here.|Aquí no hay señal de móvil.
+教练|jiàoliàn|coach|entrenador|我的游泳教练很严格。|My swimming coach is very strict.|Mi entrenador de natación es muy estricto.
+吹|chuī|to blow|soplar|风吹得很大。|The wind is blowing hard.|El viento sopla fuerte.
+取消|qǔxiāo|to cancel|cancelar|航班取消了。|The flight was canceled.|Se canceló el vuelo.
+赶紧|gǎnjǐn|hurriedly|enseguida|赶紧走吧！|Let's go, quick!|¡Vámonos enseguida!
+不必|búbì|need not|no hace falta|你不必来。|You don't need to come.|No hace falta que vengas.
+现金|xiànjīn|cash|efectivo|你可以用现金付吗？|Can you pay in cash?|¿Puedes pagar en efectivo?
+喊|hǎn|to shout, to call|gritar, llamar|妈妈喊我回家吃饭。|Mom called me home for dinner.|Mi madre me llamó para cenar.
+存|cún|to store; to deposit|guardar; depositar|我把钱存进银行了。|I deposited the money in the bank.|Deposité el dinero en el banco.
+各种|gèzhǒng|all kinds of|todo tipo de|超市里有各种水果。|The supermarket has all kinds of fruit.|En el supermercado hay todo tipo de frutas.
+听力|tīnglì|listening ability|comprensión auditiva|听力考试对我来说很难。|The listening test is hard for me.|El examen de comprensión auditiva me resulta difícil.
+低价|dījià|low price|precio bajo|商店低价卖这些衣服。|The shop is selling these clothes at a low price.|La tienda vende esta ropa a precio bajo.
+文字|wénzì|writing, script|escritura, texto|汉字是一种古老的文字。|Chinese characters are an ancient script.|Los caracteres chinos son una escritura antigua.
+步|bù|step|paso|请往后退一步。|Please take one step back.|Dé un paso atrás, por favor.
+树林|shùlín|woods|bosque, arboleda|我们在树林里散步。|We took a walk in the woods.|Paseamos por el bosque.
+流|liú|to flow|fluir, correr|河水向东流。|The river flows east.|El río corre hacia el este.
+仍|réng|still (formal)|aún (formal)|他八十岁了，仍在工作。|He is eighty and still working.|Tiene ochenta años y aún trabaja.
+能否|néng fǒu|whether or not can (formal)|si es posible o no (formal)|您能否再说一遍？|Could you say that again?|¿Podría repetirlo?
+压|yā|to press down, to crush|aplastar, oprimir|别把鸡蛋压坏了。|Don't crush the eggs.|No aplastes los huevos.
+答应|dāying|to agree, to promise|aceptar, prometer|他答应帮我。|He agreed to help me.|Aceptó ayudarme.
+放松|fàngsōng|to relax|relajarse|周末好好放松一下。|Relax well this weekend.|Relájate bien este fin de semana.
+举|jǔ|to lift, to raise|levantar, alzar|有问题请举手。|Raise your hand if you have a question.|Si tienes alguna pregunta, levanta la mano.
+单位|dānwèi|unit; workplace|unidad; lugar de trabajo|你在哪个单位工作？|Where do you work?|¿En qué organismo trabajas?
+费用|fèiyong|cost, expense|gasto, costo|旅游的费用不太高。|The trip doesn't cost much.|El viaje no es muy caro.
+工人|gōngrén|worker|obrero, trabajador|这家工厂有五百个工人。|This factory has 500 workers.|Esta fábrica tiene quinientos obreros.
+闻|wén|to smell|oler|你闻，花很香。|Smell this, the flowers are fragrant.|Huele, las flores tienen un aroma rico.
+庆祝|qìngzhù|to celebrate|celebrar|我们一起庆祝你的生日。|Let's celebrate your birthday together.|Celebremos juntos tu cumpleaños.
+自信|zìxìn|self-confident|seguro de sí mismo|她很自信。|She's very self-confident.|Tiene mucha confianza en sí misma.
+工厂|gōngchǎng|factory|fábrica|他在工厂工作。|He works in a factory.|Trabaja en una fábrica.
+不如|bùrú|not as good as|no ser tan bueno como|坐车不如走路快。|Driving isn't as fast as walking.|Ir en coche no es tan rápido como caminar.
+赶快|gǎnkuài|quickly|rápido|赶快回家吧。|Hurry home.|Vuelve rápido a casa.
+乘|chéng|to ride; to multiply|tomar (transporte); multiplicar|三乘四等于十二。|Three times four is twelve.|Tres por cuatro son doce.
+课程|kèchéng|course, curriculum|curso, asignatura|这学期我有五门课程。|I have five courses this semester.|Este semestre tengo cinco asignaturas.
+餐厅|cāntīng|restaurant, dining hall|restaurante, comedor|学校餐厅的饭很便宜。|The school canteen food is cheap.|La comida del comedor escolar es barata.
+聚会|jùhuì|party, gathering|fiesta, reunión|周六我们有一个聚会。|We have a party on Saturday.|El sábado tenemos una fiesta.
+厕所|cèsuǒ|toilet|baño, aseo|厕所在哪儿？|Where's the toilet?|¿Dónde está el baño?
+高速|gāosù|high-speed|alta velocidad|我们走高速公路。|We'll take the highway.|Vamos por la autopista.
+此外|cǐwài|besides|además|此外，还有一个问题。|Besides that, there's another issue.|Además, hay otro problema.
+功夫|gōngfu|kung fu, skill, time and effort|kung-fu, habilidad, esfuerzo|他花了很多功夫学书法。|He put a lot of effort into learning calligraphy.|Dedicó mucho esfuerzo a aprender caligrafía.
+回信|huíxìn|to write back; reply letter|contestar una carta; carta de respuesta|我还没有给她回信。|I haven't written back to her yet.|Todavía no le he contestado la carta.
+不够|búgòu|not enough|no ser suficiente|我的钱不够。|I don't have enough money.|No me alcanza el dinero.
+歌声|gēshēng|singing voice|canto, voz al cantar|教室里传来了歌声。|The sound of singing came from the classroom.|Del aula llegaba el sonido de un canto.
+各个|gègè|each, every one|cada uno de|各个房间都很干净。|Every one of the rooms is clean.|Cada una de las habitaciones está limpia.
+此|cǐ|this (formal)|este, esto (formal)|此处不能停车。|No parking here.|No se puede estacionar en este lugar.
+收听|shōutīng|to listen to (the radio)|sintonizar, escuchar (la radio)|欢迎收听今天的节目。|Welcome to today's program.|Gracias por sintonizar el programa de hoy.
+停车场|tíngchēchǎng|parking lot|estacionamiento|停车场在商场下面。|The parking lot is under the mall.|El estacionamiento está debajo del centro comercial.
+不论|búlùn|no matter|sin importar|不论天气怎么样，他都去跑步。|He goes running no matter the weather.|Sale a correr sin importar el tiempo que haga.
+鲜花|xiānhuā|fresh flowers|flores frescas|他送给妈妈一束鲜花。|He gave his mom a bunch of fresh flowers.|Le regaló a su mamá un ramo de flores frescas.
+车速|chēsù|vehicle speed|velocidad del vehículo|下雨天要注意车速。|Watch your speed on rainy days.|Cuida la velocidad en días de lluvia.
+商品|shāngpǐn|goods, commodity|mercancía, producto|这家店的商品很便宜。|This store's goods are cheap.|Los productos de esta tienda son baratos.
+日期|rìqī|date|fecha|请写上今天的日期。|Please write today's date.|Por favor, escribe la fecha de hoy.
+从此|cóngcǐ|from then on|desde entonces|从此他们成了好朋友。|From then on they were good friends.|Desde entonces fueron buenos amigos.
+球迷|qiúmí|sports fan|aficionado (deportes)|他是一个足球迷。|He's a soccer fan.|Es un aficionado al fútbol.
+平常|píngcháng|usually, ordinary|normalmente, común|我平常七点起床。|I usually get up at seven.|Normalmente me levanto a las siete.
+小伙子|xiǎohuǒzi|young man|muchacho, joven|那个小伙子很帅。|That young man is handsome.|Ese muchacho es muy guapo.
+排队|páiduì|to line up, to queue|hacer cola|请大家排队上车。|Please line up to get on the bus.|Por favor, hagan cola para subir.
+家乡|jiāxiāng|hometown|tierra natal, pueblo natal|我的家乡在南方。|My hometown is in the south.|Mi pueblo natal está en el sur.
+打工|dǎgōng|to work (part-time)|trabajar (a tiempo parcial)|暑假我在饭店打工。|I work at a restaurant over summer.|En verano trabajo en un restaurante.
+日常|rìcháng|daily, everyday|cotidiano, diario|这些是日常用语。|These are everyday expressions.|Estas son expresiones cotidianas.
+葡萄酒|pútaojiǔ|wine|vino|他送了我一瓶葡萄酒。|He gave me a bottle of wine.|Me regaló una botella de vino.
+指出|zhǐchū|to point out|señalar, indicar|老师指出了我的错误。|The teacher pointed out my mistake.|El profesor señaló mi error.
+转机|zhuǎnjī|to change planes|hacer escala, cambiar de avión|我要在北京转机。|I have to change planes in Beijing.|Tengo que hacer escala en Pekín.
+寒冷|hánlěng|cold, frigid|gélido, frío|寒冷的冬天快要过去了。|The cold winter is almost over.|El gélido invierno está por terminar.
+点名|diǎnmíng|to call the roll|pasar lista|老师上课先点名。|The teacher calls the roll first.|El profesor pasa lista al empezar la clase.
+查找|cházhǎo|to search for|buscar (información)|我在网上查找资料。|I'm searching for information online.|Busco información en internet.
+袋子|dàizi|bag|bolsa|你需要袋子吗？|Do you need a bag?|¿Necesita una bolsa?
+年底|niándǐ|end of the year|fin de año|年底我们很忙。|We are very busy at the end of the year.|A fin de año estamos muy ocupados.
+母女|mǔnǚ|mother and daughter|madre e hija|母女俩一起去逛街。|Mother and daughter went shopping together.|Madre e hija fueron juntas de compras.
+窗|chuāng|window|ventana|请把窗打开。|Please open the window.|Abre la ventana, por favor.
+胳膊|gēbo|arm|brazo|我的胳膊很疼。|My arm hurts.|Me duele el brazo.
+客厅|kètīng|living room|sala de estar, salón|我们在客厅看电视。|We watch TV in the living room.|Vemos la tele en el salón.
+爱心|àixīn|compassion, love|cariño, solidaridad|她是一个很有爱心的人。|She's a very caring person.|Es una persona muy solidaria.
+证件|zhèngjiàn|ID, certificate|documento de identidad|请出示你的证件。|Please show your ID.|Por favor, muestre su documentación.
+点头|diǎntóu|to nod|asentir|他点头同意了。|He nodded in agreement.|Asintió con la cabeza.
+办理|bànlǐ|to handle, to process|tramitar|我去银行办理手续。|I'm going to the bank to handle paperwork.|Voy al banco a hacer un trámite.
+降落|jiàngluò|to land (plane)|aterrizar|飞机马上要降落了。|The plane is about to land.|El avión va a aterrizar enseguida.
+郊区|jiāoqū|suburbs|afueras, periferia|他们住在郊区。|They live in the suburbs.|Viven en las afueras.
+打招呼|dǎ zhāohu|to greet|saludar|他向我打招呼。|He said hello to me.|Me saludó.
+景色|jǐngsè|scenery|paisaje|山上的景色很美。|The scenery on the mountain is beautiful.|El paisaje de la montaña es precioso.
+零食|língshí|snack|merienda, aperitivo|孩子们喜欢吃零食。|Kids love snacks.|A los niños les encantan las golosinas.
+房东|fángdōng|landlord|casero|房东人很好。|The landlord is nice.|El casero es muy amable.
+小吃|xiǎochī|snack, street food|tentempié, comida callejera|这条街有很多小吃。|This street has lots of street food.|Esta calle tiene mucha comida callejera.
+作文|zuòwén|composition, essay|redacción|今天的作业是写一篇作文。|Today's homework is to write an essay.|La tarea de hoy es escribir una redacción.
+操场|cāochǎng|sports ground|patio, campo deportivo|学生们在操场上跑步。|Students are running on the sports field.|Los estudiantes corren en el patio.
+皮鞋|píxié|leather shoes|zapatos de cuero|他穿着一双黑皮鞋。|He's wearing black leather shoes.|Lleva unos zapatos negros de cuero.
+健身房|jiànshēnfáng|gym|gimnasio|我每天去健身房。|I go to the gym every day.|Voy al gimnasio todos los días.
+应聘|yìngpìn|to apply for a job|solicitar un empleo|我去那家公司应聘了。|I applied for a job at that company.|Solicité trabajo en esa empresa.
+零钱|língqián|small change|cambio, monedas sueltas|你有零钱吗？|Do you have small change?|¿Tienes monedas sueltas?
+排球|páiqiú|volleyball|voleibol|我们下午打排球吧。|Let's play volleyball this afternoon.|Juguemos al voleibol esta tarde.
+活|huó|to live; alive|vivir; vivo|这条鱼还是活的。|This fish is still alive.|Este pez todavía está vivo.
+图片|túpiàn|picture, image|imagen, ilustración|这张图片是在哪儿找到的？|Where did you find this picture?|¿Dónde encontraste esta imagen?
+美食|měishí|delicious food, cuisine|delicias culinarias|四川有很多美食。|Sichuan has a lot of great food.|Sichuan tiene muchas delicias culinarias.
+美好|měihǎo|wonderful, happy|maravilloso, feliz|我们有很多美好的回忆。|We have many wonderful memories.|Tenemos muchos recuerdos maravillosos.
+安检|ānjiǎn|security check|control de seguridad|坐地铁要先过安检。|You go through a security check before taking the subway.|Para entrar al metro hay que pasar un control de seguridad.
+酸奶|suānnǎi|yogurt|yogur|我早饭喝一杯酸奶。|I have a cup of yogurt for breakfast.|Desayuno un vaso de yogur.
+赶|gǎn|to hurry; to catch (a bus)|apresurarse; alcanzar (un autobús)|我要赶八点的火车。|I have to catch the eight o'clock train.|Tengo que alcanzar el tren de las ocho.
+少量|shǎoliàng|a small amount|pequeña cantidad|汤里可以放少量的盐。|You can put a small amount of salt in the soup.|Se le puede poner una pequeña cantidad de sal a la sopa.
+演|yǎn|to act, to perform|actuar, interpretar|他在电影里演一个医生。|He plays a doctor in the movie.|En la película interpreta a un médico.
+打印机|dǎyìnjī|printer|impresora|办公室的打印机坏了。|The office printer is broken.|La impresora de la oficina está descompuesta.
+国籍|guójí|nationality|nacionalidad|你的国籍是什么？|What is your nationality?|¿Cuál es tu nacionalidad?
+馒头|mántou|steamed bun|panecillo al vapor|北方人常吃馒头。|Northerners often eat steamed buns.|En el norte se comen a menudo panecillos al vapor.
+本科|běnkē|undergraduate|licenciatura|她是本科毕业生。|She's a university graduate.|Es licenciada.
+结账|jiézhàng|to pay the bill|pagar la cuenta|服务员，结账！|Waiter, the bill please!|¡Camarero, la cuenta!
+干活儿|gàn huór|to work (manual)|trabajar (físicamente)|他在地里干活儿。|He's working in the fields.|Está trabajando en el campo.
+短信|duǎnxìn|text message|mensaje de texto|他给我发了一条短信。|He sent me a text.|Me mandó un mensaje.
+组|zǔ|group, to form|grupo, formar|我们分成三组讨论。|We split into three groups to discuss.|Nos dividimos en tres grupos para debatir.
+数|shǔ|to count; (shù) number|contar; (shù) número|请数一数有几个人。|Please count how many people there are.|Cuenta cuántas personas hay, por favor.
+左右|zuǒyòu|about, approximately; to influence|aproximadamente; influir|我十点左右到。|I'll arrive around ten.|Llego sobre las diez.
+嗯|ńg|um, mm (interjection)|mm, ajá|嗯，我知道了。|Mm, I got it.|Ajá, entendido.
+童年|tóngnián|childhood|infancia, niñez|他的童年很幸福。|He had a happy childhood.|Tuvo una infancia feliz.
+梦想|mèngxiǎng|dream|sueño|我的梦想是去中国。|My dream is to go to China.|Mi sueño es ir a China.
+播放|bōfàng|to broadcast, to play|emitir, reproducir|电视正在播放新闻。|The TV is broadcasting the news.|La tele está emitiendo las noticias.
+互联网|hùliánwǎng|Internet|internet|互联网改变了我们的生活。|The Internet has changed our lives.|Internet ha cambiado nuestras vidas.
+修理|xiūlǐ|to repair|reparar|我的车需要修理。|My car needs repairing.|Mi coche necesita una reparación.
+功课|gōngkè|homework, schoolwork|deberes, tareas|做完功课才能玩。|You can play only after finishing your homework.|Solo puedes jugar después de hacer los deberes.
+高考|gāokǎo|college entrance exam|examen de acceso a la universidad|她今年参加高考。|She's taking the college entrance exam this year.|Este año hace el examen de acceso a la universidad.
+便于|biànyú|easy to, convenient for|fácil de, facilitar|这个包便于携带。|This bag is easy to carry.|Esta bolsa es fácil de llevar.
+摄氏度|shèshìdù|degree Celsius|grado centígrado|今天气温三十摄氏度。|It's 30 degrees Celsius today.|Hoy hace treinta grados centígrados.
+红包|hóngbāo|red envelope (money gift)|sobre rojo (regalo de dinero)|过年时孩子们收红包。|Kids get red envelopes at New Year.|En Año Nuevo los niños reciben sobres rojos.

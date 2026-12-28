@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Keyboard, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
-import { checkGuess, clearInk, drawChoices, DrawGame, drawOptions, dropInk, Ink, nextDrawing, Party, PartySeat, PICK_MS, quizPoints, ranking, sendInk, sendPick, sendQuizPoints, sendTry, setGame, TRY_MAX, watchInk, wipeInk } from '../lib/party';
-import { meaning } from '../lib/quiz';
+import { checkGuess, clearInk, drawChoices, DrawGame, drawOptions, dropInk, Ink, nextDrawing, Party, PartySeat, PICK_MS, quizPoints, ranking, sendInk, sendPick, sendQuizPoints, sendTry, setGame, size, TRY_MAX, watchInk, wipeInk } from '../lib/party';
+import { fit, meaning } from '../lib/quiz';
 import { serverNow } from '../lib/room';
 import { useBlocked } from '../lib/safety';
 import { useStore } from '../lib/store';
@@ -12,9 +12,9 @@ import { Podium, RankLine } from './PartyRank';
 const NO_INK: Ink = {};
 const GRACE = 1000; // lets a guess from the last second arrive
 
-/** One player draws a word, the others write it in characters. The host's phone moves it on. */
+/** One player draws a word, the others write it in the language of the course. The host's phone moves it on. */
 export function PartyDraw({ party, game, seat, status, onQuit }: { party: Party; game: DrawGame; seat: PartySeat; status: string; onQuit: () => void }) {
-  const { t, s, addXP } = useStore();
+  const { t, lang, addXP } = useStore();
   const { uid, pin } = seat;
   const host = party.host === uid;
   const name = (u: string) => party.players[u]?.name ?? '—';
@@ -68,7 +68,7 @@ export function PartyDraw({ party, game, seat, status, onQuit }: { party: Party;
     const c = checkGuess(word, g);
     if (c === 'right') { sendQuizPoints(seat, game, quizPoints(true, start + limit - serverNow(), game.sec)); addXP(5); setNote(''); }
     else if (c === 'wrong') { sendTry(seat, game, g); setNote(t.dwNo); }
-    else setNote(c === 'sound' ? t.dwSound : c === 'meaning' ? t.dwInZh : t.dwHanzi); // not shown to the others: it could give the word away
+    else setNote(c === 'sound' ? t.dwSound : c === 'accent' ? t.dwAccent : c === 'meaning' ? t.dwInZh(game.c) : t.dwScript(game.c)); // not shown to the others: it could give the word away
   };
   const undo = () => { const ids = Object.keys(ink).sort(), line = ids.at(-1)?.slice(0, 4); if (line) dropInk(pin, game, ids.filter((k) => k.startsWith(line))); };
 
@@ -96,8 +96,8 @@ export function PartyDraw({ party, game, seat, status, onQuit }: { party: Party;
             <Text style={S.sub}>{t.dwRule}</Text>
             {words.map((w, k) => (
               <Pressable key={w.h} testID={`word${k}`} style={st.choice} accessibilityRole="button" onPress={() => sendPick(pin, game, k)}>
-                <Text style={st.hz}>{w.h}</Text>
-                <View style={{ flex: 1 }}><Text style={st.py}>{w.p}</Text><Text style={{ color: C.ink }}>{meaning(w, s.lang)}</Text></View>
+                <Text style={[st.hz, { fontSize: fit(w, 34) }]}>{w.h}</Text>
+                <View style={{ flex: 1 }}><Text style={st.py}>{w.p}</Text><Text style={{ color: C.ink }}>{meaning(w, lang)}</Text></View>
               </Pressable>
             ))}
           </>) : <Text style={[S.sub, { textAlign: 'center', marginTop: 80 }]}>{t.dwPicking(name(game.turn))}</Text>}
@@ -107,9 +107,9 @@ export function PartyDraw({ party, game, seat, status, onQuit }: { party: Party;
         <View style={st.top}>
           {mine || game.show ? (<>
             {!mine && <Text style={st.status}>{t.dwWord}</Text>}
-            <Text testID="drawn" style={st.word}>{word.h}</Text>
-            <Text style={{ flexShrink: 1 }} numberOfLines={2}><Text style={st.py}>{word.p}</Text><Text style={{ color: C.ink }}> · {meaning(word, s.lang)}</Text></Text>
-          </>) : <Text style={st.bold} numberOfLines={1}>{t.dwDraws(name(game.turn))}<Text style={{ color: C.mute, fontWeight: '400' }}> · {t.dwChars([...word.h].length)}</Text></Text>}
+            <Text testID="drawn" style={[st.word, { fontSize: fit(word, 28) }]}>{word.h}</Text>
+            <Text style={{ flexShrink: 1 }} numberOfLines={2}><Text style={st.py}>{word.p}</Text><Text style={{ color: C.ink }}> · {meaning(word, lang)}</Text></Text>
+          </>) : <Text style={st.bold} numberOfLines={1}>{t.dwDraws(name(game.turn))}<Text style={{ color: C.mute, fontWeight: '400' }}> · {t.dwChars(size(word), game.c)}</Text></Text>}
         </View>
         <View style={[st.area, { maxHeight: box.w }, game.show && { flex: 1.5 }]} onLayout={(e) => setArea({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}>
           {side > 0 && (mine && !game.show
@@ -158,13 +158,13 @@ export function PartyDraw({ party, game, seat, status, onQuit }: { party: Party;
                 <View style={st.opts}>
                   {opts.map((o, k) => (
                     <Pressable key={o.h} testID={`help${k}`} disabled={!!helped} accessibilityRole="button" onPress={() => { setHelped(o.h); guess(o.h); }}
-                      style={[st.opt, !!helped && { opacity: 0.5 }, helped === o.h && { borderColor: C.bad, backgroundColor: C.badbg, opacity: 1 }]}><Text style={st.optT}>{o.h}</Text></Pressable>
+                      style={[st.opt, !!helped && { opacity: 0.5 }, helped === o.h && { borderColor: C.bad, backgroundColor: C.badbg, opacity: 1 }]}><Text style={[st.optT, { fontSize: fit(o, 22) }]}>{o.h}</Text></Pressable>
                   ))}
                 </View>
               </>)}
-              {!!note && <Text style={[st.note, (note === t.dwInZh || note === t.dwSound) && { color: C.jade }]} accessibilityLiveRegion="polite">{note}</Text>}
+              {!!note && <Text style={[st.note, [t.dwInZh(game.c), t.dwSound, t.dwAccent].includes(note) && { color: C.jade }]} accessibilityLiveRegion="polite">{note}</Text>}
               <View style={{ flexDirection: 'row', gap: 8 }}>
-                <TextInput style={st.input} value={text} maxLength={TRY_MAX} placeholder={t.dwGuess} placeholderTextColor={C.mute} accessibilityLabel={t.dwGuess} autoCorrect={false} autoCapitalize="none"
+                <TextInput style={st.input} value={text} maxLength={TRY_MAX} placeholder={t.dwGuess(game.c)} placeholderTextColor={C.mute} accessibilityLabel={t.dwGuess(game.c)} autoCorrect={false} autoCapitalize="none"
                   returnKeyType="send" submitBehavior="submit" onChangeText={setText} onSubmitEditing={() => guess(text)} />
                 <Pressable style={[S.btn, !text.trim() && { opacity: 0.4 }]} disabled={!text.trim()} accessibilityRole="button" onPress={() => guess(text)}><Text style={S.btnT}>{t.spSend}</Text></Pressable>
               </View>

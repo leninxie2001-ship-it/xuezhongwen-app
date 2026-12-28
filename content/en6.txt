@@ -1,0 +1,110 @@
+#图表：上升和下降
+soar|/sɔː/|猛增；飙升|House prices soared between 2010 and 2015.|2010 年到 2015 年间房价飙升。
+plummet|/ˈplʌmɪt/|骤降；暴跌|Sales plummeted to 200 units in March.|三月销量骤降到 200 件。
+fluctuate|/ˈflʌktʃuːeɪt/|波动|The number of visitors fluctuated throughout the year.|游客人数全年都在波动。
+plateau|/ˈplætəʊ/|（上升后）进入平稳期|Internet use plateaued after 2018.|2018 年后互联网使用率趋于平稳。
+dip|/dɪp/|小幅下降|There was a slight dip in exports in May.|五月出口略有下降。
+surge|/sɜːdʒ/|激增|The chart shows a surge in energy use.|图表显示能源用量激增。
+steadily|/ˈstedili/|稳定地|The population grew steadily over the period.|这一时期人口稳步增长。
+sharply|/ˈʃɑːpli/|急剧地|Unemployment fell sharply in 2012.|2012 年失业率急剧下降。
+marginal|/ˈmɑːdʒɪnəl/|微小的|There was only a marginal difference between the two groups.|两组之间只有微小的差别。
+respectively|/rɪˈspektɪvli/|分别地|The figures were 20% and 35% respectively.|数字分别是 20% 和 35%。
+#图表：比较和比例
+proportion|/prəˈpɔːʃən/|比例|The proportion of elderly people is rising.|老年人的比例在上升。
+percentage|/pəˈsentɪdʒ/|百分比|A small percentage of students study abroad.|有一小部分学生出国留学。
+approximately|/əˈprɒksɪmətli/|大约|Approximately half of the respondents agreed.|大约一半的受访者表示同意。
+exceed|/ɪkˈsiːd/|超过|Demand exceeded supply for the first time.|需求首次超过了供给。
+account for|/əˈkaʊnt fɔː/|占（比例）|Cars account for 40% of all journeys.|汽车出行占全部出行的 40%。
+constitute|/ˈkɒnstɪtjuːt/|构成|Women constitute the majority of the workforce.|女性构成了劳动力的大多数。
+threefold|/ˈθriːfəʊld/|三倍的；三倍地|Tourism saw a threefold increase in ten years.|旅游业十年间增长到三倍。
+quarter|/ˈkwɔːtə/|四分之一；季度|A quarter of the budget went to health.|四分之一的预算用于医疗。
+outnumber|/aʊtˈnʌmbə/|数量超过|Women outnumber men in this field.|这个领域的女性多于男性。
+trend|/trend/|趋势|The overall trend is upward.|总体趋势是上升的。
+#教育
+curriculum|/kʌˈrɪkjʊləm/|课程（体系）|Music should be part of the curriculum.|音乐应该成为课程的一部分。
+tuition|/tjuːˈɪʃən/|学费；教学|Many students cannot afford the tuition.|很多学生付不起学费。
+literacy|/ˈlɪtərəsi/|读写能力|The country has a high literacy rate.|这个国家的识字率很高。
+academic|/ˌækəˈdemɪk/|学术的；学业的|Sport can improve academic results.|运动能提高学业成绩。
+discipline|/ˈdɪsɪplɪn/|纪律；学科|Children need discipline as well as freedom.|孩子既需要自由也需要纪律。
+compulsory|/kəmˈpʌlsəri/|义务的；必修的|Education is compulsory until the age of sixteen.|十六岁前的教育是义务的。
+undergraduate|/ˌʌndəˈɡrædjuːət/|本科生|He taught undergraduates for ten years.|他教了十年本科生。
+vocational|/vəʊˈkeɪʃənəl/|职业（技能）的|Vocational training helps young people find jobs.|职业培训帮助年轻人找到工作。
+assessment|/əˈsesmənt/|评估；考核|The final assessment includes an oral exam.|期末考核包括口试。
+plagiarism|/ˈpleɪdʒərɪzəm/|抄袭|Plagiarism is a serious offence at university.|抄袭在大学是严重的违规行为。
+#环境
+biodiversity|/ˌbaɪəʊdaɪˈvɜːsɪti/|生物多样性|Farming can reduce biodiversity.|农业可能会减少生物多样性。
+emission|/ɪˈmɪʃən/|排放|The city plans to cut carbon emissions.|这座城市计划减少碳排放。
+renewable|/rɪˈnjuːəbəl/|可再生的|Wind is a renewable source of energy.|风是一种可再生能源。
+deforestation|/diːˌfɒrɪˈsteɪʃən/|森林砍伐|Deforestation destroys the homes of many animals.|森林砍伐毁掉了许多动物的家园。
+sustainable|/səˈsteɪnəbəl/|可持续的|We need a more sustainable way of life.|我们需要更可持续的生活方式。
+habitat|/ˈhæbɪtæt/|栖息地|The panda is losing its natural habitat.|大熊猫正在失去它的自然栖息地。
+ecosystem|/ˈiːkəʊsɪstəm/|生态系统|Plastic waste harms the ocean ecosystem.|塑料垃圾危害海洋生态系统。
+contaminate|/kənˈtæmɪneɪt/|污染|The factory contaminated the river.|那家工厂污染了河流。
+fossil fuel|/ˈfɒsəl ˈfjuːəl/|化石燃料|Coal is a fossil fuel.|煤是一种化石燃料。
+conservation|/ˌkɒnsəˈveɪʃən/|保护；保育|Water conservation is vital in dry regions.|在干旱地区，节约用水至关重要。
+#城市和社会
+urbanisation|/ˌɜːbənaɪˈzeɪʃən/|城市化|Rapid urbanisation has changed the country.|快速的城市化改变了这个国家。
+infrastructure|/ˈɪnfrəstrʌktʃə/|基础设施|The government should invest in infrastructure.|政府应该投资基础设施。
+congestion|/kənˈdʒestʃən/|拥堵|Traffic congestion wastes a lot of time.|交通拥堵浪费大量时间。
+commuter|/kəˈmjuːtə/|通勤者|Commuters fill the trains every morning.|每天早上火车上挤满通勤者。
+suburb|/ˈsʌbɜːb/|郊区|They moved to a quiet suburb.|他们搬到了一个安静的郊区。
+affordable|/əˈfɔːdəbəl/|负担得起的|Young families need affordable housing.|年轻家庭需要负担得起的住房。
+inequality|/ɪniːˈkwɒlɪti/|不平等|Income inequality is a growing problem.|收入不平等是一个日益严重的问题。
+demographic|/ˌdeməˈɡræfɪk/|人口（统计）的|Japan faces a major demographic change.|日本面临重大的人口变化。
+welfare|/ˈwelfeə/|福利|The state spends a lot on welfare.|国家在福利上花费很多。
+minority|/maɪˈnɒrɪti/|少数；少数群体|Only a minority of voters supported the plan.|只有少数选民支持这项计划。
+#科技和工作
+innovation|/ˌɪnəˈveɪʃən/|创新|Competition encourages innovation.|竞争鼓励创新。
+automation|/ˌɔːtəˈmeɪʃən/|自动化|Automation may replace some jobs.|自动化可能取代一些工作。
+artificial|/ˌɑːtɪˈfɪʃəl/|人工的；人造的|Artificial intelligence is changing medicine.|人工智能正在改变医学。
+obsolete|/ˈɒbsəliːt/|过时的；淘汰的|Typewriters are now obsolete.|打字机现在已经过时了。
+workforce|/ˈwɜːkfɔːs/|劳动力|The company trained its entire workforce.|公司培训了全体员工。
+productivity|/ˌprɒdəkˈtɪvɪti/|生产率|Working from home can raise productivity.|在家办公可以提高生产率。
+remuneration|/rɪˌmjuːnəˈreɪʃən/|报酬|Nurses deserve better remuneration.|护士应该得到更好的报酬。
+entrepreneur|/ˌɒntrɪprəˈnjʊə/|企业家；创业者|The entrepreneur started with a small shop.|这位企业家从一家小店起步。
+breakthrough|/ˈbreɪkθruː/|突破|The vaccine was a medical breakthrough.|这种疫苗是医学上的突破。
+surveillance|/səˈveɪləns/|监控|Some people oppose video surveillance.|有些人反对视频监控。
+#健康
+obesity|/əʊˈbiːsəti/|肥胖|Childhood obesity is rising in many countries.|许多国家的儿童肥胖率在上升。
+sedentary|/ˈsedəntəri/|久坐的|A sedentary lifestyle is bad for the heart.|久坐的生活方式对心脏不好。
+nutrition|/njuːˈtrɪʃən/|营养|Good nutrition is important for children.|良好的营养对儿童很重要。
+epidemic|/ˌepɪˈdemɪk/|流行病|The epidemic spread within weeks.|这场流行病几周内就蔓延开来。
+longevity|/lɒnˈdʒevɪti/|长寿|Exercise is linked to longevity.|运动与长寿有关。
+chronic|/ˈkrɒnɪk/|慢性的|He suffers from chronic back pain.|他患有慢性背痛。
+wellbeing|/ˈwelbiːɪŋ/|身心健康；幸福|Green spaces improve our wellbeing.|绿地能增进我们的身心健康。
+life expectancy|/ˈlaɪf ekˈspektənsi/|预期寿命|Life expectancy has increased since 1950.|1950 年以来预期寿命提高了。
+symptom|/ˈsɪmptəm/|症状|Fever is a common symptom of flu.|发烧是流感的常见症状。
+prevention|/prɪˈvenʃən/|预防|Prevention is better than cure.|预防胜于治疗。
+#表达观点
+advocate|/ˈædvəkeɪt/|主张；提倡|Some experts advocate a shorter working week.|一些专家主张缩短每周工时。
+controversial|/ˌkɒntrəˈvɜːʃəl/|有争议的|Animal testing is a controversial issue.|动物实验是个有争议的问题。
+drawback|/ˈdrɔːbæk/|缺点|The main drawback is the cost.|主要的缺点是费用。
+beneficial|/ˌbenɪˈfɪʃəl/|有益的|Reading is beneficial to children.|阅读对孩子有益。
+detrimental|/ˌdetrɪˈmentəl/|有害的|Lack of sleep is detrimental to health.|缺乏睡眠对健康有害。
+inevitable|/ɪˈnevɪtəbəl/|不可避免的|Some mistakes are inevitable.|有些错误不可避免。
+crucial|/ˈkruːʃəl/|至关重要的|Trust is crucial in any team.|信任对任何团队都至关重要。
+viewpoint|/ˈvjuːpɔɪnt/|观点|The essay presents both viewpoints.|这篇文章陈述了两方的观点。
+justify|/ˈdʒʌstɪfaɪ/|证明……合理|How can they justify such high prices?|他们怎么能证明这么高的价格合理？
+outweigh|/aʊˈtweɪ/|超过；重于|The benefits outweigh the risks.|利大于弊。
+#连接句子
+furthermore|/ˌfɜːðəˈmɔː/|此外|The plan is expensive. Furthermore, it is risky.|这个计划很贵。此外，它还有风险。
+nevertheless|/ˌnevəðəˈles/|尽管如此|It was raining. Nevertheless, they went out.|下着雨。尽管如此，他们还是出门了。
+whereas|/ˈweəræz/|而；然而|He loves cities, whereas she prefers the country.|他喜欢城市，而她更喜欢乡村。
+consequently|/ˈkɒnsɪkwəntli/|因此|He missed the bus and consequently arrived late.|他没赶上公交车，因此迟到了。
+moreover|/mɔːˈrəʊvə/|而且|The house is small; moreover, it is far away.|房子很小，而且很远。
+despite|/dɪˈspaɪt/|尽管|Despite the cold, they swam in the lake.|尽管天冷，他们还是在湖里游泳。
+hence|/hens/|因此|The road was closed, hence the delay.|道路封闭，因此延误了。
+albeit|/ɔːlˈbiːɪt/|虽然|It was a useful, albeit short, meeting.|那是一次有用的会议，虽然很短。
+notwithstanding|/ˌnɒtwɪðˈstændɪŋ/|尽管|Notwithstanding the cost, the project went ahead.|尽管费用高昂，项目仍继续进行。
+thereby|/ðeəˈbaɪ/|从而|They cut costs, thereby raising profits.|他们削减成本，从而提高了利润。
+#学术写作
+hypothesis|/haɪˈpɒθəsɪs/|假设|The results support our hypothesis.|结果支持我们的假设。
+empirical|/emˈpɪrɪkəl/|实证的|There is little empirical evidence for this claim.|这一说法几乎没有实证依据。
+phenomenon|/fɪˈnɒmɪnən/|现象|Migration is not a new phenomenon.|移民不是新现象。
+criterion|/kraɪˈtɪərɪən/|标准|Price is not the only criterion.|价格不是唯一的标准。
+interpret|/ɪnˈtɜːprɪt/|解释；理解|The data can be interpreted in several ways.|这些数据可以有几种解读。
+derive|/dɪˈraɪv/|源自；得到|Many English words derive from Latin.|许多英语单词源自拉丁语。
+framework|/ˈfreɪmwɜːk/|框架|The law provides a framework for trade.|这部法律为贸易提供了框架。
+implication|/ˌɪmplɪˈkeɪʃən/|影响；含义|The study has implications for schools.|这项研究对学校有启示意义。
+methodology|/ˌmeθəˈdɒlədʒi/|方法（论）|The methodology of the study was criticised.|这项研究的方法受到了批评。
+coherent|/kəʊˈhɪərənt/|连贯的|Write a clear and coherent essay.|写一篇清晰连贯的文章。

@@ -1,0 +1,111 @@
+import { router, useLocalSearchParams } from 'expo-router';
+import { useMemo, useRef, useState } from 'react';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { Exam } from '../components/Exam';
+import { TalkView } from '../components/TalkView';
+import { Course, levelsOf, levelTitle } from '../lib/data';
+import { say } from '../lib/quiz';
+import { useStore } from '../lib/store';
+import { Ask, grammarAsks, levelTest, levelTestId, Line, PASS, pinyin, show, stagesOf, stageTest, Step, stepId, talkAsks, title, tx } from '../lib/teach';
+import { C, S } from '../lib/theme';
+
+/** The part of a stage after its words. step: g = grammar, d = conversations, t = stage test, l = test of the whole level. */
+export default function StageScreen() {
+  const p = useLocalSearchParams<{ c: Course; lv: string; k: string; step: Step | 'l' }>();
+  const { t, lang, set, addXP, missed, finish, streakNow } = useStore();
+  const c = p.c ?? 'zh', lv = Number(p.lv) || 1, k = Number(p.k) || 0, step = p.step ?? 'g';
+  const stage = stagesOf(c, lv)[k];
+  const [run, setRun] = useState(0);
+  const [part, setPart] = useState(0); // which grammar point or conversation
+  const [asking, setAsking] = useState(step === 't' || step === 'l');
+  const [end, setEnd] = useState<{ pct: number; gain: number } | null>(null);
+  const sum = useRef({ ok: 0, all: 0, gain: 0 });
+  const parts = step === 'g' ? stage?.grammar.length : step === 'd' ? stage?.talks.length : 1;
+  const asks = useMemo<Ask[]>(() => (!stage ? [] : step === 'g' ? grammarAsks(c, stage.grammar[part], lang, t) : step === 'd' ? talkAsks(stage.talks[part], lang, t)
+    : step === 't' ? stageTest(c, lv, k, lang, t) : levelTest(c, lv, lang, t)), [run, part]);
+  const quit = () => router.back();
+  if (!stage) return null;
+
+  const done = (right: number) => {
+    const x = sum.current;
+    x.ok += right; x.all += asks.length;
+    if (part + 1 < parts) { setPart(part + 1); setAsking(false); return; }
+    const pct = Math.round((x.ok / x.all) * 100);
+    const gain = x.gain + finish(step === 'l' ? levelTestId(c, lv) : stepId(c, lv, k, step), pct);
+    setEnd({ pct, gain });
+  };
+  const again = () => { sum.current = { ok: 0, all: 0, gain: 0 }; setPart(0); setAsking(step === 't' || step === 'l'); setEnd(null); setRun(run + 1); };
+
+  if (end) {
+    const pass = end.pct >= PASS;
+    const up = step === 'l' && pass && levelsOf(c).includes(lv + 1) ? lv + 1 : 0;
+    return (
+      <SafeAreaView style={S.screen}>
+        <ScrollView contentContainerStyle={[S.pad, { alignItems: 'center' }]}>
+          <View style={[st.stamp, !pass && { borderColor: C.mute }]}><Text style={[st.stampT, !pass && { color: C.mute }]}>{pass ? '优' : '练'}</Text></View>
+          <Text style={S.h2}>{step === 'l' ? levelTitle(c, lv) : title(stage.title, lang)}</Text>
+          <Text style={S.sub}>{{ g: t.gram, d: t.talks, t: t.stTest, l: t.lvTest }[step]}</Text>
+          <View style={st.stats}>
+            {[[`${end.pct}%`, t.acc], [`+${end.gain}`, t.xpE], [String(streakNow()), t.streak]].map(([b, l]) => <View key={l} style={st.stat}><Text style={st.statB}>{b}</Text><Text style={{ fontSize: 13, color: C.mute }}>{l}</Text></View>)}
+          </View>
+          <View style={[pass ? S.tip : S.note, { alignSelf: 'stretch' }]}><Text style={pass ? S.tipT : S.noteT}>{!pass ? t.need80st : up ? t.lvPass(levelTitle(c, lv), levelTitle(c, up)) : t.stepOk}</Text></View>
+          {up > 0 && <Pressable style={[S.btn, { alignSelf: 'stretch' }]} accessibilityRole="button" onPress={() => { set((x) => ({ ...x, levels: { ...x.levels, [c]: up } })); quit(); }}><Text style={S.btnT}>{t.goLevel(levelTitle(c, up))}</Text></Pressable>}
+          <View style={[S.row, { alignSelf: 'stretch' }]}>
+            <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={again}><Text style={S.ghostT}>{t.retry}</Text></Pressable>
+            <Pressable style={[S.btn, up > 0 && S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={quit}><Text style={up > 0 ? S.ghostT : S.btnT}>{t.home}</Text></Pressable>
+          </View>
+        </ScrollView>
+      </SafeAreaView>
+    );
+  }
+
+  if (asking) return (
+    <SafeAreaView style={S.screen}>
+      <Exam key={`${run}-${part}`} c={c} asks={asks} onQuit={quit} onDone={done}
+        onAnswer={(a, good) => { if (good) sum.current.gain += addXP(10); else if (a.word) missed(a.word.key); }} />
+    </SafeAreaView>
+  );
+
+  const g = step === 'g' ? stage.grammar[part] : undefined;
+  return (
+    <SafeAreaView style={S.screen}>
+      <View style={st.head}>
+        <Pressable onPress={quit} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.back}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
+        <View style={[S.bar, { flex: 1 }]}><View style={[S.barFill, { width: `${(part / parts) * 100}%` }]} /></View>
+        <Text style={{ fontWeight: '800', color: C.ink }}>{part + 1}/{parts}</Text>
+      </View>
+      {g ? (<>
+        <ScrollView contentContainerStyle={S.pad}>
+          <Text style={{ color: C.mute, fontWeight: '700' }}>{t.gram}</Text>
+          <Text style={S.h2}>{title(g.title, lang)}</Text>
+          <Text style={st.text}>{tx(g.text, lang)}</Text>
+          {g.ex.map((l) => <Example key={l.s} c={c} l={l} />)}
+        </ScrollView>
+        <View style={S.foot}><Pressable style={S.btn} accessibilityRole="button" onPress={() => setAsking(true)}><Text style={S.btnT}>{t.practice}</Text></Pressable></View>
+      </>) : <TalkView key={part} c={c} talk={stage.talks[part]} onDone={() => setAsking(true)} />}
+    </SafeAreaView>
+  );
+}
+
+function Example({ c, l }: { c: Course; l: Line }) {
+  const { lang } = useStore();
+  return (
+    <Pressable style={st.ex} accessibilityRole="button" onPress={() => say(show(c, l.s), c)}>
+      <Text style={{ fontSize: 22, fontWeight: '700', color: C.ink }}>{show(c, l.s)}  🔊</Text>
+      {c === 'zh' && <Text style={{ color: C.red, fontSize: 16 }}>{pinyin(l.s)}</Text>}
+      <Text style={{ color: C.mute, fontSize: 15, marginTop: 2 }}>{tx(l.m, lang)}</Text>
+    </Pressable>
+  );
+}
+
+const st = StyleSheet.create({
+  head: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 16, paddingTop: 16 },
+  text: { fontSize: 17, lineHeight: 26, color: C.ink, marginBottom: 16 },
+  ex: { backgroundColor: C.soft, borderRadius: 14, padding: 14, marginBottom: 10 },
+  stamp: { width: 130, height: 130, borderWidth: 6, borderColor: C.red, borderRadius: 22, alignItems: 'center', justifyContent: 'center', transform: [{ rotate: '-8deg' }], marginVertical: 12 },
+  stampT: { fontSize: 72, fontWeight: '900', color: C.red },
+  stats: { flexDirection: 'row', gap: 10, marginVertical: 12, alignSelf: 'stretch' },
+  stat: { flex: 1, borderWidth: 2, borderColor: C.line, borderRadius: 14, padding: 10, alignItems: 'center' },
+  statB: { fontSize: 24, fontWeight: '800', color: C.ink },
+});

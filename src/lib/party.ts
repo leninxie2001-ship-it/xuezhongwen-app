@@ -2,8 +2,9 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update } from 'firebase/database';
 import { clash, contentPrint, rng, sharedUnits, shuffled } from './duel';
 import { connect, guarded, RoomError, serverNow, signIn } from './room';
+import { bare } from './quiz';
 import { mask } from './safety';
-import { BY, Word } from './data';
+import { BY, Course, COURSES, Word } from './data';
 import { DRAW } from './drawWords';
 import { PAIRS } from './spyPairs';
 
@@ -16,11 +17,11 @@ import { PAIRS } from './spyPairs';
 export const MAX_PLAYERS = 30;
 export const SPY_MIN = 3;
 export const SPY_MAX = 12;
-export const CLUE_MAX = 40;
+export const clueMax = (c: Course) => (c === 'zh' ? 40 : 80);
 export const DRAW_MIN = 2;
 export const DRAW_MAX = 12;
 export const PICK_MS = 15_000; // to choose a word to draw
-export const TRY_MAX = 20;
+export const TRY_MAX = 30;
 const STALE = 3 * 3600_000;
 
 /** units: finished lessons, see packUnits. */
@@ -37,7 +38,7 @@ export type SpyGame = Base & {
   win?: Side; spies?: Record<string, boolean>; words?: { civ: string; spy: string }; // only at the end
 };
 /** i = number of the drawing, turn = who draws it. i === count means the podium. */
-export type DrawGame = Base & { kind: 'draw'; seed: number; lv: number; order: string[]; count: number; sec: number; i: number; show: boolean; turn: string };
+export type DrawGame = Base & { kind: 'draw'; seed: number; c: Course; lv: number; order: string[]; count: number; sec: number; i: number; show: boolean; turn: string };
 export type Game = QuizGame | SpyGame | DrawGame;
 export type Side = 'civ' | 'spy';
 type ByRound<T> = Record<string, Record<number, Record<string, T>>>; // game -> question, round or drawing -> player
@@ -47,7 +48,7 @@ export type Party = {
   picks?: Record<string, Record<number, { k: number; at: number }>>; tries?: ByRound<string>; // the chosen word, and everyone's last wrong guess
 };
 export type PartySeat = { pin: string; uid: string };
-export type Secrets = Record<string, { n: string; w: string }>;
+export type Secrets = Record<string, { n: string; w: string }>; // w = key of the word
 
 const at = (pin: string, path = '') => ref(connect().db, `parties/${pin}${path}`);
 const secretAt = (pin: string, path = '') => ref(connect().db, `partySecrets/${pin}${path}`);
@@ -151,13 +152,16 @@ export function ranking(p: Party, g: QuizGame | DrawGame): Rank[] {
 
 // ---- who is the undercover ----
 
+const word = (c: Course, h: string): Word | undefined => BY[c === 'zh' ? h : `${c}:${h}`];
+/** The course the host has open: its words are played. */
+export const courseOf = (p: Party): Course => COURSES[Number(p.players[p.host]?.units[0])] ?? 'zh';
 /** Pairs whose two words are both taught up to this level. */
-export const pairsUpTo = (lv: number) => PAIRS.filter((x) => x.every((h) => BY[h] && BY[h].lv <= lv));
+export const pairsUpTo = (c: Course, lv: number) => PAIRS[c].map((x) => x.map((h) => word(c, h))).filter((x) => x.every((w) => w && w.lv <= lv)) as [Word, Word][];
 export const spyCount = (players: number) => (players >= 7 ? 2 : 1);
 
-export async function startSpy(pin: string, uids: string[], lv: number) {
+export async function startSpy(pin: string, uids: string[], c: Course, lv: number) {
   const mix = <T,>(a: T[]) => a.map((x) => [Math.random(), x] as const).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
-  const [civ, spy] = mix(mix(pairsUpTo(lv))[0]);
+  const [civ, spy] = mix(mix(pairsUpTo(c, lv))[0]).map((w) => w.key);
   const spies = mix(uids).slice(0, spyCount(uids.length));
   const n = newId(), order = mix(uids);
   await set(secretAt(pin), Object.fromEntries(uids.map((u) => [u, { n, w: spies.includes(u) ? spy : civ }])));
@@ -199,21 +203,23 @@ export function votedOut(votes: Record<string, string>, alive: string[]) {
 
 // ---- draw and guess ----
 
-export const drawUpTo = (lv: number) => DRAW.filter((h) => BY[h] && BY[h].lv <= lv);
-export async function startDraw(pin: string, uids: string[], lv: number, laps: number, sec: number) {
+export const drawUpTo = (c: Course, lv: number) => DRAW[c].map((h) => word(c, h)).filter((w) => w && w.lv <= lv) as Word[];
+export async function startDraw(pin: string, uids: string[], c: Course, lv: number, laps: number, sec: number) {
   const seed = Math.floor(Math.random() * 0x100000000), order = shuffled(uids, rng(seed));
   await clearInk(pin);
-  await setGame(pin, { n: newId(), kind: 'draw', seed, lv, order, count: Math.min(50, order.length * laps), sec, i: 0, show: false, turn: order[0] });
+  await setGame(pin, { n: newId(), kind: 'draw', seed, c, lv, order, count: Math.min(50, order.length * laps), sec, i: 0, show: false, turn: order[0] });
 }
 /** The three words the player who draws can choose from: the same on every phone. */
 export function drawChoices(g: DrawGame): Word[] {
-  const pool = shuffled(drawUpTo(g.lv), rng(g.seed));
-  return [0, 1, 2].map((k) => BY[pool[(g.i * 3 + k) % pool.length]]);
+  const pool = shuffled(drawUpTo(g.c, g.lv), rng(g.seed));
+  return [0, 1, 2].map((k) => pool[(g.i * 3 + k) % pool.length]);
 }
+/** Characters or letters in a word, without the article. */
+export const size = (w: Word) => [...bare(w).replace(/ /g, '')].length;
 /** The word and three others, as help in the second half. Words of the same length first, because the length is known. */
 export function drawOptions(g: DrawGame, w: Word): Word[] {
-  const rand = rng(g.seed + g.i + 1), opts = [w], pool = shuffled(drawUpTo(g.lv), rand);
-  for (const h of [...pool.filter((x) => x.length === w.h.length), ...pool]) if (opts.length < 4 && opts.every((o) => !clash(o, BY[h]))) opts.push(BY[h]);
+  const rand = rng(g.seed + g.i + 1), opts = [w], pool = shuffled(drawUpTo(g.c, g.lv), rand);
+  for (const x of [...pool.filter((y) => size(y) === size(w)), ...pool]) if (opts.length < 4 && opts.every((o) => !clash(o, x))) opts.push(x);
   return shuffled(opts, rand);
 }
 /** On to the next drawing, past players who have left. */
@@ -226,19 +232,36 @@ export function nextDrawing(p: Party, g: DrawGame): DrawGame {
 const artistPoints = (p: Party, g: DrawGame, i: number) =>
   Math.min(1000, Math.round(Object.values(p.pts?.[g.n]?.[i] ?? {}).reduce((a, b) => a + b, 0) / Math.max(1, g.order.length - 1)));
 
-const plain = (x: string) => x.toLowerCase().normalize('NFD').replace(/[^a-z\u4e00-\u9fff]/g, '').replace(/v/g, 'u');
-/** Only Chinese characters, no pinyin or other letters. */
-export const inHanzi = (x: string) => /[\u4e00-\u9fff]/.test(x) && !/[a-z\u00c0-\u024f]/i.test(x);
-const isMeaning = (w: Word, guess: string) =>
-  [w.en, w.es].some((m) => m.split(/[,;()/]/).some((x) => plain(x).length > 1 && plain(x.replace(/^\s*(to|a|an|the|el|la|los|las) /i, '')) === plain(guess)));
+// ---- writing in the language of the course ----
 
-/** Only the characters count. sound and meaning are close, but not written in Chinese yet. */
-export function checkGuess(w: Word, guess: string): 'right' | 'sound' | 'meaning' | 'letters' | 'wrong' {
+const HAN = /[\u4e00-\u9fff]/;
+/** Lower case, only letters and characters, no accents or tones. */
+const plain = (x: string) => x.toLowerCase().normalize('NFD').replace(/[^a-z\u4e00-\u9fff]/g, '');
+const pinyin = (x: string) => plain(x).replace(/v/g, 'u'); // nv = nü
+const ARTICLE = { zh: /^$/, en: /^(the|an?|to) /, es: /^(el|la|los|las|una?|unos|unas) / };
+const tidy = (c: Course, x: string) => x.toLowerCase().normalize('NFC').replace(/[\s.,;!?¡¿]+/g, ' ').trim().replace(ARTICLE[c], '');
+/** Chinese in characters without pinyin, the other languages in letters without characters. */
+const written = (c: Course, x: string) => (c === 'zh' ? HAN.test(x) && !/[a-z\u00c0-\u024f]/i.test(x) : /[a-z]/i.test(x) && !HAN.test(x));
+const isMeaning = (w: Word, guess: string) => (w.c === 'zh' ? [w.en, w.es] : [w.zh])
+  .some((m) => m.split(/[,;()/；，（）]/).some((x) => plain(x) !== '' && plain(x.replace(/^\s*(to|a|an|the|el|la|los|las) /i, '')) === plain(guess)));
+
+/**
+ * Only the word itself counts, written in the language of the course. sound (pinyin), meaning and accent are close,
+ * script is the wrong kind of writing.
+ */
+export function checkGuess(w: Word, guess: string): 'right' | 'sound' | 'meaning' | 'accent' | 'script' | 'wrong' {
   const g = plain(guess);
-  if (g === w.h) return 'right';
-  if (g && g === plain(w.p)) return 'sound';
+  if (w.c === 'zh' ? g === w.h : tidy(w.c, guess) === tidy(w.c, w.h)) return 'right';
+  if (w.c === 'zh' && g && pinyin(guess) === pinyin(w.p)) return 'sound';
+  if (w.c === 'es' && g && plain(tidy('es', guess)) === plain(bare(w))) return 'accent';
   if (g && isMeaning(w, guess)) return 'meaning';
-  return inHanzi(guess) ? 'wrong' : 'letters';
+  return written(w.c, guess) ? 'wrong' : 'script';
+}
+/** What is wrong with a clue: it gives the word itself, or is not in the language of the course. */
+export function clueError(w: Word, clue: string): 'word' | 'script' | null {
+  if (!written(w.c, clue)) return 'script';
+  const has = w.c === 'zh' ? clue.includes(w.h) : ` ${clue.toLowerCase().replace(/[^\p{L}]+/gu, ' ')} `.includes(` ${bare(w).toLowerCase()} `);
+  return has ? 'word' : null;
 }
 
 export const sendPick = (pin: string, g: DrawGame, k: number) => set(at(pin, `/picks/${g.n}/${g.i}`), { k, at: serverTimestamp() }).catch(() => {});

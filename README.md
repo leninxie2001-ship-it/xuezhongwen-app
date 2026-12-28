@@ -1,4 +1,7 @@
-# 学中文 · Chinese learning app
+# 学中文 · Language learning app
+
+Three courses in one app, switched by tapping the title in the header: Chinese for English and Spanish speakers, and
+English and Spanish for Chinese speakers. Each course keeps its own level, lessons and missed words; XP and streak are shared.
 
 Expo (React Native) app for Android and iPhone: word paths for the whole new HSK, levels 1–9 (10,896 words; HSK 1
 in 29 themed units, the rest in lessons of 10 words), each word with
@@ -21,7 +24,41 @@ regenerate `src/lib/content.ts`.
 Progress is saved by lesson id. `src/lib/legacy.ts` keeps the lessons of the old HSK 2.0 course so that
 `src/lib/migrate.ts` can carry old progress over. If words move between lessons again, that needs a new migration.
 
+### English and Spanish courses
+
+`content/en1.txt` … `en6.txt` (A1, A2 Key, B1 Preliminary, B2 First, C1 Advanced, IELTS; about 2,600 words) and
+`content/es1.txt` … `es5.txt` (DELE A1 to C1; about 2,400 words), one word per line:
+`word|sounds|chinese|example|example Chinese`. A line `#zh` starts a named lesson. Spanish nouns carry their article.
+
+These are not the official exam word lists. A1 and IELTS were written for this app; the other levels reuse the words and
+example sentences of the Chinese course. Their level is an estimate: English from the CEFR level of the word (cefrpy) and
+its frequency (wordfreq), Spanish only from frequency and the HSK level. Phonetics come from eSpeak NG (British English,
+Spanish from Spain), with corrections. Spanish examples lean towards Latin American usage, which DELE accepts.
+
+## Mock exams
+
+Mock exams are in `content/mock/hskN.txt` (HSK 1 for now): 40 questions of our own in the eight parts of the new exam.
+The format is described in `scripts/build-mock.mjs`, which also adds the pinyin, checks that every word belongs to the
+level, and writes `src/lib/mockData.ts`. Run it after editing. Recordings are read by the phone's Chinese voice.
+
+## Stages: grammar, conversations and tests
+
+A level can have stages: some word lessons, then grammar, two conversations and a test. 80% opens the next step, and a test of
+the whole level comes last. HSK 1 and DELE A1 have them; the other levels are still words only. The texts are in
+`content/teach/hsk1.txt` and `content/teach/es1.txt` and go into `src/lib/teachData.ts` with the same build script:
+
+- `== lessons|title` starts a stage and says how many word lessons it covers. The Chinese course has every text as
+  `chinese|english|spanish`, the Spanish and English courses as `sentence|chinese`.
+- `G title` starts a grammar point: `!` explanation (`¡` for the Spanish one), `e` example, `f` sentence with `____` and three
+  choices, the first one right, `o` sentence to put in order (other right orders after ` / `).
+- `D title` starts a conversation: `A` and `B` lines, `?` a question with three answers, the first one right.
+- Chinese sentences have a space between words. That gives the pinyin (from the word list) and the tiles to put in order.
+
+"Find my level" asks a few words of each level and suggests where to start. Nothing is locked between levels.
+
 ## Languages
+
+The English and Spanish courses have a Chinese interface. A phone set to Chinese opens in the English course.
 
 Spanish first: the app opens in Spanish when the phone is set to Spanish, otherwise in English (switch any
 time in the header). The home-screen name is localized through `locales/es.json` and `locales/en.json`
@@ -81,10 +118,14 @@ others join with a name, no friend code needed. Up to 30 players. The host can a
 - **Quiz race**: everyone gets the same question, faster right answers score more (500 to 1000), a ranking after each
   question and a podium at the end. Questions come from what everyone has learned, from an HSK level or from chosen lessons.
 - **Undercover** (谁是卧底), 3 to 12 players: everyone gets the same word except one (two from 7 players), who gets a similar
-  one from `src/lib/spyPairs.ts`. Players describe their word in Chinese in turn, typed or out loud, then vote.
+  one from `src/lib/spyPairs.ts`. Players describe their word in turn, typed or out loud, then vote.
 - **Draw and guess** (你画我猜), 2 to 12 players: players take turns to draw one of three words from `src/lib/drawWords.ts`
-  with a finger, and the others see it live and write it in characters (pinyin does not count). Faster guesses score more; whoever draws
-  earns the average of the others. In the second half of the time four options help.
+  with a finger, and the others see it live and write it. Faster guesses score more; whoever draws earns the average of the
+  others. In the second half of the time four options help.
+
+The word games run in the course the host has open, and both files have a list per course. Answers must be in that language:
+characters in Chinese (pinyin does not count), the exact spelling in English, and accents and ñ in Spanish (the article is
+optional). A guess that is nearly right gets a hint that only that player sees.
 
 The host's phone moves the game on, so it pauses while the host is offline and the room closes when the host leaves. Secret
 words are stored apart from the room (`partySecrets`), where each player can read only their own. The host's phone deals
@@ -109,7 +150,7 @@ Without it, the Speak tab still records and plays back your voice next to the mo
 
 ## Layout
 
-- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `review-quiz`, `duel` (PK), `party` (game rooms), `ring`.
+- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `stage`, `place`, `mock`, `review-quiz`, `duel` (PK), `party` (game rooms), `ring`.
 - `src/lib/` data (word list), i18n (English and Spanish), store (progress saved on the phone), quiz helpers, `pron.ts` (Azure scoring).
 - `server/functions/` the token function.
 

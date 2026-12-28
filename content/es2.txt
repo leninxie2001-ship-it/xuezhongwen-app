@@ -1,0 +1,450 @@
+sobre|/ˈsoβɾe/|上|El libro está sobre la mesa.|书在桌子上。
+algo|/ˈalɣo/|有点儿|Hoy hace algo de frío.|今天有点儿冷。
+después|/desˈpwes/|后|Después de clase vamos a comer.|下课后我们去吃饭。
+el país|/paˈis/|国家|¿De qué país eres?|你是哪国人？
+el momento|/moˈmento/|一下|Espera un momento, por favor.|请等一下。
+dentro|/ˈdentɾo/|里|Mamá está dentro de casa.|妈妈在家里。
+el lado|/ˈlaðo/|边|Él está sentado de mi lado.|他坐在我这边。
+la cosa|/ˈkosa/|东西|¿Qué cosas compras?|你买什么东西？
+el problema|/pɾoˈβlema/|问题|¡No hay problema!|没问题！
+la tarde|/ˈtaɾðe/|下午|Por la tarde voy a la tienda.|下午我去商店。
+cuatro|/ˈkwatɾo/|四|Vuelvo a casa a las cuatro.|我四点回家。
+todavía|/toðaˈβia/|还|Todavía está durmiendo.|他还在睡觉。
+la universidad|/uniβeɾsiˈðad/|大学|Él estudia chino en la universidad.|他在大学学习中文。
+mil|/mil/|千|Esta computadora cuesta tres mil yuanes.|这个电脑三千块。
+la empresa|/emˈpɾesa/|公司|Trabaja en una gran empresa.|他在一家大公司工作。
+allá|/aˈʎa/|那儿|Tu celular está allá.|你的手机在那儿。
+seis|/seɪs/|六|Él tiene seis años.|他六岁了。
+conocer|/konoˈθeɾ/|认识|Encantado de conocerte.|认识你很高兴。
+el local|/loˈkal/|店|La ropa de este local es barata.|这家店的衣服很便宜。
+buscar|/busˈkaɾ/|找|¿Qué estás buscando?|你在找什么？
+la canción|/kanˈθjon/|歌|Me gusta esta canción.|我喜欢这个歌。
+la mitad|/miˈtad/|一半|Cómete la mitad de esta manzana.|这个苹果，你吃一半吧。
+el domingo|/doˈmiŋɡo/|星期日|La tienda no abre el domingo.|星期日商店不开门。
+la mamá|/maˈma/|妈妈|Mamá está en casa.|妈妈在家。
+cuál|/kwal/|哪|¿Cuál te gusta?|你喜欢哪个？
+siete|/ˈsjete/|七|Una semana tiene siete días.|一个星期有七天。
+rico|/ˈriko/|好吃|La comida de mamá es muy rica.|妈妈做的菜很好吃。
+el cine|/ˈθine/|电影院|El cine está detrás de la tienda.|电影院在商店后面。
+el asunto|/aˈsunto/|事|¿Qué asunto te trae?|你有什么事？
+ocho|/ˈotʃo/|八|Voy a la escuela a las ocho.|我八点去学校。
+el perro|/ˈpero/|狗|Me gustan los perros.|我喜欢狗。
+la novia|/ˈnoβja/|女朋友|Él no tiene novia.|他没有女朋友。
+el carácter|/kaˈɾakteɾ/|字|¿Cómo se lee este carácter?|这个字怎么读？
+debajo|/deˈβaxo/|下|El gato está debajo de la mesa.|猫在桌子下。
+nueve|/ˈnweβe/|九|Ahora son las nueve.|现在九点。
+cuánto|/ˈkwanto/|多少|¿Cuánto dinero tienes?|你有多少钱？
+el papá|/paˈpa/|爸爸|Mi papá es médico.|我爸爸是医生。
+el minuto|/miˈnuto/|分钟|Son diez minutos en taxi.|坐出租车十分钟。
+temprano|/temˈpɾano/|早|¡Qué temprano llegaste hoy!|你今天来得真早！
+el novio|/ˈnoβjo/|男朋友|Su novio es médico.|她的男朋友是医生。
+vender|/benˈdeɾ/|卖|Esta tienda vende fruta.|这个商店卖水果。
+el gato|/ˈɡato/|猫|Ese es mi gato.|那是我的猫。
+la lluvia|/ˈʎuβja/|雨|Ayer la lluvia fue muy fuerte.|昨天的雨很大。
+cero|/ˈθeɾo/|零|Hoy hace tres grados bajo cero.|今天零下三度。
+el chino|/ˈtʃino/|中文|¿Sabes escribir chino?|你会写中文吗？
+divertido|/diβeɾˈtiðo/|好玩儿|Este juego es divertido.|这个游戏很好玩儿。
+cantar|/kanˈtaɾ/|唱|Ella canta muy bien.|她唱得很好听。
+contento|/konˈtento/|高兴|Hoy estoy contento.|今天我很高兴。
+el taxi|/ˈtaksi/|出租车|Vamos en taxi.|我们坐出租车去。
+conducir|/konduˈθiɾ/|开车|No sé conducir.|我不会开车。
+cocinar|/koθiˈnaɾ/|做饭|Papá está cocinando en casa.|爸爸在家做饭。
+descansar|/deskanˈsaɾ/|休息|Estás cansado, descansa un poco.|你累了，休息一下吧。
+el mediodía|/meðjoˈðia/|中午|Al mediodía vamos a comer.|中午我们去吃饭。
+la taza|/ˈtaθa/|杯子|Esta es mi taza.|这是我的杯子。
+el supermercado|/supeɾmeɾˈkaðo/|超市|Voy al supermercado a comprar.|我去超市买东西。
+la librería|/liβɾeˈɾia/|书店|Compré un libro en la librería.|我在书店买了一本书。
+que|/ke/|比|Soy más alto que él.|我比他高。
+ya|/ʝa/|已经|Ya comí.|我已经吃饭了。
+así|/aˈsi/|这样|Este carácter se escribe así.|这个字这样写。
+tan|/tan/|这么|¿Por qué estás tan contento?|你怎么这么高兴？
+aunque|/ˈaʊnke/|虽然|Aunque estoy cansado, estoy contento.|虽然很累，但是很高兴。
+entonces|/enˈtonθes/|那么|Entonces, nos vemos mañana.|那么，我们明天见。
+la mano|/ˈmano/|手|Hay que lavarse las manos antes de comer.|吃饭前要洗手。
+la cabeza|/kaˈβeθa/|头|Hoy me duele la cabeza.|我今天头疼。
+largo|/ˈlaɾɣo/|长|Tiene el pelo largo.|她的头发很长。
+alto|/ˈalto/|高|Él es alto.|他很高。
+la salud|/saˈlud/|身体|¿Cómo estás de salud?|你身体好吗？
+justo|/ˈxusto/|正|Llegas justo a tiempo.|你来得正好。
+entrar|/enˈtɾaɾ/|进去|La película ya empezó, entremos.|电影开始了，我们进去吧。
+el color|/koˈloɾ/|颜色|¿Qué color te gusta?|你喜欢什么颜色？
+el fútbol|/ˈfutβol/|足球|Lo que más me gusta es ver fútbol.|我最喜欢看足球。
+empezar|/empeˈθaɾ/|开始|La película empezó.|电影开始了。
+la entrada|/enˈtɾaða/|门口|Te espero en la entrada de la escuela.|我在学校门口等你。
+quizás|/kiˈθas/|可能|Quizás no venga.|他可能不来了。
+la izquierda|/iθˈkjeɾða/|左|Ve a la izquierda y ya llegas.|往左走就到了。
+la derecha|/deˈɾetʃa/|右|Más adelante, gira a la derecha.|前面往右走。
+interesante|/inteɾeˈsante/|有意思|Este libro es interesante.|这本书很有意思。
+el edificio|/eðiˈfiθjo/|楼|Vivo en el edificio 3.|我住在三号楼。
+detrás|/deˈtɾas/|后面|La tienda está detrás de la escuela.|商店在学校后面。
+la esposa|/esˈposa/|妻子|Su esposa es profesora.|他妻子是老师。
+terminar|/teɾmiˈnaɾ/|完|Ya terminé de comer.|我吃完了。
+el chico|/ˈtʃiko/|男孩儿|Ese chico está jugando fútbol.|那个男孩儿在踢足球。
+el ojo|/ˈoxo/|眼睛|Tiene los ojos grandes.|她的眼睛很大。
+la medicina|/meðiˈθina/|药|¿Tomaste la medicina?|你吃药了吗？
+el deporte|/deˈpoɾte/|运动|¿Qué deportes te gustan?|你喜欢什么运动？
+presentar|/pɾesenˈtaɾ/|介绍|Permítanme presentar.|我来介绍一下。
+el cumpleaños|/kumpleˈaɲos/|生日|¿Cuándo es tu cumpleaños?|你的生日是几月几号？
+el metro|/ˈmetɾo/|地铁|Voy al trabajo en metro.|我坐地铁上班。
+bajar|/baˈxaɾ/|下去|Bajemos caminando.|我们走下去吧。
+el examen|/ekˈsamen/|考试|Mañana hay examen.|明天有考试。
+viajar|/bjaˈxaɾ/|旅游|Quiero viajar a China.|我想去中国旅游。
+la abuela|/aˈβwela/|奶奶|La abuela cocina en casa.|奶奶在家做饭。
+correr|/koˈreɾ/|跑|El perrito corre muy rápido.|小狗跑得很快。
+regresar|/reɣɾeˈsaɾ/|回去|Es tarde, tengo que regresar.|太晚了，我要回去了。
+olvidar|/olβiˈðaɾ/|忘|No olvides que mañana hay examen.|别忘了明天有考试。
+el esposo|/esˈposo/|丈夫|Su esposo es médico.|她丈夫是医生。
+bailar|/baɪˈlaɾ/|跳舞|Ella baila muy bien.|她跳舞跳得很好。
+la pelota|/peˈlota/|球|Los niños juegan con la pelota.|孩子们在玩球。
+el apellido|/apeˈʎiðo/|姓|¿Cuál es su apellido?|您贵姓？
+volar|/boˈlaɾ/|飞|El pajarito se fue volando.|小鸟飞走了。
+enseguida|/enseˈɣiða/|就|Ya voy enseguida.|我马上就来。
+la mochila|/moˈtʃila/|书包|Hay muchos libros en su mochila.|他的书包里有很多书。
+el baloncesto|/balonˈθesto/|篮球|Juega baloncesto todos los domingos.|他每个星期天都打篮球。
+la farmacia|/faɾˈmaθja/|药店|Disculpe, ¿dónde está la farmacia?|请问，药店在哪儿？
+el aula|/ˈaʊla/|教室|Los estudiantes están en el aula.|学生们在教室里。
+el pájaro|/ˈpaxaɾo/|鸟|Hay un pájaro en el árbol.|树上有一只鸟。
+el boleto|/boˈleto/|票（拉美）|Compré dos boletos de cine.|我买了两张电影票。
+dibujar|/diβuˈxaɾ/|画|Ella dibuja muy bien.|她画得很好。
+hasta|/ˈasta/|直到|No se acostó hasta las doce.|他直到十二点才睡觉。
+solo|/ˈsolo/|只有|Solo con esfuerzo se logra el éxito.|只有努力，才能成功。
+la vida|/ˈbiða/|生活|Me gusta mucho la vida aquí.|我很喜欢这里的生活。
+el mundo|/ˈmundo/|世界|Quiero viajar por todo el mundo.|我想去世界各地旅游。
+otro|/ˈotɾo/|别的|¿Quieres comer otra cosa?|你还想吃别的吗？
+antes|/ˈantes/|以前|Antes vivía en Shanghái.|以前我住在上海。
+el lugar|/luˈɣaɾ/|地方|¿Qué lugar es este?|这是什么地方？
+luego|/luˈeɣo/|然后|Primero come, luego ve la tele.|先吃饭，然后看电视。
+la historia|/isˈtoɾja/|历史|La historia de China es muy larga.|中国的历史很长。
+mientras|/ˈmjentɾas/|一边|Ve la tele mientras come.|他一边吃饭一边看电视。
+el tipo|/ˈtipo/|种类|¿Qué tipo de fruta te gusta?|你喜欢哪种水果？
+mayor|/maˈʝoɾ/|年长的；更大的|Mi abuelo ya es muy mayor.|我的爷爷很老了。
+además|/aðeˈmas/|而且|Es bonita y además inteligente.|她很漂亮，而且很聪明。
+según|/seˈɣun/|根据|Según el pronóstico, mañana lloverá.|根据天气预报，明天下雨。
+el partido|/paɾˈtiðo/|比赛|Mañana hay partido de fútbol.|明天有足球比赛。
+hacia|/ˈaθja/|向|Ve hacia la izquierda.|向左走。
+bajo|/ˈbaxo/|矮|Soy más bajo que mi hermano.|我比哥哥矮。
+casi|/ˈkasi/|几乎|Corro casi todos los días.|我几乎每天都跑步。
+importante|/impoɾˈtante/|重要|Este asunto es importante.|这件事很重要。
+igual|/iˈɣwal/|一样|Nuestra ropa es igual.|我们的衣服一样。
+el número|/ˈnumeɾo/|号码|¿Cuál es tu número de teléfono?|你的电话号码是多少？
+el nivel|/niˈβel/|水平|Su nivel de chino es alto.|他的汉语水平很高。
+el programa|/pɾoˈɣɾama/|节目|Este programa de televisión es interesante.|这个电视节目很有意思。
+el servicio|/seɾˈβiθjo/|服务|El servicio de este hotel es bueno.|这家酒店的服务很好。
+la ayuda|/aˈʝuða/|帮助|Gracias por tu ayuda.|谢谢你的帮助。
+la cara|/ˈkaɾa/|脸|Se le puso la cara roja.|她的脸红了。
+la relación|/relaˈθjon/|关系|Tienen una buena relación.|他们的关系很好。
+poner|/poˈneɾ/|放|Pon el libro en la mesa.|把书放在桌子上。
+difícil|/diˈfiθil/|难|El chino no es tan difícil.|汉语不太难。
+bastante|/basˈtante/|比较|Hoy hace bastante calor.|今天比较热。
+fácil|/ˈfaθil/|容易|Esta pregunta es fácil.|这个题很容易。
+la cultura|/kulˈtuɾa/|文化|Me interesa la cultura china.|我对中国文化很感兴趣。
+el sur|/suɾ/|南方|A la gente del sur le gusta el arroz.|南方人喜欢吃米饭。
+el norte|/ˈnoɾte/|北|Sigue derecho hacia el norte.|一直往北走。
+la voz|/boθ/|声音|Tiene una voz muy bonita.|她的声音很好听。
+principal|/pɾinθiˈpal/|主要|Este es el problema principal.|这是主要的问题。
+joven|/ˈxoβen/|年轻|Ella es muy joven.|她很年轻。
+la dirección|/diɾekˈθjon/|方向；地址|Vas en la dirección equivocada.|你走错方向了。
+la oportunidad|/opoɾtuniˈðad/|机会|Es una buena oportunidad.|这是一个好机会。
+la página|/ˈpaxina/|页|Abran en la página diez, por favor.|请打开第十页。
+usar|/uˈsaɾ/|用|¿Puedo usar tu computadora?|我可以用你的电脑吗？
+el director|/diɾekˈtoɾ/|校长；主任|El director está en una reunión.|校长在开会。
+el mar|/maɾ/|海|Mi casa está cerca del mar.|我家离海很近。
+el río|/ˈrio/|河|Hay muchos árboles junto al río.|河边有很多树。
+especialmente|/espeˈθjalˈmente/|特别|Me encantan especialmente los dumplings.|我特别喜欢吃饺子。
+el par|/paɾ/|双|Compré un par de zapatos.|我买了一双鞋。
+el banco|/ˈbanko/|银行|¿A qué hora abre el banco?|银行几点开门？
+la oficina|/ofiˈθina/|办公室|El profesor está en la oficina.|老师在办公室。
+viejo|/ˈbjexo/|旧|Esta ropa ya está vieja.|这件衣服很旧了。
+la boca|/ˈboka/|嘴|Abre la boca.|张开嘴。
+diferente|/difeˈɾente/|不同|Cada persona tiene ideas diferentes.|每个人的想法都不同。
+la cámara|/ˈkamaɾa/|相机|Quiero comprar una cámara nueva.|我想买一个新相机。
+perder|/peɾˈðeɾ/|丢|Perdí las llaves.|我把钥匙丢了。
+la carta|/ˈkaɾta/|信|Le escribí una carta a un amigo.|我给朋友写了一封信。
+probablemente|/pɾoˈβaβleˈmente/|大概|Probablemente no venga.|他大概不来了。
+solamente|/ˈsolaˈmente/|只是|Solamente quiero mirar.|我只是想看看。
+la fiesta|/ˈfjesta/|节日|El Año Nuevo chino es la mayor fiesta de China.|春节是中国最大的节日。
+el verano|/beˈɾano/|夏天|Aquí los veranos son calurosos.|这里的夏天很热。
+el pie|/pje/|脚|Me duele el pie.|我的脚很疼。
+la sala|/ˈsala/|室；大厅|No fume en la sala, por favor.|请不要在室内抽烟。
+el cuidado|/kwiˈðaðo/|小心|¡Cuidado, viene un coche!|小心，车来了！
+la reunión|/reʊˈnjon/|会议|Esta tarde hay una reunión.|下午有一个会议。
+mejorar|/mexoˈɾaɾ/|提高|Quiero mejorar mi nivel de chino.|我想提高我的汉语水平。
+el parque|/ˈpaɾke/|公园|Vamos a pasear al parque.|我们去公园散步吧。
+triste|/ˈtɾiste/|难过|No estés triste.|别难过了。
+el pelo|/ˈpelo/|头发|Tiene el pelo negro.|她的头发是黑色的。
+lleno|/ˈʎeno/|饱|Estoy lleno.|我吃饱了。
+el grado|/ˈɡɾaðo/|年级；程度|Estoy en tercer grado.|我上三年级。
+parecer|/paɾeˈθeɾ/|好像|Parece que no está muy contento.|他好像不太高兴。
+raro|/ˈraɾo/|奇怪|Esto es muy raro.|这件事很奇怪。
+el tamaño|/taˈmaɲo/|大小|Estos zapatos son del tamaño justo.|这双鞋大小正合适。
+el piso|/ˈpiso/|楼层；公寓|Vivo en el quinto piso.|我住在五层。
+la luna|/ˈluna/|月亮|Esta noche la luna está muy redonda.|今天晚上的月亮很圆。
+el correo|/koˈreo/|邮件|Le envié un correo al gerente.|我给经理发了一封邮件。
+corto|/ˈkoɾto/|短|Estos pantalones son demasiado cortos.|这条裤子太短了。
+el idioma|/iˈðjoma/|语言|¿Cuántos idiomas hablas?|你会说几种语言？
+la tarea|/taˈɾea/|作业|Todavía no terminé la tarea.|我还没做完作业。
+dulce|/ˈdulθe/|甜|Esta sandía es dulce.|这个西瓜很甜。
+la biblioteca|/biβlioˈteka/|图书馆|Leo en la biblioteca.|我在图书馆看书。
+resolver|/resolˈβeɾ/|解决|Este problema es difícil de resolver.|这个问题很难解决。
+inteligente|/inteliˈxente/|聪明|Este niño es muy inteligente.|这个孩子很聪明。
+el cuento|/ˈkwento/|故事|Mamá me cuenta cuentos.|妈妈给我讲故事。
+el animal|/aniˈmal/|动物|¿Qué animales te gustan?|你喜欢什么动物？
+el regalo|/reˈɣalo/|礼物|Este es un regalo para ti.|这是给你的礼物。
+responder|/responˈdeɾ/|回答|Por favor, responde mi pregunta.|请回答我的问题。
+el viento|/ˈbjento/|风|Hoy hace mucho viento.|今天风很大。
+sencillo|/senˈθiʎo/|简单|Esta pregunta es sencilla.|这个问题很简单。
+el invierno|/imˈbjeɾno/|冬天|Los inviernos en Pekín son fríos.|北京的冬天很冷。
+la tarjeta|/taɾˈxeta/|卡|Perdí mi tarjeta.|我的卡丢了。
+el método|/ˈmetoðo/|方法|¿Qué buen método hay para aprender chino?|学汉语有什么好方法？
+normalmente|/noɾˈmalˈmente/|平时|Normalmente me levanto a las siete.|我平时七点起床。
+el periódico|/peˈɾjoðiko/|报纸|Papá lee el periódico todos los días.|爸爸每天看报纸。
+el mapa|/ˈmapa/|地图|¿Tienes un mapa de Pekín?|你有北京地图吗？
+famoso|/faˈmoso/|有名|Este restaurante es famoso.|这家饭店很有名。
+el oeste|/oˈeste/|西|El sol se pone por el oeste.|太阳从西边下去。
+el tío|/ˈtio/|叔叔|Mi tío me compró un regalo.|叔叔给我买了礼物。
+el árbol|/ˈaɾβol/|树|Hay muchos árboles en el parque.|公园里有很多树。
+útil|/ˈutil/|有用|Este diccionario es muy útil.|这本词典很有用。
+la primavera|/pɾimaˈβeɾa/|春天|Llegó la primavera y florecieron las flores.|春天来了，花都开了。
+reconocer|/rekonoˈθeɾ/|认得|¿Todavía me reconoces?|你还认得我吗？
+desarrollar|/desaroˈʎaɾ/|发展|Esta ciudad se desarrolla rápido.|这个城市发展得很快。
+el caballo|/kaˈβaʎo/|马|Él sabe montar a caballo.|他会骑马。
+el jardín|/xaɾˈðin/|园|Los niños miran las flores en el jardín.|孩子们在园里看花。
+el alcohol|/alkoˈol/|酒|Si conduces, no puedes beber alcohol.|开车不能喝酒。
+la montaña|/monˈtaɲa/|山|Esta montaña es muy alta.|这座山很高。
+el paciente|/paˈθjente/|病人|El médico está atendiendo a un paciente.|医生正在看病人。
+enviar|/emˈbjaɾ/|发|Te envié un mensaje.|我给你发了一个短信。
+el diálogo|/ˈdjaloɣo/|对话|Lee este diálogo, por favor.|请读一下这个对话。
+el barco|/ˈbaɾko/|船|Vamos en barco.|我们坐船去。
+la cerveza|/θeɾˈβeθa/|啤酒|Le gusta tomar cerveza.|他喜欢喝啤酒。
+llorar|/ʎoˈɾaɾ/|哭|¿Por qué llora el niño?|孩子为什么哭？
+el entorno|/enˈtoɾno/|环境|El entorno aquí es muy bueno.|这里的环境很好。
+el vecino|/beˈθino/|邻居|Mi vecino es muy amable.|我的邻居很热情。
+decidir|/deθiˈðiɾ/|决定|Decidí estudiar en China.|我决定去中国学习。
+el azúcar|/aˈθukaɾ/|糖|¿Le pongo azúcar al café?|咖啡里要放糖吗？
+últimamente|/ˈultimaˈmente/|最近|¿Cómo has estado últimamente?|你最近怎么样？
+la batería|/bateˈɾia/|电|Mi celular se quedó sin batería.|我的手机没电了。
+el hielo|/ˈjelo/|冰|Quiero agua sin hielo.|我想喝水，不要冰。
+el invitado|/imbiˈtaðo/|客人|Hoy tenemos invitados en casa.|今天家里有客人。
+limpiar|/limˈpjaɾ/|打扫|Estoy limpiando la habitación.|我在打扫房间。
+bienvenido|/bjembeˈniðo/|欢迎|¡Bienvenido a mi casa!|欢迎你来我家！
+la oración|/oɾaˈθjon/|句子|Por favor, lee esta oración.|请读这个句子。
+la botella|/boˈteʎa/|瓶子|La botella ya no tiene agua.|瓶子里没有水了。
+la bicicleta|/biθiˈkleta/|自行车|Voy a la escuela en bicicleta.|我骑自行车上学。
+limpio|/ˈlimpjo/|干净|La habitación está limpia.|房间很干净。
+desaparecer|/desapaɾeˈθeɾ/|不见|Mi cartera desapareció.|我的钱包不见了。
+el otoño|/oˈtoɲo/|秋天|El otoño es buena época para viajar.|秋天是旅游的好季节。
+la cancha|/ˈkantʃa/|球场|La escuela tiene dos canchas.|学校有两个球场。
+como|/ˈkomo/|作为；像|Como estudiante, debes estudiar mucho.|作为学生，你要好好学习。
+entre|/ˈentɾe/|之间|Entre nosotros no hay secretos.|我们之间没有秘密。
+desde|/ˈdesðe/|自|Esta tienda va muy bien desde que abrió el año pasado.|这家店自去年开业以来生意很好。
+tanto|/ˈtanto/|既|Es tanto inteligente como trabajadora.|她既聪明又努力。
+la manera|/maˈneɾa/|方式|Es la mejor manera de aprender.|这是最好的学习方式。
+la ley|/leɪ/|法律|Todos deben respetar la ley.|每个人都要遵守法律。
+el fin|/fin/|末尾；结束|Regresa a su país a fines de marzo.|他三月末回国。
+aún|/aˈun/|仍|Tiene ochenta años y aún trabaja.|他八十岁了，仍在工作。
+el final|/fiˈnal/|最终|Al final aceptaron.|他们最终同意了。
+el equipo|/eˈkipo/|球队|Ganó el equipo que me gusta.|我喜欢的球队赢了。
+el ejemplo|/eˈxemplo/|例子|El profesor nos puso un ejemplo.|老师给我们举了一个例子。
+la idea|/iˈðea/|想法|Tu idea es muy interesante.|你的想法很有意思。
+el amor|/aˈmoɾ/|爱情|Es una historia de amor.|这是一个关于爱情的故事。
+real|/reˈal/|实际|La situación real es distinta.|实际情况不一样。
+la sociedad|/soθjeˈðad/|社会|La sociedad avanza sin parar.|社会在不断发展。
+el paso|/ˈpaso/|步|Dé un paso atrás, por favor.|请往后退一步。
+el artículo|/aɾˈtikulo/|文章|Este artículo está muy bien escrito.|这篇文章写得很好。
+la tierra|/ˈtjera/|土|Las flores se plantan en la tierra.|花要种在土里。
+la mayoría|/maʝoˈɾia/|多数|La mayoría está de acuerdo con este método.|多数人同意这个办法。
+el segundo|/seˈɣundo/|秒|Un minuto tiene sesenta segundos.|一分钟有六十秒。
+la situación|/sitwaˈθjon/|情况|¿Cómo está la situación ahora?|现在情况怎么样？
+el público|/ˈpuβliko/|观众|El público estaba encantado.|观众都很高兴。
+internacional|/inteɾnaθjoˈnal/|国际|Es una conferencia internacional.|这是一个国际会议。
+el proceso|/pɾoˈθeso/|过程|Aprender es un proceso.|学习是一个过程。
+la educación|/eðukaˈθjon/|教育|Los padres valoran mucho la educación.|父母很重视教育。
+el sentido|/senˈtiðo/|感觉；意义|Tiene mucho sentido del humor.|他很有幽默感。
+dejar|/deˈxaɾ/|留下|Deje su número de teléfono, por favor.|请留下您的电话号码。
+el orden|/ˈoɾðen/|顺序|Hagan fila en orden, por favor.|请按顺序排队。
+el personal|/peɾsoˈnal/|人员|El personal te espera en la puerta.|工作人员在门口等你。
+el camino|/kaˈmino/|道路|El camino de adelante es estrecho.|前面的道路很窄。
+la policía|/poliˈθia/|警察|Si hay un problema, busca a un policía.|有问题可以找警察。
+la base|/ˈbase/|基础|Tiene una buena base de chino.|他的汉语基础很好。
+la obra|/ˈoβɾa/|作品|Es su obra más famosa.|这是他最有名的作品。
+la capital|/kapiˈtal/|首都|Pekín es la capital de China.|北京是中国的首都。
+fuerte|/ˈfweɾte/|强|Tiene una capacidad muy fuerte.|他的能力很强。
+la fuerza|/ˈfweɾθa/|力气|Tiene mucha fuerza.|他力气很大。
+la edad|/eˈðad/|年龄|¿Cuál es tu edad?|你的年龄是多少？
+el futuro|/fuˈtuɾo/|将来|¿Qué quieres hacer en el futuro?|将来你想做什么？
+el corazón|/koɾaˈθon/|心|Tiene buen corazón.|他的心很好。
+la imagen|/iˈmaxen/|图|Mire la imagen y responda las preguntas.|请看图回答问题。
+la cantidad|/kantiˈðad/|数量|La cantidad no es suficiente.|数量不够。
+el plan|/plan/|计划|¿Qué planes tienes?|你有什么计划？
+el campo|/ˈkampo/|农村；田野|Mi abuelo vive en el campo.|我爷爷住在农村。
+internet|/inteɾˈnet/|互联网|Internet ha cambiado nuestras vidas.|互联网改变了我们的生活。
+el mercado|/meɾˈkaðo/|市场|Voy al mercado a comprar verduras.|我去市场买菜。
+el movimiento|/moβiˈmjento/|动作|Este movimiento es difícil.|这个动作很难。
+el precio|/ˈpɾeθjo/|价格|Este precio es demasiado alto.|这个价格太高了。
+la respuesta|/resˈpwesta/|答案|¿Cuál es la respuesta a esta pregunta?|这道题的答案是什么？
+la experiencia|/ekspeˈɾjenθja/|经历|Fue una experiencia inolvidable.|这是一次难忘的经历。
+el siglo|/ˈsiɣlo/|世纪|Este puente tiene un siglo.|这座桥有一个世纪了。
+común|/koˈmun/|普通|Solo soy una persona común.|我只是一个普通人。
+la economía|/ekonoˈmia/|经济|La economía china crece rápido.|中国经济发展很快。
+el arte|/ˈaɾte/|艺术|Le interesa mucho el arte.|她对艺术很感兴趣。
+vivo|/ˈbiβo/|活|Este pez todavía está vivo.|这条鱼还是活的。
+el resultado|/resulˈtaðo/|结果|Salieron los resultados del examen.|考试结果出来了。
+la calidad|/kaliˈðad/|质量|Esto es de buena calidad.|这个东西质量很好。
+la fecha|/ˈfetʃa/|日期|Por favor, escribe la fecha de hoy.|请写上今天的日期。
+la carrera|/kaˈreɾa/|专业|¿Qué carrera estudias?|你学什么专业？
+alrededor|/alreðeˈðoɾ/|周围|Hay muchas tiendas alrededor de la escuela.|学校周围有很多商店。
+el mensaje|/menˈsaxe/|信息|Te mandé un mensaje.|我给你发了一条信息。
+la nota|/ˈnota/|分数|Sacó una nota muy alta en el examen.|她考试的分数很高。
+ganar|/ɡaˈnaɾ/|赢|¡Ganamos!|我们赢了！
+el interior|/inteˈɾjoɾ/|内心|En su interior estaba muy conmovido.|他的内心非常感动。
+el éxito|/ˈeksito/|成功|¡Te deseo mucho éxito!|祝你成功！
+el aire|/ˈaɪɾe/|气|La llanta no tiene aire.|车胎没气了。
+la diferencia|/difeˈɾenθja/|区别|¿Qué diferencia hay entre estas dos palabras?|这两个词有什么区别？
+el autor|/aʊˈtoɾ/|作者|¿Quién es el autor de este libro?|这本书的作者是谁？
+el fondo|/ˈfondo/|底|Hay un poco de agua en el fondo del vaso.|杯子底有一点儿水。
+el recuerdo|/reˈkweɾðo/|回忆|Es un bonito recuerdo.|那是一段美好的回忆。
+la actividad|/aktiβiˈðad/|活动|La escuela tiene muchas actividades.|学校有很多活动。
+el departamento|/depaɾtaˈmento/|部门|¿En qué departamento trabajas?|你在哪个部门工作？
+la capacidad|/kapaθiˈðad/|能力|Tiene mucha capacidad para el trabajo.|她的工作能力很强。
+la radio|/ˈraðjo/|广播|Escucho la radio cada mañana.|我每天早上听广播。
+el fuego|/ˈfweɣo/|火|¡Cuidado con el fuego!|小心火！
+el diario|/ˈdjaɾjo/|日记|Escribo en mi diario todos los días.|我每天写日记。
+actualmente|/akˈtwalˈmente/|目前|Actualmente vivo en Pekín.|目前我住在北京。
+rápido|/ˈrapiðo/|赶快|Vuelve rápido a casa.|赶快回家吧。
+el contenido|/konteˈniðo/|内容|El contenido de este libro es muy completo.|这本书的内容很丰富。
+pagar|/paˈɣaɾ/|付|Déjame pagar a mí.|我来付钱吧。
+normal|/noɾˈmal/|正常|Todo normal.|一切正常。
+el sexo|/ˈsekso/|性别|Indique su sexo, por favor.|请填写你的性别。
+el error|/eˈroɾ/|错误|Esta oración tiene un error.|这句话有一个错误。
+contrario|/konˈtɾaɾjo/|相反|El resultado fue justo lo contrario.|结果正好相反。
+el premio|/ˈpɾemjo/|奖|Ganó el premio del primer lugar.|她得了第一名的奖。
+el instituto|/instiˈtuto/|学院|Estudia en un instituto de música.|她在音乐学院学习。
+el vino|/ˈbino/|葡萄酒|Me regaló una botella de vino.|他送了我一瓶葡萄酒。
+la noticia|/noˈtiθja/|消息|Tengo una buena noticia.|我有一个好消息。
+la tecnología|/teknoloˈxia/|技术|La tecnología de esta empresa es buena.|这家公司的技术很好。
+el negocio|/neˈɣoθjo/|生意|¿Cómo va el negocio últimamente?|最近生意怎么样？
+el sueño|/ˈsweɲo/|梦|Anoche tuve un sueño.|我昨天做了一个梦。
+la naturaleza|/natuɾaˈleθa/|自然|Me encanta la naturaleza.|我喜欢大自然。
+directamente|/diˈɾektaˈmente/|直接|Dímelo directamente.|你直接告诉我吧。
+el material|/mateˈɾjal/|资料|Estoy buscando material relacionado.|我在找相关资料。
+la responsabilidad|/responsaβiliˈðad/|责任|Es mi responsabilidad.|这是我的责任。
+el destino|/desˈtino/|目的地|Por fin llegamos a nuestro destino.|我们终于到了目的地。
+la revista|/reˈβista/|杂志|Estoy leyendo una revista.|我在看一本杂志。
+la confianza|/komˈfjanθa/|信心|Tengo confianza para el examen.|我对考试很有信心。
+sacar|/saˈkaɾ/|取|Voy al banco a sacar dinero.|我去银行取钱。
+la ciencia|/ˈθjenθja/|科学|Le interesa mucho la ciencia.|他对科学很感兴趣。
+la marca|/ˈmaɾka/|牌子|Los zapatos de esta marca son cómodos.|这个牌子的鞋很舒服。
+gratis|/ˈɡɾatis/|免费|La entrada a este museo es gratis.|这个博物馆免费参观。
+la salida|/saˈliða/|出口|La salida está a la izquierda.|出口在左边。
+el esfuerzo|/esˈfweɾθo/|功夫|Dedicó mucho esfuerzo a aprender caligrafía.|他花了很多功夫学书法。
+verdadero|/beɾðaˈðeɾo/|真正|Es mi verdadero amigo.|他是我真正的朋友。
+la función|/funˈθjon/|演出|Esta noche hay una función.|今晚有一场演出。
+excelente|/eksθeˈlente/|优秀|Es una estudiante excelente.|她是一个优秀的学生。
+increíble|/inkɾeˈiβle/|厉害|¡Eres increíble!|你真厉害！
+el teatro|/teˈatɾo/|剧院|El teatro estaba lleno de público.|剧院里坐满了观众。
+la entrevista|/entɾeˈβista/|面试|Mañana tengo una entrevista.|我明天有一个面试。
+la presión|/pɾeˈsjon/|压力|Últimamente hay mucha presión en el trabajo.|最近工作压力很大。
+la caja|/ˈkaxa/|盒子|¿Qué hay en la caja?|盒子里有什么？
+la planta|/ˈplanta/|植物|Las plantas necesitan agua y sol.|植物需要水和阳光。
+exactamente|/ekˈsaktaˈmente/|究竟|¿Qué está pasando exactamente?|这究竟是怎么回事？
+la piel|/pjel/|皮肤|Tiene una piel muy bonita.|她的皮肤很好。
+el responsable|/responˈsaβle/|负责人|Disculpe, ¿quién es el responsable?|请问谁是负责人？
+lograr|/loˈɣɾaɾ/|取得|Logró muy buenos resultados.|她取得了很好的成绩。
+la clave|/ˈklaβe/|关键|Esta es la clave del problema.|这是问题的关键。
+la competencia|/kompeˈtenθja/|竞争|Ahora hay mucha competencia laboral.|现在工作竞争很大。
+el abogado|/aβoˈɣaðo/|律师|Es abogado.|他是一名律师。
+la cita|/ˈθita/|约会|Esta noche tengo una cita.|今晚我有约会。
+genial|/xeˈnjal/|棒|¡Lo hiciste genial!|你做得真棒！
+el propósito|/pɾoˈposito/|目的|¿Con qué propósito vienes a China?|你来中国的目的是什么？
+el distrito|/disˈtɾito/|区|Vive en el distrito de Chaoyang, en Pekín.|他住在北京的朝阳区。
+la basura|/baˈsuɾa/|垃圾|No tire basura, por favor.|请不要乱扔垃圾。
+quedar|/keˈðaɾ/|约定；留下|Quedé con un amigo para ir al cine.|我约了朋友去看电影。
+la actitud|/aktiˈtud/|态度|Tiene buena actitud en los estudios.|他的学习态度很好。
+grave|/ˈɡɾaβe/|严重|Su enfermedad es grave.|他的病很严重。
+aceptar|/aθepːˈtaɾ/|答应|Aceptó ayudarme.|他答应帮我。
+el aspecto|/asˈpekto/|方面|Tiene mucha experiencia en este aspecto.|在这方面他很有经验。
+correcto|/koˈrekto/|正确|Tu respuesta es correcta.|你的答案是正确的。
+el puente|/ˈpwente/|桥|Hay un puente sobre el río.|河上有一座桥。
+la novela|/noˈβela/|小说|Estoy leyendo una novela en chino.|我在看一本中文小说。
+el periodista|/peɾjoˈðista/|记者|Ella es periodista.|她是一名记者。
+el escritor|/eskɾiˈtoɾ/|作家|Quiere ser escritor.|他想当一名作家。
+precisamente|/pɾeˈθisaˈmente/|就是|Esto es precisamente lo que quiero.|这就是我想要的。
+la condición|/kondiˈθjon/|条件|Aquí las condiciones de vida son buenas.|这里的生活条件很好。
+global|/ɡloˈβal/|全球|Este problema tiene un impacto global.|这个问题影响全球。
+alcanzar|/alkanˈθaɾ/|达到|Alcanzó su meta.|他达到了目标。
+la señal|/seˈɲal/|信号|Aquí no hay señal de móvil.|这里手机没有信号。
+hermoso|/eɾˈmoso/|美丽|Es una ciudad hermosa.|这是一个美丽的城市。
+el clima|/ˈklima/|气候|Aquí el clima es bueno.|这里的气候很好。
+el vuelo|/ˈbwelo/|航班|Mi vuelo está retrasado.|我的航班晚点了。
+aumentar|/aʊmenˈtaɾ/|增加|Aumentó el número de estudiantes.|学生人数增加了。
+el archivo|/aɾˈtʃiβo/|文件|Envíame el archivo, por favor.|请把文件发给我。
+la carretera|/kareˈteɾa/|公路|Esta carretera lleva a la playa.|这条公路通往海边。
+tocar|/toˈkaɾ/|弹|Sabe tocar el piano.|她会弹钢琴。
+mismo|/ˈmismo/|同一|Vivimos en el mismo edificio.|我们住在同一座楼里。
+durante|/duˈɾante/|期间|Durante la Fiesta de Primavera las tiendas cierran.|春节期间商店都关门了。
+el hecho|/ˈetʃo/|事实|Los hechos son así.|事实就是这样。
+el gobierno|/ɡoˈβjeɾno/|政府|El gobierno da mucha importancia a la educación.|政府很重视教育。
+la forma|/ˈfoɾma/|形状|Esta piedra tiene una forma especial.|这块石头的形状很特别。
+el acuerdo|/aˈkweɾðo/|协议|Ambas partes firmaron un acuerdo.|双方签了协议。
+el grupo|/ˈɡɾupo/|群；组|Un grupo de niños está jugando.|一群孩子在玩。
+el sistema|/sisˈtema/|系统|El sistema del ordenador necesita actualizarse.|电脑系统需要更新。
+el presidente|/pɾesiˈðente/|总统|El presidente dio un discurso.|总统发表了讲话。
+el pueblo|/ˈpweβlo/|人民；村镇|La amistad entre los dos pueblos es profunda.|两国人民的友谊很深。
+la política|/poˈlitika/|政治|No le gusta hablar de política.|他不喜欢谈政治。
+claro|/ˈklaɾo/|明确|Nuestro objetivo está muy claro.|我们的目标很明确。
+el centro|/ˈθentɾo/|中心|Vivo en el centro de la ciudad.|我住在市中心。
+el derecho|/deˈɾetʃo/|权利|Todos tienen derecho a la educación.|每个人都有受教育的权利。
+el cambio|/ˈkambjo/|变化|Hay un cambio en la hora de la reunión.|会议时间有变动。
+la realidad|/realiˈðad/|现实|Tenemos que enfrentar la realidad.|我们要面对现实。
+el tema|/ˈtema/|主题|El tema de esta conferencia es la protección ambiental.|这次会议的主题是环保。
+el seguro|/seˈɣuɾo/|保险|¿Contrataste un seguro?|你买保险了吗？
+el proyecto|/pɾoˈʝekto/|项目|Estamos trabajando en un nuevo proyecto.|我们在做一个新项目。
+el uso|/ˈuso/|用法|El profesor explicó el uso de esta palabra.|老师讲了这个词的用法。
+único|/ˈuniko/|唯一|Es mi único amigo.|他是我唯一的朋友。
+pasar|/paˈsaɾ/|传|Pasa esta hoja a la persona de atrás.|请把这张纸传给后面的人。
+especial|/espeˈθjal/|特殊|Es un caso especial.|这是一个特殊的情况。
+tomar|/toˈmaɾ/|作出|Tomó la decisión correcta.|他作出了正确的决定。
+la zona|/ˈθona/|区域|En esta zona está prohibido aparcar.|这个区域禁止停车。
+la línea|/ˈlinea/|线路|Esta línea de autobús pasa por la escuela.|这条公交线路经过学校。
+la luz|/luθ/|灯光|La luz de la habitación es tenue.|房间里的灯光很暗。
+libre|/ˈliβɾe/|自由|Me gusta una vida libre.|我喜欢自由的生活。
+la población|/poβlaˈθjon/|人口|China tiene mucha población.|中国人口很多。
+la suerte|/ˈsweɾte/|运气|¡Qué suerte hoy!|今天运气真好！
+demasiado|/demaˈsjaðo/|过于|Te preocupas demasiado.|你过于担心了。
+el estudio|/esˈtuðjo/|书房；学习|Papá lee en el estudio.|爸爸在书房看书。
+actual|/akˈtwal/|当前|La tarea actual es aprender bien chino.|当前的任务是学好中文。
+la región|/reˈxjon/|地区|Esta región es desarrollada.|这个地区很发达。
+simplemente|/ˈsimpleˈmente/|简直|¡Esto es simplemente precioso!|这简直太美了！
+el jefe|/ˈxefe/|老板|El jefe no está hoy.|老板今天不在。
+la producción|/pɾoðukˈθjon/|产量|La producción de fruta de este año es alta.|今年水果的产量很高。
+el valor|/baˈloɾ/|价值|Este libro tiene mucho valor.|这本书很有价值。
+la plaza|/ˈplaθa/|广场|Por la noche mucha gente baila en la plaza.|晚上很多人在广场跳舞。
+la duda|/ˈduða/|疑问|¿Tienes alguna otra duda?|你还有什么疑问吗？
+el interés|/inteˈɾes/|利益；兴趣|Hay que tener en cuenta los intereses de todos.|要考虑大家的利益。
+el principio|/pɾinˈθipjo/|原则|Es mi principio.|这是我的原则。
+la provincia|/pɾoˈβinθja/|省份|China tiene muchas provincias.|中国有很多省份。
+la medida|/meˈðiða/|措施|El gobierno adoptó nuevas medidas.|政府采取了新措施。
+el estilo|/esˈtilo/|式|Me gustan los muebles de estilo chino.|我喜欢中式家具。
+el oro|/ˈoɾo/|黄金|El precio del oro ha subido.|黄金的价格涨了。
+el congreso|/koŋˈɡɾeso/|大会|El congreso se celebrará la próxima semana.|大会将于下周举行。
+evitar|/eβiˈtaɾ/|避免|Hay que evitar cometer el mismo error.|要避免犯同样的错误。
+la fuente|/ˈfwente/|来源|¿Es fiable la fuente de esta noticia?|这条消息的来源可靠吗？
+el conocido|/konoˈθiðo/|熟人|En el autobús me encontré con un conocido.|我在车上碰到一个熟人。
+el sector|/sekˈtoɾ/|行业|¿En qué sector trabajas?|你在哪个行业工作？
+crear|/kɾeˈaɾ/|创造|Debemos crear una vida mejor.|我们要创造更好的生活。
+la energía|/eneɾˈxia/|精力|Los niños tienen muchísima energía.|孩子们的精力真旺盛。
+el modelo|/moˈðelo/|模式|Es un nuevo modelo de negocio.|这是一种新的商业模式。
+suficiente|/sufiˈθjente/|足够|Tenemos suficiente tiempo.|我们有足够的时间。
+el título|/ˈtitulo/|标题|El título de este artículo es muy atractivo.|这篇文章的标题很吸引人。
+el gusto|/ˈɡusto/|口味|Este plato es muy de mi gusto.|这个菜很合我的口味。
+capaz|/kaˈpaθ/|能干|Es una persona muy capaz.|她是一个很能干的人。
+el dolor|/doˈloɾ/|疼痛|Esta medicina alivia el dolor.|这种药可以减轻疼痛。
+la parte|/ˈpaɾte/|部位|¿En qué parte te duele?|你哪个部位疼？
+el caso|/ˈkaso/|案例；情况|El profesor nos explicó un caso práctico.|老师给我们讲了一个案例。
+nacional|/naθjoˈnal/|本国的；国家的|Es una marca nacional.|这是一个本土品牌。
+la verdad|/beɾˈðad/|实话|Te voy a decir la verdad.|跟你说实话吧。
+el general|/xeneˈɾal/|将军|Es un general famoso.|他是一位有名的将军。
+el dios|/djos/|神|Los antiguos creían que había dioses en las montañas.|古人相信山里有神。
+la guerra|/ˈɡera/|战争|A nadie le gusta la guerra.|没有人喜欢战争。
+la muerte|/ˈmweɾte/|死亡|El accidente no causó muertes.|这次事故没有造成死亡。
+último|/ˈultimo/|后者|Entre el té y el café, prefiero el último.|茶和咖啡，我更喜欢后者。

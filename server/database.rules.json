@@ -102,6 +102,7 @@
           "seed": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() < 4294967296" },
           "units": { ".validate": "newData.isString() && newData.val().matches(/^[0-9a-f]+$/) && newData.val().length <= 300" },
           "count": { ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 50" },
+          "c": { ".validate": "newData.isString() && newData.val().matches(/^(zh|en|es)$/)" },
           "lv": { ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 9" },
           "sec": { ".validate": "newData.isNumber() && newData.val() >= 5 && newData.val() <= 120" },
           "i": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 50" },
@@ -125,8 +126,8 @@
             "$uid": { ".validate": "newData.isBoolean()" }
           },
           "words": {
-            "civ": { ".validate": "newData.isString() && newData.val().length <= 20" },
-            "spy": { ".validate": "newData.isString() && newData.val().length <= 20" },
+            "civ": { ".validate": "newData.isString() && newData.val().length <= 40" },
+            "spy": { ".validate": "newData.isString() && newData.val().length <= 40" },
             "$other": { ".validate": false }
           },
           "$other": { ".validate": false }
@@ -193,7 +194,7 @@
           ".read": "auth != null && auth.uid === $uid",
           ".validate": "newData.hasChildren(['n', 'w'])",
           "n": { ".validate": "newData.isString() && newData.val().length <= 9" },
-          "w": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 20" },
+          "w": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 40" },
           "$other": { ".validate": false }
         }
       }

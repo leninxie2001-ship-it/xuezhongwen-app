@@ -1,6 +1,6 @@
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { Question } from '../lib/duel';
-import { label, meaning } from '../lib/quiz';
+import { exMeaning, fit, gapped, label, meaning } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C } from '../lib/theme';
 
@@ -8,13 +8,14 @@ import { C } from '../lib/theme';
 export function QuestionCard({ q, pick, reveal, disabled, onPick }: {
   q: Question; pick?: number; reveal: boolean; disabled: boolean; onPick: (k: number) => void;
 }) {
-  const { t, s } = useStore();
+  const { t, lang } = useStore();
   return (<>
     <View style={st.prompt}>
-      <Text style={st.lbl}>{q.type === 'mean' ? t.qMean : q.type === 'py' ? t.qPy : t.qHanzi}</Text>
+      <Text style={st.lbl}>{q.type === 'mean' ? t.qMean : q.type === 'py' ? t.qPy : q.type === 'gap' ? t.qGap : t.qHanzi}</Text>
       {q.type === 'hanzi'
-        ? <Text style={st.m}>“{meaning(q.w, s.lang)}”</Text>
-        : <Text style={st.big} adjustsFontSizeToFit numberOfLines={1}>{q.w.h}</Text>}
+        ? <Text style={st.m}>“{meaning(q.w, lang)}”</Text>
+        : q.type === 'gap' ? <><Text style={st.m}>{gapped(q.w)}</Text><Text style={[st.lbl, { marginTop: 8 }]}>{exMeaning(q.w, lang)}</Text></>
+        : <Text style={[st.big, { fontSize: fit(q.w, 72) }]} adjustsFontSizeToFit numberOfLines={1}>{q.w.h}</Text>}
     </View>
     <View style={st.opts}>
       {q.opts.map((o, k) => {
@@ -23,7 +24,7 @@ export function QuestionCard({ q, pick, reveal, disabled, onPick }: {
         return (
           <Pressable key={o.h} testID={`opt${k}`} onPress={() => onPick(k)} disabled={disabled} accessibilityRole="button" accessibilityState={{ selected: pick === k }}
             style={[st.opt, pick === k && !reveal && st.picked, ok && st.ok, no && st.no]}>
-            <Text style={[st.optT, q.type === 'hanzi' && st.optHz, ok && { color: C.jade }, no && { color: C.bad }]}>{label(o, q.type, s.lang)}</Text>
+            <Text style={[st.optT, q.type === 'hanzi' && o.c === 'zh' && st.optHz, ok && { color: C.jade }, no && { color: C.bad }]}>{label(o, q.type, lang)}</Text>
           </Pressable>
         );
       })}

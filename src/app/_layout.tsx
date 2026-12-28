@@ -32,6 +32,8 @@ export default function Root() {
       <Stack screenOptions={{ headerShown: false }}>
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="lesson/[unit]" />
+        <Stack.Screen name="stage" options={{ gestureEnabled: false }} />
+        <Stack.Screen name="place" />
         <Stack.Screen name="review-quiz" />
         <Stack.Screen name="account" />
         <Stack.Screen name="duel" options={{ gestureEnabled: false }} />

@@ -1,17 +1,19 @@
 import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
-import { BY } from '../lib/data';
-import { aliveIn, CLUE_MAX, cluesOf, inHanzi, nextTurn, Party, PartySeat, Secrets, sendClue, sendVote, setGame, spiesIn, SpyGame, verdict, votedOut, votesOf, watchSecret, watchSecrets } from '../lib/party';
-import { meaning } from '../lib/quiz';
+import { BY, Course } from '../lib/data';
+import { aliveIn, clueError, clueMax, cluesOf, courseOf, nextTurn, Party, PartySeat, Secrets, sendClue, sendVote, setGame, spiesIn, SpyGame, verdict, votedOut, votesOf, watchSecret, watchSecrets } from '../lib/party';
+import { fit, meaning } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
 // Beginnings that help a learner give a clue.
-const STARTERS = ['它很', '我喜欢', '它是', '每天'];
+const STARTERS: Record<Course, string[]> = {
+  zh: ['它很', '我喜欢', '它是', '每天'], en: ['It is ', 'I like ', 'You can ', 'Every day '], es: ['Es ', 'Me gusta ', 'Tiene ', 'Cada día '],
+};
 
-/** "Who is the undercover": one word each, clues in Chinese, then a vote. The host's phone moves it on. */
+/** "Who is the undercover": one word each, clues in the language of the course, then a vote. The host's phone moves it on. */
 export function PartySpy({ party, game, seat, status, onQuit }: { party: Party; game: SpyGame; seat: PartySeat; status: string; onQuit: () => void }) {
-  const { t, s } = useStore();
+  const { t, lang } = useStore();
   const [secret, setSecret] = useState<Secrets[string] | null>(null);
   const [all, setAll] = useState<Secrets>({}); // host only
   const [shown, setShown] = useState(false);
@@ -28,6 +30,7 @@ export function PartySpy({ party, game, seat, status, onQuit }: { party: Party; 
   const alive = aliveIn(party, game);
   const clues = cluesOf(party, game), votes = votesOf(party, game);
   const word = secret?.n === game.n ? BY[secret.w] : undefined;
+  const c = word?.c ?? courseOf(party);
   const playing = game.order.includes(uid);
   const inGame = alive.includes(uid);
   const myTurn = game.phase === 'clue' && game.turn === uid && clues[uid] == null;
@@ -60,12 +63,12 @@ export function PartySpy({ party, game, seat, status, onQuit }: { party: Party; 
 
   const write = (v: string) => { setClue(v); setErr(''); };
   const send = async (text: string | true) => {
-    const c = text === true ? text : text.trim();
-    if (!c) return;
-    if (c !== true && word && c.includes(word.h)) { setErr(t.spNoWord); return; }
-    if (c !== true && !inHanzi(c)) { setErr(t.dwHanzi); return; }
+    const say = text === true ? text : text.trim();
+    if (!say || !word) return;
+    const bad = say !== true && clueError(word, say);
+    if (bad) { setErr(bad === 'word' ? t.spNoWord : t.dwScript(c)); return; }
     setErr('');
-    if (await sendClue(seat, game, c)) setClue(''); else setErr(t.pkNoNet);
+    if (await sendClue(seat, game, say)) setClue(''); else setErr(t.pkNoNet);
   };
 
   const wordBox = (label: string, h: string | undefined) => {
@@ -73,9 +76,9 @@ export function PartySpy({ party, game, seat, status, onQuit }: { party: Party; 
     return w && (
       <View style={st.word}>
         <Text style={st.small}>{label}</Text>
-        <Text style={st.hz} adjustsFontSizeToFit numberOfLines={1}>{w.h}</Text>
+        <Text style={[st.hz, { fontSize: fit(w, 44, 130) }]} adjustsFontSizeToFit numberOfLines={1}>{w.h}</Text>
         <Text style={{ color: C.red, fontWeight: '600' }}>{w.p}</Text>
-        <Text style={{ color: C.ink, textAlign: 'center' }}>{meaning(w, s.lang)}</Text>
+        <Text style={{ color: C.ink, textAlign: 'center' }}>{meaning(w, lang)}</Text>
       </View>
     );
   };
@@ -117,8 +120,8 @@ export function PartySpy({ party, game, seat, status, onQuit }: { party: Party; 
           <Pressable testID="secret" style={st.secret} accessibilityRole="button" onPress={() => setShown(!shown)}>
             <Text style={st.small}>{t.spWordT} · {shown ? t.spHide : t.spTap}</Text>
             {shown && word ? (<>
-              <Text testID="word" style={st.hz} adjustsFontSizeToFit numberOfLines={1}>{word.h}</Text>
-              <Text style={{ color: C.red, fontWeight: '600' }}>{word.p} · <Text style={{ color: C.ink }}>{meaning(word, s.lang)}</Text></Text>
+              <Text testID="word" style={[st.hz, { fontSize: fit(word, 44) }]} adjustsFontSizeToFit numberOfLines={1}>{word.h}</Text>
+              <Text style={{ color: C.red, fontWeight: '600' }}>{word.p} · <Text style={{ color: C.ink }}>{meaning(word, lang)}</Text></Text>
             </>) : <Text style={[st.hz, { color: C.line }]}>？</Text>}
           </Pressable>
           {!inGame && <View style={[S.note, st.gap]}><Text style={S.noteT}>{t.spOutMe}</Text></View>}
@@ -129,11 +132,11 @@ export function PartySpy({ party, game, seat, status, onQuit }: { party: Party; 
 
         {myTurn && (
           <View style={[S.panel, { borderColor: C.red }]}>
-            <Text style={[st.bold, { marginBottom: 10 }]}>{t.spTurnMe}</Text>
-            <TextInput style={st.input} value={clue} maxLength={CLUE_MAX} placeholder={t.spClue} placeholderTextColor={C.mute} accessibilityLabel={t.spClue}
+            <Text style={[st.bold, { marginBottom: 10 }]}>{t.spTurnMe(c)}</Text>
+            <TextInput style={st.input} value={clue} maxLength={clueMax(c)} placeholder={t.spClue(c)} placeholderTextColor={C.mute} accessibilityLabel={t.spClue(c)}
               autoCorrect={false} onChangeText={write} onSubmitEditing={() => send(clue)} />
             <View style={st.starters}>
-              {STARTERS.map((x) => <Pressable key={x} style={st.chip} accessibilityRole="button" onPress={() => write(x)}><Text style={st.bold}>{x}…</Text></Pressable>)}
+              {STARTERS[c].map((x) => <Pressable key={x} style={st.chip} accessibilityRole="button" onPress={() => write(x)}><Text style={st.bold}>{x.trim()}…</Text></Pressable>)}
             </View>
             {!!err && <Text style={{ color: C.bad, marginBottom: 8 }}>{err}</Text>}
             <Btn label={t.spSend} off={!clue.trim()} onPress={() => send(clue)} />

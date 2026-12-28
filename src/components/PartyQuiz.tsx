@@ -13,7 +13,7 @@ const GRACE = 1000; // lets an answer from the last second arrive
 
 /** The same question on every phone, a ranking after each one and a podium at the end. The host moves it on. */
 export function PartyQuiz({ party, game, seat, status, onQuit }: { party: Party; game: QuizGame; seat: PartySeat; status: string; onQuit: () => void }) {
-  const { t, s, addXP, missed } = useStore();
+  const { t, lang, addXP, missed } = useStore();
   const [now, setNow] = useState(serverNow);
   const [picks, setPicks] = useState<Record<number, number>>({}); // question -> option, -1 = time ran out
   const host = party.host === seat.uid;
@@ -39,7 +39,7 @@ export function PartyQuiz({ party, game, seat, status, onQuit }: { party: Party;
     const right = k >= 0 && q.opts[k].h === q.w.h;
     setPicks((p) => ({ ...p, [game.i]: k }));
     sendQuizPoints(seat, game, quizPoints(right, start + limit - serverNow(), game.sec));
-    if (right) addXP(5); else missed(q.w.h);
+    if (right) addXP(5); else missed(q.w.key);
   };
   const go = (patch: Partial<QuizGame>) => setGame(seat.pin, { ...game, ...patch });
 
@@ -75,7 +75,7 @@ export function PartyQuiz({ party, game, seat, status, onQuit }: { party: Party;
           <View style={st.fb} accessibilityLiveRegion="polite">
             {game.show ? (<>
               {pick != null && <Text style={[st.fbT, { color: right ? C.jade : C.bad }]}>{right ? `${t.right} +${me?.last ?? 0}` : pick < 0 ? t.pkTime : t.wrong}</Text>}
-              <Text style={{ color: C.ink, fontSize: 16, textAlign: 'center' }}>{q.w.h}  {q.w.p} · {meaning(q.w, s.lang)}</Text>
+              <Text style={{ color: C.ink, fontSize: 16, textAlign: 'center' }}>{q.w.h}  {q.w.p} · {meaning(q.w, lang)}</Text>
             </>) : answered && <Text testID="answered" style={{ color: C.mute }}>{t.gmAnswered(done, here.length)}</Text>}
           </View>
           {game.show && (

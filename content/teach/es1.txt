@@ -1,0 +1,253 @@
+== 4|认识人
+G 动词 ser：我是、你是、他是
+! 西语的“是”要跟着人变：yo soy（我是）、tú eres（你是）、él / ella / usted es（他、她、您是）、nosotros somos（我们是）、ellos son（他们是）。动词已经说明了是谁，所以主语常常省略。ser 用来说身份、职业和来自哪里：Soy de China = 我是中国人。
+e Soy de China.|我是中国人。
+e ¿De dónde eres?|你是哪里人？
+e Ella es mi hermana.|她是我妹妹。
+f Yo ____ Li Ming.|soy;eres;es|我是李明。
+f Ellos ____ mis padres.|son;es;somos|他们是我的父母。
+o Él es mi hermano.|他是我哥哥。
+G 名词分阴阳：el 和 la
+! 西语的名词分阳性和阴性，所以背单词要连冠词一起背。大多数以 -o 结尾的是阳性（el hermano），以 -a 结尾的是阴性（la hermana）。复数加 -s 或 -es，冠词变成 los、las。“一个”是 un（阳性）、una（阴性）。
+e el hermano y la hermana|哥哥和姐姐
+e los hijos y las hijas|儿子们和女儿们
+e Tengo un hijo y una hija.|我有一个儿子和一个女儿。
+f ____ madre de Ana|la;el;los|安娜的妈妈
+f Tengo ____ hermano.|un;una;la|我有一个哥哥。
+o Tengo una hermana.|我有一个妹妹。
+G 说名字和家人：me llamo、tengo
+! “我叫……”是 me llamo，“你叫什么”是 ¿Cómo te llamas?。“有”是 tener：tengo（我有）、tienes（你有）、tiene（他有）。注意：西语说年龄也用 tener，字面意思是“有多少年”。
+e Me llamo Ana.|我叫安娜。
+e ¿Tienes hermanos?|你有兄弟姐妹吗？
+e Mi hijo tiene tres años.|我儿子三岁。
+f ¿Cómo ____ llamas?|te;me;se|你叫什么名字？
+f Mi hermana ____ diez años.|tiene;es;está|我妹妹十岁。
+o Mi padre se llama Carlos.|我爸爸叫卡洛斯。
+D ¡Hola!（打招呼）
+A ¡Hola! ¿Cómo te llamas?|你好！你叫什么名字？
+B Me llamo Li Ming. ¿Y tú?|我叫李明。你呢？
+A Soy Ana. ¿De dónde eres?|我是安娜。你是哪里人？
+B Soy de China.|我是中国人。
+A ¡Bienvenido! Yo soy de España.|欢迎！我是西班牙人。
+? 李明是哪里人？|中国人;西班牙人;没有说
+? 女生叫什么名字？|安娜;玛丽亚;李明
+D Mi familia（我的家人）
+A ¿Tienes hermanos?|你有兄弟姐妹吗？
+B Sí, tengo un hermano y una hermana.|有，我有一个弟弟和一个妹妹。
+A ¿Cómo se llama tu hermano?|你弟弟叫什么名字？
+B Se llama Carlos. Tiene diez años.|他叫卡洛斯，十岁。
+A ¿Y tu hermana?|你妹妹呢？
+B Se llama Lucía. Tiene tres años.|她叫露西亚，三岁。
+? Carlos 几岁？|十岁;三岁;十三岁
+? B 有几个兄弟姐妹？|两个;一个;三个
+== 5|每天的生活
+G 动词变位：-ar、-er、-ir
+! 规则动词去掉词尾，再按人加上新词尾。hablar：hablo、hablas、habla、hablamos、hablan。comer：como、comes、come、comemos、comen。vivir：vivo、vives、vive、vivimos、viven。看词尾就知道是谁，所以不必说 yo、tú。
+e Trabajo en un hospital.|我在医院工作。
+e ¿Dónde vives?|你住在哪里？
+e Comemos en casa.|我们在家吃饭。
+f Yo ____ español.|estudio;estudia;estudian|我学西班牙语。
+f Mis padres ____ en Madrid.|viven;vive;vivimos|我父母住在马德里。
+o Mi hermano trabaja en un banco. / En un banco trabaja mi hermano.|我哥哥在银行工作。
+G 几点：es la una、son las dos
+! 说现在几点用 ser：一点是 es la una，其他都用 son las。半点加 y media，一刻加 y cuarto。说“在几点”做什么，用 a la / a las。上午、下午、晚上是 de la mañana、de la tarde、de la noche。
+e Son las tres y media.|现在三点半。
+e Es la una.|现在一点。
+e Ceno a las nueve de la noche.|我晚上九点吃晚饭。
+f ¿Qué hora es? – ____ las cinco.|Son;Es;Está|几点了？五点了。
+f Trabajo ____ las ocho.|a;en;de|我八点上班。
+o La clase es a las diez. / A las diez es la clase.|十点上课。
+G 自己做的事：me levanto
+! 起床、洗澡这类“对自己做”的动词要带小词：me（我）、te（你）、se（他、她、您）、nos（我们）。小词放在动词前面。所以“我起床”是 me levanto，不能只说 levanto。
+e Me levanto a las siete.|我七点起床。
+e ¿A qué hora te levantas?|你几点起床？
+e Mi hijo se ducha por la noche.|我儿子晚上洗澡。
+f ____ levanto a las seis.|Me;Te;Se|我六点起床。
+f Ana ____ ducha por la mañana.|se;me;te|安娜早上洗澡。
+o Los domingos me levanto a las diez. / Me levanto a las diez los domingos. / Me levanto los domingos a las diez.|星期天我十点起床。
+D ¿Qué haces?（你做什么工作？）
+A ¿Dónde trabajas?|你在哪里工作？
+B Trabajo en un hospital. Soy médico.|我在医院工作，我是医生。
+A ¿Trabajas todos los días?|你每天都上班吗？
+B No, trabajo cinco días a la semana.|不，我一周工作五天。
+A ¿Y los domingos?|星期天呢？
+B Los domingos como con mi familia.|星期天我和家人一起吃饭。
+? B 做什么工作？|医生;老师;厨师
+? B 星期天做什么？|和家人吃饭;上班;学西班牙语
+D Mi día（我的一天）
+A ¿A qué hora te levantas?|你几点起床？
+B Me levanto a las siete y media.|我七点半起床。
+A ¿Y a qué hora cenas?|你几点吃晚饭？
+B Ceno a las nueve. ¿Y tú?|我九点吃晚饭。你呢？
+A Yo ceno a las seis.|我六点吃晚饭。
+B ¡Qué temprano!|真早啊！
+? B 几点起床？|七点半;七点;九点
+? 谁先吃晚饭？|A;B;一起吃
+== 3|吃饭和家里
+G 喜欢：me gusta、me gustan
+! “我喜欢咖啡”是 Me gusta el café，字面是“咖啡让我喜欢”。所以动词跟着喜欢的东西变：单数或动作用 gusta，复数用 gustan。换人就换前面的小词：te gusta（你喜欢）、le gusta（他喜欢）。
+e Me gusta el café.|我喜欢咖啡。
+e Me gustan las manzanas.|我喜欢苹果。
+e ¿Te gusta cocinar?|你喜欢做饭吗？
+f Me ____ la carne.|gusta;gustan;gusto|我喜欢吃肉。
+f No me ____ los huevos.|gustan;gusta;gustas|我不喜欢鸡蛋。
+o Me gusta mucho la comida china. / La comida china me gusta mucho. / Me gusta la comida china mucho.|我很喜欢中国菜。
+G 点餐：quiero、para mí、por favor
+! 点餐可以说 Quiero …（我要）、更客气的 Quería … 或 Para mí, …（我来一份）。最后加 por favor。结账说 La cuenta, por favor。“饿”和“渴”用 tener：tengo hambre、tengo sed。
+e Quiero un café, por favor.|我要一杯咖啡，谢谢。
+e Para mí, el pescado.|我要鱼。
+e Tengo mucha hambre.|我很饿。
+f ____ sed. Quiero agua.|Tengo;Soy;Estoy|我渴了，想喝水。
+f La ____, por favor.|cuenta;mesa;llave|请结账。
+o Quiero un vaso de agua.|我要一杯水。
+G 在哪里和有什么：está、hay
+! 问某个东西在哪里，用 estar：¿Dónde está el baño?。说“有”（存在）用 hay，它不变形：Hay dos sillas。区别：hay 后面是 un、dos、mucho；el、la 开头的东西用 está。
+e ¿Dónde está el baño?|洗手间在哪里？
+e Hay leche en la nevera.|冰箱里有牛奶。
+e Las llaves están en la mesa.|钥匙在桌子上。
+f ____ una silla en la cocina.|Hay;Está;Es|厨房里有一把椅子。
+f La llave ____ en la mesa.|está;hay;es|钥匙在桌子上。
+o El gato está en la cama. / En la cama está el gato.|猫在床上。
+D En el restaurante（在餐厅）
+A Buenas noches. ¿Qué quiere comer?|晚上好。您想吃什么？
+B Para mí, el pescado, por favor.|我要鱼，谢谢。
+A ¿Y para beber?|喝点什么？
+B Un vaso de agua.|一杯水。
+A Muy bien. ¿Algo más?|好的。还要别的吗？
+B No, gracias. La cuenta, por favor.|不用了，谢谢。请结账。
+? 客人吃什么？|鱼;肉;米饭
+? 客人喝什么？|水;咖啡;果汁
+D ¿Dónde está la llave?（钥匙在哪里？）
+A ¿Dónde está la llave?|钥匙在哪里？
+B ¿No está en la mesa?|不在桌子上吗？
+A No, en la mesa hay un libro.|不在，桌子上有一本书。
+B Mira en la cocina.|你看看厨房。
+A ¡Sí, aquí está! Gracias.|对，在这里！谢谢。
+? 钥匙在哪里？|厨房;桌子上;床上
+? 桌子上有什么？|一本书;一把钥匙;一个杯子
+== 3|买东西
+G 形容词跟着名词变
+! 形容词一般放在名词后面，还要跟名词一致：el abrigo rojo、la camisa roja、los zapatos rojos。以 -e 或辅音结尾的只分单复数：verde / verdes、azul / azules。
+e Quiero una camisa blanca.|我想要一件白衬衫。
+e El abrigo es negro.|这件大衣是黑色的。
+e Los zapatos son nuevos.|这双鞋是新的。
+f una casa ____|pequeña;pequeño;pequeños|一座小房子
+f Los zapatos son ____.|caros;caro;cara|这双鞋很贵。
+o Quiero un abrigo rojo.|我想要一件红大衣。
+G 这个、那个：este、ese
+! “这个”是 este（阳性）、esta（阴性），复数 estos、estas；“那个”是 ese、esa、esos、esas。后面有没有名词都可以用：Quiero esta = 我要这个。
+e Este libro es muy bueno.|这本书很好。
+e Esta camisa es barata.|这件衬衫很便宜。
+e ¿Cuánto cuestan esos zapatos?|那双鞋多少钱？
+f ____ bolsa es grande.|Esta;Este;Estos|这个包很大。
+f ____ ordenador es caro.|Ese;Esa;Esos|那台电脑很贵。
+o Me gusta esta foto. / Esta foto me gusta.|我喜欢这张照片。
+G 问价钱：¿Cuánto cuesta?
+! 一样东西用 cuesta，几样东西用 cuestan。回答：Cuesta veinte euros。买下来可以说 Me lo llevo（阳性）或 Me la llevo（阴性）。“太贵”是 demasiado caro。
+e ¿Cuánto cuesta este abrigo?|这件大衣多少钱？
+e Los libros cuestan diez euros.|这些书十欧元。
+e Es demasiado caro.|太贵了。
+f ¿Cuánto ____ la bolsa?|cuesta;cuestan;costar|这个包多少钱？
+f ¿Cuánto ____ los zapatos?|cuestan;cuesta;cuestas|这双鞋多少钱？
+o El libro cuesta cinco euros.|这本书五欧元。
+D En la tienda（在商店）
+A Hola, ¿cuánto cuesta esta camisa?|你好，这件衬衫多少钱？
+B Cuesta cien euros.|一百欧元。
+A Es muy cara. ¿Y esa camisa azul?|太贵了。那件蓝衬衫呢？
+B Es más barata. Cuesta diez euros.|那件便宜一些，十欧元。
+A Muy bien, quiero la azul.|好，我要蓝色的。
+? A 买了哪一件？|蓝衬衫;白衬衫;都没买
+? A 付了多少钱？|10 欧元;100 欧元;5 欧元
+D Un regalo（一份礼物）
+A Quiero comprar un regalo para mi madre.|我想给妈妈买一份礼物。
+B ¿Le gusta leer?|她喜欢看书吗？
+A Sí, le gustan mucho los libros.|喜欢，她很喜欢书。
+B Este libro es nuevo y muy bueno.|这本书是新的，很好。
+A Perfecto. ¿Cuánto cuesta?|太好了。多少钱？
+B Cinco euros.|五欧元。
+? 礼物是给谁的？|妈妈;妹妹;老师
+? A 要买什么？|书;包;衬衫
+== 3|出门
+G 去哪里：voy a …
+! ir（去）很特别：voy（我去）、vas（你去）、va（他去）、vamos（我们去）、vais（你们去，西班牙常用）、van（他们去）。去某地用 a；a 和 el 要合成 al：Voy al hotel。交通工具用 en：en tren、en autobús。
+e Voy a la estación.|我去车站。
+e Vamos al aeropuerto en taxi.|我们坐出租车去机场。
+e ¿Cómo vas a la escuela?|你怎么去学校？
+f Voy ____ hospital.|al;a la;el|我去医院。
+f Nosotros ____ en tren.|vamos;voy;van|我们坐火车去。
+o Mi padre va a la oficina en coche. / Mi padre va en coche a la oficina.|我爸爸开车去办公室。
+G 打算做什么：voy a + 动词
+! 想说将来的打算，最简单的办法是 ir a + 动词原形：Voy a comer = 我要去吃饭了。后面的动词不变形。
+e Voy a comprar un coche.|我打算买一辆车。
+e ¿Qué vas a hacer mañana?|你明天打算做什么？
+e Mañana vamos a visitar la ciudad.|明天我们要去参观这座城市。
+f Mañana voy ____ trabajar.|a;en;de|明天我要上班。
+f ¿Vas a ____ el autobús?|tomar;tomas;tomo|你要坐公交车吗？
+o El tren va a salir a las seis. / A las seis va a salir el tren.|火车六点要开了。
+G ser 还是 estar
+! 都可以译成“是”，但用法不同。ser：身份、特点（Es alta = 她个子高）。estar：位置和现在的状态（Está en casa = 她在家；Está cansada = 她累了）。试一试：会很快改变的感觉用 estar。
+e Estoy cansado.|我累了。
+e El hotel está cerca de la playa.|酒店在海滩附近。
+e La ciudad es muy grande.|这座城市很大。
+f Hoy ____ cansada.|estoy;soy;tengo|我今天累了。
+f El hotel ____ muy caro.|es;está;hay|这家酒店很贵。
+o La estación está lejos de aquí.|车站离这里很远。
+D ¿Dónde está la estación?（问路）
+A Perdón, ¿dónde está la estación?|打扰一下，车站在哪里？
+B Está cerca. En esta calle, a la derecha.|很近。就在这条街上，右边。
+A ¿Está al lado del hotel?|在酒店旁边吗？
+B Sí, al lado del hotel.|对，在酒店旁边。
+A Muchas gracias.|非常感谢。
+B De nada.|不客气。
+? A 要去哪里？|车站;酒店;医院
+? 车站在哪里？|酒店旁边;很远的地方;左边
+D El fin de semana（周末去哪里）
+A ¿Qué vas a hacer el fin de semana?|你周末打算做什么？
+B Voy a ir a Barcelona con mis amigos.|我要和朋友去巴塞罗那。
+A ¡Qué bien! ¿Cómo vais?|真好！你们怎么去？
+B Vamos en tren. ¿Y tú?|我们坐火车去。你呢？
+A Yo estoy cansada. Voy a dormir.|我累了，我要睡觉。
+? B 怎么去巴塞罗那？|坐火车;坐飞机;开车
+? A 周末做什么？|睡觉;去巴塞罗那;上班
+== 3|空闲时间
+G 天气：hace sol、llueve
+! 说天气常用 hace：hace calor（热）、hace frío（冷）、hace sol（出太阳）、hace buen tiempo（天气好）。下雨是一个词：llueve。注意“天气冷”是 hace frío，“我觉得冷”是 tengo frío。
+e Hoy hace mucho calor.|今天很热。
+e En invierno hace frío.|冬天很冷。
+e Llueve mucho en abril.|四月常下雨。
+f Hoy ____ sol.|hace;es;está|今天出太阳。
+f Hace ____ frío.|mucho;muy;más que|天气很冷。
+o Hoy hace muy buen tiempo. / Hace muy buen tiempo hoy.|今天天气很好。
+G 想、能、会：quiero、puedo、sé + 动词
+! 这三个动词后面直接跟动词原形。quiero nadar（我想游泳）、puedo nadar（我可以、有条件游泳）、sé nadar（我会游泳，学过）。变位：quiero / quieres / quiere，puedo / puedes / puede，sé / sabes / sabe。
+e Quiero ver una película.|我想看电影。
+e Hoy no puedo salir.|我今天不能出门。
+e ¿Sabes jugar al tenis?|你会打网球吗？
+f No ____ nadar.|sé;soy;estoy|我不会游泳。
+f ¿____ abrir la ventana, por favor?|Puedes;Sabes;Eres|你能开一下窗吗？
+o Quiero aprender español.|我想学西班牙语。
+G para、por、con、si
+! para = 为了、给：un regalo para ti。por = 因为、经过、在（一天的某段时间）：gracias por todo，por la mañana。con = 和、用：con mis amigos。si（没有重音）= 如果；sí（有重音）= 是的。
+e Este regalo es para ti.|这个礼物是给你的。
+e Camino por el parque.|我在公园里散步。
+e Si llueve, no salgo.|如果下雨，我就不出门。
+f Este café es ____ mi padre.|para;por;con|这杯咖啡是给我爸爸的。
+f Gracias ____ tu ayuda.|por;para;con|谢谢你的帮助。
+o Voy al cine con mis amigos. / Voy con mis amigos al cine. / Con mis amigos voy al cine.|我和朋友们去看电影。
+D ¿Vamos al parque?（去公园吗？）
+A Hoy hace muy buen tiempo.|今天天气很好。
+B Sí, hace sol. ¿Vamos al parque?|是啊，出太阳了。我们去公园吗？
+A ¡Vale! ¿Sabes jugar al tenis?|好！你会打网球吗？
+B No, pero quiero aprender.|不会，但是我想学。
+A Yo te ayudo.|我来帮你。
+? 今天天气怎么样？|出太阳;下雨;很冷
+? B 会打网球吗？|不会，但想学;会，打得很好;不会，也不想学
+D Por teléfono（打电话）
+A ¡Hola! ¿Quieres ver una película esta noche?|喂！今晚想看电影吗？
+B Hoy no puedo, tengo que trabajar.|今天不行，我得工作。
+A ¿Y mañana?|明天呢？
+B Mañana sí. ¿A qué hora?|明天可以。几点？
+A A las ocho. Si llueve, vemos la película en mi casa.|八点。如果下雨，就在我家看。
+B ¡Perfecto! Hasta mañana.|太好了！明天见。
+? B 今天为什么不能去？|要工作;下雨;生病了
+? 如果下雨怎么办？|在家看电影;不看了;改天再看

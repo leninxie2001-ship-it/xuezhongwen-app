@@ -1,7 +1,7 @@
 import { router } from 'expo-router';
 import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { MockEntry } from '../../components/MockEntry';
 import { LEVELS, levelName, UNITS } from '../../lib/data';
-import { LISTENING_MIN, MAX, MOCK_TEXT, mockId, mockOf, READING_MIN } from '../../lib/mock';
 import { today, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 
@@ -13,7 +13,6 @@ export default function Learn() {
   const wordsIn = idx.reduce((a, i) => a + UNITS[i].words.length, 0);
   const doneToday = s.last === today();
   const nextI = idx.find((i) => unlocked(i) && bestOf(i) == null) ?? -1;
-  const mock = mockOf(lv), mockBest = s.best[mockId(lv)], mt = MOCK_TEXT[s.lang];
   const dayXP = s.day.d === today() ? s.day.xp : 0;
 
   const header = (
@@ -37,17 +36,7 @@ export default function Learn() {
           <View style={S.bar}><View style={[S.barFill, { width: `${dayXP / 3}%` }]} /></View>
         </View>
       </View>
-
-      {mock && (
-        <Pressable accessibilityRole="button" style={st.mock} onPress={() => router.push(`/mock?lv=${lv}`)}>
-          <Text style={{ fontSize: 30 }}>📝</Text>
-          <View style={{ flex: 1 }}>
-            <Text style={st.nt}>{mt.entry} HSK {levelName(lv)}</Text>
-            <Text style={st.nd}>{mockBest != null ? mt.best(Math.round((mockBest * MAX) / 100)) : mt.entryS(mock.length, LISTENING_MIN + READING_MIN)}</Text>
-          </View>
-          <Text style={[st.nt, { color: C.red }]}>›</Text>
-        </Pressable>
-      )}
+      <MockEntry lv={lv} />
     </View>
   );
 
@@ -83,7 +72,6 @@ export default function Learn() {
 
 const st = StyleSheet.create({
   today: { flexDirection: 'row', gap: 12, alignItems: 'center', backgroundColor: C.soft, borderRadius: 16, padding: 14, marginBottom: 18 },
-  mock: { flexDirection: 'row', gap: 12, alignItems: 'center', borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, borderRadius: 16, padding: 14, marginBottom: 18 },
   node: { flexDirection: 'row', alignItems: 'center', gap: 14, marginBottom: 16 },
   seal: { width: 72, height: 72, borderRadius: 36, alignItems: 'center', justifyContent: 'center', backgroundColor: C.card, borderWidth: 3, borderColor: C.line, borderBottomWidth: 7 },
   small: { width: 52, height: 52, borderRadius: 26, borderBottomWidth: 3 },

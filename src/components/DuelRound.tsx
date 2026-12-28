@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { LIMIT, points, Question, ROUNDS } from '../lib/duel';
-import { exMeaning, fit, gapped, label, meaning } from '../lib/quiz';
+import { meaning } from '../lib/quiz';
 import { Game, lead, nextQuestion, oppOf, ptsOf, Room, Seat, sendPoints, serverNow, sum, timeUp } from '../lib/room';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { QuestionCard } from './QuestionCard';
 
 type Props = {
   room: Room; game: Game; qs: Question[]; seat: Seat; online: boolean;
@@ -79,27 +80,7 @@ export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQu
           <Text style={st.lbl}>{t.pkSoon}</Text>
           <Text style={[st.big, { color: C.red }]}>{Math.max(1, Math.ceil((start - now) / 1000))}</Text>
         </View>
-      ) : (<>
-        <View style={st.prompt}>
-          <Text style={st.lbl}>{q.type === 'mean' ? t.qMean : q.type === 'py' ? t.qPy : q.type === 'gap' ? t.qGap : t.qHanzi}</Text>
-          {q.type === 'hanzi'
-            ? <Text style={st.m}>“{meaning(q.w, lang)}”</Text>
-            : q.type === 'gap' ? <><Text style={st.m}>{gapped(q.w)}</Text><Text style={[st.lbl, { marginTop: 8 }]}>{exMeaning(q.w, lang)}</Text></>
-            : <Text style={[st.big, { fontSize: fit(q.w, 72) }]} adjustsFontSizeToFit numberOfLines={1}>{q.w.h}</Text>}
-        </View>
-        <View style={st.opts}>
-          {q.opts.map((o, k) => {
-            const ok = reveal && o.h === q.w.h;
-            const no = pick === k && !ok;
-            return (
-              <Pressable key={o.h} testID={`opt${k}`} onPress={() => answer(k)} disabled={reveal} accessibilityRole="button"
-                style={[st.opt, ok && st.ok, no && st.no]}>
-                <Text style={[st.optT, q.type === 'hanzi' && o.c === 'zh' && st.optHz, ok && { color: C.jade }, no && { color: C.bad }]}>{label(o, q.type, lang)}</Text>
-              </Pressable>
-            );
-          })}
-        </View>
-      </>)}
+      ) : <QuestionCard q={q} pick={pick} reveal={reveal} disabled={reveal} onPick={answer} />}
 
       <View style={st.fb} accessibilityLiveRegion="polite">
         {q && reveal && pick != null && <Text style={[st.fbT, { color: right ? C.jade : C.bad }]}>{right ? `${t.right} +${mine[shown] ?? 0}` : pick < 0 ? t.pkTime : t.wrong}</Text>}
@@ -122,13 +103,6 @@ const st = StyleSheet.create({
   prompt: { alignItems: 'center', marginVertical: 8, minHeight: 150, justifyContent: 'center' },
   lbl: { color: C.mute, fontWeight: '600', marginBottom: 6 },
   big: { fontSize: 72, fontWeight: '900', color: C.ink },
-  m: { fontSize: 26, fontWeight: '800', color: C.ink, textAlign: 'center' },
-  opts: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
-  opt: { width: '48%', flexGrow: 1, minHeight: 76, borderWidth: 2, borderColor: C.line, borderBottomWidth: 5, borderRadius: 16, alignItems: 'center', justifyContent: 'center', padding: 8, backgroundColor: C.card },
-  ok: { borderColor: C.jade, backgroundColor: C.jadebg },
-  no: { borderColor: C.bad, backgroundColor: C.badbg },
-  optT: { fontSize: 17, fontWeight: '700', color: C.ink, textAlign: 'center' },
-  optHz: { fontSize: 30, fontWeight: '900' },
   fb: { minHeight: 80, marginTop: 14, alignItems: 'center' },
   fbT: { fontSize: 19, fontWeight: '800', marginBottom: 2 },
 });

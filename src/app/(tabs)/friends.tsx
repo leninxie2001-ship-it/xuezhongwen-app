@@ -84,6 +84,11 @@ export default function Friends() {
           <Text style={[S.sub, { marginTop: 4 }]}>{t.pkS}</Text>
           <Pressable style={S.btn} accessibilityRole="button" onPress={() => router.push('/duel')}><Text style={S.btnT}>{t.pkGo}</Text></Pressable>
         </View>
+        <View style={[S.panel, { borderColor: C.red }]}>
+          <Text style={{ fontWeight: '800', fontSize: 18, color: C.ink }}>{t.gmT}</Text>
+          <Text style={[S.sub, { marginTop: 4 }]}>{t.gmS} {t.gmQuiz} · {t.gmSpy} · {t.gmDraw}</Text>
+          <Pressable style={S.btn} accessibilityRole="button" onPress={() => router.push('/party')}><Text style={S.btnT}>{t.gmGo}</Text></Pressable>
+        </View>
         <View style={S.panel}>
           <Text style={[st.name, { marginBottom: 6 }]}>{t.rules}</Text>
           {[t.r1, t.r2, t.r3, t.r4].map((r) => <Text key={r} style={{ color: C.ink, lineHeight: 24 }}>• {r}</Text>)}

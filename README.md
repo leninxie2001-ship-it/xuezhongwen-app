@@ -7,7 +7,7 @@ Expo (React Native) app for Android and iPhone: word paths for the whole new HSK
 in 29 themed units, the rest in lessons of 10 words), each word with
 pinyin, English and Spanish meaning and an example
 sentence; flashcards with audio,
-quizzes, review of missed words, weekly friends ranking, live PK, quiz alarm, and
+quizzes, review of missed words, weekly friends ranking, live PK, group game rooms, quiz alarm, and
 speaking practice with pronunciation scores from Azure AI Speech.
 
 ## Content
@@ -52,7 +52,7 @@ time in the header). The home-screen name is localized through `locales/es.json`
 ## Let friends try it in a browser
 
 `npm run build:web`, then in `server/`: `firebase deploy --only hosting --project <your-project>`. Friends open the link on
-any phone. The browser version has lessons, review and PK; recording and the alarm need the installed app. Progress is kept
+any phone. The browser version has lessons, review, PK and game rooms; recording and the alarm need the installed app. Progress is kept
 in that browser. Set up friends and live PK first, so its settings are in the build. (Expo Go on an iPhone only opens a project when
 phone and computer use the same Expo account, so it does not work for sharing with friends.)
 
@@ -77,6 +77,23 @@ the app means a new friend code.
 Each phone works out its own points; the rules only check that they are in range and sent once per question, in time.
 PK wins are counted on the phone too. That is fine between friends, but a public ranking would need scoring on a server.
 
+### Game rooms
+
+Friends > Open or join a room. One player opens a room and shares its 6-digit number (or, in the browser, a link); the
+others join with a name, no friend code needed. Up to 30 players. The host can also invite friends who are online, and picks the game:
+
+- **Quiz race**: everyone gets the same question, faster right answers score more (500 to 1000), a ranking after each
+  question and a podium at the end. Questions come from what everyone has learned, from an HSK level or from chosen lessons.
+- **Undercover** (谁是卧底), 3 to 12 players: everyone gets the same word except one (two from 7 players), who gets a similar
+  one from `src/lib/spyPairs.ts`. Players describe their word in Chinese in turn, typed or out loud, then vote.
+- **Draw and guess** (你画我猜), 2 to 12 players: players take turns to draw one of three words from `src/lib/drawWords.ts`
+  with a finger, and the others see it live and guess it in characters or pinyin. Faster guesses score more; whoever draws
+  earns the average of the others. In the second half of the time four options help.
+
+The host's phone moves the game on, so it pauses while the host is offline and the room closes when the host leaves. Secret
+words are stored apart from the room (`partySecrets`), where each player can read only their own. The host's phone deals
+the words, so it can read them all. The drawing on screen is in `partyInk` and is deleted with each new turn. A room is good for 3 hours; after that its number can be used again. These rooms need the current `server/database.rules.json`.
+
 ## Turn on pronunciation scoring
 
 The Azure key never goes in the app. A small Firebase function trades it for a 10-minute token.
@@ -89,7 +106,7 @@ Without it, the Speak tab still records and plays back your voice next to the mo
 
 ## Layout
 
-- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `review-quiz`, `duel` (PK), `ring`.
+- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `review-quiz`, `duel` (PK), `party` (game rooms), `ring`.
 - `src/lib/` data (word list), i18n (English and Spanish), store (progress saved on the phone), quiz helpers, `pron.ts` (Azure scoring).
 - `server/functions/` the token function.
 

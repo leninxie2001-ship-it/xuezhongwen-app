@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { BY } from '../lib/data';
-import { aliveIn, CLUE_MAX, cluesOf, nextTurn, Party, PartySeat, Secrets, sendClue, sendVote, setGame, spiesIn, SpyGame, verdict, votedOut, votesOf, watchSecret, watchSecrets } from '../lib/party';
+import { aliveIn, CLUE_MAX, cluesOf, inHanzi, nextTurn, Party, PartySeat, Secrets, sendClue, sendVote, setGame, spiesIn, SpyGame, verdict, votedOut, votesOf, watchSecret, watchSecrets } from '../lib/party';
 import { meaning } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
@@ -63,6 +63,7 @@ export function PartySpy({ party, game, seat, status, onQuit }: { party: Party; 
     const c = text === true ? text : text.trim();
     if (!c) return;
     if (c !== true && word && c.includes(word.h)) { setErr(t.spNoWord); return; }
+    if (c !== true && !inHanzi(c)) { setErr(t.dwHanzi); return; }
     setErr('');
     if (await sendClue(seat, game, c)) setClue(''); else setErr(t.pkNoNet);
   };

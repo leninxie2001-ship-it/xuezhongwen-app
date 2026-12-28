@@ -219,11 +219,19 @@ const artistPoints = (p: Party, g: DrawGame, i: number) =>
   Math.min(1000, Math.round(Object.values(p.pts?.[g.n]?.[i] ?? {}).reduce((a, b) => a + b, 0) / Math.max(1, g.order.length - 1)));
 
 const plain = (x: string) => x.toLowerCase().normalize('NFD').replace(/[^a-z\u4e00-\u9fff]/g, '').replace(/v/g, 'u');
-/** Right in characters or in pinyin; tones, spaces and capitals do not matter. */
-export const isWord = (w: Word, guess: string) => { const g = plain(guess); return !!g && (g === w.h || g === plain(w.p)); };
-/** The meaning, but not in Chinese yet. */
-export const isMeaning = (w: Word, guess: string) =>
+/** Only Chinese characters, no pinyin or other letters. */
+export const inHanzi = (x: string) => /[\u4e00-\u9fff]/.test(x) && !/[a-z\u00c0-\u024f]/i.test(x);
+const isMeaning = (w: Word, guess: string) =>
   [w.en, w.es].some((m) => m.split(/[,;()/]/).some((x) => plain(x).length > 1 && plain(x.replace(/^\s*(to|a|an|the|el|la|los|las) /i, '')) === plain(guess)));
+
+/** Only the characters count. sound and meaning are close, but not written in Chinese yet. */
+export function checkGuess(w: Word, guess: string): 'right' | 'sound' | 'meaning' | 'letters' | 'wrong' {
+  const g = plain(guess);
+  if (g === w.h) return 'right';
+  if (g && g === plain(w.p)) return 'sound';
+  if (g && isMeaning(w, guess)) return 'meaning';
+  return inHanzi(guess) ? 'wrong' : 'letters';
+}
 
 export const sendPick = (pin: string, g: DrawGame, k: number) => set(at(pin, `/picks/${g.n}/${g.i}`), { k, at: serverTimestamp() }).catch(() => {});
 export const sendTry = ({ pin, uid }: PartySeat, g: DrawGame, guess: string) => set(at(pin, `/tries/${g.n}/${g.i}/${uid}`), guess).catch(() => {});

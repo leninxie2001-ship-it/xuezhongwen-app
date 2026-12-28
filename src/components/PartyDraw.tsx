@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Keyboard, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
-import { clearInk, drawChoices, DrawGame, drawOptions, dropInk, Ink, isMeaning, isWord, nextDrawing, Party, PartySeat, PICK_MS, quizPoints, ranking, sendInk, sendPick, sendQuizPoints, sendTry, setGame, TRY_MAX, watchInk, wipeInk } from '../lib/party';
+import { checkGuess, clearInk, drawChoices, DrawGame, drawOptions, dropInk, Ink, nextDrawing, Party, PartySeat, PICK_MS, quizPoints, ranking, sendInk, sendPick, sendQuizPoints, sendTry, setGame, TRY_MAX, watchInk, wipeInk } from '../lib/party';
 import { meaning } from '../lib/quiz';
 import { serverNow } from '../lib/room';
 import { useStore } from '../lib/store';
@@ -10,7 +10,7 @@ import { Podium, RankLine } from './PartyRank';
 
 const GRACE = 1000; // lets a guess from the last second arrive
 
-/** One player draws a word, the others guess it in characters or pinyin. The host's phone moves it on. */
+/** One player draws a word, the others write it in characters. The host's phone moves it on. */
 export function PartyDraw({ party, game, seat, status, onQuit }: { party: Party; game: DrawGame; seat: PartySeat; status: string; onQuit: () => void }) {
   const { t, s, addXP } = useStore();
   const { uid, pin } = seat;
@@ -62,9 +62,10 @@ export function PartyDraw({ party, game, seat, status, onQuit }: { party: Party;
     const g = x.trim();
     if (!g || !word || mine || game.show || got != null) return;
     setText('');
-    if (isWord(word, g)) { sendQuizPoints(seat, game, quizPoints(true, start + limit - serverNow(), game.sec)); addXP(5); setNote(''); }
-    else if (isMeaning(word, g)) setNote(t.dwInZh); // not shown to the others: it would give the word away
-    else { sendTry(seat, game, g); setNote(t.dwNo); }
+    const c = checkGuess(word, g);
+    if (c === 'right') { sendQuizPoints(seat, game, quizPoints(true, start + limit - serverNow(), game.sec)); addXP(5); setNote(''); }
+    else if (c === 'wrong') { sendTry(seat, game, g); setNote(t.dwNo); }
+    else setNote(c === 'sound' ? t.dwSound : c === 'meaning' ? t.dwInZh : t.dwHanzi); // not shown to the others: it could give the word away
   };
   const undo = () => { const ids = Object.keys(ink).sort(), line = ids.at(-1)?.slice(0, 4); if (line) dropInk(pin, game, ids.filter((k) => k.startsWith(line))); };
 
@@ -158,7 +159,7 @@ export function PartyDraw({ party, game, seat, status, onQuit }: { party: Party;
                   ))}
                 </View>
               </>)}
-              {!!note && <Text style={[st.note, note === t.dwInZh && { color: C.jade }]} accessibilityLiveRegion="polite">{note}</Text>}
+              {!!note && <Text style={[st.note, (note === t.dwInZh || note === t.dwSound) && { color: C.jade }]} accessibilityLiveRegion="polite">{note}</Text>}
               <View style={{ flexDirection: 'row', gap: 8 }}>
                 <TextInput style={st.input} value={text} maxLength={TRY_MAX} placeholder={t.dwGuess} placeholderTextColor={C.mute} accessibilityLabel={t.dwGuess} autoCorrect={false} autoCapitalize="none"
                   returnKeyType="send" submitBehavior="submit" onChangeText={setText} onSubmitEditing={() => guess(text)} />

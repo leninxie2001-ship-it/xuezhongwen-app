@@ -125,8 +125,10 @@ export function PartyDraw({ party, game, seat, status, onQuit }: { party: Party;
                 <View style={[st.dot, { backgroundColor: c }, k === ERASER && st.eraser]} />
               </Pressable>
             ))}
-            <Pressable style={st.tool} accessibilityRole="button" onPress={undo}><Text style={st.bold}>{t.dwUndo}</Text></Pressable>
-            <Pressable style={st.tool} accessibilityRole="button" onPress={() => wipeInk(pin, game)}><Text style={st.bold}>{t.dwClear}</Text></Pressable>
+            <View style={st.edit}>
+              <Pressable style={st.tool} accessibilityRole="button" onPress={undo}><Text style={st.bold}>{t.dwUndo}</Text></Pressable>
+              <Pressable style={st.tool} accessibilityRole="button" onPress={() => wipeInk(pin, game)}><Text style={st.bold}>{t.dwClear}</Text></Pressable>
+            </View>
           </View>
         )}
 
@@ -191,6 +193,7 @@ const st = StyleSheet.create({
   pen: { width: 44, height: 44, borderRadius: 22, borderWidth: 3, borderColor: 'transparent', alignItems: 'center', justifyContent: 'center' },
   dot: { width: 28, height: 28, borderRadius: 14 },
   eraser: { borderWidth: 2, borderColor: C.mute, borderStyle: 'dashed' },
+  edit: { flexDirection: 'row', gap: 6 },
   tool: { minHeight: 44, paddingHorizontal: 12, borderRadius: 12, borderWidth: 2, borderColor: C.line, justifyContent: 'center' },
   log: { flex: 1, minHeight: 60 },
   try: { backgroundColor: C.soft, color: C.ink, borderRadius: 10, overflow: 'hidden', paddingHorizontal: 10, paddingVertical: 6 },

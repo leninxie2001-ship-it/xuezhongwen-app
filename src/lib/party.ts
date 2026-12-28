@@ -91,6 +91,12 @@ export const lastSeat = () => guarded((async (): Promise<PartySeat | null> => {
   return p?.players?.[seat.uid] && !old(p) ? seat : null;
 })()).catch(() => null);
 
+/** The room I was in last, when it was left without closing it. */
+export async function leaveLastParty() {
+  const seat = await lastSeat();
+  if (seat) await leaveParty(seat, (await get(at(seat.pin, '/host'))).val() === seat.uid);
+}
+
 /** Follows the room and keeps my "here" flag right through lost connections. */
 export function watchParty({ pin, uid }: PartySeat, onParty: (p: Party | null) => void, onOnline: (on: boolean) => void) {
   const here = at(pin, `/players/${uid}/here`);

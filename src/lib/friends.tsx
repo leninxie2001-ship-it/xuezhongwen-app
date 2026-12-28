@@ -3,7 +3,8 @@ import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update }
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { AppState } from 'react-native';
 import { packUnits, ROUNDS, sharedUnits, unitCount, wordCount } from './duel';
-import { connect, createRoom, forgetUser, guarded, joinRoom, loadWins, Me, pkConfigured, roomError, Seat, serverNow, setReady, signIn } from './room';
+import { connect, createRoom, dropMyRooms, forgetUser, guarded, joinRoom, loadWins, Me, pkConfigured, roomError, Seat, serverNow, setReady, signIn } from './room';
+import { leaveLastParty } from './party';
 import { mask, useBlocked } from './safety';
 import { monday, useStore } from './store';
 
@@ -262,7 +263,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
         })()).catch((e) => { setMe(mine); throw e; });
         await AsyncStorage.removeItem(KEY);
       }
-      await guarded(forgetUser());
+      await guarded(dropMyRooms().then(leaveLastParty).then(forgetUser));
       setIds([]); setUsers({}); setInvites([]);
       ok = true;
     } catch (e) { failed(e); }

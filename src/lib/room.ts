@@ -81,6 +81,16 @@ export const roomError = (e: unknown): RoomError => (e as { room?: RoomError })?
 
 export type Seat = { code: string; uid: string };
 
+// PK rooms I have been in. One can stay online when a page is closed in the middle, so deleting my data removes them too.
+const ROOMS_KEY = 'xuezhongwen-pk-rooms';
+const myRooms = async (): Promise<string[]> => { try { return JSON.parse((await AsyncStorage.getItem(ROOMS_KEY)) ?? '[]'); } catch { return []; } };
+const remember = async (code: string) => AsyncStorage.setItem(ROOMS_KEY, JSON.stringify([...new Set([code, ...(await myRooms())])].slice(0, 50))).catch(() => {});
+export async function dropMyRooms() {
+  // A number used again by others is refused by the rules.
+  await Promise.all((await myRooms()).map((code) => remove(ref(connect().db, `rooms/${code}`)).catch(() => {})));
+  await AsyncStorage.removeItem(ROOMS_KEY);
+}
+
 export const createRoom = (me: Me) => guarded((async (): Promise<Seat> => {
   const { db, uid } = await signIn();
   for (let tries = 0; tries < 8; tries++) {
@@ -89,6 +99,7 @@ export const createRoom = (me: Me) => guarded((async (): Promise<Seat> => {
     if (old && old.created > serverNow() - STALE) continue;
     try {
       await set(ref(db, `rooms/${code}`), { print: contentPrint(), created: serverTimestamp(), host: uid, players: { [uid]: { ...me, here: true } } });
+      await remember(code);
       return { code, uid };
     } catch { /* someone took this code first: try another */ }
   }
@@ -102,6 +113,7 @@ export const joinRoom = (code: string, me: Me) => guarded((async (): Promise<Sea
   if (room.print !== contentPrint()) return fail('version');
   try { await set(ref(db, `rooms/${code}/guest`), uid); } catch { return fail('full'); }
   await set(ref(db, `rooms/${code}/players/${uid}`), { ...me, here: true });
+  await remember(code);
   return { code, uid };
 })());
 

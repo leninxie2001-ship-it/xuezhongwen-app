@@ -3,7 +3,7 @@ import { router, useLocalSearchParams, useNavigation } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { BackHandler, Pressable, ScrollView, Text, Vibration, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { Item, meaning, options, QType } from '../lib/quiz';
+import { fit, Item, meaning, options, QType } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
@@ -11,12 +11,12 @@ import { C, S } from '../lib/theme';
 const BEEP = require('../../assets/alarm.wav');
 
 export default function Ring() {
-  const { s, t, addXP, missed, learned } = useStore();
+  const { s, lang, t, addXP, missed, learned } = useStore();
   const need = s.alarm.need;
   // A test can be ended at any time; a real alarm cannot.
   const test = useLocalSearchParams<{ test?: string }>().test === '1';
   const pool = useMemo(() => learned(), []);
-  const pick = (): Item => { const w = pool[Math.floor(Math.random() * pool.length)]; const type: QType = Math.random() < 0.5 ? 'mean' : 'hanzi'; return { w, type, opts: options(w, type, s.lang) }; };
+  const pick = (): Item => { const w = pool[Math.floor(Math.random() * pool.length)]; const type: QType = Math.random() < 0.5 ? 'mean' : 'hanzi'; return { w, type, opts: options(w, type, lang) }; };
   const [it, setIt] = useState<Item>(pick);
   const [run, setRun] = useState(0);
   const [msg, setMsg] = useState('');
@@ -40,7 +40,7 @@ export default function Ring() {
 
   const choose = (k: number) => {
     if (it.opts[k].ok) { setRun(run + 1); addXP(5); setMsg('✓'); }
-    else { setRun(0); missed(it.w.h); setMsg(`${t.ringBad} ${it.w.h} = ${meaning(it.w, s.lang)}`); }
+    else { setRun(0); missed(it.w.key); setMsg(`${t.ringBad} ${it.w.h} = ${meaning(it.w, lang)}`); }
     setIt(pick());
   };
   const now = new Date();
@@ -70,7 +70,7 @@ export default function Ring() {
           </View>
           <View style={[S.card, { alignItems: 'stretch' }]}>
             <Text style={{ color: C.mute, textAlign: 'center', fontWeight: '600' }}>{it.type === 'mean' ? t.qMean : t.qHanzi}</Text>
-            <Text style={{ fontSize: it.type === 'mean' ? 72 : 26, fontWeight: '900', textAlign: 'center', color: C.ink, marginVertical: 8 }}>{it.type === 'mean' ? it.w.h : `“${meaning(it.w, s.lang)}”`}</Text>
+            <Text style={{ fontSize: it.type === 'mean' ? fit(it.w, 72) : 26, fontWeight: '900', textAlign: 'center', color: C.ink, marginVertical: 8 }}>{it.type === 'mean' ? it.w.h : `“${meaning(it.w, lang)}”`}</Text>
             <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
               {it.opts.map((o, k) => (
                 <Pressable key={`${it.w.h}${k}`} onPress={() => choose(k)} style={{ width: '48%', flexGrow: 1, minHeight: 72, borderWidth: 2, borderBottomWidth: 5, borderColor: C.line, borderRadius: 16, alignItems: 'center', justifyContent: 'center', padding: 8 }}>

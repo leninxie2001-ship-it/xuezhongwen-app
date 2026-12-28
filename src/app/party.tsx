@@ -7,10 +7,11 @@ import { PartyDraw } from '../components/PartyDraw';
 import { PartyQuiz } from '../components/PartyQuiz';
 import { PartySpy } from '../components/PartySpy';
 import { SafetyBar } from '../components/SafetyBar';
-import { LEVELS, levelName, UNITS, unitsOf } from '../lib/data';
+import { levelsOf, levelTitle, UNITS } from '../lib/data';
+import { unitTitle } from '../lib/quiz';
 import { cleanName, NAME_MAX, packUnits, sharedUnits, wordCount } from '../lib/duel';
 import { useFriends } from '../lib/friends';
-import { createParty, DRAW_MAX, DRAW_MIN, drawUpTo, joinParty, lastSeat, leaveParty, pairsUpTo, Party, PartySeat, removePlayer, SPY_MAX, SPY_MIN, startDraw, startQuiz, startSpy, watchParty } from '../lib/party';
+import { courseOf, createParty, DRAW_MAX, DRAW_MIN, drawUpTo, joinParty, lastSeat, leaveParty, pairsUpTo, Party, PartySeat, removePlayer, SPY_MAX, SPY_MIN, startDraw, startQuiz, startSpy, watchParty } from '../lib/party';
 import { pkConfigured, roomError } from '../lib/room';
 import { mask, safeParty, useBlocked } from '../lib/safety';
 import { useStore } from '../lib/store';
@@ -58,7 +59,7 @@ function Entry({ left, notice, setNotice, onSeat }: { left: boolean; notice: str
   const enter = async (pinNow: string | null, nameNow = clean) => {
     setBusy(true); setNotice('');
     try {
-      const who = { name: mask(nameNow), units: packUnits((id) => s.best[id] != null) };
+      const who = { name: mask(nameNow), units: packUnits(s.learn, (id) => s.best[id] != null) };
       const seat = pinNow ? await joinParty(pinNow, who) : await createParty(who);
       AsyncStorage.setItem(NAME_KEY, nameNow).catch(() => {});
       onSeat(seat);
@@ -215,45 +216,48 @@ function Lobby({ party, seat, status, onQuit }: { party: Party; seat: PartySeat;
       {!!status && <View style={[S.note, st.gap]}><Text style={S.noteT}>{status}</Text></View>}
       {host ? <Choose party={party} seat={seat} /> : (<>
         <Text style={[S.sub, { textAlign: 'center' }]}>{t.gmWaitHost(party.players[party.host]?.name ?? '')}</Text>
-        {[[t.gmQuiz, t.gmQuizS], [t.gmSpy, t.gmSpyS], [t.gmDraw, t.gmDrawS]].map(([a, b]) => <View key={a} style={S.panel}><Text style={st.label}>{a}</Text><Text style={[S.sub, { marginBottom: 0 }]}>{b}</Text></View>)}
+        {[[t.gmQuiz, t.gmQuizS], [t.gmSpy, t.gmSpyS(courseOf(party))], [t.gmDraw, t.gmDrawS(courseOf(party))]].map(([a, b]) => <View key={a} style={S.panel}><Text style={st.label}>{a}</Text><Text style={[S.sub, { marginBottom: 0 }]}>{b}</Text></View>)}
       </>)}
     </ScrollView>
   );
 }
 
 function Choose({ party, seat }: { party: Party; seat: PartySeat }) {
-  const { s, t } = useStore();
+  const { s, lang, t } = useStore();
+  const c = s.learn, level = s.levels[c]; // the games use the course the host has open
+  const LEVELS = levelsOf(c);
+  const unitsOf = (l: number) => UNITS.filter((u) => u.c === c && u.lv === l);
   const [kind, setKind] = useState<'quiz' | 'spy' | 'draw'>('quiz');
   const [lv, setLv] = useState(0); // 0 = what everyone has learned
   const [picked, setPicked] = useState<string[]>([]); // lesson ids; none = the whole level
   const [count, setCount] = useState(10);
   const [sec, setSec] = useState(20);
-  const spyLevels = useMemo(() => LEVELS.filter((l) => pairsUpTo(l).length > pairsUpTo(l - 1).length), []);
-  const drawLevels = useMemo(() => LEVELS.filter((l) => drawUpTo(l).length > drawUpTo(l - 1).length), []);
-  const [drawLv, setDrawLv] = useState(() => (drawLevels.includes(s.level) ? s.level : drawLevels[0]));
+  const spyLevels = useMemo(() => LEVELS.filter((l) => pairsUpTo(c, l).length > pairsUpTo(c, l - 1).length), [c]);
+  const drawLevels = useMemo(() => LEVELS.filter((l) => drawUpTo(c, l).length > drawUpTo(c, l - 1).length), [c]);
+  const [drawLv, setDrawLv] = useState(() => (drawLevels.includes(level) ? level : drawLevels[0]));
   const [laps, setLaps] = useState(1);
   const [drawSec, setDrawSec] = useState(90);
-  const [spyLv, setSpyLv] = useState(() => (spyLevels.includes(s.level) ? s.level : spyLevels[0]));
+  const [spyLv, setSpyLv] = useState(() => (spyLevels.includes(level) ? level : spyLevels[0]));
 
   const here = Object.keys(party.players).filter((u) => party.players[u].here);
   const packs = here.map((u) => party.players[u].units).join();
   const shared = useMemo(() => packs.split(',').reduce<typeof UNITS>((a, p) => { const x = sharedUnits(p, p); return a.filter((u) => x.includes(u)); }, UNITS), [packs]);
   const canShare = wordCount(shared) >= 10;
-  const units = lv === 0 && canShare ? shared : unitsOf(lv || s.level).filter((u) => !picked.length || picked.includes(u.id));
+  const units = lv === 0 && canShare ? shared : unitsOf(lv || level).filter((u) => !picked.length || picked.includes(u.id));
   const min = kind === 'quiz' ? 2 : kind === 'spy' ? SPY_MIN : DRAW_MIN;
   const max = kind === 'spy' ? SPY_MAX : DRAW_MAX;
   const why = here.length < min ? t.gmNeed(min - here.length) : kind !== 'quiz' && here.length > max ? t.gmTooMany(max) : '';
   const start = () => {
-    if (kind === 'spy') { startSpy(seat.pin, here, spyLv).catch(() => {}); return; }
-    if (kind === 'draw') { startDraw(seat.pin, here, drawLv, laps, drawSec).catch(() => {}); return; }
+    if (kind === 'spy') { startSpy(seat.pin, here, c, spyLv).catch(() => {}); return; }
+    if (kind === 'draw') { startDraw(seat.pin, here, c, drawLv, laps, drawSec).catch(() => {}); return; }
     const ids = new Set(units.map((u) => u.id));
-    startQuiz(seat.pin, packUnits((id) => ids.has(id)), Math.min(count, wordCount(units)), sec);
+    startQuiz(seat.pin, packUnits(c, (id) => ids.has(id)), Math.min(count, wordCount(units)), sec);
   };
 
   const games = [
     { k: 'quiz', zh: '抢', name: t.gmQuiz, about: t.gmQuizS },
-    { k: 'spy', zh: '卧', name: t.gmSpy, about: t.gmSpyS },
-    { k: 'draw', zh: '画', name: t.gmDraw, about: t.gmDrawS },
+    { k: 'spy', zh: '卧', name: t.gmSpy, about: t.gmSpyS(c) },
+    { k: 'draw', zh: '画', name: t.gmDraw, about: t.gmDrawS(c) },
   ] as const;
   return (
     <View style={S.panel}>
@@ -271,13 +275,13 @@ function Choose({ party, seat }: { party: Party; seat: PartySeat }) {
         <Text style={st.label}>{t.gmFrom}</Text>
         <View style={st.wrap}>
           {canShare && <Chip label={t.gmShared} on={lv === 0} onPress={() => setLv(0)} />}
-          {LEVELS.map((l) => <Chip key={l} label={`HSK ${levelName(l)}`} on={lv === l || (lv === 0 && !canShare && l === s.level)} onPress={() => { setLv(l); setPicked([]); }} />)}
+          {levelsOf(c).map((l) => <Chip key={l} label={levelTitle(c, l)} on={lv === l || (lv === 0 && !canShare && l === level)} onPress={() => { setLv(l); setPicked([]); }} />)}
         </View>
         {(lv > 0 || !canShare) && (
-          <FlatList horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 10 }} contentContainerStyle={{ gap: 8 }} data={unitsOf(lv || s.level)} keyExtractor={(u) => u.id} extraData={picked}
+          <FlatList horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 10 }} contentContainerStyle={{ gap: 8 }} data={unitsOf(lv || level)} keyExtractor={(u) => u.id} extraData={picked}
             ListHeaderComponent={<Chip label={t.gmAllOf} on={!picked.length} onPress={() => setPicked([])} />}
-            renderItem={({ item: u }) => <Chip label={u.lv === 1 ? `${u.zh} · ${s.lang === 'en' ? u.en : u.es}` : t.gmLesson(u.n + 1)} on={picked.includes(u.id)}
-              onPress={() => { setLv(lv || s.level); setPicked((p) => (p.includes(u.id) ? p.filter((x) => x !== u.id) : [...p, u.id])); }} />} />
+            renderItem={({ item: u }) => <Chip label={u.lv === 1 ? unitTitle(u, lang) : t.gmLesson(u.n + 1)} on={picked.includes(u.id)}
+              onPress={() => { setLv(lv || level); setPicked((p) => (p.includes(u.id) ? p.filter((x) => x !== u.id) : [...p, u.id])); }} />} />
         )}
         <Text style={[st.label, st.up]}>{t.gmCount}</Text>
         <View style={st.wrap}>{[5, 10, 20].map((n) => <Chip key={n} label={String(n)} on={count === n} onPress={() => setCount(n)} />)}</View>
@@ -285,14 +289,14 @@ function Choose({ party, seat }: { party: Party; seat: PartySeat }) {
         <View style={st.wrap}>{[10, 20, 30].map((n) => <Chip key={n} label={`${n} s`} on={sec === n} onPress={() => setSec(n)} />)}</View>
       </>) : kind === 'draw' ? (<>
         <Text style={st.label}>{t.gmLevel}</Text>
-        <View style={st.wrap}>{drawLevels.map((l) => <Chip key={l} label={`HSK ${levelName(l)}`} on={drawLv === l} onPress={() => setDrawLv(l)} />)}</View>
+        <View style={st.wrap}>{drawLevels.map((l) => <Chip key={l} label={levelTitle(c, l)} on={drawLv === l} onPress={() => setDrawLv(l)} />)}</View>
         <Text style={[st.label, st.up]}>{t.dwLaps}</Text>
         <View style={st.wrap}>{[1, 2, 3].map((n) => <Chip key={n} label={String(n)} on={laps === n} onPress={() => setLaps(n)} />)}</View>
         <Text style={[st.label, st.up]}>{t.dwSec}</Text>
         <View style={st.wrap}>{[60, 90, 120].map((n) => <Chip key={n} label={`${n} s`} on={drawSec === n} onPress={() => setDrawSec(n)} />)}</View>
       </>) : (<>
         <Text style={st.label}>{t.gmLevel}</Text>
-        <View style={st.wrap}>{spyLevels.map((l) => <Chip key={l} label={`HSK ${levelName(l)}`} on={spyLv === l} onPress={() => setSpyLv(l)} />)}</View>
+        <View style={st.wrap}>{spyLevels.map((l) => <Chip key={l} label={levelTitle(c, l)} on={spyLv === l} onPress={() => setSpyLv(l)} />)}</View>
       </>)}
       <Pressable style={[S.btn, { marginTop: 18 }, !!why && st.off]} disabled={!!why} accessibilityRole="button" onPress={start}><Text style={S.btnT}>{why || t.gmStart}</Text></Pressable>
     </View>

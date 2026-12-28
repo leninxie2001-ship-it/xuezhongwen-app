@@ -9,7 +9,7 @@ import { QuestionCard } from './QuestionCard';
 
 type Props = {
   room: Room; game: Game; qs: Question[]; seat: Seat; online: boolean;
-  onAnswer: (hanzi: string, right: boolean) => void;
+  onAnswer: (key: string, right: boolean) => void;
   /** The last answer has been shown. */
   onDone: () => void;
   onQuit: () => void;
@@ -17,7 +17,7 @@ type Props = {
 
 /** One live game. Everything shown follows from the room and the server clock, so both phones stay in step. */
 export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQuit }: Props) {
-  const { t, s } = useStore();
+  const { t, lang } = useStore();
   const [now, setNow] = useState(serverNow);
   const [picks, setPicks] = useState<Record<number, number>>({}); // question -> option, -1 = time ran out
 
@@ -39,7 +39,7 @@ export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQu
     const right = k >= 0 && q.opts[k].h === q.w.h;
     setPicks((p) => ({ ...p, [shown]: k }));
     sendPoints(seat, game, points(right, start + LIMIT - serverNow()));
-    onAnswer(q.w.h, right);
+    onAnswer(q.w.key, right);
   };
 
   const asked = useRef(0);
@@ -84,7 +84,7 @@ export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQu
 
       <View style={st.fb} accessibilityLiveRegion="polite">
         {q && reveal && pick != null && <Text style={[st.fbT, { color: right ? C.jade : C.bad }]}>{right ? `${t.right} +${mine[shown] ?? 0}` : pick < 0 ? t.pkTime : t.wrong}</Text>}
-        {q && reveal && !right && <Text style={{ color: C.ink, fontSize: 16, textAlign: 'center' }}>{q.w.h}  {q.w.p} · {meaning(q.w, s.lang)}</Text>}
+        {q && reveal && !right && <Text style={{ color: C.ink, fontSize: 16, textAlign: 'center' }}>{q.w.h}  {q.w.p} · {meaning(q.w, lang)}</Text>}
         {!!status && <Text style={{ color: C.mute, marginTop: 4 }}>{status}</Text>}
       </View>
     </ScrollView>

@@ -35,6 +35,21 @@ example sentences of the Chinese course. Their level is an estimate: English fro
 its frequency (wordfreq), Spanish only from frequency and the HSK level. Phonetics come from eSpeak NG (British English,
 Spanish from Spain), with corrections. Spanish examples lean towards Latin American usage, which DELE accepts.
 
+## Stages: grammar, conversations and tests
+
+A level can have stages: some word lessons, then grammar, two conversations and a test. 80% opens the next step, and a test of
+the whole level comes last. HSK 1 and DELE A1 have them; the other levels are still words only. The texts are in
+`content/teach/hsk1.txt` and `content/teach/es1.txt` and go into `src/lib/teachData.ts` with the same build script:
+
+- `== lessons|title` starts a stage and says how many word lessons it covers. The Chinese course has every text as
+  `chinese|english|spanish`, the Spanish and English courses as `sentence|chinese`.
+- `G title` starts a grammar point: `!` explanation (`¡` for the Spanish one), `e` example, `f` sentence with `____` and three
+  choices, the first one right, `o` sentence to put in order (other right orders after ` / `).
+- `D title` starts a conversation: `A` and `B` lines, `?` a question with three answers, the first one right.
+- Chinese sentences have a space between words. That gives the pinyin (from the word list) and the tiles to put in order.
+
+"Find my level" asks a few words of each level and suggests where to start. Nothing is locked between levels.
+
 ## Languages
 
 The English and Spanish courses have a Chinese interface. A phone set to Chinese opens in the English course.

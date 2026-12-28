@@ -27,7 +27,8 @@ export function gapped(w: Word): string | null {
   const at = w.ex.toLowerCase().search(new RegExp(`(?<![a-zà-ÿ'])${bare(w).toLowerCase()}(?![a-zà-ÿ'])`));
   return at < 0 ? null : `${w.ex.slice(0, at)}____${w.ex.slice(at + bare(w).length)}`;
 }
-const fitting = (w: Word, type: QType): QType => (type === 'gap' && !gapped(w) ? 'mean' : type);
+/** The question type, or another one when the example cannot have a gap. */
+export const usable = (w: Word, type: QType): QType => (type === 'gap' && !gapped(w) ? 'mean' : type);
 
 export function label(w: Word, type: QType, lang: Lang) {
   return type === 'mean' ? meaning(w, lang) : type === 'py' ? w.p : type === 'gap' ? bare(w) : w.h;
@@ -51,13 +52,14 @@ export function options(w: Word, type: QType, lang: Lang): Opt[] {
 }
 
 export function makeItems(words: Word[], types: QType[], lang: Lang): Item[] {
-  return shuffle(words).map((w, k) => { const type = fitting(w, types[k % types.length]); return { w, type, opts: options(w, type, lang) }; });
+  return shuffle(words).map((w, k) => { const type = usable(w, types[k % types.length]); return { w, type, opts: options(w, type, lang) }; });
 }
 
 /** Font size for a word on one line: hanzi keep the full size, long words get smaller. */
 export const fit = (w: Word, max: number, width = 300) => (w.c === 'zh' ? max : Math.round(Math.min(max * 0.7, width / (w.h.length * 0.62))));
 
-export function say(text: string, c: Course) {
+export function say(text: string, c: Course, more: { pitch?: number; onDone?: () => void } = {}) {
   Speech.stop();
-  Speech.speak(text, { language: LOCALE[c], rate: 0.85 });
+  Speech.speak(text, { language: LOCALE[c], rate: 0.85, ...more });
 }
+export const hush = () => { Speech.stop(); };

@@ -4,6 +4,7 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useR
 import { ALL, Course, UNITS, Word } from './data';
 import { Lang, STRINGS, Strings } from './i18n';
 import { moveProgress } from './migrate';
+import { unitOpen } from './teach';
 
 const KEY = 'xuezhongwen-v1';
 const DAY_CAP = 300;
@@ -64,6 +65,8 @@ type Ctx = {
   addXP: (n: number) => number;
   missed: (key: string) => void;
   reviewRight: (key: string) => boolean;
+  /** Saves a result and counts it as today's lesson. Returns the bonus XP. */
+  finish: (id: string, pct: number) => number;
   finishLesson: (unit: number, pct: number) => { gain: number; newUnlock: boolean };
   bestOf: (unit: number) => number | undefined;
   streakNow: () => number;
@@ -97,9 +100,8 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     set((x) => ({ ...x, wrong: w }));
     return c >= 3;
   }, [set]);
-  const finishLesson = useCallback((unit: number, pct: number) => {
+  const finish = useCallback((id: string, pct: number) => {
     let x = roll(ref.current);
-    const id = UNITS[unit].id;
     const prev = x.best[id];
     x = { ...x, best: { ...x.best, [id]: Math.max(prev ?? 0, pct) } };
     let gain = 0;
@@ -107,22 +109,31 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     x = { ...x, day: { ...x.day, lessons: x.day.lessons + 1 } };
     if (x.last !== today()) x = { ...x, streak: x.last === yday() ? x.streak + 1 : 1, last: today() };
     set(() => x);
-    return { gain, newUnlock: pct >= 80 && !((prev ?? 0) >= 80) && UNITS[unit + 1]?.lv === UNITS[unit].lv && UNITS[unit + 1].c === UNITS[unit].c };
+    return gain;
   }, [set]);
+  const finishLesson = useCallback((unit: number, pct: number) => {
+    const before = ref.current.best;
+    const opens = (best: Record<string, number>) => {
+      const u = UNITS[unit], n = UNITS[unit + 1];
+      return n?.c === u.c && n.lv === u.lv && unitOpen(best, unit + 1);
+    };
+    const gain = finish(UNITS[unit].id, pct);
+    return { gain, newUnlock: !opens(before) && opens({ ...before, [UNITS[unit].id]: Math.max(before[UNITS[unit].id] ?? 0, pct) }) };
+  }, [finish]);
 
   const lang: Lang = s.learn === 'zh' ? s.lang : 'zh';
   const value = useMemo<Ctx>(() => ({
-    s, lang, t: STRINGS[lang], ready, set, addXP, missed, reviewRight, finishLesson,
+    s, lang, t: STRINGS[lang], ready, set, addXP, missed, reviewRight, finish, finishLesson,
     streakNow: () => (s.last === today() || s.last === yday() ? s.streak : 0),
     bestOf: (i) => s.best[UNITS[i].id],
     // The first lesson of every level is open, so learners can start at their own level. Finished lessons stay
     // open even when the one before is not done, which happens when progress came from the old word list.
-    unlocked: (i) => UNITS[i].n === 0 || s.best[UNITS[i].id] != null || (s.best[UNITS[i - 1].id] ?? 0) >= 80,
+    unlocked: (i) => unitOpen(s.best, i),
     learned: () => {
       const ws = ALL.filter((w) => w.c === s.learn && s.best[UNITS[w.u].id] != null);
       return ws.length >= 8 ? ws : UNITS.filter((u) => u.c === s.learn).slice(0, 3).flatMap((u) => u.words);
     },
-  }), [s, lang, ready, set, addXP, missed, reviewRight, finishLesson]);
+  }), [s, lang, ready, set, addXP, missed, reviewRight, finish, finishLesson]);
 
   return <C.Provider value={value}>{children}</C.Provider>;
 }

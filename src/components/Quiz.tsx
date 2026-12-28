@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from 'react';
-import { BackHandler, Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { BackHandler, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { exMeaning, fit, gapped, Item, meaning, options, say } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { LeaveSheet } from './LeaveSheet';
 
 type Props = {
   items: Item[];
@@ -91,16 +92,7 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit }: Props) {
         </View>
       )}
     </View>
-      <Modal visible={leaving} transparent animationType="fade" onRequestClose={() => setLeaving(false)}>
-        <View style={st.shade}>
-          <View style={st.sheet}>
-            <Text style={S.h2}>{t.quitT}</Text>
-            <Text style={S.sub}>{t.quitS}</Text>
-            <Pressable style={S.btn} onPress={() => setLeaving(false)}><Text style={S.btnT}>{t.quitStay}</Text></Pressable>
-            <Pressable style={st.leave} onPress={() => { setLeaving(false); onQuit(); }}><Text style={st.leaveT}>{t.quitGo}</Text></Pressable>
-          </View>
-        </View>
-      </Modal>
+      <LeaveSheet open={leaving} onStay={() => setLeaving(false)} onLeave={() => { setLeaving(false); onQuit(); }} />
     </View>
   );
 }
@@ -123,9 +115,5 @@ const st = StyleSheet.create({
   optHz: { fontSize: 30, fontWeight: '900' },
   foot: { minHeight: 162, paddingHorizontal: 16, paddingBottom: 16, justifyContent: 'flex-end' },
   fb: { borderRadius: 16, padding: 14 },
-  shade: { flex: 1, backgroundColor: 'rgba(29,22,19,.5)', justifyContent: 'flex-end' },
-  sheet: { backgroundColor: C.bg, borderTopLeftRadius: 24, borderTopRightRadius: 24, padding: 20, paddingBottom: 32 },
-  leave: { minHeight: 48, alignItems: 'center', justifyContent: 'center', marginTop: 6 },
-  leaveT: { color: C.bad, fontWeight: '700', fontSize: 16 },
   fbT: { fontSize: 19, fontWeight: '800', marginBottom: 2 },
 });

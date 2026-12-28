@@ -33,6 +33,7 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
   const [rates, setRates] = useState<Rates>({});
   const [res, setRes] = useState<Result | null>(null);
   const [all, setAll] = useState(false);
+  const shown = useRef<Line[] | null>(null);
   const record = useRef(''); // the recording that is on
   const soon = useRef<ReturnType<typeof setTimeout>>(undefined);
   const scroll = useRef<ScrollViewInstance>(null);
@@ -43,7 +44,10 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
 
   const play = (times: number) => { setPlaying(true); playMock(q, c, times, () => setPlaying(false)); };
   useEffect(() => {
-    scroll.current?.scrollTo({ y: 0, animated: false });
+    // Questions about the same long text keep their place, so that the learner need not scroll past it again.
+    const text = phase === 'run' ? q.lines : null;
+    if (!text || text !== shown.current) scroll.current?.scrollTo({ y: 0, animated: false });
+    shown.current = text;
     // Outside Chinese, the questions about one recording are on the screen, so it plays on from one to the next.
     const id = phase !== 'run' || !listening ? '' : c === 'zh' ? String(i) : q.lines.map((l) => l.s).join();
     if (id === record.current) return;
@@ -242,7 +246,7 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
               <Pressable key={k} accessibilityRole="radio" accessibilityState={{ checked: on }} accessibilityLabel={q.part === 'W2' ? o.s! : `${ABC[k]} ${name(o)}`}
                 onPress={() => answer(mine)} style={[st.opt, pics && st.pic, on && st.on]}>
                 {q.part !== 'W2' && <Text style={[st.abc, on && { color: C.red }]}>{ABC[k]}</Text>}
-                {o.pic ? <Text style={{ fontSize: /^(.)\1/u.test(o.pic) ? 28 : 46, textAlign: 'center' }}>{o.pic}</Text> : pics ? <Text style={{ fontSize: 36, color: C.ink }}>{o.s}</Text> : <View style={{ flex: 1 }}><Hz l={{ s: o.s!, p: o.p }} /></View>}
+                {o.pic ? <Text style={{ fontSize: /^(.)\1/u.test(o.pic) ? 28 : 46, textAlign: 'center' }}>{o.pic}</Text> : pics ? <Text style={{ fontSize: 36, color: C.ink }}>{o.s}</Text> : <View style={{ flex: 1 }}><Hz l={{ s: o.s!, p: o.p }} long={q.opts.some((y) => (y.s?.length ?? 0) > 60)} /></View>}
               </Pressable>
             );
           })}
@@ -266,8 +270,7 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
 }
 
 const name = (o: MockOpt) => o.pic ?? o.s ?? '';
-function Hz({ l, big, star }: { l: Line; big?: boolean; star?: boolean }) {
-  const long = l.s.length > 60;
+function Hz({ l, big, star, long = l.s.length > 60 }: { l: Line; big?: boolean; star?: boolean; long?: boolean }) {
   return (
     <View style={{ marginBottom: 4 }}>
       {l.p && <Text style={{ color: C.mute, fontSize: big ? 16 : 14 }}>{l.p}</Text>}

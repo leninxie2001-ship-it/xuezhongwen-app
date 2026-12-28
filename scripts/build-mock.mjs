@@ -107,8 +107,9 @@ for (const c of Object.keys(lists)) for (let n = 1; existsSync(`content/${c}${n}
 /** The hardest list word up to this level in the first of the texts that has one. */
 function pick(c, lv, texts) {
   for (const t of texts) {
-    const found = (t.toLowerCase().match(/\p{L}+/gu) ?? []).flatMap((w) => [w, ...(c === 'en' ? [w.replace(/ies$/, 'y'), w.replace(/s$/, ''), w.replace(/es$/, ''), w.replace(/ed$/, ''), w.replace(/d$/, ''), w.replace(/ing$/, '')] : [w.replace(/s$/, ''), w.replace(/es$/, ''), w.replace(/as?$/, 'o')])])
-      .filter((w) => w.length > 3 && lists[c][w]?.n <= lv).map((w) => lists[c][w]);
+    const found = (t.match(/\p{L}+/gu) ?? []).filter((w) => w !== 'Rosa').map((x) => x.toLowerCase()) // Rosa is a name here
+      .map((w) => [w, ...(c === 'en' ? [w.replace(/ies$/, 'y'), w.replace(/s$/, ''), w.replace(/es$/, ''), w.replace(/ed$/, ''), w.replace(/d$/, ''), w.replace(/ing$/, '')] : [w.replace(/s$/, ''), w.replace(/es$/, ''), w.replace(/as?$/, 'o')])]
+        .find((y) => y.length > 3 && lists[c][y]?.n <= lv)).filter(Boolean).map((w) => lists[c][w]);
     if (found.length) return `${c}:${found.sort((a, b) => b.n - a.n || b.h.length - a.h.length)[0].h}`;
   }
   return '';

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Linking, Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { cleanName, NAME_MAX } from '../lib/duel';
+import { AccountError, useAccount } from '../lib/account';
 import { useFriends } from '../lib/friends';
 import { pkConfigured } from '../lib/room';
 import { PRIVACY_URL } from '../lib/safety';
@@ -59,19 +60,29 @@ export function NamePanel() {
 /** Rules, privacy policy, and deleting my data. */
 export function PrivacyPanel() {
   const { t } = useStore();
-  const { busy, deleteOnline } = useFriends();
+  const { login, busy, erase } = useAccount();
   const [step, setStep] = useState<'' | 'sure' | 'done'>('');
+  const [password, setPassword] = useState('');
+  const [error, setError] = useState<AccountError | ''>('');
+  const off = busy || (!!login?.password && !password);
+  const go = async () => {
+    const e = await erase(password);
+    setPassword(''); setError(e ?? '');
+    if (!e) setStep('done');
+  };
   return (
     <View style={S.panel}>
       <Text style={[S.sub, { marginBottom: 0 }]}>{t.sfAgree}</Text>
       <Pressable style={st.link} accessibilityRole="link" onPress={() => Linking.openURL(PRIVACY_URL).catch(() => {})}><Text style={{ color: C.red, fontWeight: '700' }}>{t.sfPrivacy}</Text></Pressable>
-      {pkConfigured && step !== 'sure' && <Pressable style={st.link} accessibilityRole="button" onPress={() => setStep('sure')}><Text style={{ color: C.bad, fontWeight: '700' }}>{t.sfDelete}</Text></Pressable>}
+      {pkConfigured && step !== 'sure' && <Pressable style={st.link} accessibilityRole="button" onPress={() => setStep('sure')}><Text style={{ color: C.bad, fontWeight: '700' }}>{login ? t.acDelete : t.sfDelete}</Text></Pressable>}
       {step === 'done' && <Text style={{ color: C.jade, fontWeight: '700' }}>{t.sfDeleted}</Text>}
       {step === 'sure' && (<>
-        <Text style={{ color: C.ink, lineHeight: 21, marginTop: 8 }}>{t.sfDeleteS}</Text>
+        <Text style={{ color: C.ink, lineHeight: 21, marginTop: 8 }}>{login ? t.acDeleteS : t.sfDeleteS}</Text>
+        {login?.password && <TextInput style={[st.input, { marginTop: 10 }]} value={password} secureTextEntry autoCapitalize="none" autoComplete="current-password" placeholder={t.acPass} placeholderTextColor={C.mute} accessibilityLabel={t.acPass} onChangeText={setPassword} />}
+        {!!error && <Text style={{ color: C.bad, fontWeight: '700', marginTop: 8 }} accessibilityLiveRegion="polite">{t.acErr[error]}</Text>}
         <View style={[S.row, { marginTop: 10 }]}>
-          <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => setStep('')}><Text style={S.ghostT}>{t.pkCancel}</Text></Pressable>
-          <Pressable style={[S.btn, { flex: 1 }, busy && st.off]} disabled={busy} accessibilityRole="button" onPress={async () => setStep((await deleteOnline()) ? 'done' : '')}><Text style={[S.btnT, { fontSize: 15, textAlign: 'center' }]}>{t.sfDelete}</Text></Pressable>
+          <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => { setStep(''); setError(''); setPassword(''); }}><Text style={S.ghostT}>{t.pkCancel}</Text></Pressable>
+          <Pressable style={[S.btn, { flex: 1 }, off && st.off]} disabled={off} accessibilityRole="button" onPress={go}><Text style={[S.btnT, { fontSize: 15, textAlign: 'center' }]}>{login ? t.acDelete : t.sfDelete}</Text></Pressable>
         </View>
       </>)}
     </View>

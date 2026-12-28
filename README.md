@@ -49,17 +49,29 @@ the app: older rules refuse the profile. Without the Firebase settings the tab s
 Friends > Start a PK shows your PK friends and who is online. Tap Invite; the friend gets a pop-up on whatever screen is
 open, and accepting starts the game on both phones: the same 10 questions at the same moment, only from lessons both have
 finished. Friends are added once with a friend code. Invitations reach friends who have the app open; waking a closed app
-would need push notifications. It uses Firebase Realtime Database with anonymous sign-in (no accounts), so reinstalling
-the app means a new friend code.
+would need push notifications. It uses Firebase Realtime Database. Guests are signed in
+anonymously, so without an account (next section) reinstalling the app means a new friend code.
 
 1. In the [Firebase console](https://console.firebase.google.com), create a project and add a **Web app** to it.
-2. Authentication > Sign-in method: turn on **Anonymous**.
+2. Authentication > Sign-in method: turn on **Anonymous**, **Email/Password** and **Google** (it asks for a support email, which
+   people see when they sign in). `firebase deploy --only auth` in `server/` turns on the first two.
 3. Realtime Database: create a database in locked mode, then publish `server/database.rules.json` in its Rules tab
    (or run `firebase deploy --only database --project <your-project>` in `server/`).
 4. Copy the web app's `apiKey`, `databaseURL`, `projectId` and `appId` into `.env` (see `.env.example`). Restart `npx expo start`.
 
 Each phone works out its own points; the rules only check that they are in range and sent once per question, in time.
 PK wins are counted on the phone too. That is fine between friends, but a public ranking would need scoring on a server.
+
+## Accounts
+
+The 我 button opens the account page: create an account or sign in with an email or with Google. The app also works without one.
+A guest who creates an account keeps lessons, friends and friend code. Progress is saved in `progress/{uid}`, readable only by
+its owner, about two seconds after it changes, and follows the learner to other devices. If two devices changed while apart, the
+best of both is kept (`mergeState` in `src/lib/store.tsx`). Signing out empties the device for the next person. The language and
+the alarm belong to the device. Publish `server/database.rules.json` before the app, or progress is not saved.
+
+Google sign-in works in the browser version only. The installed app needs a native Google sign-in module first, and Apple then
+asks for an equal private option such as Sign in with Apple (guideline 4.8). The free Firebase plan allows 100 open connections.
 
 ### Game rooms
 

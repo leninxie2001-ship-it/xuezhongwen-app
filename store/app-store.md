@@ -42,15 +42,15 @@ open ios/*.xcworkspace
 - 隐私政策网址：https://xuezhongwen-app.web.app/privacy.html
 - 类别：教育。
 - 截图：iPhone 6.9 寸，1320 x 2868 或 1290 x 2796，至少 1 张，最多 10 张。装上 TestFlight 版以后在手机上截。
-- App 隐私（按现在的代码，都用于“App 功能”，关联到匿名账号，不用于跟踪）：
-  名字（玩家自己填的名字）、用户 ID、游戏内容、其他用户内容（线索、画、猜的词）、产品互动（学习进度和经验值）。
+- App 隐私（按现在的代码，都用于“App 功能”，关联到账号，没注册的人是匿名账号，不用于跟踪）：
+  名字（玩家自己填的名字）、邮箱地址（注册账号的人）、用户 ID、游戏内容、其他用户内容（线索、画、猜的词）、产品互动（学习进度和经验值）。
 - 年龄分级问卷：有用户写的内容（游戏房间里的文字和画），要如实选。
 
 审核备注可以写：
 
-> No login is needed. Lessons, review, speaking and the alarm work on one device. Friends and game rooms use an anonymous account.
+> No login is needed; an account with an email is optional and keeps progress online. Lessons, review, speaking and the alarm work on one device. Friends and game rooms use an anonymous account.
 > To try a game room, open Friends > Open or join a room on one device and join with the room number on a second one (Undercover needs three).
-> Players can be reported and blocked from every room and from the Friends tab. "Delete my online data" is at the bottom of the Friends tab.
+> Players can be reported and blocked from every room and from the Friends tab. "Delete my online data" is at the bottom of the Friends tab; "Delete my account" is on the account page (我, top right).
 
 举报会存在 Firebase 数据库的 `reports` 里，在 Firebase 控制台看。规则页写了 24 小时内处理，所以要每天看一次。
 

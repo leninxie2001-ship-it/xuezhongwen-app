@@ -42,6 +42,27 @@ function migrate(v: Partial<State>): State {
   return v.course === COURSE ? s : { ...s, course: COURSE, best: moveProgress(s.best) };
 }
 
+// ---- progress of an account (lib/account.tsx) ----
+
+/** A new learner on this phone. The language and the alarm belong to the phone, not to the learner. */
+export const blankState = (phone: State): State => roll({ ...DEF, lang: phone.lang, alarm: phone.alarm });
+/** The part of the state that an account keeps online. */
+export const packState = ({ lang, alarm, ...s }: State) => JSON.stringify(s);
+/** Changes when there is something new to save. */
+export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.wrong]);
+export const unpackState = (v: string, phone: State): State => roll({ ...migrate(JSON.parse(v)), lang: phone.lang, alarm: phone.alarm });
+/** Joins the progress of this phone and of the account, when both have something new. Nothing learned is lost. */
+export function mergeState(cloud: State, phone: State): State {
+  const best = { ...cloud.best };
+  for (const [id, pct] of Object.entries(phone.best)) best[id] = Math.max(best[id] ?? 0, pct);
+  const later = phone.last === cloud.last ? (phone.streak > cloud.streak ? phone : cloud) : phone.last > cloud.last ? phone : cloud;
+  const top = <T extends { xp: number }>(a: T, b: T) => (b.xp > a.xp ? b : a); // both are rolled to today and this week
+  return {
+    ...cloud, best, wrong: { ...phone.wrong, ...cloud.wrong }, xp: Math.max(cloud.xp, phone.xp),
+    streak: later.streak, last: later.last, day: top(cloud.day, roll(phone).day), week: top(cloud.week, roll(phone).week),
+  };
+}
+
 function roll(s: State): State {
   let n = s;
   if (n.day.d !== today()) n = { ...n, day: { d: today(), xp: 0, lessons: 0 } };

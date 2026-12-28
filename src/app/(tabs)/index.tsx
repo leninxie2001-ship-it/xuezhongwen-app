@@ -1,11 +1,14 @@
 import { router } from 'expo-router';
 import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
 import { LEVELS, levelName, UNITS } from '../../lib/data';
+import { useAccount } from '../../lib/account';
+import { pkConfigured } from '../../lib/room';
 import { today, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 
 export default function Learn() {
   const { s, t, set, unlocked, bestOf } = useStore();
+  const { login, ready } = useAccount();
   const lv = LEVELS.includes(s.level) ? s.level : 1;
   const idx = UNITS.map((u, i) => (u.lv === lv ? i : -1)).filter((i) => i >= 0);
   const doneIn = idx.filter((i) => bestOf(i) != null).length;
@@ -41,6 +44,11 @@ export default function Learn() {
             <Text style={S.btnT}>{doneIn ? t.contL : t.startL}</Text>
           </Pressable>
         </View>
+      )}
+      {pkConfigured && ready && !login && (
+        <Pressable style={[S.tip, { minHeight: 44, marginTop: 0 }]} accessibilityRole="button" onPress={() => router.push('/account')}>
+          <Text style={S.tipT}>{t.acKeep} ›</Text>
+        </Pressable>
       )}
       <Text style={S.h2}>{t.pathT(lv)}</Text>
       <Text style={S.sub}>{t.pathS(wordsIn, idx.length, doneIn)}</Text>

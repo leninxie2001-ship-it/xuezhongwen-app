@@ -3,8 +3,9 @@ import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update }
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { AppState } from 'react-native';
 import { packUnits, ROUNDS, sharedUnits, unitCount, wordCount } from './duel';
-import { connect, createRoom, dropMyRooms, forgetUser, guarded, joinRoom, loadWins, Me, pkConfigured, roomError, Seat, serverNow, setReady, signIn } from './room';
-import { leaveLastParty } from './party';
+import { onIdTokenChanged } from 'firebase/auth';
+import { clearWins, connect, createRoom, dropMyRooms, forgetUser, guarded, joinRoom, loadWins, Me, openAuth, pkConfigured, raiseWins, roomError, Seat, serverNow, setReady, signIn } from './room';
+import { leaveLastParty, PARTY_NAME_KEY } from './party';
 import { mask, useBlocked } from './safety';
 import { monday, useStore } from './store';
 
@@ -35,6 +36,10 @@ type Ctx = {
   removeFriend: (uid: string) => void;
   /** Deletes everything about me that is online. Lessons and XP stay on the phone. */
   deleteOnline: () => Promise<boolean>;
+  /** Before signing out: friends see me offline, and nothing of me stays on this phone. */
+  goAway: () => Promise<void>;
+  /** From a guest to an account that exists already. The guest is deleted, its friends move along. */
+  moveTo: (enter: () => Promise<unknown>) => Promise<boolean>;
   /** True when the invitation went out. */
   sendInvite: (f: Friend) => Promise<boolean>;
   inviteToParty: (f: Friend, pin: string) => Promise<boolean>;
@@ -72,14 +77,45 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     setNotice({ offline: x.pkNoNet, missing: x.pkGoneInvite, full: x.pkGoneInvite, version: x.pkVersion }[roomError(e)]);
   };
 
-  // Someone who has set up PK before is online as soon as the app opens.
+  // Someone who has set up PK before is online as soon as the app opens, and also after signing in on another phone.
   useEffect(() => {
     if (!pkConfigured) return;
-    (async () => {
-      const saved: Saved | null = JSON.parse((await AsyncStorage.getItem(KEY)) ?? 'null');
-      if (saved && (await signIn()).uid === saved.uid) setMe(saved);
-    })().catch(() => {});
+    let now: string | null | undefined;
+    return onIdTokenChanged(openAuth().auth, async (user) => {
+      const id = user?.uid ?? null;
+      if (id === now) return;
+      const changed = now !== undefined;
+      now = id;
+      if (changed) { setMe(null); setSeat(null); setIds([]); setUsers({}); setInvites([]); }
+      if (!user || !id) return;
+      try {
+        const saved: Saved | null = JSON.parse((await AsyncStorage.getItem(KEY)) ?? 'null');
+        if (saved?.uid === id) { if (now === id) setMe(saved); return; }
+        if (user.isAnonymous) return;
+        onValue(ref(connect().db, `users/${id}`), async (v) => {
+          const u = v.val() as User | null;
+          if (!u || now !== id) return;
+          const mine: Saved = { uid: id, name: u.name, code: u.code };
+          await raiseWins(u.wins); // before the profile goes online again with the wins of this phone
+          await AsyncStorage.setItem(KEY, JSON.stringify(mine));
+          if (now === id) setMe(mine);
+        }, () => {}, { onlyOnce: true });
+      } catch { /* the Friends tab asks for a name */ }
+    });
   }, []);
+
+  /** My friend code: the one from another phone, or a new one. */
+  const codeOf = async (id: string) => {
+    const { db } = connect();
+    const old = (await get(ref(db, `users/${id}/code`))).val() as string | null;
+    if (old) return old;
+    for (;;) {
+      const code = String(Math.floor(1e7 + Math.random() * 9e7));
+      if ((await get(ref(db, `codes/${code}`))).exists()) continue;
+      await set(ref(db, `codes/${code}`), id);
+      return code;
+    }
+  };
 
   const saveName = async (typed: string) => {
     const name = mask(typed);
@@ -88,12 +124,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
       const next = await guarded((async (): Promise<Saved> => {
         const { db, uid: id } = await signIn();
         if (me?.uid === id) return { ...me, name };
-        for (;;) {
-          const code = String(Math.floor(1e7 + Math.random() * 9e7));
-          if ((await get(ref(db, `codes/${code}`))).exists()) continue;
-          await set(ref(db, `codes/${code}`), id);
-          return { uid: id, name, code };
-        }
+        return { uid: id, name, code: await codeOf(id) };
       })());
       await AsyncStorage.setItem(KEY, JSON.stringify(next));
       setMe(next);
@@ -271,10 +302,40 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     return ok;
   };
 
+  const goAway = async () => {
+    const mine = me;
+    setMe(null); setSeat(null);
+    if (mine) {
+      const online = ref(connect().db, `users/${mine.uid}/online`);
+      await guarded(onDisconnect(online).cancel().then(() => set(online, false))).catch(() => {});
+    }
+    await guarded(dropMyRooms().then(leaveLastParty)).catch(() => {});
+    await Promise.all([AsyncStorage.removeItem(KEY), AsyncStorage.removeItem(PARTY_NAME_KEY), clearWins()]);
+  };
+
+  const moveTo = async (enter: () => Promise<unknown>) => {
+    const old = me, was = allIds;
+    if (!(await deleteOnline())) return false;
+    await enter();
+    if (!old) return true;
+    await guarded((async () => {
+      const { db, uid: id } = await signIn();
+      const profile = ref(db, `users/${id}`);
+      if (!(await get(profile)).exists()) {
+        const mine: Saved = { uid: id, name: old.name, code: await codeOf(id) };
+        await set(profile, { ...(await myself(old.name)), code: mine.code, online: true, busy: false });
+        await AsyncStorage.setItem(KEY, JSON.stringify(mine));
+        setMe(mine);
+      }
+      await Promise.all(was.filter((f) => f !== id).flatMap((f) => [`friends/${id}/${f}`, `friends/${f}/${id}`]).map((x) => set(ref(db, x), true).catch(() => {})));
+    })()).catch(() => {}); // signed in anyway; friends can be added again
+    return true;
+  };
+
   return (
     <C.Provider value={{
       me, friends, seat, notice, busy, invite: away ? null : fresh[0] ?? null,
-      clearNotice: () => setNotice(''), saveName, addFriend, removeFriend, deleteOnline, sendInvite, inviteToParty, setInParty, accept,
+      clearNotice: () => setNotice(''), saveName, addFriend, removeFriend, deleteOnline, goAway, moveTo, sendInvite, inviteToParty, setInParty, accept,
       decline: (i) => { if (me) dropInvite(me.uid, i.from); },
       leave: (room) => setSeat((x) => (x?.code === room ? null : x)),
     }}>{children}</C.Provider>

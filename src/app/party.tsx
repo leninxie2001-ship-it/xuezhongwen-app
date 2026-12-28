@@ -10,13 +10,12 @@ import { SafetyBar } from '../components/SafetyBar';
 import { LEVELS, levelName, UNITS, unitsOf } from '../lib/data';
 import { cleanName, NAME_MAX, packUnits, sharedUnits, wordCount } from '../lib/duel';
 import { useFriends } from '../lib/friends';
-import { createParty, DRAW_MAX, DRAW_MIN, drawUpTo, joinParty, lastSeat, leaveParty, pairsUpTo, Party, PartySeat, removePlayer, SPY_MAX, SPY_MIN, startDraw, startQuiz, startSpy, watchParty } from '../lib/party';
+import { createParty, DRAW_MAX, DRAW_MIN, drawUpTo, joinParty, lastSeat, leaveParty, pairsUpTo, Party, PARTY_NAME_KEY, PartySeat, removePlayer, SPY_MAX, SPY_MIN, startDraw, startQuiz, startSpy, watchParty } from '../lib/party';
 import { pkConfigured, roomError } from '../lib/room';
 import { mask, safeParty, useBlocked } from '../lib/safety';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
-const NAME_KEY = 'xuezhongwen-party-name';
 const back = () => (router.canGoBack() ? router.back() : router.replace('/friends'));
 
 const Close = ({ onPress, label }: { onPress: () => void; label: string }) => (
@@ -60,7 +59,7 @@ function Entry({ left, notice, setNotice, onSeat }: { left: boolean; notice: str
     try {
       const who = { name: mask(nameNow), units: packUnits((id) => s.best[id] != null) };
       const seat = pinNow ? await joinParty(pinNow, who) : await createParty(who);
-      AsyncStorage.setItem(NAME_KEY, nameNow).catch(() => {});
+      AsyncStorage.setItem(PARTY_NAME_KEY, nameNow).catch(() => {});
       onSeat(seat);
     } catch (e) {
       setNotice({ offline: t.pkNoNet, missing: t.gmNoRoom, full: t.gmFull, version: t.pkVersion }[roomError(e)]);
@@ -76,7 +75,7 @@ function Entry({ left, notice, setNotice, onSeat }: { left: boolean; notice: str
     if (invited && !me) return; // the profile is still loading
     asked.current = true;
     (async () => {
-      const known = await AsyncStorage.getItem(NAME_KEY).catch(() => null);
+      const known = await AsyncStorage.getItem(PARTY_NAME_KEY).catch(() => null);
       if (known) setName((n) => n || known);
       if (!pkConfigured || left) return;
       if (invited && me) { enter(invited, me.name); return; }

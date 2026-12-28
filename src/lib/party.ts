@@ -83,6 +83,7 @@ export const joinParty = (pin: string, me: Omit<PartyPlayer, 'here'>) => guarded
 
 // The seat is kept, so reloading the page or restarting the app leads back into the room.
 const KEY = 'xuezhongwen-party';
+export const PARTY_NAME_KEY = 'xuezhongwen-party-name'; // the name typed last in a game room
 const keep = async (seat: PartySeat) => { await AsyncStorage.setItem(KEY, JSON.stringify(seat)).catch(() => {}); return seat; };
 export const lastSeat = () => guarded((async (): Promise<PartySeat | null> => {
   const seat: PartySeat | null = JSON.parse((await AsyncStorage.getItem(KEY)) ?? 'null');

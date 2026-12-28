@@ -1,7 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { FirebaseApp, initializeApp } from 'firebase/app';
+import { FirebaseApp, getApps, initializeApp } from 'firebase/app';
 // @ts-expect-error getReactNativePersistence is only in the React Native build, which the shared types leave out.
-import { Auth, connectAuthEmulator, getAuth, getReactNativePersistence, initializeAuth, signInAnonymously, signOut } from 'firebase/auth';
+import { Auth, connectAuthEmulator, getAuth, getReactNativePersistence, initializeAuth, inMemoryPersistence, signInAnonymously, signOut } from 'firebase/auth';
 import { connectDatabaseEmulator, Database, get, getDatabase, onDisconnect, onValue, ref, remove, runTransaction, serverTimestamp, set, update } from 'firebase/database';
 import { Platform } from 'react-native';
 import { contentPrint, LIMIT, ROUNDS } from './duel';
@@ -26,6 +26,7 @@ const cfg = {
   apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
   databaseURL: process.env.EXPO_PUBLIC_FIREBASE_DATABASE_URL,
   projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID,
+  authDomain: `${process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID}.firebaseapp.com`, // the Google sign-in window
   appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID,
 };
 const EMULATOR = process.env.EXPO_PUBLIC_FIREBASE_EMULATOR; // host name, for local testing only
@@ -36,19 +37,36 @@ export const lead = (i: number) => (i === 0 ? 3000 : 2000);
 const GRACE = 1000; // lets an answer from the last second arrive
 const STALE = 3 * 3600_000;
 
+let signedIn: { app: FirebaseApp; auth: Auth } | null = null;
 let conn: { db: Database; auth: Auth } | null = null;
 let offset = 0;
 export const serverNow = () => Date.now() + offset;
 
+/** Sign-in only. Guests who never go online do not open a database connection: the free plan allows 100 at a time. */
+export function openAuth() {
+  if (signedIn) return signedIn;
+  const app = initializeApp(cfg);
+  const auth: Auth = Platform.OS === 'web' ? getAuth(app) : initializeAuth(app, { persistence: getReactNativePersistence(AsyncStorage) });
+  if (EMULATOR) connectAuthEmulator(auth, `http://${EMULATOR}:9099`, { disableWarnings: true });
+  signedIn = { app, auth };
+  return signedIn;
+}
+
+/** A second sign-in that is not saved: checks a login before the current guest account is given up. */
+export function sideAuth() {
+  const name = 'side';
+  const old = getApps().find((a) => a.name === name);
+  if (old) return getAuth(old);
+  const auth = initializeAuth(initializeApp(cfg, name), { persistence: inMemoryPersistence });
+  if (EMULATOR) connectAuthEmulator(auth, `http://${EMULATOR}:9099`, { disableWarnings: true });
+  return auth;
+}
+
 export function connect() {
   if (conn) return conn;
-  const app: FirebaseApp = initializeApp(cfg);
-  const auth: Auth = Platform.OS === 'web' ? getAuth(app) : initializeAuth(app, { persistence: getReactNativePersistence(AsyncStorage) });
+  const { app, auth } = openAuth();
   const db = getDatabase(app);
-  if (EMULATOR) {
-    connectAuthEmulator(auth, `http://${EMULATOR}:9099`, { disableWarnings: true });
-    connectDatabaseEmulator(db, EMULATOR, 9000);
-  }
+  if (EMULATOR) connectDatabaseEmulator(db, EMULATOR, 9000);
   onValue(ref(db, '.info/serverTimeOffset'), (v) => { offset = v.val() ?? 0; });
   conn = { db, auth };
   return conn;
@@ -61,12 +79,14 @@ export async function signIn() {
   return { db, uid: user.uid };
 }
 
-/** Deletes the anonymous account of this phone. The next sign-in starts a new one. */
+/** Deletes the account of this phone. The next sign-in starts a new one. */
 export async function forgetUser() {
-  const { auth } = connect();
+  const { auth } = openAuth();
   await auth.authStateReady();
-  // An old sign-in may not delete itself; its data is gone by now, and signing out drops the last link to it.
-  await auth.currentUser?.delete().catch(() => signOut(auth));
+  const user = auth.currentUser;
+  // An old anonymous sign-in may not delete itself; its data is gone by now, and signing out drops the last link to it.
+  // An account with an email must really go, so that error is shown.
+  await user?.delete().catch((e) => { if (!user.isAnonymous) throw e; return signOut(auth); });
 }
 
 const fail = (e: RoomError) => Promise.reject(Object.assign(new Error(e), { room: e }));
@@ -151,6 +171,12 @@ const readWins = async (): Promise<Wins> => {
   try { return { wins: 0, last: '', ...JSON.parse((await AsyncStorage.getItem(WINS_KEY)) ?? '{}') }; } catch { return { wins: 0, last: '' }; }
 };
 export const loadWins = async () => (await readWins()).wins;
+/** After signing in on another phone: its wins count here too. */
+export const raiseWins = async (wins: number) => {
+  const w = await readWins();
+  if (wins > w.wins) await AsyncStorage.setItem(WINS_KEY, JSON.stringify({ ...w, wins }));
+};
+export const clearWins = () => AsyncStorage.removeItem(WINS_KEY);
 /** Counts a won game once, even if the result screen opens again. */
 export async function addWin({ code, uid }: Seat, room: Room, n: number) {
   const w = await readWins();

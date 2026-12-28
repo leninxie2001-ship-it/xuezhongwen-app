@@ -1,0 +1,199 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { FirebaseApp, getApps, initializeApp } from 'firebase/app';
+// @ts-expect-error getReactNativePersistence is only in the React Native build, which the shared types leave out.
+import { Auth, connectAuthEmulator, getAuth, getReactNativePersistence, initializeAuth, inMemoryPersistence, signInAnonymously, signOut } from 'firebase/auth';
+import { connectDatabaseEmulator, Database, get, getDatabase, onDisconnect, onValue, ref, remove, runTransaction, serverTimestamp, set, update } from 'firebase/database';
+import { Platform } from 'react-native';
+import { contentPrint, LIMIT, ROUNDS } from './duel';
+
+// Live PK rooms in Firebase Realtime Database. Rules: server/database.rules.json.
+
+export type Me = { name: string; units: string; wins: number };
+/** units: finished lessons, see packUnits. wins: PKs won so far, on this phone. */
+export type RoomPlayer = Me & { here: boolean; left?: boolean };
+/** n = game number in this room, i = question number, at = server time when question i was called. */
+export type Game = { n: number; seed: number; i: number; at: number };
+export type Room = {
+  print: number; created: number; host: string; guest?: string;
+  players: Record<string, RoomPlayer>;
+  ready?: Record<string, number>; // the game number each player is ready for
+  game?: Game;
+  pts?: Record<string, Record<string, Record<string, number>>>; // game -> player -> question -> points
+};
+export type RoomError = 'offline' | 'missing' | 'full' | 'version';
+
+const cfg = {
+  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
+  databaseURL: process.env.EXPO_PUBLIC_FIREBASE_DATABASE_URL,
+  projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID,
+  authDomain: `${process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID}.firebaseapp.com`, // the Google sign-in window
+  appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID,
+};
+const EMULATOR = process.env.EXPO_PUBLIC_FIREBASE_EMULATOR; // host name, for local testing only
+export const pkConfigured = !!(cfg.apiKey && cfg.databaseURL);
+
+/** Time between calling a question and starting its clock: a countdown first, later the previous answer. */
+export const lead = (i: number) => (i === 0 ? 3000 : 2000);
+const GRACE = 1000; // lets an answer from the last second arrive
+const STALE = 3 * 3600_000;
+
+let signedIn: { app: FirebaseApp; auth: Auth } | null = null;
+let conn: { db: Database; auth: Auth } | null = null;
+let offset = 0;
+export const serverNow = () => Date.now() + offset;
+
+/** Sign-in only. Guests who never go online do not open a database connection: the free plan allows 100 at a time. */
+export function openAuth() {
+  if (signedIn) return signedIn;
+  const app = initializeApp(cfg);
+  const auth: Auth = Platform.OS === 'web' ? getAuth(app) : initializeAuth(app, { persistence: getReactNativePersistence(AsyncStorage) });
+  if (EMULATOR) connectAuthEmulator(auth, `http://${EMULATOR}:9099`, { disableWarnings: true });
+  signedIn = { app, auth };
+  return signedIn;
+}
+
+/** A second sign-in that is not saved: checks a login before the current guest account is given up. */
+export function sideAuth() {
+  const name = 'side';
+  const old = getApps().find((a) => a.name === name);
+  if (old) return getAuth(old);
+  const auth = initializeAuth(initializeApp(cfg, name), { persistence: inMemoryPersistence });
+  if (EMULATOR) connectAuthEmulator(auth, `http://${EMULATOR}:9099`, { disableWarnings: true });
+  return auth;
+}
+
+export function connect() {
+  if (conn) return conn;
+  const { app, auth } = openAuth();
+  const db = getDatabase(app);
+  if (EMULATOR) connectDatabaseEmulator(db, EMULATOR, 9000);
+  onValue(ref(db, '.info/serverTimeOffset'), (v) => { offset = v.val() ?? 0; });
+  conn = { db, auth };
+  return conn;
+}
+
+export async function signIn() {
+  const { auth, db } = connect();
+  await auth.authStateReady();
+  const user = auth.currentUser ?? (await signInAnonymously(auth)).user;
+  return { db, uid: user.uid };
+}
+
+/** Deletes the account of this phone. The next sign-in starts a new one. */
+export async function forgetUser() {
+  const { auth } = openAuth();
+  await auth.authStateReady();
+  const user = auth.currentUser;
+  // An old anonymous sign-in may not delete itself; its data is gone by now, and signing out drops the last link to it.
+  // An account with an email must really go, so that error is shown.
+  await user?.delete().catch((e) => { if (!user.isAnonymous) throw e; return signOut(auth); });
+}
+
+const fail = (e: RoomError) => Promise.reject(Object.assign(new Error(e), { room: e }));
+/** Firebase waits forever without a connection, so give up after a while. */
+export async function guarded<T>(work: Promise<T>): Promise<T> {
+  let id: ReturnType<typeof setTimeout> | undefined;
+  try {
+    return await Promise.race([work, new Promise<never>((_, no) => { id = setTimeout(() => no(new Error('timeout')), 12_000); })]);
+  } finally { clearTimeout(id); }
+}
+export const roomError = (e: unknown): RoomError => (e as { room?: RoomError })?.room ?? 'offline';
+
+export type Seat = { code: string; uid: string };
+
+// PK rooms I have been in. One can stay online when a page is closed in the middle, so deleting my data removes them too.
+const ROOMS_KEY = 'xuezhongwen-pk-rooms';
+const myRooms = async (): Promise<string[]> => { try { return JSON.parse((await AsyncStorage.getItem(ROOMS_KEY)) ?? '[]'); } catch { return []; } };
+const remember = async (code: string) => AsyncStorage.setItem(ROOMS_KEY, JSON.stringify([...new Set([code, ...(await myRooms())])].slice(0, 50))).catch(() => {});
+export async function dropMyRooms() {
+  // A number used again by others is refused by the rules.
+  await Promise.all((await myRooms()).map((code) => remove(ref(connect().db, `rooms/${code}`)).catch(() => {})));
+  await AsyncStorage.removeItem(ROOMS_KEY);
+}
+
+export const createRoom = (me: Me) => guarded((async (): Promise<Seat> => {
+  const { db, uid } = await signIn();
+  for (let tries = 0; tries < 8; tries++) {
+    const code = String(Math.floor(Math.random() * 1e6)).padStart(6, '0');
+    const old = (await get(ref(db, `rooms/${code}`))).val() as Room | null;
+    if (old && old.created > serverNow() - STALE) continue;
+    try {
+      await set(ref(db, `rooms/${code}`), { print: contentPrint(), created: serverTimestamp(), host: uid, players: { [uid]: { ...me, here: true } } });
+      await remember(code);
+      return { code, uid };
+    } catch { /* someone took this code first: try another */ }
+  }
+  return fail('offline');
+})());
+
+export const joinRoom = (code: string, me: Me) => guarded((async (): Promise<Seat> => {
+  const { db, uid } = await signIn();
+  const room = (await get(ref(db, `rooms/${code}`))).val() as Room | null;
+  if (!room || room.created < serverNow() - STALE || Object.values(room.players ?? {}).some((p) => p.left)) return fail('missing');
+  if (room.print !== contentPrint()) return fail('version');
+  try { await set(ref(db, `rooms/${code}/guest`), uid); } catch { return fail('full'); }
+  await set(ref(db, `rooms/${code}/players/${uid}`), { ...me, here: true });
+  await remember(code);
+  return { code, uid };
+})());
+
+/** Follows the room and keeps my "here" flag right through lost connections. */
+export function watchRoom({ code, uid }: Seat, onRoom: (r: Room | null) => void, onOnline: (on: boolean) => void) {
+  const { db } = connect();
+  const here = ref(db, `rooms/${code}/players/${uid}/here`);
+  const off = [
+    onValue(ref(db, `rooms/${code}`), (v) => onRoom(v.val()), () => onRoom(null)),
+    onValue(ref(db, '.info/connected'), (v) => {
+      onOnline(!!v.val());
+      if (v.val()) onDisconnect(here).set(false).then(() => set(here, true)).catch(() => {});
+    }),
+  ];
+  return () => { off.forEach((f) => f()); onDisconnect(here).cancel().catch(() => {}); };
+}
+
+export const setReady = ({ code, uid }: Seat, n: number) => set(ref(connect().db, `rooms/${code}/ready/${uid}`), n).catch(() => {});
+export const sendPoints = ({ code, uid }: Seat, g: Game, pts: number) =>
+  set(ref(connect().db, `rooms/${code}/pts/${g.n}/${uid}/${g.i}`), pts).catch(() => {}); // too late: counts as 0
+
+// Either phone may move the game on; the transaction lets only the first one through.
+const moveGame = (code: string, f: (g: Game | null) => object | undefined) =>
+  runTransaction(ref(connect().db, `rooms/${code}/game`), f, { applyLocally: false }).then(() => {}, () => {});
+export const startGame = (code: string, n: number) => moveGame(code, (g) =>
+  (g?.n ?? 0) === n - 1 && (!g || g.i >= ROUNDS) ? { n, seed: Math.floor(Math.random() * 0x100000000), i: 0, at: serverTimestamp() } : undefined);
+export const nextQuestion = (code: string, from: Game) => moveGame(code, (g) =>
+  // null = not loaded yet; returning it makes Firebase fetch the real value and ask again
+  g === null ? (null as never) : g.n === from.n && g.i === from.i ? { ...g, i: g.i + 1, at: serverTimestamp() } : undefined);
+export const timeUp = (g: Game) => serverNow() > g.at + lead(g.i) + LIMIT + GRACE;
+
+const WINS_KEY = 'xuezhongwen-pk-wins';
+type Wins = { wins: number; last: string };
+const readWins = async (): Promise<Wins> => {
+  try { return { wins: 0, last: '', ...JSON.parse((await AsyncStorage.getItem(WINS_KEY)) ?? '{}') }; } catch { return { wins: 0, last: '' }; }
+};
+export const loadWins = async () => (await readWins()).wins;
+/** After signing in on another phone: its wins count here too. */
+export const raiseWins = async (wins: number) => {
+  const w = await readWins();
+  if (wins > w.wins) await AsyncStorage.setItem(WINS_KEY, JSON.stringify({ ...w, wins }));
+};
+export const clearWins = () => AsyncStorage.removeItem(WINS_KEY);
+/** Counts a won game once, even if the result screen opens again. */
+export async function addWin({ code, uid }: Seat, room: Room, n: number) {
+  const w = await readWins();
+  const id = `${code}-${room.created}-${n}`;
+  if (w.last === id) return;
+  await AsyncStorage.setItem(WINS_KEY, JSON.stringify({ wins: w.wins + 1, last: id })).catch(() => {});
+  for (const at of [`rooms/${code}/players/${uid}`, `users/${uid}`]) await set(ref(connect().db, `${at}/wins`), w.wins + 1).catch(() => {});
+}
+
+export function leaveRoom({ code, uid }: Seat, room: Room | null) {
+  const { db } = connect();
+  const opp = room && oppOf(room, uid);
+  const alone = !opp || !room.players[opp] || room.players[opp].left;
+  return (alone ? remove(ref(db, `rooms/${code}`)) : update(ref(db, `rooms/${code}/players/${uid}`), { here: false, left: true })).catch(() => {});
+}
+
+export const oppOf = (r: Room, uid: string) => (r.host === uid ? r.guest : r.host);
+export const ptsOf = (r: Room, n: number, uid: string | undefined): (number | undefined)[] =>
+  Array.from({ length: ROUNDS }, (_, i) => (uid ? r.pts?.[n]?.[uid]?.[i] : undefined) ?? undefined);
+export const sum = (pts: (number | undefined)[]) => pts.reduce<number>((a, b) => a + (b ?? 0), 0);

@@ -1,0 +1,32 @@
+{
+  "cli": {
+    "version": ">= 16.0.1",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "production": {
+      "autoIncrement": true,
+      "env": {
+        "EXPO_PUBLIC_FIREBASE_API_KEY": "AIzaSyDyhoHLVkt36dyNC_qijenY7RflkzU_dNI",
+        "EXPO_PUBLIC_FIREBASE_DATABASE_URL": "https://xuezhongwen-app-default-rtdb.firebaseio.com",
+        "EXPO_PUBLIC_FIREBASE_PROJECT_ID": "xuezhongwen-app",
+        "EXPO_PUBLIC_FIREBASE_APP_ID": "1:735720027974:web:ded14044400d2060495747"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_FIREBASE_API_KEY": "AIzaSyDyhoHLVkt36dyNC_qijenY7RflkzU_dNI",
+        "EXPO_PUBLIC_FIREBASE_DATABASE_URL": "https://xuezhongwen-app-default-rtdb.firebaseio.com",
+        "EXPO_PUBLIC_FIREBASE_PROJECT_ID": "xuezhongwen-app",
+        "EXPO_PUBLIC_FIREBASE_APP_ID": "1:735720027974:web:ded14044400d2060495747"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

@@ -6,7 +6,7 @@ import { C, S } from '../../lib/theme';
 
 export default function Review() {
   const { s, t } = useStore();
-  const ws = Object.keys(s.wrong).map((h) => BY[h]).filter(Boolean);
+  const ws = Object.keys(s.wrong).map((k) => BY[k]).filter((w) => w?.c === s.learn);
   return (
     <ScrollView style={S.screen} contentContainerStyle={S.pad}>
       <Text style={S.h2}>{t.review}</Text>
@@ -19,8 +19,8 @@ export default function Review() {
       ) : (<>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginBottom: 18 }}>
           {ws.map((w) => (
-            <View key={w.h} style={{ backgroundColor: C.soft, borderRadius: 10, paddingVertical: 4, paddingHorizontal: 10, flexDirection: 'row', alignItems: 'baseline', gap: 4 }}>
-              <Text style={{ fontSize: 20, color: C.ink }}>{w.h}</Text><Text style={{ fontSize: 13, color: C.mute }}>{s.wrong[w.h]}/3</Text>
+            <View key={w.key} style={{ backgroundColor: C.soft, borderRadius: 10, paddingVertical: 4, paddingHorizontal: 10, flexDirection: 'row', alignItems: 'baseline', gap: 4 }}>
+              <Text style={{ fontSize: 20, color: C.ink }}>{w.h}</Text><Text style={{ fontSize: 13, color: C.mute }}>{s.wrong[w.key]}/3</Text>
             </View>
           ))}
         </View>

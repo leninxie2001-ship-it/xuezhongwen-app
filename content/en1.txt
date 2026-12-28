@@ -1,0 +1,231 @@
+#打招呼
+hello|/həˈləʊ/|你好|Hello, my name is Li Ming.|你好，我叫李明。
+goodbye|/ɡʊdˈbaɪ/|再见|Goodbye, see you tomorrow!|再见，明天见！
+please|/pliːz/|请|Sit down, please.|请坐。
+thanks|/θæŋks/|谢谢|Thanks for your help.|谢谢你的帮助。
+sorry|/ˈsɒri/|对不起|Sorry, I am late.|对不起，我迟到了。
+yes|/jes/|是；对|Yes, I am a student.|是的，我是学生。
+no|/nəʊ/|不；没有|No, I don't like coffee.|不，我不喜欢咖啡。
+name|/neɪm/|名字|What is your name?|你叫什么名字？
+morning|/ˈmɔːnɪŋ/|早上|Good morning, everyone!|大家早上好！
+welcome|/ˈwelkʌm/|欢迎|Welcome to our school!|欢迎来到我们学校！
+#我和你
+I|/aɪ/|我|I live in Beijing.|我住在北京。
+you|/juː/|你；你们|How are you today?|你今天好吗？
+he|/hiː/|他|He is my brother.|他是我哥哥。
+she|/ʃiː/|她|She works in a bank.|她在银行工作。
+we|/wiː/|我们|We are good friends.|我们是好朋友。
+they|/ðeɪ/|他们|They speak English.|他们说英语。
+my|/maɪ/|我的|This is my phone.|这是我的手机。
+your|/jɔː/|你的|Is this your bag?|这是你的包吗？
+his|/hɪz/|他的|His car is blue.|他的车是蓝色的。
+her|/hɜː/|她的|I know her sister.|我认识她的姐姐。
+#家人
+family|/ˈfæmɪli/|家庭；家人|I have a big family.|我有一个大家庭。
+mother|/ˈmʌðə/|妈妈|My mother is a teacher.|我妈妈是老师。
+father|/ˈfɑːðə/|爸爸|His father drives a bus.|他爸爸开公交车。
+brother|/ˈbrʌðə/|哥哥；弟弟|I have one brother.|我有一个哥哥。
+sister|/ˈsɪstə/|姐姐；妹妹|My sister is ten years old.|我妹妹十岁。
+son|/sʌn/|儿子|Their son is three.|他们的儿子三岁。
+daughter|/ˈdɔːtə/|女儿|She has a daughter.|她有一个女儿。
+husband|/ˈhʌsbənd/|丈夫|Her husband is a cook.|她丈夫是厨师。
+wife|/waɪf/|妻子|His wife is from Spain.|他妻子是西班牙人。
+baby|/ˈbeɪbi/|婴儿|The baby is asleep.|宝宝睡着了。
+#人和职业
+man|/mæn/|男人|The man in the black hat is my uncle.|戴黑帽子的男人是我叔叔。
+woman|/ˈwʊmən/|女人|That woman is my boss.|那个女人是我的老板。
+boy|/bɔɪ/|男孩|The boy is playing football.|那个男孩在踢足球。
+girl|/ɡɜːl/|女孩|The girl has long hair.|那个女孩留着长发。
+friend|/frend/|朋友|Anna is my best friend.|安娜是我最好的朋友。
+student|/ˈstjuːdənt/|学生|He is a student at this school.|他是这所学校的学生。
+teacher|/ˈtiːtʃə/|老师|Our teacher is very kind.|我们的老师很和善。
+doctor|/ˈdɒktə/|医生|You need to see a doctor.|你需要去看医生。
+job|/dʒɒb/|工作|She has a new job.|她有一份新工作。
+people|/ˈpiːpəl/|人们|There are many people here.|这里有很多人。
+#数字和数量
+one|/wɒn/|一|I have one ticket.|我有一张票。
+two|/tuː/|二；两|Two coffees, please.|请来两杯咖啡。
+three|/θriː/|三|We have three cats.|我们有三只猫。
+five|/faɪv/|五|The shop closes at five.|商店五点关门。
+ten|/ten/|十|I need ten minutes.|我需要十分钟。
+hundred|/ˈhʌndrɪd/|百|It costs one hundred pounds.|它要一百英镑。
+many|/ˈmeni/|许多（可数）|How many books do you have?|你有多少本书？
+much|/mʌtʃ/|许多（不可数）|How much water do you drink?|你喝多少水？
+some|/sʌm/|一些|I want some bread.|我想要一些面包。
+all|/ɔːl/|全部；所有|All the shops are open.|所有的商店都开着。
+#时间
+time|/taɪm/|时间|What time is it?|现在几点了？
+day|/deɪ/|天；日子|Have a nice day!|祝你今天愉快！
+week|/wiːk/|星期；周|I work five days a week.|我一周工作五天。
+month|/mʌnθ/|月|My birthday is next month.|我的生日在下个月。
+year|/jɪə/|年|We go to Spain every year.|我们每年去西班牙。
+today|/təˈdeɪ/|今天|Today is Monday.|今天是星期一。
+tomorrow|/təˈmɒrəʊ/|明天|I will call you tomorrow.|我明天给你打电话。
+yesterday|/ˈjestədeɪ/|昨天|Yesterday was very cold.|昨天很冷。
+now|/naʊ/|现在|I am busy now.|我现在很忙。
+night|/naɪt/|夜晚|I read at night.|我晚上看书。
+#每天做的事
+be|/biː/|是；在|I want to be a doctor.|我想当医生。
+have|/hæv/|有|I have two brothers.|我有两个兄弟。
+do|/duː/|做|What do you do on Sundays?|你星期天做什么？
+go|/ɡəʊ/|去|I go to work by bus.|我坐公交车上班。
+come|/kʌm/|来|Can you come here?|你能过来吗？
+get up|/ɡet ˈʌp/|起床|I get up at seven.|我七点起床。
+eat|/iːt/|吃|We eat dinner at home.|我们在家吃晚饭。
+drink|/drɪŋk/|喝|I drink tea in the morning.|我早上喝茶。
+sleep|/sliːp/|睡觉|Cats sleep all day.|猫整天睡觉。
+work|/wɜːk/|工作|They work in an office.|他们在办公室工作。
+#更多动作
+like|/laɪk/|喜欢|I like music.|我喜欢音乐。
+want|/wɒnt/|想要|I want a glass of water.|我想要一杯水。
+see|/siː/|看见|I can see the sea.|我能看见大海。
+look|/lʊk/|看|Look at this picture.|看这张图片。
+listen|/ˈlɪsən/|听|Please listen to me.|请听我说。
+speak|/spiːk/|说（语言）|Do you speak English?|你会说英语吗？
+read|/riːd/|读|I read a book every week.|我每周读一本书。
+write|/raɪt/|写|Please write your name here.|请在这里写下你的名字。
+know|/nəʊ/|知道；认识|I know the answer.|我知道答案。
+live|/lɪv/|住|We live in a small town.|我们住在一个小镇上。
+#吃的
+food|/fuːd/|食物|Chinese food is delicious.|中国菜很好吃。
+rice|/raɪs/|米饭|I eat rice every day.|我每天吃米饭。
+bread|/bred/|面包|This bread is fresh.|这个面包很新鲜。
+egg|/eɡ/|鸡蛋|I have an egg for breakfast.|我早餐吃一个鸡蛋。
+meat|/miːt/|肉|He doesn't eat meat.|他不吃肉。
+fish|/fɪʃ/|鱼|We had fish for dinner.|我们晚饭吃了鱼。
+apple|/ˈæpəl/|苹果|This apple is sweet.|这个苹果很甜。
+vegetable|/ˈvedʒɪtəbəl/|蔬菜|A carrot is a vegetable.|胡萝卜是一种蔬菜。
+breakfast|/ˈbrekfəst/|早餐|Breakfast is at eight.|早餐在八点。
+hungry|/ˈhʌŋɡri/|饿的|I am hungry.|我饿了。
+#喝的和餐厅
+water|/ˈwɔːtə/|水|Can I have some water?|能给我一些水吗？
+tea|/tiː/|茶|Would you like a cup of tea?|你想喝杯茶吗？
+coffee|/ˈkɒfi/|咖啡|I drink coffee without sugar.|我喝咖啡不加糖。
+milk|/mɪlk/|牛奶|There is milk in the fridge.|冰箱里有牛奶。
+juice|/dʒuːs/|果汁|She drinks orange juice.|她喝橙汁。
+restaurant|/ˈrestrɒnt/|餐厅|This restaurant is cheap.|这家餐厅很便宜。
+menu|/ˈmenjuː/|菜单|Can I see the menu?|我可以看一下菜单吗？
+bill|/bɪl/|账单|Can we have the bill, please?|请给我们结账。
+cup|/kʌp/|杯子|The cup is on the table.|杯子在桌子上。
+thirsty|/ˈθɜːsti/|口渴的|Are you thirsty?|你口渴吗？
+#家里
+house|/haʊs/|房子|Their house has a garden.|他们的房子有个花园。
+room|/ruːm/|房间|My room is small.|我的房间很小。
+kitchen|/ˈkɪtʃən/|厨房|Dad is in the kitchen.|爸爸在厨房里。
+bathroom|/ˈbɑːθruːm/|浴室；洗手间|Where is the bathroom?|洗手间在哪里？
+door|/dɔː/|门|Please close the door.|请关门。
+window|/ˈwɪndəʊ/|窗户|Open the window, please.|请打开窗户。
+table|/ˈteɪbəl/|桌子|Your keys are on the table.|你的钥匙在桌子上。
+chair|/tʃeə/|椅子|This chair is broken.|这把椅子坏了。
+bed|/bed/|床|The cat is on the bed.|猫在床上。
+key|/kiː/|钥匙|I can't find my key.|我找不到钥匙了。
+#学校
+school|/skuːl/|学校|The school is near my house.|学校在我家附近。
+class|/klɑːs/|课；班级|Our class starts at nine.|我们九点上课。
+book|/bʊk/|书|This book is interesting.|这本书很有意思。
+pen|/pen/|钢笔；笔|Can I use your pen?|我可以用你的笔吗？
+paper|/ˈpeɪpə/|纸|I need a piece of paper.|我需要一张纸。
+word|/wɜːd/|单词|What does this word mean?|这个单词是什么意思？
+question|/ˈkwestʃən/|问题|I have a question.|我有一个问题。
+answer|/ˈɑːnsə/|答案；回答|Your answer is right.|你的答案是对的。
+learn|/lɜːn/|学习；学会|I want to learn Spanish.|我想学西班牙语。
+homework|/ˈhəʊmwɜːk/|家庭作业|I do my homework after dinner.|我晚饭后做作业。
+#买东西
+shop|/ʃɒp/|商店|The shop opens at ten.|商店十点开门。
+buy|/baɪ/|买|I want to buy a new coat.|我想买一件新大衣。
+money|/ˈmʌni/|钱|I don't have any money.|我没有钱。
+price|/praɪs/|价格|The price is too high.|价格太高了。
+cheap|/tʃiːp/|便宜的|These shoes are cheap.|这双鞋很便宜。
+expensive|/ɪkˈspensɪv/|贵的|That watch is expensive.|那块手表很贵。
+market|/ˈmɑːkɪt/|市场|We buy fruit at the market.|我们在市场买水果。
+bag|/bæɡ/|包；袋子|Her bag is heavy.|她的包很重。
+card|/kɑːd/|卡片；银行卡|Can I pay by card?|我可以刷卡吗？
+size|/saɪz/|尺码；大小|What size are you?|你穿多大码？
+#衣服和颜色
+clothes|/kləʊðz/|衣服|I wash my clothes on Saturday.|我星期六洗衣服。
+shirt|/ʃɜːt/|衬衫|He wears a white shirt.|他穿着白衬衫。
+shoe|/ʃuː/|鞋|I lost a shoe.|我丢了一只鞋。
+coat|/kəʊt/|大衣|It's cold, take your coat.|天冷，带上大衣。
+hat|/hæt/|帽子|I like your hat.|我喜欢你的帽子。
+red|/red/|红色的|She has a red dress.|她有一条红裙子。
+blue|/bluː/|蓝色的|The sky is blue.|天空是蓝色的。
+green|/ɡriːn/|绿色的|I want the green one.|我想要绿色的那个。
+black|/blæk/|黑色的|He has a black cat.|他有一只黑猫。
+white|/waɪt/|白色的|The walls are white.|墙是白色的。
+#交通和地点
+bus|/bʌs/|公交车|The bus is late again.|公交车又晚点了。
+train|/treɪn/|火车|The train leaves at six.|火车六点开。
+car|/kɑː/|汽车|My car is old.|我的车很旧。
+plane|/pleɪn/|飞机|The plane arrives at noon.|飞机中午到。
+station|/ˈsteɪʃən/|车站|Where is the station?|车站在哪里？
+street|/striːt/|街道|There is a bank on this street.|这条街上有一家银行。
+city|/ˈsɪti/|城市|Shanghai is a big city.|上海是个大城市。
+hotel|/həʊˈtel/|酒店|Our hotel is near the beach.|我们的酒店在海滩附近。
+hospital|/ˈhɒspɪtəl/|医院|She works at the hospital.|她在医院工作。
+airport|/ˈeəpɔːt/|机场|I am going to the airport.|我正要去机场。
+#问路和位置
+where|/weə/|哪里|Where do you live?|你住在哪里？
+here|/hɪə/|这里|My office is here.|我的办公室在这里。
+there|/ðeə/|那里|The bus stop is over there.|公交站在那里。
+left|/left/|左边|Turn left at the bank.|在银行那里左转。
+right|/raɪt/|右边；对的|The hotel is on the right.|酒店在右边。
+near|/nɪə/|在……附近|Is there a park near here?|这附近有公园吗？
+far|/fɑː/|远的|It is not far from here.|离这里不远。
+in|/ɪn/|在……里面|The milk is in the fridge.|牛奶在冰箱里。
+on|/ɒn/|在……上面|The book is on the desk.|书在书桌上。
+under|/ˈʌndə/|在……下面|The dog is under the table.|狗在桌子下面。
+#描述
+big|/bɪɡ/|大的|They have a big kitchen.|他们有一个大厨房。
+small|/smɔːl/|小的|This shirt is too small.|这件衬衫太小了。
+good|/ɡʊd/|好的|That is a good idea.|那是个好主意。
+bad|/bæd/|坏的；糟糕的|The weather is bad today.|今天天气很糟。
+new|/njuː/|新的|I have a new phone.|我有一部新手机。
+old|/əʊld/|旧的；老的|This is an old house.|这是一座老房子。
+hot|/hɒt/|热的|The soup is very hot.|汤很烫。
+cold|/kəʊld/|冷的|My hands are cold.|我的手很冷。
+happy|/ˈhæpi/|高兴的|I am happy to see you.|见到你我很高兴。
+beautiful|/ˈbjuːtifəl/|美丽的|What a beautiful day!|多美的一天！
+#提问
+what|/wɒt/|什么|What is this?|这是什么？
+who|/huː/|谁|Who is that man?|那个男人是谁？
+when|/wen/|什么时候|When is your birthday?|你的生日是什么时候？
+why|/waɪ/|为什么|Why are you sad?|你为什么难过？
+how|/haʊ/|怎样|How do you go to school?|你怎么去学校？
+which|/wɪtʃ/|哪一个|Which bus goes to the centre?|哪路公交车去市中心？
+and|/ænd/|和|I like tea and coffee.|我喜欢茶和咖啡。
+but|/bʌt/|但是|It is small but nice.|它虽小但很不错。
+because|/bɪˈkɒz/|因为|I am tired because I work a lot.|我很累，因为工作很多。
+or|/ɔː/|或者；还是|Do you want tea or coffee?|你要茶还是咖啡？
+#天气和空闲时间
+weather|/ˈweðə/|天气|The weather is nice today.|今天天气很好。
+sun|/sʌn/|太阳|The sun is hot in summer.|夏天太阳很晒。
+rain|/reɪn/|雨；下雨|I don't like rain.|我不喜欢下雨。
+snow|/snəʊ/|雪；下雪|The children play in the snow.|孩子们在雪里玩。
+play|/pleɪ/|玩；打（球）|We play tennis on Sundays.|我们星期天打网球。
+music|/ˈmjuːzɪk/|音乐|She listens to music.|她听音乐。
+film|/fɪlm/|电影|Let's watch a film tonight.|我们今晚看电影吧。
+walk|/wɔːk/|走路；散步|I walk to work.|我走路上班。
+swim|/swɪm/|游泳|I can swim very well.|我游泳游得很好。
+weekend|/wiːˈkend/|周末|What do you do at the weekend?|你周末做什么？
+#常用小词
+this|/ðɪs/|这；这个|This is my brother.|这是我弟弟。
+that|/ðæt/|那；那个|What is that?|那是什么？
+can|/kæn/|能；会|I can speak Spanish.|我会说西班牙语。
+with|/wɪð/|和……一起；用|I live with my parents.|我和父母住在一起。
+to|/tuː/|到；向|We walk to school.|我们走路去学校。
+for|/fɔː/|为了；给|This present is for you.|这个礼物是给你的。
+at|/æt/|在（某个时间或地点）|The film starts at eight.|电影八点开始。
+of|/ɒv/|……的|I want a glass of milk.|我想要一杯牛奶。
+from|/frɒm/|从；来自|She is from China.|她来自中国。
+very|/ˈveri/|很；非常|The test is very easy.|考试很简单。
+#常用动词
+make|/meɪk/|做；制作|I make breakfast every day.|我每天做早餐。
+take|/teɪk/|拿；乘坐|I take the bus to work.|我坐公交车上班。
+give|/ɡɪv/|给|Give me your hand.|把手给我。
+start|/stɑːt/|开始|The lesson starts at ten.|十点开始上课。
+leave|/liːv/|离开|I leave home at seven.|我七点离开家。
+call|/kɔːl/|打电话；叫|Call me tonight.|今晚给我打电话。
+find|/faɪnd/|找到|I can't find my glasses.|我找不到眼镜了。
+think|/θɪŋk/|想；认为|I think it is a good idea.|我觉得这是个好主意。
+say|/seɪ/|说|How do you say this in English?|这个用英语怎么说？
+help|/help/|帮助|Can you help me, please?|你能帮帮我吗？

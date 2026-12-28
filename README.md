@@ -1,19 +1,64 @@
-# 学中文 · Chinese learning app
+# 学中文 · Language learning app
 
-Expo (React Native) app for Android and iPhone: full HSK 1–6 word paths (about 5,000 words; HSK 1 in 15 themed
-units, HSK 2–6 in lessons of 10 words), each word with pinyin, English and Spanish meaning and an example
+Three courses in one app, switched by tapping the title in the header: Chinese for English and Spanish speakers, and
+English and Spanish for Chinese speakers. Each course keeps its own level, lessons and missed words; XP and streak are shared.
+
+Expo (React Native) app for Android and iPhone: word paths for the whole new HSK, levels 1–9 (10,896 words; HSK 1
+in 29 themed units, the rest in lessons of 10 words), each word with
+pinyin, English and Spanish meaning and an example
 sentence; flashcards with audio,
-quizzes, review of missed words, weekly friends leaderboard (sample friends for now), quiz alarm, and
+quizzes, review of missed words, weekly friends ranking, live PK, group game rooms, quiz alarm, and
 speaking practice with pronunciation scores from Azure AI Speech.
 
 ## Content
 
-Word lists live in `content/hsk2.txt` … `content/hsk6.txt`, one word per line:
-`hanzi|pinyin|english|spanish|example|example English|example Spanish`. HSK 1 is in `src/lib/data.ts`.
-The headword lists follow the HSK 2.0 syllabus (word order by frequency); all meanings and examples were
-written for this app. After editing, run `node scripts/build-content.mjs` to regenerate `src/lib/content.ts`.
+The headword lists follow the new HSK syllabus (中文水平考试 HSK 考试大纲, published November 2025, in use since
+July 2026). `content/syllabus/hsk1.txt` … `hsk6.txt` and `hsk7-9.txt` hold its headwords per level in the official order.
+
+The lessons are in `content/hsk1.txt` … `content/hsk7.txt` (7 is the joint 7–9 band), one word per line:
+`hanzi|pinyin|english|spanish|example|example English|example Spanish`. A line `#zh|en|es` starts a named lesson.
+A word that the syllabus lists more than once (another reading or a later level) has one card, at its first level.
+All meanings and examples were written for this app. After editing, run `node scripts/build-content.mjs` to
+regenerate `src/lib/content.ts`.
+
+Progress is saved by lesson id. `src/lib/legacy.ts` keeps the lessons of the old HSK 2.0 course so that
+`src/lib/migrate.ts` can carry old progress over. If words move between lessons again, that needs a new migration.
+
+### English and Spanish courses
+
+`content/en1.txt` … `en6.txt` (A1, A2 Key, B1 Preliminary, B2 First, C1 Advanced, IELTS; about 2,600 words) and
+`content/es1.txt` … `es5.txt` (DELE A1 to C1; about 2,400 words), one word per line:
+`word|sounds|chinese|example|example Chinese`. A line `#zh` starts a named lesson. Spanish nouns carry their article.
+
+These are not the official exam word lists. A1 and IELTS were written for this app; the other levels reuse the words and
+example sentences of the Chinese course. Their level is an estimate: English from the CEFR level of the word (cefrpy) and
+its frequency (wordfreq), Spanish only from frequency and the HSK level. Phonetics come from eSpeak NG (British English,
+Spanish from Spain), with corrections. Spanish examples lean towards Latin American usage, which DELE accepts.
+
+## Mock exams
+
+Mock exams are in `content/mock/hskN.txt` (HSK 1 for now): 40 questions of our own in the eight parts of the new exam.
+The format is described in `scripts/build-mock.mjs`, which also adds the pinyin, checks that every word belongs to the
+level, and writes `src/lib/mockData.ts`. Run it after editing. Recordings are read by the phone's Chinese voice.
+
+## Stages: grammar, conversations and tests
+
+A level can have stages: some word lessons, then grammar, two conversations and a test. 80% opens the next step, and a test of
+the whole level comes last. HSK 1 and DELE A1 have them; the other levels are still words only. The texts are in
+`content/teach/hsk1.txt` and `content/teach/es1.txt` and go into `src/lib/teachData.ts` with the same build script:
+
+- `== lessons|title` starts a stage and says how many word lessons it covers. The Chinese course has every text as
+  `chinese|english|spanish`, the Spanish and English courses as `sentence|chinese`.
+- `G title` starts a grammar point: `!` explanation (`¡` for the Spanish one), `e` example, `f` sentence with `____` and three
+  choices, the first one right, `o` sentence to put in order (other right orders after ` / `).
+- `D title` starts a conversation: `A` and `B` lines, `?` a question with three answers, the first one right.
+- Chinese sentences have a space between words. That gives the pinyin (from the word list) and the tiles to put in order.
+
+"Find my level" asks a few words of each level and suggests where to start. Nothing is locked between levels.
 
 ## Languages
+
+The English and Spanish courses have a Chinese interface. A phone set to Chinese opens in the English course.
 
 Spanish first: the app opens in Spanish when the phone is set to Spanish, otherwise in English (switch any
 time in the header). The home-screen name is localized through `locales/es.json` and `locales/en.json`
@@ -24,6 +69,74 @@ time in the header). The home-screen name is localized through `locales/es.json`
 1. Install **Expo Go** from the App Store or Google Play.
 2. On a computer with Node.js 22: `npm install` then `npx expo start`.
 3. Scan the QR code with the phone camera (iPhone) or Expo Go (Android).
+
+## Let friends try it in a browser
+
+`npm run build:web`, then in `server/`: `firebase deploy --only hosting --project <your-project>`. Friends open the link on
+any phone. The browser version has lessons, review, PK and game rooms; recording and the alarm need the installed app. Progress is kept
+in that browser. Set up friends and live PK first, so its settings are in the build. (Expo Go on an iPhone only opens a project when
+phone and computer use the same Expo account, so it does not work for sharing with friends.)
+
+## Friends and live PK
+
+The Friends tab ranks you and your friends by XP earned since Monday. Each phone publishes its own weekly XP in its
+profile (`users/{uid}/week`), a few seconds after it changes. Publish `server/database.rules.json` before or together with
+the app: older rules refuse the profile. Without the Firebase settings the tab shows only you.
+
+Friends > Start a PK shows your PK friends and who is online. Tap Invite; the friend gets a pop-up on whatever screen is
+open, and accepting starts the game on both phones: the same 10 questions at the same moment, only from lessons both have
+finished. Friends are added once with a friend code. Invitations reach friends who have the app open; waking a closed app
+would need push notifications. It uses Firebase Realtime Database. Guests are signed in
+anonymously, so without an account (next section) reinstalling the app means a new friend code.
+
+1. In the [Firebase console](https://console.firebase.google.com), create a project and add a **Web app** to it.
+2. Authentication > Sign-in method: turn on **Anonymous**, **Email/Password** and **Google** (it asks for a support email, which
+   people see when they sign in). `firebase deploy --only auth` in `server/` turns on the first two.
+3. Realtime Database: create a database in locked mode, then publish `server/database.rules.json` in its Rules tab
+   (or run `firebase deploy --only database --project <your-project>` in `server/`).
+4. Copy the web app's `apiKey`, `databaseURL`, `projectId` and `appId` into `.env` (see `.env.example`). Restart `npx expo start`.
+
+Each phone works out its own points; the rules only check that they are in range and sent once per question, in time.
+PK wins are counted on the phone too. That is fine between friends, but a public ranking would need scoring on a server.
+
+## Accounts
+
+The 我 button opens the account page: create an account or sign in with an email or with Google. The app also works without one.
+A guest who creates an account keeps lessons, friends and friend code. Progress is saved in `progress/{uid}`, readable only by
+its owner, about two seconds after it changes, and follows the learner to other devices. If two devices changed while apart, the
+best of both is kept (`mergeState` in `src/lib/store.tsx`). Signing out empties the device for the next person. The language and
+the alarm belong to the device. Publish `server/database.rules.json` before the app, or progress is not saved.
+
+Google sign-in works in the browser version only. The installed app needs a native Google sign-in module first, and Apple then
+asks for an equal private option such as Sign in with Apple (guideline 4.8). The free Firebase plan allows 100 open connections.
+
+### Game rooms
+
+Friends > Open or join a room. One player opens a room and shares its 6-digit number (or, in the browser, a link); the
+others join with a name, no friend code needed. Up to 30 players. The host can also invite friends who are online, and picks the game:
+
+- **Quiz race**: everyone gets the same question, faster right answers score more (500 to 1000), a ranking after each
+  question and a podium at the end. Questions come from what everyone has learned, from an HSK level or from chosen lessons.
+- **Undercover** (谁是卧底), 3 to 12 players: everyone gets the same word except one (two from 7 players), who gets a similar
+  one from `src/lib/spyPairs.ts`. Players describe their word in turn, typed or out loud, then vote.
+- **Draw and guess** (你画我猜), 2 to 12 players: players take turns to draw one of three words from `src/lib/drawWords.ts`
+  with a finger, and the others see it live and write it. Faster guesses score more; whoever draws earns the average of the
+  others. In the second half of the time four options help.
+
+The word games run in the course the host has open, and both files have a list per course. Answers must be in that language:
+characters in Chinese (pinyin does not count), the exact spelling in English, and accents and ñ in Spanish (the article is
+optional). A guess that is nearly right gets a hint that only that player sees.
+
+The host's phone moves the game on, so it pauses while the host is offline and the room closes when the host leaves. Secret
+words are stored apart from the room (`partySecrets`), where each player can read only their own. The host's phone deals
+the words, so it can read them all. The drawing on screen is in `partyInk` and is deleted with each new turn. A room is good for 3 hours; after that its number can be used again. These rooms need the current `server/database.rules.json`.
+
+### Reporting, blocking and deleting data
+
+Names, clues and guesses pass a word filter (`src/lib/safety.ts`). Players can report and block from every room and from the
+Friends tab: blocks stay on the phone, reports go to `reports` in the database, which only the project owner can read, in the
+Firebase console. "Delete my online data" on the Friends tab removes the profile, friend code and friendships. The privacy policy
+is `public/privacy.html`; set its contact address before publishing. App Store steps are in `store/app-store.md` (Chinese).
 
 ## Turn on pronunciation scoring
 
@@ -37,11 +150,11 @@ Without it, the Speak tab still records and plays back your voice next to the mo
 
 ## Layout
 
-- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `review-quiz`, `ring`.
+- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `stage`, `place`, `mock`, `review-quiz`, `duel` (PK), `party` (game rooms), `ring`.
 - `src/lib/` data (word list), i18n (English and Spanish), store (progress saved on the phone), quiz helpers, `pron.ts` (Azure scoring).
 - `server/functions/` the token function.
 
 ## Known limits
 
 - The alarm is a daily notification; tapping it opens the quiz that stops it. A full-screen alarm that can't be swiped away needs a development build with native alarm code (Android) or AlarmKit (iOS 26), planned next.
-- Friends are samples until accounts are added (Firebase Auth + Firestore).
+- Friends have no accounts: they are tied to the phone, so reinstalling the app means a new friend code. Each phone reports its own weekly XP, which is fine between friends but not for a public ranking.

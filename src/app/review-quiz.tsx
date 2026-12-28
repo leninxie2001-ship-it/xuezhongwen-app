@@ -1,16 +1,16 @@
-import { router } from 'expo-router';
+import { router, Stack } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Quiz } from '../components/Quiz';
 import { BY } from '../lib/data';
-import { makeItems, shuffle } from '../lib/quiz';
+import { makeItems, reviewTypes, shuffle } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { S } from '../lib/theme';
 
 export default function ReviewQuiz() {
-  const { s, t, addXP, missed, reviewRight } = useStore();
-  const items = useMemo(() => makeItems(shuffle(Object.keys(s.wrong).map((h) => BY[h]).filter(Boolean)).slice(0, 10), ['mean', 'hanzi', 'py'], s.lang), []);
+  const { s, lang, t, addXP, missed, reviewRight } = useStore();
+  const items = useMemo(() => makeItems(shuffle(Object.keys(s.wrong).map((k) => BY[k]).filter((w) => w?.c === s.learn)).slice(0, 10), reviewTypes(s.learn), lang), []);
   const stats = useRef({ cleared: 0, gain: 0 });
   const [done, setDone] = useState(false);
 
@@ -27,9 +27,10 @@ export default function ReviewQuiz() {
   );
   return (
     <SafeAreaView style={S.screen}>
+      <Stack.Screen options={{ gestureEnabled: false }} />
       <Quiz items={items} onQuit={() => router.back()} onDone={() => setDone(true)}
         onAnswer={(it, good) => {
-          if (good) { stats.current.gain += addXP(5); if (reviewRight(it.w.h)) stats.current.cleared++; } else missed(it.w.h);
+          if (good) { stats.current.gain += addXP(5); if (reviewRight(it.w.key)) stats.current.cleared++; } else missed(it.w.key);
           return false;
         }} />
     </SafeAreaView>

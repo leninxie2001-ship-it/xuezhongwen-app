@@ -1,12 +1,14 @@
-// Pronunciation scoring with Azure AI Speech (pronunciation assessment, zh-CN).
+// Pronunciation scoring with Azure AI Speech (pronunciation assessment).
 // The Azure key never ships in the app: a small server (see /server) trades it for a
 // 10-minute token. Set EXPO_PUBLIC_SPEECH_TOKEN_URL to that server's URL.
 import { fetch } from 'expo/fetch';
 import { File } from 'expo-file-system';
+import { Course, LOCALE } from './data';
 
 const TOKEN_URL = process.env.EXPO_PUBLIC_SPEECH_TOKEN_URL ?? '';
 export const scoringEnabled = TOKEN_URL.length > 0;
 
+/** ch: one character in Chinese, one word in English and Spanish. */
 export type CharScore = { ch: string; score: number; error: string };
 export type PronResult = { overall: number; accuracy: number; fluency: number; completeness: number; heard: string; chars: CharScore[] };
 
@@ -34,12 +36,12 @@ function base64(bytes: Uint8Array) {
   return out;
 }
 
-/** Scores a 16 kHz mono 16-bit WAV recording against the Chinese reference text. */
-export async function assess(wavUri: string, reference: string): Promise<PronResult> {
+/** Scores a 16 kHz mono 16-bit WAV recording against the reference text, in the language of the course. */
+export async function assess(wavUri: string, reference: string, course: Course): Promise<PronResult> {
   const { token, region } = await getToken();
   const params = JSON.stringify({ ReferenceText: reference, GradingSystem: 'HundredMark', Granularity: 'Word', Dimension: 'Comprehensive', EnableMiscue: 'True' });
   const audio = new Uint8Array(await new File(wavUri).arrayBuffer());
-  const url = `https://${region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language=zh-CN&format=detailed`;
+  const url = `https://${region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language=${LOCALE[course]}&format=detailed`;
   const r = await fetch(url, {
     method: 'POST',
     headers: {
@@ -59,7 +61,7 @@ export async function assess(wavUri: string, reference: string): Promise<PronRes
   for (const w of best.Words ?? []) {
     const wpa = w.PronunciationAssessment ?? w;
     // zh-CN words can be several characters; give each character the word's score.
-    for (const ch of Array.from(String(w.Word))) chars.push({ ch, score: Math.round(wpa.AccuracyScore ?? 0), error: wpa.ErrorType ?? 'None' });
+    for (const ch of course === 'zh' ? Array.from(String(w.Word)) : [String(w.Word)]) chars.push({ ch, score: Math.round(wpa.AccuracyScore ?? 0), error: wpa.ErrorType ?? 'None' });
   }
   return {
     overall: Math.round(pa.PronScore ?? 0), accuracy: Math.round(pa.AccuracyScore ?? 0),

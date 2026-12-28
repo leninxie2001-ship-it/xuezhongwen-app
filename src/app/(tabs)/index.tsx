@@ -1,40 +1,82 @@
 import { router } from 'expo-router';
-import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { LEVELS, UNITS } from '../../lib/data';
+import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
+import { MockEntry } from '../../components/MockEntry';
+import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
+import { unitTitle } from '../../lib/quiz';
+import { useAccount } from '../../lib/account';
+import { pkConfigured } from '../../lib/room';
 import { today, useStore } from '../../lib/store';
+import { levelTestId, levelTestOpen, PASS, stagesOf, stageUnits, stepId, stepOpen, STEPS, title } from '../../lib/teach';
 import { C, S } from '../../lib/theme';
 
+/** What the path shows, from top to bottom: stage headings, word lessons, and what follows the words. */
+type Node = { id: string; head?: string; unit?: number; step?: 'g' | 'd' | 't' | 'l'; k: number; open: boolean };
+
 export default function Learn() {
-  const { s, t, set, unlocked, bestOf } = useStore();
-  const lv = LEVELS.includes(s.level) ? s.level : 1;
-  const idx = UNITS.map((u, i) => (u.lv === lv ? i : -1)).filter((i) => i >= 0);
+  const { s, lang, t, set, unlocked, bestOf } = useStore();
+  const c = s.learn;
+  const levels = levelsOf(c);
+  const lv = levels.includes(s.levels[c]) ? s.levels[c] : 1;
+  const idx = UNITS.map((u, i) => (u.c === c && u.lv === lv ? i : -1)).filter((i) => i >= 0);
+  const { login, ready } = useAccount();
   const doneIn = idx.filter((i) => bestOf(i) != null).length;
   const wordsIn = idx.reduce((a, i) => a + UNITS[i].words.length, 0);
   const doneToday = s.last === today();
-  const nextI = idx.find((i) => unlocked(i) && bestOf(i) == null) ?? -1;
+  // The lesson to do now: not tried yet, or tried but below the 80% that opens the next one.
+  const stages = stagesOf(c, lv);
+  const lesson = (i: number, k = 0): Node => ({ id: UNITS[i].id, unit: i, k, open: unlocked(i) });
+  const nodes: Node[] = !stages.length ? idx.map((i) => lesson(i)) : [
+    ...stages.flatMap((x, k): Node[] => [
+      { id: `head${k}`, head: title(x.title, lang), k, open: false },
+      ...stageUnits(c, lv, k).map((i) => lesson(i, k)),
+      ...STEPS.map((step): Node => ({ id: stepId(c, lv, k, step), step, k, open: stepOpen(s.best, c, lv, k, step) })),
+    ]),
+    { id: levelTestId(c, lv), step: 'l', k: stages.length, open: levelTestOpen(s.best, c, lv) },
+  ];
+  const next = nodes.find((n) => n.open && (s.best[n.id] ?? 0) < PASS);
+  const nextU = next?.unit != null ? UNITS[next.unit] : undefined;
+  const started = nodes.some((n) => s.best[n.id] != null);
+  const go = (n: Node) => (n.unit != null ? router.push(`/lesson/${n.unit}`) : router.push({ pathname: '/stage', params: { c, lv, k: n.k, step: n.step } }));
+  const stepName = (n: Node) => ({ g: t.gram, d: t.talks, t: t.stTest, l: t.lvTest })[n.step!];
+  const stepInfo = (n: Node) => (n.step === 'g' ? t.nPoints(stages[n.k].grammar.length) : n.step === 'd' ? t.nTalks(stages[n.k].talks.length) : t.nAsks(n.step === 't' ? 12 : 20));
   const dayXP = s.day.d === today() ? s.day.xp : 0;
 
   const header = (
     <View>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 8, paddingBottom: 12 }}>
-        {LEVELS.map((l) => (
-          <Pressable key={l} onPress={() => set((x) => ({ ...x, level: l }))}
+      <View style={st.lvRow}>
+        {c === 'zh' && <Text style={st.lvL}>HSK</Text>}
+        {levels.map((l) => (
+          <Pressable key={l} onPress={() => set((x) => ({ ...x, levels: { ...x.levels, [c]: l } }))} accessibilityLabel={levelTitle(c, l)}
             style={[st.lv, l === lv && { backgroundColor: C.red, borderColor: C.redd }]}>
-            <Text style={[st.lvT, l === lv && { color: '#fff' }]}>HSK {l}</Text>
+            <Text style={[st.lvT, l === lv && { color: '#fff' }]}>{levelName(c, l)}</Text>
           </Pressable>
         ))}
-      </ScrollView>
-      <Text style={S.h2}>{t.pathT(lv)}</Text>
-      <Text style={S.sub}>{t.pathS(wordsIn, idx.length, doneIn)}</Text>
-
-      <View style={st.today}>
-        <View style={[st.seal, st.small, doneToday && st.open]}><Text style={[st.sealT, { fontSize: 24 }, doneToday && { color: '#fff' }]}>{doneToday ? '印' : '今'}</Text></View>
-        <View style={{ flex: 1 }}>
-          <Text style={{ fontWeight: '800', fontSize: 17, color: C.ink }}>{t.today} · {dayXP}/300 XP</Text>
-          <Text style={[S.sub, { marginBottom: 6, marginTop: 2 }]}>{doneToday ? t.goalDone : t.goalTodo}</Text>
-          <View style={S.bar}><View style={[S.barFill, { width: `${dayXP / 3}%` }]} /></View>
-        </View>
       </View>
+
+      {next && (
+        <View style={st.next}>
+          <View style={st.nextTop}>
+            <Text style={[st.nextHz, (c !== 'zh' || !nextU) && { fontSize: 32 }]}>{!nextU ? GLYPH[next.step!] : c === 'zh' ? nextU.words[0].h.slice(0, 1) : levelName(c, lv)}</Text>
+            <View style={{ flex: 1 }}>
+              <Text style={st.nextT}>{nextU ? unitTitle(nextU, lang) : stepName(next)}</Text>
+              <Text style={st.nd}>{nextU ? `${nextU.words.length} ${t.words}` : next.step === 'l' ? levelTitle(c, lv) : title(stages[next.k].title, lang)}</Text>
+              <Text style={[st.goal, doneToday && { color: C.jade }]}>{doneToday ? `✓ ${t.goalOk} · ${dayXP} XP` : t.goalLeft}</Text>
+            </View>
+          </View>
+          <Pressable style={S.btn} onPress={() => go(next)}>
+            <Text style={S.btnT}>{started ? t.contL : t.startL}</Text>
+          </Pressable>
+        </View>
+      )}
+      {pkConfigured && ready && !login && (
+        <Pressable style={[S.tip, { minHeight: 44, marginTop: 0 }]} accessibilityRole="button" onPress={() => router.push('/account')}>
+          <Text style={S.tipT}>{t.acKeep} ›</Text>
+        </Pressable>
+      )}
+      <Pressable style={st.place} accessibilityRole="button" onPress={() => router.push('/place')}><Text style={{ color: C.red, fontWeight: '800' }}>{t.place}</Text></Pressable>
+      {c === 'zh' && <MockEntry lv={lv} />}
+      <Text style={S.h2}>{t.pathT(levelTitle(c, lv))}</Text>
+      <Text style={S.sub}>{t.pathS(wordsIn, idx.length, doneIn)}</Text>
     </View>
   );
 
@@ -42,24 +84,25 @@ export default function Learn() {
     <FlatList
       style={S.screen}
       contentContainerStyle={S.pad}
-      data={idx}
-      keyExtractor={(i) => String(i)}
+      data={nodes}
+      keyExtractor={(n) => n.id}
       ListHeaderComponent={header}
       initialNumToRender={12}
       windowSize={7}
-      renderItem={({ item: i }) => {
-        const u = UNITS[i];
-        const open = unlocked(i), done = bestOf(i) != null;
+      renderItem={({ item: n, index: i }) => {
+        if (n.head) return <View style={st.stage}><Text style={st.stageN}>{t.stageN(n.k + 1)}</Text><Text style={st.stageT}>{n.head}</Text></View>;
+        const u = n.unit != null ? UNITS[n.unit] : undefined;
+        const open = n.open, done = s.best[n.id] != null;
         const off = Math.round((Math.sin(i * 1.1) + 1) * 14);
         return (
-          <Pressable disabled={!open} onPress={() => router.push(`/lesson/${i}`)} style={[st.node, { marginLeft: `${off}%` }]}>
-            <View style={[st.seal, open && !done && st.open, done && st.done, i === nextI && { transform: [{ scale: 1.06 }] }]}>
-              <Text style={[st.sealT, open && !done && { color: '#fff' }, done && { color: C.red }]}>{u.lv === 1 ? u.words[0].h.slice(0, 1) : u.n + 1}</Text>
+          <Pressable disabled={!open} onPress={() => go(n)} accessibilityRole="button" style={[st.node, { marginLeft: `${off}%` }]}>
+            <View style={[st.seal, open && !done && st.open, done && st.done, n === next && { transform: [{ scale: 1.06 }] }]}>
+              <Text style={[st.sealT, open && !done && { color: '#fff' }, done && { color: C.red }]}>{!u ? GLYPH[n.step!] : c === 'zh' && u.lv === 1 ? u.words[0].h.slice(0, 1) : u.n + 1}</Text>
             </View>
             <View style={{ flexShrink: 1 }}>
-              <Text style={st.nt}>{u.zh} · {s.lang === 'en' ? u.en : u.es}</Text>
-              {u.lv > 1 && <Text style={st.nd} numberOfLines={1}>{u.words.slice(0, 5).map((w) => w.h).join(' ')}…</Text>}
-              <Text style={st.nd}>{done ? `${t.best} ${bestOf(i)}%` : open ? `${u.words.length} ${t.words}` : t.locked}</Text>
+              <Text style={st.nt}>{u ? unitTitle(u, lang) : stepName(n)}</Text>
+              {u && (u.lv > 1 || c !== 'zh') && <Text style={st.nd} numberOfLines={1}>{u.words.slice(0, 5).map((w) => w.h).join(c === 'zh' ? ' ' : ', ')}…</Text>}
+              <Text style={st.nd}>{done ? `${t.best} ${s.best[n.id]}%` : open ? (u ? `${u.words.length} ${t.words}` : stepInfo(n)) : t.locked}</Text>
             </View>
           </Pressable>
         );
@@ -68,15 +111,26 @@ export default function Learn() {
   );
 }
 
+const GLYPH = { g: '文', d: '话', t: '考', l: '级' };
+
 const st = StyleSheet.create({
-  today: { flexDirection: 'row', gap: 12, alignItems: 'center', backgroundColor: C.soft, borderRadius: 16, padding: 14, marginBottom: 18 },
+  place: { minHeight: 44, justifyContent: 'center', alignSelf: 'flex-start', marginTop: -10, marginBottom: 6 },
+  stage: { borderTopWidth: 2, borderTopColor: C.line, paddingTop: 14, marginTop: 6, marginBottom: 14 },
+  stageN: { color: C.red, fontWeight: '800' },
+  stageT: { fontSize: 22, fontWeight: '800', color: C.ink },
+  lvRow: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 14 },
+  lvL: { fontWeight: '800', color: C.mute, marginRight: 4 },
+  next: { backgroundColor: C.soft, borderRadius: 20, padding: 16, gap: 14, marginBottom: 20 },
+  nextTop: { flexDirection: 'row', alignItems: 'center', gap: 16 },
+  nextHz: { fontSize: 60, fontWeight: '900', color: C.red },
+  nextT: { fontWeight: '800', fontSize: 19, color: C.ink },
+  goal: { fontWeight: '700', fontSize: 14, color: C.redd, marginTop: 6 },
   node: { flexDirection: 'row', alignItems: 'center', gap: 14, marginBottom: 16 },
   seal: { width: 72, height: 72, borderRadius: 36, alignItems: 'center', justifyContent: 'center', backgroundColor: C.card, borderWidth: 3, borderColor: C.line, borderBottomWidth: 7 },
-  small: { width: 52, height: 52, borderRadius: 26, borderBottomWidth: 3 },
   open: { backgroundColor: C.red, borderColor: C.redd },
   done: { borderColor: C.red, borderRadius: 14, transform: [{ rotate: '-6deg' }] },
   sealT: { fontSize: 34, fontWeight: '900', color: C.mute },
-  lv: { borderWidth: 2, borderColor: C.line, borderRadius: 12, paddingVertical: 8, paddingHorizontal: 14, minHeight: 44, justifyContent: 'center' },
+  lv: { borderWidth: 2, borderColor: C.line, borderRadius: 12, flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center' },
   lvT: { fontWeight: '800', color: C.ink },
   nt: { fontWeight: '800', fontSize: 17, color: C.ink },
   nd: { color: C.mute, fontSize: 14 },

@@ -1,0 +1,107 @@
+import { router } from 'expo-router';
+import { useState } from 'react';
+import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { PrivacyPanel } from '../components/FriendPanels';
+import { AccountError, PASSWORD_MIN, useAccount } from '../lib/account';
+import { useStore } from '../lib/store';
+import { C, S } from '../lib/theme';
+
+// Google refuses to sign in inside the browsers of other apps, where links from chats open.
+const inApp = Platform.OS === 'web' && typeof navigator !== 'undefined' && /MicroMessenger|WhatsApp|FBAN|FBAV|Instagram|Line\/|; wv\)/.test(navigator.userAgent);
+
+export default function Account() {
+  const { t } = useStore();
+  const { login, ready, busy, saved, signUp, logIn, google, forgot, verify, logOut } = useAccount();
+  const top = useSafeAreaInsets().top;
+  const [fresh, setFresh] = useState(true); // creating an account, or signing in to one
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [note, setNote] = useState('');
+  const [error, setError] = useState<AccountError | ''>('');
+
+  const address = email.trim();
+  const off = busy || !address || !password;
+  const act = async (work: Promise<AccountError | null>, done = '') => {
+    setNote(''); setError('');
+    const e = await work;
+    setError(e ?? ''); setNote(e ? '' : done);
+    return !e;
+  };
+  const send = async () => {
+    if (off) return;
+    if (fresh && password.length < PASSWORD_MIN) { setNote(''); setError('short'); return; }
+    if (await act(fresh ? signUp(address, password) : logIn(address, password))) setPassword('');
+  };
+  const pick = (x: boolean) => { setFresh(x); setNote(''); setError(''); };
+
+  const messages = (<>
+    {!!error && <Text style={[st.msg, { color: C.bad }]} accessibilityLiveRegion="polite">{t.acErr[error]}</Text>}
+    {!!note && <Text style={[st.msg, { color: C.jade }]} accessibilityLiveRegion="polite">{note}</Text>}
+  </>);
+
+  return (
+    <KeyboardAvoidingView style={S.screen} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+      <ScrollView contentContainerStyle={[S.pad, { paddingTop: top + 8 }]} keyboardShouldPersistTaps="handled">
+        <Pressable style={st.link} accessibilityRole="button" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}><Text style={{ color: C.red, fontWeight: '800', fontSize: 16 }}>‹ {t.back}</Text></Pressable>
+        <Text style={S.h2}>{t.acT}</Text>
+
+        {login ? (<>
+          <View style={S.panel}>
+            <Text style={{ fontWeight: '800', fontSize: 17, color: C.ink }} testID="email">{login.email}</Text>
+            <Text style={{ color: saved ? C.jade : C.mute, fontWeight: '700', marginTop: 4 }} testID="saved">{saved ? `✓ ${t.acSaved}` : t.acSaving}</Text>
+          </View>
+          {!login.verified && (
+            <View style={S.panel}>
+              <Text style={{ color: C.ink, lineHeight: 21 }}>{t.acVerify}</Text>
+              <Pressable style={st.link} disabled={busy} accessibilityRole="button" onPress={() => act(verify(), t.acSent)}><Text style={st.linkT}>{t.acAgain}</Text></Pressable>
+            </View>
+          )}
+          {messages}
+          <Text style={S.sub}>{t.acOutS}</Text>
+          <Pressable style={[S.btn, S.ghost, { marginBottom: 20 }, busy && st.off]} disabled={busy} accessibilityRole="button" onPress={() => act(logOut())}><Text style={S.ghostT}>{busy ? t.acWait : t.acOut}</Text></Pressable>
+        </>) : (<>
+          <Text style={S.sub}>{t.acS}</Text>
+          {Platform.OS === 'web' && (inApp
+            ? <View style={[S.note, { marginTop: 0, marginBottom: 14 }]}><Text style={S.noteT}>{t.acInApp}</Text></View>
+            : <Pressable style={[S.btn, S.ghost, (busy || !ready) && st.off]} disabled={busy || !ready} accessibilityRole="button" onPress={() => act(google())}><Text style={S.ghostT}>{t.acGoogle}</Text></Pressable>)}
+          {Platform.OS === 'web' && !inApp && <Text style={st.or}>{t.acOr}</Text>}
+          <View style={S.panel}>
+            <View style={st.tabs}>
+              {[true, false].map((x) => (
+                <Pressable key={String(x)} style={[st.tab, fresh === x && st.tabOn]} accessibilityRole="tab" accessibilityState={{ selected: fresh === x }} onPress={() => pick(x)}>
+                  <Text style={{ fontWeight: '800', color: fresh === x ? C.red : C.mute }}>{x ? t.acNew : t.acIn}</Text>
+                </Pressable>
+              ))}
+            </View>
+            <TextInput style={st.input} value={email} onChangeText={setEmail} placeholder={t.acEmail} accessibilityLabel={t.acEmail} placeholderTextColor={C.mute}
+              keyboardType="email-address" autoCapitalize="none" autoCorrect={false} autoComplete="email" textContentType="username" />
+            <TextInput style={st.input} value={password} onChangeText={setPassword} placeholder={fresh ? t.acPassNew : t.acPass} accessibilityLabel={t.acPass} placeholderTextColor={C.mute}
+              secureTextEntry autoCapitalize="none" autoComplete={fresh ? 'new-password' : 'current-password'} textContentType={fresh ? 'newPassword' : 'password'} onSubmitEditing={send} />
+            {messages}
+            <Pressable style={[S.btn, off && st.off]} disabled={off} accessibilityRole="button" onPress={send}><Text style={S.btnT}>{busy ? t.acWait : fresh ? t.acNew : t.acIn}</Text></Pressable>
+            {!fresh && (
+              <Pressable style={st.link} disabled={busy} accessibilityRole="button" onPress={() => { if (address) act(forgot(address), t.acForgotDone); else { setError(''); setNote(t.acForgotNeed); } }}>
+                <Text style={st.linkT}>{t.acForgot}</Text>
+              </Pressable>
+            )}
+          </View>
+          <Text style={S.sub}>{t.acAgree}</Text>
+        </>)}
+        <PrivacyPanel />
+      </ScrollView>
+    </KeyboardAvoidingView>
+  );
+}
+
+const st = StyleSheet.create({
+  link: { minHeight: 44, justifyContent: 'center' },
+  linkT: { color: C.red, fontWeight: '700' },
+  msg: { fontWeight: '700', lineHeight: 21, marginBottom: 12 },
+  or: { textAlign: 'center', color: C.mute, marginVertical: 12 },
+  tabs: { flexDirection: 'row', gap: 8, marginBottom: 14 },
+  tab: { flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center', borderBottomWidth: 3, borderBottomColor: C.line },
+  tabOn: { borderBottomColor: C.red },
+  input: { borderWidth: 2, borderColor: C.line, borderRadius: 12, padding: 12, fontSize: 16, color: C.ink, marginBottom: 12 },
+  off: { opacity: 0.4 },
+});

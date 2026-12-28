@@ -94,7 +94,7 @@ export default function Learn() {
     return (
       <View style={[S.screen, { flexDirection: 'row', justifyContent: 'center' }]}>
         <FlatList
-          style={{ flex: 1, maxWidth: 800 }}
+          style={[{ flex: 1, maxWidth: 800 }, THIN]}
           contentContainerStyle={wd.main}
           data={rows}
           keyExtractor={(r) => r[0].id}
@@ -125,7 +125,7 @@ export default function Learn() {
             );
           }}
         />
-        {rail && <ScrollView style={wd.rail} contentContainerStyle={{ paddingVertical: 40, paddingRight: 40 }}>{actions}</ScrollView>}
+        {rail && <ScrollView style={wd.rail} contentContainerStyle={{ paddingVertical: 40, paddingLeft: 16, paddingRight: 40 }}>{actions}</ScrollView>}
       </View>
     );
   }
@@ -165,9 +165,12 @@ export default function Learn() {
 
 const GLYPH = { g: '文', d: '话', t: '考', l: '级' };
 
+// Windows draws a thick scroll bar, here between the two columns. Browser-only styles, unknown to React Native's types.
+const THIN = { scrollbarWidth: 'thin', scrollbarColor: `${C.line} transparent` } as object;
+
 const wd = StyleSheet.create({
   main: { padding: 40, paddingBottom: 64 },
-  rail: { width: 360, flexGrow: 0 },
+  rail: { width: 376, flexGrow: 0 },
   stage: { marginTop: 28, marginBottom: 16 },
   row: { flexDirection: 'row', gap: 16, marginBottom: 16 },
   cell: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 16, padding: 16, minHeight: 96, borderRadius: 18, borderWidth: 2, borderColor: C.line, backgroundColor: C.card },

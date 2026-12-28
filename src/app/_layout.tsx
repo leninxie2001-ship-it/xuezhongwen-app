@@ -2,15 +2,30 @@ import * as Notifications from 'expo-notifications';
 import { Stack, router } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
-import { Platform } from 'react-native';
+import { Platform, View } from 'react-native';
 import { InviteBanner } from '../components/InviteBanner';
 import { AccountProvider } from '../lib/account';
 import { FriendsProvider } from '../lib/friends';
 import { StoreProvider } from '../lib/store';
+import { C } from '../lib/theme';
+import { useWide } from '../lib/wide';
 
 Notifications.setNotificationHandler({
   handleNotification: async () => ({ shouldShowBanner: true, shouldShowList: true, shouldPlaySound: true, shouldSetBadge: false }),
 });
+
+// On a computer, lessons, games and forms stay in a readable column in the middle.
+const FORMS = ['account', 'duel', 'place', 'ring'];
+function Column({ name, children }: { name: string; children: React.ReactNode }) {
+  const { wide } = useWide();
+  const on = wide && name !== '(tabs)';
+  // The same views in both layouts, so resizing the window does not restart a lesson.
+  return (
+    <View style={{ flex: 1, backgroundColor: C.bg }}>
+      <View style={[{ flex: 1, width: '100%' }, on && { maxWidth: FORMS.includes(name) ? 560 : 760, alignSelf: 'center', paddingVertical: 24 }]}>{children}</View>
+    </View>
+  );
+}
 
 export default function Root() {
   useEffect(() => {
@@ -29,7 +44,7 @@ export default function Root() {
       <FriendsProvider>
       <AccountProvider>
       <StatusBar style="light" />
-      <Stack screenOptions={{ headerShown: false }}>
+      <Stack screenOptions={{ headerShown: false }} screenLayout={({ route, children }) => <Column name={route.name}>{children}</Column>}>
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="lesson/[unit]" />
         <Stack.Screen name="stage" options={{ gestureEnabled: false }} />

@@ -18,6 +18,10 @@ A word that the syllabus lists more than once (another reading or a later level)
 All meanings and examples were written for this app. After editing, run `node scripts/build-content.mjs` to
 regenerate `src/lib/content.ts`.
 
+Mock exams are in `content/mock/hskN.txt` (HSK 1 for now): 40 questions of our own in the eight parts of the new exam.
+The format is described in `scripts/build-mock.mjs`, which also adds the pinyin, checks that every word belongs to the
+level, and writes `src/lib/mockData.ts`. Run it after editing. Recordings are read by the phone's Chinese voice.
+
 Progress is saved by lesson id. `src/lib/legacy.ts` keeps the lessons of the old HSK 2.0 course so that
 `src/lib/migrate.ts` can carry old progress over. If words move between lessons again, that needs a new migration.
 
@@ -45,7 +49,7 @@ Without it, the Speak tab still records and plays back your voice next to the mo
 
 ## Layout
 
-- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `review-quiz`, `ring`.
+- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `mock`, `review-quiz`, `ring`.
 - `src/lib/` data (word list), i18n (English and Spanish), store (progress saved on the phone), quiz helpers, `pron.ts` (Azure scoring).
 - `server/functions/` the token function.
 

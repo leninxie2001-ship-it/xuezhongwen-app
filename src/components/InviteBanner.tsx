@@ -1,6 +1,7 @@
 import { router, usePathname } from 'expo-router';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useAccount } from '../lib/account';
 import { useFriends } from '../lib/friends';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
@@ -11,9 +12,10 @@ export function InviteBanner() {
   const { t } = useStore();
   const { invite, accept, decline, busy } = useFriends();
   const { wide } = useWide();
+  const { social } = useAccount();
   const path = usePathname();
   const top = useSafeAreaInsets().top;
-  if (!invite || path === '/ring') return null; // the alarm comes first
+  if (!invite || !social || path === '/ring') return null; // the alarm comes first
   const yes = async () => {
     if (invite.party) { decline(invite); router.push({ pathname: '/party', params: { pin: invite.party, join: '1' } }); return; }
     await accept(invite);

@@ -3,6 +3,7 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackHandler, FlatList, KeyboardAvoidingView, Platform, Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { SocialGate } from '../components/AgeGate';
 import { PartyDraw } from '../components/PartyDraw';
 import { PartyQuiz } from '../components/PartyQuiz';
 import { PartySpy } from '../components/PartySpy';
@@ -39,7 +40,7 @@ export default function PartyScreen() {
     <SafeAreaView style={S.screen}>
       {seat
         ? <RoomView key={seat.pin} seat={seat} onExit={(closed) => { setNotice(closed ? t.gmClosed : ''); setLeft(true); setSeat(null); }} />
-        : <Entry left={left} notice={notice} setNotice={setNotice} onSeat={setSeat} />}
+        : <SocialGate close><Entry left={left} notice={notice} setNotice={setNotice} onSeat={setSeat} /></SocialGate>}
     </SafeAreaView>
   );
 }

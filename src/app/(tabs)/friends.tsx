@@ -1,6 +1,7 @@
 import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { SocialGate } from '../../components/AgeGate';
 import { AddFriendPanel, NamePanel, PrivacyPanel } from '../../components/FriendPanels';
 import { canPlay, Friend, useFriends } from '../../lib/friends';
 import { pkConfigured } from '../../lib/room';
@@ -13,7 +14,11 @@ const GOAL_EACH = 600; // weekly XP per person, about two full days
 const COLORS = ['#0c7a58', '#2f6fd6', '#c2410c', '#7c3aed', '#b45309'];
 const colorOf = (uid: string) => COLORS[[...uid].reduce((a, c) => a + c.charCodeAt(0), 0) % COLORS.length];
 
-export default function Friends() {
+export default function FriendsTab() {
+  return <SocialGate><Friends /></SocialGate>;
+}
+
+function Friends() {
   const { s, t } = useStore();
   const { wide, rail } = useWide();
   const { me, friends, notice, busy, clearNotice, removeFriend, sendInvite } = useFriends();

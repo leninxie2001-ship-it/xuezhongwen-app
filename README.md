@@ -110,6 +110,14 @@ its owner, about two seconds after it changes, and follows the learner to other 
 best of both is kept (`mergeState` in `src/lib/store.tsx`). Signing out empties the device for the next person. The language and
 the alarm belong to the device. Publish `server/database.rules.json` before the app, or progress is not saved.
 
+### Children
+
+Before an account and before Friends, PK and game rooms, the app asks the month and year of birth. Under 15 (`KID_AGE`), Google
+sign-in is hidden and a parent creates the account with their own email. `kids/{uid}` then blocks everything social, in the app
+and in the database rules, until an admin sets `ok` on the "Children to approve" page (account page, admins only). Approve only
+with the signed `public/consent.html` in hand. Make someone an admin by adding `admins/{their account ID}: true` in the Firebase
+console; the ID is at the bottom of the account page. Fill in the operator and contact in both pages in `public/` first.
+
 Google sign-in works in the browser version only. The installed app needs a native Google sign-in module first, and Apple then
 asks for an equal private option such as Sign in with Apple (guideline 4.8). The free Firebase plan allows 100 open connections.
 

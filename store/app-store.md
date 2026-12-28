@@ -4,7 +4,7 @@
 
 ## 先做这三件事
 
-1. **联系邮箱**：把 `public/privacy.html` 里的两处 `CONTACT_EMAIL` 换成真的邮箱。苹果要求能联系到开发者。
+1. **联系邮箱**：把 `public/privacy.html` 里两处标着 `CONTACT_EMAIL` 的试玩说明换成真的邮箱。苹果要求能联系到开发者。
 2. **发布隐私政策网页和数据库规则**：在 `server/` 里运行
    `npx firebase-tools@latest deploy --only database,hosting --project xuezhongwen-app`（先 `npm run build:web`）。
    没有规则，好友、PK 和游戏房间都用不了，审核会不通过。

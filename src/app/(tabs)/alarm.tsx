@@ -26,7 +26,7 @@ async function schedule(time: string, title: string, body: string) {
 }
 
 export default function Alarm() {
-  const { s, t, set } = useStore();
+  const { s, lang, t, set } = useStore();
   const a = s.alarm;
   const [picking, setPicking] = useState(false);
   const [draft, setDraft] = useState(() => toDate(a.time)); // iPhone wheel position, saved with Done
@@ -63,7 +63,7 @@ export default function Alarm() {
             onValueChange={(_, d) => commitTime(d)} onDismiss={() => setPicking(false)} />
         )}
         {picking && Platform.OS === 'ios' && (<>
-          <DateTimePicker mode="time" display="spinner" value={draft} themeVariant="light" locale={s.lang === 'es' ? 'es_ES' : 'en_GB'}
+          <DateTimePicker mode="time" display="spinner" value={draft} themeVariant="light" locale={lang === 'es' ? 'es_ES' : lang === 'zh' ? 'zh_CN' : 'en_GB'}
             onValueChange={(_, d) => setDraft(d)} />
           <Pressable style={S.btn} onPress={() => commitTime(draft)}><Text style={S.btnT}>{t.alDone}</Text></Pressable>
         </>)}

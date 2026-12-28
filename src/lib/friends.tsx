@@ -48,7 +48,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   const [notice, setNotice] = useState('');
   const [busy, setBusy] = useState(false);
   const [, redraw] = useState(0);
-  const units = useMemo(() => packUnits((id) => s.best[id] != null), [s.best]);
+  const units = useMemo(() => packUnits(s.learn, (id) => s.best[id] != null), [s.best, s.learn]);
   const week: Week = { k: s.week.k, xp: Math.min(WEEK_MAX, s.week.xp) };
   const live = useRef({ units, seat, t, week });
   live.current = { units, seat, t, week };

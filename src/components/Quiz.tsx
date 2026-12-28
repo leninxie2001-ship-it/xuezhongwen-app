@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { BackHandler, Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { Item, meaning, options, say } from '../lib/quiz';
+import { exMeaning, fit, gapped, Item, meaning, options, say } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
@@ -13,7 +13,7 @@ type Props = {
 };
 
 export function Quiz({ items: start, onAnswer, onDone, onQuit }: Props) {
-  const { t, s } = useStore();
+  const { t, lang } = useStore();
   const [items, setItems] = useState(start);
   const [i, setI] = useState(0);
   const [ans, setAns] = useState<number | null>(null);
@@ -22,7 +22,7 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit }: Props) {
   const started = i > 0 || ans != null;
   const quit = () => { if (started) setLeaving(true); else onQuit(); };
 
-  useEffect(() => { if (it?.type === 'listen') { const id = setTimeout(() => say(it.w.h), 250); return () => clearTimeout(id); } }, [i, it]);
+  useEffect(() => { if (it?.type === 'listen') { const id = setTimeout(() => say(it.w.h, it.w.c), 250); return () => clearTimeout(id); } }, [i, it]);
   // The Android back button asks too, like the × button.
   useEffect(() => {
     if (!started) return;
@@ -31,14 +31,14 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit }: Props) {
   }, [started]);
   if (!it) return null;
 
-  const hz = it.type === 'hanzi' || it.type === 'listen';
+  const hz = it.w.c === 'zh' && (it.type === 'hanzi' || it.type === 'listen');
   const choose = (k: number) => {
     if (ans != null) return;
     setAns(k);
     const good = it.opts[k].ok;
     if (onAnswer(it, good)) {
       const type = it.type === 'listen' ? 'mean' : it.type;
-      setItems((a) => [...a, { w: it.w, type, opts: options(it.w, type, s.lang) }]);
+      setItems((a) => [...a, { w: it.w, type, opts: options(it.w, type, lang) }]);
     }
   };
   const next = () => { setAns(null); if (i + 1 >= items.length) onDone(); else setI(i + 1); };
@@ -56,15 +56,16 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit }: Props) {
       <View style={st.prompt}>
         {it.type === 'mean' && (<>
           <Text style={st.lbl}>{t.qMean}</Text>
-          <Text style={st.big}>{it.w.h}</Text>
-          <Pressable style={st.spk} onPress={() => say(it.w.h)}><Text style={st.spkT}>🔊 {t.listen}</Text></Pressable>
+          <Text style={[st.big, { fontSize: fit(it.w, 80) }]}>{it.w.h}</Text>
+          <Pressable style={st.spk} onPress={() => say(it.w.h, it.w.c)}><Text style={st.spkT}>🔊 {t.listen}</Text></Pressable>
         </>)}
-        {it.type === 'hanzi' && (<><Text style={st.lbl}>{t.qHanzi}</Text><Text style={st.m}>“{meaning(it.w, s.lang)}”</Text></>)}
+        {it.type === 'hanzi' && (<><Text style={st.lbl}>{t.qHanzi}</Text><Text style={st.m}>“{meaning(it.w, lang)}”</Text></>)}
         {it.type === 'listen' && (<>
           <Text style={st.lbl}>{t.qListen}</Text>
-          <Pressable style={[st.spk, { paddingVertical: 24, paddingHorizontal: 32 }]} onPress={() => say(it.w.h)}><Text style={[st.spkT, { fontSize: 18 }]}>🔊 {t.play}</Text></Pressable>
+          <Pressable style={[st.spk, { paddingVertical: 24, paddingHorizontal: 32 }]} onPress={() => say(it.w.h, it.w.c)}><Text style={[st.spkT, { fontSize: 18 }]}>🔊 {t.play}</Text></Pressable>
         </>)}
-        {it.type === 'py' && (<><Text style={st.lbl}>{t.qPy}</Text><Text style={st.big}>{it.w.h}</Text></>)}
+        {it.type === 'gap' && (<><Text style={st.lbl}>{t.qGap}</Text><Text style={st.m}>{gapped(it.w)}</Text><Text style={[st.lbl, { marginTop: 8 }]}>{exMeaning(it.w, lang)}</Text></>)}
+        {it.type === 'py' && (<><Text style={st.lbl}>{t.qPy}</Text><Text style={[st.big, { fontSize: fit(it.w, 80) }]}>{it.w.h}</Text></>)}
       </View>
 
       <View style={st.opts}>
@@ -83,7 +84,7 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit }: Props) {
       {ans != null && (
         <View style={[st.fb, { backgroundColor: good ? C.jadebg : C.badbg }]}>
           <Text style={[st.fbT, { color: good ? C.jade : C.bad }]}>{good ? t.right : t.wrong}</Text>
-          <Text style={{ color: good ? C.jade : C.bad, fontSize: 16 }}>{it.w.h}  {it.w.p} · {meaning(it.w, s.lang)}</Text>
+          <Text style={{ color: good ? C.jade : C.bad, fontSize: 16 }}>{it.w.h}  {it.w.p} · {meaning(it.w, lang)}</Text>
           <Pressable style={[S.btn, { marginTop: 12 }, good && { backgroundColor: C.jade, borderBottomColor: '#08553e' }]} onPress={next}>
             <Text style={S.btnT}>{t.cont}</Text>
           </Pressable>

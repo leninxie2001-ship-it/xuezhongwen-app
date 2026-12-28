@@ -4,32 +4,32 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Quiz } from '../../components/Quiz';
 import { UNITS } from '../../lib/data';
-import { makeItems, meaning, QType, say } from '../../lib/quiz';
+import { exMeaning, fit, lessonTypes, makeItems, meaning, say, unitTitle } from '../../lib/quiz';
 import { useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 
 export default function Lesson() {
   const unit = Number(useLocalSearchParams<{ unit: string }>().unit) || 0;
   const u = UNITS[unit];
-  const { s, t, addXP, missed, finishLesson, streakNow } = useStore();
+  const { lang, t, addXP, missed, finishLesson, streakNow } = useStore();
   const [phase, setPhase] = useState<'cards' | 'quiz' | 'result'>('cards');
   const [i, setI] = useState(0);
   const [run, setRun] = useState(0);
   const [res, setRes] = useState({ ok: 0, gain: 0, pct: 0, newUnlock: false });
   const missedSet = useMemo(() => new Set<string>(), [run]);
   const stats = useMemo(() => ({ ok: 0, gain: 0 }), [run]);
-  const items = useMemo(() => makeItems(u.words, ['mean', 'hanzi', 'listen', 'py'] as QType[], s.lang), [run, unit]);
+  const items = useMemo(() => makeItems(u.words, lessonTypes(u.c), lang), [run, unit]);
   const w = u.words[i];
 
-  useEffect(() => { if (phase === 'cards') say(w.h); }, [i, phase]);
+  useEffect(() => { if (phase === 'cards') say(w.h, u.c); }, [i, phase]);
 
   if (phase === 'quiz') return (
     <SafeAreaView style={S.screen}>
       <Stack.Screen options={{ gestureEnabled: false }} />
       <Quiz key={run} items={items} onQuit={() => router.back()}
         onAnswer={(it, good) => {
-          if (good) { if (!missedSet.has(it.w.h)) stats.ok++; stats.gain += addXP(10); return false; }
-          missedSet.add(it.w.h); missed(it.w.h); return true;
+          if (good) { if (!missedSet.has(it.w.key)) stats.ok++; stats.gain += addXP(10); return false; }
+          missedSet.add(it.w.key); missed(it.w.key); return true;
         }}
         onDone={() => {
           const pct = Math.round((stats.ok / u.words.length) * 100);
@@ -46,9 +46,9 @@ export default function Lesson() {
       <SafeAreaView style={S.screen}>
         <Stack.Screen options={{ gestureEnabled: true }} />
         <ScrollView contentContainerStyle={[S.pad, { alignItems: 'center' }]}>
-          <View style={[st.stamp, !pass && { borderColor: C.mute }]}><Text style={[st.stampT, !pass && { color: C.mute }]}>{u.words[0].h.slice(0, 1)}</Text></View>
+          <View style={[st.stamp, !pass && { borderColor: C.mute }]}><Text style={[st.stampT, !pass && { color: C.mute }]}>{u.c === 'zh' ? u.words[0].h.slice(0, 1) : pass ? '优' : '练'}</Text></View>
           <Text style={S.h2}>{t.done}</Text>
-          <Text style={S.sub}>{u.zh} · {s.lang === 'en' ? u.en : u.es}</Text>
+          <Text style={S.sub}>{unitTitle(u, lang)}</Text>
           <View style={st.stats}>
             {[[`${res.pct}%`, t.acc], [`+${res.gain}`, t.xpE], [String(streakNow()), t.streak]].map(([b, l]) => (
               <View key={l} style={st.stat}><Text style={st.statB}>{b}</Text><Text style={st.statL}>{l}</Text></View>
@@ -73,14 +73,14 @@ export default function Lesson() {
           <Text style={{ fontWeight: '800' }}>{i + 1}/{u.words.length}</Text>
         </View>
         <View style={[S.card, { flexGrow: 1, justifyContent: 'center' }]}>
-          <Text style={S.sub}>{u.zh} · {s.lang === 'en' ? u.en : u.es}</Text>
-          <Text style={st.big}>{w.h}</Text>
+          <Text style={S.sub}>{unitTitle(u, lang)}</Text>
+          <Text style={[st.big, { fontSize: fit(w, 96) }]}>{w.h}</Text>
           <Text style={st.py}>{w.p}</Text>
-          <Text style={st.mean}>{meaning(w, s.lang)}</Text>
-          <Pressable style={st.spk} onPress={() => say(w.h)}><Text style={{ fontWeight: '700' }}>🔊 {t.listen}</Text></Pressable>
-          <Pressable style={st.ex} onPress={() => say(w.ex)}>
+          <Text style={st.mean}>{meaning(w, lang)}</Text>
+          <Pressable style={st.spk} onPress={() => say(w.h, u.c)}><Text style={{ fontWeight: '700' }}>🔊 {t.listen}</Text></Pressable>
+          <Pressable style={st.ex} onPress={() => say(w.ex, u.c)}>
             <Text style={{ fontSize: 20, color: C.ink }}>{w.ex}  🔊</Text>
-            <Text style={{ color: C.mute, marginTop: 2 }}>{s.lang === 'en' ? w.xen : w.xes}</Text>
+            <Text style={{ color: C.mute, marginTop: 2 }}>{exMeaning(w, lang)}</Text>
           </Pressable>
         </View>
       </ScrollView>

@@ -1,13 +1,16 @@
 import { router } from 'expo-router';
 import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
-import { LEVELS, levelName, UNITS } from '../../lib/data';
+import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
+import { unitTitle } from '../../lib/quiz';
 import { today, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 
 export default function Learn() {
-  const { s, t, set, unlocked, bestOf } = useStore();
-  const lv = LEVELS.includes(s.level) ? s.level : 1;
-  const idx = UNITS.map((u, i) => (u.lv === lv ? i : -1)).filter((i) => i >= 0);
+  const { s, lang, t, set, unlocked, bestOf } = useStore();
+  const c = s.learn;
+  const levels = levelsOf(c);
+  const lv = levels.includes(s.levels[c]) ? s.levels[c] : 1;
+  const idx = UNITS.map((u, i) => (u.c === c && u.lv === lv ? i : -1)).filter((i) => i >= 0);
   const doneIn = idx.filter((i) => bestOf(i) != null).length;
   const wordsIn = idx.reduce((a, i) => a + UNITS[i].words.length, 0);
   const doneToday = s.last === today();
@@ -18,11 +21,11 @@ export default function Learn() {
   const header = (
     <View>
       <View style={st.lvRow}>
-        <Text style={st.lvL}>HSK</Text>
-        {LEVELS.map((l) => (
-          <Pressable key={l} onPress={() => set((x) => ({ ...x, level: l }))} accessibilityLabel={`HSK ${levelName(l)}`}
+        {c === 'zh' && <Text style={st.lvL}>HSK</Text>}
+        {levels.map((l) => (
+          <Pressable key={l} onPress={() => set((x) => ({ ...x, levels: { ...x.levels, [c]: l } }))} accessibilityLabel={levelTitle(c, l)}
             style={[st.lv, l === lv && { backgroundColor: C.red, borderColor: C.redd }]}>
-            <Text style={[st.lvT, l === lv && { color: '#fff' }]}>{levelName(l)}</Text>
+            <Text style={[st.lvT, l === lv && { color: '#fff' }]}>{levelName(c, l)}</Text>
           </Pressable>
         ))}
       </View>
@@ -30,9 +33,9 @@ export default function Learn() {
       {nextI >= 0 && (
         <View style={st.next}>
           <View style={st.nextTop}>
-            <Text style={st.nextHz}>{UNITS[nextI].words[0].h.slice(0, 1)}</Text>
+            <Text style={[st.nextHz, c !== 'zh' && { fontSize: 32 }]}>{c === 'zh' ? UNITS[nextI].words[0].h.slice(0, 1) : levelName(c, lv)}</Text>
             <View style={{ flex: 1 }}>
-              <Text style={st.nextT}>{UNITS[nextI].zh} · {s.lang === 'en' ? UNITS[nextI].en : UNITS[nextI].es}</Text>
+              <Text style={st.nextT}>{unitTitle(UNITS[nextI], lang)}</Text>
               <Text style={st.nd}>{UNITS[nextI].words.length} {t.words}</Text>
               <Text style={[st.goal, doneToday && { color: C.jade }]}>{doneToday ? `✓ ${t.goalOk} · ${dayXP} XP` : t.goalLeft}</Text>
             </View>
@@ -42,7 +45,7 @@ export default function Learn() {
           </Pressable>
         </View>
       )}
-      <Text style={S.h2}>{t.pathT(lv)}</Text>
+      <Text style={S.h2}>{t.pathT(levelTitle(c, lv))}</Text>
       <Text style={S.sub}>{t.pathS(wordsIn, idx.length, doneIn)}</Text>
     </View>
   );
@@ -63,11 +66,11 @@ export default function Learn() {
         return (
           <Pressable disabled={!open} onPress={() => router.push(`/lesson/${i}`)} style={[st.node, { marginLeft: `${off}%` }]}>
             <View style={[st.seal, open && !done && st.open, done && st.done, i === nextI && { transform: [{ scale: 1.06 }] }]}>
-              <Text style={[st.sealT, open && !done && { color: '#fff' }, done && { color: C.red }]}>{u.lv === 1 ? u.words[0].h.slice(0, 1) : u.n + 1}</Text>
+              <Text style={[st.sealT, open && !done && { color: '#fff' }, done && { color: C.red }]}>{c === 'zh' && u.lv === 1 ? u.words[0].h.slice(0, 1) : u.n + 1}</Text>
             </View>
             <View style={{ flexShrink: 1 }}>
-              <Text style={st.nt}>{u.zh} · {s.lang === 'en' ? u.en : u.es}</Text>
-              {u.lv > 1 && <Text style={st.nd} numberOfLines={1}>{u.words.slice(0, 5).map((w) => w.h).join(' ')}…</Text>}
+              <Text style={st.nt}>{unitTitle(u, lang)}</Text>
+              {(u.lv > 1 || c !== 'zh') && <Text style={st.nd} numberOfLines={1}>{u.words.slice(0, 5).map((w) => w.h).join(c === 'zh' ? ' ' : ', ')}…</Text>}
               <Text style={st.nd}>{done ? `${t.best} ${bestOf(i)}%` : open ? `${u.words.length} ${t.words}` : t.locked}</Text>
             </View>
           </Pressable>

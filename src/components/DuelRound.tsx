@@ -1,14 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { LIMIT, points, Question, ROUNDS } from '../lib/duel';
-import { label, meaning } from '../lib/quiz';
+import { exMeaning, fit, gapped, label, meaning } from '../lib/quiz';
 import { Game, lead, nextQuestion, oppOf, ptsOf, Room, Seat, sendPoints, serverNow, sum, timeUp } from '../lib/room';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
 type Props = {
   room: Room; game: Game; qs: Question[]; seat: Seat; online: boolean;
-  onAnswer: (hanzi: string, right: boolean) => void;
+  onAnswer: (key: string, right: boolean) => void;
   /** The last answer has been shown. */
   onDone: () => void;
   onQuit: () => void;
@@ -16,7 +16,7 @@ type Props = {
 
 /** One live game. Everything shown follows from the room and the server clock, so both phones stay in step. */
 export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQuit }: Props) {
-  const { t, s } = useStore();
+  const { t, lang } = useStore();
   const [now, setNow] = useState(serverNow);
   const [picks, setPicks] = useState<Record<number, number>>({}); // question -> option, -1 = time ran out
 
@@ -38,7 +38,7 @@ export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQu
     const right = k >= 0 && q.opts[k].h === q.w.h;
     setPicks((p) => ({ ...p, [shown]: k }));
     sendPoints(seat, game, points(right, start + LIMIT - serverNow()));
-    onAnswer(q.w.h, right);
+    onAnswer(q.w.key, right);
   };
 
   const asked = useRef(0);
@@ -81,10 +81,11 @@ export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQu
         </View>
       ) : (<>
         <View style={st.prompt}>
-          <Text style={st.lbl}>{q.type === 'mean' ? t.qMean : q.type === 'py' ? t.qPy : t.qHanzi}</Text>
+          <Text style={st.lbl}>{q.type === 'mean' ? t.qMean : q.type === 'py' ? t.qPy : q.type === 'gap' ? t.qGap : t.qHanzi}</Text>
           {q.type === 'hanzi'
-            ? <Text style={st.m}>“{meaning(q.w, s.lang)}”</Text>
-            : <Text style={st.big} adjustsFontSizeToFit numberOfLines={1}>{q.w.h}</Text>}
+            ? <Text style={st.m}>“{meaning(q.w, lang)}”</Text>
+            : q.type === 'gap' ? <><Text style={st.m}>{gapped(q.w)}</Text><Text style={[st.lbl, { marginTop: 8 }]}>{exMeaning(q.w, lang)}</Text></>
+            : <Text style={[st.big, { fontSize: fit(q.w, 72) }]} adjustsFontSizeToFit numberOfLines={1}>{q.w.h}</Text>}
         </View>
         <View style={st.opts}>
           {q.opts.map((o, k) => {
@@ -93,7 +94,7 @@ export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQu
             return (
               <Pressable key={o.h} testID={`opt${k}`} onPress={() => answer(k)} disabled={reveal} accessibilityRole="button"
                 style={[st.opt, ok && st.ok, no && st.no]}>
-                <Text style={[st.optT, q.type === 'hanzi' && st.optHz, ok && { color: C.jade }, no && { color: C.bad }]}>{label(o, q.type, s.lang)}</Text>
+                <Text style={[st.optT, q.type === 'hanzi' && o.c === 'zh' && st.optHz, ok && { color: C.jade }, no && { color: C.bad }]}>{label(o, q.type, lang)}</Text>
               </Pressable>
             );
           })}
@@ -102,7 +103,7 @@ export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQu
 
       <View style={st.fb} accessibilityLiveRegion="polite">
         {q && reveal && pick != null && <Text style={[st.fbT, { color: right ? C.jade : C.bad }]}>{right ? `${t.right} +${mine[shown] ?? 0}` : pick < 0 ? t.pkTime : t.wrong}</Text>}
-        {q && reveal && !right && <Text style={{ color: C.ink, fontSize: 16, textAlign: 'center' }}>{q.w.h}  {q.w.p} · {meaning(q.w, s.lang)}</Text>}
+        {q && reveal && !right && <Text style={{ color: C.ink, fontSize: 16, textAlign: 'center' }}>{q.w.h}  {q.w.p} · {meaning(q.w, lang)}</Text>}
         {!!status && <Text style={{ color: C.mute, marginTop: 4 }}>{status}</Text>}
       </View>
     </ScrollView>

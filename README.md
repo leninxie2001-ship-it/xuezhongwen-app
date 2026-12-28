@@ -1,4 +1,7 @@
-# 学中文 · Chinese learning app
+# 学中文 · Language learning app
+
+Three courses in one app, switched by tapping the title in the header: Chinese for English and Spanish speakers, and
+English and Spanish for Chinese speakers. Each course keeps its own level, lessons and missed words; XP and streak are shared.
 
 Expo (React Native) app for Android and iPhone: word paths for the new HSK, levels 1–6 (about 5,300 words; HSK 1
 in 29 themed units, the rest in lessons of 10 words) plus the first 1,648 words of the HSK 7–9 band, each word with
@@ -21,7 +24,20 @@ regenerate `src/lib/content.ts`.
 Progress is saved by lesson id. `src/lib/legacy.ts` keeps the lessons of the old HSK 2.0 course so that
 `src/lib/migrate.ts` can carry old progress over. If words move between lessons again, that needs a new migration.
 
+### English and Spanish courses
+
+`content/en1.txt` … `en6.txt` (A1, A2 Key, B1 Preliminary, B2 First, C1 Advanced, IELTS; about 2,600 words) and
+`content/es1.txt` … `es5.txt` (DELE A1 to C1; about 2,400 words), one word per line:
+`word|sounds|chinese|example|example Chinese`. A line `#zh` starts a named lesson. Spanish nouns carry their article.
+
+These are not the official exam word lists. A1 and IELTS were written for this app; the other levels reuse the words and
+example sentences of the Chinese course. Their level is an estimate: English from the CEFR level of the word (cefrpy) and
+its frequency (wordfreq), Spanish only from frequency and the HSK level. Phonetics come from eSpeak NG (British English,
+Spanish from Spain), with corrections. Spanish examples lean towards Latin American usage, which DELE accepts.
+
 ## Languages
+
+The English and Spanish courses have a Chinese interface. A phone set to Chinese opens in the English course.
 
 Spanish first: the app opens in Spanish when the phone is set to Spanish, otherwise in English (switch any
 time in the header). The home-screen name is localized through `locales/es.json` and `locales/en.json`

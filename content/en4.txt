@@ -1,0 +1,458 @@
+transfer|/ˈtrænsfɜː/|换乘|Transfer to Line 2 at the next station.|在下一站换乘二号线。
+suspend|/səˈspend/|暂停|The match was suspended because of rain.|比赛因为下雨暂停了。
+portion|/ˈpɔːʃən/|份|One portion of rice, please.|我要一份米饭。
+hygienic|/haɪˈdʒiːnɪk/|卫生|This restaurant is very hygienic.|这家饭馆很卫生。
+defeat|/dɪˈfiːt/|打败|Our team defeated them.|我们队打败了他们。
+embassy|/ˈembəsi/|使馆|He went to the embassy to get a visa.|他去使馆办签证。
+process|/ˈprəʊses/|过程|Learning is a process.|学习是一个过程。
+hang|/hæŋ/|挂|A map hangs on the wall.|墙上挂着一张地图。
+content|/ˈkɒntent/|内容|This book has rich content.|这本书的内容很丰富。
+cough|/kɒf/|咳|He coughed all night.|他昨晚咳了一夜。
+standard|/ˈstændəd/|标准|His Mandarin is very standard.|他的普通话很标准。
+reckon|/ˈrekən/|估计|I reckon he won't come.|我估计他不会来了。
+wipe|/waɪp/|擦|Please wipe the table.|请把桌子擦一下。
+actual|/ˈæktʃuːəl/|实际|The actual situation is different.|实际情况不一样。
+salary|/ˈsæləri/|工资|His salary is high.|他的工资很高。
+heartbroken|/ˈhɑːtbrəʊkən/|伤心|She's heartbroken.|她很伤心。
+friendly|/ˈfrendli/|友好|People here are friendly.|这里的人很友好。
+lobby|/ˈlɒbi/|大厅|I'll wait for you in the hotel lobby.|我在酒店大厅等你。
+purchase|/ˈpɜːtʃɪs/|购买|Tickets can be purchased online.|门票可以在网上购买。
+postpone|/pəʊstˈpəʊn/|推迟|The meeting is postponed to tomorrow.|会议推迟到明天。
+salty|/ˈsɒlti/|咸|This dish is too salty.|这个菜太咸了。
+praise|/preɪz/|表扬|The teacher praised him.|老师表扬了他。
+inn|/ɪn/|旅馆|We found a small inn.|我们找了一家小旅馆。
+nod|/nɒd/|点头|He nodded in agreement.|他点头同意了。
+deposit|/dɪˈpɒzɪt/|押金|You have to pay a deposit to rent.|租房要交押金。
+chase|/tʃeɪs/|追|The puppy is chasing a cat.|小狗在追一只猫。
+wealthy|/ˈwelθi/|富有|He was born into a wealthy family.|他出生在一个富有的家庭。
+mature|/məˈtʃʊə/|成熟|He's more mature than before.|他比以前成熟了。
+applaud|/əˈplɔːd/|鼓掌|Everyone applauded him.|大家都为他鼓掌。
+tidy|/ˈtaɪdi/|整齐|The room is tidy.|房间很整齐。
+acquaintance|/əˈkweɪntəns/|熟人|I bumped into an acquaintance on the bus.|我在车上碰到一个熟人。
+deepen|/ˈdiːpən/|加深|This trip deepened our friendship.|这次旅行加深了我们的友谊。
+project|/ˈprɒdʒekt/|项目|We're working on a new project.|我们在做一个新项目。
+psychology|/saɪˈkɒlədʒi/|心理|She studies psychology.|她学心理学。
+conference|/ˈkɒnfrəns/|大会|The conference will be held next week.|大会将于下周举行。
+data|/ˈdeɪtə/|数据|This data is very important.|这些数据很重要。
+dragon|/ˈdræɡən/|龙|This is the Year of the Dragon.|今年是龙年。
+opponent|/əˈpəʊnənt/|对手|He's my opponent.|他是我的对手。
+pronunciation|/prəˌnʌnsɪˈeɪʃən/|发音|Your pronunciation is very standard.|你的发音很标准。
+risk|/rɪsk/|风险|Investing has risks.|投资有风险。
+route|/ruːt/|路线|This is the shortest route.|这是最近的路线。
+contract|/ˈkɒntrækt/|合同|We'll sign the contract tomorrow.|我们明天签合同。
+employee|/emˈplɔɪiː/|员工|The company has fifty employees.|公司有五十名员工。
+experiment|/ɪkˈsperɪmənt/|实验|We're doing a chemistry experiment.|我们在做化学实验。
+phase|/feɪz/|阶段|The project is now in its second phase.|项目现在在第二阶段。
+medication|/ˌmedɪˈkeɪʃən/|药物|He is being treated with medication.|他正在接受药物治疗。
+upgrade|/ˌʌpˈɡreɪd/|升级|The phone system needs an upgrade.|手机系统需要升级。
+width|/wɪtθ/|宽度|Please measure the width of the table.|请量一下桌子的宽度。
+fate|/feɪt/|命运|Do you believe in fate?|你相信命运吗？
+unlimited|/ʌnˈlɪmɪtɪd/|无限|A child's imagination is unlimited.|孩子的想象力是无限的。
+enterprise|/ˈentəpraɪz/|企业|He works at a large enterprise.|他在一家大企业工作。
+bold|/bəʊld/|大胆|This is a bold idea.|这是一个大胆的想法。
+sincere|/sɪnˈsɪə/|真诚|He is sincere with his friends.|他对朋友很真诚。
+clothing|/ˈkləʊðɪŋ/|服装|This store sells women's clothing.|这家店卖女士服装。
+accommodation|/əˌkɒməˈdeɪʃən/|住宿|The school provides accommodation.|学校提供住宿。
+comprehensive|/ˌkɒmprɪˈhensɪv/|综合|This is a comprehensive course.|这是一门综合课。
+factor|/ˈfæktə/|因素|Weather is an important factor.|天气是一个重要因素。
+divorce|/dɪˈvɔːs/|离婚|They divorced last year.|他们去年离婚了。
+advance|/ədˈvɑːns/|前进|The team continued to advance.|队伍继续前进。
+withdraw|/wɪθˈdrɔː/|退出|He withdrew from the match because of injury.|他因为受伤退出了比赛。
+warehouse|/ˈweəhaʊs/|库|These goods are all kept in the warehouse.|这些货都放在库里。
+balance|/ˈbæləns/|平衡|Pay attention to work-life balance.|要注意工作和生活的平衡。
+legend|/ˈledʒənd/|传说|This is an ancient legend.|这是一个古老的传说。
+headquarters|/hedˈkwɔːtəz/|总部|The company's headquarters is in Shenzhen.|公司的总部在深圳。
+energy|/ˈenədʒi/|精力|Kids have so much energy.|孩子们的精力真旺盛。
+transport|/ˈtrænspɔːt/|运输|This company does freight transport.|这家公司做货物运输。
+profit|/ˈprɒfɪt/|利润|The company's profit rose this year.|今年公司的利润增加了。
+cherish|/ˈtʃerɪʃ/|珍惜|Cherish the life you have now.|要珍惜现在的生活。
+decorate|/ˈdekəreɪt/|装饰|We decorated the room with flowers.|我们用花装饰房间。
+revise|/rɪˈvaɪz/|修改|Please revise this essay.|请修改一下这篇文章。
+resign|/rɪˈzaɪn/|辞职|He resigned last month.|他上个月辞职了。
+invent|/ɪnˈvent/|发明|Paper was invented by the Chinese.|纸是中国人发明的。
+optimistic|/ˌɒptɪˈmɪstɪk/|乐观|She's always optimistic.|她总是很乐观。
+ton|/tʌn/|吨|This vehicle weighs two tons.|这辆车重两吨。
+thesis|/ˈθiːsɪs/|论文|I'm writing my graduation thesis.|我在写毕业论文。
+overall|/ˌəʊvəˈrɔːl/|总体|Overall, I'm satisfied.|总体来说，我很满意。
+renovate|/ˈrenəveɪt/|装修|Our home is being renovated.|我们家正在装修。
+enhance|/enˈhɑːns/|增进|Communication enhances understanding.|交流能增进了解。
+means|/miːnz/|手段|The internet is an important means of learning.|网络是重要的学习手段。
+strive|/straɪv/|奋斗|Strive for your dreams.|为理想而奋斗。
+implement|/ˈɪmplɪmənt/|实行|The company is implementing a new system.|公司实行新的制度。
+reform|/rɪˈfɔːm/|改革|China carried out economic reform.|中国进行了经济改革。
+select|/sɪˈlekt/|挑选|She is selecting a birthday present.|她在挑选生日礼物。
+province|/ˈprɒvɪns/|省份|China has many provinces.|中国有很多省份。
+donate|/dəʊˈneɪt/|捐|He donated many books to the school.|他给学校捐了很多书。
+output|/ˈaʊtpʊt/|产量|This year's fruit output is high.|今年水果的产量很高。
+symbolize|/ˈsɪmbəlaɪz/|象征|Red symbolizes good luck.|红色象征好运。
+unfavorable|/ʌnˈfeɪvərəbəl/|不利|The weather is unfavorable for the match.|天气对比赛不利。
+cupboard|/ˈkʌbəd/|柜子|The clothes are all in the cupboard.|衣服都放在柜子里。
+import|/ˈɪmpɔːt/|进口|This fruit is imported.|这些水果是进口的。
+reference|/ˈrefrəns/|参考|This book can serve as a reference.|这本书可以作为参考。
+relieve|/rɪˈliːv/|缓解|Exercise can relieve stress.|运动可以缓解压力。
+wound|/wuːnd/|伤|His wound healed quickly.|他的伤很快就好了。
+peach|/piːtʃ/|桃|This peach is very sweet.|这个桃很甜。
+submit|/səbˈmɪt/|提交|Please submit your homework before Friday.|请在周五前提交作业。
+resident|/ˈrezɪdənt/|居民|The residents of the compound all know him.|小区的居民都认识他。
+flexible|/ˈfleksɪbəl/|灵活|His working hours are flexible.|他的工作时间很灵活。
+tail|/teɪl/|尾巴|The puppy is wagging its tail.|小狗摇着尾巴。
+prompt|/prɒmpt/|促使|This prompted him to change his mind.|这件事促使他改变了主意。
+browse|/braʊz/|浏览|I'm browsing the news.|我在浏览新闻。
+pear|/peə/|梨|This pear is very sweet.|这个梨很甜。
+underground|/ˌʌndəˈɡraʊnd/|地下|The parking lot is on the second underground floor.|停车场在地下二层。
+housework|/ˈhaʊswɜːk/|家务|We do housework together.|我们一起做家务。
+shorten|/ˈʃɔːtən/|缩短|The new road shortened the trip.|新路缩短了时间。
+scissors|/ˈsɪsəz/|剪刀|Please give me the scissors.|请把剪刀给我。
+pedestrian|/pəˈdestrɪən/|行人|Pedestrians should use the sidewalk.|行人要走人行道。
+beginner|/bɪˈɡɪnə/|初级|I'm taking beginner Chinese.|我在上初级汉语课。
+hardware|/ˈhɑːdweə/|硬件|The computer hardware needs an upgrade.|电脑硬件需要升级。
+cucumber|/ˈkjuːkʌmbə/|黄瓜|I want to eat cucumber salad.|我想吃凉拌黄瓜。
+diligent|/ˈdɪlɪdʒənt/|勤奋|She's a diligent student.|她是个勤奋的学生。
+naughty|/ˈnɔːti/|调皮|This child is naughty.|这个孩子很调皮。
+oh|/əʊ/|哦|Oh, so that's how it is!|哦，原来是这样！
+client|/klaɪənt/|客户|I have to meet a client today.|我今天要见一个客户。
+deputy|/ˈdepjuːti/|副|He's the deputy manager.|他是副经理。
+community|/kəˈmjuːnɪti/|社区|Our community has a park.|我们社区有一个公园。
+theme|/θiːm/|主题|The theme of this conference is environmental protection.|这次会议的主题是环保。
+sensitive|/ˈsensɪtɪv/|敏感|This is a sensitive topic.|这是一个敏感的话题。
+burden|/ˈbɜːdən/|负担|Children's study burden is too heavy.|孩子的学习负担太重了。
+excessive|/ɪkˈsesɪv/|过度|Excessive fatigue is bad for your health.|过度疲劳对身体不好。
+user|/ˈjuːzə/|用户|This app has many users.|这个应用有很多用户。
+gaze|/ɡeɪz/|目光|Her gaze is gentle.|她的目光很温柔。
+pancake|/ˈpæŋkeɪk/|饼|I ate a pancake this morning.|早上我吃了一张饼。
+update|/ˈʌpdeɪt/|更新|My phone needs a system update.|我的手机需要更新系统。
+recycle|/rɪˈsaɪkəl/|回收|Plastic bottles can be recycled.|塑料瓶可以回收。
+certificate|/səˈtɪfɪkət/|证书|He got his HSK certificate.|他拿到了HSK证书。
+metaphor|/ˈmetəfɔː/|比喻|That's a great metaphor.|这是一个很好的比喻。
+thickness|/ˈθɪknəs/|厚度|The thickness of the ice is ten centimetres.|冰的厚度有十厘米。
+questionnaire|/ˌkwestʃəˈneə/|问卷|Please fill in a questionnaire for me.|请帮我填一份问卷。
+volunteer|/ˌvɒlənˈtɪə/|志愿者|He is a volunteer at the hospital.|他在医院当志愿者。
+scan|/skæn/|扫描|Please scan this document.|请把这份文件扫描一下。
+soil|/sɔɪl/|土壤|The soil here is fertile.|这里的土壤很肥沃。
+master|/ˈmɑːstə/|师父|The master taught him to make furniture.|师父教他做家具。
+equal|/ˈiːkwəl/|平等|Men and women are equal.|男女平等。
+pitiful|/ˈpɪtifəl/|可怜|This puppy is so pitiful.|这只小狗真可怜。
+obedient|/əʊˈbiːdɪənt/|听话|This child is very obedient.|这个孩子很听话。
+nerve|/nɜːv/|神经|His nerves are too tense.|他的神经太紧张了。
+spare|/speə/|备用|There's a spare tyre in the car.|车里有一个备用轮胎。
+wolf|/wʊlf/|狼|There are wolves in the mountains.|山里有狼。
+browser|/ˈbraʊzə/|浏览器|Please open the page in a browser.|请用浏览器打开网页。
+loan|/ləʊn/|贷款|He took a bank loan to buy a home.|他向银行贷款买房。
+stock|/stɒk/|股票|He bought some stocks.|他买了一些股票。
+revolution|/ˌrevəˈluːʃən/|革命|This is a technological revolution.|这是一场技术革命。
+object|/ˈɒbdʒɪkt/|物体|This object is heavy.|这个物体很重。
+core|/kɔː/|核心|This is the core of the problem.|这是问题的核心。
+compensate|/ˈkɒmpənseɪt/|赔偿|You have to compensate me for my loss.|你得赔偿我的损失。
+manufacturer|/ˌmænjuːˈfæktʃərə/|厂家|You can contact the manufacturer directly.|你可以直接联系厂家。
+weaken|/ˈwiːkən/|减弱|The wind is weakening.|风力正在减弱。
+motherland|/ˈmʌðɜːlənd/|祖国|I love my motherland.|我爱我的祖国。
+quarrel|/ˈkwɒrəl/|争吵|They quarrel over trifles.|他们为小事争吵。
+uneasy|/ʌˈniːzi/|不安|He feels uneasy.|他心里很不安。
+imitate|/ˈɪmɪteɪt/|模仿|Kids like to imitate adults.|孩子喜欢模仿大人。
+vitality|/vaɪˈtælɪti/|生命力|This plant has great vitality.|这种植物的生命力很强。
+authentic|/ɔːˈθentɪk/|地道|This is authentic Beijing food.|这是地道的北京菜。
+obey|/əʊˈbeɪ/|服从|Soldiers must obey orders.|士兵要服从命令。
+farmland|/ˈfɑːmlənd/|农田|The train passes vast farmland.|火车经过大片农田。
+transparent|/trænˈspærənt/|透明|This box is transparent.|这个盒子是透明的。
+mock|/mɒk/|模拟|There's a mock exam tomorrow.|明天有一次模拟考试。
+rainbow|/ˈreɪnbəʊ/|彩虹|A rainbow appeared after the rain.|雨后出现了彩虹。
+moonlight|/ˈmuːnlaɪt/|月光|Moonlight shone into the room.|月光照进了房间。
+vinegar|/ˈvɪnɪɡə/|醋|Add some vinegar to your dumplings.|吃饺子要放点儿醋。
+throat|/θrəʊt/|嗓子|My throat hurts.|我嗓子疼。
+contemporary|/kənˈtempərəri/|当代|I like contemporary art.|我喜欢当代艺术。
+wheat|/wiːt/|小麦|A lot of wheat is grown in the north.|北方种很多小麦。
+eyebrow|/ˈaɪbraʊ/|眉毛|She has beautiful eyebrows.|她的眉毛很漂亮。
+modest|/ˈmɒdɪst/|谦虚|He's modest and never arrogant.|他很谦虚，从不骄傲。
+melody|/ˈmelədi/|曲|He wrote the melody of this song.|这首歌的曲是他写的。
+pessimistic|/ˌpesɪˈmɪstɪk/|悲观|Don't be so pessimistic.|别那么悲观。
+socialize|/ˈsəʊʃəlaɪz/|交际|She's very good at socializing.|她很会交际。
+microphone|/ˈmaɪkrəfəʊn/|麦克风|Please speak into the microphone.|请对着麦克风说话。
+stingy|/ˈstɪndʒi/|小气|He's too stingy.|他太小气了。
+impatient|/ɪmˈpeɪʃənt/|不耐烦|He got impatient waiting.|他等得不耐烦了。
+benefit|/ˈbenɪfɪt/|益处|Reading has many benefits.|读书有很多益处。
+drought|/draʊt/|旱灾|There was a drought here this year.|今年这里发生了旱灾。
+dense|/dens/|密|This forest is dense.|这片树林很密。
+infect|/ɪnˈfekt/|感染|The wound got infected.|伤口感染了。
+progress|/ˈprəʊgres/|进展|Work is progressing smoothly.|工作进展得很顺利。
+comment|/ˈkɒment/|评论|Everyone is commenting on this movie.|大家都在评论这部电影。
+blossom|/ˈblɒsəm/|花朵|Spring blossoms are beautiful.|春天的花朵真美。
+elegance|/ˈelɪɡəns/|气质|She has an air of elegance.|她的气质很好。
+supervisor|/ˈsuːpəvaɪzə/|导师|My supervisor is strict with me.|我的导师对我要求很严。
+barrier|/ˈbærɪə/|障碍|Language is no longer a barrier.|语言不再是障碍。
+originally|/əˈrɪdʒɪnəli/|原先|Originally this was farmland.|原先这里是一片田地。
+draft|/drɑːft/|稿子|I haven't finished my draft yet.|我的稿子还没写完。
+assess|/əˈses/|评估|We need to assess the risks.|我们需要评估风险。
+shark|/ʃɑːk/|鲨鱼|I saw sharks at the aquarium.|我在水族馆看到了鲨鱼。
+pneumonia|/njuːˈməʊnɪə/|肺炎|He got pneumonia and was hospitalized.|他得了肺炎，住院了。
+chaotic|/keɪˈɒtɪk/|混乱|The scene was chaotic.|现场一片混乱。
+hint|/hɪnt/|提示|Give me a hint.|给我一点提示吧。
+supervise|/ˈsuːpəvaɪz/|监督|The teacher supervises the students' exam.|老师监督学生考试。
+encounter|/ɪŋˈkaʊntə/|遭遇|He encountered many difficulties.|他遭遇了很多困难。
+prick|/prɪk/|扎|My hand got pricked by a needle.|手被针扎了一下。
+expectation|/ɪkspɪkˈteɪʃən/|期望|My parents have high expectations of me.|父母对我期望很高。
+peel|/piːl/|皮|Do you peel apples before eating?|吃苹果要不要去皮？
+inspect|/ɪnˈspekt/|考察|Experts came here to inspect.|专家来这里考察。
+finance|/ˈfaɪnæns/|财务|She works in the finance department.|她在财务部工作。
+potential|/pəˈtenʃəl/|潜力|This child has great potential.|这个孩子很有潜力。
+impulsive|/ɪmˈpʌlsɪv/|冲动|Don't be so impulsive.|别太冲动。
+impartial|/ɪmˈpɑːʃəl/|公正|The judge is very impartial.|法官很公正。
+harmonious|/hɑːˈməʊnɪəs/|和谐|We should build a harmonious society.|我们要建设和谐社会。
+sewage|/ˈsuːɪdʒ/|污水|Factories can't discharge sewage at will.|工厂不能随便排放污水。
+massage|/ˈmæsɑːʒ/|按摩|A shoulder massage will make you feel better.|按摩一下肩膀会舒服些。
+merge|/mɜːdʒ/|合并|The two companies merged.|两家公司合并了。
+inflammation|/ɪnflæˈmeɪʃən/|炎症|This medicine treats inflammation.|这种药可以治疗炎症。
+deceive|/dɪˈsiːv/|欺骗|He deceived me.|他欺骗了我。
+dye|/daɪ/|染|She dyed her hair red.|她把头发染成了红色。
+dock|/dɒk/|码头|The ship is at the dock.|船停在码头。
+appraisal|/əˈpreɪzəl/|鉴定|This antique needs an appraisal.|这件古董需要鉴定。
+desire|/dɪˈzaɪə/|欲望|Human desires are endless.|人的欲望是无穷的。
+plot|/plɒt/|情节|The novel's plot is complicated.|这部小说的情节很复杂。
+convert|/kənˈvɜːt/|转换|You can convert the file format.|你可以转换文件格式。
+blend|/blend/|融合|This city blends Eastern and Western cultures.|这座城市融合了东西方文化。
+genius|/ˈdʒiːnɪəs/|天才|He's a musical genius.|他是一个音乐天才。
+version|/ˈvɜːʃən/|版本|This is the latest version of the software.|这是软件的最新版本。
+poisonous|/ˈpɔɪzənəs/|毒|This kind of snake is poisonous.|这种蛇有毒。
+disturb|/dɪˈstɜːb/|干扰|Don't disturb my work.|别干扰我工作。
+inherit|/ɪnˈherɪt/|继承|He inherited his father's company.|他继承了父亲的公司。
+recruit|/rɪˈkruːt/|招|This company is recruiting.|这家公司在招人。
+overlook|/ˌəʊvəˈlʊk/|忽略|Don't overlook these details.|别忽略这些细节。
+immunity|/ɪˈmjuːnɪti/|免疫|More exercise boosts immunity.|多运动可以提高免疫力。
+preliminary|/prɪˈlɪmɪnəri/|初步|We reached a preliminary agreement.|我们达成了初步协议。
+designate|/ˈdezɪɡneɪt/|指定|Please park in the designated area.|请在指定地点停车。
+fulfil|/fʊlˈfɪl/|履行|You must fulfil the contract.|你要履行合同。
+spray|/spreɪ/|喷|She sprayed some water on the flowers.|她给花喷了点儿水。
+recognition|/ˌrekəɡˈnɪʃən/|认可|His work earned everyone's recognition.|他的工作得到了大家的认可。
+heritage|/ˈherɪtɪdʒ/|遗产|The Great Wall is a World Cultural Heritage site.|长城是世界文化遗产。
+kneel|/niːl/|跪|He knelt down to propose.|他跪下来求婚。
+helper|/ˈhelpə/|助手|He's a great helper to me.|他是我的好助手。
+exception|/ɪkˈsepʃən/|例外|Everyone must come, no exceptions.|每个人都要来，没有例外。
+injection|/ɪnˈdʒekʃən/|针|The nurse gave me an injection.|护士给我打了一针。
+devote|/dɪˈvəʊt/|奉献|She devoted her life to education.|她把一生奉献给了教育。
+outskirts|/ˈaʊtskɜːts/|郊外|We're going to the outskirts this weekend.|周末我们去郊外玩儿。
+exquisite|/ɪkˈskwɪsɪt/|精美|This is an exquisite gift.|这是一件精美的礼物。
+undoubtedly|/ʌnˈdaʊtɪdli/|无疑|This is undoubtedly good news.|这无疑是个好消息。
+ambassador|/əmˈbæsədə/|大使|The ambassador attended the evening party.|大使出席了晚会。
+syllable|/ˈsɪləbəl/|音节|"Zhōngguó" has two syllables.|“中国”有两个音节。
+patent|/ˈpeɪtənt/|专利|He applied for a patent.|他申请了一项专利。
+restrain|/rɪˈstreɪn/|约束|The law restrains everyone's behaviour.|法律约束着每个人的行为。
+mend|/mend/|补|The shirt is torn, I'll mend it.|衣服破了，我来补一下。
+dispute|/dɪˈspjuːt/|纠纷|They had a dispute over money.|他们因为钱发生了纠纷。
+vitamin|/ˈvɪtəmɪn/|维生素|Fruit has lots of vitamins.|水果里有很多维生素。
+supply|/səˈplaɪ/|供应|The market has an ample supply of vegetables.|市场上蔬菜供应充足。
+eyesight|/ˈaɪsaɪt/|视力|He has good eyesight.|他的视力很好。
+noble|/ˈnəʊbəl/|高尚|He's a person of noble character.|他是一个品德高尚的人。
+pearl|/pɜːl/|珍珠|She's wearing a pearl necklace.|她戴着一条珍珠项链。
+instinct|/ˈɪnstɪŋkt/|本能|Protecting children is a mother's instinct.|保护孩子是母亲的本能。
+stick|/stɪk/|棍|He is holding a wooden stick.|他手里拿着一根木棍。
+god|/ɡɒd/|神|The ancients believed there were gods in the mountains.|古人相信山里有神。
+flash|/flæʃ/|闪|There was a flash in the sky, then thunder.|天上闪了一下，接着打雷了。
+comparatively|/kəmˈpærətɪvli/|较为|This method is comparatively simple.|这种方法较为简单。
+conceal|/kənˈsiːl/|隐藏|He concealed his true thoughts.|他隐藏了自己的真实想法。
+underwear|/ˌʌndəˈweə/|内衣|Underwear should be washed separately.|内衣应该分开洗。
+minister|/ˈmɪnɪstə/|大臣|The emperor summoned his ministers.|皇帝召见了大臣。
+equip|/ɪˈkwɪp/|配备|The classroom is equipped with computers.|教室配备了电脑。
+density|/ˈdensɪti/|密度|This city has a high population density.|这个城市人口密度很高。
+mainstream|/ˈmeɪnstriːm/|主流|This is the mainstream view now.|这是现在的主流观点。
+feedback|/ˈfiːdbæk/|反馈|Thanks for your feedback.|谢谢你的反馈。
+setback|/ˈsetbæk/|挫折|Don't give up when you hit a setback.|遇到挫折不要放弃。
+breed|/briːd/|培育|Scientists bred a new variety.|科学家培育了新品种。
+demolish|/dɪˈmɒlɪʃ/|拆除|That old building has been demolished.|那座旧楼已经拆除了。
+correspond|/ˌkɒrɪˈspɒnd/|对应|These two words correspond in meaning.|这两个词意思对应。
+compress|/kəmˈpres/|压缩|Please compress the file before sending.|请把文件压缩一下再发。
+unwell|/ʌnˈwel/|不适|If you feel unwell, stop the medicine at once.|如果感到不适，请马上停药。
+humid|/ˈhjuːmɪd/|潮湿|Summers in the south are humid.|南方的夏天很潮湿。
+earring|/ˈɪərɪŋ/|耳环|She's wearing a pair of gold earrings.|她戴着一对金耳环。
+verbal|/ˈvɜːbəl/|口头|We only have a verbal agreement.|我们只是口头约定。
+trainee|/ˈtreɪniː/|学员|This class has ten trainees.|这个班有十名学员。
+simplify|/ˈsɪmplɪfaɪ/|简化|We need to simplify the procedures.|我们要简化手续。
+flaw|/flɔː/|漏洞|This software has a security flaw.|这个软件有安全漏洞。
+superb|/suːˈpɜːb/|高超|His cooking skills are superb.|他的厨艺很高超。
+grand|/ɡrænd/|宏大|This is a grand plan.|这是一个宏大的计划。
+converse|/ˈkɒnvɜːs/|交谈|They converse in English.|他们用英语交谈。
+orchid|/ˈɔːkɪd/|兰花|Grandma grows a few pots of orchids.|奶奶养了几盆兰花。
+astronomy|/əˈstrɒnəmi/|天文|He's very interested in astronomy.|他对天文很感兴趣。
+millimetre|/ˈmɪlɪmiːtə/|毫米|One centimetre equals ten millimetres.|一厘米等于十毫米。
+sweep|/swiːp/|清扫|Workers sweep the streets every day.|工人每天清扫街道。
+ease|/iːz/|缓和|The atmosphere gradually eased.|气氛慢慢缓和了。
+threaten|/ˈθretən/|恐吓|Someone called to threaten him.|有人打电话恐吓他。
+leak|/liːk/|泄露|Don't leak this secret.|别泄露这个秘密。
+reward|/rɪˈwɔːd/|奖赏|This is a reward for your hard work.|这是对你努力的奖赏。
+sharp|/ʃɑːp/|锋利|This knife is very sharp.|这把刀很锋利。
+trace|/treɪs/|踪迹|The police can't find any trace of him.|警察找不到他的踪迹。
+evolve|/ɪˈvɒlv/|演变|Chinese characters evolved from pictures.|汉字是从图画演变来的。
+luxurious|/lʌɡˈʒʊərɪəs/|豪华|This hotel is extremely luxurious.|这家酒店非常豪华。
+protest|/ˈprəʊtest/|抗议|Many people are protesting in the street.|很多人在街上抗议。
+honourable|/ˈɒnərəbəl/|光荣|Being a teacher is an honourable thing.|当老师是一件光荣的事。
+criminal|/ˈkrɪmɪnəl/|罪犯|The police caught the criminal.|警察抓住了罪犯。
+tender|/ˈtendə/|嫩|This meat is very tender.|这块肉很嫩。
+counter|/ˈkaʊntə/|柜台|Please pay at the counter.|请到柜台付钱。
+considerate|/kənˈsɪdərət/|体贴|He's very considerate to his wife.|他对妻子很体贴。
+shiver|/ˈʃɪvə/|发抖|Shivering from the cold.|冷得发抖。
+vibrate|/vaɪˈbreɪt/|振动|The phone is vibrating.|手机在振动。
+secondary|/ˈsekəndəri/|次要|This is a secondary issue.|这是次要的问题。
+sneeze|/sniːz/|打喷嚏|I have a cold and keep sneezing.|我感冒了，一直打喷嚏。
+comb|/kəʊm/|梳子|My comb is missing.|我的梳子不见了。
+coward|/kaʊəd/|胆小鬼|Don't be a coward!|别做胆小鬼！
+riddle|/ˈrɪdəl/|谜语|Let me give you a riddle.|我给你出个谜语。
+decline|/dɪˈklaɪn/|衰退|The economy went into a decline.|经济出现了衰退。
+outline|/ˈaʊtlaɪn/|提纲|Write an outline before writing an essay.|写文章前先写提纲。
+punctuation|/ˌpʌŋktʃuːˈeɪʃən/|标点|Don't forget punctuation.|别忘了写标点。
+smash|/smæʃ/|砸|He accidentally smashed a bowl.|他不小心砸了一个碗。
+alliance|/əˈlaɪəns/|联盟|Several countries formed an alliance.|几个国家组成了联盟。
+sacrifice|/ˈsækrɪfaɪs/|牺牲|Our parents sacrificed a lot for us.|父母为我们牺牲了很多。
+rocket|/ˈrɒkɪt/|火箭|The rocket launched successfully.|火箭发射成功了。
+tumour|/ˈtjuːmə/|肿瘤|The doctor found a tumour.|医生发现了一个肿瘤。
+roar|/rɔː/|吼|The tiger let out a roar.|老虎吼了一声。
+lawsuit|/ˈlɔːsuːt/|诉讼|They filed a lawsuit.|他们提起了诉讼。
+trial|/traɪəl/|审判；试验|The criminal was put on trial.|罪犯受到了审判。
+torment|/ˈtɔːment/|折磨|This illness tormented him for years.|这个病折磨了他很多年。
+judiciary|/dʒuːˈdɪʃəri/|司法|He works in the judiciary.|他在司法部门工作。
+missile|/ˈmɪsaɪl/|导弹|This is a missile.|这是一枚导弹。
+temptation|/tempˈteɪʃən/|诱惑|He resisted the temptation.|他抵制住了诱惑。
+clinical|/ˈklɪnɪkəl/|临床|He has many years of clinical experience.|他有多年的临床经验。
+violate|/ˈvaɪəleɪt/|侵犯|Don't violate others' privacy.|不要侵犯别人的隐私。
+nest|/nest/|窝|There's a bird's nest in the tree.|树上有一个鸟窝。
+villa|/ˈvɪlə/|别墅|He bought a villa by the sea.|他在海边买了一座别墅。
+bully|/ˈbʊlɪ/|欺负|Don't bully younger students.|不要欺负小同学。
+legitimate|/ləˈdʒɪtɪmət/|正当|This is a legitimate request.|这是正当的要求。
+struggle|/ˈstrʌɡəl/|挣扎|He struggled desperately in the water.|他在水里拼命挣扎。
+fiber|/ˈfaɪbə/|纤维|Vegetables have lots of fiber.|蔬菜里有很多纤维。
+guarantee|/ˌɡærənˈtiː/|担保|I guarantee he's a good person.|我担保他是个好人。
+conspiracy|/kənˈspɪrəsi/|阴谋|This is a conspiracy.|这是一个阴谋。
+pound|/paʊnd/|磅；英镑|This box weighs twenty pounds.|这个箱子重二十磅。
+betray|/bɪˈtreɪ/|背叛|He betrayed his friend.|他背叛了朋友。
+corruption|/kəˈrʌpʃən/|腐败|The government must fight corruption.|政府要反对腐败。
+tunnel|/ˈtʌnəl/|隧道|The train went through the tunnel.|火车穿过了隧道。
+sponsor|/ˈspɒnsə/|赞助|This company sponsored the competition.|这家公司赞助了比赛。
+dignity|/ˈdɪɡnɪti/|尊严|Everyone has dignity.|每个人都有尊严。
+artery|/ˈɑːtəri/|动脉|The heart pumps blood into the arteries.|心脏把血液送进动脉。
+demon|/ˈdiːmən/|魔鬼|There's a demon in the story.|故事里有一个魔鬼。
+surrender|/səˈrendə/|投降|The enemy surrendered.|敌人投降了。
+cushion|/ˈkʊʃən/|垫|Put a cushion on the chair.|椅子上垫一个垫子。
+worsen|/ˈwɜːsən/|恶化|The illness has worsened.|病情恶化了。
+terminate|/ˈtɜːmɪneɪt/|终止|The contract was terminated.|合同终止了。
+interfere|/ˌɪntəˈfɪə/|干涉|Don't interfere in my private affairs.|别干涉我的私事。
+manipulate|/məˈnɪpjʊleɪt/|操纵|He's manipulating all this behind the scenes.|他在背后操纵这一切。
+vomit|/ˈvɒmɪt/|呕吐|He's carsick and keeps vomiting.|他晕车，一直呕吐。
+plaintiff|/ˈpleɪntɪf/|原告|The plaintiff demands compensation.|原告要求赔偿。
+coma|/ˈkəʊmə/|昏迷|He was in a coma for three days.|他昏迷了三天。
+conscience|/ˈkɒnʃəns/|良心|Act according to your conscience.|做事要凭良心。
+tolerate|/ˈtɒləreɪt/|容忍|I can't tolerate this behaviour.|我不能容忍这种行为。
+insult|/ˈɪnsʌlt/|侮辱|You can't insult others.|你不能侮辱别人。
+flame|/fleɪm/|火焰|The flames are getting bigger.|火焰越来越大。
+radar|/ˈreɪdɑː/|雷达|The plane appeared on the radar.|飞机出现在雷达上。
+compromise|/ˈkɒmprəmaɪz/|妥协|Both sides finally compromised.|双方最后妥协了。
+glare|/ɡleə/|瞪|She glared at me angrily.|她生气地瞪了我一眼。
+condemn|/kənˈdem/|谴责|Everyone condemns this behaviour.|大家谴责这种行为。
+regime|/reɪˈʒiːm/|政权|A new regime was established.|新政权成立了。
+false|/fɒls/|虚假|This is a false advertisement.|这是一条虚假广告。
+lick|/lɪk/|舔|The puppy licked my hand.|小狗舔了舔我的手。
+ignorant|/ˈɪɡnərənt/|无知|Don't mock others for being ignorant.|不要嘲笑别人无知。
+banner|/ˈbænə/|旗帜|The banner flutters in the wind.|旗帜在风中飘扬。
+navigation|/ˌnævɪˈɡeɪʃən/|导航|I use my phone for navigation when driving.|开车时我用手机导航。
+triangle|/ˈtraɪæŋɡəl/|三角|This is a triangle.|这是一个三角形。
+treaty|/ˈtriːti/|条约|The two countries signed a peace treaty.|两国签订了和平条约。
+witness|/ˈwɪtnəs/|目睹|I witnessed this with my own eyes.|我亲眼目睹了这件事。
+quote|/kwəʊt/|引用|He quoted a famous saying in his article.|他在文章中引用了一句名言。
+cheat|/tʃiːt/|作弊|Cheating on exams is wrong.|考试作弊是不对的。
+anatomy|/əˈnætəmi/|解剖|Medical students must study anatomy.|医学生要学习解剖。
+appeal|/əˈpiːl/|呼吁|They appeal to everyone to protect animals.|他们呼吁大家保护动物。
+chop|/tʃɒp/|劈|He's chopping wood in the yard.|他在院子里劈柴。
+collapse|/kəˈlæps/|塌|The house collapsed.|房子塌了。
+probe|/prəʊb/|探测|Scientists are probing Mars.|科学家在探测火星。
+dawn|/dɔːn/|黎明|We set out at dawn.|我们黎明时出发。
+ponder|/ˈpɒndə/|琢磨|I pondered it a long time and still didn't get it.|我琢磨了很久也没想明白。
+territory|/ˈterɪtəri/|领土|Every country protects its territory.|每个国家都保护自己的领土。
+leap|/liːp/|飞跃|Technology has made great leaps.|科技有了飞跃的发展。
+suppress|/səˈpres/|压制|Don't suppress others' opinions.|不要压制别人的意见。
+overthrow|/ˌəʊvəˈθrəʊ/|推翻|The people overthrew the old government.|人民推翻了旧政府。
+rub|/rʌb/|揉|Don't rub your eyes.|别揉眼睛。
+offend|/əˈfend/|得罪|I don't want to offend anyone.|我不想得罪任何人。
+grim|/ɡrɪm/|严峻|The situation is grim.|形势很严峻。
+relief|/rɪˈliːf/|救济；宽慰|The government provides relief to disaster victims.|政府救济受灾群众。
+sail|/seɪl/|航行|The ship is sailing at sea.|船在海上航行。
+fierce|/fɪəs/|凶恶|That dog looks fierce.|那只狗看起来很凶恶。
+veteran|/ˈvetərən/|资深|He's a veteran journalist.|他是一位资深记者。
+seal|/siːl/|密封|Seal the jar tightly.|把罐子密封好。
+scar|/skɑː/|疤|He has a scar on his face.|他脸上有一道疤。
+consciousness|/ˈkɒnʃəsnəs/|知觉|He lost consciousness.|他失去了知觉。
+keen|/kiːn/|敏锐|He has keen powers of observation.|他的观察力很敏锐。
+parallel|/ˈpærəlel/|平行|These two lines are parallel.|这两条线是平行的。
+waterfall|/ˈwɔːtəfɔːl/|瀑布|This waterfall is spectacular.|这个瀑布很壮观。
+twinkle|/ˈtwɪŋkəl/|闪烁|Stars twinkle in the sky.|星星在天上闪烁。
+picky|/ˈpɪki/|挑剔|He's picky about food.|他吃东西很挑剔。
+hammer|/ˈhæmə/|锤|Use a hammer to drive the nail in.|用锤子把钉子钉进去。
+lease|/liːs/|租赁|They leased an office.|他们租赁了一间办公室。
+commander|/kəˈmɑːndə/|司令|He's the army's commander.|他是军队的司令。
+antique|/ænˈtiːk/|古董|This vase is an antique.|这个花瓶是古董。
+willful|/ˈwɪlfəl/|任性|This child is very willful.|这个孩子很任性。
+absurd|/əbˈsɜːd/|荒谬|This idea is absurd.|这个想法太荒谬了。
+decisive|/dɪˈsaɪsɪv/|果断|He's very decisive.|他做事很果断。
+stiff|/stɪf/|僵硬|I sat too long and my legs went stiff.|我坐太久，腿都僵硬了。
+layout|/ˈleɪaʊt/|布局|This house has a good layout.|这个房子的布局很好。
+canyon|/ˈkænɪən/|峡谷|This canyon is very deep.|这个峡谷很深。
+refute|/rɪˈfjuːt/|反驳|He immediately refuted my point.|他马上反驳了我的观点。
+extract|/ɪkˈstrækt/|开采|Oil is extracted here.|这里开采石油。
+affectionate|/əˈfekʃənət/|亲热|The two of them are very affectionate.|他们俩很亲热。
+ambiguous|/æmˈbɪɡjuːəs/|暧昧|Their relationship is ambiguous.|他们的关系很暧昧。
+pulse|/pʌls/|脉搏|The doctor is taking his pulse.|医生在量他的脉搏。
+immortal|/ɪˈmɔːtəl/|神仙|He lives like an immortal (a carefree life).|他过着神仙一样的生活。
+reverse|/rɪˈvɜːs/|颠倒|You reversed the order.|你把顺序颠倒了。
+elaborate|/ɪˈlæbəreɪt/|阐述|Please elaborate on your view.|请阐述一下你的观点。
+abolish|/əˈbɒlɪʃ/|废除|This rule has been abolished.|这条规定已经废除了。
+spouse|/spaʊs/|配偶|Please fill in your spouse's name.|请填写配偶的姓名。
+openly|/ˈəʊpənli/|公然|He openly broke the rules.|他公然违反规定。
+pedal|/ˈpedəl/|蹬|He pedals the bike hard.|他用力蹬自行车。
+whistle|/ˈwɪsəl/|哨|The referee blew the whistle.|裁判吹了一声哨。
+diploma|/dɪˈpləʊmə/|文凭|He got his college diploma.|他拿到了大学文凭。
+exploit|/ˈeksplɔɪt/|剥削|Workers shouldn't be exploited.|工人不应该被剥削。
+dissolve|/dɪˈsɒlv/|溶解|The sugar dissolved in the water.|糖在水里溶解了。
+powder|/ˈpaʊdə/|粉末|Grind the medicine into powder.|把药磨成粉末。
+carve|/kɑːv/|雕刻|This is a Buddha statue carved from wood.|这是木头雕刻的佛像。
+sovereignty|/ˈsɒvərɪnti/|主权|Every country has sovereignty.|每个国家都有主权。
+diarrhoea|/ˌdaɪəˈrɪə/|腹泻|He ate something bad and got diarrhoea.|他吃坏了东西，腹泻了。
+revival|/rɪˈvaɪvəl/|复兴|This is an era of national revival.|这是一个民族复兴的时代。
+diesel|/ˈdiːzəl/|柴油|This truck runs on diesel.|这辆卡车用柴油。
+brag|/bræɡ/|吹牛|Don't listen to his bragging.|别听他吹牛。
+petal|/ˈpetəl/|花瓣|The ground is covered with petals.|地上落满了花瓣。
+bow|/baʊ/|鞠躬|The students bow to the teacher.|学生向老师鞠躬。
+insignificant|/ˌɪnsɪɡˈnɪfɪkənt/|微不足道|This little thing is insignificant.|这点小事微不足道。
+specialty|/ˈspeʃəlti/|专长|Her specialty is translation.|她的专长是翻译。
+flyer|/flaɪə/|传单|He's handing out flyers on the street.|他在街上发传单。
+cast|/kɑːst/|铸造|This bell is cast from bronze.|这口钟是用铜铸造的。
+soak|/səʊk/|浸泡|Soak the beans overnight.|把豆子浸泡一夜。
+chew|/tʃuː/|咀嚼|Chew your food slowly.|吃饭要慢慢咀嚼。
+shrug|/ʃrʌɡ/|耸|He shrugged.|他耸了耸肩。
+perseverance|/ˌpɜːsɪˈvɪərəns/|毅力|Learning a language takes perseverance.|学语言需要毅力。
+hasty|/ˈheɪsti/|仓促|This decision was too hasty.|这个决定太仓促了。
+urge|/ɜːdʒ/|督促|The teacher urges us to finish our homework.|老师督促我们完成作业。
+overlap|/ˌəʊvəˈlæp/|重叠|The two meetings overlap.|这两个会议时间重叠了。
+metabolism|/məˈtæbəlɪzəm/|新陈代谢|Exercise speeds up metabolism.|运动可以加快新陈代谢。
+deviation|/ˌdiːvɪˈeɪʃən/|偏差|The data has some deviations.|数据有一些偏差。
+fisherman|/ˈfɪʃəmən/|渔民|The fishermen went to sea early.|渔民一早就出海了。
+deficit|/ˈdefɪsɪt/|赤字|The government has a budget deficit.|政府出现了财政赤字。
+faintly|/ˈfeɪntli/|隐约|I faintly heard someone calling me.|我隐约听到有人在叫我。
+clumsy|/ˈklʌmzi/|笨拙|His movements are a bit clumsy.|他的动作有点笨拙。
+sigh|/saɪ/|叹气|He let out a sigh.|他叹了一口气。
+despise|/dɪˈspaɪz/|蔑视|He despises dishonest people.|他蔑视那些不诚实的人。
+inference|/ˈɪnfərəns/|推论|This inference is correct.|这个推论是正确的。
+carefree|/ˈkeəfriː/|无忧无虑|The kids play carefree.|孩子们无忧无虑地玩。
+tailor|/ˈteɪlə/|裁缝|This garment was made by a tailor.|这件衣服是裁缝做的。
+abuse|/əˈbjuːs/|弊端|We need to correct these abuses.|我们要改正这些弊端。
+hail|/heɪl/|冰雹|It hailed yesterday.|昨天下了冰雹。
+knot|/nɒt/|疙瘩|He has a knot in his heart (something bothering him).|他心里有个疙瘩。
+humble|/ˈhʌmbəl/|谦逊|She's very humble.|她为人很谦逊。
+profound|/prəˈfaʊnd/|深奥|This book is too profound.|这本书太深奥了。
+revere|/rɪˈvɪə/|崇敬|We revere this hero.|我们崇敬这位英雄。
+anchor|/ˈæŋkə/|停泊|Many ships are anchored at the port.|很多船停泊在港口。
+gossip|/ˈɡɒsɪp/|闲话|Don't gossip about others behind their backs.|别在背后说别人闲话。
+flutter|/ˈflʌtə/|飘扬|The national flag flutters in the air.|国旗在空中飘扬。
+prestige|/preˈstiːʒ/|威望|He has great prestige in the village.|他在村里很有威望。
+consulate|/ˈkɒnsjʊlət/|领事馆|I'm going to the consulate for a visa.|我去领事馆办签证。
+outrageous|/aʊˈtreɪdʒəs/|不像话|What you did is outrageous!|你这样做太不像话了！
+hostile|/ˈhɒstaɪl/|敌视|They're hostile to each other.|他们互相敌视。
+flatter|/ˈflætə/|吹捧|He likes being flattered.|他喜欢别人吹捧他。
+oval|/ˈəʊvəl/|椭圆|This table is oval.|这个桌子是椭圆形的。
+lush|/lʌʃ/|茂盛|The forest is lush.|树林很茂盛。
+muddy|/ˈmʌdi/|混浊|The river water is muddy.|河水很混浊。
+eagerly|/ˈiːɡəli/|踊跃|Classmates eagerly spoke up.|同学们踊跃发言。

@@ -14,7 +14,7 @@ export function moveProgress(old: Record<string, number>): Record<string, number
     if (words) for (const h of words.split(' ')) known.set(h, pct);
   }
   const best: Record<string, number> = {};
-  for (const u of UNITS) {
+  for (const u of UNITS.filter((x) => x.c === 'zh')) {
     const got = u.words.flatMap((w) => known.get(w.h) ?? []);
     if (got.length > 0 && got.length * 2 >= u.words.length) best[u.id] = Math.round(got.reduce((a, b) => a + b, 0) / got.length);
   }

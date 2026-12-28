@@ -1,7 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getLocales } from 'expo-localization';
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
-import { ALL, UNITS, Word } from './data';
+import { ALL, Course, UNITS, Word } from './data';
 import { Lang, STRINGS, Strings } from './i18n';
 import { moveProgress } from './migrate';
 
@@ -16,29 +16,33 @@ export const yday = () => { const d = new Date(); d.setDate(d.getDate() - 1); re
 export const monday = () => { const d = new Date(); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return dkey(d); };
 
 export type State = {
-  lang: Lang; xp: number; streak: number; last: string;
-  best: Record<string, number>; // unit id ("lv-n") -> best %
-  level: number; course: string;
-  wrong: Record<string, number>; // hanzi -> right answers in a row since last mistake
+  lang: 'en' | 'es'; // interface language of the Chinese course; the other courses are in Chinese
+  learn: Course; // the course that is open
+  xp: number; streak: number; last: string;
+  best: Record<string, number>; // unit id -> best %, all courses
+  levels: Record<Course, number>; course: string;
+  wrong: Record<string, number>; // word key -> right answers in a row since last mistake
   day: { d: string; xp: number; lessons: number };
   week: { k: string; xp: number };
   alarm: { time: string; on: boolean; need: number; notifId?: string };
 };
 
 // Spanish first: a phone set to Spanish opens in Spanish, everything else in English.
-function deviceLang(): Lang {
-  try { return getLocales()[0]?.languageCode === 'es' ? 'es' : 'en'; } catch { return 'es'; }
+function deviceLang() {
+  try { return getLocales()[0]?.languageCode ?? 'en'; } catch { return 'es'; }
 }
+const device = deviceLang();
 
 const DEF: State = {
-  lang: deviceLang(), xp: 0, streak: 0, last: '', best: {}, level: 1, course: COURSE, wrong: {},
+  lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'en' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, wrong: {},
   day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 },
   alarm: { time: '07:00', on: false, need: 3 },
 };
 
 // Saves without `course` are from the old HSK 2.0 word list.
-function migrate(v: Partial<State>): State {
-  const s = { ...DEF, ...v };
+// Saves without `learn` are from before the English and Spanish courses, so they stay in the Chinese one.
+function migrate({ level, ...v }: Partial<State> & { level?: number }): State {
+  const s: State = { ...DEF, learn: 'zh', ...v, levels: { ...DEF.levels, ...(level && { zh: level }), ...v.levels } };
   return v.course === COURSE ? s : { ...s, course: COURSE, best: moveProgress(s.best) };
 }
 
@@ -55,11 +59,11 @@ function withXP(s: State, amount: number): [State, number] {
 }
 
 type Ctx = {
-  s: State; t: Strings; ready: boolean;
+  s: State; lang: Lang; t: Strings; ready: boolean;
   set: (f: (s: State) => State) => void;
   addXP: (n: number) => number;
-  missed: (h: string) => void;
-  reviewRight: (h: string) => boolean;
+  missed: (key: string) => void;
+  reviewRight: (key: string) => boolean;
   finishLesson: (unit: number, pct: number) => { gain: number; newUnlock: boolean };
   bestOf: (unit: number) => number | undefined;
   streakNow: () => number;
@@ -103,21 +107,22 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     x = { ...x, day: { ...x.day, lessons: x.day.lessons + 1 } };
     if (x.last !== today()) x = { ...x, streak: x.last === yday() ? x.streak + 1 : 1, last: today() };
     set(() => x);
-    return { gain, newUnlock: pct >= 80 && !((prev ?? 0) >= 80) && UNITS[unit + 1]?.lv === UNITS[unit].lv };
+    return { gain, newUnlock: pct >= 80 && !((prev ?? 0) >= 80) && UNITS[unit + 1]?.lv === UNITS[unit].lv && UNITS[unit + 1].c === UNITS[unit].c };
   }, [set]);
 
+  const lang: Lang = s.learn === 'zh' ? s.lang : 'zh';
   const value = useMemo<Ctx>(() => ({
-    s, t: STRINGS[s.lang], ready, set, addXP, missed, reviewRight, finishLesson,
+    s, lang, t: STRINGS[lang], ready, set, addXP, missed, reviewRight, finishLesson,
     streakNow: () => (s.last === today() || s.last === yday() ? s.streak : 0),
     bestOf: (i) => s.best[UNITS[i].id],
     // The first lesson of every level is open, so learners can start at their own level. Finished lessons stay
     // open even when the one before is not done, which happens when progress came from the old word list.
     unlocked: (i) => UNITS[i].n === 0 || s.best[UNITS[i].id] != null || (s.best[UNITS[i - 1].id] ?? 0) >= 80,
     learned: () => {
-      const ws = ALL.filter((w) => s.best[UNITS[w.u].id] != null);
-      return ws.length >= 8 ? ws : UNITS.slice(0, 3).flatMap((u) => u.words);
+      const ws = ALL.filter((w) => w.c === s.learn && s.best[UNITS[w.u].id] != null);
+      return ws.length >= 8 ? ws : UNITS.filter((u) => u.c === s.learn).slice(0, 3).flatMap((u) => u.words);
     },
-  }), [s, ready, set, addXP, missed, reviewRight, finishLesson]);
+  }), [s, lang, ready, set, addXP, missed, reviewRight, finishLesson]);
 
   return <C.Provider value={value}>{children}</C.Provider>;
 }

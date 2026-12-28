@@ -1,4 +1,5 @@
-import { ALL, UNITS, Word } from './data';
+import { ALL, Course, COURSES, UNITS, Word } from './data';
+import { gapped, sameMeaning } from './quiz';
 
 // Questions and scoring for PK. Both phones build the same questions from the room's seed.
 
@@ -8,8 +9,8 @@ export const NAME_MAX = 12;
 const RIGHT = 100;
 const SPEED = 50;
 
-export type DuelType = 'mean' | 'hanzi' | 'py';
-const TYPES: DuelType[] = ['mean', 'hanzi', 'py'];
+export type DuelType = 'mean' | 'hanzi' | 'py' | 'gap';
+const typeOf = (w: Word, i: number): DuelType => (['mean', 'hanzi', w.c === 'zh' ? 'py' : gapped(w) ? 'gap' : 'mean'] as const)[i % 3];
 /** Options are words, not labels, so an English and a Spanish player still get the same question. */
 export type Question = { w: Word; type: DuelType; opts: Word[] };
 
@@ -33,24 +34,31 @@ function shuffled<T>(a: T[], rand: () => number): T[] {
   return b;
 }
 
-/** The lessons a player has finished, as one bit per lesson in hex, so it stays small in the room. */
-export function packUnits(done: (id: string) => boolean) {
-  let out = '';
-  for (let i = 0; i < UNITS.length; i += 4) {
+const inCourse = (c: Course) => UNITS.filter((u) => u.c === c);
+const bit = (packed: string, i: number) => parseInt(packed[1 + (i >> 2)] ?? '0', 16) & (1 << (i & 3));
+const unpack = (packed: string) => inCourse(COURSES[Number(packed[0])] ?? 'zh').filter((_, i) => bit(packed, i));
+
+/**
+ * The lessons a player has finished in the open course: the course's number, then one bit per lesson in hex. Small
+ * enough for the room, where the database rules allow 300 characters.
+ */
+export function packUnits(c: Course, done: (id: string) => boolean) {
+  const units = inCourse(c);
+  let out = String(COURSES.indexOf(c));
+  for (let i = 0; i < units.length; i += 4) {
     let v = 0;
-    for (let k = 0; k < 4; k++) if (UNITS[i + k] && done(UNITS[i + k].id)) v |= 1 << k;
+    for (let k = 0; k < 4; k++) if (units[i + k] && done(units[i + k].id)) v |= 1 << k;
     out += v.toString(16);
   }
   return out;
 }
-/** PK only asks about lessons both players have finished. */
-export const sharedUnits = (a: string, b: string) =>
-  UNITS.filter((_, i) => (parseInt(a[i >> 2] ?? '0', 16) & parseInt(b[i >> 2] ?? '0', 16)) & (1 << (i & 3)));
+/** PK only asks about lessons both players have finished, so both need the same course open. */
+export const sharedUnits = (a: string, b: string) => (a[0] === b[0] ? unpack(a).filter((u) => unpack(b).includes(u)) : []);
 /** How many lessons a packed string marks as finished. */
-export const unitCount = (packed: string) => UNITS.filter((_, i) => parseInt(packed[i >> 2] ?? '0', 16) & (1 << (i & 3))).length;
+export const unitCount = (packed: string) => unpack(packed).length;
 export const wordCount = (units: typeof UNITS) => units.reduce((n, u) => n + u.words.length, 0);
 
-const clash = (a: Word, b: Word) => a.h === b.h || a.p === b.p || a.en === b.en || a.es === b.es;
+const clash = (a: Word, b: Word) => a.h === b.h || a.p === b.p || sameMeaning(a, b);
 
 export function questions(units: typeof UNITS, seed: number): Question[] {
   const rand = rng(seed);
@@ -61,7 +69,7 @@ export function questions(units: typeof UNITS, seed: number): Question[] {
       if (opts.length >= 4) break;
       if (!opts.some((o) => clash(o, x))) opts.push(x);
     }
-    return { w, type: TYPES[i % TYPES.length], opts: shuffled(opts, rand) };
+    return { w, type: typeOf(w, i), opts: shuffled(opts, rand) };
   });
 }
 
@@ -70,6 +78,6 @@ let print = 0;
 export function contentPrint() {
   if (print) return print;
   let h = 0x811c9dc5;
-  for (const w of ALL) for (const c of `${w.u}|${w.h}|${w.p}|${w.en}|${w.es}\n`) h = Math.imul(h ^ c.codePointAt(0)!, 0x01000193);
+  for (const w of ALL) for (const c of `${w.u}|${w.h}|${w.p}|${w.en}|${w.es}|${w.zh}|${w.c === 'zh' ? '' : w.ex}\n`) h = Math.imul(h ^ c.codePointAt(0)!, 0x01000193);
   return (print = h >>> 0);
 }

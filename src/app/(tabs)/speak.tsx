@@ -2,7 +2,7 @@ import { requestRecordingPermissionsAsync, setAudioModeAsync, useAudioPlayer, us
 import { useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { assess, PronResult, scoringEnabled } from '../../lib/pron';
-import { meaning, say, shuffle } from '../../lib/quiz';
+import { exMeaning, fit, meaning, say, shuffle } from '../../lib/quiz';
 import { useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 
@@ -12,13 +12,13 @@ const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const color = (n: number) => (n >= 80 ? C.jade : n >= 60 ? '#b7791f' : C.bad);
 
 export default function Speak() {
-  const { s, t, learned, addXP, missed } = useStore();
+  const { s, lang, t, learned, addXP, missed } = useStore();
   const [mode, setMode] = useState<Mode>('word');
-  const deck = useMemo(() => shuffle(learned()), [s.best]);
+  const deck = useMemo(() => shuffle(learned()), [s.best, s.learn]);
   const [i, setI] = useState(0);
   const w = deck[i % deck.length];
   const text = mode === 'word' ? w.h : w.ex;
-  const sub = mode === 'word' ? `${w.p} · ${meaning(w, s.lang)}` : s.lang === 'en' ? w.xen : w.xes;
+  const sub = mode === 'word' ? `${w.p} · ${meaning(w, lang)}` : exMeaning(w, lang);
 
   const { stream } = useAudioStream(STREAM_OPTS);
   const player = useAudioPlayer(null);
@@ -67,9 +67,9 @@ export default function Speak() {
     if (!scoringEnabled) { setState('idle'); return; }
     setState('scoring');
     try {
-      const r = await assess(file.uri, text);
+      const r = await assess(file.uri, text, w.c);
       setRes(r);
-      if (r.overall >= 80) addXP(5); else if (mode === 'word') missed(w.h);
+      if (r.overall >= 80) addXP(5); else if (mode === 'word') missed(w.key);
     } catch {
       setErr(t.spErr);
     }
@@ -95,12 +95,12 @@ export default function Speak() {
       <View style={[S.card, { flexGrow: 1, justifyContent: 'center' }]}>
         {res ? (
           <View style={st.chars}>
-            {res.chars.map((c, k) => <Text key={k} style={[st.text, { color: color(c.score) }]}>{c.ch}</Text>)}
+            {res.chars.map((c, k) => <Text key={k} style={[st.text, { color: color(c.score) }, w.c !== 'zh' && { fontSize: 32, marginHorizontal: 5 }]}>{c.ch}</Text>)}
           </View>
-        ) : <Text style={[st.text, mode === 'sentence' && { fontSize: 32 }]}>{text}</Text>}
+        ) : <Text style={[st.text, { fontSize: mode === 'sentence' ? 32 : fit(w, 64) }]}>{text}</Text>}
         <Text style={[S.sub, { textAlign: 'center', marginBottom: 10 }]}>{sub}</Text>
         <View style={{ flexDirection: 'row', gap: 10 }}>
-          <Pressable style={st.spk} onPress={() => say(text)}><Text style={{ fontWeight: '700' }}>🔊 {t.listen}</Text></Pressable>
+          <Pressable style={st.spk} onPress={() => say(text, w.c)}><Text style={{ fontWeight: '700' }}>🔊 {t.listen}</Text></Pressable>
           {mine && <Pressable style={st.spk} onPress={playMine}><Text style={{ fontWeight: '700' }}>▶ {t.spMine}</Text></Pressable>}
         </View>
       </View>

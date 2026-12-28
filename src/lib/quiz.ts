@@ -38,7 +38,7 @@ export const sameMeaning = (a: Word, b: Word) =>
   a.c === 'zh' ? a.en === b.en || a.es === b.es : a.zh.split('；').some((x) => b.zh.split('；').includes(x));
 
 export function options(w: Word, type: QType, lang: Lang): Opt[] {
-  const pool = shuffle(ALL.filter((x) => x.c === w.c && x.key !== w.key && (type !== 'listen' || x.p !== w.p) && (w.c === 'zh' || !sameMeaning(x, w))
+  const pool = shuffle(ALL.filter((x) => x.c === w.c && x.key !== w.key && (type !== 'listen' || x.p !== w.p) && (w.c === 'zh' ? meaning(x, lang) !== meaning(w, lang) : !sameMeaning(x, w))
     && (x.u === w.u || (x.lv === w.lv && Math.random() < 0.3))));
   const seen = new Set([label(w, type, lang)]);
   const o: Opt[] = [{ l: label(w, type, lang), ok: true }];

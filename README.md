@@ -3,8 +3,8 @@
 Three courses in one app, switched by tapping the title in the header: Chinese for English and Spanish speakers, and
 English and Spanish for Chinese speakers. Each course keeps its own level, lessons and missed words; XP and streak are shared.
 
-Expo (React Native) app for Android and iPhone: word paths for the new HSK, levels 1–6 (about 5,300 words; HSK 1
-in 29 themed units, the rest in lessons of 10 words) plus the first 1,648 words of the HSK 7–9 band, each word with
+Expo (React Native) app for Android and iPhone: word paths for the whole new HSK, levels 1–9 (10,896 words; HSK 1
+in 29 themed units, the rest in lessons of 10 words), each word with
 pinyin, English and Spanish meaning and an example
 sentence; flashcards with audio,
 quizzes, review of missed words, weekly friends ranking, live PK, quiz alarm, and
@@ -13,9 +13,9 @@ speaking practice with pronunciation scores from Azure AI Speech.
 ## Content
 
 The headword lists follow the new HSK syllabus (中文水平考试 HSK 考试大纲, published November 2025, in use since
-July 2026). `content/syllabus/hsk1.txt` … `hsk6.txt` hold its headwords per level in the official order.
+July 2026). `content/syllabus/hsk1.txt` … `hsk6.txt` and `hsk7-9.txt` hold its headwords per level in the official order.
 
-The lessons are in `content/hsk1.txt` … `content/hsk7.txt` (7 is the joint 7–9 band, not complete yet), one word per line:
+The lessons are in `content/hsk1.txt` … `content/hsk7.txt` (7 is the joint 7–9 band), one word per line:
 `hanzi|pinyin|english|spanish|example|example English|example Spanish`. A line `#zh|en|es` starts a named lesson.
 A word that the syllabus lists more than once (another reading or a later level) has one card, at its first level.
 All meanings and examples were written for this app. After editing, run `node scripts/build-content.mjs` to

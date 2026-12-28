@@ -3,12 +3,13 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackHandler, FlatList, KeyboardAvoidingView, Platform, Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { PartyDraw } from '../components/PartyDraw';
 import { PartyQuiz } from '../components/PartyQuiz';
 import { PartySpy } from '../components/PartySpy';
 import { LEVELS, UNITS, unitsOf } from '../lib/data';
 import { cleanName, NAME_MAX, packUnits, sharedUnits, wordCount } from '../lib/duel';
 import { useFriends } from '../lib/friends';
-import { createParty, joinParty, lastSeat, leaveParty, pairsUpTo, Party, PartySeat, removePlayer, SPY_MAX, SPY_MIN, startQuiz, startSpy, watchParty } from '../lib/party';
+import { createParty, DRAW_MAX, DRAW_MIN, drawUpTo, joinParty, lastSeat, leaveParty, pairsUpTo, Party, PartySeat, removePlayer, SPY_MAX, SPY_MIN, startDraw, startQuiz, startSpy, watchParty } from '../lib/party';
 import { pkConfigured, roomError } from '../lib/room';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
@@ -141,7 +142,7 @@ function RoomView({ seat, onExit }: { seat: PartySeat; onExit: (closed: boolean)
   const status = !online ? t.pkOffline : !host && !party.players[party.host]?.here ? t.gmHostGone(hostName) : '';
   const props = { party, seat, status, onQuit: () => setQuitting(true) };
   return (
-    <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+    <KeyboardAvoidingView style={{ flex: 1 }} behavior="padding">
       {quitting && (
         <View style={[S.note, { margin: 16 }]}>
           <Text style={S.noteT}>{host ? t.gmQuitHost : t.gmQuitS}</Text>
@@ -153,6 +154,7 @@ function RoomView({ seat, onExit }: { seat: PartySeat; onExit: (closed: boolean)
       )}
       {party.game?.kind === 'quiz' ? <PartyQuiz key={party.game.n} {...props} game={party.game} />
         : party.game?.kind === 'spy' ? <PartySpy key={party.game.n} {...props} game={party.game} />
+        : party.game?.kind === 'draw' ? <PartyDraw key={party.game.n} {...props} game={party.game} />
         : <Lobby {...props} />}
     </KeyboardAvoidingView>
   );
@@ -208,7 +210,7 @@ function Lobby({ party, seat, status, onQuit }: { party: Party; seat: PartySeat;
       {!!status && <View style={[S.note, st.gap]}><Text style={S.noteT}>{status}</Text></View>}
       {host ? <Choose party={party} seat={seat} /> : (<>
         <Text style={[S.sub, { textAlign: 'center' }]}>{t.gmWaitHost(party.players[party.host]?.name ?? '')}</Text>
-        {[[t.gmQuiz, t.gmQuizS], [t.gmSpy, t.gmSpyS]].map(([a, b]) => <View key={a} style={S.panel}><Text style={st.label}>{a}</Text><Text style={[S.sub, { marginBottom: 0 }]}>{b}</Text></View>)}
+        {[[t.gmQuiz, t.gmQuizS], [t.gmSpy, t.gmSpyS], [t.gmDraw, t.gmDrawS]].map(([a, b]) => <View key={a} style={S.panel}><Text style={st.label}>{a}</Text><Text style={[S.sub, { marginBottom: 0 }]}>{b}</Text></View>)}
       </>)}
     </ScrollView>
   );
@@ -216,12 +218,16 @@ function Lobby({ party, seat, status, onQuit }: { party: Party; seat: PartySeat;
 
 function Choose({ party, seat }: { party: Party; seat: PartySeat }) {
   const { s, t } = useStore();
-  const [kind, setKind] = useState<'quiz' | 'spy'>('quiz');
+  const [kind, setKind] = useState<'quiz' | 'spy' | 'draw'>('quiz');
   const [lv, setLv] = useState(0); // 0 = what everyone has learned
   const [picked, setPicked] = useState<string[]>([]); // lesson ids; none = the whole level
   const [count, setCount] = useState(10);
   const [sec, setSec] = useState(20);
   const spyLevels = useMemo(() => LEVELS.filter((l) => pairsUpTo(l).length > pairsUpTo(l - 1).length), []);
+  const drawLevels = useMemo(() => LEVELS.filter((l) => drawUpTo(l).length > drawUpTo(l - 1).length), []);
+  const [drawLv, setDrawLv] = useState(() => (drawLevels.includes(s.level) ? s.level : drawLevels[0]));
+  const [laps, setLaps] = useState(1);
+  const [drawSec, setDrawSec] = useState(90);
   const [spyLv, setSpyLv] = useState(() => (spyLevels.includes(s.level) ? s.level : spyLevels[0]));
 
   const here = Object.keys(party.players).filter((u) => party.players[u].here);
@@ -229,25 +235,32 @@ function Choose({ party, seat }: { party: Party; seat: PartySeat }) {
   const shared = useMemo(() => packs.split(',').reduce<typeof UNITS>((a, p) => { const x = sharedUnits(p, p); return a.filter((u) => x.includes(u)); }, UNITS), [packs]);
   const canShare = wordCount(shared) >= 10;
   const units = lv === 0 && canShare ? shared : unitsOf(lv || s.level).filter((u) => !picked.length || picked.includes(u.id));
-  const min = kind === 'quiz' ? 2 : SPY_MIN;
-  const why = here.length < min ? t.gmNeed(min - here.length) : kind === 'spy' && here.length > SPY_MAX ? t.gmTooMany(SPY_MAX) : '';
+  const min = kind === 'quiz' ? 2 : kind === 'spy' ? SPY_MIN : DRAW_MIN;
+  const max = kind === 'spy' ? SPY_MAX : DRAW_MAX;
+  const why = here.length < min ? t.gmNeed(min - here.length) : kind !== 'quiz' && here.length > max ? t.gmTooMany(max) : '';
   const start = () => {
     if (kind === 'spy') { startSpy(seat.pin, here, spyLv).catch(() => {}); return; }
+    if (kind === 'draw') { startDraw(seat.pin, here, drawLv, laps, drawSec).catch(() => {}); return; }
     const ids = new Set(units.map((u) => u.id));
     startQuiz(seat.pin, packUnits((id) => ids.has(id)), Math.min(count, wordCount(units)), sec);
   };
 
+  const games = [
+    { k: 'quiz', zh: '抢', name: t.gmQuiz, about: t.gmQuizS },
+    { k: 'spy', zh: '卧', name: t.gmSpy, about: t.gmSpyS },
+    { k: 'draw', zh: '画', name: t.gmDraw, about: t.gmDrawS },
+  ] as const;
   return (
     <View style={S.panel}>
       <View style={{ flexDirection: 'row', gap: 8, marginBottom: 12 }}>
-        {(['quiz', 'spy'] as const).map((k) => (
+        {games.map(({ k, zh, name }) => (
           <Pressable key={k} onPress={() => setKind(k)} accessibilityRole="button" accessibilityState={{ selected: kind === k }} style={[st.game, kind === k && { borderColor: C.red, backgroundColor: C.soft }]}>
-            <Text style={{ fontSize: 34, fontWeight: '900', color: kind === k ? C.red : C.mute }}>{k === 'quiz' ? '抢' : '卧'}</Text>
-            <Text style={[st.bold, { textAlign: 'center' }]}>{k === 'quiz' ? t.gmQuiz : t.gmSpy}</Text>
+            <Text style={{ fontSize: 34, fontWeight: '900', color: kind === k ? C.red : C.mute }}>{zh}</Text>
+            <Text style={[st.bold, { textAlign: 'center' }]}>{name}</Text>
           </Pressable>
         ))}
       </View>
-      <Text style={S.sub}>{kind === 'quiz' ? t.gmQuizS : t.gmSpyS}</Text>
+      <Text style={S.sub}>{games.find((g) => g.k === kind)?.about}</Text>
 
       {kind === 'quiz' ? (<>
         <Text style={st.label}>{t.gmFrom}</Text>
@@ -265,6 +278,13 @@ function Choose({ party, seat }: { party: Party; seat: PartySeat }) {
         <View style={st.wrap}>{[5, 10, 20].map((n) => <Chip key={n} label={String(n)} on={count === n} onPress={() => setCount(n)} />)}</View>
         <Text style={[st.label, st.up]}>{t.gmSec}</Text>
         <View style={st.wrap}>{[10, 20, 30].map((n) => <Chip key={n} label={`${n} s`} on={sec === n} onPress={() => setSec(n)} />)}</View>
+      </>) : kind === 'draw' ? (<>
+        <Text style={st.label}>{t.gmLevel}</Text>
+        <View style={st.wrap}>{drawLevels.map((l) => <Chip key={l} label={`HSK ${l}`} on={drawLv === l} onPress={() => setDrawLv(l)} />)}</View>
+        <Text style={[st.label, st.up]}>{t.dwLaps}</Text>
+        <View style={st.wrap}>{[1, 2, 3].map((n) => <Chip key={n} label={String(n)} on={laps === n} onPress={() => setLaps(n)} />)}</View>
+        <Text style={[st.label, st.up]}>{t.dwSec}</Text>
+        <View style={st.wrap}>{[60, 90, 120].map((n) => <Chip key={n} label={`${n} s`} on={drawSec === n} onPress={() => setDrawSec(n)} />)}</View>
       </>) : (<>
         <Text style={st.label}>{t.gmLevel}</Text>
         <View style={st.wrap}>{spyLevels.map((l) => <Chip key={l} label={`HSK ${l}`} on={spyLv === l} onPress={() => setSpyLv(l)} />)}</View>
@@ -287,5 +307,5 @@ const st = StyleSheet.create({
   wrap: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   player: { flexDirection: 'row', alignItems: 'center', gap: 8, borderWidth: 2, borderColor: C.line, borderRadius: 12, minHeight: 44, paddingHorizontal: 12 },
   chip: { borderWidth: 2, borderColor: C.line, borderRadius: 12, minHeight: 44, paddingHorizontal: 14, justifyContent: 'center' },
-  game: { flex: 1, borderWidth: 2, borderColor: C.line, borderRadius: 16, padding: 12, alignItems: 'center' },
+  game: { flex: 1, borderWidth: 2, borderColor: C.line, borderRadius: 16, paddingVertical: 12, paddingHorizontal: 6, alignItems: 'center' },
 });

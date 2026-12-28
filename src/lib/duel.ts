@@ -1,4 +1,5 @@
 import { ALL, UNITS, Word } from './data';
+import { DRAW } from './drawWords';
 
 // Questions and scoring for PK. Both phones build the same questions from the room's seed.
 
@@ -17,7 +18,8 @@ export const points = (right: boolean, msLeft: number) =>
   right ? RIGHT + Math.round(SPEED * Math.min(1, Math.max(0, msLeft / LIMIT))) : 0;
 export const cleanName = (s: string) => [...s.replace(/\s+/g, ' ').trim()].slice(0, NAME_MAX).join('');
 
-function rng(seed: number) {
+/** The same numbers on every phone from the same seed. */
+export function rng(seed: number) {
   let a = seed >>> 0;
   return () => {
     a = (a + 0x6d2b79f5) >>> 0;
@@ -27,7 +29,7 @@ function rng(seed: number) {
   };
 }
 
-function shuffled<T>(a: T[], rand: () => number): T[] {
+export function shuffled<T>(a: T[], rand: () => number): T[] {
   const b = a.slice();
   for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
   return b;
@@ -50,7 +52,7 @@ export const sharedUnits = (a: string, b: string) =>
 export const unitCount = (packed: string) => UNITS.filter((_, i) => parseInt(packed[i >> 2] ?? '0', 16) & (1 << (i & 3))).length;
 export const wordCount = (units: typeof UNITS) => units.reduce((n, u) => n + u.words.length, 0);
 
-const clash = (a: Word, b: Word) => a.h === b.h || a.p === b.p || a.en === b.en || a.es === b.es;
+export const clash = (a: Word, b: Word) => a.h === b.h || a.p === b.p || a.en === b.en || a.es === b.es;
 
 export function questions(units: typeof UNITS, seed: number, count = ROUNDS): Question[] {
   const rand = rng(seed);
@@ -65,11 +67,12 @@ export function questions(units: typeof UNITS, seed: number, count = ROUNDS): Qu
   });
 }
 
-/** Fingerprint of the word list: different lists would give the two players different questions. */
+/** Fingerprint of the word lists: different lists would give the players different questions. */
 let print = 0;
 export function contentPrint() {
   if (print) return print;
   let h = 0x811c9dc5;
   for (const w of ALL) for (const c of `${w.u}|${w.h}|${w.p}|${w.en}|${w.es}\n`) h = Math.imul(h ^ c.codePointAt(0)!, 0x01000193);
+  for (const w of DRAW) for (const c of `${w}\n`) h = Math.imul(h ^ c.codePointAt(0)!, 0x01000193);
   return (print = h >>> 0);
 }

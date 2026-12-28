@@ -1,19 +1,25 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set } from 'firebase/database';
-import { contentPrint, sharedUnits } from './duel';
+import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update } from 'firebase/database';
+import { clash, contentPrint, rng, sharedUnits, shuffled } from './duel';
 import { connect, guarded, RoomError, serverNow, signIn } from './room';
-import { BY } from './data';
+import { BY, Word } from './data';
+import { DRAW } from './drawWords';
 import { PAIRS } from './spyPairs';
 
 // Game rooms for a group: join with a room number, the host picks the game.
 // Rules: server/database.rules.json. Only the host's phone moves a game on.
 //   parties/{pin}             the room, readable by everyone in it
 //   partySecrets/{pin}/{uid}  a player's secret word, readable only by that player (and the host's phone, which deals)
+//   partyInk/{pin}            the drawing on screen, kept apart so that only the board follows it
 
 export const MAX_PLAYERS = 30;
 export const SPY_MIN = 3;
 export const SPY_MAX = 12;
 export const CLUE_MAX = 40;
+export const DRAW_MIN = 2;
+export const DRAW_MAX = 12;
+export const PICK_MS = 15_000; // to choose a word to draw
+export const TRY_MAX = 20;
 const STALE = 3 * 3600_000;
 
 /** units: finished lessons, see packUnits. */
@@ -29,17 +35,22 @@ export type SpyGame = Base & {
   last?: string; lastSpy?: boolean; // who was voted out just now, '' = a tie
   win?: Side; spies?: Record<string, boolean>; words?: { civ: string; spy: string }; // only at the end
 };
+/** i = number of the drawing, turn = who draws it. i === count means the podium. */
+export type DrawGame = Base & { kind: 'draw'; seed: number; lv: number; order: string[]; count: number; sec: number; i: number; show: boolean; turn: string };
+export type Game = QuizGame | SpyGame | DrawGame;
 export type Side = 'civ' | 'spy';
-type ByRound<T> = Record<string, Record<number, Record<string, T>>>; // game -> question or round -> player
+type ByRound<T> = Record<string, Record<number, Record<string, T>>>; // game -> question, round or drawing -> player
 export type Party = {
-  print: number; created: number; host: string; players: Record<string, PartyPlayer>; game?: QuizGame | SpyGame;
+  print: number; created: number; host: string; players: Record<string, PartyPlayer>; game?: Game;
   pts?: ByRound<number>; clues?: ByRound<string | true>; votes?: ByRound<string>; // true = said out loud
+  picks?: Record<string, Record<number, { k: number; at: number }>>; tries?: ByRound<string>; // the chosen word, and everyone's last wrong guess
 };
 export type PartySeat = { pin: string; uid: string };
 export type Secrets = Record<string, { n: string; w: string }>;
 
 const at = (pin: string, path = '') => ref(connect().db, `parties/${pin}${path}`);
 const secretAt = (pin: string, path = '') => ref(connect().db, `partySecrets/${pin}${path}`);
+const inkAt = (pin: string, path = '') => ref(connect().db, `partyInk/${pin}${path}`);
 const fail = (e: RoomError) => Promise.reject(Object.assign(new Error(e), { room: e }));
 const old = (p: Party) => p.created < serverNow() - STALE;
 
@@ -95,13 +106,13 @@ export function watchParty({ pin, uid }: PartySeat, onParty: (p: Party | null) =
 /** The host closes the room, anyone else just leaves it. */
 export async function leaveParty({ pin, uid }: PartySeat, host: boolean) {
   AsyncStorage.removeItem(KEY).catch(() => {});
-  if (host) await remove(secretAt(pin)).catch(() => {});
+  if (host) await Promise.all([remove(secretAt(pin)), clearInk(pin)]).catch(() => {});
   await remove(at(pin, host ? '' : `/players/${uid}`)).catch(() => {});
 }
 export const removePlayer = (pin: string, uid: string) => remove(at(pin, `/players/${uid}`)).catch(() => {});
 
 /** Host only. Every step carries the server time, so all phones share one clock. */
-export const setGame = (pin: string, game: Omit<QuizGame, 'at'> | Omit<SpyGame, 'at'> | null) =>
+export const setGame = (pin: string, game: Omit<QuizGame, 'at'> | Omit<SpyGame, 'at'> | Omit<DrawGame, 'at'> | null) =>
   set(at(pin, '/game'), game && { ...game, at: serverTimestamp() }).catch(() => {});
 const newId = () => `g${Math.floor(Math.random() * 1e9).toString(36)}`;
 
@@ -113,16 +124,18 @@ export const quizPoints = (right: boolean, msLeft: number, sec: number) =>
   right ? 500 + Math.round(500 * Math.min(1, Math.max(0, msLeft / (sec * 1000)))) : 0;
 export const startQuiz = (pin: string, units: string, count: number, sec: number) =>
   setGame(pin, { n: newId(), kind: 'quiz', seed: Math.floor(Math.random() * 0x100000000), units, count, sec, i: 0, show: false });
-export const sendQuizPoints = ({ pin, uid }: PartySeat, g: QuizGame, pts: number) =>
+export const sendQuizPoints = ({ pin, uid }: PartySeat, g: QuizGame | DrawGame, pts: number) =>
   set(at(pin, `/pts/${g.n}/${g.i}/${uid}`), pts).catch(() => {}); // too late: counts as 0
 export const quizUnits = (g: QuizGame) => sharedUnits(g.units, g.units);
 
 export type Rank = { uid: string; name: string; total: number; last: number; place: number };
-export function ranking(p: Party, g: QuizGame): Rank[] {
+export function ranking(p: Party, g: QuizGame | DrawGame): Rank[] {
+  const score = (i: number, uid: string) =>
+    g.kind === 'draw' && g.order[i % g.order.length] === uid ? artistPoints(p, g, i) : p.pts?.[g.n]?.[i]?.[uid] ?? 0;
   const rows = Object.entries(p.players).map(([uid, x]) => {
     let total = 0;
-    for (let i = 0; i <= Math.min(g.i, g.count - 1); i++) total += p.pts?.[g.n]?.[i]?.[uid] ?? 0;
-    return { uid, name: x.name, total, last: p.pts?.[g.n]?.[g.i]?.[uid] ?? 0, place: 0 };
+    for (let i = 0; i <= Math.min(g.i, g.count - 1); i++) total += score(i, uid);
+    return { uid, name: x.name, total, last: g.i < g.count ? score(g.i, uid) : 0, place: 0 };
   }).sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
   rows.forEach((r, i) => { r.place = i && rows[i - 1].total === r.total ? rows[i - 1].place : i + 1; });
   return rows;
@@ -175,3 +188,51 @@ export function votedOut(votes: Record<string, string>, alive: string[]) {
   const [a, b] = Object.entries(count).sort((x, y) => y[1] - x[1]);
   return a && a[1] !== b?.[1] ? a[0] : '';
 }
+
+// ---- draw and guess ----
+
+export const drawUpTo = (lv: number) => DRAW.filter((h) => BY[h] && BY[h].lv <= lv);
+export async function startDraw(pin: string, uids: string[], lv: number, laps: number, sec: number) {
+  const seed = Math.floor(Math.random() * 0x100000000), order = shuffled(uids, rng(seed));
+  await clearInk(pin);
+  await setGame(pin, { n: newId(), kind: 'draw', seed, lv, order, count: Math.min(50, order.length * laps), sec, i: 0, show: false, turn: order[0] });
+}
+/** The three words the player who draws can choose from: the same on every phone. */
+export function drawChoices(g: DrawGame): Word[] {
+  const pool = shuffled(drawUpTo(g.lv), rng(g.seed));
+  return [0, 1, 2].map((k) => BY[pool[(g.i * 3 + k) % pool.length]]);
+}
+/** The word and three others, as help in the second half. Words of the same length first, because the length is known. */
+export function drawOptions(g: DrawGame, w: Word): Word[] {
+  const rand = rng(g.seed + g.i + 1), opts = [w], pool = shuffled(drawUpTo(g.lv), rand);
+  for (const h of [...pool.filter((x) => x.length === w.h.length), ...pool]) if (opts.length < 4 && opts.every((o) => !clash(o, BY[h]))) opts.push(BY[h]);
+  return shuffled(opts, rand);
+}
+/** On to the next drawing, past players who have left. */
+export function nextDrawing(p: Party, g: DrawGame): DrawGame {
+  let i = g.i + 1;
+  while (i < g.count && !p.players[g.order[i % g.order.length]]) i++;
+  return { ...g, i, show: i >= g.count, turn: i < g.count ? g.order[i % g.order.length] : '' };
+}
+/** Who draws earns the average of what the others got: a clear drawing pays off. */
+const artistPoints = (p: Party, g: DrawGame, i: number) =>
+  Math.min(1000, Math.round(Object.values(p.pts?.[g.n]?.[i] ?? {}).reduce((a, b) => a + b, 0) / Math.max(1, g.order.length - 1)));
+
+const plain = (x: string) => x.toLowerCase().normalize('NFD').replace(/[^a-z\u4e00-\u9fff]/g, '').replace(/v/g, 'u');
+/** Right in characters or in pinyin; tones, spaces and capitals do not matter. */
+export const isWord = (w: Word, guess: string) => { const g = plain(guess); return !!g && (g === w.h || g === plain(w.p)); };
+/** The meaning, but not in Chinese yet. */
+export const isMeaning = (w: Word, guess: string) =>
+  [w.en, w.es].some((m) => m.split(/[,;()/]/).some((x) => plain(x).length > 1 && plain(x.replace(/^\s*(to|a|an|the|el|la|los|las) /i, '')) === plain(guess)));
+
+export const sendPick = (pin: string, g: DrawGame, k: number) => set(at(pin, `/picks/${g.n}/${g.i}`), { k, at: serverTimestamp() }).catch(() => {});
+export const sendTry = ({ pin, uid }: PartySeat, g: DrawGame, guess: string) => set(at(pin, `/tries/${g.n}/${g.i}/${uid}`), guess).catch(() => {});
+
+/** Pieces of lines, "pen:x,y,x,y…" on a 1000 by 1000 board. Keys sort in drawing order: {line}_{piece}. */
+export type Ink = Record<string, string>;
+const page = (g: DrawGame) => `/${g.n}/${g.i}`;
+export const watchInk = (pin: string, g: DrawGame, f: (ink: Ink) => void) => onValue(inkAt(pin, page(g)), (v) => f(v.val() ?? {}), () => f({}));
+export const sendInk = (pin: string, g: DrawGame, id: string, piece: string) => set(inkAt(pin, `${page(g)}/${id}`), piece).catch(() => {});
+export const dropInk = (pin: string, g: DrawGame, ids: string[]) => update(inkAt(pin, page(g)), Object.fromEntries(ids.map((id) => [id, null]))).catch(() => {});
+export const wipeInk = (pin: string, g: DrawGame) => remove(inkAt(pin, page(g))).catch(() => {});
+export const clearInk = (pin: string) => remove(inkAt(pin)).catch(() => {}); // host only

@@ -86,7 +86,7 @@ export default function Friends() {
         </View>
         <View style={[S.panel, { borderColor: C.red }]}>
           <Text style={{ fontWeight: '800', fontSize: 18, color: C.ink }}>{t.gmT}</Text>
-          <Text style={[S.sub, { marginTop: 4 }]}>{t.gmS} {t.gmQuiz} · {t.gmSpy}</Text>
+          <Text style={[S.sub, { marginTop: 4 }]}>{t.gmS} {t.gmQuiz} · {t.gmSpy} · {t.gmDraw}</Text>
           <Pressable style={S.btn} accessibilityRole="button" onPress={() => router.push('/party')}><Text style={S.btnT}>{t.gmGo}</Text></Pressable>
         </View>
         <View style={S.panel}>

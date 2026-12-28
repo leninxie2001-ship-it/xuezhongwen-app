@@ -77,6 +77,9 @@ any phone. The browser version has lessons, review, PK and game rooms; recording
 in that browser. Set up friends and live PK first, so its settings are in the build. (Expo Go on an iPhone only opens a project when
 phone and computer use the same Expo account, so it does not work for sharing with friends.)
 
+In a browser window 900 px or wider the app uses a computer layout (`src/lib/wide.ts`): menu at the side, lessons in two
+columns, and lessons, games and forms in a centred column. Phones and the installed app keep the phone layout.
+
 ## Friends and live PK
 
 The Friends tab ranks you and your friends by XP earned since Monday. Each phone publishes its own weekly XP in its

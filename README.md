@@ -35,6 +35,12 @@ example sentences of the Chinese course. Their level is an estimate: English fro
 its frequency (wordfreq), Spanish only from frequency and the HSK level. Phonetics come from eSpeak NG (British English,
 Spanish from Spain), with corrections. Spanish examples lean towards Latin American usage, which DELE accepts.
 
+## Mock exams
+
+Mock exams are in `content/mock/hskN.txt` (HSK 1 for now): 40 questions of our own in the eight parts of the new exam.
+The format is described in `scripts/build-mock.mjs`, which also adds the pinyin, checks that every word belongs to the
+level, and writes `src/lib/mockData.ts`. Run it after editing. Recordings are read by the phone's Chinese voice.
+
 ## Stages: grammar, conversations and tests
 
 A level can have stages: some word lessons, then grammar, two conversations and a test. 80% opens the next step, and a test of
@@ -132,7 +138,7 @@ Without it, the Speak tab still records and plays back your voice next to the mo
 
 ## Layout
 
-- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `review-quiz`, `duel` (PK), `party` (game rooms), `ring`.
+- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `stage`, `place`, `mock`, `review-quiz`, `duel` (PK), `party` (game rooms), `ring`.
 - `src/lib/` data (word list), i18n (English and Spanish), store (progress saved on the phone), quiz helpers, `pron.ts` (Azure scoring).
 - `server/functions/` the token function.
 

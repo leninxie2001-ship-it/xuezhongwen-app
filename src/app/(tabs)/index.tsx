@@ -1,5 +1,6 @@
 import { router } from 'expo-router';
 import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
+import { MockEntry } from '../../components/MockEntry';
 import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
 import { unitTitle } from '../../lib/quiz';
 import { today, useStore } from '../../lib/store';
@@ -65,6 +66,7 @@ export default function Learn() {
         </View>
       )}
       <Pressable style={st.place} accessibilityRole="button" onPress={() => router.push('/place')}><Text style={{ color: C.red, fontWeight: '800' }}>{t.place}</Text></Pressable>
+      {c === 'zh' && <MockEntry lv={lv} />}
       <Text style={S.h2}>{t.pathT(levelTitle(c, lv))}</Text>
       <Text style={S.sub}>{t.pathS(wordsIn, idx.length, doneIn)}</Text>
     </View>

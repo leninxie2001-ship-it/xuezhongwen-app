@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update } from 'firebase/database';
 import { clash, contentPrint, rng, sharedUnits, shuffled } from './duel';
 import { connect, guarded, RoomError, serverNow, signIn } from './room';
+import { mask } from './safety';
 import { BY, Word } from './data';
 import { DRAW } from './drawWords';
 import { PAIRS } from './spyPairs';
@@ -157,7 +158,7 @@ export async function startSpy(pin: string, uids: string[], lv: number) {
 }
 export const watchSecret = ({ pin, uid }: PartySeat, f: (s: Secrets[string] | null) => void) => onValue(secretAt(pin, `/${uid}`), (v) => f(v.val()), () => f(null));
 export const watchSecrets = (pin: string, f: (s: Secrets) => void) => onValue(secretAt(pin), (v) => f(v.val() ?? {}), () => f({}));
-export const sendClue = ({ pin, uid }: PartySeat, g: SpyGame, clue: string | true) => set(at(pin, `/clues/${g.n}/${g.round}/${uid}`), clue).then(() => true, () => false);
+export const sendClue = ({ pin, uid }: PartySeat, g: SpyGame, clue: string | true) => set(at(pin, `/clues/${g.n}/${g.round}/${uid}`), clue === true ? clue : mask(clue)).then(() => true, () => false);
 export const sendVote = ({ pin, uid }: PartySeat, g: SpyGame, to: string) => set(at(pin, `/votes/${g.n}/${g.round}/${uid}`), to).catch(() => {});
 
 export const cluesOf = (p: Party, g: SpyGame) => p.clues?.[g.n]?.[g.round] ?? {};
@@ -234,7 +235,7 @@ export function checkGuess(w: Word, guess: string): 'right' | 'sound' | 'meaning
 }
 
 export const sendPick = (pin: string, g: DrawGame, k: number) => set(at(pin, `/picks/${g.n}/${g.i}`), { k, at: serverTimestamp() }).catch(() => {});
-export const sendTry = ({ pin, uid }: PartySeat, g: DrawGame, guess: string) => set(at(pin, `/tries/${g.n}/${g.i}/${uid}`), guess).catch(() => {});
+export const sendTry = ({ pin, uid }: PartySeat, g: DrawGame, guess: string) => set(at(pin, `/tries/${g.n}/${g.i}/${uid}`), mask(guess)).catch(() => {});
 
 /** Pieces of lines, "pen:x,y,x,y…" on a 1000 by 1000 board. Keys sort in drawing order: {line}_{piece}. */
 export type Ink = Record<string, string>;

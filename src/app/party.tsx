@@ -6,11 +6,13 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { PartyDraw } from '../components/PartyDraw';
 import { PartyQuiz } from '../components/PartyQuiz';
 import { PartySpy } from '../components/PartySpy';
-import { LEVELS, UNITS, unitsOf } from '../lib/data';
+import { SafetyBar } from '../components/SafetyBar';
+import { LEVELS, levelName, UNITS, unitsOf } from '../lib/data';
 import { cleanName, NAME_MAX, packUnits, sharedUnits, wordCount } from '../lib/duel';
 import { useFriends } from '../lib/friends';
 import { createParty, DRAW_MAX, DRAW_MIN, drawUpTo, joinParty, lastSeat, leaveParty, pairsUpTo, Party, PartySeat, removePlayer, SPY_MAX, SPY_MIN, startDraw, startQuiz, startSpy, watchParty } from '../lib/party';
 import { pkConfigured, roomError } from '../lib/room';
+import { mask, safeParty, useBlocked } from '../lib/safety';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
@@ -56,7 +58,7 @@ function Entry({ left, notice, setNotice, onSeat }: { left: boolean; notice: str
   const enter = async (pinNow: string | null, nameNow = clean) => {
     setBusy(true); setNotice('');
     try {
-      const who = { name: nameNow, units: packUnits((id) => s.best[id] != null) };
+      const who = { name: mask(nameNow), units: packUnits((id) => s.best[id] != null) };
       const seat = pinNow ? await joinParty(pinNow, who) : await createParty(who);
       AsyncStorage.setItem(NAME_KEY, nameNow).catch(() => {});
       onSeat(seat);
@@ -116,7 +118,9 @@ function Entry({ left, notice, setNotice, onSeat }: { left: boolean; notice: str
 
 function RoomView({ seat, onExit }: { seat: PartySeat; onExit: (closed: boolean) => void }) {
   const { t } = useStore();
-  const [party, setParty] = useState<Party | null>(null);
+  const [raw, setParty] = useState<Party | null>(null);
+  const blocked = useBlocked();
+  const party = useMemo(() => raw && safeParty(raw, blocked), [raw, blocked]);
   const [online, setOnline] = useState(true);
   const [quitting, setQuitting] = useState(false);
   const last = useRef<Party | null>(null);
@@ -152,6 +156,7 @@ function RoomView({ seat, onExit }: { seat: PartySeat; onExit: (closed: boolean)
           </View>
         </View>
       )}
+      <SafetyBar party={party} raw={raw!} seat={seat} />
       {party.game?.kind === 'quiz' ? <PartyQuiz key={party.game.n} {...props} game={party.game} />
         : party.game?.kind === 'spy' ? <PartySpy key={party.game.n} {...props} game={party.game} />
         : party.game?.kind === 'draw' ? <PartyDraw key={party.game.n} {...props} game={party.game} />
@@ -266,7 +271,7 @@ function Choose({ party, seat }: { party: Party; seat: PartySeat }) {
         <Text style={st.label}>{t.gmFrom}</Text>
         <View style={st.wrap}>
           {canShare && <Chip label={t.gmShared} on={lv === 0} onPress={() => setLv(0)} />}
-          {LEVELS.map((l) => <Chip key={l} label={`HSK ${l}`} on={lv === l || (lv === 0 && !canShare && l === s.level)} onPress={() => { setLv(l); setPicked([]); }} />)}
+          {LEVELS.map((l) => <Chip key={l} label={`HSK ${levelName(l)}`} on={lv === l || (lv === 0 && !canShare && l === s.level)} onPress={() => { setLv(l); setPicked([]); }} />)}
         </View>
         {(lv > 0 || !canShare) && (
           <FlatList horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 10 }} contentContainerStyle={{ gap: 8 }} data={unitsOf(lv || s.level)} keyExtractor={(u) => u.id} extraData={picked}
@@ -280,14 +285,14 @@ function Choose({ party, seat }: { party: Party; seat: PartySeat }) {
         <View style={st.wrap}>{[10, 20, 30].map((n) => <Chip key={n} label={`${n} s`} on={sec === n} onPress={() => setSec(n)} />)}</View>
       </>) : kind === 'draw' ? (<>
         <Text style={st.label}>{t.gmLevel}</Text>
-        <View style={st.wrap}>{drawLevels.map((l) => <Chip key={l} label={`HSK ${l}`} on={drawLv === l} onPress={() => setDrawLv(l)} />)}</View>
+        <View style={st.wrap}>{drawLevels.map((l) => <Chip key={l} label={`HSK ${levelName(l)}`} on={drawLv === l} onPress={() => setDrawLv(l)} />)}</View>
         <Text style={[st.label, st.up]}>{t.dwLaps}</Text>
         <View style={st.wrap}>{[1, 2, 3].map((n) => <Chip key={n} label={String(n)} on={laps === n} onPress={() => setLaps(n)} />)}</View>
         <Text style={[st.label, st.up]}>{t.dwSec}</Text>
         <View style={st.wrap}>{[60, 90, 120].map((n) => <Chip key={n} label={`${n} s`} on={drawSec === n} onPress={() => setDrawSec(n)} />)}</View>
       </>) : (<>
         <Text style={st.label}>{t.gmLevel}</Text>
-        <View style={st.wrap}>{spyLevels.map((l) => <Chip key={l} label={`HSK ${l}`} on={spyLv === l} onPress={() => setSpyLv(l)} />)}</View>
+        <View style={st.wrap}>{spyLevels.map((l) => <Chip key={l} label={`HSK ${levelName(l)}`} on={spyLv === l} onPress={() => setSpyLv(l)} />)}</View>
       </>)}
       <Pressable style={[S.btn, { marginTop: 18 }, !!why && st.off]} disabled={!!why} accessibilityRole="button" onPress={start}><Text style={S.btnT}>{why || t.gmStart}</Text></Pressable>
     </View>

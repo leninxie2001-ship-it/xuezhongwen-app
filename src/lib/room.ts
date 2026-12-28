@@ -1,7 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { FirebaseApp, initializeApp } from 'firebase/app';
 // @ts-expect-error getReactNativePersistence is only in the React Native build, which the shared types leave out.
-import { Auth, connectAuthEmulator, getAuth, getReactNativePersistence, initializeAuth, signInAnonymously } from 'firebase/auth';
+import { Auth, connectAuthEmulator, getAuth, getReactNativePersistence, initializeAuth, signInAnonymously, signOut } from 'firebase/auth';
 import { connectDatabaseEmulator, Database, get, getDatabase, onDisconnect, onValue, ref, remove, runTransaction, serverTimestamp, set, update } from 'firebase/database';
 import { Platform } from 'react-native';
 import { contentPrint, LIMIT, ROUNDS } from './duel';
@@ -59,6 +59,14 @@ export async function signIn() {
   await auth.authStateReady();
   const user = auth.currentUser ?? (await signInAnonymously(auth)).user;
   return { db, uid: user.uid };
+}
+
+/** Deletes the anonymous account of this phone. The next sign-in starts a new one. */
+export async function forgetUser() {
+  const { auth } = connect();
+  await auth.authStateReady();
+  // An old sign-in may not delete itself; its data is gone by now, and signing out drops the last link to it.
+  await auth.currentUser?.delete().catch(() => signOut(auth));
 }
 
 const fail = (e: RoomError) => Promise.reject(Object.assign(new Error(e), { room: e }));

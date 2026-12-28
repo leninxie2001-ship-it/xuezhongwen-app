@@ -3,9 +3,11 @@ import { getLocales } from 'expo-localization';
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { ALL, UNITS, Word } from './data';
 import { Lang, STRINGS, Strings } from './i18n';
+import { moveProgress } from './migrate';
 
 const KEY = 'xuezhongwen-v1';
 const DAY_CAP = 300;
+const COURSE = 'hsk-2025'; // syllabus that the lesson ids in `best` belong to
 
 const pad = (n: number) => String(n).padStart(2, '0');
 export const dkey = (d: Date) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -16,7 +18,7 @@ export const monday = () => { const d = new Date(); d.setDate(d.getDate() - ((d.
 export type State = {
   lang: Lang; xp: number; streak: number; last: string;
   best: Record<string, number>; // unit id ("lv-n") -> best %
-  level: number;
+  level: number; course: string;
   wrong: Record<string, number>; // hanzi -> right answers in a row since last mistake
   day: { d: string; xp: number; lessons: number };
   week: { k: string; xp: number };
@@ -29,16 +31,15 @@ function deviceLang(): Lang {
 }
 
 const DEF: State = {
-  lang: deviceLang(), xp: 0, streak: 0, last: '', best: {}, level: 1, wrong: {},
+  lang: deviceLang(), xp: 0, streak: 0, last: '', best: {}, level: 1, course: COURSE, wrong: {},
   day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 },
   alarm: { time: '07:00', on: false, need: 3 },
 };
 
-// Version 1 stored HSK 1 progress by unit number ("0".."14"); now ids are "1-0".."1-14".
-function migrate(s: State): State {
-  const best: Record<string, number> = {};
-  for (const [k, v] of Object.entries(s.best ?? {})) best[k.includes('-') ? k : `1-${k}`] = v;
-  return { ...s, best, level: s.level ?? 1 };
+// Saves without `course` are from the old HSK 2.0 word list.
+function migrate(v: Partial<State>): State {
+  const s = { ...DEF, ...v };
+  return v.course === COURSE ? s : { ...s, course: COURSE, best: moveProgress(s.best) };
 }
 
 function roll(s: State): State {
@@ -75,7 +76,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     AsyncStorage.getItem(KEY)
-      .then((v) => { if (v) setS(roll(migrate({ ...DEF, ...JSON.parse(v) }))); else setS(roll(DEF)); })
+      .then((v) => { if (v) setS(roll(migrate(JSON.parse(v)))); else setS(roll(DEF)); })
       .catch(() => setS(roll(DEF)))
       .finally(() => setReady(true));
   }, []);
@@ -109,8 +110,9 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     s, t: STRINGS[s.lang], ready, set, addXP, missed, reviewRight, finishLesson,
     streakNow: () => (s.last === today() || s.last === yday() ? s.streak : 0),
     bestOf: (i) => s.best[UNITS[i].id],
-    // The first lesson of every level is open, so learners can start at their own level.
-    unlocked: (i) => UNITS[i].n === 0 || (s.best[UNITS[i - 1].id] ?? 0) >= 80,
+    // The first lesson of every level is open, so learners can start at their own level. Finished lessons stay
+    // open even when the one before is not done, which happens when progress came from the old word list.
+    unlocked: (i) => UNITS[i].n === 0 || s.best[UNITS[i].id] != null || (s.best[UNITS[i - 1].id] ?? 0) >= 80,
     learned: () => {
       const ws = ALL.filter((w) => s.best[UNITS[w.u].id] != null);
       return ws.length >= 8 ? ws : UNITS.slice(0, 3).flatMap((u) => u.words);

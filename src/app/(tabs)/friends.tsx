@@ -1,9 +1,10 @@
 import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { AddFriendPanel, NamePanel } from '../../components/FriendPanels';
+import { AddFriendPanel, NamePanel, PrivacyPanel } from '../../components/FriendPanels';
 import { canPlay, Friend, useFriends } from '../../lib/friends';
 import { pkConfigured } from '../../lib/room';
+import { block, report } from '../../lib/safety';
 import { monday, today, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 
@@ -63,6 +64,9 @@ export default function Friends() {
                       <Text style={[S.btnT, { fontSize: 15 }]}>PK</Text>
                     </Pressable>
                   </View>
+                  <Pressable style={st.report} accessibilityRole="button" onPress={() => { setOpen(''); report(f.uid, f.name); block(f.uid); removeFriend(f.uid); }}>
+                    <Text style={{ color: C.mute, fontWeight: '700' }}>{t.sfOne}</Text>
+                  </Pressable>
                 </View>
               )}
             </View>
@@ -93,6 +97,7 @@ export default function Friends() {
           <Text style={[st.name, { marginBottom: 6 }]}>{t.rules}</Text>
           {[t.r1, t.r2, t.r3, t.r4].map((r) => <Text key={r} style={{ color: C.ink, lineHeight: 24 }}>• {r}</Text>)}
         </View>
+        <PrivacyPanel />
       </ScrollView>
     </KeyboardAvoidingView>
   );
@@ -106,6 +111,7 @@ const st = StyleSheet.create({
   face: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center' },
   faceT: { color: '#fff', fontWeight: '800', fontSize: 18 },
   on: { position: 'absolute', right: -1, bottom: -1, width: 14, height: 14, borderRadius: 7, borderWidth: 2, borderColor: C.card, backgroundColor: C.jade },
+  report: { minHeight: 44, alignItems: 'center', justifyContent: 'center', marginTop: 8 },
   name: { fontWeight: '800', color: C.ink },
   small: { color: C.mute, fontSize: 13 },
   more: { backgroundColor: C.soft, borderRadius: 14, padding: 12, marginTop: 4, marginBottom: 8 },

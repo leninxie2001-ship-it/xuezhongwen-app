@@ -4,19 +4,19 @@ export type Mood = 'normal' | 'right' | 'wrong' | 'party';
 
 const HEAD = (
   <>
-    <Circle cx={25} cy={29} r={13} fill="#C98A54" />
-    <Circle cx={75} cy={29} r={13} fill="#C98A54" />
-    <Circle cx={25} cy={29} r={6.5} fill="#FFE9CC" />
-    <Circle cx={75} cy={29} r={6.5} fill="#FFE9CC" />
-    <Path d="M50 19C73 19 87 34 87 54C87 75 72 86 50 86C28 86 13 75 13 54C13 34 27 19 50 19Z" fill="#C98A54" />
-    <Ellipse cx={50} cy={68} rx={19} ry={14} fill="#FFE9CC" />
+    <Circle cx={25} cy={29} r={12.5} fill="#FFFFFF" stroke="#BCCFE0" strokeWidth={2.5} />
+    <Circle cx={75} cy={29} r={12.5} fill="#FFFFFF" stroke="#BCCFE0" strokeWidth={2.5} />
+    <Circle cx={25} cy={29} r={6.5} fill="#F6C1C4" />
+    <Circle cx={75} cy={29} r={6.5} fill="#F6C1C4" />
+    <Path d="M50 19C73 19 87 34 87 54C87 75 72 86 50 86C28 86 13 75 13 54C13 34 27 19 50 19Z" fill="#FFFFFF" stroke="#BCCFE0" strokeWidth={2.5} />
+    <Ellipse cx={50} cy={68} rx={19} ry={14} fill="#E3EFF9" />
     <Ellipse cx={50} cy={61} rx={7} ry={5} fill="#2B170A" />
   </>
 );
 const FACE: Record<Mood, React.ReactNode> = {
   normal: (<>
     <Path d="M79 60L88 72" fill="none" stroke="#FFC247" strokeWidth={8} strokeLinecap="round" />
-    <Circle cx={69} cy={46} r={14.5} fill="#FFFFFF" stroke="#FFC247" strokeWidth={5.5} />
+    <Circle cx={69} cy={46} r={14.5} fill="#DDF0FF" stroke="#FFC247" strokeWidth={5.5} />
     <Circle cx={32} cy={49} r={5.5} fill="#2B170A" />
     <Circle cx={69} cy={46} r={8} fill="#2B170A" />
     <Circle cx={72} cy={43} r={2.6} fill="#FFFFFF" />
@@ -47,7 +47,7 @@ const FACE: Record<Mood, React.ReactNode> = {
   </>),
 };
 
-/** The brown bear of Aprendoso. Decoration only: the words beside it say the same. */
+/** The white bear of Aprendoso (学熊, which sounds like 雪熊, snow bear). Decoration only: the words beside it say the same. */
 export const Bear = ({ mood = 'normal', size }: { mood?: Mood; size: number }) => (
   <Svg width={size} height={size} viewBox="0 0 100 100" aria-hidden>
     {HEAD}

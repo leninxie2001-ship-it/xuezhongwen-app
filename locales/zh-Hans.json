@@ -1,0 +1,9 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "学熊",
+    "NSMicrophoneUsageDescription": "允许学熊使用麦克风，这样你可以练习口语。"
+  },
+  "android": {
+    "app_name": "学熊"
+  }
+}

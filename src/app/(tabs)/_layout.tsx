@@ -73,7 +73,7 @@ function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps)
   const { login } = useAccount();
   return (
     <View style={sd.side}>
-      <View style={sd.brand}><Bear size={40} /><Text style={sd.brandT}>Aprendoso</Text></View>
+      <View style={sd.brand}><Bear size={40} /><Text style={sd.brandT}>{t.brand}</Text></View>
       <Pressable onPress={() => setOpen(true)} accessibilityRole="button" accessibilityLabel={`${TITLE[s.learn]}. ${t.course}`} style={sd.course}>
         <Text style={sd.courseT} numberOfLines={1}>{TITLE[s.learn]}</Text>
         <Text style={{ color: C.mute, fontSize: 16 }}>▾</Text>

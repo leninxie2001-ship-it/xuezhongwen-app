@@ -60,7 +60,8 @@
     "scheme": "xuezhongwen",
     "locales": {
       "es": "./locales/es.json",
-      "en": "./locales/en.json"
+      "en": "./locales/en.json",
+      "zh-Hans": "./locales/zh-Hans.json"
     }
   }
 }

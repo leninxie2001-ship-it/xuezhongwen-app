@@ -1,7 +1,8 @@
-# Aprendoso 爱学熊 · Language learning app
+# Aprendoso 学熊 · Language learning app
 
-The name is Spanish: *aprendo* (I learn) + *oso* (bear). The bear is drawn in `src/components/Bear.tsx`; the colours are in
-`src/lib/theme.ts`. The slug, the URL scheme and the app ids keep the old name `xuezhongwen`, so installed copies and links still work.
+The name is Spanish: *aprendo* (I learn) + *oso* (bear). The Chinese name, 学熊, sounds like 雪熊 (snow bear), so the
+bear is white. It is drawn in `src/components/Bear.tsx`; the colours are in `src/lib/theme.ts`. The slug, the URL scheme and
+the app ids keep the old name `xuezhongwen`, so installed copies and links still work.
 
 Three courses in one app, switched by tapping the title in the header: Chinese for English and Spanish speakers, and
 English and Spanish for Chinese speakers. Each course keeps its own level, lessons and missed words; XP and streak are shared.
@@ -64,7 +65,7 @@ the whole level comes last. HSK 1 and DELE A1 have them; the other levels are st
 The English and Spanish courses have a Chinese interface. A phone set to Chinese opens in the English course.
 
 Spanish first: the app opens in Spanish when the phone is set to Spanish, otherwise in English (switch any
-time in the header). The home-screen name is "Aprendoso" in both languages (`locales/es.json`, `locales/en.json`). Store listing texts are in `store/listing-es.md` and `store/listing-en.md`.
+time in the header). The home-screen name is "Aprendoso", and "学熊" on a phone set to simplified Chinese (`locales/`). Store listing texts are in `store/listing-es.md` and `store/listing-en.md`.
 
 ## Try it on your phone
 

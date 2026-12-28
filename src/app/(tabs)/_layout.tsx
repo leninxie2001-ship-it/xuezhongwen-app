@@ -3,6 +3,7 @@ import { BottomTabBar, type BottomTabBarProps, Tabs } from 'expo-router/js-tabs'
 import { useState } from 'react';
 import { ColorValue, Modal, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { Bear } from '../../components/Bear';
 import { useAccount } from '../../lib/account';
 import { pkConfigured } from '../../lib/room';
 import { Course, COURSES } from '../../lib/data';
@@ -23,8 +24,9 @@ function Header() {
   const chip = { backgroundColor: 'rgba(0,0,0,.18)', borderRadius: 99, paddingVertical: 5, paddingHorizontal: 11 } as const;
   return (
     <View style={{ backgroundColor: C.red, paddingTop: top + 8, paddingBottom: 12, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-      <Pressable onPress={() => setOpen(true)} accessibilityRole="button" accessibilityLabel={`${TITLE[s.learn]}. ${t.course}`} style={{ flex: 1, minHeight: 44, justifyContent: 'center' }}>
-        <Text style={{ color: '#fff', fontSize: 22, fontWeight: '900' }} numberOfLines={1}>{TITLE[s.learn]} ▾</Text>
+      <Pressable onPress={() => setOpen(true)} accessibilityRole="button" accessibilityLabel={`${TITLE[s.learn]}. ${t.course}`} style={{ flex: 1, minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+        <Bear size={36} />
+        <Text style={{ color: '#fff', fontSize: 22, fontWeight: '900', flexShrink: 1 }} numberOfLines={1}>{TITLE[s.learn]} ▾</Text>
       </Pressable>
       <View style={chip}><Text style={{ color: '#fff', fontWeight: '800' }}>印 {streakNow()}</Text></View>
       <View style={chip}><Text style={{ color: '#fff', fontWeight: '800' }}>{s.xp} XP</Text></View>
@@ -48,7 +50,7 @@ function CourseSheet({ open, onClose }: { open: boolean; onClose: () => void }) 
   const { wide } = useWide();
   return (
       <Modal visible={open} transparent animationType="fade" onRequestClose={onClose}>
-        <Pressable style={[{ flex: 1, backgroundColor: 'rgba(29,22,19,.5)' }, wide && StyleSheet.absoluteFill]} onPress={onClose} accessibilityLabel={t.back} />
+        <Pressable style={[{ flex: 1, backgroundColor: 'rgba(43,23,10,.5)' }, wide && StyleSheet.absoluteFill]} onPress={onClose} accessibilityLabel={t.back} />
         <View style={[{ backgroundColor: C.bg, padding: 20, paddingBottom: 32, gap: 10 }, wide && { margin: 'auto', width: 480, padding: 28, borderRadius: 24 }]}>
           <Text style={S.h2}>{t.course}</Text>
           <Text style={[S.sub, { marginBottom: 4 }]}>{t.courseS}</Text>
@@ -64,13 +66,14 @@ function CourseSheet({ open, onClose }: { open: boolean; onClose: () => void }) 
   );
 }
 
-/** The menu on a computer. It also holds what the phone shows in the red header. */
+/** The menu on a computer. It also holds what the phone shows in the brown header. */
 function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps) {
   const [open, setOpen] = useState(false);
   const { s, t, set, streakNow } = useStore();
   const { login } = useAccount();
   return (
     <View style={sd.side}>
+      <View style={sd.brand}><Bear size={44} /><Text style={sd.brandT}>Sabioso</Text></View>
       <Pressable onPress={() => setOpen(true)} accessibilityRole="button" accessibilityLabel={`${TITLE[s.learn]}. ${t.course}`} style={sd.course}>
         <Text style={sd.courseT} numberOfLines={1}>{TITLE[s.learn]}</Text>
         <Text style={{ color: C.mute, fontSize: 16 }}>▾</Text>
@@ -115,8 +118,10 @@ function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps)
 
 const sd = StyleSheet.create({
   side: { width: 232, paddingVertical: 28, paddingHorizontal: 16, backgroundColor: C.bg, borderRightWidth: 1, borderRightColor: C.line },
+  brand: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 10, marginBottom: 12 },
+  brandT: { color: C.red, fontSize: 26, fontWeight: '900' },
   course: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 48, paddingHorizontal: 14, marginBottom: 24 },
-  courseT: { color: C.red, fontSize: 28, fontWeight: '900' },
+  courseT: { color: C.ink, fontSize: 20, fontWeight: '800' },
   item: { flexDirection: 'row', alignItems: 'center', gap: 14, minHeight: 48, paddingHorizontal: 14, borderRadius: 14 },
   itemT: { fontSize: 16, fontWeight: '700', color: C.ink, flexShrink: 1 },
   stats: { flexDirection: 'row', gap: 12, paddingHorizontal: 14, marginBottom: 14 },

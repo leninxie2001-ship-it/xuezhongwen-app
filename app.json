@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "学中文",
+    "name": "Sabioso",
     "slug": "xuezhongwen-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,7 +19,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#CF3427",
+        "backgroundColor": "#7A4321",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -40,7 +40,7 @@
       [
         "expo-audio",
         {
-          "microphonePermission": "Allow 学中文 to use the microphone so you can practise speaking Chinese.",
+          "microphonePermission": "Allow Sabioso to use the microphone so you can practise speaking.",
           "enableBackgroundPlayback": false
         }
       ],

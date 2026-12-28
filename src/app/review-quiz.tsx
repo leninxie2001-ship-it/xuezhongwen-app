@@ -6,7 +6,7 @@ import { Quiz } from '../components/Quiz';
 import { BY } from '../lib/data';
 import { makeItems, reviewTypes, shuffle } from '../lib/quiz';
 import { useStore } from '../lib/store';
-import { S } from '../lib/theme';
+import { C, S } from '../lib/theme';
 
 export default function ReviewQuiz() {
   const { s, lang, t, addXP, missed, reviewRight } = useStore();
@@ -18,7 +18,7 @@ export default function ReviewQuiz() {
   if (done) return (
     <SafeAreaView style={S.screen}>
       <View style={[S.pad, { alignItems: 'center' }]}>
-        <Text style={{ fontSize: 84, fontWeight: '900', color: '#cf3427', marginVertical: 16 }}>复</Text>
+        <Text style={{ fontSize: 84, fontWeight: '900', color: C.red, marginVertical: 16 }}>复</Text>
         <Text style={S.h2}>{t.revDone}</Text>
         <Text style={S.sub}>{stats.current.cleared} {t.cleared} · +{stats.current.gain} XP</Text>
         <Pressable style={[S.btn, { alignSelf: 'stretch' }]} onPress={() => router.back()}><Text style={S.btnT}>{t.cont}</Text></Pressable>

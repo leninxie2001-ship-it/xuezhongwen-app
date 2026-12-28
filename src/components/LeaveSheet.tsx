@@ -22,7 +22,7 @@ export function LeaveSheet({ open, onStay, onLeave }: { open: boolean; onStay: (
 }
 
 const st = StyleSheet.create({
-  shade: { flex: 1, backgroundColor: 'rgba(29,22,19,.5)', justifyContent: 'flex-end' },
+  shade: { flex: 1, backgroundColor: 'rgba(43,23,10,.5)', justifyContent: 'flex-end' },
   sheet: { backgroundColor: C.bg, borderTopLeftRadius: 24, borderTopRightRadius: 24, padding: 20, paddingBottom: 32 },
   leave: { minHeight: 48, alignItems: 'center', justifyContent: 'center', marginTop: 6 },
   leaveT: { color: C.bad, fontWeight: '700', fontSize: 16 },

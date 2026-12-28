@@ -3,7 +3,7 @@
 Texts for Google Play and the App Store. Character limits in brackets.
 
 ## App name (30)
-学中文: Learn Chinese HSK
+Sabioso: Learn Chinese HSK
 
 ## App Store subtitle (30)
 HSK 1–9 vocabulary
@@ -18,7 +18,7 @@ From HSK 1 to HSK 9 in short lessons. Every word comes with pinyin, audio, an En
 chinese,mandarin,HSK,pinyin,hanzi,vocabulary,language,learn chinese,characters,pronunciation
 
 ## Full description (4000)
-Want to learn Mandarin Chinese? 学中文 takes you from HSK 1 to HSK 9 in short lessons that fit into your day.
+Want to learn Mandarin Chinese? Sabioso takes you from HSK 1 to HSK 9 in short lessons that fit into your day.
 
 THE FULL HSK VOCABULARY
 • More than 10,000 words, levels 1 to 9 of the new HSK syllabus.

@@ -5,7 +5,7 @@ import { Ink } from '../lib/party';
 import { useStore } from '../lib/store';
 import { C } from '../lib/theme';
 
-export const PENS = [C.ink, C.red, '#1d6fd1', C.jade, C.gold];
+export const PENS = [C.ink, '#cf3427', '#1d6fd1', C.jade, C.gold];
 export const ERASER = PENS.length;
 const SIDE = 1000;
 const PIECE = 60; // points; long lines go out in pieces, so a move only sends the last one again

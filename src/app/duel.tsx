@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackHandler, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { DuelRound } from '../components/DuelRound';
+import { SocialGate } from '../components/AgeGate';
 import { AddFriendPanel, NamePanel } from '../components/FriendPanels';
 import { LIMIT, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
 import { canPlay, PkSeat, useFriends } from '../lib/friends';
@@ -20,7 +21,7 @@ export default function DuelScreen() {
   const { seat, leave } = useFriends();
   return (
     <SafeAreaView style={S.screen}>
-      {seat ? <RoomView key={seat.code} seat={seat} onExit={() => leave(seat.code)} /> : <Lobby />}
+      {seat ? <RoomView key={seat.code} seat={seat} onExit={() => leave(seat.code)} /> : <SocialGate close><Lobby /></SocialGate>}
     </SafeAreaView>
   );
 }

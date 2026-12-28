@@ -51,6 +51,7 @@ export default function Root() {
         <Stack.Screen name="place" />
         <Stack.Screen name="review-quiz" />
         <Stack.Screen name="account" />
+        <Stack.Screen name="parents" />
         <Stack.Screen name="duel" options={{ gestureEnabled: false }} />
         <Stack.Screen name="party" options={{ gestureEnabled: false }} />
         <Stack.Screen name="ring" options={{ gestureEnabled: false, presentation: 'fullScreenModal' }} />

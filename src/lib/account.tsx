@@ -4,7 +4,7 @@ import {
   reauthenticateWithCredential, reauthenticateWithPopup, sendEmailVerification, sendPasswordResetEmail, signInWithCredential,
   signInWithPopup, signOut, updateCurrentUser, User,
 } from 'firebase/auth';
-import { onValue, ref, remove, serverTimestamp, set as write } from 'firebase/database';
+import { get, onValue, ref, remove, serverTimestamp, set as write } from 'firebase/database';
 import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { AppState } from 'react-native';
 import { useFriends } from './friends';
@@ -15,7 +15,16 @@ import { blankState, mergeState, packState, progressMark, unpackState, useStore 
 //   progress/{uid} = { v: packState(), rev: 1, 2, 3…, at }
 // Without an account everything works as before and stays on this phone.
 
-export type Login = { email: string; verified: boolean; password: boolean };
+// Children under KID_AGE: a parent creates the account with their own email and agrees. `kids/{uid}` then keeps the child
+// away from other people (friends, PK, game rooms) until an admin has the signed form and sets `ok`. The rules enforce it.
+
+/** From this age people in Ecuador may agree themselves (data protection law, article 21). Other countries: 13 or more. */
+export const KID_AGE = 15;
+const KID_KEY = 'xuezhongwen-kid'; // the answer to the age question, for this phone: '1' or '0'
+export type Age = 'loading' | 'unknown' | 'kid' | 'adult';
+type Kid = { parent: string; ok?: boolean };
+
+export type Login = { uid: string; email: string; verified: boolean; password: boolean };
 export type AccountError = 'wrong' | 'used' | 'email' | 'short' | 'many' | 'popup' | 'off' | 'closed' | 'offline';
 type Result = Promise<AccountError | null>; // null = it worked
 
@@ -41,7 +50,18 @@ type Ctx = {
   /** False until we know whether someone is signed in. */
   ready: boolean;
   busy: boolean; saved: boolean;
-  signUp: (email: string, password: string) => Result;
+  age: Age;
+  /** What the parent signed up for, once they agreed. */
+  kid: Kid | null;
+  /** May meet other people: friends, PK, game rooms. */
+  social: boolean;
+  /** Runs the app: may approve children. */
+  admin: boolean;
+  setKid: (kid: boolean) => void;
+  /** A parent agrees for the account that is signed in. */
+  agree: (parent: string) => Result;
+  /** parent: the name of the parent who signs up for a child. */
+  signUp: (email: string, password: string, parent?: string) => Result;
   logIn: (email: string, password: string) => Result;
   google: () => Result;
   forgot: (email: string) => Result;
@@ -55,7 +75,7 @@ const C = createContext<Ctx | null>(null);
 export function AccountProvider({ children }: { children: React.ReactNode }) {
   const { s, lang, set, ready: stored } = useStore();
   const { deleteOnline, goAway, moveTo } = useFriends();
-  const [user, setUser] = useState<(Login & { uid: string }) | null>(null);
+  const [user, setUser] = useState<Login | null>(null);
   const [ready, setReady] = useState(false);
   const [busy, setBusy] = useState(false);
   const [saved, setSaved] = useState(false);
@@ -70,6 +90,32 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
     setReady(true);
   };
   useEffect(() => (pkConfigured ? onIdTokenChanged(openAuth().auth, refresh) : undefined), []);
+
+  // ---- children ----
+
+  const [answer, setAnswer] = useState<boolean | null | undefined>(undefined); // undefined = still loading
+  const [kid, setKidInfo] = useState<Kid | null | undefined>(undefined);
+  const [admin, setAdmin] = useState(false);
+  useEffect(() => { AsyncStorage.getItem(KID_KEY).then((v) => setAnswer(v == null ? null : v === '1'), () => setAnswer(null)); }, []);
+  useEffect(() => {
+    setKidInfo(undefined); setAdmin(false);
+    if (!uid) return;
+    const { db } = connect();
+    get(ref(db, `admins/${uid}`)).then((v) => setAdmin(v.exists()), () => {});
+    return onValue(ref(db, `kids/${uid}`), (v) => setKidInfo(v.val()), () => setKidInfo(null));
+  }, [uid]);
+  const age: Age = answer === undefined || !ready || (uid && kid === undefined) ? 'loading' : (uid && kid) || answer ? 'kid' : answer === null ? 'unknown' : 'adult';
+  const social = !pkConfigured || age === 'adult' || (!!uid && kid?.ok === true);
+  const setKid = (yes: boolean) => {
+    setAnswer(yes);
+    AsyncStorage.setItem(KID_KEY, yes ? '1' : '0').catch(() => {});
+    if (yes && !uid && openAuth().auth.currentUser) deleteOnline(); // a guest profile from before the question
+  };
+  const agree = (parent: string) => {
+    const u = openAuth().auth.currentUser;
+    if (!u) throw new Error('offline');
+    return guarded(write(ref(connect().db, `kids/${u.uid}`), { parent, email: u.email ?? '', at: serverTimestamp() }));
+  };
 
   // ---- progress ----
 
@@ -161,13 +207,15 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
   const mail = (u: User) => { openAuth().auth.languageCode = lang === 'zh' ? 'zh-CN' : lang; return sendEmailVerification(u); };
 
   const value: Ctx = {
-    login: user, ready, busy, saved,
-    signUp: (email, password) => run(async () => {
+    login: user, ready, busy, saved, age, kid: (uid && kid) || null, social, admin, setKid,
+    agree: (parent) => run(() => agree(parent)),
+    signUp: (email, password, parent) => run(async () => {
       const { auth } = openAuth();
       const { user: u } = auth.currentUser // a guest keeps friends and wins
         ? await linkWithCredential(auth.currentUser, EmailAuthProvider.credential(email, password))
         : await createUserWithEmailAndPassword(auth, email, password);
       mail(u).catch(() => {});
+      if (parent) await agree(parent);
     }),
     logIn: (email, password) => run(() => enter(EmailAuthProvider.credential(email, password))),
     google: () => run(async () => {
@@ -194,7 +242,8 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
       sync.current?.stop();
       await goAway();
       await signOut(openAuth().auth);
-      await AsyncStorage.removeItem(META);
+      await Promise.all([AsyncStorage.removeItem(META), AsyncStorage.removeItem(KID_KEY)]);
+      setAnswer(null); // the next person answers for themselves
       set(blankState);
     }),
     erase: (password) => run(async () => {
@@ -205,6 +254,7 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
         else await reauthenticateWithPopup(u, new GoogleAuthProvider());
         sync.current?.stop();
         await guarded(remove(ref(connect().db, `progress/${u.uid}`)));
+        if (kid) await guarded(remove(ref(connect().db, `kids/${u.uid}`)));
         await AsyncStorage.removeItem(META);
       }
       if (!(await deleteOnline())) throw new Error('offline');

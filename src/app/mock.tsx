@@ -7,7 +7,7 @@ import { Answer, Exam, examOf, isListening, isRight, isSpoken, lengthOf, Line, m
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
-const ABC = 'ABCDEFGHIJ';
+const ABC = 'ABCDEFGHIJKLMNO';
 const ICON = { L: '🎧', R: '📖', W: '✍️', T: '🔁', S: '🗣️' };
 const clock = (sec: number) => `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
 type Result = { gain: number; words: number; late: boolean };
@@ -33,6 +33,8 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
   const [rates, setRates] = useState<Rates>({});
   const [res, setRes] = useState<Result | null>(null);
   const [all, setAll] = useState(false);
+  const record = useRef(''); // the recording that is on
+  const soon = useRef<ReturnType<typeof setTimeout>>(undefined);
   const scroll = useRef<ScrollViewInstance>(null);
   const q = qs[i], listening = isListening(q);
   const at = sections.findIndex((y) => y.k === sectionOf(q)), sect = sections[at], after = sections[at + 1];
@@ -42,11 +44,16 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
   const play = (times: number) => { setPlaying(true); playMock(q, c, times, () => setPlaying(false)); };
   useEffect(() => {
     scroll.current?.scrollTo({ y: 0, animated: false });
-    if (phase !== 'run' || !listening) return;
-    const id = setTimeout(() => play(exam.plays), 600);
-    return () => { clearTimeout(id); quiet(); setPlaying(false); };
+    // Outside Chinese, the questions about one recording are on the screen, so it plays on from one to the next.
+    const id = phase !== 'run' || !listening ? '' : c === 'zh' ? String(i) : q.lines.map((l) => l.s).join();
+    if (id === record.current) return;
+    record.current = id;
+    clearTimeout(soon.current);
+    quiet();
+    setPlaying(false);
+    if (id) soon.current = setTimeout(() => play(exam.plays), 600);
   }, [i, phase]);
-  useEffect(() => quiet, []);
+  useEffect(() => () => { clearTimeout(soon.current); quiet(); }, []);
 
   const save = (r: Rates) => {
     const pct = (score(exam, c, ans, r).total / max) * 100, id = mockId(c, lv);
@@ -54,7 +61,7 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
   };
   const rate = (k: number, v: number) => { const r = { ...rates, [k]: v }; setRates(r); save(r); };
   const finish = (late: boolean) => {
-    const wrong = [...new Set(qs.filter((y, k) => !y.open && !isRight(y, ans[k])).map((y) => y.word))];
+    const wrong = [...new Set(qs.filter((y, k) => !y.open && !isRight(y, ans[k])).map((y) => y.word).filter(Boolean))];
     wrong.forEach(missed);
     const gain = addXP(5 * qs.filter((y, k) => (y.open ? openOk(y, ans[k], c) : isRight(y, ans[k]))).length);
     save({});
@@ -82,8 +89,9 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
     return () => sub.remove();
   }, [busy]);
 
-  const begin = () => { setAns(qs.map(() => null)); setI(0); setRes(null); setPhase('run'); };
-  const beginNext = () => { const t = Date.now(); setNow(t); setUntil(t + after.min * 60000); setI(last + 1); setPhase('run'); };
+  const clockFor = (min: number) => { const t = Date.now(); setNow(t); setUntil(t + min * 60000); };
+  const begin = () => { setAns(qs.map(() => null)); setI(0); setRes(null); setPhase('run'); clockFor(sections[0].min); };
+  const beginNext = () => { clockFor(after.min); setI(last + 1); setPhase('run'); };
   const answer = (a: Answer) => setAns(ans.map((y, n) => (n === i ? a : y)));
   const head = <Stack.Screen options={{ gestureEnabled: !busy }} />;
 
@@ -147,7 +155,7 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
                 {y.m ? <Text style={[S.sub, { marginTop: 6, marginBottom: 8 }]}>{y.m[L]}</Text> : <View style={{ height: 8 }} />}
                 {y.open && <OpenResult y={y} a={a} ok={openOk(y, a, c)} x={x} rate={rates[k]} onRate={(v) => rate(k, v)} />}
                 {!y.open && !good && <Text style={{ color: C.bad, fontSize: 15 }}>{x.yours}: {a == null ? x.noAns : typeof a === 'string' ? a : `${ABC[a]} ${name(y.opts[a])}`}</Text>}
-                {!y.open && <Text style={{ color: C.jade, fontSize: 15, fontWeight: '700' }}>{x.right}: {y.part === 'W2' ? '' : `${ABC[y.ok]} `}{name(y.opts[y.ok])}</Text>}
+                {!y.open && <Text style={{ color: C.jade, fontSize: 15, fontWeight: '700' }}>{x.right}: {y.typed ? y.typed.join(' / ') : `${y.part === 'W2' ? '' : `${ABC[y.ok]} `}${name(y.opts[y.ok])}`}</Text>}
                 <View style={S.note}><Text style={[S.noteT, { color: C.ink }]}>{y.why[L]}</Text></View>
               </View>
             );
@@ -196,11 +204,16 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
       <ScrollView ref={scroll} contentContainerStyle={S.pad} keyboardShouldPersistTaps="handled">
         <Text style={[S.sub, { fontWeight: '700' }]}>{x.parts[q.part]}</Text>
         {listening ? (
-          <Pressable accessibilityRole="button" disabled={playing} onPress={() => play(1)} style={[st.audio, playing && { borderColor: C.red }]}>
+          <Pressable accessibilityRole="button" disabled={playing} onPress={() => { clearTimeout(soon.current); play(1); }} style={[st.audio, playing && { borderColor: C.red }]}>
             <Text style={{ fontSize: 40 }}>🔊</Text><Text style={st.bold}>{playing ? x.playing : x.play}</Text>
           </Pressable>
         ) : q.shape ? <Shape word={q.shape} p={q.lines[0].p!} /> : (
           <View style={[S.panel, { padding: 18 }]}>{q.lines.map((l, n) => <Hz key={n} l={l} big />)}{q.q && <Hz l={q.q} big star />}</View>
+        )}
+        {listening && c !== 'zh' && q.q && <View style={[S.panel, { padding: 18 }]}><Hz l={q.q} big /></View>}
+        {q.typed && (
+          <TextInput key={i} value={typeof ans[i] === 'string' ? ans[i] : ''} onChangeText={(v) => answer(v.trim() ? v : null)} placeholder={x.type} placeholderTextColor={C.mute}
+            accessibilityLabel={x.type} autoCapitalize="none" autoCorrect={false} spellCheck={false} style={[st.input, { fontSize: 20 }]} />
         )}
         {q.open && (isSpoken(q) ? (
           <>

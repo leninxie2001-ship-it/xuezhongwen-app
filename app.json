@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Sabioso",
+    "name": "Aprendoso",
     "slug": "xuezhongwen-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -40,7 +40,7 @@
       [
         "expo-audio",
         {
-          "microphonePermission": "Allow Sabioso to use the microphone so you can practise speaking.",
+          "microphonePermission": "Allow Aprendoso to use the microphone so you can practise speaking.",
           "enableBackgroundPlayback": false
         }
       ],

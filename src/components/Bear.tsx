@@ -47,7 +47,7 @@ const FACE: Record<Mood, React.ReactNode> = {
   </>),
 };
 
-/** The brown bear of Sabioso. Decoration only: the words beside it say the same. */
+/** The brown bear of Aprendoso. Decoration only: the words beside it say the same. */
 export const Bear = ({ mood = 'normal', size }: { mood?: Mood; size: number }) => (
   <Svg width={size} height={size} viewBox="0 0 100 100" aria-hidden>
     {HEAD}

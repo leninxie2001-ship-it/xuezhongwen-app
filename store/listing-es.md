@@ -3,7 +3,7 @@
 Textos para Google Play y App Store. Los límites de caracteres están entre paréntesis.
 
 ## Nombre de la app (30)
-Sabioso: Aprende Chino HSK
+Aprendoso: Aprende Chino HSK
 
 ## Subtítulo App Store (30)
 Vocabulario HSK 1 a 9
@@ -18,7 +18,7 @@ Del HSK 1 al HSK 9 en lecciones cortas. Cada palabra con pinyin, audio, signific
 chino,mandarín,HSK,pinyin,hanzi,vocabulario,idiomas,aprender chino,caracteres,pronunciación
 
 ## Descripción completa (4000)
-¿Quieres aprender chino mandarín? Sabioso te lleva del HSK 1 al HSK 9 con lecciones cortas que caben en tu día.
+¿Quieres aprender chino mandarín? Aprendoso te lleva del HSK 1 al HSK 9 con lecciones cortas que caben en tu día.
 
 TODO EL VOCABULARIO HSK
 • Más de 10 000 palabras, del nivel 1 al 9 del nuevo HSK.

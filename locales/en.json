@@ -1,9 +1,9 @@
 {
   "ios": {
-    "CFBundleDisplayName": "Sabioso",
-    "NSMicrophoneUsageDescription": "Allow Sabioso to use the microphone so you can practise speaking."
+    "CFBundleDisplayName": "Aprendoso",
+    "NSMicrophoneUsageDescription": "Allow Aprendoso to use the microphone so you can practise speaking."
   },
   "android": {
-    "app_name": "Sabioso"
+    "app_name": "Aprendoso"
   }
 }

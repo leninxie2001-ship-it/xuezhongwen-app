@@ -18,6 +18,8 @@ const EXAMS = {
   'zh-2': { file: 'hsk2', plays: 2, min: { L: 17, R: 25, W: 10 }, parts: [['L1', 5], ['L3', 10], ['L4', 10], ['R1', 5], ['R3', 5], ['R2', 10], ['R4', 5], ['W1', 5], ['W2', 5]] },
   'zh-3': { file: 'hsk3', plays: 2, min: { L: 23, R: 30, W: 20 }, parts: [['L3', 10], ['L4', 20], ['R2', 10], ['R3', 10], ['R4', 10], ['W2', 5], ['W3', 5, 3]] },
   'zh-4': { file: 'hsk4', plays: 1, min: { L: 20, R: 30, W: 25 }, parts: [['L4', 32], ['R3', 10], ['R4', 15], ['R6', 7], ['W3', 5, 1], ['W4', 1, 5]] },
+  'zh-5': { file: 'hsk5', plays: 1, min: { L: 25, R: 35, W: 40 }, parts: [['L4', 35], ['R5', 10], ['R7', 10], ['R4', 15], ['W4', 2, 5]] },
+  'zh-6': { file: 'hsk6', plays: 1, min: { L: 30, R: 40, W: 45 }, parts: [['L6', 8], ['L4', 32], ['R5', 10], ['R6', 10], ['R4', 20], ['W4', 2, 5]] },
 };
 const BANKED = ['L3', 'L5', 'R1', 'R2', 'R3', 'R6', 'R7', 'W1'];
 const OPEN = ['W3', 'W4', 'R8', 'T1', 'T2', 'S1'];
@@ -89,7 +91,7 @@ for (const [id, exam] of Object.entries(EXAMS)) {
   const text = (x) => (spaced ? { s: gap(x.replace(/ /g, '')), p: pinyin(x, f, lv) } : { s: gap(x).replace(/ ?¶ ?/g, '\n') });
   const opt = (x) => (/[\p{L}\p{N}]/u.test(x) ? text(x) : { pic: x });
   const order = exam.parts.flatMap(([p, k, pts]) => Array(k).fill([p, pts]));
-  const qs = [], hard = {};
+  const qs = [], hard = {}, wrong = [];
   let bank, shared;
   for (const l of readFileSync(f, 'utf8').split('\n').filter(Boolean)) {
     const at = l.indexOf(' ');
@@ -128,7 +130,8 @@ for (const [id, exam] of Object.entries(EXAMS)) {
     const [right, word, ...tail] = x.slice(banked ? 1 : 2);
     const ok = right.charCodeAt(0) - 65;
     if (!opts[ok] || right.length > 1 || opts.length < 2) bad('answers');
-    if (zh && (spaced ? level[word] !== lv : !(level[word] <= lv))) bad('word is not in this level');
+    if (zh && (spaced ? level[word] !== lv : !(level[word] <= lv))) wrong.push(`${word} is not a word of this level`);
+    if (!spaced && ![body, q, ...raw].join(' ').toLowerCase().includes(word.toLowerCase())) wrong.push(`${word} is not in its question: ${x[0].slice(0, 40)}`);
     if (part === 'W2') {
       const ch = x[0].match(/（(.)）/)?.[1];
       if (ch !== opts[ok].s) bad('the right answer is another character');
@@ -136,6 +139,7 @@ for (const [id, exam] of Object.entries(EXAMS)) {
     }
     add({ lines, ...ask, opts, ok, word }, tail);
   }
+  if (wrong.length) throw new Error(`${f}:\n${wrong.join('\n')}`);
   if (qs.length !== order.length) throw new Error(`${f}: ${qs.length} questions, expected ${order.length}`);
   all[id] = { plays: exam.plays, sections: Object.entries(exam.min).map(([k, min]) => ({ k, min })), qs };
   const count = qs.reduce((a, q) => (q.ok < 0 ? a : { ...a, [q.ok]: (a[q.ok] ?? 0) + 1 }), {});

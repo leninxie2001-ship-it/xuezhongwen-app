@@ -13,7 +13,7 @@ L4 女：这次招聘，你觉得哪个人更合适？ 男：第二位虽然经�
 L4 男：你脸色不太好，是不是昨晚没睡好？ 女：楼上的邻居半夜还在弹钢琴，吵死了。 男：你应该上去跟他们说一声。 女：我敲了门，可能他们没听见。 ? 女的昨晚为什么没睡好？ | 工作压力大 ; 身体不舒服 ; 天气太热 ; 邻居太吵 | D | 弹 | 邻居半夜还在弹钢琴: the neighbours were playing the piano at midnight. | 邻居半夜还在弹钢琴: los vecinos tocaban el piano a medianoche.
 L4 女：你去过西安吗？我打算放寒假的时候去玩。 男：去年去过，那儿的历史景点特别多，小吃也很有名。 女：冬天去会不会太冷？ 男：多穿点儿就行，而且冬天游客少，不用排队。 ? 男的认为冬天去西安有什么好处？ | 游客少 ; 机票便宜 ; 天气暖和 ; 小吃更多 | A | 寒假 | 冬天游客少，不用排队: fewer tourists and no queues in winter. | 冬天游客少，不用排队: en invierno hay menos turistas y no se hace cola.
 L4 各位同学请注意，明天上午的羽毛球比赛因为下雨改在体育馆举行，时间不变，还是九点开始。请参加比赛的同学提前半小时到。 ? 参加比赛的同学应该几点到？ | 八点 ; 八点半 ; 九点 ; 九点半 | B | 提前 | The match is at nine, and players come half an hour early: 提前半小时. | El partido es a las nueve y los jugadores llegan media hora antes: 提前半小时.
-L4 我爷爷今年七十五岁了，每天早上都去公园打太极拳。他常说，身体健康比什么都重要，有了健康，才能享受生活。 ? 爷爷认为什么最重要？ | 金钱 ; 工作 ; 健康 ; 朋友 | C | 生命 | 比什么都重要: more important than anything. He means 健康 (health). | 比什么都重要: más importante que todo. Habla de 健康 (la salud).
+L4 我爷爷今年七十五岁了，每天早上都去公园打太极拳。他常说，身体健康比什么都重要，有了健康，才能享受生活。 ? 爷爷认为什么最重要？ | 金钱 ; 工作 ; 健康 ; 朋友 | C | 健康 | 比什么都重要: more important than anything. He means 健康 (health). | 比什么都重要: más importante que todo. Habla de 健康 (la salud).
 L4 小李，明天有几位客人要来公司参观，我得去外地出差，你替我去机场接一下他们吧。他们的航班号和电话我一会儿发给你。 ? 说话人请小李做什么？ | 去机场接人 ; 去外地出差 ; 买飞机票 ; 打印材料 | A | 参观 | 你替我去机场接一下他们: please meet them at the airport for me. | 你替我去机场接一下他们: ve por mí a recibirlos al aeropuerto.
 L4 很多人喜欢边吃饭边看手机，其实这是一个坏习惯。它不仅会影响我们对食物味道的感觉，还容易让人越吃越多。 ? 边吃饭边看手机会怎么样？ | 吃得太快 ; 浪费时间 ; 影响睡觉 ; 容易吃多 | D | 食物 | 容易让人越吃越多: it easily makes people eat more and more. | 容易让人越吃越多: hace que se coma cada vez más.
 L4 我和妻子是大学同学。毕业的时候，我们都没有钱，结婚那天只请了几个好朋友吃饭。现在回忆起来，那仍然是我最幸福的一天。 ? 他们的婚礼怎么样？ | 非常热闹 ; 很简单 ; 花了很多钱 ; 在国外举行 | B | 回忆 | 只请了几个好朋友吃饭: only a meal with a few friends, so it was simple. | 只请了几个好朋友吃饭: solo una comida con unos amigos, así que fue sencilla.
@@ -25,7 +25,7 @@ L4 @ ? 人们开始时觉得垃圾分类怎么样？ | 很有趣 ; 很麻烦 ; �
 L4 @ ? 现在那里的环境怎么样？ | 跟以前一样 ; 更脏了 ; 没有人关心 ; 比以前干净 | D | 养成 | 比以前干净多了: much cleaner than before. | 比以前干净多了: mucho más limpio que antes.
 T 有个年轻人去公司应聘，经理问他有没有工作经验。他说：“没有，但是我学得很快。”经理笑了笑，请他第二天早上七点再来。第二天，他六点半就到了，发现门口很脏，就主动把地扫干净了。经理看见以后，马上决定让他来上班。
 L4 @ ? 年轻人第二天几点到的？ | 六点 ; 七点 ; 六点半 ; 七点半 | C | 应聘 | The manager said seven, but he came at 六点半. | El gerente dijo a las siete, pero llegó a las 六点半.
-L4 @ ? 经理为什么决定让他来上班？ | 他主动扫地 ; 他很有经验 ; 他是经理的亲戚 ; 他会说外语 | A | 招聘 | The manager saw that he had swept the floor without being asked. | El gerente vio que había barrido sin que se lo pidieran.
+L4 @ ? 经理为什么决定让他来上班？ | 他主动扫地 ; 他很有经验 ; 他是经理的亲戚 ; 他会说外语 | A | 经理 | The manager saw that he had swept the floor without being asked. | El gerente vio que había barrido sin que se lo pidieran.
 T 听众朋友们，大家晚上好！欢迎收听今天的《健康生活》。最近天气变化大，早晚温度比较低，很多人感冒了。医生提醒大家，除了多穿衣服，还要多喝水、多休息，家里的窗户每天也要打开一会儿，让空气流通。如果发烧超过三天，应该及时去医院。
 L4 @ ? 最近的天气怎么样？ | 每天下雨 ; 早晚很冷 ; 非常干燥 ; 一直很热 | B | 温度 | 早晚温度比较低: it is rather cold in the morning and evening. | 早晚温度比较低: hace bastante frío por la mañana y por la noche.
 L4 @ ? 什么情况应该去医院？ | 咳嗽一天 ; 觉得很累 ; 不想吃饭 ; 发烧超过三天 | D | 及时 | 发烧超过三天，应该及时去医院. | Si la fiebre dura más de tres días (发烧超过三天), hay que ir al hospital.

@@ -1,6 +1,6 @@
 import { router } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
-import { LISTENING_MIN, MAX, MOCK_TEXT, mockId, mockOf, READING_MIN } from '../lib/mock';
+import { maxOf, minutesOf, MOCK_TEXT, mockId, mockOf } from '../lib/mock';
 import { useStore } from '../lib/store';
 import { C } from '../lib/theme';
 
@@ -15,7 +15,7 @@ export function MockEntry({ lv }: { lv: number }) {
       <Text style={{ fontSize: 30 }}>📝</Text>
       <View style={{ flex: 1 }}>
         <Text style={{ fontWeight: '800', fontSize: 17, color: C.ink }}>{x.entry} HSK {lv}</Text>
-        <Text style={{ color: C.mute, fontSize: 14 }}>{best != null ? x.best(Math.round((best * MAX) / 100)) : x.entryS(mock.length, LISTENING_MIN + READING_MIN)}</Text>
+        <Text style={{ color: C.mute, fontSize: 14 }}>{best != null ? x.best(Math.round((best * maxOf(lv)) / 100), maxOf(lv)) : x.entryS(mock.length, minutesOf(lv))}</Text>
       </View>
       <Text style={{ fontWeight: '800', fontSize: 17, color: C.red }}>›</Text>
     </Pressable>

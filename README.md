@@ -37,7 +37,7 @@ Spanish from Spain), with corrections. Spanish examples lean towards Latin Ameri
 
 ## Mock exams
 
-Mock exams are in `content/mock/hskN.txt` (HSK 1 for now): 40 questions of our own in the eight parts of the new exam.
+Mock exams are in `content/mock/hskN.txt` (HSK 1 and 2 for now): questions of our own in the parts of the new exam.
 The format is described in `scripts/build-mock.mjs`, which also adds the pinyin, checks that every word belongs to the
 level, and writes `src/lib/mockData.ts`. Run it after editing. Recordings are read by the phone's Chinese voice.
 

@@ -1568,5 +1568,2502 @@ export const MOCKS: Record<number, MockQ[]> = {
     "现在在开车 es lo que hace ahora. La llamada es después."
    ]
   }
+ ],
+ "2": [
+  {
+   "part": "L1",
+   "lines": [
+    {
+     "s": "他每天早上跑步。",
+     "p": "Tā měi tiān zǎoshang pǎobù."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🏃"
+    },
+    {
+     "pic": "🏊"
+    },
+    {
+     "pic": "💃"
+    }
+   ],
+   "ok": 0,
+   "word": "跑步",
+   "m": [
+    "He goes running every morning.",
+    "Él corre todas las mañanas."
+   ],
+   "why": [
+    "跑步 is to run. To swim is 游泳, to dance 跳舞.",
+    "跑步 es correr. Nadar es 游泳 y bailar, 跳舞."
+   ]
+  },
+  {
+   "part": "L1",
+   "lines": [
+    {
+     "s": "我的生日快要到了。",
+     "p": "Wǒ de shēngrì kuàiyào dào le."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "⛄"
+    },
+    {
+     "pic": "✏️"
+    },
+    {
+     "pic": "🎂"
+    }
+   ],
+   "ok": 2,
+   "word": "生日",
+   "m": [
+    "My birthday is coming soon.",
+    "Pronto será mi cumpleaños."
+   ],
+   "why": [
+    "生日 is birthday.",
+    "生日 es cumpleaños."
+   ]
+  },
+  {
+   "part": "L1",
+   "lines": [
+    {
+     "s": "这条鱼真大！",
+     "p": "Zhè tiáo yú zhēn dà!"
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🐦"
+    },
+    {
+     "pic": "🐟"
+    },
+    {
+     "pic": "🐈"
+    }
+   ],
+   "ok": 1,
+   "word": "鱼",
+   "m": [
+    "This fish is really big!",
+    "¡Qué grande es este pez!"
+   ],
+   "why": [
+    "鱼 is fish, and its measure word is 条. Bird is 鸟.",
+    "鱼 es pez y su clasificador es 条. Pájaro es 鸟."
+   ]
+  },
+  {
+   "part": "L1",
+   "lines": [
+    {
+     "s": "奶奶的眼睛不太舒服。",
+     "p": "Nǎinai de yǎnjing bú tài shūfu."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "👂"
+    },
+    {
+     "pic": "🦷"
+    },
+    {
+     "pic": "👁️"
+    }
+   ],
+   "ok": 2,
+   "word": "眼睛",
+   "m": [
+    "Grandma's eyes are bothering her.",
+    "A la abuela le molestan los ojos."
+   ],
+   "why": [
+    "眼睛 is eye.",
+    "眼睛 es ojo."
+   ]
+  },
+  {
+   "part": "L1",
+   "lines": [
+    {
+     "s": "我们坐地铁去吧。",
+     "p": "Wǒmen zuò dìtiě qù ba."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🚇"
+    },
+    {
+     "pic": "🚕"
+    },
+    {
+     "pic": "✈️"
+    }
+   ],
+   "ok": 0,
+   "word": "地铁",
+   "m": [
+    "Let's go by metro.",
+    "Vamos en metro."
+   ],
+   "why": [
+    "地铁 is the metro.",
+    "地铁 es el metro."
+   ]
+  },
+  {
+   "part": "L3",
+   "lines": [
+    {
+     "who": "f",
+     "s": "你的爱好是什么？",
+     "p": "Nǐ de àihào shì shénme?"
+    },
+    {
+     "who": "m",
+     "s": "我喜欢打篮球。",
+     "p": "Wǒ xǐhuan dǎ lánqiú."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🏀"
+    },
+    {
+     "pic": "☕"
+    },
+    {
+     "pic": "👖"
+    },
+    {
+     "pic": "🐦"
+    },
+    {
+     "pic": "💊"
+    },
+    {
+     "pic": "🎫"
+    }
+   ],
+   "ok": 0,
+   "word": "篮球",
+   "m": [
+    "What is your hobby? · I like playing basketball.",
+    "¿Cuál es tu pasatiempo? · Me gusta jugar al baloncesto."
+   ],
+   "why": [
+    "篮球 is basketball.",
+    "篮球 es baloncesto."
+   ]
+  },
+  {
+   "part": "L3",
+   "lines": [
+    {
+     "who": "m",
+     "s": "你想喝奶茶还是咖啡？",
+     "p": "Nǐ xiǎng hē nǎichá háishi kāfēi?"
+    },
+    {
+     "who": "f",
+     "s": "咖啡吧，谢谢。",
+     "p": "Kāfēi ba, xièxie."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🏀"
+    },
+    {
+     "pic": "☕"
+    },
+    {
+     "pic": "👖"
+    },
+    {
+     "pic": "🐦"
+    },
+    {
+     "pic": "💊"
+    },
+    {
+     "pic": "🎫"
+    }
+   ],
+   "ok": 1,
+   "word": "咖啡",
+   "m": [
+    "Would you like milk tea or coffee? · Coffee, thanks.",
+    "¿Quieres té con leche o café? · Café, gracias."
+   ],
+   "why": [
+    "You hear two drinks, but the woman picks 咖啡 (coffee).",
+    "Se oyen dos bebidas, pero la mujer elige 咖啡 (café)."
+   ]
+  },
+  {
+   "part": "L3",
+   "lines": [
+    {
+     "who": "f",
+     "s": "这条黑色的裤子怎么样？",
+     "p": "Zhè tiáo hēisè de kùzi zěnmeyàng?"
+    },
+    {
+     "who": "m",
+     "s": "不错，但是有点儿长。",
+     "p": "Búcuò, dànshì yǒudiǎnr cháng."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🏀"
+    },
+    {
+     "pic": "☕"
+    },
+    {
+     "pic": "👖"
+    },
+    {
+     "pic": "🐦"
+    },
+    {
+     "pic": "💊"
+    },
+    {
+     "pic": "🎫"
+    }
+   ],
+   "ok": 2,
+   "word": "裤子",
+   "m": [
+    "What about these black trousers? · Nice, but a bit long.",
+    "¿Qué tal este pantalón negro? · Está bien, pero es un poco largo."
+   ],
+   "why": [
+    "裤子 is trousers.",
+    "裤子 es pantalón."
+   ]
+  },
+  {
+   "part": "L3",
+   "lines": [
+    {
+     "who": "m",
+     "s": "你看，门口有一只小鸟！",
+     "p": "Nǐ kàn, ménkǒu yǒu yì zhī xiǎo niǎo!"
+    },
+    {
+     "who": "f",
+     "s": "它的颜色真漂亮。",
+     "p": "Tā de yánsè zhēn piàoliang."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🏀"
+    },
+    {
+     "pic": "☕"
+    },
+    {
+     "pic": "👖"
+    },
+    {
+     "pic": "🐦"
+    },
+    {
+     "pic": "💊"
+    },
+    {
+     "pic": "🎫"
+    }
+   ],
+   "ok": 3,
+   "word": "鸟",
+   "m": [
+    "Look, there's a little bird at the door! · Its colours are really pretty.",
+    "¡Mira, hay un pajarito en la puerta! · Qué bonitos colores tiene."
+   ],
+   "why": [
+    "鸟 is bird.",
+    "鸟 es pájaro."
+   ]
+  },
+  {
+   "part": "L3",
+   "lines": [
+    {
+     "who": "f",
+     "s": "这个药怎么吃？",
+     "p": "Zhège yào zěnme chī?"
+    },
+    {
+     "who": "m",
+     "s": "每天三次，吃完饭吃。",
+     "p": "Měi tiān sān cì, chī wán fàn chī."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🏀"
+    },
+    {
+     "pic": "☕"
+    },
+    {
+     "pic": "👖"
+    },
+    {
+     "pic": "🐦"
+    },
+    {
+     "pic": "💊"
+    },
+    {
+     "pic": "🎫"
+    }
+   ],
+   "ok": 4,
+   "word": "药",
+   "m": [
+    "How do I take this medicine? · Three times a day, after meals.",
+    "¿Cómo se toma este medicamento? · Tres veces al día, después de comer."
+   ],
+   "why": [
+    "药 is medicine. In Chinese you \"eat\" it: 吃药.",
+    "药 es medicamento. En chino se \"come\": 吃药."
+   ]
+  },
+  {
+   "part": "L3",
+   "lines": [
+    {
+     "who": "f",
+     "s": "你的手表真好看！",
+     "p": "Nǐ de shǒubiǎo zhēn hǎokàn!"
+    },
+    {
+     "who": "m",
+     "s": "是我妻子送的。",
+     "p": "Shì wǒ qīzi sòng de."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🚕"
+    },
+    {
+     "pic": "💃"
+    },
+    {
+     "pic": "🎒"
+    },
+    {
+     "pic": "⌚"
+    },
+    {
+     "pic": "🏊"
+    },
+    {
+     "pic": "🍖"
+    }
+   ],
+   "ok": 3,
+   "word": "手表",
+   "m": [
+    "Your watch looks great! · My wife gave it to me.",
+    "¡Qué bonito reloj! · Me lo regaló mi esposa."
+   ],
+   "why": [
+    "手表 is a wristwatch.",
+    "手表 es reloj de pulsera."
+   ]
+  },
+  {
+   "part": "L3",
+   "lines": [
+    {
+     "who": "m",
+     "s": "你在找什么？",
+     "p": "Nǐ zài zhǎo shénme?"
+    },
+    {
+     "who": "f",
+     "s": "我的书包。你看见了吗？",
+     "p": "Wǒ de shūbāo. Nǐ kànjiàn le ma?"
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🚕"
+    },
+    {
+     "pic": "💃"
+    },
+    {
+     "pic": "🎒"
+    },
+    {
+     "pic": "⌚"
+    },
+    {
+     "pic": "🏊"
+    },
+    {
+     "pic": "🍖"
+    }
+   ],
+   "ok": 2,
+   "word": "书包",
+   "m": [
+    "What are you looking for? · My school bag. Have you seen it?",
+    "¿Qué buscas? · Mi mochila. ¿La viste?"
+   ],
+   "why": [
+    "书包 is a school bag.",
+    "书包 es mochila."
+   ]
+  },
+  {
+   "part": "L3",
+   "lines": [
+    {
+     "who": "f",
+     "s": "你会跳舞吗？",
+     "p": "Nǐ huì tiàowǔ ma?"
+    },
+    {
+     "who": "m",
+     "s": "不会，但是我想学。",
+     "p": "Bú huì, dànshì wǒ xiǎng xué."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🚕"
+    },
+    {
+     "pic": "💃"
+    },
+    {
+     "pic": "🎒"
+    },
+    {
+     "pic": "⌚"
+    },
+    {
+     "pic": "🏊"
+    },
+    {
+     "pic": "🍖"
+    }
+   ],
+   "ok": 1,
+   "word": "跳舞",
+   "m": [
+    "Can you dance? · No, but I'd like to learn.",
+    "¿Sabes bailar? · No, pero quiero aprender."
+   ],
+   "why": [
+    "跳舞 is to dance.",
+    "跳舞 es bailar."
+   ]
+  },
+  {
+   "part": "L3",
+   "lines": [
+    {
+     "who": "m",
+     "s": "太晚了，没有地铁了。",
+     "p": "Tài wǎn le, méiyǒu dìtiě le."
+    },
+    {
+     "who": "f",
+     "s": "那我们打车回去吧。",
+     "p": "Nà wǒmen dǎchē huíqù ba."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🚕"
+    },
+    {
+     "pic": "💃"
+    },
+    {
+     "pic": "🎒"
+    },
+    {
+     "pic": "⌚"
+    },
+    {
+     "pic": "🏊"
+    },
+    {
+     "pic": "🍖"
+    }
+   ],
+   "ok": 0,
+   "word": "打车",
+   "m": [
+    "It's too late, there is no metro now. · Then let's take a taxi back.",
+    "Es muy tarde, ya no hay metro. · Entonces volvamos en taxi."
+   ],
+   "why": [
+    "打车 is to take a taxi.",
+    "打车 es tomar un taxi."
+   ]
+  },
+  {
+   "part": "L3",
+   "lines": [
+    {
+     "who": "f",
+     "s": "今天真热！",
+     "p": "Jīntiān zhēn rè!"
+    },
+    {
+     "who": "m",
+     "s": "是啊，我们去游泳吧。",
+     "p": "Shì a, wǒmen qù yóuyǒng ba."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "🚕"
+    },
+    {
+     "pic": "💃"
+    },
+    {
+     "pic": "🎒"
+    },
+    {
+     "pic": "⌚"
+    },
+    {
+     "pic": "🏊"
+    },
+    {
+     "pic": "🍖"
+    }
+   ],
+   "ok": 4,
+   "word": "游泳",
+   "m": [
+    "It's so hot today! · Yes, let's go swimming.",
+    "¡Qué calor hace hoy! · Sí, vamos a nadar."
+   ],
+   "why": [
+    "游泳 is to swim.",
+    "游泳 es nadar."
+   ]
+  },
+  {
+   "part": "L4",
+   "lines": [
+    {
+     "who": "m",
+     "s": "你昨天为什么没有来上课？",
+     "p": "Nǐ zuótiān wèishénme méiyǒu lái shàngkè?"
+    },
+    {
+     "who": "f",
+     "s": "我生病了，去医院看病了。",
+     "p": "Wǒ shēngbìng le, qù yīyuàn kànbìng le."
+    }
+   ],
+   "q": {
+    "s": "女的昨天怎么了？",
+    "p": "Nǚde zuótiān zěnme le?"
+   },
+   "opts": [
+    {
+     "s": "出国了",
+     "p": "chūguó le"
+    },
+    {
+     "s": "生病了",
+     "p": "shēngbìng le"
+    },
+    {
+     "s": "去旅游了",
+     "p": "qù lǚyóu le"
+    }
+   ],
+   "ok": 1,
+   "word": "为什么",
+   "m": [
+    "Why didn't you come to class yesterday? · I was ill and went to the hospital. · What happened to the woman yesterday?",
+    "¿Por qué no viniste a clase ayer? · Me enfermé y fui al hospital. · ¿Qué le pasó ayer a la mujer?"
+   ],
+   "why": [
+    "She answers 我生病了 (I was ill).",
+    "Ella responde 我生病了 (me enfermé)."
+   ]
+  },
+  {
+   "part": "L4",
+   "lines": [
+    {
+     "who": "f",
+     "s": "从你家到公司远吗？",
+     "p": "Cóng nǐ jiā dào gōngsī yuǎn ma?"
+    },
+    {
+     "who": "m",
+     "s": "不远，走路十分钟就到了。",
+     "p": "Bù yuǎn, zǒulù shí fēnzhōng jiù dào le."
+    }
+   ],
+   "q": {
+    "s": "男的怎么去公司？",
+    "p": "Nánde zěnme qù gōngsī?"
+   },
+   "opts": [
+    {
+     "s": "走路",
+     "p": "zǒulù"
+    },
+    {
+     "s": "坐公交车",
+     "p": "zuò gōngjiāochē"
+    },
+    {
+     "s": "开车",
+     "p": "kāichē"
+    }
+   ],
+   "ok": 0,
+   "word": "走路",
+   "m": [
+    "Is it far from your home to the office? · No, it's ten minutes on foot. · How does the man get to the office?",
+    "¿Está lejos tu casa de la oficina? · No, son diez minutos a pie. · ¿Cómo va el hombre a la oficina?"
+   ],
+   "why": [
+    "走路 is to walk.",
+    "走路 es caminar."
+   ]
+  },
+  {
+   "part": "L4",
+   "lines": [
+    {
+     "who": "m",
+     "s": "票买了吗？",
+     "p": "Piào mǎi le ma?"
+    },
+    {
+     "who": "f",
+     "s": "买了，星期五上午十点的飞机。",
+     "p": "Mǎi le, xīngqīwǔ shàngwǔ shí diǎn de fēijī."
+    }
+   ],
+   "q": {
+    "s": "他们在说什么？",
+    "p": "Tāmen zài shuō shénme?"
+   },
+   "opts": [
+    {
+     "s": "考试",
+     "p": "kǎoshì"
+    },
+    {
+     "s": "电影",
+     "p": "diànyǐng"
+    },
+    {
+     "s": "机票",
+     "p": "jīpiào"
+    }
+   ],
+   "ok": 2,
+   "word": "机票",
+   "m": [
+    "Did you buy the tickets? · Yes, the flight is on Friday at ten in the morning. · What are they talking about?",
+    "¿Compraste los boletos? · Sí, el avión sale el viernes a las diez de la mañana. · ¿De qué hablan?"
+   ],
+   "why": [
+    "票 and 飞机 together point to 机票 (plane ticket).",
+    "票 y 飞机 juntos indican 机票 (boleto de avión)."
+   ]
+  },
+  {
+   "part": "L4",
+   "lines": [
+    {
+     "who": "f",
+     "s": "这件红色的衣服怎么样？",
+     "p": "Zhè jiàn hóngsè de yīfu zěnmeyàng?"
+    },
+    {
+     "who": "m",
+     "s": "我觉得那件白色的比这件好看。",
+     "p": "Wǒ juéde nà jiàn báisè de bǐ zhè jiàn hǎokàn."
+    }
+   ],
+   "q": {
+    "s": "男的觉得哪件好看？",
+    "p": "Nánde juéde nǎ jiàn hǎokàn?"
+   },
+   "opts": [
+    {
+     "s": "红色的",
+     "p": "hóngsè de"
+    },
+    {
+     "s": "白色的",
+     "p": "báisè de"
+    },
+    {
+     "s": "黑色的",
+     "p": "hēisè de"
+    }
+   ],
+   "ok": 1,
+   "word": "比",
+   "m": [
+    "What do you think of this red one? · I think the white one looks better. · Which one does the man like better?",
+    "¿Qué te parece esta prenda roja? · Creo que la blanca es más bonita. · ¿Cuál le parece más bonita al hombre?"
+   ],
+   "why": [
+    "A 比 B 好看 means A looks better than B. A is the white one.",
+    "A 比 B 好看 significa que A es más bonito que B. A es la blanca."
+   ]
+  },
+  {
+   "part": "L4",
+   "lines": [
+    {
+     "who": "m",
+     "s": "喂，你到车站了吗？",
+     "p": "Wéi, nǐ dào chēzhàn le ma?"
+    },
+    {
+     "who": "f",
+     "s": "还没有，我在路上，再等我五分钟。",
+     "p": "Hái méiyǒu, wǒ zài lùshang, zài děng wǒ wǔ fēnzhōng."
+    }
+   ],
+   "q": {
+    "s": "女的现在在哪儿？",
+    "p": "Nǚde xiànzài zài nǎr?"
+   },
+   "opts": [
+    {
+     "s": "家里",
+     "p": "jiā lǐ"
+    },
+    {
+     "s": "车站",
+     "p": "chēzhàn"
+    },
+    {
+     "s": "路上",
+     "p": "lùshang"
+    }
+   ],
+   "ok": 2,
+   "word": "路上",
+   "m": [
+    "Hello, are you at the station yet? · Not yet, I'm on my way. Give me five more minutes. · Where is the woman now?",
+    "Hola, ¿ya llegaste a la estación? · Todavía no, estoy en camino. Espérame cinco minutos más. · ¿Dónde está ahora la mujer?"
+   ],
+   "why": [
+    "还没有 means not yet, so she is not at the 车站.",
+    "还没有 es todavía no, así que no está en la 车站."
+   ]
+  },
+  {
+   "part": "L4",
+   "lines": [
+    {
+     "who": "f",
+     "s": "你弟弟比你高吗？",
+     "p": "Nǐ dìdi bǐ nǐ gāo ma?"
+    },
+    {
+     "who": "m",
+     "s": "对，他十五岁，已经比我高了。",
+     "p": "Duì, tā shíwǔ suì, yǐjīng bǐ wǒ gāo le."
+    }
+   ],
+   "q": {
+    "s": "男的是什么意思？",
+    "p": "Nánde shì shénme yìsi?"
+   },
+   "opts": [
+    {
+     "s": "弟弟比他高",
+     "p": "dìdi bǐ tā gāo"
+    },
+    {
+     "s": "他比弟弟高",
+     "p": "tā bǐ dìdi gāo"
+    },
+    {
+     "s": "弟弟还很小",
+     "p": "dìdi hái hěn xiǎo"
+    }
+   ],
+   "ok": 0,
+   "word": "高",
+   "m": [
+    "Is your younger brother taller than you? · Yes, he's fifteen and already taller than me. · What does the man mean?",
+    "¿Tu hermano menor es más alto que tú? · Sí, tiene quince años y ya es más alto que yo. · ¿Qué quiere decir el hombre?"
+   ],
+   "why": [
+    "他比我高: he (the brother) is taller than me.",
+    "他比我高: él (el hermano) es más alto que yo."
+   ]
+  },
+  {
+   "part": "L4",
+   "lines": [
+    {
+     "who": "m",
+     "s": "考试怎么样？",
+     "p": "Kǎoshì zěnmeyàng?"
+    },
+    {
+     "who": "f",
+     "s": "题不多，但是我写得太慢，没有做完。",
+     "p": "Tí bù duō, dànshì wǒ xiě de tài màn, méiyǒu zuò wán."
+    }
+   ],
+   "q": {
+    "s": "女的考试怎么了？",
+    "p": "Nǚde kǎoshì zěnme le?"
+   },
+   "opts": [
+    {
+     "s": "没有做完",
+     "p": "méiyǒu zuò wán"
+    },
+    {
+     "s": "去晚了",
+     "p": "qù wǎn le"
+    },
+    {
+     "s": "没有去",
+     "p": "méiyǒu qù"
+    }
+   ],
+   "ok": 0,
+   "word": "慢",
+   "m": [
+    "How was the exam? · There weren't many questions, but I wrote too slowly and didn't finish. · What happened with the woman's exam?",
+    "¿Qué tal el examen? · No eran muchas preguntas, pero escribí muy lento y no terminé. · ¿Qué le pasó a la mujer en el examen?"
+   ],
+   "why": [
+    "完 after a verb means finished: 没有做完 is did not finish.",
+    "完 después de un verbo indica terminar: 没有做完 es no terminó."
+   ]
+  },
+  {
+   "part": "L4",
+   "lines": [
+    {
+     "who": "f",
+     "s": "晚上一起去饭馆吃饭吧。",
+     "p": "Wǎnshang yìqǐ qù fànguǎn chī fàn ba."
+    },
+    {
+     "who": "m",
+     "s": "对不起，我要准备明天的考试。",
+     "p": "Duìbuqǐ, wǒ yào zhǔnbèi míngtiān de kǎoshì."
+    }
+   ],
+   "q": {
+    "s": "男的晚上要做什么？",
+    "p": "Nánde wǎnshang yào zuò shénme?"
+   },
+   "opts": [
+    {
+     "s": "去饭馆",
+     "p": "qù fànguǎn"
+    },
+    {
+     "s": "看电影",
+     "p": "kàn diànyǐng"
+    },
+    {
+     "s": "准备考试",
+     "p": "zhǔnbèi kǎoshì"
+    }
+   ],
+   "ok": 2,
+   "word": "准备",
+   "m": [
+    "Let's go and eat at a restaurant tonight. · Sorry, I have to prepare for tomorrow's exam. · What will the man do tonight?",
+    "Vamos a cenar a un restaurante esta noche. · Perdona, tengo que preparar el examen de mañana. · ¿Qué va a hacer el hombre esta noche?"
+   ],
+   "why": [
+    "对不起 shows that he says no to 饭馆.",
+    "Con 对不起 rechaza ir al 饭馆."
+   ]
+  },
+  {
+   "part": "L4",
+   "lines": [
+    {
+     "who": "m",
+     "s": "请问，洗手间在哪儿？",
+     "p": "Qǐngwèn, xǐshǒujiān zài nǎr?"
+    },
+    {
+     "who": "f",
+     "s": "就在教室左边。",
+     "p": "Jiù zài jiàoshì zuǒbian."
+    }
+   ],
+   "q": {
+    "s": "洗手间在哪儿？",
+    "p": "Xǐshǒujiān zài nǎr?"
+   },
+   "opts": [
+    {
+     "s": "教室左边",
+     "p": "jiàoshì zuǒbian"
+    },
+    {
+     "s": "教室右边",
+     "p": "jiàoshì yòubian"
+    },
+    {
+     "s": "教室里面",
+     "p": "jiàoshì lǐmiàn"
+    }
+   ],
+   "ok": 0,
+   "word": "左边",
+   "m": [
+    "Excuse me, where is the toilet? · Just to the left of the classroom. · Where is the toilet?",
+    "Disculpe, ¿dónde está el baño? · Justo a la izquierda del aula. · ¿Dónde está el baño?"
+   ],
+   "why": [
+    "左边 is left, 右边 is right.",
+    "左边 es izquierda; 右边, derecha."
+   ]
+  },
+  {
+   "part": "L4",
+   "lines": [
+    {
+     "who": "f",
+     "s": "你今天怎么这么高兴？",
+     "p": "Nǐ jīntiān zěnme zhème gāoxìng?"
+    },
+    {
+     "who": "m",
+     "s": "因为我女朋友明天从中国回来。",
+     "p": "Yīnwèi wǒ nǚpéngyou míngtiān cóng Zhōngguó huílái."
+    }
+   ],
+   "q": {
+    "s": "男的为什么高兴？",
+    "p": "Nánde wèishénme gāoxìng?"
+   },
+   "opts": [
+    {
+     "s": "明天不上班",
+     "p": "míngtiān bú shàngbān"
+    },
+    {
+     "s": "女朋友要回来了",
+     "p": "nǚpéngyou yào huílái le"
+    },
+    {
+     "s": "明天是他的生日",
+     "p": "míngtiān shì tā de shēngrì"
+    }
+   ],
+   "ok": 1,
+   "word": "回来",
+   "m": [
+    "Why are you so happy today? · Because my girlfriend is coming back from China tomorrow. · Why is the man happy?",
+    "¿Por qué estás tan contento hoy? · Porque mi novia vuelve mañana de China. · ¿Por qué está contento el hombre?"
+   ],
+   "why": [
+    "The reason comes after 因为 (because).",
+    "La razón viene después de 因为 (porque)."
+   ]
+  },
+  {
+   "part": "R1",
+   "lines": [
+    {
+     "s": "他踢足球踢得很好。",
+     "p": "Tā tī zúqiú tī de hěn hǎo."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "⚽"
+    },
+    {
+     "pic": "🍜"
+    },
+    {
+     "pic": "🏨"
+    },
+    {
+     "pic": "🤒"
+    },
+    {
+     "pic": "👩‍🏫"
+    },
+    {
+     "pic": "☔"
+    }
+   ],
+   "ok": 0,
+   "word": "足球",
+   "m": [
+    "He plays football very well.",
+    "Él juega muy bien al fútbol."
+   ],
+   "why": [
+    "足球 is football, and its verb is 踢 (to kick).",
+    "足球 es fútbol y su verbo es 踢 (patear)."
+   ]
+  },
+  {
+   "part": "R1",
+   "lines": [
+    {
+     "s": "外面下雨了，你等一会儿再走吧。",
+     "p": "Wàimiàn xià yǔ le, nǐ děng yíhuìr zài zǒu ba."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "⚽"
+    },
+    {
+     "pic": "🍜"
+    },
+    {
+     "pic": "🏨"
+    },
+    {
+     "pic": "🤒"
+    },
+    {
+     "pic": "👩‍🏫"
+    },
+    {
+     "pic": "☔"
+    }
+   ],
+   "ok": 5,
+   "word": "外面",
+   "m": [
+    "It's raining outside. Wait a while before you go.",
+    "Está lloviendo afuera. Espera un rato antes de irte."
+   ],
+   "why": [
+    "下雨 is to rain.",
+    "下雨 es llover."
+   ]
+  },
+  {
+   "part": "R1",
+   "lines": [
+    {
+     "s": "老师正在教室里上课。",
+     "p": "Lǎoshī zhèngzài jiàoshì lǐ shàngkè."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "⚽"
+    },
+    {
+     "pic": "🍜"
+    },
+    {
+     "pic": "🏨"
+    },
+    {
+     "pic": "🤒"
+    },
+    {
+     "pic": "👩‍🏫"
+    },
+    {
+     "pic": "☔"
+    }
+   ],
+   "ok": 4,
+   "word": "教室",
+   "m": [
+    "The teacher is giving a class in the classroom.",
+    "La profesora está dando clase en el aula."
+   ],
+   "why": [
+    "老师 is teacher and 教室 classroom.",
+    "老师 es profesor y 教室, aula."
+   ]
+  },
+  {
+   "part": "R1",
+   "lines": [
+    {
+     "s": "我头疼，身体不舒服。",
+     "p": "Wǒ tóu téng, shēntǐ bù shūfu."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "⚽"
+    },
+    {
+     "pic": "🍜"
+    },
+    {
+     "pic": "🏨"
+    },
+    {
+     "pic": "🤒"
+    },
+    {
+     "pic": "👩‍🏫"
+    },
+    {
+     "pic": "☔"
+    }
+   ],
+   "ok": 3,
+   "word": "疼",
+   "m": [
+    "My head hurts and I don't feel well.",
+    "Me duele la cabeza y no me siento bien."
+   ],
+   "why": [
+    "头疼 is a headache.",
+    "头疼 es dolor de cabeza."
+   ]
+  },
+  {
+   "part": "R1",
+   "lines": [
+    {
+     "s": "这个酒店在机场旁边，房间很大。",
+     "p": "Zhège jiǔdiàn zài jīchǎng pángbiān, fángjiān hěn dà."
+    }
+   ],
+   "opts": [
+    {
+     "pic": "⚽"
+    },
+    {
+     "pic": "🍜"
+    },
+    {
+     "pic": "🏨"
+    },
+    {
+     "pic": "🤒"
+    },
+    {
+     "pic": "👩‍🏫"
+    },
+    {
+     "pic": "☔"
+    }
+   ],
+   "ok": 2,
+   "word": "酒店",
+   "m": [
+    "This hotel is next to the airport and has big rooms.",
+    "Este hotel está al lado del aeropuerto y tiene habitaciones grandes."
+   ],
+   "why": [
+    "酒店 is hotel.",
+    "酒店 es hotel."
+   ]
+  },
+  {
+   "part": "R3",
+   "lines": [
+    {
+     "s": "这个电影我看了两（　）。",
+     "p": "Zhège diànyǐng wǒ kàn le liǎng (___)."
+    }
+   ],
+   "opts": [
+    {
+     "s": "虽然",
+     "p": "suīrán"
+    },
+    {
+     "s": "离",
+     "p": "lí"
+    },
+    {
+     "s": "次",
+     "p": "cì"
+    },
+    {
+     "s": "介绍",
+     "p": "jièshào"
+    },
+    {
+     "s": "快乐",
+     "p": "kuàilè"
+    },
+    {
+     "s": "让",
+     "p": "ràng"
+    }
+   ],
+   "ok": 2,
+   "word": "次",
+   "m": [
+    "I've watched this film twice.",
+    "Vi esta película dos veces."
+   ],
+   "why": [
+    "次 counts how many times something happens.",
+    "次 cuenta cuántas veces ocurre algo."
+   ]
+  },
+  {
+   "part": "R3",
+   "lines": [
+    {
+     "s": "我家（　）学校很近。",
+     "p": "Wǒ jiā (___) xuéxiào hěn jìn."
+    }
+   ],
+   "opts": [
+    {
+     "s": "虽然",
+     "p": "suīrán"
+    },
+    {
+     "s": "离",
+     "p": "lí"
+    },
+    {
+     "s": "次",
+     "p": "cì"
+    },
+    {
+     "s": "介绍",
+     "p": "jièshào"
+    },
+    {
+     "s": "快乐",
+     "p": "kuàilè"
+    },
+    {
+     "s": "让",
+     "p": "ràng"
+    }
+   ],
+   "ok": 1,
+   "word": "离",
+   "m": [
+    "My home is close to the school.",
+    "Mi casa está cerca de la escuela."
+   ],
+   "why": [
+    "A 离 B 很近 says that A is close to B.",
+    "A 离 B 很近 dice que A está cerca de B."
+   ]
+  },
+  {
+   "part": "R3",
+   "lines": [
+    {
+     "s": "（　）很累，但是我非常高兴。",
+     "p": "(___) hěn lèi, dànshì wǒ fēicháng gāoxìng."
+    }
+   ],
+   "opts": [
+    {
+     "s": "虽然",
+     "p": "suīrán"
+    },
+    {
+     "s": "离",
+     "p": "lí"
+    },
+    {
+     "s": "次",
+     "p": "cì"
+    },
+    {
+     "s": "介绍",
+     "p": "jièshào"
+    },
+    {
+     "s": "快乐",
+     "p": "kuàilè"
+    },
+    {
+     "s": "让",
+     "p": "ràng"
+    }
+   ],
+   "ok": 0,
+   "word": "虽然",
+   "m": [
+    "Although I'm tired, I'm very happy.",
+    "Aunque estoy cansado, estoy muy contento."
+   ],
+   "why": [
+    "虽然……但是…… go together: although..., (but)...",
+    "虽然……但是…… van juntos: aunque..., ..."
+   ]
+  },
+  {
+   "part": "R3",
+   "lines": [
+    {
+     "s": "我给大家（　）一下，这是我丈夫。",
+     "p": "Wǒ gěi dàjiā (___) yíxià, zhè shì wǒ zhàngfu."
+    }
+   ],
+   "opts": [
+    {
+     "s": "虽然",
+     "p": "suīrán"
+    },
+    {
+     "s": "离",
+     "p": "lí"
+    },
+    {
+     "s": "次",
+     "p": "cì"
+    },
+    {
+     "s": "介绍",
+     "p": "jièshào"
+    },
+    {
+     "s": "快乐",
+     "p": "kuàilè"
+    },
+    {
+     "s": "让",
+     "p": "ràng"
+    }
+   ],
+   "ok": 3,
+   "word": "介绍",
+   "m": [
+    "Let me introduce you all: this is my husband.",
+    "Les presento: este es mi esposo."
+   ],
+   "why": [
+    "给大家介绍一下 is how you introduce someone.",
+    "给大家介绍一下 se usa para presentar a alguien."
+   ]
+  },
+  {
+   "part": "R3",
+   "lines": [
+    {
+     "s": "吃饭的时候，妈妈不（　）我看手机。",
+     "p": "Chī fàn de shíhou, māma bù (___) wǒ kàn shǒujī."
+    }
+   ],
+   "opts": [
+    {
+     "s": "虽然",
+     "p": "suīrán"
+    },
+    {
+     "s": "离",
+     "p": "lí"
+    },
+    {
+     "s": "次",
+     "p": "cì"
+    },
+    {
+     "s": "介绍",
+     "p": "jièshào"
+    },
+    {
+     "s": "快乐",
+     "p": "kuàilè"
+    },
+    {
+     "s": "让",
+     "p": "ràng"
+    }
+   ],
+   "ok": 5,
+   "word": "让",
+   "m": [
+    "Mum doesn't let me look at my phone during meals.",
+    "Mamá no me deja mirar el celular mientras comemos."
+   ],
+   "why": [
+    "让 is to let someone do something.",
+    "让 es dejar que alguien haga algo."
+   ]
+  },
+  {
+   "part": "R2",
+   "lines": [
+    {
+     "s": "你看见我的猫了吗？",
+     "p": "Nǐ kànjiàn wǒ de māo le ma?"
+    }
+   ],
+   "opts": [
+    {
+     "s": "看见了，它在床上睡觉。",
+     "p": "Kànjiàn le, tā zài chuáng shàng shuìjiào."
+    },
+    {
+     "s": "他比我高一点儿。",
+     "p": "Tā bǐ wǒ gāo yìdiǎnr."
+    },
+    {
+     "s": "快了，还有十分钟。",
+     "p": "Kuài le, hái yǒu shí fēnzhōng."
+    },
+    {
+     "s": "因为医生不让我吃。",
+     "p": "Yīnwèi yīshēng bú ràng wǒ chī."
+    },
+    {
+     "s": "我的笔是黑色的。",
+     "p": "Wǒ de bǐ shì hēisè de."
+    },
+    {
+     "s": "谢谢，我非常喜欢！",
+     "p": "Xièxie, wǒ fēicháng xǐhuan!"
+    }
+   ],
+   "ok": 0,
+   "word": "床",
+   "m": [
+    "Have you seen my cat? · Yes, it's sleeping on the bed.",
+    "¿Viste a mi gato? · Sí, está durmiendo en la cama."
+   ],
+   "why": [
+    "它 stands for an animal, here the cat.",
+    "它 se usa para animales, aquí el gato."
+   ]
+  },
+  {
+   "part": "R2",
+   "lines": [
+    {
+     "s": "你为什么不吃肉？",
+     "p": "Nǐ wèishénme bù chī ròu?"
+    }
+   ],
+   "opts": [
+    {
+     "s": "看见了，它在床上睡觉。",
+     "p": "Kànjiàn le, tā zài chuáng shàng shuìjiào."
+    },
+    {
+     "s": "他比我高一点儿。",
+     "p": "Tā bǐ wǒ gāo yìdiǎnr."
+    },
+    {
+     "s": "快了，还有十分钟。",
+     "p": "Kuài le, hái yǒu shí fēnzhōng."
+    },
+    {
+     "s": "因为医生不让我吃。",
+     "p": "Yīnwèi yīshēng bú ràng wǒ chī."
+    },
+    {
+     "s": "我的笔是黑色的。",
+     "p": "Wǒ de bǐ shì hēisè de."
+    },
+    {
+     "s": "谢谢，我非常喜欢！",
+     "p": "Xièxie, wǒ fēicháng xǐhuan!"
+    }
+   ],
+   "ok": 3,
+   "word": "肉",
+   "m": [
+    "Why don't you eat meat? · Because the doctor doesn't let me.",
+    "¿Por qué no comes carne? · Porque el médico no me deja."
+   ],
+   "why": [
+    "为什么 (why) is answered with 因为 (because).",
+    "A 为什么 (por qué) se responde con 因为 (porque)."
+   ]
+  },
+  {
+   "part": "R2",
+   "lines": [
+    {
+     "s": "你和你哥哥谁高？",
+     "p": "Nǐ hé nǐ gēge shéi gāo?"
+    }
+   ],
+   "opts": [
+    {
+     "s": "看见了，它在床上睡觉。",
+     "p": "Kànjiàn le, tā zài chuáng shàng shuìjiào."
+    },
+    {
+     "s": "他比我高一点儿。",
+     "p": "Tā bǐ wǒ gāo yìdiǎnr."
+    },
+    {
+     "s": "快了，还有十分钟。",
+     "p": "Kuài le, hái yǒu shí fēnzhōng."
+    },
+    {
+     "s": "因为医生不让我吃。",
+     "p": "Yīnwèi yīshēng bú ràng wǒ chī."
+    },
+    {
+     "s": "我的笔是黑色的。",
+     "p": "Wǒ de bǐ shì hēisè de."
+    },
+    {
+     "s": "谢谢，我非常喜欢！",
+     "p": "Xièxie, wǒ fēicháng xǐhuan!"
+    }
+   ],
+   "ok": 1,
+   "word": "比",
+   "m": [
+    "Who is taller, you or your older brother? · He's a bit taller than me.",
+    "¿Quién es más alto, tú o tu hermano mayor? · Él es un poco más alto que yo."
+   ],
+   "why": [
+    "比 compares two people.",
+    "比 compara a dos personas."
+   ]
+  },
+  {
+   "part": "R2",
+   "lines": [
+    {
+     "s": "这是送给你的，生日快乐！",
+     "p": "Zhè shì sòng gěi nǐ de, shēngrì kuàilè!"
+    }
+   ],
+   "opts": [
+    {
+     "s": "看见了，它在床上睡觉。",
+     "p": "Kànjiàn le, tā zài chuáng shàng shuìjiào."
+    },
+    {
+     "s": "他比我高一点儿。",
+     "p": "Tā bǐ wǒ gāo yìdiǎnr."
+    },
+    {
+     "s": "快了，还有十分钟。",
+     "p": "Kuài le, hái yǒu shí fēnzhōng."
+    },
+    {
+     "s": "因为医生不让我吃。",
+     "p": "Yīnwèi yīshēng bú ràng wǒ chī."
+    },
+    {
+     "s": "我的笔是黑色的。",
+     "p": "Wǒ de bǐ shì hēisè de."
+    },
+    {
+     "s": "谢谢，我非常喜欢！",
+     "p": "Xièxie, wǒ fēicháng xǐhuan!"
+    }
+   ],
+   "ok": 5,
+   "word": "送",
+   "m": [
+    "This is for you, happy birthday! · Thank you, I love it!",
+    "Esto es para ti, ¡feliz cumpleaños! · ¡Gracias, me encanta!"
+   ],
+   "why": [
+    "送 is to give a present, so the reply is thank you.",
+    "送 es regalar, así que se responde gracias."
+   ]
+  },
+  {
+   "part": "R2",
+   "lines": [
+    {
+     "s": "火车还要多长时间到？",
+     "p": "Huǒchē hái yào duō cháng shíjiān dào?"
+    }
+   ],
+   "opts": [
+    {
+     "s": "看见了，它在床上睡觉。",
+     "p": "Kànjiàn le, tā zài chuáng shàng shuìjiào."
+    },
+    {
+     "s": "他比我高一点儿。",
+     "p": "Tā bǐ wǒ gāo yìdiǎnr."
+    },
+    {
+     "s": "快了，还有十分钟。",
+     "p": "Kuài le, hái yǒu shí fēnzhōng."
+    },
+    {
+     "s": "因为医生不让我吃。",
+     "p": "Yīnwèi yīshēng bú ràng wǒ chī."
+    },
+    {
+     "s": "我的笔是黑色的。",
+     "p": "Wǒ de bǐ shì hēisè de."
+    },
+    {
+     "s": "谢谢，我非常喜欢！",
+     "p": "Xièxie, wǒ fēicháng xǐhuan!"
+    }
+   ],
+   "ok": 2,
+   "word": "快",
+   "m": [
+    "How long until the train arrives? · Soon, ten more minutes.",
+    "¿Cuánto falta para que llegue el tren? · Poco, diez minutos más."
+   ],
+   "why": [
+    "多长时间 asks for an amount of time: 十分钟.",
+    "多长时间 pregunta cuánto tiempo: 十分钟."
+   ]
+  },
+  {
+   "part": "R2",
+   "lines": [
+    {
+     "s": "从这儿到机场要多长时间？",
+     "p": "Cóng zhèr dào jīchǎng yào duō cháng shíjiān?"
+    }
+   ],
+   "opts": [
+    {
+     "s": "她在高中教汉语。",
+     "p": "Tā zài gāozhōng jiāo Hànyǔ."
+    },
+    {
+     "s": "没有，你写得很好。",
+     "p": "Méiyǒu, nǐ xiě de hěn hǎo."
+    },
+    {
+     "s": "我从小就喜欢游泳。",
+     "p": "Wǒ cóngxiǎo jiù xǐhuan yóuyǒng."
+    },
+    {
+     "s": "打车四十分钟就到。",
+     "p": "Dǎchē sìshí fēnzhōng jiù dào."
+    },
+    {
+     "s": "都可以，谢谢。",
+     "p": "Dōu kěyǐ, xièxie."
+    },
+    {
+     "s": "手机上说是晴天。",
+     "p": "Shǒujī shàng shuō shì qíngtiān."
+    }
+   ],
+   "ok": 3,
+   "word": "机场",
+   "m": [
+    "How long does it take from here to the airport? · Forty minutes by taxi.",
+    "¿Cuánto se tarda de aquí al aeropuerto? · Cuarenta minutos en taxi."
+   ],
+   "why": [
+    "从……到…… is from ... to ... 就 says that it is quick.",
+    "从……到…… es de ... a ... 就 indica que es rápido."
+   ]
+  },
+  {
+   "part": "R2",
+   "lines": [
+    {
+     "s": "你想喝红茶还是绿茶？",
+     "p": "Nǐ xiǎng hē hóngchá háishi lǜchá?"
+    }
+   ],
+   "opts": [
+    {
+     "s": "她在高中教汉语。",
+     "p": "Tā zài gāozhōng jiāo Hànyǔ."
+    },
+    {
+     "s": "没有，你写得很好。",
+     "p": "Méiyǒu, nǐ xiě de hěn hǎo."
+    },
+    {
+     "s": "我从小就喜欢游泳。",
+     "p": "Wǒ cóngxiǎo jiù xǐhuan yóuyǒng."
+    },
+    {
+     "s": "打车四十分钟就到。",
+     "p": "Dǎchē sìshí fēnzhōng jiù dào."
+    },
+    {
+     "s": "都可以，谢谢。",
+     "p": "Dōu kěyǐ, xièxie."
+    },
+    {
+     "s": "手机上说是晴天。",
+     "p": "Shǒujī shàng shuō shì qíngtiān."
+    }
+   ],
+   "ok": 4,
+   "word": "还是",
+   "m": [
+    "Would you like black tea or green tea? · Either is fine, thanks.",
+    "¿Quieres té negro o té verde? · Cualquiera está bien, gracias."
+   ],
+   "why": [
+    "还是 offers a choice. 都可以 means either is fine.",
+    "还是 ofrece una elección. 都可以 significa que cualquiera está bien."
+   ]
+  },
+  {
+   "part": "R2",
+   "lines": [
+    {
+     "s": "你妻子做什么工作？",
+     "p": "Nǐ qīzi zuò shénme gōngzuò?"
+    }
+   ],
+   "opts": [
+    {
+     "s": "她在高中教汉语。",
+     "p": "Tā zài gāozhōng jiāo Hànyǔ."
+    },
+    {
+     "s": "没有，你写得很好。",
+     "p": "Méiyǒu, nǐ xiě de hěn hǎo."
+    },
+    {
+     "s": "我从小就喜欢游泳。",
+     "p": "Wǒ cóngxiǎo jiù xǐhuan yóuyǒng."
+    },
+    {
+     "s": "打车四十分钟就到。",
+     "p": "Dǎchē sìshí fēnzhōng jiù dào."
+    },
+    {
+     "s": "都可以，谢谢。",
+     "p": "Dōu kěyǐ, xièxie."
+    },
+    {
+     "s": "手机上说是晴天。",
+     "p": "Shǒujī shàng shuō shì qíngtiān."
+    }
+   ],
+   "ok": 0,
+   "word": "妻子",
+   "m": [
+    "What does your wife do? · She teaches Chinese at a high school.",
+    "¿En qué trabaja tu esposa? · Enseña chino en un colegio secundario."
+   ],
+   "why": [
+    "做什么工作 asks for a job. 教 is to teach.",
+    "做什么工作 pregunta el trabajo. 教 es enseñar."
+   ]
+  },
+  {
+   "part": "R2",
+   "lines": [
+    {
+     "s": "明天天气怎么样？",
+     "p": "Míngtiān tiānqì zěnmeyàng?"
+    }
+   ],
+   "opts": [
+    {
+     "s": "她在高中教汉语。",
+     "p": "Tā zài gāozhōng jiāo Hànyǔ."
+    },
+    {
+     "s": "没有，你写得很好。",
+     "p": "Méiyǒu, nǐ xiě de hěn hǎo."
+    },
+    {
+     "s": "我从小就喜欢游泳。",
+     "p": "Wǒ cóngxiǎo jiù xǐhuan yóuyǒng."
+    },
+    {
+     "s": "打车四十分钟就到。",
+     "p": "Dǎchē sìshí fēnzhōng jiù dào."
+    },
+    {
+     "s": "都可以，谢谢。",
+     "p": "Dōu kěyǐ, xièxie."
+    },
+    {
+     "s": "手机上说是晴天。",
+     "p": "Shǒujī shàng shuō shì qíngtiān."
+    }
+   ],
+   "ok": 5,
+   "word": "晴",
+   "m": [
+    "What will the weather be like tomorrow? · My phone says it will be sunny.",
+    "¿Qué tiempo hará mañana? · El celular dice que hará sol."
+   ],
+   "why": [
+    "晴天 is a sunny day.",
+    "晴天 es un día soleado."
+   ]
+  },
+  {
+   "part": "R2",
+   "lines": [
+    {
+     "s": "这个字我写错了吗？",
+     "p": "Zhège zì wǒ xiě cuò le ma?"
+    }
+   ],
+   "opts": [
+    {
+     "s": "她在高中教汉语。",
+     "p": "Tā zài gāozhōng jiāo Hànyǔ."
+    },
+    {
+     "s": "没有，你写得很好。",
+     "p": "Méiyǒu, nǐ xiě de hěn hǎo."
+    },
+    {
+     "s": "我从小就喜欢游泳。",
+     "p": "Wǒ cóngxiǎo jiù xǐhuan yóuyǒng."
+    },
+    {
+     "s": "打车四十分钟就到。",
+     "p": "Dǎchē sìshí fēnzhōng jiù dào."
+    },
+    {
+     "s": "都可以，谢谢。",
+     "p": "Dōu kěyǐ, xièxie."
+    },
+    {
+     "s": "手机上说是晴天。",
+     "p": "Shǒujī shàng shuō shì qíngtiān."
+    }
+   ],
+   "ok": 1,
+   "word": "错",
+   "m": [
+    "Did I write this character wrong? · No, you wrote it very well.",
+    "¿Escribí mal este carácter? · No, lo escribiste muy bien."
+   ],
+   "why": [
+    "写错 is to write something wrong, and 没有 says no.",
+    "写错 es escribir mal, y 没有 dice que no."
+   ]
+  },
+  {
+   "part": "R4",
+   "lines": [
+    {
+     "s": "我哥哥每天早上都去跑步。虽然他工作很忙，但是身体非常好。",
+     "p": "Wǒ gēge měi tiān zǎoshang dōu qù pǎobù. Suīrán tā gōngzuò hěn máng, dànshì shēntǐ fēicháng hǎo."
+    }
+   ],
+   "q": {
+    "s": "哥哥：",
+    "p": "Gēge:"
+   },
+   "opts": [
+    {
+     "s": "工作不忙",
+     "p": "gōngzuò bù máng"
+    },
+    {
+     "s": "身体很好",
+     "p": "shēntǐ hěn hǎo"
+    },
+    {
+     "s": "不喜欢运动",
+     "p": "bù xǐhuan yùndòng"
+    }
+   ],
+   "ok": 1,
+   "word": "身体",
+   "m": [
+    "My older brother goes running every morning. Although his job keeps him busy, he is in very good health. · The brother:",
+    "Mi hermano mayor corre todas las mañanas. Aunque está muy ocupado con el trabajo, tiene muy buena salud. · El hermano:"
+   ],
+   "why": [
+    "The main point comes after 但是: 身体非常好.",
+    "Lo principal viene después de 但是: 身体非常好."
+   ]
+  },
+  {
+   "part": "R4",
+   "lines": [
+    {
+     "s": "昨天的考试我准备得不错，但是有一个题看错了。",
+     "p": "Zuótiān de kǎoshì wǒ zhǔnbèi de búcuò, dànshì yǒu yí gè tí kàn cuò le."
+    }
+   ],
+   "q": {
+    "s": "他昨天：",
+    "p": "Tā zuótiān:"
+   },
+   "opts": [
+    {
+     "s": "考试了",
+     "p": "kǎoshì le"
+    },
+    {
+     "s": "没有准备",
+     "p": "méiyǒu zhǔnbèi"
+    },
+    {
+     "s": "没有去学校",
+     "p": "méiyǒu qù xuéxiào"
+    }
+   ],
+   "ok": 0,
+   "word": "考试",
+   "m": [
+    "I was well prepared for yesterday's exam, but I misread one question. · Yesterday he:",
+    "Estaba bien preparado para el examen de ayer, pero leí mal una pregunta. · Ayer él:"
+   ],
+   "why": [
+    "昨天的考试 tells you there was an exam. He did prepare: 准备得不错.",
+    "昨天的考试 indica que hubo un examen. Sí se preparó: 准备得不错."
+   ]
+  },
+  {
+   "part": "R4",
+   "lines": [
+    {
+     "s": "这个饭馆的鱼很好吃，所以人非常多，去吃饭要等一会儿。",
+     "p": "Zhège fànguǎn de yú hěn hǎochī, suǒyǐ rén fēicháng duō, qù chī fàn yào děng yíhuìr."
+    }
+   ],
+   "q": {
+    "s": "那个饭馆：",
+    "p": "Nàge fànguǎn:"
+   },
+   "opts": [
+    {
+     "s": "没有鱼",
+     "p": "méiyǒu yú"
+    },
+    {
+     "s": "很远",
+     "p": "hěn yuǎn"
+    },
+    {
+     "s": "人很多",
+     "p": "rén hěn duō"
+    }
+   ],
+   "ok": 2,
+   "word": "所以",
+   "m": [
+    "The fish at this restaurant is delicious, so it is very crowded and you have to wait a while. · That restaurant:",
+    "El pescado de este restaurante es riquísimo, por eso hay mucha gente y hay que esperar un rato. · Ese restaurante:"
+   ],
+   "why": [
+    "After 所以 (so) comes the result: 人非常多.",
+    "Después de 所以 (por eso) viene el resultado: 人非常多."
+   ]
+  },
+  {
+   "part": "R4",
+   "lines": [
+    {
+     "s": "我七点就到机场了，但是我丈夫忘了拿手机，回家去拿了。",
+     "p": "Wǒ qī diǎn jiù dào jīchǎng le, dànshì wǒ zhàngfu wàng le ná shǒujī, huí jiā qù ná le."
+    }
+   ],
+   "q": {
+    "s": "她丈夫：",
+    "p": "Tā zhàngfu:"
+   },
+   "opts": [
+    {
+     "s": "在机场等她",
+     "p": "zài jīchǎng děng tā"
+    },
+    {
+     "s": "回家拿手机了",
+     "p": "huí jiā ná shǒujī le"
+    },
+    {
+     "s": "不想坐飞机",
+     "p": "bù xiǎng zuò fēijī"
+    }
+   ],
+   "ok": 1,
+   "word": "忘",
+   "m": [
+    "I was at the airport by seven, but my husband had forgotten his phone and went home to get it. · Her husband:",
+    "Yo llegué al aeropuerto a las siete, pero mi esposo olvidó el celular y volvió a casa a buscarlo. · Su esposo:"
+   ],
+   "why": [
+    "忘了拿 is forgot to take, and 回家去拿 went home to get it.",
+    "忘了拿 es olvidó llevar; 回家去拿, volvió a casa a buscarlo."
+   ]
+  },
+  {
+   "part": "R4",
+   "lines": [
+    {
+     "s": "小时候，我和爷爷奶奶一起住。现在我在外国工作，经常给他们打电话。",
+     "p": "Xiǎoshíhou, wǒ hé yéye nǎinai yìqǐ zhù. Xiànzài wǒ zài wàiguó gōngzuò, jīngcháng gěi tāmen dǎ diànhuà."
+    }
+   ],
+   "q": {
+    "s": "他现在：",
+    "p": "Tā xiànzài:"
+   },
+   "opts": [
+    {
+     "s": "和爷爷一起住",
+     "p": "hé yéye yìqǐ zhù"
+    },
+    {
+     "s": "还在上学",
+     "p": "hái zài shàngxué"
+    },
+    {
+     "s": "在外国工作",
+     "p": "zài wàiguó gōngzuò"
+    }
+   ],
+   "ok": 2,
+   "word": "经常",
+   "m": [
+    "When I was little I lived with my grandparents. Now I work abroad and often call them. · Now he:",
+    "De niño vivía con mis abuelos. Ahora trabajo en el extranjero y los llamo a menudo. · Ahora él:"
+   ],
+   "why": [
+    "小时候 is the past, 现在 is now.",
+    "小时候 es el pasado; 现在, el presente."
+   ]
+  },
+  {
+   "part": "W1",
+   "lines": [
+    {
+     "s": "身体",
+     "p": "shēntǐ"
+    }
+   ],
+   "shape": [
+    "身",
+    "亻?"
+   ],
+   "opts": [
+    {
+     "s": "永"
+    },
+    {
+     "s": "官"
+    },
+    {
+     "s": "本"
+    },
+    {
+     "s": "元"
+    },
+    {
+     "s": "青"
+    },
+    {
+     "s": "约"
+    }
+   ],
+   "ok": 2,
+   "word": "身体",
+   "m": [
+    "body",
+    "cuerpo"
+   ],
+   "why": [
+    "亻 (person) and 本 make 体.",
+    "亻 (persona) y 本 forman 体."
+   ]
+  },
+  {
+   "part": "W1",
+   "lines": [
+    {
+     "s": "眼睛",
+     "p": "yǎnjing"
+    }
+   ],
+   "shape": [
+    "眼",
+    "目?"
+   ],
+   "opts": [
+    {
+     "s": "永"
+    },
+    {
+     "s": "官"
+    },
+    {
+     "s": "本"
+    },
+    {
+     "s": "元"
+    },
+    {
+     "s": "青"
+    },
+    {
+     "s": "约"
+    }
+   ],
+   "ok": 4,
+   "word": "眼睛",
+   "m": [
+    "eye",
+    "ojo"
+   ],
+   "why": [
+    "目 (eye) gives the meaning and 青 the sound: 睛.",
+    "目 (ojo) da el significado y 青 el sonido: 睛."
+   ]
+  },
+  {
+   "part": "W1",
+   "lines": [
+    {
+     "s": "药店",
+     "p": "yàodiàn"
+    }
+   ],
+   "shape": [
+    "艹/?",
+    "店"
+   ],
+   "opts": [
+    {
+     "s": "永"
+    },
+    {
+     "s": "官"
+    },
+    {
+     "s": "本"
+    },
+    {
+     "s": "元"
+    },
+    {
+     "s": "青"
+    },
+    {
+     "s": "约"
+    }
+   ],
+   "ok": 5,
+   "word": "药店",
+   "m": [
+    "pharmacy",
+    "farmacia"
+   ],
+   "why": [
+    "艹 (plants) on top and 约 below make 药.",
+    "艹 (plantas) arriba y 约 abajo forman 药."
+   ]
+  },
+  {
+   "part": "W1",
+   "lines": [
+    {
+     "s": "游泳",
+     "p": "yóuyǒng"
+    }
+   ],
+   "shape": [
+    "游",
+    "氵?"
+   ],
+   "opts": [
+    {
+     "s": "永"
+    },
+    {
+     "s": "官"
+    },
+    {
+     "s": "本"
+    },
+    {
+     "s": "元"
+    },
+    {
+     "s": "青"
+    },
+    {
+     "s": "约"
+    }
+   ],
+   "ok": 0,
+   "word": "游泳",
+   "m": [
+    "to swim",
+    "nadar"
+   ],
+   "why": [
+    "氵 (water) and 永 make 泳.",
+    "氵 (agua) y 永 forman 泳."
+   ]
+  },
+  {
+   "part": "W1",
+   "lines": [
+    {
+     "s": "饭馆",
+     "p": "fànguǎn"
+    }
+   ],
+   "shape": [
+    "饭",
+    "饣?"
+   ],
+   "opts": [
+    {
+     "s": "永"
+    },
+    {
+     "s": "官"
+    },
+    {
+     "s": "本"
+    },
+    {
+     "s": "元"
+    },
+    {
+     "s": "青"
+    },
+    {
+     "s": "约"
+    }
+   ],
+   "ok": 1,
+   "word": "饭馆",
+   "m": [
+    "restaurant",
+    "restaurante"
+   ],
+   "why": [
+    "饣 (food) and 官 make 馆.",
+    "饣 (comida) y 官 forman 馆."
+   ]
+  },
+  {
+   "part": "W2",
+   "lines": [
+    {
+     "s": "我每天走（　）去学校。",
+     "p": "Wǒ měi tiān zǒu (lù) qù xuéxiào."
+    }
+   ],
+   "opts": [
+    {
+     "s": "跑"
+    },
+    {
+     "s": "路"
+    },
+    {
+     "s": "跟"
+    },
+    {
+     "s": "踢"
+    },
+    {
+     "s": "足"
+    },
+    {
+     "s": "跳"
+    }
+   ],
+   "ok": 1,
+   "word": "路",
+   "m": [
+    "I walk to school every day.",
+    "Voy caminando a la escuela todos los días."
+   ],
+   "why": [
+    "路 is road. 走路 is to walk.",
+    "路 es camino. 走路 es caminar."
+   ]
+  },
+  {
+   "part": "W2",
+   "lines": [
+    {
+     "s": "门口有一只小（　）。",
+     "p": "Ménkǒu yǒu yì zhī xiǎo (niǎo)."
+    }
+   ],
+   "opts": [
+    {
+     "s": "乌"
+    },
+    {
+     "s": "马"
+    },
+    {
+     "s": "鱼"
+    },
+    {
+     "s": "鸟"
+    },
+    {
+     "s": "岛"
+    },
+    {
+     "s": "鸡"
+    }
+   ],
+   "ok": 3,
+   "word": "鸟",
+   "m": [
+    "There is a little bird at the door.",
+    "Hay un pajarito en la puerta."
+   ],
+   "why": [
+    "鸟 has a dot for the eye.",
+    "鸟 tiene un punto, que es el ojo."
+   ]
+  },
+  {
+   "part": "W2",
+   "lines": [
+    {
+     "s": "我不吃肉，吃（　）。",
+     "p": "Wǒ bù chī ròu, chī (yú)."
+    }
+   ],
+   "opts": [
+    {
+     "s": "包"
+    },
+    {
+     "s": "角"
+    },
+    {
+     "s": "鱼"
+    },
+    {
+     "s": "田"
+    },
+    {
+     "s": "肉"
+    },
+    {
+     "s": "鸟"
+    }
+   ],
+   "ok": 2,
+   "word": "鱼",
+   "m": [
+    "I don't eat meat, I eat fish.",
+    "No como carne, como pescado."
+   ],
+   "why": [
+    "鱼 has 田 in the middle and one long stroke below.",
+    "鱼 tiene 田 en el medio y un trazo largo abajo."
+   ]
+  },
+  {
+   "part": "W2",
+   "lines": [
+    {
+     "s": "他的个子很（　）。",
+     "p": "Tā de gèzi hěn (gāo)."
+    }
+   ],
+   "opts": [
+    {
+     "s": "高"
+    },
+    {
+     "s": "离"
+    },
+    {
+     "s": "亮"
+    },
+    {
+     "s": "京"
+    },
+    {
+     "s": "商"
+    },
+    {
+     "s": "店"
+    }
+   ],
+   "ok": 0,
+   "word": "高",
+   "m": [
+    "He is very tall.",
+    "Él es muy alto."
+   ],
+   "why": [
+    "高 is tall or high.",
+    "高 es alto."
+   ]
+  },
+  {
+   "part": "W2",
+   "lines": [
+    {
+     "s": "房间的（　）开着。",
+     "p": "Fángjiān de (mén) kāi zhe."
+    }
+   ],
+   "opts": [
+    {
+     "s": "问"
+    },
+    {
+     "s": "间"
+    },
+    {
+     "s": "们"
+    },
+    {
+     "s": "开"
+    },
+    {
+     "s": "门"
+    },
+    {
+     "s": "闭"
+    }
+   ],
+   "ok": 4,
+   "word": "门",
+   "m": [
+    "The door of the room is open.",
+    "La puerta de la habitación está abierta."
+   ],
+   "why": [
+    "门 is door. With 口 inside it is 问 (to ask).",
+    "门 es puerta. Con 口 dentro es 问 (preguntar)."
+   ]
+  }
  ]
 };

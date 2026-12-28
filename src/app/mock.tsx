@@ -1,12 +1,13 @@
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
-import { BackHandler, Pressable, ScrollView, type ScrollViewInstance, StyleSheet, Text, View } from 'react-native';
+import { BackHandler, Pressable, ScrollView, type ScrollViewInstance, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { isListening, Line, MAX, MOCK_TEXT, mockId, MockOpt, mockOf, MockQ, Part, PASS, playMock, quiet, READING_MIN, score } from '../lib/mock';
+import { Answer, isListening, isRight, Line, maxOf, MOCK_TEXT, mockId, MockOpt, mockOf, MockQ, Part, passOf, playMock, quiet, score, sectionOf, sectionsOf } from '../lib/mock';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
 const ABC = 'ABCDEF';
+const ICON = { L: '🎧', R: '📖', W: '✍️' };
 const clock = (sec: number) => `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
 type Result = ReturnType<typeof score> & { gain: number; words: number; late: boolean };
 
@@ -19,18 +20,20 @@ export default function MockScreen() {
 function Mock({ lv, qs }: { lv: number; qs: MockQ[] }) {
   const { s, set, addXP, missed } = useStore();
   const x = MOCK_TEXT[s.lang], L = s.lang === 'en' ? 0 : 1;
-  const firstR = qs.findIndex((q) => !isListening(q));
+  const max = maxOf(lv), goal = passOf(lv), sections = sectionsOf(lv);
   const [phase, setPhase] = useState<'intro' | 'run' | 'half' | 'end'>('intro');
   const [i, setI] = useState(0);
-  const [ans, setAns] = useState<(number | null)[]>(() => qs.map(() => null));
+  const [ans, setAns] = useState<Answer[]>(() => qs.map(() => null));
   const [playing, setPlaying] = useState(false);
   const [asking, setAsking] = useState(false); // "leave the exam?"
-  const [until, setUntil] = useState(0); // end of the reading part, as a timestamp
+  const [until, setUntil] = useState(0); // end of the open part, as a timestamp
   const [now, setNow] = useState(0);
   const [res, setRes] = useState<Result | null>(null);
   const [all, setAll] = useState(false);
   const scroll = useRef<ScrollViewInstance>(null);
   const q = qs[i], listening = isListening(q);
+  const at = sections.findIndex((y) => y.k === sectionOf(q)), sect = sections[at], after = sections[at + 1];
+  const from = qs.findIndex((y) => sectionOf(y) === sect.k), last = from + sect.n - 1;
   const busy = phase === 'run' || phase === 'half';
 
   const play = (times: number) => { setPlaying(true); playMock(q, times, () => setPlaying(false)); };
@@ -43,11 +46,11 @@ function Mock({ lv, qs }: { lv: number; qs: MockQ[] }) {
   useEffect(() => quiet, []);
 
   const finish = (late: boolean) => {
-    const r = score(qs, ans);
-    const wrong = [...new Set(qs.filter((y, k) => ans[k] !== y.ok).map((y) => y.word))];
+    const r = score(lv, ans);
+    const wrong = [...new Set(qs.filter((y, k) => !isRight(y, ans[k])).map((y) => y.word))];
     wrong.forEach(missed);
-    const gain = addXP(5 * qs.filter((y, k) => ans[k] === y.ok).length);
-    const pct = (r.total / MAX) * 100, id = mockId(lv);
+    const gain = addXP(5 * qs.filter((y, k) => isRight(y, ans[k])).length);
+    const pct = (r.total / max) * 100, id = mockId(lv);
     set((y) => ({ ...y, best: { ...y.best, [id]: Math.max(y.best[id] ?? 0, pct) } }));
     setRes({ ...r, gain, words: wrong.length, late });
     setAll(false);
@@ -55,14 +58,17 @@ function Mock({ lv, qs }: { lv: number; qs: MockQ[] }) {
     setPhase('end');
   };
 
-  const reading = phase === 'run' && !listening;
+  /** Ends the open part. `late` = its time ran out. */
+  const endSection = (late: boolean) => { if (after) { setAsking(false); setPhase('half'); } else finish(late); };
+
+  const timed = phase === 'run' && !listening;
   useEffect(() => {
-    if (!reading) return;
+    if (!timed) return;
     const id = setInterval(() => setNow(Date.now()), 500);
     return () => clearInterval(id);
-  }, [reading]);
+  }, [timed]);
   const secs = Math.max(0, Math.ceil((until - now) / 1000));
-  useEffect(() => { if (reading && now && secs === 0) finish(true); }, [reading, now, secs]);
+  useEffect(() => { if (timed && now && secs === 0) endSection(true); }, [timed, now, secs]);
 
   useEffect(() => {
     const sub = BackHandler.addEventListener('hardwareBackPress', () => { if (!busy) return false; setAsking(true); return true; });
@@ -70,7 +76,8 @@ function Mock({ lv, qs }: { lv: number; qs: MockQ[] }) {
   }, [busy]);
 
   const begin = () => { setAns(qs.map(() => null)); setI(0); setRes(null); setPhase('run'); };
-  const beginReading = () => { const t = Date.now(); setNow(t); setUntil(t + READING_MIN * 60000); setI(firstR); setPhase('run'); };
+  const beginNext = () => { const t = Date.now(); setNow(t); setUntil(t + after.min * 60000); setI(last + 1); setPhase('run'); };
+  const answer = (a: Answer) => setAns(ans.map((y, n) => (n === i ? a : y)));
   const head = <Stack.Screen options={{ gestureEnabled: !busy }} />;
 
   if (phase === 'intro') return (
@@ -79,31 +86,31 @@ function Mock({ lv, qs }: { lv: number; qs: MockQ[] }) {
         <Quit label={x.quit} onPress={() => router.back()} />
         <Text style={S.h2}>{x.title(`HSK ${lv}`)}</Text>
         <Text style={S.sub}>{x.intro}</Text>
-        {[['🎧', x.lT, x.lS], ['📖', x.rT, x.rS]].map(([e, a, b]) => (
-          <View key={a} style={[S.panel, st.sect]}>
-            <Text style={{ fontSize: 34 }}>{e}</Text>
-            <View style={{ flex: 1 }}><Text style={st.bold}>{a}</Text><Text style={[S.sub, { marginBottom: 0 }]}>{b}</Text></View>
+        {sections.map(({ k, n, min }) => (
+          <View key={k} style={[S.panel, st.sect]}>
+            <Text style={{ fontSize: 34 }}>{ICON[k]}</Text>
+            <View style={{ flex: 1 }}><Text style={st.bold}>{x.sect[k]}</Text><Text style={[S.sub, { marginBottom: 0 }]}>{x.sectS(k, n, min)}</Text></View>
           </View>
         ))}
-        <View style={[S.note, { marginTop: 0, marginBottom: 16, gap: 8 }]}><Text style={S.noteT}>{x.note}</Text><Text style={S.noteT}>{x.own}</Text></View>
+        <View style={[S.note, { marginTop: 0, marginBottom: 16, gap: 8 }]}><Text style={S.noteT}>{x.note(goal, max)}</Text><Text style={S.noteT}>{x.own}</Text></View>
         <Btn label={x.start} onPress={begin} />
       </ScrollView>
     </SafeAreaView>
   );
 
   if (phase === 'end' && res) {
-    const pass = res.total >= PASS;
-    const rows = qs.map((y, k) => ({ y, k })).filter(({ y, k }) => all || ans[k] !== y.ok);
+    const pass = res.total >= goal;
+    const rows = qs.map((y, k) => ({ y, k })).filter(({ y, k }) => all || !isRight(y, ans[k]));
     return (
       <SafeAreaView style={S.screen}>{head}
         <ScrollView ref={scroll} contentContainerStyle={S.pad}>
           <Text style={[S.sub, { textAlign: 'center', marginBottom: 0, marginTop: 8 }]}>{res.late ? `${x.up} · ` : ''}{x.title(`HSK ${lv}`)}</Text>
-          <Text style={[st.total, pass && { color: C.jade }]}>{res.total}<Text style={st.of}>/{MAX}</Text></Text>
+          <Text style={[st.total, pass && { color: C.jade }]}>{res.total}<Text style={st.of}>/{max}</Text></Text>
           <View style={{ flexDirection: 'row', gap: 10 }}>
-            {[[x.lT, res.l], [x.rT, res.r]].map(([a, b]) => <View key={a} style={st.stat}><Text style={st.statB}>{b}/100</Text><Text style={st.statL}>{a}</Text></View>)}
+            {res.parts.map(({ k, pts }) => <View key={k} style={st.stat}><Text style={st.statB}>{pts}/100</Text><Text style={st.statL}>{x.sect[k]}</Text></View>)}
           </View>
           <View style={pass ? S.tip : [S.note, { marginBottom: 12 }]}>
-            <Text style={pass ? S.tipT : S.noteT}>{pass ? x.pass : x.fail}</Text>
+            <Text style={pass ? S.tipT : S.noteT}>{pass ? x.pass : x.fail(goal)}</Text>
             <Text style={pass ? S.tipT : S.noteT}>{x.xp(res.gain)}{res.words ? ` · ${x.saved(res.words)}` : ''}</Text>
           </View>
           <View style={[S.row, { marginTop: 0 }]}>
@@ -120,7 +127,7 @@ function Mock({ lv, qs }: { lv: number; qs: MockQ[] }) {
           </View>
           {!rows.length && <Text style={S.sub}>{x.none}</Text>}
           {rows.map(({ y, k }) => {
-            const a = ans[k], good = a === y.ok;
+            const a = ans[k], good = isRight(y, a);
             return (
               <View key={k} style={S.panel}>
                 <View style={st.top}>
@@ -130,8 +137,8 @@ function Mock({ lv, qs }: { lv: number; qs: MockQ[] }) {
                 {y.lines.map((l, n) => <Hz key={n} l={l} />)}
                 {y.q && <Hz l={y.q} star />}
                 <Text style={[S.sub, { marginTop: 6, marginBottom: 8 }]}>{y.m[L]}</Text>
-                {!good && <Text style={{ color: C.bad, fontSize: 15 }}>{x.yours}: {a == null ? x.noAns : `${ABC[a]} ${name(y.opts[a])}`}</Text>}
-                <Text style={{ color: C.jade, fontSize: 15, fontWeight: '700' }}>{x.right}: {ABC[y.ok]} {name(y.opts[y.ok])}</Text>
+                {!good && <Text style={{ color: C.bad, fontSize: 15 }}>{x.yours}: {a == null ? x.noAns : typeof a === 'string' ? a : `${ABC[a]} ${name(y.opts[a])}`}</Text>}
+                <Text style={{ color: C.jade, fontSize: 15, fontWeight: '700' }}>{x.right}: {y.part === 'W2' ? '' : `${ABC[y.ok]} `}{name(y.opts[y.ok])}</Text>
                 <View style={S.note}><Text style={[S.noteT, { color: C.ink }]}>{y.why[L]}</Text></View>
               </View>
             );
@@ -155,19 +162,18 @@ function Mock({ lv, qs }: { lv: number; qs: MockQ[] }) {
     <SafeAreaView style={S.screen}>{head}
       <View style={[S.pad, { flex: 1 }]}>
         <Quit label={x.quit} onPress={() => setAsking(true)} />
-        <Text style={{ fontSize: 64, textAlign: 'center', marginVertical: 20 }}>📖</Text>
+        <Text style={{ fontSize: 64, textAlign: 'center', marginVertical: 20 }}>{ICON[after.k]}</Text>
         <Text style={S.h2}>{x.half}</Text>
-        <Text style={S.sub}>{x.rT}: {x.rS}</Text>
-        <Btn label={x.startR} onPress={beginReading} />
+        <Text style={S.sub}>{x.sect[after.k]}: {x.sectS(after.k, after.n, after.min)}</Text>
+        <Btn label={x.startS[after.k]} onPress={beginNext} />
       </View>
       {leave}
     </SafeAreaView>
   );
 
-  const from = listening ? 0 : firstR, last = listening ? firstR - 1 : qs.length - 1;
-  const open = ans.findIndex((a, k) => a == null && k >= firstR);
-  const missing = ans.filter((a, k) => a == null && k >= firstR).length;
-  const pics = q.opts[0].pic != null;
+  const empty = (a: Answer, k: number) => a == null && k >= from && k <= last;
+  const open = ans.findIndex(empty), missing = ans.filter(empty).length;
+  const pics = !q.opts[0].p; // pictures and single characters go in a grid
   return (
     <SafeAreaView style={S.screen}>{head}
       <View style={{ paddingHorizontal: 16, paddingTop: 8 }}>
@@ -178,23 +184,30 @@ function Mock({ lv, qs }: { lv: number; qs: MockQ[] }) {
         </View>
         <View style={S.bar}><View style={[S.barFill, { width: `${((i + 1) / qs.length) * 100}%` }]} /></View>
       </View>
-      <ScrollView ref={scroll} contentContainerStyle={S.pad}>
+      <ScrollView ref={scroll} contentContainerStyle={S.pad} keyboardShouldPersistTaps="handled">
         <Text style={[S.sub, { fontWeight: '700' }]}>{x.parts[q.part as Part]}</Text>
         {listening ? (
           <Pressable accessibilityRole="button" disabled={playing} onPress={() => play(1)} style={[st.audio, playing && { borderColor: C.red }]}>
             <Text style={{ fontSize: 40 }}>🔊</Text><Text style={st.bold}>{playing ? x.playing : x.play}</Text>
           </Pressable>
-        ) : (
+        ) : q.shape ? <Shape word={q.shape} p={q.lines[0].p} /> : (
           <View style={[S.panel, { padding: 18 }]}>{q.lines.map((l, n) => <Hz key={n} l={l} big />)}{q.q && <Hz l={q.q} big star />}</View>
+        )}
+        {q.part === 'W2' && (
+          <>
+            <TextInput key={i} value={typeof ans[i] === 'string' ? ans[i] : ''} onChangeText={(v) => answer(v.trim() || null)} placeholder={x.write} placeholderTextColor={C.mute}
+              accessibilityLabel={x.write} autoCapitalize="none" autoCorrect={false} style={st.input} />
+            <Text style={[S.sub, { marginBottom: 8 }]}>{x.noKeys}</Text>
+          </>
         )}
         <View style={pics ? st.grid : { gap: 10 }}>
           {q.opts.map((o, k) => {
-            const on = ans[i] === k;
+            const mine = q.part === 'W2' ? o.s! : k, on = ans[i] === mine;
             return (
-              <Pressable key={k} accessibilityRole="radio" accessibilityState={{ checked: on }} accessibilityLabel={`${ABC[k]} ${name(o)}`}
-                onPress={() => setAns(ans.map((a, n) => (n === i ? k : a)))} style={[st.opt, pics && st.pic, on && st.on]}>
-                <Text style={[st.abc, on && { color: C.red }]}>{ABC[k]}</Text>
-                {o.pic ? <Text style={{ fontSize: /^(.)\1/u.test(o.pic) ? 28 : 46, textAlign: 'center' }}>{o.pic}</Text> : <View style={{ flex: 1 }}><Hz l={{ s: o.s!, p: o.p! }} /></View>}
+              <Pressable key={k} accessibilityRole="radio" accessibilityState={{ checked: on }} accessibilityLabel={q.part === 'W2' ? o.s : `${ABC[k]} ${name(o)}`}
+                onPress={() => answer(mine)} style={[st.opt, pics && st.pic, on && st.on]}>
+                {q.part !== 'W2' && <Text style={[st.abc, on && { color: C.red }]}>{ABC[k]}</Text>}
+                {o.pic ? <Text style={{ fontSize: /^(.)\1/u.test(o.pic) ? 28 : 46, textAlign: 'center' }}>{o.pic}</Text> : pics ? <Text style={{ fontSize: 36, color: C.ink }}>{o.s}</Text> : <View style={{ flex: 1 }}><Hz l={{ s: o.s!, p: o.p! }} /></View>}
               </Pressable>
             );
           })}
@@ -209,7 +222,7 @@ function Mock({ lv, qs }: { lv: number; qs: MockQ[] }) {
         )}
         <View style={[S.row, { marginTop: 0 }]}>
           {i > from && <Btn ghost label={x.back} onPress={() => setI(i - 1)} />}
-          <Btn flex label={i === last && !listening ? x.end : x.next} onPress={() => (i < last ? setI(i + 1) : listening ? setPhase('half') : finish(false))} />
+          <Btn flex label={i < last || listening ? x.next : after ? x.endS : x.end} onPress={() => (i < last ? setI(i + 1) : endSection(false))} />
         </View>
       </View>
       {leave}
@@ -223,6 +236,25 @@ function Hz({ l, big, star }: { l: Line; big?: boolean; star?: boolean }) {
     <View style={{ marginBottom: 4 }}>
       <Text style={{ color: C.mute, fontSize: big ? 16 : 14 }}>{l.p}</Text>
       <Text style={{ color: C.ink, fontSize: big ? 24 : 20, fontWeight: '600' }}>{star ? '★ ' : ''}{l.who ? `${l.who === 'f' ? '女' : '男'}：` : ''}{l.s}</Text>
+    </View>
+  );
+}
+/** A word with one unfinished character: the piece that is given and a gap for the other one. */
+function Shape({ word, p }: { word: string[]; p: string }) {
+  return (
+    <View style={[S.panel, { alignItems: 'center', padding: 18 }]}>
+      <Text style={{ color: C.mute, fontSize: 18, marginBottom: 8 }}>{p}</Text>
+      <View style={{ flexDirection: 'row', gap: 10 }}>
+        {word.map((w) => {
+          const down = w.includes('/');
+          return (
+            <View key={w} style={[st.cell, down && { flexDirection: 'column' }]}>
+              <Text style={{ fontSize: !w.includes('?') ? 56 : 34, color: C.ink }}>{w[0]}</Text>
+              {w.includes('?') && <View style={[st.gap, down ? { width: 48, height: 32 } : { width: 34, height: 52 }]} />}
+            </View>
+          );
+        })}
+      </View>
     </View>
   );
 }
@@ -244,6 +276,9 @@ const st = StyleSheet.create({
   pic: { width: '30%', flexGrow: 1, flexDirection: 'column', paddingHorizontal: 4, minHeight: 104, justifyContent: 'center', gap: 4 },
   on: { borderColor: C.red, backgroundColor: C.soft },
   abc: { fontWeight: '900', fontSize: 16, color: C.mute },
+  cell: { width: 88, height: 88, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: C.line, borderRadius: 12 },
+  gap: { borderWidth: 2, borderStyle: 'dashed', borderColor: C.red, borderRadius: 6 },
+  input: { borderWidth: 2, borderColor: C.line, borderRadius: 14, minHeight: 60, fontSize: 28, textAlign: 'center', color: C.ink, marginBottom: 14, paddingHorizontal: 12 },
   foot: { paddingHorizontal: 16, paddingTop: 10, paddingBottom: 12, borderTopWidth: 1, borderTopColor: C.line },
   ask: { position: 'absolute', left: 0, right: 0, bottom: 0, backgroundColor: C.card, borderTopWidth: 2, borderTopColor: C.line, padding: 16, paddingBottom: 28 },
   total: { fontSize: 72, fontWeight: '900', color: C.red, textAlign: 'center' },

@@ -1,9 +1,13 @@
+import DateTimePicker from '@expo/ui/community/datetime-picker';
 import * as Notifications from 'expo-notifications';
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { Platform, Pressable, ScrollView, Switch, Text, TextInput, View } from 'react-native';
+import { Platform, Pressable, ScrollView, Switch, Text, View } from 'react-native';
 import { useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
+
+const pad = (n: number) => String(n).padStart(2, '0');
+const toDate = (time: string) => { const [h, m] = time.split(':').map(Number); const d = new Date(); d.setHours(h, m, 0, 0); return d; };
 
 async function schedule(time: string, title: string, body: string) {
   const perm = await Notifications.requestPermissionsAsync();
@@ -24,7 +28,8 @@ async function schedule(time: string, title: string, body: string) {
 export default function Alarm() {
   const { s, t, set } = useStore();
   const a = s.alarm;
-  const [time, setTime] = useState(a.time);
+  const [picking, setPicking] = useState(false);
+  const [draft, setDraft] = useState(() => toDate(a.time)); // iPhone wheel position, saved with Done
   const [err, setErr] = useState('');
 
   const apply = async (on: boolean, tm = a.time) => {
@@ -37,12 +42,9 @@ export default function Alarm() {
     }
     set((x) => ({ ...x, alarm: { ...x.alarm, time: tm, on, notifId } }));
   };
-  const commitTime = () => {
-    const m = /^(\d{1,2}):(\d{2})$/.exec(time.trim());
-    if (!m || +m[1] > 23 || +m[2] > 59) { setTime(a.time); return; }
-    const tm = `${m[1].padStart(2, '0')}:${m[2]}`;
-    setTime(tm);
-    apply(a.on, tm);
+  const commitTime = (d: Date) => {
+    setPicking(false);
+    apply(a.on, `${pad(d.getHours())}:${pad(d.getMinutes())}`);
   };
 
   return (
@@ -50,14 +52,23 @@ export default function Alarm() {
       <Text style={S.h2}>{t.alT}</Text>
       <Text style={S.sub}>{t.alS}</Text>
       <View style={S.panel}>
-        <Text style={{ fontSize: 64, fontWeight: '800', textAlign: 'center', color: C.ink }}>{a.time}</Text>
-        <Text style={[S.sub, { textAlign: 'center', marginBottom: 0 }]}>{a.on ? t.alSet(a.time) : t.alOff}</Text>
-      </View>
-      <View style={S.panel}>
-        <Row label={t.alTime}>
-          <TextInput value={time} onChangeText={setTime} onEndEditing={commitTime} keyboardType="numbers-and-punctuation" maxLength={5}
-            style={{ fontSize: 18, borderWidth: 2, borderColor: C.line, borderRadius: 12, paddingHorizontal: 12, minHeight: 44, minWidth: 90, textAlign: 'center' }} />
-        </Row>
+        <Pressable accessibilityRole="button" accessibilityLabel={`${t.alTime} ${a.time}. ${t.alTap}`} onPress={() => { setDraft(toDate(a.time)); setPicking(!picking); }}
+          style={{ alignItems: 'center', paddingVertical: 8 }}>
+          <Text style={{ fontSize: 72, fontWeight: '800', color: a.on ? C.ink : C.mute }}>{a.time}</Text>
+          <Text style={{ color: C.red, fontWeight: '700', fontSize: 15 }}>{t.alTap}</Text>
+        </Pressable>
+        {picking && Platform.OS === 'android' && (
+          <DateTimePicker mode="time" is24Hour value={toDate(a.time)} accentColor={C.red} themeVariant="light"
+            positiveButton={{ label: t.alDone }} negativeButton={{ label: t.alCancel }}
+            onValueChange={(_, d) => commitTime(d)} onDismiss={() => setPicking(false)} />
+        )}
+        {picking && Platform.OS === 'ios' && (<>
+          <DateTimePicker mode="time" display="spinner" value={draft} themeVariant="light" locale={s.lang === 'es' ? 'es_ES' : 'en_GB'}
+            onValueChange={(_, d) => setDraft(d)} />
+          <Pressable style={S.btn} onPress={() => commitTime(draft)}><Text style={S.btnT}>{t.alDone}</Text></Pressable>
+        </>)}
+        <View style={{ height: 2, backgroundColor: C.line, marginVertical: 12 }} />
+        <Row label={a.on ? t.alSet(a.time) : t.alOff}><Switch value={a.on} onValueChange={(v) => apply(v)} trackColor={{ true: C.jade }} /></Row>
         <Row label={t.alNeed}>
           <View style={{ flexDirection: 'row', gap: 6 }}>
             {[3, 5, 7].map((n) => (
@@ -68,10 +79,9 @@ export default function Alarm() {
             ))}
           </View>
         </Row>
-        <Row label={t.alOn}><Switch value={a.on} onValueChange={(v) => apply(v)} trackColor={{ true: C.jade }} /></Row>
       </View>
       {!!err && <View style={S.note}><Text style={[S.noteT, { color: C.bad }]}>{err}</Text></View>}
-      <Pressable style={[S.btn, S.ghost]} onPress={() => router.push('/ring')}><Text style={S.ghostT}>{t.alTest}</Text></Pressable>
+      <Pressable style={[S.btn, S.ghost]} onPress={() => router.push('/ring?test=1')}><Text style={S.ghostT}>{t.alTest}</Text></Pressable>
       <View style={S.note}><Text style={S.noteT}>{t.alNote}</Text></View>
     </ScrollView>
   );

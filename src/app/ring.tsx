@@ -1,5 +1,5 @@
 import { useAudioPlayer, setAudioModeAsync } from 'expo-audio';
-import { router, useNavigation } from 'expo-router';
+import { router, useLocalSearchParams, useNavigation } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { BackHandler, Pressable, ScrollView, Text, Vibration, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -13,6 +13,8 @@ const BEEP = require('../../assets/alarm.wav');
 export default function Ring() {
   const { s, t, addXP, missed, learned } = useStore();
   const need = s.alarm.need;
+  // A test can be ended at any time; a real alarm cannot.
+  const test = useLocalSearchParams<{ test?: string }>().test === '1';
   const pool = useMemo(() => learned(), []);
   const pick = (): Item => { const w = pool[Math.floor(Math.random() * pool.length)]; const type: QType = Math.random() < 0.5 ? 'mean' : 'hanzi'; return { w, type, opts: options(w, type, s.lang) }; };
   const [it, setIt] = useState<Item>(pick);
@@ -30,6 +32,7 @@ export default function Ring() {
   }, []);
   useEffect(() => {
     if (done) { player.pause(); Vibration.cancel(); return; }
+    if (test) return;
     const b = BackHandler.addEventListener('hardwareBackPress', () => true);
     const off = (nav as any).addListener('beforeRemove', (e: any) => e.preventDefault());
     return () => { b.remove(); off(); };
@@ -46,6 +49,12 @@ export default function Ring() {
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: C.red }}>
       <ScrollView contentContainerStyle={S.pad}>
+        {test && !done && (
+          <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', minHeight: 44 }}>
+            <Text style={{ color: '#fff', fontWeight: '700' }}>{t.testMode}</Text>
+            <Pressable onPress={() => router.back()} hitSlop={12}><Text style={{ color: '#fff', fontWeight: '800', fontSize: 16 }}>{t.testEnd}</Text></Pressable>
+          </View>
+        )}
         <Text style={{ fontSize: 72, fontWeight: '800', color: '#fff', textAlign: 'center' }}>{hm}</Text>
         {done ? (
           <View style={{ alignItems: 'center', marginTop: 30 }}>

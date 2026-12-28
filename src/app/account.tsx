@@ -1,10 +1,11 @@
 import { router } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AgePanel, ConsentFields, KidStatus } from '../components/AgeGate';
 import { PrivacyPanel } from '../components/FriendPanels';
 import { AccountError, PASSWORD_MIN, useAccount } from '../lib/account';
+import { cleanName, NAME_MAX } from '../lib/duel';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
@@ -13,11 +14,14 @@ const inApp = Platform.OS === 'web' && typeof navigator !== 'undefined' && /Micr
 
 export default function Account() {
   const { t } = useStore();
-  const { login, ready, busy, saved, age, admin, signUp, logIn, google, forgot, verify, logOut } = useAccount();
+  const { login, ready, busy, saved, age, admin, called: known, rename, signUp, logIn, google, forgot, verify, logOut } = useAccount();
   const top = useSafeAreaInsets().top;
   const [fresh, setFresh] = useState(true); // creating an account, or signing in to one
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [name, setName] = useState('');
+  useEffect(() => { if (known) setName(known); }, [known]);
+  const called = cleanName(name);
   const [parent, setParent] = useState('');
   const [agreed, setAgreed] = useState(false);
   const [note, setNote] = useState('');
@@ -25,7 +29,7 @@ export default function Account() {
 
   const address = email.trim();
   const forKid = fresh && age === 'kid';
-  const off = busy || !address || !password || (forKid && (!agreed || parent.trim().length < 3));
+  const off = busy || !address || !password || (fresh && !called) || (forKid && (!agreed || parent.trim().length < 3));
   const act = async (work: Promise<AccountError | null>, done = '') => {
     setNote(''); setError('');
     const e = await work;
@@ -35,7 +39,7 @@ export default function Account() {
   const send = async () => {
     if (off) return;
     if (fresh && password.length < PASSWORD_MIN) { setNote(''); setError('short'); return; }
-    if (await act(fresh ? signUp(address, password, forKid ? parent.trim() : undefined) : logIn(address, password))) setPassword('');
+    if (await act(fresh ? signUp(address, password, called, forKid ? parent.trim() : undefined) : logIn(address, password))) setPassword('');
   };
   const pick = (x: boolean) => { setFresh(x); setNote(''); setError(''); };
 
@@ -52,8 +56,14 @@ export default function Account() {
 
         {login ? (<>
           <View style={S.panel}>
-            <Text style={{ fontWeight: '800', fontSize: 17, color: C.ink }} testID="email">{login.email}</Text>
+            {!!known && <Text style={{ fontWeight: '800', fontSize: 20, color: C.ink }} testID="name">{known}</Text>}
+            <Text style={{ color: known ? C.mute : C.ink, fontSize: 15 }} testID="email">{login.email}</Text>
             <Text style={{ color: saved ? C.jade : C.mute, fontWeight: '700', marginTop: 4 }} testID="saved">{saved ? `✓ ${t.acSaved}` : t.acSaving}</Text>
+          </View>
+          <View style={S.panel}>
+            <Text style={st.label}>{age === 'kid' ? t.acCallKid : t.acCall}</Text>
+            <TextInput style={[st.input, { marginBottom: 0 }]} value={name} onChangeText={setName} maxLength={NAME_MAX} placeholder={t.acCallHint} accessibilityLabel={t.acCall} placeholderTextColor={C.mute} autoCorrect={false} />
+            {!!called && called !== known && <Pressable style={[S.btn, { marginTop: 12 }, busy && st.off]} disabled={busy} accessibilityRole="button" onPress={() => act(rename(called))}><Text style={S.btnT}>{busy ? t.acWait : t.pkSave}</Text></Pressable>}
           </View>
           {!login.verified && (
             <View style={S.panel}>
@@ -81,6 +91,8 @@ export default function Account() {
                 </Pressable>
               ))}
             </View>
+            {fresh && <Text style={st.label}>{forKid ? t.acCallKid : t.acCall}</Text>}
+            {fresh && <TextInput style={st.input} value={name} onChangeText={setName} maxLength={NAME_MAX} placeholder={t.acCallHint} accessibilityLabel={t.acCall} placeholderTextColor={C.mute} autoCorrect={false} autoComplete={forKid ? 'off' : 'nickname'} />}
             <TextInput style={st.input} value={email} onChangeText={setEmail} placeholder={forKid ? t.kdEmail : t.acEmail} accessibilityLabel={t.acEmail} placeholderTextColor={C.mute}
               keyboardType="email-address" autoCapitalize="none" autoCorrect={false} autoComplete="email" textContentType="username" />
             <TextInput style={st.input} value={password} onChangeText={setPassword} placeholder={fresh ? t.acPassNew : t.acPass} accessibilityLabel={t.acPass} placeholderTextColor={C.mute}
@@ -106,6 +118,7 @@ export default function Account() {
 const st = StyleSheet.create({
   link: { minHeight: 44, justifyContent: 'center' },
   linkT: { color: C.red, fontWeight: '700' },
+  label: { fontWeight: '800', color: C.ink, marginBottom: 8 },
   msg: { fontWeight: '700', lineHeight: 21, marginBottom: 12 },
   or: { textAlign: 'center', color: C.mute, marginVertical: 12 },
   tabs: { flexDirection: 'row', gap: 8, marginBottom: 14 },

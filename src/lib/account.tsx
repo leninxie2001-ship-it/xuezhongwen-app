@@ -2,13 +2,15 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
   AuthCredential, createUserWithEmailAndPassword, EmailAuthProvider, GoogleAuthProvider, linkWithCredential, linkWithPopup, onIdTokenChanged,
   reauthenticateWithCredential, reauthenticateWithPopup, sendEmailVerification, sendPasswordResetEmail, signInWithCredential,
-  signInWithPopup, signOut, updateCurrentUser, User,
+  signInWithPopup, signOut, updateCurrentUser, updateProfile, User,
 } from 'firebase/auth';
 import { get, onValue, ref, remove, serverTimestamp, set as write } from 'firebase/database';
 import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { AppState } from 'react-native';
+import { cleanName } from './duel';
 import { useFriends } from './friends';
 import { connect, guarded, openAuth, pkConfigured, sideAuth } from './room';
+import { mask } from './safety';
 import { blankState, mergeState, packState, progressMark, unpackState, useStore } from './store';
 
 // Accounts with Google or an email, and the progress they keep online:
@@ -24,7 +26,8 @@ const KID_KEY = 'xuezhongwen-kid'; // the answer to the age question, for this p
 export type Age = 'loading' | 'unknown' | 'kid' | 'adult';
 type Kid = { parent: string; ok?: boolean };
 
-export type Login = { uid: string; email: string; verified: boolean; password: boolean };
+/** name: what the learner wants to be called. Only friends see a name, and only after joining on the Friends tab. */
+export type Login = { uid: string; name: string; email: string; verified: boolean; password: boolean };
 export type AccountError = 'wrong' | 'used' | 'email' | 'short' | 'many' | 'popup' | 'off' | 'closed' | 'offline';
 type Result = Promise<AccountError | null>; // null = it worked
 
@@ -47,6 +50,8 @@ const errorOf = (e: unknown): AccountError => ERRORS[codeOf(e)] ?? 'offline';
 type Ctx = {
   /** null = a guest */
   login: Login | null;
+  /** The name to show: the one friends see, or the one from signing up. */
+  called: string;
   /** False until we know whether someone is signed in. */
   ready: boolean;
   busy: boolean; saved: boolean;
@@ -61,7 +66,8 @@ type Ctx = {
   /** A parent agrees for the account that is signed in. */
   agree: (parent: string) => Result;
   /** parent: the name of the parent who signs up for a child. */
-  signUp: (email: string, password: string, parent?: string) => Result;
+  signUp: (email: string, password: string, name: string, parent?: string) => Result;
+  rename: (name: string) => Result;
   logIn: (email: string, password: string) => Result;
   google: () => Result;
   forgot: (email: string) => Result;
@@ -74,7 +80,7 @@ const C = createContext<Ctx | null>(null);
 
 export function AccountProvider({ children }: { children: React.ReactNode }) {
   const { s, lang, set, ready: stored } = useStore();
-  const { deleteOnline, goAway, moveTo } = useFriends();
+  const { me, saveName, deleteOnline, goAway, moveTo } = useFriends();
   const [user, setUser] = useState<Login | null>(null);
   const [ready, setReady] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -86,7 +92,7 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
 
   const refresh = (u: User | null) => {
     setUser(u && !u.isAnonymous
-      ? { uid: u.uid, email: u.email ?? '', verified: u.emailVerified, password: u.providerData.some((p) => p.providerId === 'password') } : null);
+      ? { uid: u.uid, name: mask(cleanName(u.displayName ?? '')), email: u.email ?? '', verified: u.emailVerified, password: u.providerData.some((p) => p.providerId === 'password') } : null);
     setReady(true);
   };
   useEffect(() => (pkConfigured ? onIdTokenChanged(openAuth().auth, refresh) : undefined), []);
@@ -207,14 +213,21 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
   const mail = (u: User) => { openAuth().auth.languageCode = lang === 'zh' ? 'zh-CN' : lang; return sendEmailVerification(u); };
 
   const value: Ctx = {
-    login: user, ready, busy, saved, age, kid: (uid && kid) || null, social, admin, setKid,
+    login: user, called: me?.name || user?.name || '', ready, busy, saved, age, kid: (uid && kid) || null, social, admin, setKid,
     agree: (parent) => run(() => agree(parent)),
-    signUp: (email, password, parent) => run(async () => {
+    rename: (name) => run(async () => {
+      const u = openAuth().auth.currentUser;
+      if (!u) return;
+      await updateProfile(u, { displayName: mask(name) });
+      if (me && me.name !== name) await saveName(name); // friends see the new one too
+    }),
+    signUp: (email, password, name, parent) => run(async () => {
       const { auth } = openAuth();
       const { user: u } = auth.currentUser // a guest keeps friends and wins
         ? await linkWithCredential(auth.currentUser, EmailAuthProvider.credential(email, password))
         : await createUserWithEmailAndPassword(auth, email, password);
       mail(u).catch(() => {});
+      await updateProfile(u, { displayName: mask(name) }).catch(() => {}); // can be typed again on the account page
       if (parent) await agree(parent);
     }),
     logIn: (email, password) => run(() => enter(EmailAuthProvider.credential(email, password))),

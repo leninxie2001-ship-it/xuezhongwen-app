@@ -39,17 +39,19 @@ export function AddFriendPanel() {
 export function NamePanel() {
   const { t } = useStore();
   const { me, busy, saveName } = useFriends();
+  const { login, rename } = useAccount();
   const [name, setName] = useState('');
   const clean = cleanName(name);
   const off = !clean || busy || !pkConfigured;
-  useEffect(() => { if (me) setName(me.name); }, [me]);
+  useEffect(() => { if (me) setName(me.name); else if (login?.name) setName(login.name); }, [me, login?.name]);
+  const save = async () => { await saveName(clean); if (login && login.name !== clean) rename(clean); };
   return (
     <View style={S.panel}>
       <Text style={st.label}>{t.pkName}</Text>
       <TextInput style={st.input} value={name} maxLength={NAME_MAX} autoCorrect={false} placeholder={t.pkNameHint} placeholderTextColor={C.mute}
         accessibilityLabel={t.pkName} onChangeText={setName} />
       {clean !== (me?.name ?? '') && (
-        <Pressable style={[S.btn, { marginTop: 12 }, off && st.off]} disabled={off} accessibilityRole="button" onPress={() => saveName(clean)}>
+        <Pressable style={[S.btn, { marginTop: 12 }, off && st.off]} disabled={off} accessibilityRole="button" onPress={save}>
           <Text style={S.btnT}>{busy ? t.pkConnecting : me ? t.pkSave : t.pkJoinIn}</Text>
         </Pressable>
       )}

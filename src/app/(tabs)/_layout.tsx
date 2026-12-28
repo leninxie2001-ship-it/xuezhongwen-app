@@ -73,7 +73,7 @@ function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps)
   const { login } = useAccount();
   return (
     <View style={sd.side}>
-      <View style={sd.brand}><Bear size={44} /><Text style={sd.brandT}>Sabioso</Text></View>
+      <View style={sd.brand}><Bear size={40} /><Text style={sd.brandT}>{t.brand}</Text></View>
       <Pressable onPress={() => setOpen(true)} accessibilityRole="button" accessibilityLabel={`${TITLE[s.learn]}. ${t.course}`} style={sd.course}>
         <Text style={sd.courseT} numberOfLines={1}>{TITLE[s.learn]}</Text>
         <Text style={{ color: C.mute, fontSize: 16 }}>▾</Text>
@@ -119,7 +119,7 @@ function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps)
 const sd = StyleSheet.create({
   side: { width: 232, paddingVertical: 28, paddingHorizontal: 16, backgroundColor: C.bg, borderRightWidth: 1, borderRightColor: C.line },
   brand: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 10, marginBottom: 12 },
-  brandT: { color: C.red, fontSize: 26, fontWeight: '900' },
+  brandT: { color: C.red, fontSize: 22, fontWeight: '900' },
   course: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 48, paddingHorizontal: 14, marginBottom: 24 },
   courseT: { color: C.ink, fontSize: 20, fontWeight: '800' },
   item: { flexDirection: 'row', alignItems: 'center', gap: 14, minHeight: 48, paddingHorizontal: 14, borderRadius: 14 },

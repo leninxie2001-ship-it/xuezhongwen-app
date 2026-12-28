@@ -1,7 +1,7 @@
 import { StyleSheet } from 'react-native';
 
 export const C = {
-  bg: '#ffffff', ink: '#2b170a', mute: '#6b5f58', red: '#7a4321', redd: '#532b13', // the main colour and its darker edge: bear brown since the Sabioso brand
+  bg: '#ffffff', ink: '#2b170a', mute: '#6b5f58', red: '#7a4321', redd: '#532b13', // the main colour and its darker edge: bear brown since the Aprendoso brand
   jade: '#0c7a58', jadebg: '#e3f5ec', bad: '#b3261e', badbg: '#fdeceb', gold: '#ffc247',
   line: '#ece2dc', soft: '#fff3dc', card: '#ffffff',
 };

@@ -282,6 +282,12 @@ const zh: Strings = {
   sfReport: '举报玩家', sfClose: '关闭', sfOne: '举报并屏蔽', sfSure: (n) => `要举报 ${n} 吗？你以后不会再看到对方的任何内容。`, sfDone: '已举报并屏蔽，谢谢。', sfFail: '已屏蔽。举报没有发出去，请检查网络。',
   sfAgree: '请友好地玩：不能用冒犯人的名字、文字或图画。开始玩就表示你同意规则和隐私政策。', sfPrivacy: '规则和隐私政策',
   sfDelete: '删除我的在线数据', sfDeleteS: '这会从服务器删除你的名字、好友码、好友和本周积分。课程和积分仍保留在这部手机上。', sfDeleted: '你的在线数据已删除。',
+  acT: '我的账号', acKeep: '注册账号，保存学习进度', acS: '你的课程、XP 和好友会保存在账号里。换手机或电脑登录，可以接着学。', acNew: '注册', acIn: '登录', acGoogle: '用 Google 继续', acOr: '或者用邮箱',
+  acEmail: '邮箱', acPass: '密码', acPassNew: '密码（至少 8 个字符）', acForgot: '忘记密码？', acForgotDone: '如果这个邮箱注册过，我们已经发了重设密码的链接。也看看垃圾邮件。', acForgotNeed: '请先填写邮箱。',
+  acAgree: '注册账号表示你同意规则和隐私政策。', acInApp: '要用 Google 登录，请在 Chrome 或 Safari 里打开这个网页。', acWait: '请稍等…',
+  acSaved: '进度已保存', acSaving: '正在保存…（需要网络）', acVerify: '请点我们发到你邮箱的链接，确认邮箱。这样以后忘记密码也能找回。', acAgain: '再发一次邮件', acSent: '邮件已发送。',
+  acOut: '退出登录', acOutS: '进度会留在你的账号里。这台设备会清空，给下一个人用。', acDelete: '删除我的账号', acDeleteS: '这会从服务器删除你的账号、保存的进度、名字、好友码和好友，不能恢复。这台设备上的课程和 XP 会保留。',
+  acErr: { wrong: '邮箱或密码不对。', used: '这个邮箱已经注册过了，请直接登录。', email: '邮箱格式不对。', short: '密码至少要 8 个字符。', many: '试的次数太多了，请过几分钟再试。', popup: '浏览器拦住了 Google 窗口。请允许弹出窗口，再试一次。', off: '这种登录方式还不能用。', closed: 'Google 窗口关闭了。', offline: '连不上网络。请检查网络，再试一次。' },
   pkAgain: '再来一局', pkOppAgain: (n) => `${n} 想再来一局！`, pkLeft: (n) => `${n} 已退出。`,
 };
 

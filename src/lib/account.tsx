@@ -53,7 +53,7 @@ type Ctx = {
 const C = createContext<Ctx | null>(null);
 
 export function AccountProvider({ children }: { children: React.ReactNode }) {
-  const { s, set, ready: stored } = useStore();
+  const { s, lang, set, ready: stored } = useStore();
   const { deleteOnline, goAway, moveTo } = useFriends();
   const [user, setUser] = useState<(Login & { uid: string }) | null>(null);
   const [ready, setReady] = useState(false);
@@ -158,7 +158,7 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
     await signOut(side);
   };
 
-  const mail = (u: User) => { openAuth().auth.languageCode = now.current.lang; return sendEmailVerification(u); };
+  const mail = (u: User) => { openAuth().auth.languageCode = lang === 'zh' ? 'zh-CN' : lang; return sendEmailVerification(u); };
 
   const value: Ctx = {
     login: user, ready, busy, saved,
@@ -182,7 +182,7 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
         await enter(credential);
       }
     }),
-    forgot: (email) => run(() => { openAuth().auth.languageCode = now.current.lang; return sendPasswordResetEmail(openAuth().auth, email); }),
+    forgot: (email) => run(() => { openAuth().auth.languageCode = lang === 'zh' ? 'zh-CN' : lang; return sendPasswordResetEmail(openAuth().auth, email); }),
     verify: () => run(async () => {
       const u = openAuth().auth.currentUser;
       if (!u) return;

@@ -2,7 +2,7 @@ import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { BackHandler, Pressable, ScrollView, type ScrollViewInstance, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { Pic } from '../components/Pic';
+import { cut, hasPic, Pic } from '../components/Pic';
 import { Course, levelTitle } from '../lib/data';
 import { Answer, Exam, examOf, isListening, isRight, isSpoken, lengthOf, Line, maxOf, MOCK_TEXT, mockId, MockOpt, MockQ, openOk, passOf, playMock, quiet, Rates, score, sectionOf, sectionsOf } from '../lib/mock';
 import { useStore } from '../lib/store';
@@ -280,12 +280,33 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
   );
 }
 
-const name = (o: MockOpt) => o.pic ?? o.s ?? '';
+const name = (o: MockOpt) => o.pic?.replace(/:|-/g, ' ').trim() ?? o.s ?? '';
 function Hz({ l, big, star, long = l.s.length > 60 }: { l: Line; big?: boolean; star?: boolean; long?: boolean }) {
+  if (hasPic(l.s)) {
+    const at = l.s.lastIndexOf('\n') + 1;
+    return <View>{at > 0 && <Hz l={{ s: l.s.slice(0, at - 1) }} big={big} />}<Scenes text={l.s.slice(at)} big={big} /></View>;
+  }
   return (
     <View style={{ marginBottom: 4 }}>
       {l.p && <Text style={{ color: C.mute, fontSize: big ? 16 : 14 }}>{l.p}</Text>}
       <Text style={{ color: C.ink, fontSize: long ? 18 : big ? 24 : 18, lineHeight: long ? 28 : undefined, fontWeight: long ? '400' : '600' }}>{star ? '★ ' : ''}{l.who ? `${l.who === 'f' ? '女' : '男'}：` : ''}{l.s}</Text>
+    </View>
+  );
+}
+/** A writing task with pictures: one alone, or numbered scenes such as "1 🏠👵　2 🍲" on the last line. */
+function Scenes({ text, big }: { text: string; big?: boolean }) {
+  const all = text.split('　');
+  return (
+    <View style={[st.grid, { marginVertical: 6 }]}>
+      {all.map((one) => {
+        const parts = cut(one);
+        return (
+          <View key={one} style={all.length > 1 ? st.scene : { flex: 1 }}>
+            {parts[0].trim() !== '' && <Text style={st.abc}>{parts[0].trim()}</Text>}
+            <Pic e={one} size={all.length > 1 ? 96 : big ? 120 : 72} />
+          </View>
+        );
+      })}
     </View>
   );
 }
@@ -345,6 +366,7 @@ const st = StyleSheet.create({
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
   opt: { flexDirection: 'row', alignItems: 'center', gap: 12, borderWidth: 2, borderColor: C.line, borderRadius: 16, paddingVertical: 10, paddingHorizontal: 14, minHeight: 60 },
   pic: { width: '30%', flexGrow: 1, flexDirection: 'column', paddingHorizontal: 4, minHeight: 104, justifyContent: 'center', gap: 4 },
+  scene: { width: '45%', flexGrow: 1, alignItems: 'center', gap: 4, borderWidth: 2, borderColor: C.line, borderRadius: 14, padding: 8 },
   told: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 6 },
   on: { borderColor: C.red, backgroundColor: C.soft },
   abc: { fontWeight: '900', fontSize: 16, color: C.mute },

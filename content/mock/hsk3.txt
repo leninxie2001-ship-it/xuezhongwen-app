@@ -72,7 +72,7 @@ W2 弟弟（饿）了，想吃面包。 | 饭 ; 我 ; 饱 ; 饿 ; 俄 ; 饼 | D 
 W2 我上个月学会了（骑）马。 | 奇 ; 椅 ; 寄 ; 骄 ; 骑 ; 倚 | E | 骑 | 骑 is to ride: 马 (horse) and 奇 for the sound. | 骑 es montar: 马 (caballo) y 奇 para el sonido.
 W2 这个西瓜真（甜）！ | 甘 ; 甜 ; 舌 ; 话 ; 香 ; 辣 | B | 甜 | 甜 is sweet: 舌 (tongue) and 甘 (sweet). | 甜 es dulce: 舌 (lengua) y 甘 (dulce).
 W3 🧹 | 打扫 | 6 | 妈妈每个星期都打扫房间。 | 打扫 is to clean. Say who cleans what. | 打扫 es limpiar. Di quién limpia qué.
-W3 📱 | 聊天儿 | 6 | 他喜欢用手机跟朋友聊天儿。 | 跟……聊天儿 is to chat with someone. | 跟……聊天儿 es charlar con alguien.
-W3 ⛰️ | 爬 | 6 | 上个周末我们一起去爬山了。 | 爬山 is to climb a mountain. | 爬山 es subir una montaña.
+W3 :chat: | 聊天儿 | 6 | 他喜欢用手机跟朋友聊天儿。 | 跟……聊天儿 is to chat with someone. | 跟……聊天儿 es charlar con alguien.
+W3 :climb: | 爬 | 6 | 上个周末我们一起去爬山了。 | 爬山 is to climb a mountain. | 爬山 es subir una montaña.
 W3 🤧 | 感冒 | 6 | 他感冒了，今天没去上班。 | 感冒 can be a verb: 他感冒了. | 感冒 puede ser verbo: 他感冒了.
 W3 🎁 | 礼物 | 6 | 这是我送给你的生日礼物。 | 送给你的礼物 is a present for you. | 送给你的礼物 es un regalo para ti.

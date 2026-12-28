@@ -42,7 +42,7 @@ Every level of the three courses has one, in `content/mock/`: `hskN.txt` (HSK), 
 exam; its texts are often shorter here, and the A1 English exam is only modelled on Cambridge's. The format is described in
 `scripts/build-mock.mjs`, which checks the files, adds the pinyin for HSK 1 and 2 and writes `src/lib/mockData.ts`. Run it
 after editing. The emoji in the files are shown as drawings from Microsoft's Fluent Emoji (MIT), or our own from
-`content/pics/`: `scripts/build-pics.mjs` writes them to `src/lib/pics.ts`. Recordings are read by the phone's voice. Learners rate their own texts and spoken answers next to an example.
+`content/pics/` where the file has `:name:`: `scripts/build-pics.mjs` writes them to `src/lib/pics.ts`. Recordings are read by the phone's voice. Learners rate their own texts and spoken answers next to an example.
 
 ## Stages: grammar, conversations and tests
 

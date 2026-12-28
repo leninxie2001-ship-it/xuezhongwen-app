@@ -1,27 +1,20 @@
-import { Text, View } from 'react-native';
+import { View } from 'react-native';
 import { SvgXml } from 'react-native-svg';
 import { PICS } from '../lib/pics';
 
 const KEYS = Object.keys(PICS).sort((a, b) => b.length - a.length);
-/** The emoji of the text one by one, or null when one of them has no drawing. */
-function split(text: string) {
-  const out: string[] = [];
-  for (let i = 0; i < text.length; i += out[out.length - 1].length) {
-    const k = KEYS.find((x) => text.startsWith(x, i));
-    if (!k) return null;
-    out.push(k);
-  }
-  return out;
-}
+const ANY = new RegExp(`(${KEYS.join('|')})`);
+/** The text cut into plain parts and pictures (every second one is a picture). */
+export const cut = (text: string) => text.split(ANY);
+export const hasPic = (text: string) => ANY.test(text);
 
-/** An emoji as a drawing that looks the same on every device. Without a drawing, it is the emoji of the phone. */
+/** One or more pictures of the mock exams, the same on every device. Several of them are smaller, to fit in one row. */
 export function Pic({ e, size }: { e: string; size: number }) {
-  const all = split(e);
-  const one = all ? all.length < 2 : !/^(.)\1/u.test(e);
-  if (!all) return <Text style={{ fontSize: size * (one ? 0.7 : 0.42), textAlign: 'center' }}>{e}</Text>;
+  const all = cut(e).filter((x) => PICS[x]);
+  const side = all.length > 1 ? size / Math.max(2, all.length * 0.8) : size;
   return (
     <View style={{ flexDirection: 'row', justifyContent: 'center' }}>
-      {all.map((k, n) => <SvgXml key={n} xml={PICS[k]} width={one ? size : size / 2} height={one ? size : size / 2} />)}
+      {all.map((k, n) => <SvgXml key={n} xml={PICS[k]} width={side} height={side} />)}
     </View>
   );
 }

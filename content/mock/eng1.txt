@@ -1,5 +1,5 @@
 L4 女：What do you want for breakfast, Tom? Eggs? 男：No, thank you. Can I have some bread and milk? 女：Yes, of course. ? What does Tom want? | 🍳 ; 🍞🥛 ; 🍎 | B | 他说 Can I have some bread and milk?，要面包和牛奶，不要鸡蛋。
-L4 男：Is that your sister, the girl with the red hat? 女：No, my sister has a blue bag. She is next to the door. ? What has her sister got? | 👒 ; 🧣 ; 👜 | C | My sister has a blue bag：她妹妹拿着蓝色的包。戴红帽子的是别人。
+L4 男：Is that your sister, the girl with the red hat? 女：No, my sister has a blue bag. She is next to the door. ? What has her sister got? | :red-hat: ; 🧣 ; :blue-bag: | C | My sister has a blue bag：她妹妹拿着蓝色的包。戴红帽子的是别人。
 L4 女：How do you go to school, Ben? By bus? 男：I walk to school, but today it is raining, so my father is driving me. ? How is Ben going to school today? | 🚗 ; 🚶 ; 🚌 | A | 平时走路，但今天（today）下雨，爸爸开车送他。
 L4 男：What did you do on Saturday, Anna? 女：I wanted to swim, but it was cold. I stayed at home and read a book. ? What did Anna do on Saturday? | 🏊 ; 📖 ; 🎬 | B | I stayed at home and read a book：在家看书。想游泳，但太冷了。
 L4 女：Where is my phone? It isn't on the table. 男：Look on the bed. 女：No... Oh, here it is, under the chair! ? Where is the phone? | 🛏️ ; 🚪 ; 🪑 | C | Under the chair：在椅子下面。桌子和床上都没有。

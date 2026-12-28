@@ -1,9 +1,6 @@
 // Writes src/lib/pics.ts: the drawings shown in place of the emoji in the mock exams, the same on every device.
-// They come from Microsoft's Fluent Emoji (MIT). Where the emoji does not say clearly what is meant, content/pics/ has our own.
-import { readFileSync, writeFileSync } from 'fs';
-
-const FILES = ['hsk2']; // the exams in content/mock/ that use drawings
-const OWN = { '👁️': 'eyes', '👂': 'ear', '🦷': 'tooth', '🤒': 'headache' };
+// They come from Microsoft's Fluent Emoji (MIT). Where no emoji says clearly what is meant, the exams have :name: for our own content/pics/name.svg.
+import { readdirSync, readFileSync, writeFileSync } from 'fs';
 
 const dir = 'node_modules/@iconify-json/fluent-emoji-flat/';
 const { icons, aliases = {} } = JSON.parse(readFileSync(`${dir}icons.json`, 'utf8'));
@@ -11,7 +8,7 @@ const chars = JSON.parse(readFileSync(`${dir}chars.json`, 'utf8'));
 const FE0F = '\ufe0f';
 
 function draw(e) {
-  if (OWN[e]) return readFileSync(`content/pics/${OWN[e]}.svg`, 'utf8').replace(/\s*\n\s*/g, '');
+  if (e[0] === ':') return readFileSync(`content/pics/${e.slice(1, -1)}.svg`, 'utf8').replace(/\s*\n\s*/g, '');
   const code = (x) => [...x].map((y) => y.codePointAt(0).toString(16)).join('-');
   const name = [e, e.replaceAll(FE0F, ''), e + FE0F].map((x) => chars[code(x)]).find(Boolean);
   const icon = icons[name] ?? icons[aliases[name]?.parent];
@@ -20,8 +17,10 @@ function draw(e) {
 }
 
 const pics = {};
-for (const f of FILES) for (const { segment: e } of new Intl.Segmenter().segment(readFileSync(`content/mock/${f}.txt`, 'utf8'))) {
-  if (/\p{Extended_Pictographic}/u.test(e)) pics[e] ??= draw(e);
+for (const f of readdirSync('content/mock').sort()) {
+  const text = readFileSync(`content/mock/${f}`, 'utf8');
+  for (const [e] of text.matchAll(/:[a-z][\w-]*:/g)) pics[e] ??= draw(e);
+  for (const { segment: e } of new Intl.Segmenter().segment(text)) if (/\p{Extended_Pictographic}/u.test(e)) pics[e] ??= draw(e);
 }
 const body = Object.entries(pics).map(([e, xml]) => `  '${e}': '${xml}',`).join('\n');
 if (body.split("'").length !== Object.keys(pics).length * 4 + 1) throw new Error('quote in a drawing');

@@ -5,6 +5,7 @@
 //   L3, L5, R1, R2, R3, R6, R7, R9, W1: the same without answers: they come from the last BANK line
 //   W1: a word with a piece missing, 亻? (left and right) or 艹/? (top and bottom)
 //   W2: a sentence with the character to write as （茶）; the six answers are for learners without a Chinese keyboard
+//   A picture is an emoji or :name: for content/pics/name.svg. Run scripts/build-pics.mjs after adding one.
 //   W3, W4, R8, T1, T2, S1 (open answers, rated by the learner): part task | word to use or - | shortest answer | example answer | explanation
 //   L7, R10, R11: a blank to fill by typing: part text ? sentence with （___） | accepted answers | explanation
 // The English and Spanish courses leave out the word: the script picks one from the word list for Review.
@@ -123,7 +124,8 @@ for (const [id, exam] of Object.entries(EXAMS)) {
   const zh = c === 'zh', lv = Number(n), spaced = zh && lv <= 2;
   const gap = (x) => (zh ? x.replace(/（___）|（\p{Script=Han}）/u, '（　）') : x.replaceAll('（___）', '_____'));
   const text = (x) => (spaced ? { s: gap(x.replace(/ /g, '')), p: pinyin(x, f, lv) } : { s: gap(x).replace(/ ?¶ ?/g, '\n') });
-  const opt = (x) => (/[\p{L}\p{N}]/u.test(x) ? text(x) : { pic: x });
+  const pic = (x) => /^:[\w-]+:$/.test(x) || !/[\p{L}\p{N}]/u.test(x);
+  const opt = (x) => (pic(x) ? { pic: x } : text(x));
   const order = exam.parts.flatMap(([p, k, pts]) => Array(k).fill([p, pts]));
   const qs = [], hard = {}, wrong = [];
   let bank, shared;
@@ -173,7 +175,7 @@ for (const [id, exam] of Object.entries(EXAMS)) {
     const [right, ...tail] = x.slice(banked ? 1 : 2);
     const ok = right.charCodeAt(0) - 65;
     if (!opts[ok] || right.length > 1 || opts.length < 2) bad('answers');
-    const word = zh ? tail.shift() : pick(c, lv, [`${raw[ok].length < 60 ? raw[ok] : ''} ${q ?? ''}`, body, raw[ok]]);
+    const word = zh ? tail.shift() : pick(c, lv, [`${raw[ok].length < 60 && !pic(raw[ok]) ? raw[ok] : ''} ${q ?? ''}`, body, pic(raw[ok]) ? '' : raw[ok]]);
     if (zh && (spaced ? level[word] !== lv : !(level[word] <= lv))) wrong.push(`${word} is not a word of this level`);
     if (zh && !spaced && ![body, q, ...raw].join(' ').toLowerCase().includes(word.toLowerCase())) wrong.push(`${word} is not in its question: ${x[0].slice(0, 40)}`);
     if (part === 'W2') {

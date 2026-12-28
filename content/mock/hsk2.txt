@@ -1,7 +1,7 @@
 L1 他 每 天 早上 跑步 。 | 🏃 ; 🏊 ; 💃 | A | 跑步 | He goes running every morning. | Él corre todas las mañanas. | 跑步 is to run. To swim is 游泳, to dance 跳舞. | 跑步 es correr. Nadar es 游泳 y bailar, 跳舞.
 L1 我 的 生日 快要 到 了 。 | ⛄ ; ✏️ ; 🎂 | C | 生日 | My birthday is coming soon. | Pronto será mi cumpleaños. | 生日 is birthday. | 生日 es cumpleaños.
 L1 这 条 鱼 真 大 ！ | 🐦 ; 🐟 ; 🐈 | B | 鱼 | This fish is really big! | ¡Qué grande es este pez! | 鱼 is fish, and its measure word is 条. Bird is 鸟. | 鱼 es pez y su clasificador es 条. Pájaro es 鸟.
-L1 奶奶 的 眼睛 不 太 舒服 。 | 👂 ; 🦷 ; 👁️ | C | 眼睛 | Grandma's eyes are bothering her. | A la abuela le molestan los ojos. | 眼睛 is eye. | 眼睛 es ojo.
+L1 奶奶 的 眼睛 不 太 舒服 。 | :ear: ; :tooth: ; :eyes: | C | 眼睛 | Grandma's eyes are bothering her. | A la abuela le molestan los ojos. | 眼睛 is eye. | 眼睛 es ojo.
 L1 我们 坐 地铁 去 吧 。 | 🚇 ; 🚕 ; ✈️ | A | 地铁 | Let's go by metro. | Vamos en metro. | 地铁 is the metro. | 地铁 es el metro.
 BANK 🏀 ; ☕ ; 👖 ; 🐦 ; 💊 ; 🎫
 L3 女：你 的 爱好 是 什么 ？ 男：我 喜欢 打 篮球 。 | A | 篮球 | What is your hobby? · I like playing basketball. | ¿Cuál es tu pasatiempo? · Me gusta jugar al baloncesto. | 篮球 is basketball. | 篮球 es baloncesto.
@@ -25,7 +25,7 @@ L4 男：考试 怎么样 ？ 女：题 不 多 ， 但是 我 写 得 太 慢 �
 L4 女：晚上 一起 去 饭馆 吃 饭 吧 。 男：对不起 ， 我 要 准备 明天 的 考试 。 ? 男的 晚上 要 做 什么 ？ | 去 饭馆 ; 看 电影 ; 准备 考试 | C | 准备 | Let's go and eat at a restaurant tonight. · Sorry, I have to prepare for tomorrow's exam. · What will the man do tonight? | Vamos a cenar a un restaurante esta noche. · Perdona, tengo que preparar el examen de mañana. · ¿Qué va a hacer el hombre esta noche? | 对不起 shows that he says no to 饭馆. | Con 对不起 rechaza ir al 饭馆.
 L4 男：请问 ， 洗手间 在 哪儿 ？ 女：就 在 教室 左边 。 ? 洗手间 在 哪儿 ？ | 教室 左边 ; 教室 右边 ; 教室 里面 | A | 左边 | Excuse me, where is the toilet? · Just to the left of the classroom. · Where is the toilet? | Disculpe, ¿dónde está el baño? · Justo a la izquierda del aula. · ¿Dónde está el baño? | 左边 is left, 右边 is right. | 左边 es izquierda; 右边, derecha.
 L4 女：你 今天 怎么 这么 高兴 ？ 男：因为 我 女朋友 明天 从 中国 回来 。 ? 男的 为什么 高兴 ？ | 明天 不 上班 ; 女朋友 要 回来 了 ; 明天 是 他 的 生日 | B | 回来 | Why are you so happy today? · Because my girlfriend is coming back from China tomorrow. · Why is the man happy? | ¿Por qué estás tan contento hoy? · Porque mi novia vuelve mañana de China. · ¿Por qué está contento el hombre? | The reason comes after 因为 (because). | La razón viene después de 因为 (porque).
-BANK ⚽ ; 🍜 ; 🏨 ; 🤒 ; 👩‍🏫 ; ☔
+BANK ⚽ ; 🍜 ; 🏨 ; :headache: ; 👩‍🏫 ; ☔
 R1 他 踢 足球 踢 得 很 好 。 | A | 足球 | He plays football very well. | Él juega muy bien al fútbol. | 足球 is football, and its verb is 踢 (to kick). | 足球 es fútbol y su verbo es 踢 (patear).
 R1 外面 下雨 了 ， 你 等 一会儿 再 走 吧 。 | F | 外面 | It's raining outside. Wait a while before you go. | Está lloviendo afuera. Espera un rato antes de irte. | 下雨 is to rain. | 下雨 es llover.
 R1 老师 正在 教室 里 上课 。 | E | 教室 | The teacher is giving a class in the classroom. | La profesora está dando clase en el aula. | 老师 is teacher and 教室 classroom. | 老师 es profesor y 教室, aula.

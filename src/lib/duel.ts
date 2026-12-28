@@ -46,6 +46,8 @@ export function packUnits(done: (id: string) => boolean) {
 /** PK only asks about lessons both players have finished. */
 export const sharedUnits = (a: string, b: string) =>
   UNITS.filter((_, i) => (parseInt(a[i >> 2] ?? '0', 16) & parseInt(b[i >> 2] ?? '0', 16)) & (1 << (i & 3)));
+/** How many lessons a packed string marks as finished. */
+export const unitCount = (packed: string) => UNITS.filter((_, i) => parseInt(packed[i >> 2] ?? '0', 16) & (1 << (i & 3))).length;
 export const wordCount = (units: typeof UNITS) => units.reduce((n, u) => n + u.words.length, 0);
 
 const clash = (a: Word, b: Word) => a.h === b.h || a.p === b.p || a.en === b.en || a.es === b.es;

@@ -2,23 +2,27 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update } from 'firebase/database';
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { AppState } from 'react-native';
-import { packUnits, ROUNDS, sharedUnits, wordCount } from './duel';
+import { packUnits, ROUNDS, sharedUnits, unitCount, wordCount } from './duel';
 import { connect, createRoom, guarded, joinRoom, loadWins, Me, pkConfigured, roomError, Seat, serverNow, setReady, signIn } from './room';
-import { useStore } from './store';
+import { monday, useStore } from './store';
 
 // PK friends: who is online, and invitations. Rules: server/database.rules.json.
-//   codes/{friend code} = uid      users/{uid} = profile and presence
+//   codes/{friend code} = uid      users/{uid} = profile, presence and this week's XP
 //   friends/{uid}/{friend} = true  invites/{to}/{from} = { room, at }
 
-export type Friend = Me & { uid: string; online: boolean; busy: boolean; common: number };
+/** common: words in lessons both finished. lessons: lessons the friend finished. xp: earned since Monday. */
+export type Friend = Me & { uid: string; online: boolean; busy: boolean; common: number; lessons: number; xp: number };
 export type Invite = { from: string; name: string; wins: number; room: string; at: number };
 type Saved = { uid: string; name: string; code: string };
-type User = Me & { code: string; online: boolean; busy: boolean };
+type Week = { k: string; xp: number }; // k = the Monday it started
+type User = Me & { code: string; online: boolean; busy: boolean; week?: Week };
 /** to: the friend I invited, while I wait for the answer. */
 export type PkSeat = Seat & { to?: { uid: string; name: string } };
 
 const KEY = 'xuezhongwen-pk-me';
 export const INVITE_MS = 30_000;
+const WEEK_MAX = 2100; // 300 XP a day; the rules refuse more
+const WEEK_WAIT = 3000; // several right answers in a row are sent together
 
 type Ctx = {
   me: Saved | null; friends: Friend[]; invite: Invite | null; seat: PkSeat | null;
@@ -26,7 +30,8 @@ type Ctx = {
   saveName: (name: string) => Promise<void>;
   addFriend: (code: string) => Promise<boolean>;
   removeFriend: (uid: string) => void;
-  sendInvite: (f: Friend) => Promise<void>;
+  /** True when the invitation went out. */
+  sendInvite: (f: Friend) => Promise<boolean>;
   accept: (i: Invite) => Promise<void>;
   decline: (i: Invite) => void;
   leave: (room: string) => void;
@@ -44,8 +49,9 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   const [busy, setBusy] = useState(false);
   const [, redraw] = useState(0);
   const units = useMemo(() => packUnits((id) => s.best[id] != null), [s.best]);
-  const live = useRef({ units, seat, t });
-  live.current = { units, seat, t };
+  const week: Week = { k: s.week.k, xp: Math.min(WEEK_MAX, s.week.xp) };
+  const live = useRef({ units, seat, t, week });
+  live.current = { units, seat, t, week };
   const uid = me?.uid;
 
   const myself = async (name: string): Promise<Me> => ({ name, units: live.current.units, wins: await loadWins() });
@@ -92,7 +98,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
       if (!connected) return;
       const front = AppState.currentState !== 'background';
       try {
-        await update(mine, { ...(await myself(me.name)), code: me.code, online: front, busy: !!live.current.seat });
+        await update(mine, { ...(await myself(me.name)), code: me.code, online: front, busy: !!live.current.seat, ...(live.current.week.k && { week: live.current.week }) });
         await onDisconnect(ref(db, `users/${me.uid}/online`)).set(false);
       } catch { /* sent again on the next connection */ }
     };
@@ -100,6 +106,13 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     const sub = AppState.addEventListener('change', (st) => { if (st !== 'inactive') publish(); });
     return () => { off(); sub.remove(); };
   }, [me, ready, units, !!seat]);
+
+  // Weekly XP for the friends ranking.
+  useEffect(() => {
+    if (!uid || !ready || !week.k) return;
+    const id = setTimeout(() => { set(ref(connect().db, `users/${uid}/week`), live.current.week).catch(() => {}); }, WEEK_WAIT);
+    return () => clearTimeout(id);
+  }, [uid, ready, week.k, week.xp]);
 
   useEffect(() => {
     if (!uid) return;
@@ -115,7 +128,9 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
 
   const friends = useMemo(() => ids.filter((id) => users[id]).map((id): Friend => {
     const u = users[id];
-    return { ...u, uid: id, common: wordCount(sharedUnits(units, u.units)) };
+    // Someone who has not opened the app since Monday still has last week's number there.
+    const xp = u.week && u.week.k >= monday() ? u.week.xp : 0;
+    return { ...u, uid: id, common: wordCount(sharedUnits(units, u.units)), lessons: unitCount(u.units), xp };
   }).sort((a, b) => Number(b.online) - Number(a.online) || a.name.localeCompare(b.name)), [ids, users, units]);
 
   // Invitations to me.
@@ -150,16 +165,19 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   };
 
   const sendInvite = async (f: Friend) => {
-    if (!me || busy || seat) return;
+    if (!me || busy || seat) return false;
     setBusy(true); setNotice('');
+    let ok = false;
     try {
       const got = await createRoom(await myself(me.name));
       await setReady(got, 1);
       const inv = ref(connect().db, `invites/${f.uid}/${me.uid}`);
       await guarded(onDisconnect(inv).remove().then(() => set(inv, { room: got.code, at: serverTimestamp() })));
       setSeat({ ...got, to: { uid: f.uid, name: f.name } });
+      ok = true;
     } catch (e) { failed(e); }
     setBusy(false);
+    return ok;
   };
 
   // Waiting for an answer: the invitation disappears when it is accepted, declined or too old.

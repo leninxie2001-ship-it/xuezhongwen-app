@@ -1,9 +1,10 @@
 import { router } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { BackHandler, KeyboardAvoidingView, Platform, Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from 'react-native';
+import { BackHandler, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { DuelRound } from '../components/DuelRound';
-import { cleanName, LIMIT, NAME_MAX, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
+import { AddFriendPanel, NamePanel } from '../components/FriendPanels';
+import { LIMIT, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
 import { canPlay, PkSeat, useFriends } from '../lib/friends';
 import { addWin, leaveRoom, oppOf, pkConfigured, ptsOf, Room, setReady, startGame, sum, watchRoom } from '../lib/room';
 import { useStore } from '../lib/store';
@@ -27,12 +28,8 @@ export default function DuelScreen() {
 /** Friends, who is online, and the invite button. */
 function Lobby() {
   const { t } = useStore();
-  const { me, friends, notice, busy, clearNotice, saveName, addFriend, removeFriend, sendInvite } = useFriends();
-  const [name, setName] = useState('');
-  const [code, setCode] = useState('');
+  const { me, friends, notice, busy, clearNotice, removeFriend, sendInvite } = useFriends();
   const [open, setOpen] = useState(''); // friend whose row is unfolded
-  const clean = cleanName(name);
-  useEffect(() => { if (me) setName(me.name); }, [me]);
   useEffect(() => clearNotice, []);
 
   return (
@@ -69,33 +66,8 @@ function Lobby() {
           </View>
         )}
 
-        {me && (
-          <View style={S.panel}>
-            <Text style={st.label}>{t.pkAdd}</Text>
-            <Text style={S.sub}>{t.pkAddS}</Text>
-            <View style={{ flexDirection: 'row', gap: 8 }}>
-              <TextInput style={[st.input, { flex: 1, minWidth: 0 }]} value={code} maxLength={9} keyboardType="number-pad" placeholder={t.pkTheirCode} placeholderTextColor={C.mute}
-                accessibilityLabel={t.pkTheirCode} onChangeText={(v) => setCode(v.replace(/\D/g, '').slice(0, 8))} />
-              <Pressable style={[S.btn, S.ghost, (code.length < 8 || busy) && st.off]} disabled={code.length < 8 || busy} accessibilityRole="button"
-                onPress={async () => { if (await addFriend(code)) setCode(''); }}><Text style={S.ghostT}>{t.pkAddBtn}</Text></Pressable>
-            </View>
-            <View style={[st.item, { marginTop: 10 }]}>
-              <Text style={{ flex: 1, color: C.ink }}>{t.pkMyCode} <Text testID="mycode" style={{ fontWeight: '900' }} selectable>{me.code}</Text></Text>
-              <Pressable hitSlop={10} accessibilityRole="button" onPress={() => { Share.share({ message: t.pkShareMsg(me.code) }).catch(() => {}); }}><Text style={{ color: C.red, fontWeight: '800' }}>{t.pkShare}</Text></Pressable>
-            </View>
-          </View>
-        )}
-
-        <View style={S.panel}>
-          <Text style={st.label}>{t.pkName}</Text>
-          <TextInput style={st.input} value={name} maxLength={NAME_MAX} autoCorrect={false} placeholder={t.pkNameHint} placeholderTextColor={C.mute}
-            accessibilityLabel={t.pkName} onChangeText={setName} />
-          {clean !== (me?.name ?? '') && (
-            <Pressable style={[S.btn, { marginTop: 12 }, (!clean || busy || !pkConfigured) && st.off]} disabled={!clean || busy || !pkConfigured} accessibilityRole="button" onPress={() => saveName(clean)}>
-              <Text style={S.btnT}>{busy ? t.pkConnecting : me ? t.pkSave : t.pkJoinIn}</Text>
-            </Pressable>
-          )}
-        </View>
+        <AddFriendPanel />
+        <NamePanel />
       </ScrollView>
     </KeyboardAvoidingView>
   );
@@ -216,7 +188,6 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
 const st = StyleSheet.create({
   mark: { fontSize: 84, fontWeight: '900', color: C.red, textAlign: 'center' },
   label: { fontWeight: '800', color: C.ink, marginBottom: 8 },
-  input: { borderWidth: 2, borderColor: C.line, borderRadius: 12, padding: 12, fontSize: 16, color: C.ink },
   on: { width: 10, height: 10, borderRadius: 5 },
   off: { opacity: 0.4 },
   side: { flex: 1, borderWidth: 2, borderColor: C.line, borderRadius: 18, padding: 14, alignItems: 'center' },

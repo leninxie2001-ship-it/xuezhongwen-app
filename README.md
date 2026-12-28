@@ -3,7 +3,7 @@
 Expo (React Native) app for Android and iPhone: full HSK 1–6 word paths (about 5,000 words; HSK 1 in 15 themed
 units, HSK 2–6 in lessons of 10 words), each word with pinyin, English and Spanish meaning and an example
 sentence; flashcards with audio,
-quizzes, review of missed words, weekly friends leaderboard (sample friends for now), quiz alarm, and
+quizzes, review of missed words, weekly friends ranking, live PK, quiz alarm, and
 speaking practice with pronunciation scores from Azure AI Speech.
 
 ## Content
@@ -29,10 +29,14 @@ time in the header). The home-screen name is localized through `locales/es.json`
 
 `npm run build:web`, then in `server/`: `firebase deploy --only hosting --project <your-project>`. Friends open the link on
 any phone. The browser version has lessons, review and PK; recording and the alarm need the installed app. Progress is kept
-in that browser. Set up Live PK first, so its settings are in the build. (Expo Go on an iPhone only opens a project when
+in that browser. Set up friends and live PK first, so its settings are in the build. (Expo Go on an iPhone only opens a project when
 phone and computer use the same Expo account, so it does not work for sharing with friends.)
 
-## Live PK
+## Friends and live PK
+
+The Friends tab ranks you and your friends by XP earned since Monday. Each phone publishes its own weekly XP in its
+profile (`users/{uid}/week`), a few seconds after it changes. Publish `server/database.rules.json` before or together with
+the app: older rules refuse the profile. Without the Firebase settings the tab shows only you.
 
 Friends > Start a PK shows your PK friends and who is online. Tap Invite; the friend gets a pop-up on whatever screen is
 open, and accepting starts the game on both phones: the same 10 questions at the same moment, only from lessons both have
@@ -68,4 +72,4 @@ Without it, the Speak tab still records and plays back your voice next to the mo
 ## Known limits
 
 - The alarm is a daily notification; tapping it opens the quiz that stops it. A full-screen alarm that can't be swiped away needs a development build with native alarm code (Android) or AlarmKit (iOS 26), planned next.
-- Friends are samples until accounts are added (Firebase Auth + Firestore).
+- Friends have no accounts: they are tied to the phone, so reinstalling the app means a new friend code. Each phone reports its own weekly XP, which is fine between friends but not for a public ranking.

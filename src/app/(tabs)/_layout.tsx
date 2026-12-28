@@ -19,7 +19,7 @@ const FULL: Record<Course, [string, string]> = { // each course in the language 
 function Header() {
   const [open, setOpen] = useState(false);
   const { s, t, set, streakNow } = useStore();
-  const { login } = useAccount();
+  const { login, called } = useAccount();
   const top = useSafeAreaInsets().top;
   const chip = { backgroundColor: 'rgba(0,0,0,.18)', borderRadius: 99, paddingVertical: 5, paddingHorizontal: 11 } as const;
   return (
@@ -37,7 +37,7 @@ function Header() {
       {pkConfigured && (
         <Pressable onPress={() => router.push('/account')} accessibilityRole="button" accessibilityLabel={t.acT} hitSlop={8}
           style={{ width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: '#fff', backgroundColor: login ? '#fff' : 'transparent' }}>
-          <Text style={{ color: login ? C.red : '#fff', fontWeight: '900' }}>我</Text>
+          <Text style={{ color: login ? C.red : '#fff', fontWeight: '900' }}>{[...(called || '我')][0]}</Text>
         </Pressable>
       )}
       <CourseSheet open={open} onClose={() => setOpen(false)} />
@@ -70,7 +70,7 @@ function CourseSheet({ open, onClose }: { open: boolean; onClose: () => void }) 
 function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps) {
   const [open, setOpen] = useState(false);
   const { s, t, set, streakNow } = useStore();
-  const { login } = useAccount();
+  const { login, called } = useAccount();
   return (
     <View style={sd.side}>
       <View style={sd.brand}><Bear size={40} /><Text style={sd.brandT}>{t.brand}</Text></View>
@@ -97,9 +97,9 @@ function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps)
         <View style={{ flex: 1 }}><Text style={sd.statN}>{s.xp}</Text><Text style={sd.statL}>XP</Text></View>
       </View>
       {pkConfigured && (
-        <Pressable onPress={() => router.push('/account')} accessibilityRole="button" style={sd.item}>
-          <View style={[sd.me, login && { backgroundColor: C.red }]}><Text style={{ color: login ? '#fff' : C.red, fontWeight: '900', fontSize: 13 }}>我</Text></View>
-          <Text style={sd.itemT} numberOfLines={1}>{t.acT}</Text>
+        <Pressable onPress={() => router.push('/account')} accessibilityRole="button" accessibilityLabel={called ? `${t.acT}: ${called}` : t.acT} style={sd.item}>
+          <View style={[sd.me, login && { backgroundColor: C.red }]}><Text style={{ color: login ? '#fff' : C.red, fontWeight: '900', fontSize: 13 }}>{[...(called || '我')][0]}</Text></View>
+          <Text style={sd.itemT} numberOfLines={1}>{called || t.acT}</Text>
         </Pressable>
       )}
       {s.learn === 'zh' && (

@@ -46,6 +46,7 @@ function Friends() {
 
         <View style={rail && st.cols}><View style={rail && { flex: 3 }}>
         <View style={S.panel}>
+          {friends.length > 0 && <Text testID="online" style={[st.name, { paddingHorizontal: 8, marginBottom: 6 }]}>{t.frOnline(friends.filter((f) => f.online).length, friends.length)}</Text>}
           {list.map(({ key, name, xp, f }, k) => (
             <View key={key}>
               <Pressable disabled={!f} accessibilityRole={f ? 'button' : undefined} accessibilityState={f && { expanded: open === key }}
@@ -56,7 +57,7 @@ function Friends() {
                 </View>
                 <View style={{ flex: 1 }}>
                   <Text style={st.name} numberOfLines={1}>{name}</Text>
-                  <Text style={st.small}>{!f ? `${dayXP}/300 XP · ${t.today}` : `${t.pkWins(f.wins)} · ${!f.online ? t.pkAway : f.busy ? t.pkBusy : t.pkOnline}`}</Text>
+                  <Text style={st.small}>{!f ? `${dayXP}/300 XP · ${t.today}` : <><Text style={f.online && { color: C.jade, fontWeight: '800' }}>{f.online ? '●' : '○'} {!f.online ? t.pkAway : f.busy ? t.pkBusy : t.pkOnline}</Text> · {t.pkWins(f.wins)}</>}</Text>
                 </View>
                 <Text style={st.name}>{xp} XP</Text>
               </Pressable>

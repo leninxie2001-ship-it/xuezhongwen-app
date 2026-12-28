@@ -2,6 +2,7 @@ import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { Bear } from '../../components/Bear';
 import { Quiz } from '../../components/Quiz';
 import { UNITS } from '../../lib/data';
 import { exMeaning, fit, lessonTypes, makeItems, meaning, say, unitTitle } from '../../lib/quiz';
@@ -46,7 +47,10 @@ export default function Lesson() {
       <SafeAreaView style={S.screen}>
         <Stack.Screen options={{ gestureEnabled: true }} />
         <ScrollView contentContainerStyle={[S.pad, { alignItems: 'center' }]}>
-          <View style={[st.stamp, !pass && { borderColor: C.mute }]}><Text style={[st.stampT, !pass && { color: C.mute }]}>{u.c === 'zh' ? u.words[0].h.slice(0, 1) : pass ? '优' : '练'}</Text></View>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 20 }}>
+            <Bear size={130} mood={pass ? 'party' : 'normal'} />
+            <View style={[st.stamp, !pass && { borderColor: C.mute }]}><Text style={[st.stampT, !pass && { color: C.mute }]}>{u.c === 'zh' ? u.words[0].h.slice(0, 1) : pass ? '优' : '练'}</Text></View>
+          </View>
           <Text style={S.h2}>{t.done}</Text>
           <Text style={S.sub}>{unitTitle(u, lang)}</Text>
           <View style={st.stats}>
@@ -103,8 +107,8 @@ const st = StyleSheet.create({
   mean: { fontSize: 20, fontWeight: '800', color: C.ink, marginTop: 6, marginBottom: 14, textAlign: 'center' },
   spk: { borderWidth: 2, borderColor: C.line, borderRadius: 12, paddingVertical: 8, paddingHorizontal: 14 },
   ex: { backgroundColor: C.soft, borderRadius: 14, padding: 12, marginTop: 16, alignSelf: 'stretch' },
-  stamp: { width: 150, height: 150, borderWidth: 6, borderColor: C.red, borderRadius: 22, alignItems: 'center', justifyContent: 'center', transform: [{ rotate: '-8deg' }], marginVertical: 12 },
-  stampT: { fontSize: 84, fontWeight: '900', color: C.red },
+  stamp: { width: 110, height: 110, borderWidth: 6, borderColor: C.red, borderRadius: 22, alignItems: 'center', justifyContent: 'center', transform: [{ rotate: '-8deg' }], marginVertical: 12 },
+  stampT: { fontSize: 60, fontWeight: '900', color: C.red },
   stats: { flexDirection: 'row', gap: 10, marginVertical: 12, alignSelf: 'stretch' },
   stat: { flex: 1, borderWidth: 2, borderColor: C.line, borderRadius: 14, padding: 10, alignItems: 'center' },
   statB: { fontSize: 24, fontWeight: '800', color: C.ink },

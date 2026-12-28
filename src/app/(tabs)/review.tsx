@@ -2,6 +2,7 @@ import { router } from 'expo-router';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { BY } from '../../lib/data';
 import { meaning } from '../../lib/quiz';
+import { Bear } from '../../components/Bear';
 import { useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 import { useWide } from '../../lib/wide';
@@ -16,7 +17,7 @@ export default function Review() {
       <Text style={S.sub}>{t.revS}</Text>
       {ws.length === 0 ? (
         <View style={{ alignItems: 'center', padding: 30 }}>
-          <Text style={{ fontSize: 64, color: C.jade }}>好</Text>
+          <Bear size={120} mood="right" />
           <Text style={{ color: C.mute }}>{t.revEmpty}</Text>
         </View>
       ) : (<>

@@ -1,9 +1,9 @@
 import { StyleSheet } from 'react-native';
 
 export const C = {
-  bg: '#ffffff', ink: '#1d1613', mute: '#6b5f58', red: '#cf3427', redd: '#9e2318',
-  jade: '#0c7a58', jadebg: '#e3f5ec', bad: '#b3261e', badbg: '#fdeceb', gold: '#f0b429',
-  line: '#ece2dc', soft: '#fbf2ef', card: '#ffffff',
+  bg: '#ffffff', ink: '#2b170a', mute: '#6b5f58', red: '#7a4321', redd: '#532b13', // the main colour and its darker edge: bear brown since the Sabioso brand
+  jade: '#0c7a58', jadebg: '#e3f5ec', bad: '#b3261e', badbg: '#fdeceb', gold: '#ffc247',
+  line: '#ece2dc', soft: '#fff3dc', card: '#ffffff',
 };
 export const HZ = { fontFamily: undefined as string | undefined }; // system CJK font
 

@@ -77,9 +77,9 @@ R6 @ ? （4） | C | 发现 | 里面有我的护照 needs a bag before it: 包. 
 R6 @ ? （5） | D | 碗 | 还给我做了……: she also cooked, so before that she did something kind: 住在她家. | 还给我做了……: además cocinó, así que antes hizo otra cosa amable: 住在她家.
 R6 @ ? （6） | A | 愿意 | After 我想给钱 comes the turn: 可是 she would not take it. | Después de 我想给钱 viene el giro: 可是 ella no quiso aceptarlo.
 R6 @ ? （7） | B | 直到 | 直到现在 (until today) goes with something that still goes on: 还经常. | 直到现在 (hasta hoy) va con algo que sigue: 还经常.
-W3 🧾 | 打折 | 8 | 这家商店的衣服正在打折，我们去看看吧。 | 打折 is to be on sale. Say what is on sale and where. | 打折 es estar de rebajas. Di qué está rebajado y dónde.
+W3 :sale: | 打折 | 8 | 这家商店的衣服正在打折，我们去看看吧。 | 打折 is to be on sale. Say what is on sale and where. | 打折 es estar de rebajas. Di qué está rebajado y dónde.
 W3 🎹 | 弹 | 8 | 她每天晚上都要弹一个小时钢琴。 | 弹 goes with 钢琴 (piano) and 吉他 (guitar). | 弹 va con 钢琴 (piano) y 吉他 (guitarra).
-W3 🧑‍⚕️ | 护士 | 8 | 那位护士对病人非常耐心。 | 对……耐心 is to be patient with someone. | 对……耐心 es ser paciente con alguien.
+W3 :nurse: | 护士 | 8 | 那位护士对病人非常耐心。 | 对……耐心 is to be patient with someone. | 对……耐心 es ser paciente con alguien.
 W3 🗑️ | 垃圾 | 8 | 请不要把垃圾扔在地上。 | 把垃圾扔在…… says where rubbish is thrown. | 把垃圾扔在…… dice dónde se tira la basura.
-W3 ✈️ | 推迟 | 8 | 因为天气不好，我们的航班推迟了两个小时。 | 推迟了 + time says by how much it is late. | 推迟了 + tiempo dice cuánto se retrasa.
+W3 :late-plane: | 推迟 | 8 | 因为天气不好，我们的航班推迟了两个小时。 | 推迟了 + time says by how much it is late. | 推迟了 + tiempo dice cuánto se retrasa.
 W4 请写一篇不少于80字的短文，介绍一位对你影响很大的人。 | - | 80 | 对我影响最大的人是我的中学老师。他姓王，个子不高，说话很幽默。那时候我的数学成绩很差，我差点儿就放弃了。王老师没有批评我，而是每天放学以后留下来帮我复习。他常说：“别怕错，怕的是不敢试。”后来我不但通过了考试，而且变得更有信心了。现在每次遇到困难，我都会想起他的话。 | Say who it is, what they are like, one thing they did and what changed for you. | Di quién es, cómo es, algo que hizo y qué cambió en ti.

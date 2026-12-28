@@ -71,7 +71,7 @@ others join with a name, no friend code needed. Up to 30 players. The host can a
 - **Undercover** (谁是卧底), 3 to 12 players: everyone gets the same word except one (two from 7 players), who gets a similar
   one from `src/lib/spyPairs.ts`. Players describe their word in Chinese in turn, typed or out loud, then vote.
 - **Draw and guess** (你画我猜), 2 to 12 players: players take turns to draw one of three words from `src/lib/drawWords.ts`
-  with a finger, and the others see it live and guess it in characters or pinyin. Faster guesses score more; whoever draws
+  with a finger, and the others see it live and write it in characters (pinyin does not count). Faster guesses score more; whoever draws
   earns the average of the others. In the second half of the time four options help.
 
 The host's phone moves the game on, so it pauses while the host is offline and the room closes when the host leaves. Secret

@@ -1,5 +1,4 @@
 所|suǒ|place, measure word for buildings|lugar, clasificador para edificios|这是一所大学。|This is a university.|Esta es una universidad.
-正|zhèng|just, straight, upright|justo, recto|你来得正好。|You came at just the right time.|Llegas justo a tiempo.
 搞|gǎo|to do, to make|hacer|你在搞什么？|What are you up to?|¿Qué estás haciendo?
 如何|rúhé|how|cómo|你觉得如何？|What do you think?|¿Qué te parece?
 作为|zuòwéi|as, in the capacity of|como, en calidad de|作为学生，你要好好学习。|As a student, you should study hard.|Como estudiante, debes estudiar mucho.
@@ -25,12 +24,10 @@
 存在|cúnzài|to exist|existir|这个问题一直存在。|This problem has always existed.|Este problema siempre ha existido.
 个人|gèrén|individual, personal|personal, individuo|这是我个人的看法。|This is my personal view.|Es mi opinión personal.
 保持|bǎochí|to maintain|mantener|请保持安静。|Please keep quiet.|Mantengan silencio, por favor.
-来自|láizì|to come from|venir de, proceder de|我来自厄瓜多尔。|I come from Ecuador.|Vengo de Ecuador.
 确定|quèdìng|to confirm, certain|confirmar, seguro|你确定吗？|Are you sure?|¿Estás seguro?
 目标|mùbiāo|goal, target|objetivo, meta|我的目标是通过HSK五级。|My goal is to pass HSK 5.|Mi meta es aprobar el HSK 5.
 中心|zhōngxīn|center|centro|我住在市中心。|I live in the city center.|Vivo en el centro de la ciudad.
 行动|xíngdòng|action, to act|acción, actuar|我们马上行动。|Let's act right away.|Actuemos de inmediato.
-开心|kāixīn|happy, cheerful|contento, feliz|今天玩得很开心。|I had a great time today.|Hoy me lo he pasado muy bien.
 合作|hézuò|to cooperate|cooperar, colaborar|希望我们合作愉快。|I hope we work well together.|Espero que colaboremos bien.
 人员|rényuán|staff, personnel|personal|工作人员在门口等你。|Staff are waiting for you at the door.|El personal te espera en la puerta.
 哈|hā|ha (laughter)|ja (risa)|哈哈，太好笑了！|Haha, that's so funny!|¡Jaja, qué gracioso!
@@ -48,7 +45,6 @@
 设计|shèjì|to design, design|diseñar, diseño|这件衣服是她设计的。|She designed this clothing.|Ella diseñó esta prenda.
 未来|wèilái|future|futuro|我对未来很有信心。|I'm confident about the future.|Tengo confianza en el futuro.
 利用|lìyòng|to use, to make use of|aprovechar, utilizar|要好好利用时间。|Make good use of your time.|Hay que aprovechar bien el tiempo.
-看来|kànlái|it seems|parece que|看来他今天不来了。|It seems he isn't coming today.|Parece que hoy no viene.
 倒|dào|to pour; upside down|servir; al revés|请给我倒杯水。|Please pour me a glass of water.|Sírveme un vaso de agua.
 建议|jiànyì|suggestion, to suggest|sugerencia, sugerir|我建议你早点睡。|I suggest you go to bed early.|Te sugiero que te acuestes temprano.
 意义|yìyì|meaning, significance|significado, sentido|这件事很有意义。|This is very meaningful.|Esto tiene mucho sentido.
@@ -78,7 +74,6 @@
 属于|shǔyú|to belong to|pertenecer a|这本书属于图书馆。|This book belongs to the library.|Este libro pertenece a la biblioteca.
 人类|rénlèi|humanity, mankind|humanidad|人类只有一个地球。|Mankind has only one Earth.|La humanidad solo tiene una Tierra.
 手术|shǒushù|surgery, operation|operación, cirugía|他明天要做手术。|He's having surgery tomorrow.|Mañana lo operan.
-比如|bǐrú|for example|por ejemplo|我喜欢水果，比如苹果。|I like fruit, apples for example.|Me gusta la fruta, por ejemplo la manzana.
 兄弟|xiōngdì|brothers|hermanos|我们是好兄弟。|We're like brothers.|Somos como hermanos.
 自由|zìyóu|freedom, free|libertad, libre|我喜欢自由的生活。|I like a free life.|Me gusta una vida libre.
 夜|yè|night|noche|他工作到深夜。|He works late into the night.|Trabaja hasta altas horas de la noche.
@@ -107,7 +102,6 @@
 老板|lǎobǎn|boss, owner|jefe, dueño|老板今天不在。|The boss isn't in today.|El jefe no está hoy.
 必要|bìyào|necessary|necesario|没有必要担心。|There's no need to worry.|No hace falta preocuparse.
 抢|qiǎng|to rob, to snatch, to rush|robar, arrebatar, apresurarse|他抢了我的手机！|He snatched my phone!|¡Me arrebató el móvil!
-节|jié|festival, section, measure word for classes|fiesta, sección, clasificador de clases|我今天有三节课。|I have three classes today.|Hoy tengo tres clases.
 傻|shǎ|silly, foolish|tonto|别做傻事。|Don't do anything silly.|No hagas tonterías.
 亲爱|qīn'ài|dear, beloved|querido|亲爱的妈妈，生日快乐！|Dear Mom, happy birthday!|¡Querida mamá, feliz cumpleaños!
 救|jiù|to save, to rescue|salvar, rescatar|救命啊！|Help!|¡Socorro!
@@ -129,7 +123,6 @@
 空间|kōngjiān|space|espacio|这个房间空间很大。|This room has a lot of space.|Esta habitación es muy espaciosa.
 冲|chōng|to rush; to rinse|lanzarse; enjuagar|他冲进了房间。|He rushed into the room.|Entró corriendo en la habitación.
 期待|qīdài|to look forward to, to expect|esperar con ilusión|我很期待你的到来。|I'm looking forward to your arrival.|Espero con ilusión tu llegada.
-毛|máo|hair, fur, 0.1 yuan|pelo, 10 céntimos de yuan|这只猫的毛很软。|This cat's fur is very soft.|El pelo de este gato es muy suave.
 政治|zhèngzhì|politics|política|他不喜欢谈政治。|He doesn't like to talk politics.|No le gusta hablar de política.
 朝|cháo|towards; facing|hacia; orientado a|房间朝南。|The room faces south.|La habitación da al sur.
 一旦|yídàn|once (something happens)|una vez que, en cuanto|一旦决定了就不要改。|Once you decide, don't change it.|Una vez que lo decidas, no lo cambies.
@@ -304,7 +297,6 @@
 功能|gōngnéng|function|función|这个手机有很多功能。|This phone has many functions.|Este móvil tiene muchas funciones.
 避免|bìmiǎn|to avoid|evitar|要避免犯同样的错误。|Avoid making the same mistake.|Hay que evitar cometer el mismo error.
 生产|shēngchǎn|to produce, production|producir, producción|这家工厂生产汽车。|This factory produces cars.|Esta fábrica produce coches.
-女士|nǚshì|lady, Ms.|señora|女士们，先生们，晚上好！|Ladies and gentlemen, good evening!|¡Señoras y señores, buenas noches!
 成长|chéngzhǎng|to grow up|crecer|孩子们在快乐地成长。|The children are growing up happily.|Los niños crecen felices.
 彼此|bǐcǐ|each other|mutuamente|我们彼此很了解。|We know each other well.|Nos conocemos bien.
 推荐|tuījiàn|to recommend|recomendar|你能推荐一本好书吗？|Can you recommend a good book?|¿Puedes recomendarme un buen libro?
@@ -453,7 +445,6 @@
 妇女|fùnǚ|woman, women|mujer(es)|三月八日是妇女节。|March 8 is Women's Day.|El 8 de marzo es el Día de la Mujer.
 矛盾|máodùn|contradiction, conflict|contradicción, conflicto|他们之间有矛盾。|There's conflict between them.|Hay un conflicto entre ellos.
 吻|wěn|kiss, to kiss|beso, besar|妈妈吻了一下孩子。|Mom gave the child a kiss.|La madre le dio un beso al niño.
-不好意思|bù hǎoyìsi|sorry; embarrassed|perdón; me da vergüenza|不好意思，我来晚了。|Sorry, I'm late.|Perdón, llegué tarde.
 完整|wánzhěng|complete, intact|completo, íntegro|这本书很完整。|This book is complete.|Este libro está completo.
 煮|zhǔ|to boil, to cook|hervir, cocer|我煮了一碗面。|I cooked a bowl of noodles.|Cocí un plato de fideos.
 谈判|tánpàn|negotiation, to negotiate|negociación, negociar|两家公司正在谈判。|The two companies are negotiating.|Las dos empresas están negociando.
@@ -710,7 +701,6 @@
 会计|kuàijì|accountant, accounting|contable, contabilidad|我姐姐是会计。|My older sister is an accountant.|Mi hermana mayor es contable.
 仿佛|fǎngfú|as if|como si|他仿佛什么都不知道。|He acts as if he knows nothing.|Actúa como si no supiera nada.
 漏|lòu|to leak|gotear, tener fugas|房顶漏水了。|The roof is leaking.|El techo tiene goteras.
-屋子|wūzi|room, house|habitación, casa|屋子里很暖和。|It's warm in the room.|Dentro de la casa hace calor.
 排队|páiduì|to line up, to queue|hacer cola|请大家排队上车。|Please line up to get on the bus.|Por favor, hagan cola para subir.
 应付|yìngfu|to deal with, to cope with|lidiar con, arreglárselas|我一个人应付不了。|I can't cope with it alone.|No puedo con esto yo solo.
 雾|wù|fog|niebla|今天早上雾很大。|The fog was thick this morning.|Esta mañana había mucha niebla.
@@ -873,7 +863,6 @@
 语气|yǔqì|tone (of voice)|tono (de voz)|他说话的语气很冷。|He spoke in a cold tone.|Habló con un tono frío.
 形状|xíngzhuàng|shape|forma|这块石头的形状很特别。|This stone has a special shape.|Esta piedra tiene una forma especial.
 披|pī|to drape over one's shoulders|echarse sobre los hombros|她披着一件外套。|She has a coat draped over her shoulders.|Lleva un abrigo sobre los hombros.
-学期|xuéqī|semester, term|semestre|新学期开始了。|The new semester has started.|Ha empezado el nuevo semestre.
 皇后|huánghòu|empress, queen|emperatriz, reina|皇后穿着漂亮的衣服。|The empress wore beautiful clothes.|La emperatriz llevaba ropa preciosa.
 了不起|liǎobuqǐ|amazing, extraordinary|increíble, extraordinario|你真了不起！|You're amazing!|¡Eres increíble!
 证件|zhèngjiàn|ID, certificate|documento de identidad|请出示你的证件。|Please show your ID.|Por favor, muestre su documentación.
@@ -975,7 +964,6 @@
 传染|chuánrǎn|to infect, contagious|contagiar|感冒会传染。|Colds are contagious.|El resfriado se contagia.
 分布|fēnbù|to be distributed|distribuirse|人口分布不均。|The population is unevenly distributed.|La población está distribuida de forma desigual.
 必需|bìxū|essential|imprescindible|水是生活必需品。|Water is a necessity.|El agua es imprescindible.
-卫生间|wèishēngjiān|bathroom, restroom|baño, aseo|请问卫生间在哪儿？|Excuse me, where's the restroom?|Disculpe, ¿dónde está el baño?
 递|dì|to hand over|pasar, entregar|请把盐递给我。|Please pass me the salt.|Pásame la sal, por favor.
 赞美|zànměi|to praise|elogiar, alabar|大家都赞美她的歌声。|Everyone praised her singing.|Todos elogiaron su voz.
 痒|yǎng|itchy|picar, picazón|蚊子咬了，好痒。|A mosquito bit me, it's so itchy.|Me picó un mosquito, me pica mucho.
@@ -1137,7 +1125,6 @@
 动画片|dònghuàpiàn|cartoon|dibujos animados|孩子喜欢看动画片。|Kids like watching cartoons.|A los niños les gustan los dibujos animados.
 周到|zhōudào|thoughtful, considerate|atento, esmerado|这家酒店的服务很周到。|This hotel's service is very attentive.|El servicio de este hotel es muy atento.
 操场|cāochǎng|sports ground|patio, campo deportivo|学生们在操场上跑步。|Students are running on the sports field.|Los estudiantes corren en el patio.
-难看|nánkàn|ugly|feo|这件衣服很难看。|This piece of clothing is ugly.|Esta ropa es fea.
 罐头|guàntou|can, canned food|lata, conserva|家里还有几个罐头。|There are still a few cans of food at home.|Todavía hay unas latas de conserva en casa.
 尖锐|jiānruì|sharp, pointed|agudo, afilado|他提了一个很尖锐的问题。|He asked a very pointed question.|Hizo una pregunta muy aguda.
 皮鞋|píxié|leather shoes|zapatos de cuero|他穿着一双黑皮鞋。|He's wearing black leather shoes.|Lleva unos zapatos negros de cuero.
@@ -1180,7 +1167,6 @@
 单调|dāndiào|monotonous|monótono|这样的生活太单调了。|This kind of life is too monotonous.|Esta vida es demasiado monótona.
 除夕|chúxī|New Year's Eve|Nochevieja (china)|除夕晚上全家一起吃饭。|On New Year's Eve the family eats together.|En Nochevieja la familia cena junta.
 管子|guǎnzi|tube, pipe|tubo|水从这根管子流出来。|Water flows out of this pipe.|El agua sale por este tubo.
-矿泉水|kuàngquánshuǐ|mineral water|agua mineral|来一瓶矿泉水。|A bottle of mineral water, please.|Una botella de agua mineral, por favor.
 小气|xiǎoqi|stingy, petty|tacaño|他太小气了。|He's too stingy.|Es demasiado tacaño.
 再三|zàisān|again and again|una y otra vez|妈妈再三提醒我带伞。|Mom reminded me again and again to take an umbrella.|Mi madre me recordó una y otra vez que llevara paraguas.
 不耐烦|bú nàifán|impatient|impaciente|他等得不耐烦了。|He got impatient waiting.|Se impacientó de tanto esperar.
@@ -1215,7 +1201,6 @@
 国籍|guójí|nationality|nacionalidad|你的国籍是什么？|What is your nationality?|¿Cuál es tu nacionalidad?
 敬爱|jìng'ài|respected and beloved|querido y respetado|敬爱的老师，谢谢您！|Dear teacher, thank you!|¡Querido maestro, gracias!
 空闲|kòngxián|free time, idle|tiempo libre, libre|你空闲的时候做什么？|What do you do in your free time?|¿Qué haces en tu tiempo libre?
-勺子|sháozi|spoon|cuchara|请给我一把勺子。|Please give me a spoon.|Dame una cuchara, por favor.
 能干|nénggàn|capable, competent|capaz, competente|她是一个很能干的人。|She's a very capable person.|Es una persona muy capaz.
 勤劳|qínláo|hardworking|trabajador|中国人很勤劳。|Chinese people are very hardworking.|Los chinos son muy trabajadores.
 中旬|zhōngxún|middle ten days of a month|mediados de mes|我下个月中旬回国。|I'll go back home in mid-next month.|Vuelvo a mi país a mediados del próximo mes.
@@ -1225,7 +1210,6 @@
 田野|tiányě|field, open country|campo|田野里开满了花。|The fields are full of flowers.|Los campos están llenos de flores.
 教材|jiàocái|teaching materials, textbook|material didáctico, libro de texto|这本教材很适合初学者。|This textbook suits beginners.|Este libro de texto es ideal para principiantes.
 躲藏|duǒcáng|to hide|esconderse|小猫躲藏在床下。|The kitten is hiding under the bed.|El gatito se esconde debajo de la cama.
-包子|bāozi|steamed bun|bollo al vapor|早上我吃了两个包子。|I had two steamed buns this morning.|Esta mañana comí dos bollos al vapor.
 馒头|mántou|steamed bun|panecillo al vapor|北方人常吃馒头。|Northerners often eat steamed buns.|En el norte se comen a menudo panecillos al vapor.
 书架|shūjià|bookshelf|estantería|书架上有很多书。|There are many books on the bookshelf.|Hay muchos libros en la estantería.
 煤炭|méitàn|coal|carbón|这个地区出产煤炭。|This region produces coal.|Esta región produce carbón.

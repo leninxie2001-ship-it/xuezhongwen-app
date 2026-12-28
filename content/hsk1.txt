@@ -1,0 +1,329 @@
+#问候|Greetings|Saludos
+你|nǐ|you|tú|你好！|Hello!|¡Hola!
+好|hǎo|good|bueno|今天天气很好。|The weather is good today.|Hoy hace buen tiempo.
+你好|nǐ hǎo|hello|hola|你好，我叫大卫。|Hello, my name is David.|Hola, me llamo David.
+您|nín|you (polite)|usted|您好！|Hello! (polite)|¡Hola! (formal)
+我|wǒ|I, me|yo|我是学生。|I am a student.|Soy estudiante.
+是|shì|to be|ser|他是我朋友。|He is my friend.|Él es mi amigo.
+叫|jiào|to be called|llamarse|你叫什么名字？|What's your name?|¿Cómo te llamas?
+什么|shénme|what|qué|这是什么？|What is this?|¿Qué es esto?
+名字|míngzi|name|nombre|我的名字叫大卫。|My name is David.|Me llamo David.
+再见|zàijiàn|goodbye|adiós|老师，再见！|Goodbye, teacher!|¡Adiós, profesor!
+#礼貌|Being polite|Cortesía
+谢谢|xièxie|thank you|gracias|谢谢你！|Thank you!|¡Gracias!
+不客气|bú kèqi|you're welcome|de nada|不客气！|You're welcome!|¡De nada!
+对不起|duìbuqǐ|sorry|lo siento|对不起！|Sorry!|¡Lo siento!
+没关系|méi guānxi|it doesn't matter|no pasa nada|没关系！|It's okay!|¡No pasa nada!
+没事|méishì|it's nothing, never mind|no es nada|没事，你坐吧。|It's nothing, have a seat.|No es nada, siéntate.
+请|qǐng|please; to invite|por favor; invitar|请喝水。|Please have some water.|Bebe agua, por favor.
+请问|qǐngwèn|excuse me, may I ask|disculpe, una pregunta|请问，你是老师吗？|Excuse me, are you a teacher?|Disculpe, ¿es usted profesor?
+问|wèn|to ask|preguntar|我可以问你一个问题吗？|Can I ask you a question?|¿Puedo hacerte una pregunta?
+喂|wéi|hello? (on the phone)|¿aló? (al teléfono)|喂，你好！|Hello? Hi!|¿Aló? ¡Hola!
+高兴|gāoxìng|happy|contento|今天我很高兴。|I'm happy today.|Hoy estoy contento.
+#他和她|He, she, they|Él, ella, ellos
+他|tā|he, him|él|他是医生。|He is a doctor.|Él es médico.
+她|tā|she, her|ella|她很漂亮。|She is pretty.|Ella es bonita.
+它|tā|it|ello (cosa o animal)|我有一只狗，它很小。|I have a dog; it's small.|Tengo un perro; es pequeño.
+我们|wǒmen|we, us|nosotros|我们是同学。|We are classmates.|Somos compañeros de clase.
+你们|nǐmen|you (plural)|ustedes, vosotros|你们是学生吗？|Are you students?|¿Ustedes son estudiantes?
+他们|tāmen|they (people)|ellos|他们是我的同学。|They are my classmates.|Ellos son mis compañeros de clase.
+她们|tāmen|they (all female)|ellas|她们都很漂亮。|They are all pretty.|Todas ellas son bonitas.
+它们|tāmen|they (animals, things)|ellos (animales, cosas)|我有两只猫，它们很小。|I have two cats; they are small.|Tengo dos gatos; son pequeños.
+们|men|(plural suffix for people)|(sufijo plural de personas)|同学们，上课了！|Class is starting, everyone!|¡Alumnos, empieza la clase!
+大家|dàjiā|everyone|todos|大家好！|Hello, everyone!|¡Hola a todos!
+#人|People|Personas
+人|rén|person|persona|你是哪国人？|What country are you from?|¿De qué país eres?
+谁|shéi|who|quién|她是谁？|Who is she?|¿Quién es ella?
+先生|xiānsheng|Mr., sir|señor|王先生，你好！|Hello, Mr. Wang!|¡Hola, señor Wang!
+女士|nǚshì|lady, Ms.|señora|女士们，先生们，晚上好！|Ladies and gentlemen, good evening!|¡Señoras y señores, buenas noches!
+朋友|péngyou|friend|amigo|他是我的好朋友。|He is my good friend.|Él es mi buen amigo.
+小朋友|xiǎopéngyǒu|child, kid|niño|小朋友，你几岁了？|How old are you, little one?|¿Cuántos años tienes, pequeño?
+男|nán|male|hombre, masculino|那个男老师姓王。|That male teacher is called Wang.|Ese profesor se apellida Wang.
+女|nǚ|female|mujer, femenino|我有一个女同学。|I have a female classmate.|Tengo una compañera de clase.
+男朋友|nánpéngyou|boyfriend|novio|她的男朋友是医生。|Her boyfriend is a doctor.|Su novio es médico.
+女朋友|nǚpéngyou|girlfriend|novia|他没有女朋友。|He doesn't have a girlfriend.|Él no tiene novia.
+#家人|Family|Familia
+家|jiā|home, family|casa, familia|我家在北京。|My home is in Beijing.|Mi casa está en Pekín.
+家人|jiārén|family members|familiares|我爱我的家人。|I love my family.|Quiero a mi familia.
+爸爸|bàba|dad|papá|我爸爸是医生。|My dad is a doctor.|Mi papá es médico.
+妈妈|māma|mom|mamá|妈妈在家。|Mom is at home.|Mamá está en casa.
+哥哥|gēge|older brother|hermano mayor|我哥哥在北京工作。|My older brother works in Beijing.|Mi hermano mayor trabaja en Pekín.
+姐姐|jiějie|older sister|hermana mayor|我姐姐是老师。|My older sister is a teacher.|Mi hermana mayor es profesora.
+弟弟|dìdi|younger brother|hermano menor|我弟弟八岁。|My younger brother is eight.|Mi hermano menor tiene ocho años.
+妹妹|mèimei|younger sister|hermana menor|我妹妹喜欢唱歌。|My younger sister likes singing.|A mi hermana menor le gusta cantar.
+儿子|érzi|son|hijo|她儿子三岁。|Her son is three.|Su hijo tiene tres años.
+女儿|nǚ'ér|daughter|hija|我女儿很漂亮。|My daughter is pretty.|Mi hija es bonita.
+孩子|háizi|child|niño, hijo|他们有两个孩子。|They have two children.|Tienen dos hijos.
+#数字|Numbers|Números
+零|líng|zero|cero|今天零下三度。|It's three degrees below zero today.|Hoy hace tres grados bajo cero.
+一|yī|one|uno|我有一个儿子。|I have one son.|Tengo un hijo.
+二|èr|two|dos|今天是二月一号。|Today is February 1st.|Hoy es el 1 de febrero.
+三|sān|three|tres|我家有三个人。|There are three people in my family.|En mi familia somos tres.
+四|sì|four|cuatro|我四点回家。|I go home at four.|Vuelvo a casa a las cuatro.
+五|wǔ|five|cinco|这个五块钱。|This one is five yuan.|Esto cuesta cinco yuanes.
+六|liù|six|seis|他六岁了。|He is six years old.|Él tiene seis años.
+七|qī|seven|siete|一个星期有七天。|A week has seven days.|Una semana tiene siete días.
+八|bā|eight|ocho|我八点去学校。|I go to school at eight.|Voy a la escuela a las ocho.
+九|jiǔ|nine|nueve|现在九点。|It's nine o'clock now.|Ahora son las nueve.
+十|shí|ten|diez|我有十本书。|I have ten books.|Tengo diez libros.
+#多少|How many|Cuántos
+百|bǎi|hundred|cien|这本书一百块。|This book is 100 yuan.|Este libro cuesta cien yuanes.
+千|qiān|thousand|mil|这个电脑三千块。|This computer is 3,000 yuan.|Esta computadora cuesta tres mil yuanes.
+半|bàn|half|medio, mitad|现在三点半。|It's half past three.|Son las tres y media.
+一半|yíbàn|half (of something)|la mitad|这个苹果，你吃一半吧。|Have half of this apple.|Cómete la mitad de esta manzana.
+两|liǎng|two (with measure words)|dos (con clasificador)|我有两个妹妹。|I have two younger sisters.|Tengo dos hermanas menores.
+几|jǐ|how many|cuántos|你家有几个人？|How many people are in your family?|¿Cuántas personas hay en tu familia?
+多少|duōshao|how many, how much|cuánto|你有多少钱？|How much money do you have?|¿Cuánto dinero tienes?
+第|dì|(prefix for order: first, second…)|(prefijo de orden: primero, segundo…)|今天是我第一天上班。|Today is my first day at work.|Hoy es mi primer día de trabajo.
+个|gè|(measure word)|(clasificador)|我有三个朋友。|I have three friends.|Tengo tres amigos.
+岁|suì|years old|años (de edad)|你几岁了？|How old are you?|¿Cuántos años tienes?
+口|kǒu|mouth; (measure for family members)|boca; (clasificador de personas en familia)|我家有四口人。|There are four people in my family.|En mi familia somos cuatro.
+#这和那|This and that|Esto y aquello
+这|zhè|this|este, esto|这是我的书。|This is my book.|Este es mi libro.
+那|nà|that|ese, eso|那是谁的狗？|Whose dog is that?|¿De quién es ese perro?
+哪|nǎ|which|cuál|你喜欢哪个？|Which one do you like?|¿Cuál te gusta?
+这个|zhège|this one|este, esta (con sustantivo)|这个苹果很大。|This apple is big.|Esta manzana es grande.
+那个|nàge|that one|ese, esa (con sustantivo)|那个人是谁？|Who is that person?|¿Quién es esa persona?
+哪个|nǎge|which one|cuál de ellos|哪个杯子是你的？|Which cup is yours?|¿Cuál de las tazas es la tuya?
+这些|zhèxiē|these|estos, estas|这些书都是我的。|These books are all mine.|Todos estos libros son míos.
+那些|nàxiē|those|esos, esas|那些人在做什么？|What are those people doing?|¿Qué están haciendo esas personas?
+哪些|nǎxiē|which ones|cuáles|你会写哪些汉字？|Which Chinese characters can you write?|¿Qué caracteres chinos sabes escribir?
+#这儿和那儿|Here and there|Aquí y allí
+在|zài|at, in; to be at|en; estar en|我在家。|I'm at home.|Estoy en casa.
+这里|zhèlǐ|here|aquí|这里有很多人。|There are many people here.|Aquí hay mucha gente.
+那里|nàlǐ|there|allí|他在那里工作。|He works there.|Él trabaja allí.
+哪里|nǎlǐ|where (at which place)|en qué lugar|你住在哪里？|Where do you live?|¿En qué lugar vives?
+这儿|zhèr|here (spoken)|acá|请坐这儿。|Please sit here.|Siéntese acá, por favor.
+那儿|nàr|there (spoken)|allá|你的手机在那儿。|Your phone is over there.|Tu celular está allá.
+哪儿|nǎr|where|dónde|你去哪儿？|Where are you going?|¿Adónde vas?
+这边|zhèbiān|this side, over here|este lado|洗手间在这边。|The restroom is this way.|El baño está de este lado.
+那边|nàbiān|that side, over there|aquel lado|学校在那边。|The school is over there.|La escuela está de aquel lado.
+#位置|Positions|Posiciones
+上|shàng|on, above|sobre, arriba|书在桌子上。|The book is on the table.|El libro está sobre la mesa.
+下|xià|under, below|debajo, abajo|猫在桌子下。|The cat is under the table.|El gato está debajo de la mesa.
+里|lǐ|inside|dentro|妈妈在家里。|Mom is in the house.|Mamá está dentro de casa.
+外|wài|outside|fuera|外面很冷。|It's cold outside.|Afuera hace frío.
+外边|wàibian|outside (out there)|la parte de afuera|外边很冷。|It's cold outside.|Afuera hace mucho frío.
+前|qián|front; before; ago|delante; antes; hace|三天前我去了医院。|I went to the hospital three days ago.|Hace tres días fui al hospital.
+后|hòu|after; behind|después; detrás|下课后我们去吃饭。|We'll go eat after class.|Después de clase vamos a comer.
+边|biān|side, edge|lado, borde|他坐在我这边。|He is sitting on my side.|Él está sentado de mi lado.
+来|lái|to come|venir|你来我家吗？|Are you coming to my house?|¿Vienes a mi casa?
+去|qù|to go|ir|我去学校。|I go to school.|Voy a la escuela.
+回|huí|to return|volver|我明天回北京。|I return to Beijing tomorrow.|Mañana vuelvo a Pekín.
+#小词|Little words|Palabritas
+的|de|(possessive marker)|(posesivo, "de")|她是我的老师。|She is my teacher.|Ella es mi profesora.
+了|le|(completed action)|(acción completada)|我买了一个杯子。|I bought a cup.|Compré una taza.
+吗|ma|(question particle)|(partícula de pregunta)|你好吗？|How are you?|¿Cómo estás?
+呢|ne|(what about…? particle)|(partícula "¿y…?")|我很好，你呢？|I'm fine, and you?|Estoy bien, ¿y tú?
+吧|ba|(suggestion particle)|(partícula de sugerencia)|我们走吧。|Let's go.|Vámonos.
+不|bù|not, no|no|我不喝茶。|I don't drink tea.|No tomo té.
+没有|méiyǒu|not have; did not|no tener; no (pasado)|我没有钱。|I have no money.|No tengo dinero.
+有|yǒu|to have; there is|tener; hay|我有一个女儿。|I have a daughter.|Tengo una hija.
+也|yě|also|también|我也是学生。|I'm also a student.|Yo también soy estudiante.
+都|dōu|all, both|todos|我们都是学生。|We are all students.|Todos somos estudiantes.
+和|hé|and|y|我和妈妈去商店。|Mom and I go to the shop.|Mamá y yo vamos a la tienda.
+#今天|Today|Hoy
+今天|jīntiān|today|hoy|今天星期一。|Today is Monday.|Hoy es lunes.
+明天|míngtiān|tomorrow|mañana|明天见！|See you tomorrow!|¡Hasta mañana!
+昨天|zuótiān|yesterday|ayer|昨天下雨了。|It rained yesterday.|Ayer llovió.
+天|tiān|day; sky|día; cielo|我在北京住了三天。|I stayed in Beijing for three days.|Estuve tres días en Pekín.
+日|rì|day; date (written)|día (en fechas escritas)|今天是十月一日。|Today is October 1st.|Hoy es el 1 de octubre.
+月|yuè|month|mes|一年有十二个月。|A year has twelve months.|Un año tiene doce meses.
+年|nián|year|año|我在北京住了三年。|I lived in Beijing for three years.|Viví tres años en Pekín.
+号|hào|day of the month|día (fecha)|今天几号？|What's the date today?|¿Qué día es hoy?
+今年|jīnnián|this year|este año|我今年二十岁。|I'm twenty this year.|Este año cumplo veinte.
+明年|míngnián|next year|el año que viene|我明年去中国。|I'm going to China next year.|El año que viene voy a China.
+去年|qùnián|last year|el año pasado|我去年去了中国。|I went to China last year.|El año pasado fui a China.
+#时间|Time|La hora
+现在|xiànzài|now|ahora|现在几点？|What time is it now?|¿Qué hora es?
+点|diǎn|o'clock; to order (food); a little|en punto (hora); pedir (comida); un poco|我七点吃饭。|I eat at seven.|Como a las siete.
+分|fēn|minute; point; to divide|minuto; punto; dividir|我考了九十分。|I scored ninety points.|Saqué noventa puntos.
+分钟|fēnzhōng|minute|minuto|坐出租车十分钟。|It's ten minutes by taxi.|Son diez minutos en taxi.
+小时|xiǎoshí|hour|hora|我每天学习一个小时。|I study one hour a day.|Estudio una hora al día.
+时间|shíjiān|time|tiempo|你有时间吗？|Do you have time?|¿Tienes tiempo?
+时候|shíhou|time, moment|momento|你什么时候回家？|When are you going home?|¿Cuándo vuelves a casa?
+星期|xīngqī|week|semana|星期六我不工作。|I don't work on Saturday.|No trabajo los sábados.
+星期日|xīngqīrì|Sunday (written)|domingo (escrito)|星期日商店不开门。|The shop doesn't open on Sunday.|La tienda no abre el domingo.
+星期天|xīngqītiān|Sunday|domingo|星期天我在家休息。|I rest at home on Sunday.|El domingo descanso en casa.
+#一天|Parts of the day|El día
+早上|zǎoshang|early morning|mañana (temprano)|早上好！|Good morning!|¡Buenos días!
+上午|shàngwǔ|morning|mañana (antes del mediodía)|我上午工作。|I work in the morning.|Trabajo por la mañana.
+中午|zhōngwǔ|noon|mediodía|中午我们去吃饭。|At noon we go eat.|Al mediodía vamos a comer.
+下午|xiàwǔ|afternoon|tarde|下午我去商店。|In the afternoon I go to the shop.|Por la tarde voy a la tienda.
+晚上|wǎnshang|evening, night|noche|晚上我们去看电影。|We're going to a movie tonight.|Esta noche vamos al cine.
+白天|báitiān|daytime|de día|他白天上班，晚上学习。|He works in the daytime and studies at night.|Trabaja de día y estudia de noche.
+早|zǎo|early; good morning|temprano; buenos días|你今天来得真早！|You're here so early today!|¡Qué temprano llegaste hoy!
+晚|wǎn|late|tarde (no temprano)|太晚了，我们回家吧。|It's too late, let's go home.|Ya es muy tarde, vamos a casa.
+起床|qǐchuáng|to get up|levantarse|我七点起床。|I get up at seven.|Me levanto a las siete.
+睡觉|shuìjiào|to sleep|dormir|我十点睡觉。|I go to bed at ten.|Me acuesto a las diez.
+睡|shuì|to sleep, to be asleep|dormir, estar dormido|孩子睡了。|The child is asleep.|El niño ya está dormido.
+#吃饭|Meals|Las comidas
+吃|chī|to eat|comer|我想吃米饭。|I want to eat rice.|Quiero comer arroz.
+饭|fàn|meal, food|comida|饭做好了，来吃吧！|The food is ready, come and eat!|¡La comida está lista, ven a comer!
+早饭|zǎofàn|breakfast|desayuno|我早饭吃鸡蛋和面包。|I have eggs and bread for breakfast.|Desayuno huevos y pan.
+午饭|wǔfàn|lunch|almuerzo|我们一起吃午饭吧。|Let's have lunch together.|Almorcemos juntos.
+晚饭|wǎnfàn|dinner|cena|晚饭你想吃什么？|What do you want for dinner?|¿Qué quieres cenar?
+做饭|zuòfàn|to cook|cocinar|爸爸在家做饭。|Dad is cooking at home.|Papá está cocinando en casa.
+菜|cài|dish, vegetable|plato, verdura|我喜欢中国菜。|I like Chinese food.|Me gusta la comida china.
+好吃|hǎochī|delicious|rico, sabroso|妈妈做的菜很好吃。|Mom's cooking is delicious.|La comida de mamá es muy rica.
+米饭|mǐfàn|cooked rice|arroz|我吃米饭。|I eat rice.|Como arroz.
+面条儿|miàntiáor|noodles|fideos|我妈妈做的面条儿很好吃。|My mom's noodles are delicious.|Los fideos de mi mamá son muy ricos.
+#吃喝|Food and drink|Comida y bebida
+喝|hē|to drink|beber|你喝茶吗？|Do you drink tea?|¿Tomas té?
+水|shuǐ|water|agua|我想喝水。|I want to drink water.|Quiero beber agua.
+茶|chá|tea|té|请喝茶。|Please have some tea.|Tome té, por favor.
+牛奶|niúnǎi|milk|leche|孩子每天喝牛奶。|The child drinks milk every day.|El niño toma leche todos los días.
+水果|shuǐguǒ|fruit|fruta|你喜欢吃什么水果？|What fruit do you like?|¿Qué fruta te gusta?
+苹果|píngguǒ|apple|manzana|我买了三个苹果。|I bought three apples.|Compré tres manzanas.
+鸡蛋|jīdàn|egg|huevo|我早上吃两个鸡蛋。|I eat two eggs in the morning.|Como dos huevos por la mañana.
+面包|miànbāo|bread|pan|我早上吃面包。|I eat bread in the morning.|Por la mañana como pan.
+饺子|jiǎozi|dumpling|empanadilla china (jiaozi)|春节我们吃饺子。|We eat dumplings at Spring Festival.|En Año Nuevo chino comemos jiaozi.
+包子|bāozi|steamed bun|bollo al vapor|早上我吃了两个包子。|I had two steamed buns this morning.|Esta mañana comí dos bollos al vapor.
+杯子|bēizi|cup, glass|taza, vaso|这是我的杯子。|This is my cup.|Esta es mi taza.
+#买东西|Shopping|De compras
+买|mǎi|to buy|comprar|我想买衣服。|I want to buy clothes.|Quiero comprar ropa.
+卖|mài|to sell|vender|这个商店卖水果。|This shop sells fruit.|Esta tienda vende fruta.
+钱|qián|money|dinero|这个多少钱？|How much is this?|¿Cuánto cuesta esto?
+块|kuài|yuan (money)|yuan|十块钱。|Ten yuan.|Diez yuanes.
+元|yuán|yuan (formal)|yuan (formal)|一共五十元。|Fifty yuan in total.|Son cincuenta yuanes en total.
+贵|guì|expensive|caro|这个手机太贵了。|This phone is too expensive.|Este teléfono es demasiado caro.
+便宜|piányi|cheap|barato|这件衣服很便宜。|This piece of clothing is cheap.|Esta prenda es barata.
+东西|dōngxi|thing, stuff|cosa|你买什么东西？|What are you buying?|¿Qué cosas compras?
+商店|shāngdiàn|shop, store|tienda|商店在学校前面。|The shop is in front of the school.|La tienda está delante de la escuela.
+店|diàn|shop, store (in names)|local, tienda|这家店的衣服很便宜。|The clothes in this shop are cheap.|La ropa de este local es barata.
+超市|chāoshì|supermarket|supermercado|我去超市买东西。|I'm going to the supermarket to shop.|Voy al supermercado a comprar.
+#衣服|Clothes and amounts|Ropa y cantidades
+衣服|yīfu|clothes|ropa|这些衣服很漂亮。|These clothes are pretty.|Esta ropa es bonita.
+穿|chuān|to wear|llevar puesto, vestir|今天很冷，多穿点儿。|It's cold today, wear more.|Hoy hace frío, abrígate más.
+件|jiàn|(measure word for clothes, matters)|(clasificador de ropa, asuntos)|我买了一件衣服。|I bought a piece of clothing.|Compré una prenda.
+本|běn|(measure word for books)|(clasificador de libros)|我买了一本书。|I bought a book.|Compré un libro.
+只|zhī|(measure word for animals); (zhǐ) only|(clasificador de animales); (zhǐ) solo|我家有两只猫。|We have two cats at home.|En mi casa tenemos dos gatos.
+些|xiē|some|algunos|我想买一些水果。|I want to buy some fruit.|Quiero comprar algo de fruta.
+一些|yìxiē|some, a few|unos, unas|我买了一些水果。|I bought some fruit.|Compré unas frutas.
+有些|yǒuxiē|some (of them)|algunos (de ellos)|有些人不喜欢喝茶。|Some people don't like tea.|A algunas personas no les gusta el té.
+有的|yǒude|some… (others…)|unos… (otros…)|有的同学喜欢唱歌，有的喜欢看书。|Some classmates like singing, others like reading.|A unos compañeros les gusta cantar; a otros, leer.
+一点儿|yìdiǎnr|a little, a bit|un poco|我会说一点儿中文。|I can speak a little Chinese.|Hablo un poco de chino.
+有点儿|yǒudiǎnr|somewhat, a bit (too)|algo, un tanto|今天有点儿冷。|It's a bit cold today.|Hoy hace algo de frío.
+#学校|School|La escuela
+学校|xuéxiào|school|escuela|我在学校学习汉语。|I study Chinese at school.|Estudio chino en la escuela.
+学生|xuésheng|student|estudiante|我们是学生。|We are students.|Somos estudiantes.
+老师|lǎoshī|teacher|profesor|老师，你好！|Hello, teacher!|¡Hola, profesor!
+同学|tóngxué|classmate|compañero de clase|他是我的同学。|He is my classmate.|Él es mi compañero de clase.
+小学|xiǎoxué|elementary school|escuela primaria|小学在我家前面。|The elementary school is in front of my house.|La primaria está enfrente de mi casa.
+小学生|xiǎoxuéshēng|elementary school student|alumno de primaria|我弟弟是小学生。|My little brother is in elementary school.|Mi hermano menor es alumno de primaria.
+中学|zhōngxué|middle school, high school|escuela secundaria|我女儿上中学了。|My daughter goes to middle school now.|Mi hija ya va a la secundaria.
+中学生|zhōngxuéshēng|middle school student|alumno de secundaria|这些中学生都会说中文。|These middle school students can all speak Chinese.|Todos estos alumnos de secundaria hablan chino.
+大学|dàxué|university|universidad|他在大学学习中文。|He studies Chinese at university.|Él estudia chino en la universidad.
+大学生|dàxuéshēng|university student|estudiante universitario|我姐姐是大学生。|My older sister is a university student.|Mi hermana mayor es universitaria.
+#上课|In class|En clase
+课|kè|class, lesson|clase, lección|今天有三节课。|There are three classes today.|Hoy hay tres clases.
+上课|shàngkè|to have class|tener clase|我们九点上课。|We have class at nine.|Tenemos clase a las nueve.
+下课|xiàkè|to finish class|salir de clase|你几点下课？|What time does your class end?|¿A qué hora sales de clase?
+上学|shàngxué|to go to school|ir a la escuela|我儿子坐车上学。|My son goes to school by car.|Mi hijo va a la escuela en coche.
+学|xué|to learn|aprender|我想学做中国菜。|I want to learn to cook Chinese food.|Quiero aprender a cocinar comida china.
+学习|xuéxí|to study|estudiar|我学习汉语。|I study Chinese.|Estudio chino.
+读|dú|to read aloud|leer en voz alta|请读这个字。|Please read this character.|Por favor, lee este carácter.
+读书|dúshū|to read books; to study|leer libros; estudiar|他喜欢在家读书。|He likes reading at home.|Le gusta leer en casa.
+书|shū|book|libro|这本书很好。|This book is good.|Este libro es bueno.
+书店|shūdiàn|bookstore|librería|我在书店买了一本书。|I bought a book at the bookstore.|Compré un libro en la librería.
+#中文|Chinese|El chino
+中国|Zhōngguó|China|China|我想去中国。|I want to go to China.|Quiero ir a China.
+中文|Zhōngwén|Chinese (language)|chino (idioma)|你会写中文吗？|Can you write Chinese?|¿Sabes escribir chino?
+汉语|Hànyǔ|Chinese language|idioma chino|我喜欢汉语。|I like Chinese.|Me gusta el chino.
+汉字|Hànzì|Chinese character|carácter chino|这个汉字很难写。|This character is hard to write.|Este carácter chino es difícil de escribir.
+国|guó|country|país|你是哪国人？|What country are you from?|¿De qué país eres?
+字|zì|character|carácter|这个字怎么读？|How do you read this character?|¿Cómo se lee este carácter?
+写|xiě|to write|escribir|我会写我的名字。|I can write my name.|Sé escribir mi nombre.
+说|shuō|to speak, to say|hablar, decir|你会说汉语吗？|Can you speak Chinese?|¿Sabes hablar chino?
+说话|shuōhuà|to talk|conversar, hablar|上课的时候不要说话。|Don't talk during class.|No hablen durante la clase.
+听|tīng|to listen|escuchar|请听老师说。|Please listen to the teacher.|Por favor, escucha al profesor.
+听见|tīngjiàn|to hear|oír|你听见了吗？|Did you hear it?|¿Lo oíste?
+#工作|Work|El trabajo
+工作|gōngzuò|work; to work|trabajo; trabajar|你在哪儿工作？|Where do you work?|¿Dónde trabajas?
+公司|gōngsī|company|empresa|他在一家大公司工作。|He works at a big company.|Trabaja en una gran empresa.
+上班|shàngbān|to go to work|ir a trabajar|你几点上班？|What time do you start work?|¿A qué hora entras a trabajar?
+下班|xiàbān|to get off work|salir del trabajo|爸爸六点下班。|Dad gets off work at six.|Papá sale del trabajo a las seis.
+忙|máng|busy|ocupado|我这个星期很忙。|I'm busy this week.|Esta semana estoy ocupado.
+休息|xiūxi|to rest|descansar|你累了，休息一下吧。|You're tired, take a rest.|Estás cansado, descansa un poco.
+事|shì|matter, thing to do|asunto|你有什么事？|What is it you need?|¿Qué asunto te trae?
+问题|wèntí|question; problem|pregunta; problema|没问题！|No problem!|¡No hay problema!
+给|gěi|to give; for, to|dar; para, a|请给我一本书。|Please give me a book.|Dame un libro, por favor.
+找|zhǎo|to look for|buscar|你在找什么？|What are you looking for?|¿Qué estás buscando?
+#看病|At the doctor|En el médico
+医生|yīshēng|doctor|médico|她妈妈是医生。|Her mom is a doctor.|Su mamá es médica.
+医院|yīyuàn|hospital|hospital|医院在哪儿？|Where is the hospital?|¿Dónde está el hospital?
+病|bìng|illness; to be ill|enfermedad; enfermar|他病了，今天没来。|He's ill, so he didn't come today.|Está enfermo; hoy no vino.
+生病|shēngbìng|to get sick|enfermarse|他生病了，没来上课。|He got sick and didn't come to class.|Se enfermó y no vino a clase.
+看病|kànbìng|to see a doctor|ir al médico|我下午去医院看病。|I'm going to see a doctor this afternoon.|Esta tarde voy al médico.
+看|kàn|to look, to read|mirar, leer|我在看书。|I'm reading a book.|Estoy leyendo un libro.
+看见|kànjiàn|to see|ver|你看见我的猫了吗？|Did you see my cat?|¿Viste a mi gato?
+见|jiàn|to see, to meet|ver (a alguien)|我们明天见！|See you tomorrow!|¡Nos vemos mañana!
+觉得|juéde|to think, to feel|creer, sentir|我觉得这个很好。|I think this is good.|Creo que esto está bien.
+一下|yíxià|(briefly, after a verb)|un momento (tras un verbo)|请等一下。|Please wait a moment.|Espera un momento, por favor.
+#交通|Getting around|Transporte
+车|chē|car, vehicle|coche, vehículo|他的车是新的。|His car is new.|Su coche es nuevo.
+开|kāi|to open; to drive|abrir; conducir|商店九点开。|The shop opens at nine.|La tienda abre a las nueve.
+开车|kāichē|to drive a car|conducir, manejar|我不会开车。|I can't drive.|No sé conducir.
+出租车|chūzūchē|taxi|taxi|我们坐出租车去。|We'll go by taxi.|Vamos en taxi.
+火车|huǒchē|train|tren|我们坐火车去北京。|We're going to Beijing by train.|Vamos a Pekín en tren.
+飞机|fēijī|airplane|avión|我坐飞机去中国。|I fly to China.|Voy a China en avión.
+坐|zuò|to sit; to ride|sentarse; ir en|请坐！|Please sit down!|¡Siéntese, por favor!
+到|dào|to arrive; to|llegar; hasta|我到家了。|I've arrived home.|Ya llegué a casa.
+住|zhù|to live|vivir|你住在哪儿？|Where do you live?|¿Dónde vives?
+#家里|At home|En casa
+房间|fángjiān|room|habitación|我的房间很小。|My room is small.|Mi habitación es pequeña.
+桌子|zhuōzi|table|mesa|桌子上有一个杯子。|There is a cup on the table.|Hay una taza en la mesa.
+椅子|yǐzi|chair|silla|请坐在椅子上。|Please sit on the chair.|Siéntate en la silla, por favor.
+电视|diànshì|television|televisión|爸爸在看电视。|Dad is watching TV.|Papá está viendo la tele.
+电脑|diànnǎo|computer|computadora|我的电脑在桌子上。|My computer is on the table.|Mi computadora está en la mesa.
+电话|diànhuà|telephone; phone call|teléfono; llamada|你的电话是多少？|What's your phone number?|¿Cuál es tu número de teléfono?
+打电话|dǎ diànhuà|to make a phone call|llamar por teléfono|我给妈妈打电话。|I call my mom.|Llamo a mi mamá.
+手机|shǒujī|mobile phone|teléfono móvil|我的手机在哪儿？|Where's my phone?|¿Dónde está mi teléfono?
+猫|māo|cat|gato|那是我的猫。|That is my cat.|Ese es mi gato.
+狗|gǒu|dog|perro|我喜欢狗。|I like dogs.|Me gustan los perros.
+#玩|Having fun|Diversión
+玩|wán|to play, to have fun|jugar, divertirse|孩子们在外面玩。|The children are playing outside.|Los niños juegan afuera.
+电影|diànyǐng|movie|película|明天我们去看电影。|Tomorrow we're going to the movies.|Mañana vamos al cine.
+电影院|diànyǐngyuàn|movie theater|cine|电影院在商店后面。|The movie theater is behind the shop.|El cine está detrás de la tienda.
+唱|chàng|to sing|cantar|她唱得很好听。|She sings beautifully.|Ella canta muy bien.
+歌|gē|song|canción|我喜欢这个歌。|I like this song.|Me gusta esta canción.
+好听|hǎotīng|nice to listen to|agradable de oír|这个歌真好听！|This song sounds great!|¡Qué bonita suena esta canción!
+好看|hǎokàn|good-looking; good (film, book)|bonito, interesante de ver|这个电影很好看。|This movie is really good.|Esta película es muy buena.
+好玩儿|hǎowánr|fun|divertido|这个游戏很好玩儿。|This game is fun.|Este juego es divertido.
+喜欢|xǐhuan|to like|gustar|我喜欢看电影。|I like watching movies.|Me gusta ver películas.
+爱|ài|to love|amar, querer|我爱妈妈。|I love Mom.|Quiero a mamá.
+#天气|Weather|El tiempo
+天气|tiānqì|weather|tiempo, clima|明天天气怎么样？|How's the weather tomorrow?|¿Qué tiempo hará mañana?
+冷|lěng|cold|frío|今天很冷。|It's cold today.|Hoy hace frío.
+热|rè|hot|calor, caliente|今天太热了！|It's too hot today!|¡Hoy hace demasiado calor!
+雨|yǔ|rain|lluvia|昨天的雨很大。|The rain was heavy yesterday.|Ayer la lluvia fue muy fuerte.
+下雨|xià yǔ|to rain|llover|明天会下雨。|It will rain tomorrow.|Mañana lloverá.
+雪|xuě|snow|nieve|北京下雪了。|It's snowing in Beijing.|Está nevando en Pekín.
+很|hěn|very|muy|我很高兴。|I'm very happy.|Estoy muy contento.
+太|tài|too, very|demasiado|太好了！|Great!|¡Genial!
+非常|fēicháng|very, extremely|muy, sumamente|这个菜非常好吃。|This dish is very tasty.|Este plato está muy rico.
+真|zhēn|really|realmente, de verdad|你的汉语真好！|Your Chinese is really good!|¡Tu chino es muy bueno!
+#怎么样|Describing|Describir
+大|dà|big|grande|这个商店很大。|This shop is big.|Esta tienda es grande.
+小|xiǎo|small|pequeño|我的猫很小。|My cat is small.|Mi gato es pequeño.
+多|duō|many, much|mucho|商店里人很多。|There are many people in the shop.|Hay mucha gente en la tienda.
+少|shǎo|few, little|poco|今天人很少。|There are few people today.|Hoy hay poca gente.
+新|xīn|new|nuevo|这是我的新手机。|This is my new phone.|Este es mi teléfono nuevo.
+漂亮|piàoliang|pretty|bonito|你的衣服很漂亮。|Your clothes are pretty.|Tu ropa es bonita.
+怎么|zěnme|how|cómo|你怎么去学校？|How do you get to school?|¿Cómo vas a la escuela?
+怎么样|zěnmeyàng|how about, how is|qué tal|这个怎么样？|How about this one?|¿Qué tal este?
+对|duì|correct; towards; to|correcto; hacia; para|你说得对。|You're right.|Tienes razón.
+饭店|fàndiàn|restaurant, hotel|restaurante, hotel|我们去饭店吃饭。|We go to a restaurant to eat.|Vamos a comer a un restaurante.
+#想做什么|Wants and abilities|Deseos y capacidades
+想|xiǎng|to want; to think|querer; pensar|我想去北京。|I want to go to Beijing.|Quiero ir a Pekín.
+要|yào|to want; will; need to|querer; ir a; tener que|我要一杯咖啡。|I want a cup of coffee.|Quiero un café.
+不要|búyào|don't; not want|no (hagas algo); no querer|不要在这儿打电话。|Don't make phone calls here.|No llames por teléfono aquí.
+会|huì|can, know how to|saber hacer|我会做中国菜。|I can cook Chinese food.|Sé cocinar comida china.
+能|néng|can, be able to|poder|你明天能来吗？|Can you come tomorrow?|¿Puedes venir mañana?
+可以|kěyǐ|can, may|poder (permiso)|我可以坐这儿吗？|May I sit here?|¿Puedo sentarme aquí?
+知道|zhīdào|to know|saber|我不知道。|I don't know.|No lo sé.
+认识|rènshi|to know (someone)|conocer|认识你很高兴。|Nice to meet you.|Encantado de conocerte.
+做|zuò|to do, to make|hacer|你在做什么？|What are you doing?|¿Qué estás haciendo?
+再|zài|again|otra vez|请再说一遍。|Please say it again.|Por favor, dilo otra vez.
+还|hái|still; also; (huán) to give back|todavía; también; (huán) devolver|他还在睡觉。|He's still sleeping.|Todavía está durmiendo.
+正在|zhèngzài|in the middle of (doing)|estar (haciendo)|我正在吃饭。|I'm eating right now.|Estoy comiendo ahora.

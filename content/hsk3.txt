@@ -1,22 +1,48 @@
-啊|a|(exclamation particle)|(partícula exclamativa)|今天天气真好啊！|What nice weather today!|¡Qué buen tiempo hace hoy!
+为|wèi|for|para, por|为我们的友谊干杯！|To our friendship!|¡Por nuestra amistad!
+向|xiàng|towards|hacia|向左走。|Go to the left.|Ve hacia la izquierda.
+张|zhāng|(measure word for flat things)|(clasificador para cosas planas)|请给我一张纸。|Please give me a sheet of paper.|Dame una hoja de papel, por favor.
+女人|nǚrén|woman|mujer|那个女人是医生。|That woman is a doctor.|Esa mujer es médica.
+男人|nánrén|man|hombre|那个男人是谁？|Who is that man?|¿Quién es ese hombre?
+帮助|bāngzhù|to help; help|ayudar; ayuda|谢谢你的帮助。|Thanks for your help.|Gracias por tu ayuda.
+欢迎|huānyíng|welcome|bienvenido; dar la bienvenida|欢迎你来我家！|Welcome to my home!|¡Bienvenido a mi casa!
+回答|huídá|to answer|responder|请回答我的问题。|Please answer my question.|Por favor, responde mi pregunta.
+船|chuán|boat, ship|barco|我们坐船去。|We'll go by boat.|Vamos en barco.
+报纸|bàozhǐ|newspaper|periódico|爸爸每天看报纸。|Dad reads the newspaper every day.|Papá lee el periódico todos los días.
+春天|chūntiān|spring|primavera|春天来了，花都开了。|Spring is here and the flowers are out.|Llegó la primavera y florecieron las flores.
+夏天|xiàtiān|summer|verano|这里的夏天很热。|Summers here are hot.|Aquí los veranos son calurosos.
+秋天|qiūtiān|autumn|otoño|秋天是旅游的好季节。|Autumn is a good season for travel.|El otoño es buena época para viajar.
+冬天|dōngtiān|winter|invierno|北京的冬天很冷。|Winters in Beijing are cold.|Los inviernos en Pekín son fríos.
+四季|sìjì|the four seasons|las cuatro estaciones|这个城市四季都很漂亮。|This city is beautiful in all four seasons.|Esta ciudad es bonita en las cuatro estaciones.
+季|jì|season (in compounds)|temporada|一年有四季。|There are four seasons in a year.|El año tiene cuatro estaciones.
+风|fēng|wind|viento|今天风很大。|It's very windy today.|Hoy hace mucho viento.
+雨衣|yǔyī|raincoat|impermeable|下雨了，穿上雨衣吧。|It's raining, put on your raincoat.|Está lloviendo, ponte el impermeable.
+海|hǎi|sea|mar|我家离海很近。|My home is close to the sea.|Mi casa está cerca del mar.
+山|shān|mountain|montaña|这座山很高。|This mountain is very high.|Esta montaña es muy alta.
+自行车|zìxíngchē|bicycle|bicicleta|我骑自行车上学。|I ride my bike to school.|Voy a la escuela en bicicleta.
+公斤|gōngjīn|kilogram|kilogramo|我买了两公斤苹果。|I bought two kilos of apples.|Compré dos kilos de manzanas.
+西瓜|xīguā|watermelon|sandía|夏天我喜欢吃西瓜。|In summer I like eating watermelon.|En verano me gusta comer sandía.
 把|bǎ|(object marker)|(marcador de objeto)|请把门关上。|Please close the door.|Por favor, cierra la puerta.
 被|bèi|(passive marker)|(marcador pasivo)|我的自行车被偷了。|My bike was stolen.|Me robaron la bicicleta.
-自己|zìjǐ|oneself|uno mismo|我自己做饭。|I cook for myself.|Cocino yo mismo.
 用|yòng|to use|usar|我可以用你的电脑吗？|Can I use your computer?|¿Puedo usar tu computadora?
 如果|rúguǒ|if|si|如果下雨，我们就不去了。|If it rains, we won't go.|Si llueve, no iremos.
 又|yòu|again; both…and|otra vez; tanto…como|他又迟到了。|He's late again.|Llegó tarde otra vez.
-只|zhǐ|only|solo|我只有十块钱。|I only have ten yuan.|Solo tengo diez yuanes.
 更|gèng|even more|aún más|今天比昨天更冷。|Today is even colder than yesterday.|Hoy hace aún más frío que ayer.
 需要|xūyào|to need|necesitar|你需要帮助吗？|Do you need help?|¿Necesitas ayuda?
-地|de|(adverb particle)|(partícula adverbial)|他高兴地笑了。|He smiled happily.|Él sonrió contento.
+冰|bīng|ice|hielo|我想喝水，不要冰。|I'd like water, no ice.|Quiero agua sin hielo.
+草地|cǎodì|lawn, grassland|césped, prado|孩子们在草地上玩。|The children are playing on the grass.|Los niños juegan en el césped.
+北|běi|north|norte|一直往北走。|Keep going north.|Sigue derecho hacia el norte.
+东北|dōngběi|northeast|noreste|他老家在东北。|His hometown is in the northeast.|Su tierra natal está en el noreste.
+东南|dōngnán|southeast|sureste|公园在城市的东南边。|The park is in the southeast of the city.|El parque está al sureste de la ciudad.
+西北|xīběi|northwest|noroeste|西北的冬天风很大。|Winters in the northwest are windy.|En el noroeste los inviernos son ventosos.
+西南|xīnán|southwest|suroeste|我想去中国西南旅游。|I want to travel in southwest China.|Quiero viajar por el suroeste de China.
+南方|nánfāng|the south|el sur|南方人喜欢吃米饭。|Southerners like to eat rice.|A la gente del sur le gusta el arroz.
+东方|dōngfāng|the east; the East|el este; Oriente|太阳从东方出来了。|The sun has come up in the east.|El sol salió por el este.
+西方|xīfāng|the west; the West|el oeste; Occidente|他对西方文化很感兴趣。|He is very interested in Western culture.|Le interesa mucho la cultura occidental.
 才|cái|only then; just|recién, solo entonces|他十点才起床。|He didn't get up until ten.|No se levantó hasta las diez.
-跟|gēn|with; to follow|con; seguir|我跟朋友一起去。|I'm going with a friend.|Voy con un amigo.
 像|xiàng|to resemble; like|parecerse; como|她很像她妈妈。|She looks a lot like her mom.|Se parece mucho a su mamá.
-还是|háishi|or (in questions); still|o (en preguntas); todavía|你喝茶还是咖啡？|Tea or coffee?|¿Té o café?
 认为|rènwéi|to think, to believe|creer, opinar|我认为他是对的。|I think he's right.|Creo que tiene razón.
 应该|yīnggāi|should|deber|你应该多休息。|You should rest more.|Deberías descansar más.
 带|dài|to bring, to take|llevar, traer|别忘了带伞。|Don't forget to bring an umbrella.|No olvides llevar paraguas.
-位|wèi|(polite measure word for people)|(clasificador cortés de personas)|这位是王老师。|This is Teacher Wang.|Este es el profesor Wang.
 种|zhǒng|kind, type|tipo, clase|你喜欢哪种水果？|What kind of fruit do you like?|¿Qué tipo de fruta te gusta?
 发现|fāxiàn|to discover, to notice|descubrir, darse cuenta|我发现他不在家。|I noticed he wasn't home.|Me di cuenta de que no estaba en casa.
 一定|yídìng|surely, must|seguro, sin falta|你一定要来！|You must come!|¡Tienes que venir sin falta!
@@ -32,26 +58,28 @@
 其他|qítā|other|otro|其他人都走了。|Everyone else has left.|Los demás ya se fueron.
 比赛|bǐsài|competition, match|competencia, partido|明天有足球比赛。|There's a soccer match tomorrow.|Mañana hay partido de fútbol.
 然后|ránhòu|then, afterwards|luego, después|先吃饭，然后看电视。|Eat first, then watch TV.|Primero come, luego ve la tele.
+前天|qiántiān|the day before yesterday|anteayer|我前天才回来。|I only got back the day before yesterday.|Regresé apenas anteayer.
+后天|hòutiān|the day after tomorrow|pasado mañana|后天是我的生日。|The day after tomorrow is my birthday.|Pasado mañana es mi cumpleaños.
+前年|qiánnián|the year before last|hace dos años|他们前年结婚了。|They got married the year before last.|Se casaron hace dos años.
+后年|hòunián|the year after next|dentro de dos años|我后年大学毕业。|I graduate from college the year after next.|Me gradúo dentro de dos años.
+新年|xīnnián|New Year|Año Nuevo|新年快乐！|Happy New Year!|¡Feliz Año Nuevo!
+过节|guòjié|to celebrate a holiday|celebrar una fiesta|你们家怎么过节？|How does your family celebrate the holidays?|¿Cómo celebran las fiestas en tu casa?
+工作日|gōngzuòrì|workday|día laborable|银行工作日九点开门。|The bank opens at nine on workdays.|El banco abre a las nueve los días laborables.
+半天|bàntiān|half a day; a long time|medio día; mucho rato|我等了你半天。|I waited ages for you.|Te esperé un buen rato.
+放假|fàngjià|to have a holiday|tener vacaciones|我们学校下周放假。|Our school breaks up next week.|Mi escuela tiene vacaciones la próxima semana.
+假期|jiàqī|vacation period|periodo de vacaciones|假期你打算去哪儿？|Where do you plan to go on vacation?|¿Adónde piensas ir en las vacaciones?
 担心|dānxīn|to worry|preocuparse|别担心，没问题。|Don't worry, it's fine.|No te preocupes, no pasa nada.
-条|tiáo|(measure for long thin things)|(clasificador de cosas largas)|这条河很长。|This river is long.|Este río es largo.
 放|fàng|to put|poner|把书放在桌子上。|Put the book on the table.|Pon el libro en la mesa.
-拿|ná|to take, to hold|tomar, llevar|请帮我拿一下。|Please hold this for me.|Ayúdame a sostener esto.
-为什么|wèishénme|why|por qué|你为什么不来？|Why aren't you coming?|¿Por qué no vienes?
 先|xiān|first|primero|你先走吧。|You go first.|Ve tú primero.
 关系|guānxì|relationship|relación|他们的关系很好。|They get along well.|Tienen una buena relación.
-出现|chūxiàn|to appear|aparecer|问题出现了。|A problem came up.|Surgió un problema.
 了解|liǎojiě|to understand, to know well|conocer bien, entender|我很了解他。|I know him well.|Lo conozco bien.
-过去|guòqù|the past; to go over|el pasado; pasar|过去的事情就别想了。|Don't dwell on the past.|No pienses en lo que ya pasó.
 参加|cānjiā|to take part in|participar en|我想参加比赛。|I want to take part in the competition.|Quiero participar en la competencia.
 国家|guójiā|country|país|你去过几个国家？|How many countries have you been to?|¿Cuántos países has visitado?
 决定|juédìng|to decide|decidir|我决定去中国学习。|I've decided to study in China.|Decidí estudiar en China.
-分|fēn|minute; point; to divide|minuto; punto; dividir|我考了九十分。|I scored ninety points.|Saqué noventa puntos.
 选择|xuǎnzé|to choose; choice|elegir; elección|你选择哪个？|Which one do you choose?|¿Cuál eliges?
 或者|huòzhě|or|o|明天或者后天都可以。|Tomorrow or the day after is fine.|Mañana o pasado mañana, cualquiera está bien.
 机会|jīhuì|opportunity|oportunidad|这是一个好机会。|This is a good opportunity.|Es una buena oportunidad.
 别人|biérén|other people|los demás|不要告诉别人。|Don't tell anyone else.|No se lo digas a nadie.
-站|zhàn|to stand; station|estar de pie; estación|下一站是北京站。|The next stop is Beijing Station.|La próxima parada es la estación de Pekín.
-使|shǐ|to make, to cause|hacer que|这个消息使他很高兴。|This news made him happy.|La noticia lo puso contento.
 其实|qíshí|actually|en realidad|其实我不喜欢咖啡。|Actually, I don't like coffee.|En realidad, no me gusta el café.
 以后|yǐhòu|after; in the future|después; en el futuro|以后我想当老师。|In the future I want to be a teacher.|En el futuro quiero ser profesor.
 要求|yāoqiú|to request; requirement|exigir; requisito|老师要求我们每天复习。|The teacher asks us to review every day.|El profesor nos pide repasar cada día.
@@ -59,9 +87,17 @@
 当然|dāngrán|of course|por supuesto|当然可以！|Of course!|¡Claro que sí!
 接|jiē|to pick up; to receive|recoger; recibir|我去机场接你。|I'll pick you up at the airport.|Te recojo en el aeropuerto.
 相信|xiāngxìn|to believe|creer|我相信你。|I believe you.|Te creo.
-花|huā|flower; to spend|flor; gastar|我花了很多钱。|I spent a lot of money.|Gasté mucho dinero.
-虽然|suīrán|although|aunque|虽然很累，但是很高兴。|Though tired, I'm happy.|Aunque estoy cansado, estoy contento.
 解决|jiějué|to solve|resolver|这个问题很难解决。|This problem is hard to solve.|Este problema es difícil de resolver.
+休假|xiūjià|to take time off|tomarse unos días libres|经理这周休假。|The manager is on leave this week.|El gerente está de vacaciones esta semana.
+好久|hǎojiǔ|a long time|mucho tiempo|好久不见！|Long time no see!|¡Cuánto tiempo sin verte!
+不久|bùjiǔ|not long, soon|poco tiempo, pronto|他来中国不久。|He hasn't been in China long.|Hace poco que llegó a China.
+直到|zhídào|until|hasta (que)|他直到十二点才睡觉。|He didn't go to bed until twelve.|No se acostó hasta las doce.
+晚点|wǎndiǎn|to be late (train, plane)|llegar con retraso (tren, avión)|飞机晚点了一个小时。|The plane was an hour late.|El avión llegó con una hora de retraso.
+刚|gāng|just, only just|acabar de|我刚到家。|I just got home.|Acabo de llegar a casa.
+街|jiē|street|calle|这条街上有很多饭馆。|There are many restaurants on this street.|En esta calle hay muchos restaurantes.
+马路|mǎlù|road|carretera, avenida|过马路的时候要小心。|Be careful when crossing the road.|Ten cuidado al cruzar la calle.
+路口|lùkǒu|intersection|cruce, esquina|在前面的路口往左走。|Turn left at the next intersection.|En el próximo cruce, gira a la izquierda.
+路边|lùbiān|roadside|borde de la calle|车停在路边了。|The car is parked by the roadside.|El coche está estacionado al borde de la calle.
 关于|guānyú|about, concerning|sobre, acerca de|这是一本关于中国的书。|This is a book about China.|Es un libro sobre China.
 完成|wánchéng|to complete|completar|我完成作业了。|I've finished my homework.|Terminé la tarea.
 结束|jiéshù|to end|terminar|会议结束了。|The meeting is over.|La reunión terminó.
@@ -72,8 +108,17 @@
 难|nán|difficult|difícil|汉语不太难。|Chinese isn't too hard.|El chino no es tan difícil.
 注意|zhùyì|to pay attention|prestar atención|请注意安全。|Please be careful.|Por favor, tenga cuidado.
 讲|jiǎng|to speak, to explain|hablar, explicar|老师讲得很清楚。|The teacher explains clearly.|El profesor explica con claridad.
+红绿灯|hónglǜdēng|traffic light|semáforo|到红绿灯那儿往右走。|Turn right at the traffic light.|En el semáforo, gira a la derecha.
+小区|xiǎoqū|residential compound|conjunto residencial|我们小区很安静。|Our residential compound is quiet.|Nuestro conjunto residencial es tranquilo.
+外地|wàidì|another part of the country|otra parte del país|他在外地工作。|He works in another part of the country.|Trabaja en otra parte del país.
+地点|dìdiǎn|place, venue|lugar, sede|开会的地点换了。|The meeting place has changed.|Cambió el lugar de la reunión.
+市|shì|city, municipality|ciudad, municipio|我住在上海市。|I live in the city of Shanghai.|Vivo en la ciudad de Shanghái.
+汽车|qìchē|automobile|automóvil|路上汽车很多。|There are lots of cars on the road.|Hay muchos automóviles en la calle.
+高铁|gāotiě|high-speed train|tren de alta velocidad|坐高铁去上海很快。|Going to Shanghai by high-speed train is quick.|Ir a Shanghái en tren de alta velocidad es rápido.
+检票|jiǎnpiào|to check tickets|revisar los boletos|我们的车开始检票了。|They've started checking tickets for our train.|Ya empezaron a revisar los boletos de nuestro tren.
+游客|yóukè|tourist|turista|夏天这里游客很多。|There are many tourists here in summer.|En verano hay muchos turistas aquí.
+行李|xíngli|luggage|equipaje|你的行李太多了。|You have too much luggage.|Llevas demasiado equipaje.
 离开|líkāi|to leave|irse, salir de|他昨天离开北京了。|He left Beijing yesterday.|Se fue de Pekín ayer.
-万|wàn|ten thousand|diez mil|这个城市有一百万人。|This city has a million people.|Esta ciudad tiene un millón de habitantes.
 以为|yǐwéi|to think (mistakenly)|creer (erróneamente)|我以为你走了。|I thought you'd left.|Pensé que te habías ido.
 越|yuè|the more…|cuanto más…|雨越下越大。|The rain is getting heavier.|La lluvia es cada vez más fuerte.
 城市|chéngshì|city|ciudad|上海是一个大城市。|Shanghai is a big city.|Shanghái es una gran ciudad.
@@ -85,7 +130,6 @@
 换|huàn|to change, to exchange|cambiar|我想换一件衣服。|I want to change my clothes.|Quiero cambiarme de ropa.
 终于|zhōngyú|finally|por fin|我终于找到了！|I finally found it!|¡Por fin lo encontré!
 脸|liǎn|face|cara|她的脸红了。|Her face turned red.|Se le puso la cara roja.
-口|kǒu|mouth; (measure for family members)|boca; (clasificador de personas en familia)|我家有四口人。|There are four people in my family.|En mi familia somos cuatro.
 除了|chúle|besides, except|además de, excepto|除了他，大家都来了。|Everyone came except him.|Vinieron todos menos él.
 总是|zǒngshì|always|siempre|他总是很忙。|He's always busy.|Siempre está ocupado.
 双|shuāng|pair|par|我买了一双鞋。|I bought a pair of shoes.|Compré un par de zapatos.
@@ -94,16 +138,22 @@
 检查|jiǎnchá|to check, to examine|revisar, examinar|医生给我检查身体。|The doctor gives me a checkup.|El médico me hace un chequeo.
 米|mǐ|meter; rice|metro; arroz|他身高一米八。|He's 1.8 meters tall.|Mide un metro ochenta.
 容易|róngyì|easy|fácil|这个题很容易。|This question is easy.|Esta pregunta es fácil.
+箱子|xiāngzi|suitcase, box|maleta, caja|这个箱子很重。|This suitcase is heavy.|Esta maleta pesa mucho.
+相机|xiàngjī|camera|cámara|我想买一个新相机。|I want to buy a new camera.|Quiero comprar una cámara nueva.
+拍照|pāizhào|to take photos|sacar fotos|这里可以拍照吗？|Can I take photos here?|¿Se pueden sacar fotos aquí?
+照相|zhàoxiàng|to have one's picture taken|tomarse una foto|我们一起照相吧！|Let's take a picture together!|¡Tomémonos una foto juntos!
+照|zhào|to shine; to take (a photo)|iluminar; tomar (una foto)|这张照片是谁照的？|Who took this photo?|¿Quién tomó esta foto?
+动物园|dòngwùyuán|zoo|zoológico|星期天我们去动物园。|We're going to the zoo on Sunday.|El domingo vamos al zoológico.
+大熊猫|dàxióngmāo|giant panda|panda gigante|大熊猫喜欢吃竹子。|Giant pandas like eating bamboo.|A los pandas gigantes les gusta el bambú.
+鸡|jī|chicken|pollo, gallina|奶奶家有五只鸡。|Grandma has five chickens.|Mi abuela tiene cinco gallinas.
+牛|niú|cow, ox|vaca, buey|草地上有几头牛。|There are a few cows on the grass.|Hay unas vacas en el prado.
+羊|yáng|sheep, goat|oveja, cabra|山上有很多羊。|There are many sheep on the mountain.|Hay muchas ovejas en la montaña.
 明白|míngbai|to understand; clear|entender; claro|我明白了。|I understand now.|Ya entiendo.
 根据|gēnjù|according to|según|根据天气预报，明天下雨。|According to the forecast, it'll rain tomorrow.|Según el pronóstico, mañana lloverá.
-记得|jìde|to remember|recordar|你还记得我吗？|Do you still remember me?|¿Todavía te acuerdas de mí?
 辆|liàng|(measure word for vehicles)|(clasificador de vehículos)|我有一辆自行车。|I have a bicycle.|Tengo una bicicleta.
 简单|jiǎndān|simple|sencillo|这个问题很简单。|This question is simple.|Esta pregunta es sencilla.
-半|bàn|half|medio, mitad|现在三点半。|It's half past three.|Son las tres y media.
 愿意|yuànyì|to be willing|estar dispuesto|你愿意帮我吗？|Are you willing to help me?|¿Estás dispuesto a ayudarme?
 音乐|yīnyuè|music|música|我喜欢听音乐。|I like listening to music.|Me gusta escuchar música.
-包|bāo|bag; to wrap|bolsa; envolver|我的包在椅子上。|My bag is on the chair.|Mi bolsa está en la silla.
-楼|lóu|building; floor|edificio; piso|我住在三号楼。|I live in building 3.|Vivo en el edificio 3.
 清楚|qīngchu|clear|claro|我听得很清楚。|I can hear clearly.|Lo oigo con claridad.
 照片|zhàopiàn|photo|foto|这张照片很漂亮。|This photo is beautiful.|Esta foto es muy bonita.
 银行|yínháng|bank|banco|银行几点开门？|When does the bank open?|¿A qué hora abre el banco?
@@ -113,43 +163,53 @@
 新闻|xīnwén|news|noticias|我每天看新闻。|I watch the news every day.|Veo las noticias todos los días.
 声音|shēngyīn|sound, voice|sonido, voz|她的声音很好听。|Her voice is lovely.|Tiene una voz muy bonita.
 马上|mǎshàng|immediately|enseguida|我马上回来。|I'll be right back.|Vuelvo enseguida.
-表示|biǎoshì|to express, to show|expresar, mostrar|我表示感谢。|I'd like to express my thanks.|Quiero expresar mi agradecimiento.
 经过|jīngguò|to pass by; through|pasar por; a través de|我每天经过这个公园。|I pass this park every day.|Paso por este parque todos los días.
 历史|lìshǐ|history|historia|中国的历史很长。|China's history is long.|La historia de China es muy larga.
 哭|kū|to cry|llorar|孩子为什么哭？|Why is the child crying?|¿Por qué llora el niño?
-敢|gǎn|to dare|atreverse|我不敢一个人去。|I don't dare go alone.|No me atrevo a ir solo.
 会议|huìyì|meeting|reunión|下午有一个会议。|There's a meeting this afternoon.|Esta tarde hay una reunión.
-经常|jīngcháng|often|a menudo|我经常去图书馆。|I often go to the library.|Voy a menudo a la biblioteca.
-低|dī|low|bajo|今天温度很低。|The temperature is low today.|Hoy la temperatura es baja.
 节目|jiémù|program, show|programa|这个电视节目很有意思。|This TV show is interesting.|Este programa de televisión es interesante.
+养|yǎng|to raise, to keep (animals)|criar, tener (animales)|我想养一只小狗。|I want to have a puppy.|Quiero tener un perrito.
+开花|kāihuā|to bloom|florecer|这棵树春天开花。|This tree blooms in spring.|Este árbol florece en primavera.
+园|yuán|garden, park (in compounds)|jardín, parque (en compuestos)|孩子们在园里看花。|The children are looking at flowers in the garden.|Los niños miran las flores en el jardín.
+班级|bānjí|class (in school)|grupo escolar, clase|我们班级有三十个学生。|Our class has thirty students.|Nuestro grupo tiene treinta alumnos.
+初中|chūzhōng|junior high school|secundaria básica|我妹妹在上初中。|My younger sister is in junior high.|Mi hermana menor está en la secundaria.
+校园|xiàoyuán|campus|campus|我们的校园又大又漂亮。|Our campus is big and beautiful.|Nuestro campus es grande y bonito.
+课本|kèběn|textbook|libro de texto|我忘带课本了。|I forgot to bring my textbook.|Olvidé traer el libro de texto.
+课文|kèwén|text of a lesson|texto de la lección|请大家读一遍课文。|Everyone, please read the text once.|Lean todos el texto una vez, por favor.
+笔记|bǐjì|notes|apuntes|上课要认真记笔记。|Take careful notes in class.|En clase hay que tomar bien los apuntes.
+句|jù|(measure word for sentences)|(clasificador de frases)|我只会说几句中文。|I can only say a few sentences in Chinese.|Solo sé decir unas frases en chino.
 健康|jiànkāng|healthy; health|sano; salud|祝你身体健康！|Wishing you good health!|¡Te deseo buena salud!
-作用|zuòyòng|effect, function|efecto, función|这个药有什么作用？|What does this medicine do?|¿Para qué sirve esta medicina?
 西|xī|west|oeste|太阳从西边下去。|The sun sets in the west.|El sol se pone por el oeste.
 差|chà|poor (quality); to lack|malo; faltar|现在差五分八点。|It's five to eight.|Son las ocho menos cinco.
 结婚|jiéhūn|to get married|casarse|他们去年结婚了。|They got married last year.|Se casaron el año pasado.
 短|duǎn|short (length)|corto|这条裤子太短了。|These pants are too short.|Estos pantalones son demasiado cortos.
 同意|tóngyì|to agree|estar de acuerdo|我同意你的看法。|I agree with you.|Estoy de acuerdo contigo.
-教|jiāo|to teach|enseñar|她教我们汉语。|She teaches us Chinese.|Ella nos enseña chino.
 几乎|jīhū|almost|casi|我几乎每天都跑步。|I run almost every day.|Corro casi todos los días.
 附近|fùjìn|nearby|cerca, alrededores|附近有银行吗？|Is there a bank nearby?|¿Hay un banco cerca?
 认真|rènzhēn|serious, conscientious|serio, aplicado|她工作很认真。|She works conscientiously.|Trabaja con mucha seriedad.
 脚|jiǎo|foot|pie|我的脚很疼。|My foot hurts.|Me duele el pie.
+外语|wàiyǔ|foreign language|lengua extranjera|你会说几门外语？|How many foreign languages do you speak?|¿Cuántas lenguas extranjeras hablas?
+留学生|liúxuéshēng|international student|estudiante extranjero|我们班有三个留学生。|There are three international students in our class.|En la clase hay tres estudiantes extranjeros.
+男生|nánshēng|male student, boy|alumno, chico|我们班男生比女生多。|Our class has more boys than girls.|En mi clase hay más chicos que chicas.
+女生|nǚshēng|female student, girl|alumna, chica|那个女生唱歌很好听。|That girl sings beautifully.|Esa chica canta muy bien.
+放学|fàngxué|to get out of school|salir de la escuela|孩子们四点放学。|The children get out of school at four.|Los niños salen de la escuela a las cuatro.
+难题|nántí|hard problem|problema difícil|这是一个难题。|This is a hard problem.|Este es un problema difícil.
+练|liàn|to practice (a skill)|ejercitar, practicar|我每天练半小时汉字。|I practice characters for half an hour a day.|Practico caracteres media hora al día.
+记|jì|to remember; to write down|memorizar; anotar|请把这个号码记下来。|Please write down this number.|Anota este número, por favor.
+认得|rènde|to recognize|reconocer|你还认得我吗？|Do you still recognize me?|¿Todavía me reconoces?
+懂得|dǒngde|to understand, to know|comprender|他很懂得照顾别人。|He really knows how to look after others.|Él sabe muy bien cuidar a los demás.
 主要|zhǔyào|main|principal|这是主要的问题。|This is the main problem.|Este es el problema principal.
 遇到|yùdào|to run into|encontrarse con|我在路上遇到了老师。|I ran into my teacher on the way.|Me encontré con el profesor en el camino.
 年轻|niánqīng|young|joven|她很年轻。|She's very young.|Ella es muy joven.
 久|jiǔ|long (time)|mucho tiempo|好久不见！|Long time no see!|¡Cuánto tiempo sin verte!
-画|huà|to draw; painting|dibujar; pintura|她画得很好。|She draws very well.|Ella dibuja muy bien.
 表演|biǎoyǎn|to perform; show|actuar; espectáculo|孩子们的表演很好。|The children's show was great.|La actuación de los niños fue muy buena.
 关|guān|to close; to turn off|cerrar; apagar|请关上窗户。|Please close the window.|Cierra la ventana, por favor.
 刚才|gāngcái|just now|hace un momento|刚才谁来了？|Who came just now?|¿Quién vino hace un momento?
 办公室|bàngōngshì|office|oficina|老师在办公室。|The teacher is in the office.|El profesor está en la oficina.
 环境|huánjìng|environment|ambiente, entorno|这里的环境很好。|The environment here is nice.|El entorno aquí es muy bueno.
 关心|guānxīn|to care about|preocuparse por|谢谢你的关心。|Thanks for your concern.|Gracias por preocuparte.
-祝|zhù|to wish|desear|祝你生日快乐！|Happy birthday to you!|¡Te deseo feliz cumpleaños!
 层|céng|floor, layer|piso, capa|我住在五层。|I live on the fifth floor.|Vivo en el quinto piso.
 腿|tuǐ|leg|pierna|跑步以后腿很疼。|My legs hurt after running.|Después de correr me duelen las piernas.
-班|bān|class (group of students)|clase, grupo|我们班有二十个学生。|Our class has twenty students.|Nuestra clase tiene veinte estudiantes.
-坏|huài|bad; broken|malo; roto|我的手机坏了。|My phone is broken.|Mi teléfono se rompió.
 一边|yìbiān|while (doing two things)|mientras|他一边吃饭一边看电视。|He watches TV while eating.|Ve la tele mientras come.
 鞋|xié|shoe|zapato|这双鞋太小了。|These shoes are too small.|Estos zapatos son demasiado pequeños.
 习惯|xíguàn|habit; to be used to|costumbre; acostumbrarse|我习惯早起。|I'm used to getting up early.|Estoy acostumbrado a madrugar.
@@ -158,8 +218,17 @@
 忘记|wàngjì|to forget|olvidar|我忘记他的名字了。|I forgot his name.|Olvidé su nombre.
 打算|dǎsuan|to plan|planear|你周末打算做什么？|What are you planning to do this weekend?|¿Qué piensas hacer el fin de semana?
 极|jí|extremely|sumamente|这个菜好吃极了！|This dish is extremely tasty!|¡Este plato está riquísimo!
+得到|dédào|to get, to obtain|obtener|她得到了一个好机会。|She got a good opportunity.|Ella obtuvo una buena oportunidad.
+得分|défēn|to score; score|marcar puntos; puntuación|这次比赛谁得分最高？|Who scored highest in this match?|¿Quién obtuvo la mayor puntuación en este partido?
+球场|qiúchǎng|court, ball field|cancha|学校有两个球场。|The school has two courts.|La escuela tiene dos canchas.
+体育馆|tǐyùguǎn|gym, sports hall|gimnasio, pabellón deportivo|我们在体育馆打篮球。|We play basketball in the gym.|Jugamos baloncesto en el gimnasio.
+运动会|yùndònghuì|sports meet|competencia deportiva|学校下周开运动会。|The school is holding a sports meet next week.|La próxima semana la escuela celebra una competencia deportiva.
+运动员|yùndòngyuán|athlete|deportista|他是有名的运动员。|He's a famous athlete.|Es un deportista famoso.
+跳|tiào|to jump|saltar|他跳得很高。|He jumps very high.|Él salta muy alto.
+爬|pá|to climb; to crawl|trepar; gatear|小猫爬到树上去了。|The kitten climbed up the tree.|El gatito trepó al árbol.
+员|yuán|member, staff (suffix)|miembro, empleado (sufijo)|这家商店要找两名店员。|This shop is looking for two clerks.|Esta tienda busca dos dependientes.
+大人|dàren|adult|adulto|大人和小孩儿都喜欢这个节目。|Both adults and children like this show.|Este programa gusta a adultos y a niños.
 小心|xiǎoxīn|careful; be careful|cuidado; tener cuidado|小心，车来了！|Careful, a car's coming!|¡Cuidado, viene un coche!
-举行|jǔxíng|to hold (an event)|celebrar (un evento)|比赛在下午举行。|The match is held in the afternoon.|El partido se celebra por la tarde.
 动物|dòngwù|animal|animal|你喜欢什么动物？|What animals do you like?|¿Qué animales te gustan?
 饿|è|hungry|hambriento|我饿了，我们吃饭吧。|I'm hungry, let's eat.|Tengo hambre, vamos a comer.
 树|shù|tree|árbol|公园里有很多树。|There are many trees in the park.|Hay muchos árboles en el parque.
@@ -168,11 +237,9 @@
 东|dōng|east|este|太阳从东边出来。|The sun rises in the east.|El sol sale por el este.
 头发|tóufa|hair (on the head)|pelo, cabello|她的头发是黑色的。|Her hair is black.|Tiene el pelo negro.
 害怕|hàipà|to be afraid|tener miedo|我害怕狗。|I'm afraid of dogs.|Les tengo miedo a los perros.
-鸟|niǎo|bird|pájaro|树上有一只鸟。|There's a bird in the tree.|Hay un pájaro en el árbol.
 蓝|lán|blue|azul|天很蓝。|The sky is very blue.|El cielo está muy azul.
 照顾|zhàogù|to take care of|cuidar|她在家照顾孩子。|She takes care of the kids at home.|Ella cuida a los niños en casa.
 文化|wénhuà|culture|cultura|我对中国文化很感兴趣。|I'm interested in Chinese culture.|Me interesa la cultura china.
-疼|téng|to hurt, painful|doler|我头疼。|I have a headache.|Me duele la cabeza.
 奇怪|qíguài|strange|raro, extraño|这件事很奇怪。|This is strange.|Esto es muy raro.
 礼物|lǐwù|gift|regalo|这是给你的礼物。|This is a gift for you.|Este es un regalo para ti.
 南|nán|south|sur|我家在城市的南边。|My home is in the south of the city.|Mi casa está al sur de la ciudad.
@@ -180,30 +247,43 @@
 满意|mǎnyì|satisfied|satisfecho|你对成绩满意吗？|Are you satisfied with your grades?|¿Estás satisfecho con tus notas?
 旧|jiù|old (not new)|viejo, usado|这件衣服很旧了。|This piece of clothing is old.|Esta ropa ya está vieja.
 司机|sījī|driver|conductor, chofer|出租车司机很热情。|The taxi driver is friendly.|El taxista es muy amable.
-黄|huáng|yellow|amarillo|香蕉是黄色的。|Bananas are yellow.|Los plátanos son amarillos.
 经理|jīnglǐ|manager|gerente|他是我们公司的经理。|He's our company's manager.|Es el gerente de nuestra empresa.
+老人|lǎorén|elderly person|persona mayor|请给老人让个座。|Please give your seat to the elderly.|Cede el asiento a las personas mayores.
+名人|míngrén|famous person|celebridad|他现在是名人了。|He's a celebrity now.|Ahora es una celebridad.
+画家|huàjiā|painter|pintor|我爷爷是画家。|My grandfather is a painter.|Mi abuelo es pintor.
+爱人|àiren|husband or wife|cónyuge|他爱人是护士。|His wife is a nurse.|Su esposa es enfermera.
+夫妻|fūqī|husband and wife|matrimonio, esposos|他们夫妻都是老师。|The couple are both teachers.|Los dos esposos son profesores.
+姐妹|jiěmèi|sisters|hermanas|她们姐妹长得很像。|The sisters look very alike.|Las hermanas se parecen mucho.
+病人|bìngrén|patient|paciente|医生正在看病人。|The doctor is seeing a patient.|El médico está atendiendo a un paciente.
+住院|zhùyuàn|to be hospitalized|estar hospitalizado|奶奶住院了。|Grandma is in the hospital.|La abuela está hospitalizada.
+出院|chūyuàn|to leave the hospital|recibir el alta|他明天就能出院了。|He can leave the hospital tomorrow.|Mañana ya le dan el alta.
+身边|shēnbiān|at one's side|al lado de uno|他身边有很多朋友。|He has many friends around him.|Tiene muchos amigos a su lado.
 兴趣|xìngqù|interest|interés|你对什么有兴趣？|What are you interested in?|¿Qué te interesa?
-帮忙|bāngmáng|to help (out)|echar una mano|你能帮我一个忙吗？|Can you do me a favor?|¿Me puedes hacer un favor?
-电子|diànzǐ|electronic|electrónico|我写电子邮件给你。|I'll write you an email.|Te escribo un correo electrónico.
 见面|jiànmiàn|to meet|verse, encontrarse|我们明天见面吧。|Let's meet tomorrow.|Veámonos mañana.
 成绩|chéngjì|grade, result|nota, resultado|他的考试成绩很好。|His exam results are good.|Sus notas del examen son buenas.
 中间|zhōngjiān|middle|en medio|他坐在我们中间。|He sits between us.|Se sienta entre nosotros.
 聪明|cōngming|clever|inteligente|这个孩子很聪明。|This child is very clever.|Este niño es muy inteligente.
-多么|duōme|how (very)|qué (tan)|这里多么漂亮啊！|How beautiful it is here!|¡Qué bonito es esto!
 灯|dēng|lamp, light|lámpara, luz|请把灯关了。|Please turn off the light.|Apaga la luz, por favor.
 太阳|tàiyáng|sun|sol|太阳出来了。|The sun has come out.|Salió el sol.
 方便|fāngbiàn|convenient|conveniente|坐地铁很方便。|Taking the subway is convenient.|Ir en metro es muy práctico.
 糖|táng|sugar; candy|azúcar; caramelo|咖啡里要放糖吗？|Do you want sugar in your coffee?|¿Le pongo azúcar al café?
-相同|xiāngtóng|the same|igual|我们的爱好相同。|We have the same hobbies.|Tenemos los mismos pasatiempos.
 生气|shēngqì|to be angry|enojarse|妈妈生气了。|Mom is angry.|Mamá se enojó.
+身高|shēngāo|height (of a person)|estatura|你身高多少？|How tall are you?|¿Cuál es tu estatura?
+心里|xīnlǐ|in one's heart|en el fondo, por dentro|他心里很难过。|He is sad inside.|Por dentro está muy triste.
+牙|yá|tooth|diente|我牙疼，要去看医生。|My tooth hurts; I need to see a dentist.|Me duele un diente, tengo que ir al dentista.
+牙刷|yáshuā|toothbrush|cepillo de dientes|我忘了带牙刷。|I forgot to bring my toothbrush.|Olvidé traer el cepillo de dientes.
+上衣|shàngyī|top, jacket|prenda superior, chaqueta|这件上衣很适合你。|This top suits you well.|Esta chaqueta te queda muy bien.
+大衣|dàyī|overcoat|abrigo|外面冷，穿上大衣吧。|It's cold out, put on your coat.|Afuera hace frío, ponte el abrigo.
+短裤|duǎnkù|shorts|pantalones cortos|夏天我常穿短裤。|I often wear shorts in summer.|En verano suelo usar pantalones cortos.
+大小|dàxiǎo|size|tamaño|这双鞋大小正合适。|These shoes are just the right size.|Estos zapatos son del tamaño justo.
+黄色|huángsè|yellow (color)|color amarillo|秋天树叶变成了黄色。|The leaves turned yellow in autumn.|En otoño las hojas se pusieron amarillas.
+房子|fángzi|house|casa (edificio)|他们买了新房子。|They bought a new house.|Compraron una casa nueva.
 公园|gōngyuán|park|parque|我们去公园散步吧。|Let's take a walk in the park.|Vamos a pasear al parque.
 热情|rèqíng|warm, enthusiastic|cálido, entusiasta|这里的人很热情。|People here are very warm.|La gente aquí es muy cálida.
-一会儿|yíhuìr|a moment|un rato|请等一会儿。|Please wait a moment.|Espera un momento, por favor.
 骑|qí|to ride|montar|我骑自行车去学校。|I ride a bike to school.|Voy a la escuela en bicicleta.
 河|hé|river|río|河边有很多树。|There are many trees by the river.|Hay muchos árboles junto al río.
 搬|bān|to move (house, objects)|mudarse; trasladar|我们下个月搬家。|We're moving next month.|Nos mudamos el mes que viene.
 同事|tóngshì|colleague|colega|他是我的同事。|He's my colleague.|Es mi colega.
-舒服|shūfu|comfortable|cómodo|这把椅子很舒服。|This chair is comfortable.|Esta silla es cómoda.
 体育|tǐyù|sports, physical education|deporte, educación física|我喜欢上体育课。|I like PE class.|Me gusta la clase de educación física.
 角|jiǎo|corner; 0.1 yuan|esquina; diez céntimos|一块五角。|One yuan fifty.|Un yuan con cincuenta.
 胖|pàng|fat, chubby|gordo|我最近胖了。|I've put on weight lately.|Últimamente engordé.
@@ -214,49 +294,53 @@
 安静|ānjìng|quiet|tranquilo, silencioso|图书馆里很安静。|It's quiet in the library.|En la biblioteca hay silencio.
 作业|zuòyè|homework|tarea|我还没做完作业。|I haven't finished my homework yet.|Todavía no terminé la tarea.
 瘦|shòu|thin|delgado|她比以前瘦了。|She's thinner than before.|Está más delgada que antes.
-绿|lǜ|green|verde|春天树都绿了。|In spring the trees turn green.|En primavera los árboles se ponen verdes.
 啤酒|píjiǔ|beer|cerveza|他喜欢喝啤酒。|He likes drinking beer.|Le gusta tomar cerveza.
 蛋糕|dàngāo|cake|pastel|生日蛋糕很好吃。|The birthday cake is delicious.|El pastel de cumpleaños está rico.
 新鲜|xīnxiān|fresh|fresco|这些水果很新鲜。|This fruit is fresh.|Esta fruta está fresca.
 难过|nánguò|sad|triste|别难过了。|Don't be sad.|No estés triste.
+搬家|bānjiā|to move house|mudarse|我们下个月搬家。|We're moving next month.|Nos mudamos el mes que viene.
+楼梯|lóutī|stairs|escalera|电梯坏了，我们走楼梯吧。|The elevator is broken, let's take the stairs.|El ascensor no funciona, usemos la escalera.
+室|shì|room (in compounds)|sala (en compuestos)|请不要在室内抽烟。|Please don't smoke indoors.|No fume en la sala, por favor.
+电|diàn|electricity; battery power|electricidad; batería|我的手机没电了。|My phone is out of battery.|Mi celular se quedó sin batería.
+电子书|diànzǐshū|e-book|libro electrónico|我在地铁上看电子书。|I read e-books on the subway.|Leo libros electrónicos en el metro.
+耳机|ěrjī|headphones|audífonos|他戴着耳机听音乐。|He's listening to music with headphones on.|Escucha música con audífonos.
+开机|kāijī|to turn on (a device)|encender (un aparato)|我的电脑不能开机了。|My computer won't turn on.|Mi computadora no enciende.
+关机|guānjī|to turn off (a device)|apagar (un aparato)|看电影前请关机。|Please turn off your phone before the movie.|Apague el teléfono antes de la película.
+邮件|yóujiàn|e-mail; mail|correo (mensaje)|我给经理发了一封邮件。|I sent the manager an e-mail.|Le envié un correo al gerente.
+邮箱|yóuxiāng|mailbox; e-mail address|buzón; dirección de correo|请告诉我你的邮箱。|Please tell me your e-mail address.|Dime tu dirección de correo, por favor.
 客人|kèrén|guest|invitado|今天家里有客人。|We have guests at home today.|Hoy tenemos invitados en casa.
-奶奶|nǎinai|grandma (father's mother)|abuela (paterna)|奶奶在家做饭。|Grandma is cooking at home.|La abuela cocina en casa.
 碗|wǎn|bowl|tazón|我吃了两碗米饭。|I ate two bowls of rice.|Comí dos tazones de arroz.
 数学|shùxué|mathematics|matemáticas|我数学考得很好。|I did well on my math test.|Me fue bien en el examen de matemáticas.
-地铁|dìtiě|subway|metro|我坐地铁上班。|I take the subway to work.|Voy al trabajo en metro.
 刷|shuā|to brush|cepillar|睡觉前要刷牙。|Brush your teeth before bed.|Hay que cepillarse los dientes antes de dormir.
-厨房|chúfáng|kitchen|cocina|妈妈在厨房做饭。|Mom is cooking in the kitchen.|Mamá cocina en la cocina.
 练习|liànxí|to practice; exercise|practicar; ejercicio|我每天练习说汉语。|I practise speaking Chinese daily.|Practico chino todos los días.
-爷爷|yéye|grandpa (father's father)|abuelo (paterno)|爷爷每天早上锻炼。|Grandpa exercises every morning.|El abuelo hace ejercicio cada mañana.
-云|yún|cloud|nube|天上有很多云。|There are many clouds in the sky.|Hay muchas nubes en el cielo.
 邻居|línjū|neighbor|vecino|我的邻居很热情。|My neighbor is very friendly.|Mi vecino es muy amable.
 校长|xiàozhǎng|principal|director (de escuela)|校长在开会。|The principal is in a meeting.|El director está en una reunión.
 花园|huāyuán|garden|jardín|我家有一个小花园。|My home has a small garden.|Mi casa tiene un pequeño jardín.
 耳朵|ěrduo|ear|oreja|兔子的耳朵很长。|A rabbit's ears are long.|Las orejas del conejo son largas.
 节日|jiérì|festival, holiday|fiesta, festividad|春节是中国最大的节日。|Spring Festival is China's biggest holiday.|El Año Nuevo chino es la mayor fiesta de China.
-鼻子|bízi|nose|nariz|大象的鼻子很长。|An elephant's nose is long.|La trompa del elefante es larga.
+封|fēng|(measure word for letters)|(clasificador de cartas)|桌子上有一封信。|There is a letter on the table.|Hay una carta en la mesa.
+纸|zhǐ|paper|papel|请给我一张纸。|Please give me a sheet of paper.|Dame una hoja de papel, por favor.
+卡|kǎ|card|tarjeta|我的卡丢了。|I lost my card.|Perdí mi tarjeta.
+银行卡|yínhángkǎ|bank card|tarjeta bancaria|可以用银行卡吗？|Can I use a bank card?|¿Puedo usar una tarjeta bancaria?
+名单|míngdān|name list|lista de nombres|名单上没有我的名字。|My name isn't on the list.|Mi nombre no está en la lista.
+外卖|wàimài|takeout, food delivery|comida a domicilio|今天不想做饭，叫外卖吧。|I don't feel like cooking today, let's order in.|Hoy no quiero cocinar, pidamos comida a domicilio.
+方便面|fāngbiànmiàn|instant noodles|fideos instantáneos|晚上我吃了方便面。|I had instant noodles in the evening.|Por la noche comí fideos instantáneos.
+冰激凌|bīngjīlíng|ice cream|helado|孩子们都爱吃冰激凌。|Children all love ice cream.|A todos los niños les encanta el helado.
+酒|jiǔ|alcohol, liquor|alcohol, licor|开车不能喝酒。|You can't drink alcohol and drive.|Si conduces, no puedes beber alcohol.
+斤|jīn|half a kilogram|medio kilo|我要两斤苹果。|I'd like a kilo of apples.|Quiero un kilo de manzanas.
 叔叔|shūshu|uncle|tío|叔叔给我买了礼物。|My uncle bought me a gift.|Mi tío me compró un regalo.
 洗澡|xǐzǎo|to take a bath/shower|bañarse, ducharse|我每天晚上洗澡。|I shower every evening.|Me ducho todas las noches.
 地图|dìtú|map|mapa|你有北京地图吗？|Do you have a map of Beijing?|¿Tienes un mapa de Pekín?
-帽子|màozi|hat|sombrero, gorra|你的帽子很好看。|Your hat looks nice.|Tu gorra se ve bien.
-街道|jiēdào|street|calle|这条街道很干净。|This street is clean.|Esta calle está limpia.
 感冒|gǎnmào|to catch a cold; cold|resfriarse; resfriado|我感冒了。|I caught a cold.|Me resfrié.
 迟到|chídào|to be late|llegar tarde|对不起，我迟到了。|Sorry, I'm late.|Perdón, llegué tarde.
 刻|kè|quarter (hour)|cuarto (de hora)|现在八点一刻。|It's a quarter past eight.|Son las ocho y cuarto.
 锻炼|duànliàn|to exercise|hacer ejercicio|我每天锻炼身体。|I exercise every day.|Hago ejercicio todos los días.
-裤子|kùzi|pants, trousers|pantalones|这条裤子很好看。|These pants look nice.|Estos pantalones se ven bien.
-夏|xià|summer|verano|夏天很热。|Summer is hot.|El verano es caluroso.
 图书馆|túshūguǎn|library|biblioteca|我在图书馆看书。|I'm reading in the library.|Leo en la biblioteca.
 电梯|diàntī|elevator|ascensor|我们坐电梯上去吧。|Let's take the elevator up.|Subamos en ascensor.
 刮|guā|to blow (wind); to scrape|soplar (viento); raspar|外面刮大风。|It's very windy outside.|Afuera sopla un viento fuerte.
 矮|ǎi|short (height)|bajo (de estatura)|我比哥哥矮。|I'm shorter than my brother.|Soy más bajo que mi hermano.
-眼镜|yǎnjìng|glasses|gafas, lentes|我的眼镜在哪儿？|Where are my glasses?|¿Dónde están mis lentes?
-上网|shàngwǎng|to go online|conectarse a internet|我每天上网一个小时。|I'm online an hour a day.|Me conecto a internet una hora al día.
-春|chūn|spring|primavera|春天来了。|Spring is here.|Llegó la primavera.
-面包|miànbāo|bread|pan|我早上吃面包。|I eat bread in the morning.|Por la mañana como pan.
 冰箱|bīngxiāng|refrigerator|refrigerador|牛奶在冰箱里。|The milk is in the fridge.|La leche está en el refrigerador.
 阿姨|āyí|aunt (auntie)|tía (señora)|阿姨，您好！|Hello, auntie!|¡Hola, señora!
-超市|chāoshì|supermarket|supermercado|我去超市买东西。|I'm going to the supermarket to shop.|Voy al supermercado a comprar.
 着急|zháojí|anxious, in a hurry|preocupado, apurado|别着急，慢慢来。|Don't rush, take your time.|No te apures, con calma.
 季节|jìjié|season|estación (del año)|你最喜欢哪个季节？|Which season do you like best?|¿Qué estación te gusta más?
 饱|bǎo|full (after eating)|lleno (de comer)|我吃饱了。|I'm full.|Estoy lleno.
@@ -264,35 +348,144 @@
 一共|yígòng|in total|en total|一共多少钱？|How much in total?|¿Cuánto es en total?
 月亮|yuèliang|moon|luna|今天晚上的月亮很圆。|The moon is very round tonight.|Esta noche la luna está muy redonda.
 北方|běifāng|the north|el norte|北方的冬天很冷。|Winters in the north are cold.|Los inviernos del norte son fríos.
-爱好|àihào|hobby|pasatiempo|你的爱好是什么？|What's your hobby?|¿Cuál es tu pasatiempo?
+做客|zuòkè|to be a guest|ir de visita|欢迎来我家做客。|You're welcome to visit my home.|Estás invitado a visitar mi casa.
+晚会|wǎnhuì|evening party|velada, fiesta|新年晚会几点开始？|What time does the New Year party start?|¿A qué hora empieza la fiesta de Año Nuevo?
+聊|liáo|to chat (about)|conversar (sobre)|你们在聊什么？|What are you chatting about?|¿De qué están conversando?
+聊天儿|liáotiānr|to have a chat|charlar|我喜欢和朋友聊天儿。|I like chatting with friends.|Me gusta charlar con mis amigos.
+遇见|yùjiàn|to run into|toparse con|我在路上遇见了老同学。|I ran into an old classmate on the way.|En el camino me topé con un viejo compañero.
+分开|fēnkāi|to separate|separar(se)|请把红的和白的分开。|Please separate the red ones from the white ones.|Separa los rojos de los blancos, por favor.
+怕|pà|to be afraid of|temer|我妹妹怕狗。|My little sister is afraid of dogs.|Mi hermanita les teme a los perros.
+急|jí|urgent; anxious|urgente; impaciente|别急，慢慢说。|Don't rush, take your time.|No te apures, habla con calma.
+难听|nántīng|unpleasant to hear|desagradable de oír|他的话很难听。|What he said was unpleasant.|Lo que dijo fue muy desagradable.
+感到|gǎndào|to feel|sentirse, sentir|我感到很高兴。|I feel very happy.|Me siento muy contento.
 衬衫|chènshān|shirt|camisa|这件衬衫多少钱？|How much is this shirt?|¿Cuánto cuesta esta camisa?
 宾馆|bīnguǎn|hotel|hotel|我们住在宾馆里。|We're staying at a hotel.|Nos alojamos en un hotel.
-冬|dōng|winter|invierno|冬天常常下雪。|It often snows in winter.|En invierno suele nevar.
 裙子|qúnzi|skirt, dress|falda, vestido|她穿了一条红裙子。|She's wearing a red dress.|Lleva un vestido rojo.
 香蕉|xiāngjiāo|banana|plátano, banana|猴子喜欢吃香蕉。|Monkeys like bananas.|A los monos les gustan los plátanos.
-秋|qiū|autumn|otoño|秋天的天气很好。|The weather in autumn is nice.|El tiempo en otoño es agradable.
 发烧|fāshāo|to have a fever|tener fiebre|孩子发烧了。|The child has a fever.|El niño tiene fiebre.
 伞|sǎn|umbrella|paraguas|外面下雨了，带伞吧。|It's raining, take an umbrella.|Está lloviendo, lleva paraguas.
 有名|yǒumíng|famous|famoso|这家饭店很有名。|This restaurant is famous.|Este restaurante es famoso.
 打扫|dǎsǎo|to clean|limpiar|我在打扫房间。|I'm cleaning the room.|Estoy limpiando la habitación.
-葡萄|pútao|grape|uva|这些葡萄很甜。|These grapes are sweet.|Estas uvas son dulces.
 复习|fùxí|to review|repasar|明天考试，我在复习。|The exam is tomorrow, I'm reviewing.|Mañana hay examen, estoy repasando.
-熊猫|xióngmāo|panda|panda|熊猫是中国的国宝。|The panda is China's national treasure.|El panda es el tesoro nacional de China.
 护照|hùzhào|passport|pasaporte|请给我看一下你的护照。|Please show me your passport.|Muéstreme su pasaporte, por favor.
 菜单|càidān|menu|menú|服务员，请给我菜单。|Waiter, the menu please.|Mesero, el menú, por favor.
 年级|niánjí|grade, year (school)|grado, curso|我上三年级。|I'm in third grade.|Estoy en tercer grado.
-果汁|guǒzhī|fruit juice|jugo de fruta|我要一杯果汁。|I'd like a glass of juice.|Quiero un vaso de jugo.
-面条|miàntiáo|noodles|fideos|我想吃面条。|I want to eat noodles.|Quiero comer fideos.
 盘子|pánzi|plate|plato|桌子上有五个盘子。|There are five plates on the table.|Hay cinco platos en la mesa.
 铅笔|qiānbǐ|pencil|lápiz|我需要一支铅笔。|I need a pencil.|Necesito un lápiz.
 渴|kě|thirsty|sediento|我渴了，想喝水。|I'm thirsty, I want water.|Tengo sed, quiero agua.
-洗手间|xǐshǒujiān|restroom|baño|请问，洗手间在哪儿？|Excuse me, where's the restroom?|Disculpe, ¿dónde está el baño?
-词语|cíyǔ|word, expression|palabra, expresión|这个词语是什么意思？|What does this expression mean?|¿Qué significa esta expresión?
 句子|jùzi|sentence|oración, frase|请读这个句子。|Please read this sentence.|Por favor, lee esta oración.
-照相机|zhàoxiàngjī|camera|cámara|我买了一个新照相机。|I bought a new camera.|Compré una cámara nueva.
 筷子|kuàizi|chopsticks|palillos|你会用筷子吗？|Can you use chopsticks?|¿Sabes usar palillos?
 字典|zìdiǎn|dictionary|diccionario|这个字我要查字典。|I need to look this character up.|Tengo que buscar este carácter en el diccionario.
-普通话|pǔtōnghuà|Mandarin (standard Chinese)|mandarín (chino estándar)|他的普通话说得很好。|He speaks Mandarin very well.|Habla muy bien el mandarín.
-爬山|páshān|to climb a mountain|subir una montaña|周末我们去爬山。|We'll go hiking this weekend.|El fin de semana vamos a subir la montaña.
 黑板|hēibǎn|blackboard|pizarra|老师在黑板上写字。|The teacher writes on the blackboard.|El profesor escribe en la pizarra.
-行李箱|xínglixiāng|suitcase|maleta|我的行李箱很重。|My suitcase is heavy.|Mi maleta pesa mucho.
+生活|shēnghuó|life; to live|vida; vivir|我很喜欢这里的生活。|I really like life here.|Me gusta mucho la vida aquí.
+感兴趣|gǎn xìngqù|to be interested in|interesarse por|我对历史感兴趣。|I'm interested in history.|Me interesa la historia.
+喜爱|xǐ'ài|to be fond of|tener cariño a, apreciar|这是孩子们喜爱的节目。|This is a show children are fond of.|Es un programa muy querido por los niños.
+关注|guānzhù|to follow closely|seguir de cerca|很多人关注这场比赛。|Many people are following this match.|Mucha gente sigue de cerca este partido.
+听说|tīngshuō|to hear that|oír decir|听说你要出国了。|I hear you're going abroad.|He oído que te vas al extranjero.
+收到|shōudào|to receive|recibir|我收到了你的礼物。|I received your present.|Recibí tu regalo.
+受|shòu|to be subject to, to suffer|ser objeto de; sufrir|这个老师很受学生欢迎。|This teacher is very popular with students.|Este profesor es muy popular entre los alumnos.
+变|biàn|to change|cambiar, volverse|天气变冷了。|The weather has turned cold.|El tiempo se ha vuelto frío.
+变成|biànchéng|to turn into|convertirse en|水变成了冰。|The water turned into ice.|El agua se convirtió en hielo.
+加|jiā|to add; plus|añadir; más (suma)|咖啡里要加糖吗？|Do you want sugar in your coffee?|¿Le pongo azúcar al café?
+查|chá|to look up, to check|buscar, consultar|不认识的词可以查词典。|You can look up unknown words in a dictionary.|Las palabras que no conozcas búscalas en el diccionario.
+发生|fāshēng|to happen|suceder|发生了什么事？|What happened?|¿Qué pasó?
+最后|zuìhòu|last, finally|último, finalmente|最后一个问题。|One last question.|Una última pregunta.
+行|xíng|OK; capable|vale; capaz|行，没问题。|OK, no problem.|Vale, no hay problema.
+安全|ānquán|safe; safety|seguro; seguridad|开车要注意安全。|Drive safely.|Conduce con cuidado.
+发|fā|to send; to issue|enviar; emitir|我给你发了一个短信。|I sent you a text.|Te envié un mensaje.
+可是|kěshì|but|pero|我想去，可是没钱。|I want to go, but I have no money.|Quiero ir, pero no tengo dinero.
+只要|zhǐyào|as long as|siempre que|只要努力，就能成功。|As long as you work hard, you'll succeed.|Si te esfuerzas, lo lograrás.
+干|gàn|to do|hacer|你在干什么？|What are you doing?|¿Qué estás haciendo?
+方法|fāngfǎ|method|método|学汉语有什么好方法？|What's a good way to learn Chinese?|¿Qué buen método hay para aprender chino?
+刚刚|gānggāng|just now|recién|他刚刚走。|He just left.|Se acaba de ir.
+选|xuǎn|to choose, to pick|elegir|你选哪一个？|Which one do you choose?|¿Cuál eliges?
+办|bàn|to handle, to deal with|tramitar, encargarse de|我去银行办点儿事。|I'm going to the bank to take care of something.|Voy al banco a hacer un trámite.
+服务|fúwù|service; to serve|servicio; servir|这家酒店的服务很好。|The service at this hotel is good.|El servicio de este hotel es bueno.
+扫|sǎo|to sweep; to scan|barrer; escanear|请扫一下这个二维码。|Please scan this QR code.|Escanee este código QR, por favor.
+开会|kāihuì|to have a meeting|tener una reunión|经理正在开会。|The manager is in a meeting.|El gerente está en una reunión.
+起|qǐ|to rise, to get up|levantarse|他每天起得很早。|He gets up early every day.|Se levanta muy temprano todos los días.
+声|shēng|sound; (measure word for sounds)|sonido; (clasificador de sonidos)|他叫了我一声。|He called out to me once.|Me llamó una vez en voz alta.
+面前|miànqián|in front of (someone)|ante, frente a (alguien)|他不敢在别人面前唱歌。|He doesn't dare sing in front of others.|No se atreve a cantar frente a los demás.
+不见|bújiàn|to disappear, to be missing|desaparecer|我的钱包不见了。|My wallet is missing.|Mi cartera desapareció.
+不用|búyòng|no need to|no hace falta|不用谢！|No need to thank me!|¡No hace falta dar las gracias!
+挺|tǐng|quite, rather|bastante|这个电影挺好看的。|This movie is pretty good.|Esta película está bastante bien.
+好像|hǎoxiàng|to seem|parecer|他好像不太高兴。|He doesn't seem very happy.|Parece que no está muy contento.
+坚持|jiānchí|to persist|perseverar|学汉语要坚持。|Learning Chinese takes persistence.|Aprender chino requiere constancia.
+收|shōu|to receive|recibir|你收到我的信了吗？|Did you get my letter?|¿Recibiste mi carta?
+受到|shòudào|to receive (praise, influence)|recibir (elogios, influencia)|他受到了老师的表扬。|He was praised by the teacher.|Recibió elogios del profesor.
+发展|fāzhǎn|to develop; development|desarrollar; desarrollo|这个城市发展得很快。|This city is developing quickly.|Esta ciudad se desarrolla rápido.
+试|shì|to try|probar|我可以试试这件衣服吗？|Can I try on this clothing?|¿Puedo probarme esta ropa?
+后来|hòulái|later, afterwards|después, más tarde|后来我们成了好朋友。|Later we became good friends.|Después nos hicimos buenos amigos.
+嘴|zuǐ|mouth|boca|张开嘴。|Open your mouth.|Abre la boca.
+方向|fāngxiàng|direction|dirección|你走错方向了。|You're going the wrong way.|Vas en la dirección equivocada.
+遍|biàn|time (from start to finish)|vez (completa)|这本书我看了三遍。|I've read this book three times.|He leído este libro tres veces.
+咱们|zánmen|we (incl. listener)|nosotros (incluye al oyente)|咱们一起去吧。|Let's go together.|Vamos juntos.
+大概|dàgài|probably; roughly|probablemente; aproximadamente|他大概不来了。|He probably isn't coming.|Probablemente no venga.
+丢|diū|to lose|perder|我把钥匙丢了。|I lost my keys.|Perdí las llaves.
+最好|zuìhǎo|best; had better|lo mejor; mejor que|你最好早点儿来。|You'd better come early.|Mejor ven temprano.
+出发|chūfā|to set off|salir, partir|我们早上八点出发。|We set off at eight a.m.|Salimos a las ocho de la mañana.
+语言|yǔyán|language|idioma, lengua|你会说几种语言？|How many languages do you speak?|¿Cuántos idiomas hablas?
+网站|wǎngzhàn|website|sitio web|这个网站很有用。|This website is useful.|Este sitio web es útil.
+差不多|chàbuduō|almost; about the same|casi; más o menos|我们差不多高。|We're about the same height.|Somos más o menos igual de altos.
+合适|héshì|suitable|adecuado|这双鞋大小很合适。|These shoes fit well.|Estos zapatos me quedan bien.
+不行|bùxíng|not OK, won't do|no se puede, no vale|明天不行，后天可以吗？|Tomorrow won't work; how about the day after?|Mañana no se puede, ¿qué tal pasado mañana?
+不同|bùtóng|different|diferente, distinto|每个人的想法都不同。|Everyone's ideas are different.|Cada persona tiene ideas diferentes.
+常|cháng|often (short form)|con frecuencia|我常去那家咖啡店。|I often go to that café.|Voy con frecuencia a esa cafetería.
+常常|chángcháng|often|a menudo|他常常迟到。|He is often late.|Llega tarde a menudo.
+常见|chángjiàn|commonly seen|frecuente, común|感冒是很常见的病。|Colds are a very common illness.|El resfriado es una enfermedad muy común.
+常用|chángyòng|commonly used|de uso frecuente|这些都是常用的词。|These are all commonly used words.|Todas estas son palabras de uso frecuente.
+有用|yǒuyòng|useful|útil|这本词典很有用。|This dictionary is very useful.|Este diccionario es muy útil.
+有关|yǒuguān|to be related to|estar relacionado con|这本书和历史有关。|This book is about history.|Este libro está relacionado con la historia.
+好多|hǎoduō|a lot of|un montón de|桌子上有好多书。|There are a lot of books on the table.|Hay un montón de libros en la mesa.
+别的|biéde|other, something else|otro, otra cosa|你还想吃别的吗？|Would you like anything else to eat?|¿Quieres comer otra cosa?
+号码|hàomǎ|number|número|你的电话号码是多少？|What's your phone number?|¿Cuál es tu número de teléfono?
+出生|chūshēng|to be born|nacer|我出生在北京。|I was born in Beijing.|Nací en Pekín.
+到处|dàochù|everywhere|por todas partes|到处都是人。|There are people everywhere.|Hay gente por todas partes.
+页|yè|page|página|请打开第十页。|Please open to page ten.|Abran en la página diez, por favor.
+平时|píngshí|usually, normally|normalmente|我平时七点起床。|I usually get up at seven.|Normalmente me levanto a las siete.
+尝|cháng|to taste|probar|你尝一下这个菜。|Taste this dish.|Prueba este plato.
+对话|duìhuà|dialogue|diálogo|请读一下这个对话。|Please read this dialogue.|Lee este diálogo, por favor.
+饮料|yǐnliào|beverage|bebida|你要什么饮料？|What drink would you like?|¿Qué bebida quieres?
+沙发|shāfā|sofa|sofá|他在沙发上睡着了。|He fell asleep on the sofa.|Se quedó dormido en el sofá.
+笔记本|bǐjìběn|notebook; laptop|cuaderno; portátil|我买了一个笔记本电脑。|I bought a laptop.|Compré una computadora portátil.
+信用卡|xìnyòngkǎ|credit card|tarjeta de crédito|可以用信用卡吗？|Can I pay by credit card?|¿Se puede pagar con tarjeta de crédito?
+不但|búdàn|not only|no solo|他不但聪明，而且很努力。|He's not only smart but hardworking.|No solo es listo, sino también trabajador.
+脏|zāng|dirty|sucio|你的鞋很脏。|Your shoes are dirty.|Tus zapatos están sucios.
+起飞|qǐfēi|to take off|despegar|飞机马上要起飞了。|The plane is about to take off.|El avión está por despegar.
+网球|wǎngqiú|tennis|tenis|他每周打网球。|He plays tennis every week.|Juega al tenis cada semana.
+瓶子|píngzi|bottle|botella|瓶子里没有水了。|The bottle is empty.|La botella ya no tiene agua.
+请客|qǐngkè|to treat (someone)|invitar (pagar)|今天我请客。|It's my treat today.|Hoy invito yo.
+请假|qǐngjià|to ask for leave|pedir permiso (para faltar)|我生病了，要请假。|I'm sick and need to take leave.|Estoy enfermo y tengo que pedir permiso.
+洗衣机|xǐyījī|washing machine|lavadora|洗衣机坏了。|The washing machine is broken.|La lavadora se averió.
+留学|liúxué|to study abroad|estudiar en el extranjero|她在中国留学。|She's studying in China.|Ella estudia en China.
+一块儿|yíkuàir|together (spoken)|juntos (coloquial)|我们一块儿去吧。|Let's go together.|Vamos juntos.
+怎样|zěnyàng|how, in what way|de qué manera|怎样才能学好中文？|How can one learn Chinese well?|¿De qué manera se puede aprender bien chino?
+怎么办|zěnme bàn|what to do|qué hacer|钱包丢了，怎么办？|I lost my wallet, what should I do?|Perdí la cartera, ¿qué hago?
+该|gāi|should; to be time to|deber; tocar|很晚了，我该走了。|It's late, I should go.|Es tarde, ya debo irme.
+或|huò|or (short form)|o (forma corta)|你可以周六或周日来。|You can come on Saturday or Sunday.|Puedes venir el sábado o el domingo.
+的话|dehuà|if (at the end of a clause)|si (al final de la frase)|下雨的话，我们就不去了。|If it rains, we won't go.|Si llueve, no vamos.
+只能|zhǐnéng|can only|no poder más que|没有车，只能走路去。|There's no car, so we can only walk.|No hay coche, no queda más que ir caminando.
+只是|zhǐshì|merely, just|solamente, no más que|我只是想看看。|I just want to take a look.|Solamente quiero mirar.
+只有|zhǐyǒu|only (if)|solo (si), únicamente|只有努力，才能成功。|Only with hard work can you succeed.|Solo con esfuerzo se logra el éxito.
+可|kě|but; can|pero; poder|他想去，可没有时间。|He wants to go, but he has no time.|Quiere ir, pero no tiene tiempo.
+羽毛球|yǔmáoqiú|badminton|bádminton|我们去打羽毛球吧。|Let's play badminton.|Vamos a jugar bádminton.
+词典|cídiǎn|dictionary|diccionario|这本词典很有用。|This dictionary is very useful.|Este diccionario es muy útil.
+凉快|liángkuai|cool (pleasantly)|fresco|秋天很凉快。|Autumn is nice and cool.|El otoño es fresco.
+来自|láizì|to come from|venir de, proceder de|我来自厄瓜多尔。|I come from Ecuador.|Vengo de Ecuador.
+开心|kāixīn|happy, cheerful|contento, feliz|今天玩得很开心。|I had a great time today.|Hoy me lo he pasado muy bien.
+看来|kànlái|it seems|parece que|看来他今天不来了。|It seems he isn't coming today.|Parece que hoy no viene.
+比如|bǐrú|for example|por ejemplo|我喜欢水果，比如苹果。|I like fruit, apples for example.|Me gusta la fruta, por ejemplo la manzana.
+节|jié|festival, section, measure word for classes|fiesta, sección, clasificador de clases|我今天有三节课。|I have three classes today.|Hoy tengo tres clases.
+毛|máo|hair, fur, 0.1 yuan|pelo, 10 céntimos de yuan|这只猫的毛很软。|This cat's fur is very soft.|El pelo de este gato es muy suave.
+屋子|wūzi|room, house|habitación, casa|屋子里很暖和。|It's warm in the room.|Dentro de la casa hace calor.
+总|zǒng|always (short form)|siempre (forma corta)|他总说自己很忙。|He's always saying he is busy.|Siempre dice que está ocupado.
+以上|yǐshàng|above, over (an amount)|más de, superior a|这里六十岁以上的老人很多。|There are many people over sixty here.|Aquí hay muchas personas de más de sesenta años.
+以下|yǐxià|below, under (an amount)|menos de, inferior a|六岁以下的孩子不用买票。|Children under six don't need a ticket.|Los niños menores de seis años no pagan.
+以外|yǐwài|outside of, other than|fuera de, aparte de|除了星期天以外，我每天上班。|I work every day except Sunday.|Trabajo todos los días aparte del domingo.
+中|zhōng|in, among; middle|en, entre; medio|这些菜中，我最喜欢这个。|Of these dishes, I like this one best.|Entre estos platos, este es el que más me gusta.
+子|zi|(noun suffix)|(sufijo de sustantivo)|“桌子”和“椅子”都有“子”。|"Zhuōzi" and "yǐzi" both end in "zi".|"Zhuōzi" y "yǐzi" terminan en "zi".
+学期|xuéqī|semester, term|semestre|新学期开始了。|The new semester has started.|Ha empezado el nuevo semestre.
+卫生间|wèishēngjiān|bathroom, restroom|baño, aseo|请问卫生间在哪儿？|Excuse me, where's the restroom?|Disculpe, ¿dónde está el baño?
+难看|nánkàn|ugly|feo|这件衣服很难看。|This piece of clothing is ugly.|Esta ropa es fea.
+矿泉水|kuàngquánshuǐ|mineral water|agua mineral|来一瓶矿泉水。|A bottle of mineral water, please.|Una botella de agua mineral, por favor.
+勺子|sháozi|spoon|cuchara|请给我一把勺子。|Please give me a spoon.|Dame una cuchara, por favor.

@@ -25,6 +25,30 @@ time in the header). The home-screen name is localized through `locales/es.json`
 2. On a computer with Node.js 22: `npm install` then `npx expo start`.
 3. Scan the QR code with the phone camera (iPhone) or Expo Go (Android).
 
+## Let friends try it in a browser
+
+`npm run build:web`, then in `server/`: `firebase deploy --only hosting --project <your-project>`. Friends open the link on
+any phone. The browser version has lessons, review and PK; recording and the alarm need the installed app. Progress is kept
+in that browser. Set up Live PK first, so its settings are in the build. (Expo Go on an iPhone only opens a project when
+phone and computer use the same Expo account, so it does not work for sharing with friends.)
+
+## Live PK
+
+Friends > Start a PK shows your PK friends and who is online. Tap Invite; the friend gets a pop-up on whatever screen is
+open, and accepting starts the game on both phones: the same 10 questions at the same moment, only from lessons both have
+finished. Friends are added once with a friend code. Invitations reach friends who have the app open; waking a closed app
+would need push notifications. It uses Firebase Realtime Database with anonymous sign-in (no accounts), so reinstalling
+the app means a new friend code.
+
+1. In the [Firebase console](https://console.firebase.google.com), create a project and add a **Web app** to it.
+2. Authentication > Sign-in method: turn on **Anonymous**.
+3. Realtime Database: create a database in locked mode, then publish `server/database.rules.json` in its Rules tab
+   (or run `firebase deploy --only database --project <your-project>` in `server/`).
+4. Copy the web app's `apiKey`, `databaseURL`, `projectId` and `appId` into `.env` (see `.env.example`). Restart `npx expo start`.
+
+Each phone works out its own points; the rules only check that they are in range and sent once per question, in time.
+PK wins are counted on the phone too. That is fine between friends, but a public ranking would need scoring on a server.
+
 ## Turn on pronunciation scoring
 
 The Azure key never goes in the app. A small Firebase function trades it for a 10-minute token.
@@ -37,7 +61,7 @@ Without it, the Speak tab still records and plays back your voice next to the mo
 
 ## Layout
 
-- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `review-quiz`, `ring`.
+- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `review-quiz`, `duel` (PK), `ring`.
 - `src/lib/` data (word list), i18n (English and Spanish), store (progress saved on the phone), quiz helpers, `pron.ts` (Azure scoring).
 - `server/functions/` the token function.
 

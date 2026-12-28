@@ -1,0 +1,56 @@
+L4 女：What do you want for breakfast, Tom? Eggs? 男：No, thank you. Can I have some bread and milk? 女：Yes, of course. ? What does Tom want? | 🍳 ; 🍞🥛 ; 🍎 | B | 他说 Can I have some bread and milk?，要面包和牛奶，不要鸡蛋。
+L4 男：Is that your sister, the girl with the red hat? 女：No, my sister has a blue bag. She is next to the door. ? What has her sister got? | 👒 ; 🧣 ; 👜 | C | My sister has a blue bag：她妹妹拿着蓝色的包。戴红帽子的是别人。
+L4 女：How do you go to school, Ben? By bus? 男：I walk to school, but today it is raining, so my father is driving me. ? How is Ben going to school today? | 🚗 ; 🚶 ; 🚌 | A | 平时走路，但今天（today）下雨，爸爸开车送他。
+L4 男：What did you do on Saturday, Anna? 女：I wanted to swim, but it was cold. I stayed at home and read a book. ? What did Anna do on Saturday? | 🏊 ; 📖 ; 🎬 | B | I stayed at home and read a book：在家看书。想游泳，但太冷了。
+L4 女：Where is my phone? It isn't on the table. 男：Look on the bed. 女：No... Oh, here it is, under the chair! ? Where is the phone? | 🛏️ ; 🚪 ; 🪑 | C | Under the chair：在椅子下面。桌子和床上都没有。
+T 女：Good morning. I would like to learn to swim. 男：Good. What's your name, please? 女：My name is Lucy Bell. B, E, double L. 男：Thank you. And how old are you? 女：I'm eleven. 男：You can come on Tuesday or Friday. 女：Friday is better for me. 男：Fine. The class is at half past four. It's six pounds for one class. 女：OK. What do I need? 男：Bring a towel, please. And some water. 女：Thank you!
+L7 @ ? Name: Lucy （___） | Bell | 她把姓拼出来了：B, E, double L，就是 Bell。
+L7 @ ? Age: （___） | eleven ; 11 | I'm eleven：十一岁。
+L7 @ ? Day: （___） | Friday | Friday is better for me：她选星期五。
+L7 @ ? Price for one class: £（___） | six ; 6 | It's six pounds for one class：一节课六英镑。
+L7 @ ? Bring a （___） and some water. | towel | Bring a towel：带一条毛巾。
+BANK 🏥 ; 🍽️ ; 🏫 ; 🚉 ; ✈️ ; 🏨 ; 🎬
+L5 女：Open your books, please. Who can read the first question? | C | Open your books、read the first question 是老师在学校说的话。
+L5 男：Good evening. A table for two? Here is the menu. | B | A table for two、the menu 说明在餐馆。
+L5 女：The next train to London leaves in five minutes. | D | The next train：下一班火车，在火车站。
+L5 男：Here is your key. Your room is number twenty, and breakfast is at eight. | F | 给钥匙、告诉房间号码，是在酒店。
+L5 女：Please sit down. The doctor can see you in ten minutes. | A | The doctor can see you：医生十分钟后给你看病。
+L2 How are you today? | I'm ten years old. ; I'm fine, thanks. ; It's Monday. | B | How are you? 问候别人，回答 I'm fine, thanks.
+L2 What time do you get up? | At seven o'clock. ; In my bed. ; With my brother. | A | What time 问时间，所以回答 at seven o'clock。
+L2 Would you like some tea? | Yes, I do. ; No, I don't like. ; Yes, please. | C | Would you like…? 是请人吃喝，礼貌的回答是 Yes, please.
+L2 Whose bag is this? | It's my brother's. ; It's very big. ; It's on the table. | A | Whose 问“谁的”，回答 my brother's（我哥哥的）。
+L2 Can you help me with my homework? | Yes, I am. ; Sure. What is the question? ; I like school. | B | 对方请求帮助，Sure 表示“当然可以”。
+R4 COFFEE SHOP. Open from 8 to 6. Closed on Sundays. ? You can't have coffee here on… | Monday morning ; Sunday morning ; Saturday afternoon | B | Closed on Sundays：星期天不开门。
+R4 Mum, I am at Kate's house. We are doing our homework. Please call me at six. Ann ? Where is Ann? | At school ; At home ; At her friend's house | C | I am at Kate's house：她在 Kate 家。
+R4 BUS 12. City centre – Hospital – Airport. £3. ? This bus goes to… | the airport ; the sea ; the station | A | 12 路车的终点是 Airport（机场）。
+R4 NEW! Children's shoes, only £10 this week. ? This week the shoes are… | big ; old ; cheap | C | Only £10：只要十英镑，很便宜（cheap）。
+R4 Please don't eat in the library. You can drink water. ? In the library you can… | eat an apple ; have some water ; have breakfast | B | 不能吃东西，但可以喝水。
+BANK kitchen ; doctor ; umbrella ; snow ; hotel ; restaurant ; teacher ; Sunday
+R9 This person works in a hospital and helps people. | B | 在医院工作、帮助病人的是 doctor（医生）。
+R9 You cook food in this room. | A | 做饭的房间是 kitchen（厨房）。
+R9 It is white and cold, and you see it in winter. | D | 冬天白白的、冷冷的是 snow（雪）。
+R9 You sleep here when you are in another city. | E | 去别的城市时住 hotel（酒店）。
+R9 You take this with you when it rains. | C | 下雨带 umbrella（雨伞）。
+T MY FRIEND LEO ¶ Leo is my best friend. He (1) twelve years old. He lives in a small house (2) his mother and his two brothers. Every morning he (3) up at six because his school is far. He (4) like the bus, so he goes by bike. ¶ Leo is very good (5) music. He plays the piano every day.
+R5 @ ? （1） | are ; is ; has | B | 主语是 He，年龄用 be：He is twelve years old.
+R5 @ ? （2） | with ; from ; at | A | Live with：和……一起住。
+R5 @ ? （3） | get ; getting ; gets | C | He 是第三人称单数，动词加 s：gets up。
+R5 @ ? （4） | don't ; doesn't ; isn't | B | He 的否定用 doesn't 加动词原形 like。
+R5 @ ? （5） | at ; on ; to | A | Be good at：擅长。
+T A DAY AT THE SEA ¶ Last Sunday we (1) to the sea by train. The weather was hot and the water was warm. My sister and I (2) for two hours. Then we were very (3), so we ate fish and rice in a small restaurant. After lunch my father (4) in the sun, and my mother read a book. We (5) home at eight in the evening. It was a beautiful day!
+R5 @ ? （1） | go ; going ; went | C | Last Sunday 是过去，go 的过去式是 went。
+R5 @ ? （2） | swam ; swim ; swims | A | Swim 的过去式是 swam。
+R5 @ ? （3） | happy ; hungry ; cold | B | 后面说吃了饭，所以是 hungry（饿）。
+R5 @ ? （4） | sleeps ; sleep ; slept | C | Sleep 的过去式是 slept。
+R5 @ ? （5） | came ; come ; comes | A | Come 的过去式是 came。
+T THE NEW STUDENT ¶ On Monday there was a new student in our class. Her name was Mei, and she was from China. She was quiet and did not speak much English. At lunch she sat near the window and had nobody to talk to. ¶ I sat down next to her and said hello. She had a small red book. She opened it and showed me her pictures: a cat, a river, a house, and her grandmother with white hair. They were beautiful! ¶ "Can you draw me?" I asked. She smiled and took a pencil. After ten minutes I had a picture of my face. Now it is on the door of my room, and Mei comes to my house every weekend. I teach her English, and she teaches me to draw.
+R4 @ ? Mei was… | from China ; the new teacher ; the writer's sister | A | She was from China：她来自中国，是新同学。
+R4 @ ? At lunch, Mei was… | with many friends ; alone ; in the library | B | Had nobody to talk to：没有人和她说话，她一个人。
+R4 @ ? What was in the red book? | English words ; Photos of food ; Her drawings | C | She showed me her pictures：里面是她自己画的画。
+R4 @ ? What did Mei draw at lunch? | A cat ; The writer's face ; Her grandmother | B | A picture of my face：她画了“我”的脸。
+R4 @ ? What does the writer do for Mei now? | Teaches her English ; Buys her pencils ; Cooks for her | A | I teach her English：“我”教她英语，她教“我”画画。
+W4 Write a message to your friend. Say hello, say what you are doing now, and ask one question. | - | 15 | Hi, Sam! I am at home and I am cooking rice with my mother. Do you want to come and eat with us? Lin | 正在做的事用 am 加 -ing：I am cooking。最后要有一个问句。
+W4 Imagine a picture: a boy and his dog are playing with a ball in the park. It is sunny. Write three sentences about the picture. | - | 15 | A boy is playing with his dog in the park. The dog has a red ball. The boy is happy because it is sunny. | 描述图片用现在进行时：is playing。每个句子都要有主语和动词。
+S1 Answer the questions: What is your name? How old are you? Where do you live? What do you like doing at the weekend? | - | 1 | My name is Lin. I am twenty years old. I live in Beijing with my parents. At the weekend I like playing basketball and watching films. | Like 后面可以用 -ing：I like playing basketball。
+S1 Imagine two pictures of a kitchen. In the first, there are three apples and a white cat on a chair. In the second, there are two apples and a black cat under the table. Say what is different. | - | 1 | In the first picture there are three apples, but in the second there are two. In the first picture the cat is white. In the second it is black. The first cat is on a chair, and the second cat is under the table. | 比较两张图用 In the first picture… but in the second…。
+S1 Look at these four words: bus, train, apple, car. Which one is different? Why? Then talk about how you go to school or to work. | - | 1 | The apple is different because you can eat it. You can travel by bus, train and car. I go to work by bus. It takes thirty minutes. Sometimes I walk because I like walking in the morning. | 说原因用 because。交通方式用 by：by bus，走路说 I walk。

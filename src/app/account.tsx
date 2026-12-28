@@ -2,6 +2,7 @@ import { router } from 'expo-router';
 import { useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { AgePanel, ConsentFields, KidStatus } from '../components/AgeGate';
 import { PrivacyPanel } from '../components/FriendPanels';
 import { AccountError, PASSWORD_MIN, useAccount } from '../lib/account';
 import { useStore } from '../lib/store';
@@ -12,16 +13,19 @@ const inApp = Platform.OS === 'web' && typeof navigator !== 'undefined' && /Micr
 
 export default function Account() {
   const { t } = useStore();
-  const { login, ready, busy, saved, signUp, logIn, google, forgot, verify, logOut } = useAccount();
+  const { login, ready, busy, saved, age, admin, signUp, logIn, google, forgot, verify, logOut } = useAccount();
   const top = useSafeAreaInsets().top;
   const [fresh, setFresh] = useState(true); // creating an account, or signing in to one
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [parent, setParent] = useState('');
+  const [agreed, setAgreed] = useState(false);
   const [note, setNote] = useState('');
   const [error, setError] = useState<AccountError | ''>('');
 
   const address = email.trim();
-  const off = busy || !address || !password;
+  const forKid = fresh && age === 'kid';
+  const off = busy || !address || !password || (forKid && (!agreed || parent.trim().length < 3));
   const act = async (work: Promise<AccountError | null>, done = '') => {
     setNote(''); setError('');
     const e = await work;
@@ -31,7 +35,7 @@ export default function Account() {
   const send = async () => {
     if (off) return;
     if (fresh && password.length < PASSWORD_MIN) { setNote(''); setError('short'); return; }
-    if (await act(fresh ? signUp(address, password) : logIn(address, password))) setPassword('');
+    if (await act(fresh ? signUp(address, password, forKid ? parent.trim() : undefined) : logIn(address, password))) setPassword('');
   };
   const pick = (x: boolean) => { setFresh(x); setNote(''); setError(''); };
 
@@ -57,15 +61,18 @@ export default function Account() {
               <Pressable style={st.link} disabled={busy} accessibilityRole="button" onPress={() => act(verify(), t.acSent)}><Text style={st.linkT}>{t.acAgain}</Text></Pressable>
             </View>
           )}
+          {age === 'kid' && <KidStatus />}
+          {admin && <Pressable style={[S.btn, { marginBottom: 14 }]} accessibilityRole="button" onPress={() => router.push('/parents')}><Text style={S.btnT}>{t.kdList}</Text></Pressable>}
           {messages}
           <Text style={S.sub}>{t.acOutS}</Text>
           <Pressable style={[S.btn, S.ghost, { marginBottom: 20 }, busy && st.off]} disabled={busy} accessibilityRole="button" onPress={() => act(logOut())}><Text style={S.ghostT}>{busy ? t.acWait : t.acOut}</Text></Pressable>
-        </>) : (<>
-          <Text style={S.sub}>{t.acS}</Text>
-          {Platform.OS === 'web' && (inApp
+        </>) : age === 'loading' ? null : age === 'unknown' ? <AgePanel /> : (<>
+          <Text style={S.sub}>{age === 'kid' ? t.kdSign : t.acS}</Text>
+          {/* Google does not want its sign-in used by children. */}
+          {age !== 'kid' && Platform.OS === 'web' && (inApp
             ? <View style={[S.note, { marginTop: 0, marginBottom: 14 }]}><Text style={S.noteT}>{t.acInApp}</Text></View>
             : <Pressable style={[S.btn, S.ghost, (busy || !ready) && st.off]} disabled={busy || !ready} accessibilityRole="button" onPress={() => act(google())}><Text style={S.ghostT}>{t.acGoogle}</Text></Pressable>)}
-          {Platform.OS === 'web' && !inApp && <Text style={st.or}>{t.acOr}</Text>}
+          {age !== 'kid' && Platform.OS === 'web' && !inApp && <Text style={st.or}>{t.acOr}</Text>}
           <View style={S.panel}>
             <View style={st.tabs}>
               {[true, false].map((x) => (
@@ -74,10 +81,11 @@ export default function Account() {
                 </Pressable>
               ))}
             </View>
-            <TextInput style={st.input} value={email} onChangeText={setEmail} placeholder={t.acEmail} accessibilityLabel={t.acEmail} placeholderTextColor={C.mute}
+            <TextInput style={st.input} value={email} onChangeText={setEmail} placeholder={forKid ? t.kdEmail : t.acEmail} accessibilityLabel={t.acEmail} placeholderTextColor={C.mute}
               keyboardType="email-address" autoCapitalize="none" autoCorrect={false} autoComplete="email" textContentType="username" />
             <TextInput style={st.input} value={password} onChangeText={setPassword} placeholder={fresh ? t.acPassNew : t.acPass} accessibilityLabel={t.acPass} placeholderTextColor={C.mute}
               secureTextEntry autoCapitalize="none" autoComplete={fresh ? 'new-password' : 'current-password'} textContentType={fresh ? 'newPassword' : 'password'} onSubmitEditing={send} />
+            {forKid && <ConsentFields parent={parent} setParent={setParent} agreed={agreed} setAgreed={setAgreed} />}
             {messages}
             <Pressable style={[S.btn, off && st.off]} disabled={off} accessibilityRole="button" onPress={send}><Text style={S.btnT}>{busy ? t.acWait : fresh ? t.acNew : t.acIn}</Text></Pressable>
             {!fresh && (
@@ -89,6 +97,7 @@ export default function Account() {
           <Text style={S.sub}>{t.acAgree}</Text>
         </>)}
         <PrivacyPanel />
+        {login && <Text style={{ color: C.mute, fontSize: 12 }} selectable>{t.kdId} {login.uid}</Text>}
       </ScrollView>
     </KeyboardAvoidingView>
   );

@@ -99,6 +99,13 @@ const en = {
   acSaved: 'Progress saved', acSaving: 'Saving… (needs internet)', acVerify: 'Confirm your email with the link we sent you. Then you can always recover your password.', acAgain: 'Send the email again', acSent: 'Email sent.',
   acOut: 'Sign out', acOutS: 'Your progress stays in your account. This phone starts from zero for the next person.', acDelete: 'Delete my account', acDeleteS: 'This deletes your account, your saved progress, name, friend code and friends from the server. It cannot be undone. Your lessons and XP stay on this phone.',
   acErr: { wrong: 'The email or the password is not right.', used: 'There is already an account with this email. Sign in instead.', email: 'This email does not look right.', short: 'The password needs 8 characters or more.', many: 'Too many tries. Wait a few minutes.', popup: 'The browser blocked the Google window. Allow pop-ups and try again.', off: 'This way to sign in is not available yet.', closed: 'The Google window was closed.', offline: 'Could not connect. Check your internet and try again.' },
+  kdAge: 'When were you born?', kdAgeS: 'We ask so that children are protected. We keep only whether you are under 15, not the date.', kdYear: 'Year', kdMonth: 'Month (1–12)', kdGo: 'Continue', kdBad: 'Check the year and the month.',
+  kdAsk: 'Ask your mother, father or guardian', kdAskS: 'You can study everything now. To save your progress and play with friends, a parent has to create the account with you.', kdAskGo: 'We are together now',
+  kdSign: 'For the parent: create the account with your own email. The child then uses it on this device.', kdEmail: 'Email of the parent', kdName: 'First and last name of the parent',
+  kdAgree: 'I am the mother, father or legal guardian, I have read the consent form and the privacy policy, and I agree that my child uses the app.', kdForm: 'Read and print the consent form',
+  kdWait: 'Waiting for approval', kdWaitS: 'Lessons and saved progress already work. Friends, PK and game rooms open after these steps:', kdSteps: ['The parent confirms the email with the link we sent.', 'The parent prints and signs the consent form.', 'Give it to your teacher, who approves the account.'],
+  kdOk: 'A parent agreed. Friends and games are open.', kdStop: 'To withdraw the consent, delete the account below.', kdMissing: 'A parent still has to agree.', kdSend: 'I agree',
+  kdList: 'Children to approve', kdListS: 'Approve only when you have the form signed by the parent and you know who they are.', kdNone: 'No child accounts yet.', kdYes: 'I have the signed form: approve', kdNo: 'Take back the approval', kdOn: 'Approved', kdOff: 'Not approved yet', kdId: 'Account ID:',
 };
 export type Strings = typeof en;
 
@@ -194,6 +201,13 @@ const es: Strings = {
   acSaved: 'Progreso guardado', acSaving: 'Guardando… (necesita internet)', acVerify: 'Confirma tu correo con el enlace que te enviamos. Así siempre podrás recuperar tu contraseña.', acAgain: 'Enviar el correo otra vez', acSent: 'Correo enviado.',
   acOut: 'Cerrar sesión', acOutS: 'Tu progreso queda en tu cuenta. Este teléfono empieza de cero para la próxima persona.', acDelete: 'Borrar mi cuenta', acDeleteS: 'Esto borra del servidor tu cuenta, tu progreso guardado, tu nombre, tu código y tus amigos. No se puede deshacer. Tus lecciones y XP siguen en este teléfono.',
   acErr: { wrong: 'El correo o la contraseña no es correcto.', used: 'Ya hay una cuenta con este correo. Entra con ella.', email: 'Este correo no parece correcto.', short: 'La contraseña necesita 8 caracteres o más.', many: 'Demasiados intentos. Espera unos minutos.', popup: 'El navegador bloqueó la ventana de Google. Permite ventanas emergentes e inténtalo otra vez.', off: 'Esta forma de entrar aún no está disponible.', closed: 'Se cerró la ventana de Google.', offline: 'No se pudo conectar. Revisa tu internet e inténtalo otra vez.' },
+  kdAge: '¿Cuándo naciste?', kdAgeS: 'Lo preguntamos para proteger a los niños. Solo guardamos si tienes menos de 15 años, no la fecha.', kdYear: 'Año', kdMonth: 'Mes (1–12)', kdGo: 'Continuar', kdBad: 'Revisa el año y el mes.',
+  kdAsk: 'Pide ayuda a tu madre, padre o tutor', kdAskS: 'Ya puedes estudiar todo. Para guardar tu progreso y jugar con amigos, un adulto responsable debe crear la cuenta contigo.', kdAskGo: 'Ya estamos juntos',
+  kdSign: 'Para la madre, el padre o el tutor: crea la cuenta con tu propio correo. Después el niño la usa en este dispositivo.', kdEmail: 'Correo de la madre, padre o tutor', kdName: 'Nombre y apellido de la madre, padre o tutor',
+  kdAgree: 'Soy la madre, el padre o el tutor legal, leí el consentimiento y la política de privacidad, y acepto que mi hijo o hija use la app.', kdForm: 'Leer e imprimir el consentimiento',
+  kdWait: 'Esperando aprobación', kdWaitS: 'Las lecciones y el progreso guardado ya funcionan. Amigos, PK y las salas de juegos se abren después de estos pasos:', kdSteps: ['El adulto confirma su correo con el enlace que enviamos.', 'El adulto imprime y firma el consentimiento.', 'Entréguenlo a tu profesor o profesora, que aprueba la cuenta.'],
+  kdOk: 'Un adulto responsable aceptó. Amigos y juegos están abiertos.', kdStop: 'Para retirar el consentimiento, borra la cuenta aquí abajo.', kdMissing: 'Falta que un adulto responsable acepte.', kdSend: 'Acepto',
+  kdList: 'Niños por aprobar', kdListS: 'Aprueba solo cuando tengas el consentimiento firmado y sepas quién es el adulto.', kdNone: 'Aún no hay cuentas de niños.', kdYes: 'Tengo el consentimiento firmado: aprobar', kdNo: 'Quitar la aprobación', kdOn: 'Aprobada', kdOff: 'Sin aprobar', kdId: 'ID de la cuenta:',
 };
 
 // The English and Spanish courses are for Chinese speakers, so their interface is in Chinese.
@@ -288,6 +302,13 @@ const zh: Strings = {
   acSaved: '进度已保存', acSaving: '正在保存…（需要网络）', acVerify: '请点我们发到你邮箱的链接，确认邮箱。这样以后忘记密码也能找回。', acAgain: '再发一次邮件', acSent: '邮件已发送。',
   acOut: '退出登录', acOutS: '进度会留在你的账号里。这台设备会清空，给下一个人用。', acDelete: '删除我的账号', acDeleteS: '这会从服务器删除你的账号、保存的进度、名字、好友码和好友，不能恢复。这台设备上的课程和 XP 会保留。',
   acErr: { wrong: '邮箱或密码不对。', used: '这个邮箱已经注册过了，请直接登录。', email: '邮箱格式不对。', short: '密码至少要 8 个字符。', many: '试的次数太多了，请过几分钟再试。', popup: '浏览器拦住了 Google 窗口。请允许弹出窗口，再试一次。', off: '这种登录方式还不能用。', closed: 'Google 窗口关闭了。', offline: '连不上网络。请检查网络，再试一次。' },
+  kdAge: '你是哪年哪月出生的？', kdAgeS: '这是为了保护孩子。我们只保存你是不是未满 15 岁，不保存日期。', kdYear: '年', kdMonth: '月（1–12）', kdGo: '继续', kdBad: '请检查年份和月份。',
+  kdAsk: '请找爸爸、妈妈或监护人', kdAskS: '所有课程现在就能学。想保存进度、和朋友玩，需要家长和你一起注册账号。', kdAskGo: '家长在我旁边',
+  kdSign: '家长请看：请用您自己的邮箱注册。注册后，孩子就在这台设备上使用。', kdEmail: '家长的邮箱', kdName: '家长的姓名',
+  kdAgree: '我是孩子的父母或法定监护人，已经看过同意书和隐私政策，同意孩子使用这个 app。', kdForm: '查看并打印同意书',
+  kdWait: '等待批准', kdWaitS: '课程和保存进度已经可以用。完成下面几步后，会开放好友、PK 和游戏房间：', kdSteps: ['家长点我们发的邮件链接，确认邮箱。', '家长打印同意书并签名。', '交给老师，由老师批准账号。'],
+  kdOk: '家长已经同意，好友和游戏已开放。', kdStop: '如果要收回同意，请在下面删除账号。', kdMissing: '还需要家长同意。', kdSend: '我同意',
+  kdList: '待批准的孩子', kdListS: '收到家长签名的同意书，并确认家长身份后，再批准。', kdNone: '还没有孩子的账号。', kdYes: '已收到签名的同意书，批准', kdNo: '取消批准', kdOn: '已批准', kdOff: '还没批准', kdId: '账号编号：',
   pkAgain: '再来一局', pkOppAgain: (n) => `${n} 想再来一局！`, pkLeft: (n) => `${n} 已退出。`,
 };
 

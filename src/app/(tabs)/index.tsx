@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
+import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { MockEntry } from '../../components/MockEntry';
 import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
 import { unitTitle } from '../../lib/quiz';
@@ -8,12 +8,14 @@ import { pkConfigured } from '../../lib/room';
 import { today, useStore } from '../../lib/store';
 import { levelTestId, levelTestOpen, PASS, stagesOf, stageUnits, stepId, stepOpen, STEPS, title } from '../../lib/teach';
 import { C, S } from '../../lib/theme';
+import { useWide } from '../../lib/wide';
 
 /** What the path shows, from top to bottom: stage headings, word lessons, and what follows the words. */
 type Node = { id: string; head?: string; unit?: number; step?: 'g' | 'd' | 't' | 'l'; k: number; open: boolean };
 
 export default function Learn() {
   const { s, lang, t, set, unlocked, bestOf } = useStore();
+  const { wide, rail } = useWide();
   const c = s.learn;
   const levels = levelsOf(c);
   const lv = levels.includes(s.levels[c]) ? s.levels[c] : 1;
@@ -41,8 +43,7 @@ export default function Learn() {
   const stepInfo = (n: Node) => (n.step === 'g' ? t.nPoints(stages[n.k].grammar.length) : n.step === 'd' ? t.nTalks(stages[n.k].talks.length) : t.nAsks(n.step === 't' ? 12 : 20));
   const dayXP = s.day.d === today() ? s.day.xp : 0;
 
-  const header = (
-    <View>
+  const levelRow = (
       <View style={st.lvRow}>
         {c === 'zh' && <Text style={st.lvL}>HSK</Text>}
         {levels.map((l) => (
@@ -52,7 +53,8 @@ export default function Learn() {
           </Pressable>
         ))}
       </View>
-
+  );
+  const actions = (<>
       {next && (
         <View style={st.next}>
           <View style={st.nextTop}>
@@ -75,10 +77,60 @@ export default function Learn() {
       )}
       <Pressable style={st.place} accessibilityRole="button" onPress={() => router.push('/place')}><Text style={{ color: C.red, fontWeight: '800' }}>{t.place}</Text></Pressable>
       <MockEntry c={c} lv={lv} />
+  </>);
+  const heading = (<>
       <Text style={S.h2}>{t.pathT(levelTitle(c, lv))}</Text>
       <Text style={S.sub}>{t.pathS(wordsIn, idx.length, doneIn)}</Text>
-    </View>
-  );
+  </>);
+  const sealOf = (n: Node) => { const u = n.unit != null ? UNITS[n.unit] : undefined; return !u ? GLYPH[n.step!] : c === 'zh' && u.lv === 1 ? u.words[0].h.slice(0, 1) : u.n + 1; };
+
+  if (wide) {
+    // On a computer: two lessons side by side, and what to do now in a column that stays in view.
+    const rows: Node[][] = [];
+    for (const n of nodes) {
+      const last = rows[rows.length - 1];
+      if (n.head || !last || last[0].head || last.length === 2) rows.push([n]); else last.push(n);
+    }
+    return (
+      <View style={[S.screen, { flexDirection: 'row', justifyContent: 'center' }]}>
+        <FlatList
+          style={[{ flex: 1, maxWidth: 800 }, THIN]}
+          contentContainerStyle={wd.main}
+          data={rows}
+          keyExtractor={(r) => r[0].id}
+          ListHeaderComponent={<View>{heading}{levelRow}{!rail && actions}</View>}
+          initialNumToRender={12}
+          windowSize={7}
+          renderItem={({ item: r }) => {
+            if (r[0].head) return <View style={wd.stage}><Text style={st.stageN}>{t.stageN(r[0].k + 1)}</Text><Text style={st.stageT}>{r[0].head}</Text></View>;
+            return (
+              <View style={wd.row}>
+                {r.map((n) => {
+                  const u = n.unit != null ? UNITS[n.unit] : undefined, done = s.best[n.id] != null, now = n === next;
+                  return (
+                    <Pressable key={n.id} disabled={!n.open} onPress={() => go(n)} accessibilityRole="button" style={[wd.cell, now && { borderColor: C.red }, !n.open && wd.shut]}>
+                      <View style={[wd.seal, done && { backgroundColor: C.jadebg }, now && { backgroundColor: C.red }]}>
+                        <Text style={[wd.sealT, { color: now ? '#fff' : done ? C.jade : n.open ? C.red : C.mute }]}>{sealOf(n)}</Text>
+                      </View>
+                      <View style={{ flex: 1 }}>
+                        <Text style={st.nt} numberOfLines={2}>{u ? unitTitle(u, lang) : stepName(n)}</Text>
+                        {u && (u.lv > 1 || c !== 'zh') && <Text style={st.nd} numberOfLines={1}>{u.words.slice(0, 5).map((w) => w.h).join(c === 'zh' ? ' ' : ', ')}…</Text>}
+                        <Text style={[st.nd, done && { color: C.jade, fontWeight: '700' }]}>{done ? `${t.best} ${s.best[n.id]}%` : n.open ? (u ? `${u.words.length} ${t.words}` : stepInfo(n)) : t.locked}</Text>
+                      </View>
+                    </Pressable>
+                  );
+                })}
+                {r.length === 1 && <View style={[wd.cell, { opacity: 0 }]} />}
+              </View>
+            );
+          }}
+        />
+        {rail && <ScrollView style={wd.rail} contentContainerStyle={{ paddingVertical: 40, paddingLeft: 16, paddingRight: 40 }}>{actions}</ScrollView>}
+      </View>
+    );
+  }
+
+  const header = <View>{levelRow}{actions}{heading}</View>;
 
   return (
     <FlatList
@@ -97,7 +149,7 @@ export default function Learn() {
         return (
           <Pressable disabled={!open} onPress={() => go(n)} accessibilityRole="button" style={[st.node, { marginLeft: `${off}%` }]}>
             <View style={[st.seal, open && !done && st.open, done && st.done, n === next && { transform: [{ scale: 1.06 }] }]}>
-              <Text style={[st.sealT, open && !done && { color: '#fff' }, done && { color: C.red }]}>{!u ? GLYPH[n.step!] : c === 'zh' && u.lv === 1 ? u.words[0].h.slice(0, 1) : u.n + 1}</Text>
+              <Text style={[st.sealT, open && !done && { color: '#fff' }, done && { color: C.red }]}>{sealOf(n)}</Text>
             </View>
             <View style={{ flexShrink: 1 }}>
               <Text style={st.nt}>{u ? unitTitle(u, lang) : stepName(n)}</Text>
@@ -112,6 +164,20 @@ export default function Learn() {
 }
 
 const GLYPH = { g: '文', d: '话', t: '考', l: '级' };
+
+// Windows draws a thick scroll bar, here between the two columns. Browser-only styles, unknown to React Native's types.
+const THIN = { scrollbarWidth: 'thin', scrollbarColor: `${C.line} transparent` } as object;
+
+const wd = StyleSheet.create({
+  main: { padding: 40, paddingBottom: 64 },
+  rail: { width: 376, flexGrow: 0 },
+  stage: { marginTop: 28, marginBottom: 16 },
+  row: { flexDirection: 'row', gap: 16, marginBottom: 16 },
+  cell: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 16, padding: 16, minHeight: 96, borderRadius: 18, borderWidth: 2, borderColor: C.line, backgroundColor: C.card },
+  shut: { borderColor: 'transparent', backgroundColor: '#faf7f5' },
+  seal: { width: 56, height: 56, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: C.soft },
+  sealT: { fontSize: 26, fontWeight: '900' },
+});
 
 const st = StyleSheet.create({
   place: { minHeight: 44, justifyContent: 'center', alignSelf: 'flex-start', marginTop: -10, marginBottom: 6 },

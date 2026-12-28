@@ -10,6 +10,7 @@ export const HZ = { fontFamily: undefined as string | undefined }; // system CJK
 export const S = StyleSheet.create({
   screen: { flex: 1, backgroundColor: C.bg },
   pad: { padding: 16, paddingBottom: 32 },
+  page: { width: '100%', maxWidth: 1080, alignSelf: 'center', padding: 40, paddingBottom: 64 }, // tabs on a computer
   h2: { fontSize: 28, fontWeight: '800', color: C.ink, marginTop: 4, marginBottom: 6 },
   sub: { color: C.mute, fontSize: 15, lineHeight: 22, marginBottom: 14 },
   card: { backgroundColor: C.card, borderWidth: 2, borderColor: C.line, borderRadius: 22, padding: 20, alignItems: 'center' },

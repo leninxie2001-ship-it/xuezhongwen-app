@@ -1,19 +1,26 @@
 import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { SocialGate } from '../../components/AgeGate';
 import { AddFriendPanel, NamePanel, PrivacyPanel } from '../../components/FriendPanels';
 import { canPlay, Friend, useFriends } from '../../lib/friends';
 import { pkConfigured } from '../../lib/room';
 import { block, report } from '../../lib/safety';
 import { monday, today, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
+import { useWide } from '../../lib/wide';
 
 const GOAL_EACH = 600; // weekly XP per person, about two full days
 const COLORS = ['#0c7a58', '#2f6fd6', '#c2410c', '#7c3aed', '#b45309'];
 const colorOf = (uid: string) => COLORS[[...uid].reduce((a, c) => a + c.charCodeAt(0), 0) % COLORS.length];
 
-export default function Friends() {
+export default function FriendsTab() {
+  return <SocialGate><Friends /></SocialGate>;
+}
+
+function Friends() {
   const { s, t } = useStore();
+  const { wide, rail } = useWide();
   const { me, friends, notice, busy, clearNotice, removeFriend, sendInvite } = useFriends();
   const [open, setOpen] = useState(''); // friend whose details are unfolded
   useFocusEffect(useCallback(() => clearNotice, []));
@@ -30,13 +37,14 @@ export default function Friends() {
 
   return (
     <KeyboardAvoidingView style={S.screen} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
-      <ScrollView contentContainerStyle={S.pad} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={[S.pad, wide && S.page]} keyboardShouldPersistTaps="handled">
         <Text style={S.h2}>{t.frT}</Text>
         <Text style={S.sub}>{t.frS}</Text>
         {!pkConfigured && <View style={[S.note, st.gap]}><Text style={S.noteT}>{t.frNoServer}</Text></View>}
         {!!notice && <View style={[S.note, st.gap]} accessibilityLiveRegion="polite"><Text style={[S.noteT, { color: C.ink }]}>{notice}</Text></View>}
         <View style={S.tip}><Text style={S.tipT}>{!friends.length ? t.frAlone : above ? t.beat(above.xp - myXP + 1, above.name) : t.lead}</Text></View>
 
+        <View style={rail && st.cols}><View style={rail && { flex: 3 }}>
         <View style={S.panel}>
           {list.map(({ key, name, xp, f }, k) => (
             <View key={key}>
@@ -83,6 +91,7 @@ export default function Friends() {
         {/* The first time, only the name is asked; after that my friend code exists. */}
         {pkConfigured && (me ? <AddFriendPanel /> : <NamePanel />)}
 
+        </View><View style={rail && { flex: 2 }}>
         <View style={[S.panel, { borderColor: C.red }]}>
           <Text style={{ fontWeight: '800', fontSize: 18, color: C.ink }}>{t.pkT}</Text>
           <Text style={[S.sub, { marginTop: 4 }]}>{t.pkS}</Text>
@@ -98,6 +107,7 @@ export default function Friends() {
           {[t.r1, t.r2, t.r3, t.r4].map((r) => <Text key={r} style={{ color: C.ink, lineHeight: 24 }}>• {r}</Text>)}
         </View>
         <PrivacyPanel />
+        </View></View>
       </ScrollView>
     </KeyboardAvoidingView>
   );
@@ -105,6 +115,7 @@ export default function Friends() {
 
 const st = StyleSheet.create({
   gap: { marginTop: 0, marginBottom: 4 },
+  cols: { flexDirection: 'row', alignItems: 'flex-start', gap: 24 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 8, borderRadius: 14, borderWidth: 2, borderColor: 'transparent' },
   me: { backgroundColor: C.soft, borderColor: C.red },
   rank: { minWidth: 22, textAlign: 'center', fontWeight: '800', color: C.mute },

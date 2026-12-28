@@ -79,6 +79,9 @@ any phone. The browser version has lessons, review, PK and game rooms; recording
 in that browser. Set up friends and live PK first, so its settings are in the build. (Expo Go on an iPhone only opens a project when
 phone and computer use the same Expo account, so it does not work for sharing with friends.)
 
+In a browser window 900 px or wider the app uses a computer layout (`src/lib/wide.ts`): menu at the side, lessons in two
+columns, and lessons, games and forms in a centred column. Phones and the installed app keep the phone layout.
+
 ## Friends and live PK
 
 The Friends tab ranks you and your friends by XP earned since Monday. Each phone publishes its own weekly XP in its
@@ -108,6 +111,14 @@ A guest who creates an account keeps lessons, friends and friend code. Progress 
 its owner, about two seconds after it changes, and follows the learner to other devices. If two devices changed while apart, the
 best of both is kept (`mergeState` in `src/lib/store.tsx`). Signing out empties the device for the next person. The language and
 the alarm belong to the device. Publish `server/database.rules.json` before the app, or progress is not saved.
+
+### Children
+
+Before an account and before Friends, PK and game rooms, the app asks the month and year of birth. Under 15 (`KID_AGE`), Google
+sign-in is hidden and a parent creates the account with their own email. `kids/{uid}` then blocks everything social, in the app
+and in the database rules, until an admin sets `ok` on the "Children to approve" page (account page, admins only). Approve only
+with the signed `public/consent.html` in hand. Make someone an admin by adding `admins/{their account ID}: true` in the Firebase
+console; the ID is at the bottom of the account page. Fill in the operator and contact in both pages in `public/` first.
 
 Google sign-in works in the browser version only. The installed app needs a native Google sign-in module first, and Apple then
 asks for an equal private option such as Sign in with Apple (guideline 4.8). The free Firebase plan allows 100 open connections.

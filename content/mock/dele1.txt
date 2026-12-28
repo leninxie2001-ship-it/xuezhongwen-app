@@ -1,0 +1,64 @@
+T Hola, Marta: ¶ ¿Qué tal? Te escribo desde mi casa nueva. Vivo en Sevilla desde septiembre, porque ahora trabajo en un hospital de aquí. La casa es pequeña, pero me gusta mucho: tiene dos habitaciones, una cocina grande y un baño. No tiene jardín, pero hay un parque muy cerca. ¶ Por la mañana voy al hospital en bicicleta. Termino a las tres y como en casa. Por la tarde estudio inglés o salgo con mis amigos. Los domingos llamo a mis padres, que viven en Burgos. ¶ ¿Por qué no vienes el fin de semana del día 12? El sábado podemos visitar la ciudad, y el domingo hay un concierto de guitarra en la plaza. Hace calor, así que no necesitas abrigo, pero sí un buen sombrero. ¶ Un beso, ¶ Lucía
+R4 @ ? Lucía escribe a Marta para… | hablar de su familia ; invitarla a su ciudad ; pedir ayuda con el inglés | B | ¿Por qué no vienes el fin de semana…? 是在邀请 Marta 来玩。
+R4 @ ? Lucía vive en Sevilla porque… | tiene allí su trabajo ; sus padres viven allí ; estudia en la universidad | A | Ahora trabajo en un hospital de aquí：她在那里的医院工作。父母住在 Burgos。
+R4 @ ? La casa de Lucía… | es muy grande ; tiene jardín ; está cerca de un parque | C | Hay un parque muy cerca：附近有公园。房子很小，也没有花园。
+R4 @ ? Lucía come… | en el hospital ; en su casa ; con sus padres | B | Termino a las tres y como en casa：三点下班后在家吃饭。
+R4 @ ? ¿Qué tiene que llevar Marta? | 🧥 ; 👒 ; ☂️ | B | 天气热，no necesitas abrigo（不用带大衣），pero sí un buen sombrero（要带帽子）。
+BANK Farmacia abierta las 24 horas. También domingos. ; No funciona el ascensor. Usen la escalera, por favor. ; Papá: no hay leche. ¿Puedes comprar dos botellas? Ana. ; Biblioteca. No se puede comer ni hablar por teléfono. ; Vendo bicicleta roja de niño, casi nueva. 40 euros. ; Clases de guitarra para adultos. Martes y jueves a las 19:00. ; Cerrado por vacaciones. Abrimos el 1 de septiembre. ; Niños hasta 4 años: entrada gratis al museo. ; Hoy, menú del día: sopa, pescado con arroz y fruta. 11 euros.
+R9 Hay que subir a pie. | B | No funciona el ascensor：电梯坏了，要走楼梯（la escalera）。
+R9 Alguien tiene que ir al supermercado. | C | 家里没有牛奶了，Ana 请爸爸去买两瓶。
+R9 En agosto no puedes entrar. | G | Abrimos el 1 de septiembre：九月一号才开门，所以八月是关着的。
+R9 Un niño pequeño no paga. | H | Entrada gratis：四岁以下免费入场。
+R9 Puedes comprar medicinas por la noche. | A | Abierta las 24 horas：药店二十四小时营业。
+R9 Aquí hay que estar en silencio. | D | 图书馆里不能打电话，要安静（en silencio）。
+BANK CAFÉ LUNA. Desayunos con pan hecho en casa y zumo natural. Abrimos a las 7:00. ; HOTEL MAR AZUL. Habitaciones con vistas a la playa. Piscina para niños. ; ESCUELA HOLA. Aprende español en verano. Grupos de seis personas. ; GIMNASIO FUERTE. Abierto de 6:00 a 23:00. El primer mes es gratis. ; TIENDA MODA JOVEN. Camisas y zapatos baratos. Todo a menos de 20 euros. ; CINE ROMA. Películas en inglés todos los jueves. ; TAXI RÁPIDO. Te llevamos al aeropuerto de día y de noche. ; CASA RURAL EL BOSQUE. Montaña, silencio y aire limpio. Sin televisión ni internet. ; RESTAURANTE VERDE. Cocina sin carne ni pescado.
+R9 Pedro: «Mi avión sale a las cuatro de la mañana y no tengo coche.» | G | 他要在半夜去机场，出租车 de día y de noche（白天晚上都有）。
+R9 Sara: «No como animales. Me gustan mucho las verduras.» | I | Sin carne ni pescado：不用肉和鱼的餐厅。
+R9 Luis: «Estoy cansado del móvil y de la ciudad.» | H | 乡间小屋安静，没有电视，也没有网络。
+R9 Elena: «Quiero ropa nueva, pero tengo poco dinero.» | E | 衬衫和鞋都不到二十欧元，很便宜（barato）。
+R9 Tom: «Necesito hablar mejor para vivir en Madrid.» | C | 他想把西语说得更好，适合去语言学校。
+R9 Carmen: «En agosto voy al mar con mis dos hijos pequeños.» | B | 酒店靠海，还有儿童泳池（piscina para niños）。
+T EL MERCADO DE SAN ANTÓN ¶ El Mercado de San Antón está en el centro de la ciudad, al lado de la estación de metro. Tiene tres pisos. En el primero hay tiendas de fruta, verdura, carne y pescado. En el segundo puedes comer platos de muchos países: comida china, mexicana, italiana… En el tercero hay un restaurante con terraza, donde es necesario reservar mesa. ¶ El mercado abre todos los días, de lunes a sábado de 9:00 a 22:00 y los domingos solo por la mañana. Si quieres pescado fresco, ven temprano: a las doce ya queda muy poco. Los miércoles hay clases de cocina para niños. Son gratis, pero hay que escribir un correo antes. ¶ No puedes entrar con perros. Hay un aparcamiento debajo del mercado; la primera hora no se paga.
+R4 @ ? El mercado está… | fuera de la ciudad ; cerca del metro ; al lado del aeropuerto | B | Al lado de la estación de metro：就在地铁站旁边。
+R4 @ ? ¿Dónde se compra la fruta? | En el primer piso ; En el segundo piso ; En el tercer piso | A | En el primero hay tiendas de fruta：一层卖水果。
+R4 @ ? En el segundo piso hay… | clases de idiomas ; ropa de muchos países ; comida de muchos países | C | Platos de muchos países：二层有各国的菜。
+R4 @ ? Para comer en la terraza hay que… | reservar antes ; llegar a las doce ; escribir una carta | A | Es necesario reservar mesa：要提前订位子。
+R4 @ ? El domingo por la tarde el mercado está… | abierto ; lleno ; cerrado | C | Los domingos solo por la mañana：星期天只有上午开门。
+R4 @ ? Es mejor comprar el pescado… | por la tarde ; por la mañana ; los miércoles | B | Ven temprano, a las doce ya queda muy poco：要早点来，十二点就剩得很少了。
+R4 @ ? Las clases de cocina… | son para niños ; son caras ; son los domingos | A | Los miércoles hay clases de cocina para niños，而且免费。
+R4 @ ? En el mercado no puedes… | aparcar el coche ; entrar con un perro ; pagar con tarjeta | B | No puedes entrar con perros：不能带狗进去。
+L4 女：¿Qué quieres beber? ¿Un café? 男：No, gracias, el café no me gusta. Un té con leche, por favor. 女：Muy bien, ahora mismo. ? ¿Qué bebe el hombre? | ☕ ; 🍵 ; 🍺 | B | Un té con leche, por favor：他要一杯加奶的茶，不喜欢咖啡。
+L4 男：¿Vamos a la playa en coche? 女：Hay mucho tráfico. Mejor en tren. 男：Vale, hay uno a las diez. ? ¿Cómo van a la playa? | 🚗 ; 🚌 ; 🚆 | C | Mejor en tren：路上很堵，所以坐火车。
+L4 女：Mira, esta es mi familia. 男：¿Quién es el hombre del sombrero? 女：Es mi abuelo Manuel. ? ¿Quién lleva sombrero? | 👴 ; 👵 ; 👶 | A | 戴帽子的是 mi abuelo（我爷爷）。
+L4 男：¿Qué le compramos a Rosa por su cumpleaños? ¿Un libro? 女：Ya tiene muchos. ¿Y unas flores? 男：¡Sí, buena idea! ? ¿Qué van a comprar? | 📚 ; 💐 ; 🎂 | B | 书她已经有很多了，最后决定买 unas flores（花）。
+L4 女：¿Qué tiempo hace hoy? 男：Ayer hizo sol, pero hoy llueve mucho. 女：Entonces me quedo en casa. ? ¿Qué tiempo hace hoy? | ☀️ ; ❄️ ; 🌧️ | C | Ayer（昨天）出太阳，hoy llueve mucho（今天下大雨）。
+BANK 🏊 ; 🏥 ; ✈️ ; 🚌 ; 🐶 ; 🎬 ; 🥐 ; 👟
+L5 女：Atención, señores pasajeros. El vuelo a Lima sale por la puerta 14. | C | El vuelo（航班）和 la puerta（登机口）都是机场用语。
+L5 男：Oferta de hoy: dos zapatos deportivos por solo treinta euros. | H | Zapatos deportivos 是运动鞋。
+L5 女：La película empieza en cinco minutos. Por favor, apaguen sus móviles. | F | La película（电影）马上开始，说明在电影院。
+L5 男：Buenos días. El pan está muy bueno hoy, acaba de salir del horno. ¿Cuántos quiere? | G | El pan acaba de salir del horno：面包刚出炉，是在面包店。
+L5 女：La piscina cierra a las ocho. Salgan del agua, por favor. | A | La piscina 是游泳池，请大家从水里出来。
+BANK tiene quince años ; es profesora de música ; viven en Argentina ; a las siete y media ; trabaja en un banco ; dormir la siesta ; una habitación con su hermana ; en autobús ; es muy blanco ; jugar al tenis ; con mucho queso
+T 女：Hola, me llamo Clara y tengo quince años. Somos cinco en casa. Mi madre da clases de piano en una escuela y mi padre trabaja en un banco. Mi hermana Eva y yo dormimos en la misma habitación. Mis abuelos están muy lejos, en Buenos Aires. Todos los días me levanto a las siete y media y voy al instituto en autobús. Los sábados juego al tenis con Eva. También tenemos un gato, que se llama Nieve porque es todo blanco. ¡Ah! Mi comida favorita es la pizza, pero con mucho, mucho queso.
+L5 @ ? La madre de Clara… | B | Da clases de piano en una escuela：她教钢琴，是音乐老师。
+L5 @ ? El padre de Clara… | E | Mi padre trabaja en un banco：爸爸在银行工作。
+L5 @ ? Clara tiene… | G | Eva y yo dormimos en la misma habitación：姐妹俩住一个房间。
+L5 @ ? Los abuelos… | C | Buenos Aires 是阿根廷（Argentina）的首都。
+L5 @ ? Clara se levanta… | D | Me levanto a las siete y media：七点半起床。
+L5 @ ? Clara va al instituto… | H | Voy al instituto en autobús：坐公共汽车上学。
+L5 @ ? Los sábados le gusta… | J | Los sábados juego al tenis：星期六打网球。
+L5 @ ? El gato de Clara… | I | 猫叫 Nieve（雪），因为 es todo blanco（全身白色）。
+BANK lunes ; martes ; la cocina ; 450 euros ; 600 euros ; tranquila ; una lavadora ; un ascensor ; el centro ; dos ventanas
+T 女：¿Dígame? 男：Hola, llamo por la habitación. ¿Está libre todavía? 女：Sí, sí. Es grande y tiene dos ventanas. 男：¿Y cuánto cuesta al mes? 女：Son 450 euros, con agua y luz. 男：Muy bien. ¿Está en el centro? 女：No, pero el metro está a dos minutos. La calle es muy tranquila, no hay ruido. 男：¿Puedo usar la cocina? 女：Claro, la cocina es para todos. Y también hay una lavadora. El piso es un cuarto y no hay ascensor, ¿eh? 男：No importa. ¿Puedo verla el lunes? 女：El lunes trabajo. ¿Qué tal el martes a las seis? 男：Perfecto, hasta entonces.
+L5 @ ? La habitación tiene _____. | J | Es grande y tiene dos ventanas：房间有两扇窗。
+L5 @ ? La habitación cuesta _____ al mes. | D | Son 450 euros, con agua y luz：一个月 450 欧元，包水电。
+L5 @ ? La casa no está en _____. | I | 男的问是不是在 el centro（市中心），女的说 No。
+L5 @ ? La calle es _____. | F | Muy tranquila, no hay ruido：很安静。
+L5 @ ? Todos pueden usar _____. | C | La cocina es para todos：厨房大家都能用。
+L5 @ ? En la casa no hay _____. | H | No hay ascensor：没有电梯。洗衣机（lavadora）是有的。
+L5 @ ? El hombre va a ver la habitación el _____. | B | 星期一女的要上班，所以约在 el martes a las seis。
+W4 Quieres ser socio de la biblioteca. Completa el formulario: nombre y apellido, nacionalidad, edad, dirección, profesión, idiomas y qué libros te gustan. | - | 15 | Nombre y apellido: Li Ming. ¶ Nacionalidad: china. ¶ Edad: 24 años. ¶ Dirección: calle Mayor, 8, Madrid. ¶ Profesión: estudiante. ¶ Idiomas: chino, inglés y un poco de español. ¶ Me gustan los libros de historia. | 填表只要写短句或单词。国籍要用阴性：nacionalidad china。
+W4 Escribe un correo a un amigo. Saluda, di dónde vives ahora, explica qué haces por la mañana, invítalo a tu casa y despídete. | - | 30 | Hola, Pablo: ¶ ¿Cómo estás? Ahora vivo en Valencia, en un piso pequeño cerca del mar. Por la mañana voy a clase de español y después como con mis compañeros. ¿Quieres venir a mi casa el sábado? Podemos cocinar comida china. ¶ Un abrazo, ¶ Li Ming | 检查五点：问候、住哪里、上午做什么、邀请、告别。邀请可以用 ¿Quieres venir a…?
+S1 Preséntate durante uno o dos minutos: nombre, edad, nacionalidad, profesión o estudios, lenguas que hablas. | - | 1 | Hola, me llamo Li Ming. Tengo veinticuatro años y soy chino, de Shanghái. Soy estudiante de economía. Hablo chino, un poco de inglés y ahora estudio español porque quiero viajar por América. | 年龄用 tener：tengo veinticuatro años，不说 soy。
+S1 Habla de tu familia o de tu casa durante dos minutos: quiénes son, cómo son, qué hacen, qué te gusta más. | - | 1 | En mi familia somos cuatro: mi padre, mi madre, mi hermana y yo. Mi padre es médico y trabaja mucho. Mi madre es profesora y es muy simpática. Mi hermana tiene diez años y le gusta bailar. Vivimos en un piso en el centro. Me gusta mucho la cocina, porque siempre comemos allí juntos. | 描述人用 ser：es simpática。喜欢单数的东西用 me gusta。
+S1 Contesta a estas preguntas y después haz dos preguntas tú: ¿Qué haces los fines de semana? ¿Cuál es tu comida favorita? ¿A qué hora te levantas? | - | 1 | Los fines de semana juego al fútbol y veo películas. Mi comida favorita es el pescado con arroz. Me levanto a las siete. Y usted, ¿de dónde es? ¿Le gusta la comida china? | 考官是不认识的人，用 usted 提问：¿de dónde es?

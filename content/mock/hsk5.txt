@@ -1,0 +1,91 @@
+L4 男：下周的摄影展你去看吗？听说展出的都是年轻摄影师的作品。 女：我想去，可是票早就抢光了。 男：别急，他们的公众号每天中午会放出少量退票。 女：太好了，那我明天中午准时去刷。 ? 女的明天中午打算做什么？ | 参观摄影展 ; 在网上抢退票 ; 去现场排队 ; 联系摄影师 | B | 摄影 | 每天中午会放出少量退票: a few returned tickets go online every noon. | 每天中午会放出少量退票: cada mediodía salen en línea unas pocas entradas devueltas.
+L4 女：你们公司允许在家办公吗？ 男：每周可以申请两天，不过必须提前跟主任说明。 女：在家工作效率高吗？ 男：说实话，没有同事打扰，写报告的速度反而更快。 ? 男的觉得在家办公怎么样？ | 沟通不方便 ; 申请太麻烦 ; 写报告更快 ; 容易分心 | C | 效率 | 写报告的速度反而更快: he writes reports even faster at home. | 写报告的速度反而更快: en casa escribe los informes incluso más rápido.
+L4 男：阳台上那盆花怎么叶子都黄了？ 女：我每天都给它浇水，照顾得很仔细呀。 男：问题就出在这儿，这种花怕湿，十天浇一次就够了。 女：原来是我太“热心”了。 ? 花的叶子为什么黄了？ | 水浇多了 ; 阳光太强 ; 温度太低 ; 长了虫子 | A | 阳台 | 这种花怕湿: this plant doesn't like it wet, and she watered it every day. | 这种花怕湿: a esta planta no le gusta la humedad, y ella la regaba cada día.
+L4 女：你好，我昨天寄的包裹怎么一直显示“等待处理”？ 男：请告诉我您的单号，我查一下。 女：尾号是三零二六。 男：您的地址少写了门牌号，补充一下就能马上寄出。 ? 包裹为什么还没寄出？ | 运费没付 ; 物品违规 ; 快递员生病了 ; 地址不完整 | D | 包裹 | 地址少写了门牌号: the house number is missing. | 地址少写了门牌号: falta el número de la casa.
+L4 男：这次辩论赛咱们输得有点儿可惜。 女：是啊，其实我们的观点没问题，就是举的例子不够具体。 男：下次得多收集一些数据，这样才有说服力。 女：对，光讲道理是不够的。 ? 女的认为输的原因是什么？ | 观点错误 ; 例子不够具体 ; 时间不够 ; 准备得太晚 | B | 具体 | 举的例子不够具体: the examples were not concrete enough. | 举的例子不够具体: los ejemplos no eran bastante concretos.
+L4 女：师傅，这台笔记本电脑还能修好吗？ 男：硬盘坏了，换一个新的得八百，而且里面的资料不一定能恢复。 女：这么贵？还不如买台新的呢。 男：您考虑一下，这台机器也用了六年了。 ? 女的是什么意思？ | 想马上修 ; 资料不重要 ; 想买新电脑 ; 换个地方修 | C | 恢复 | 还不如买台新的 means it would be better to buy a new one. | 还不如买台新的 significa que sería mejor comprar una nueva.
+L4 男：小陈，你怎么突然决定辞职了？ 女：我想自己开一家宠物店，准备了大半年了。 男：创业风险可不小，你想清楚了吗？ 女：嗯，资金和店面都已经落实了。 ? 女的为什么辞职？ | 想自己创业 ; 工资太低 ; 要出国留学 ; 跟同事有矛盾 | A | 辞职 | 我想自己开一家宠物店: she wants to open her own pet shop. | 我想自己开一家宠物店: quiere abrir su propia tienda de mascotas.
+L4 女：这条路怎么又堵了？平时这个时候挺顺的。 男：导航显示前面有两辆车撞了，正在处理。 女：那咱们从旁边的小路绕过去吧。 男：行，就是远一点儿，但总比在这儿等强。 ? 他们决定怎么做？ | 在原地等 ; 改坐地铁 ; 打电话报警 ; 绕小路走 | D | 绕 | 从旁边的小路绕过去: take the side road. | 从旁边的小路绕过去: dar la vuelta por la calle lateral.
+L4 男：你做的这个菜味道真特别，是哪儿的风味？ 女：是我姥姥教的，她是湖南人，做菜离不开辣椒。 男：难怪这么辣，不过越吃越香。 女：喜欢就多吃点儿，锅里还有。 ? 关于这道菜，可以知道什么？ | 是男的做的 ; 味道很辣 ; 是饭店买的 ; 材料很贵 | B | 姥姥 | 难怪这么辣: no wonder it is so spicy. | 难怪这么辣: con razón pica tanto.
+L4 女：我报名参加了社区的志愿者活动，周末去教老人用手机。 男：那可需要不少耐心。 女：没错，有个大爷光学发照片就学了一上午，学会以后高兴得像个孩子。 男：听起来挺有意义的，下次带上我。 ? 男的想做什么？ | 学拍照 ; 给老人买手机 ; 参加志愿活动 ; 陪父母过周末 | C | 志愿者 | 下次带上我: take me along next time. | 下次带上我: llévame la próxima vez.
+T 女：王教练，您为什么从专业运动员变成了青少年足球教练？ 男：受伤以后我不能再参加比赛了，那段时间非常痛苦。后来一个朋友请我去给孩子们上课，我发现，看着他们一点点进步，比自己赢球还开心。 女：您在训练中最重视什么？ 男：很多人以为是技术，其实我更看重团队合作。一个人踢得再好，不会配合，也赢不了比赛。
+L4 @ ? 男的为什么不再当运动员了？ | 年龄太大 ; 受了伤 ; 收入太低 ; 想陪孩子 | B | 训练 | 受伤以后我不能再参加比赛了: after an injury he could no longer compete. | 受伤以后我不能再参加比赛了: tras una lesión ya no pudo competir.
+L4 @ ? 男的在训练中最重视什么？ | 个人技术 ; 身体条件 ; 比赛成绩 ; 团队合作 | D | 团队 | 我更看重团队合作: teamwork matters more to him. | 我更看重团队合作: le importa más el trabajo en equipo.
+T 男：听说你把老房子改成了一家民宿，生意怎么样？ 女：比我想的好，节假日基本上都订满了。 男：现在民宿那么多，你是怎么吸引客人的？ 女：我没有花钱做广告，而是保留了老房子的特色，墙上挂的都是我爷爷年轻时拍的照片，客人来了，我还会给他们讲照片背后的故事。 男：难怪评价那么高。
+L4 @ ? 女的的民宿怎么样？ | 节假日客人很多 ; 刚刚开业 ; 价格很高 ; 离市区很远 | A | 特色 | 节假日基本上都订满了: it is nearly always full on holidays. | 节假日基本上都订满了: en los festivos casi siempre está llena.
+L4 @ ? 女的怎么吸引客人？ | 降低价格 ; 花钱做广告 ; 保留老房子的特色 ; 提供免费早餐 | C | 保留 | 我没有花钱做广告，而是保留了老房子的特色. | No pagó publicidad, sino que conservó el estilo de la casa: 保留了老房子的特色.
+T 女：李老师，现在的孩子整天盯着屏幕，怎么才能让他们爱上读书呢？ 男：最有效的办法是父母自己先拿起书。如果父母天天看手机，却要求孩子读书，孩子是不会听的。 女：那应该选什么样的书？ 男：开始的时候别管有没有用，先让孩子自己选。有了兴趣，再慢慢推荐经典作品。 女：每天读多长时间合适？ 男：二十分钟就行，关键是坚持。
+L4 @ ? 男的认为让孩子爱读书的最好办法是什么？ | 不让孩子用手机 ; 父母自己先读书 ; 买很多书 ; 请家庭教师 | B | 屏幕 | 父母自己先拿起书: parents should pick up a book first. | 父母自己先拿起书: los padres deben tomar primero un libro.
+L4 @ ? 刚开始读书时，应该读什么书？ | 经典作品 ; 老师推荐的 ; 对学习有用的 ; 孩子自己选的 | D | 经典 | 先让孩子自己选: let the child choose at first. The classics (经典) come later. | 先让孩子自己选: que el niño elija primero. Los clásicos (经典) vienen después.
+L4 @ ? 每天读书的关键是什么？ | 坚持 ; 时间长 ; 环境安静 ; 记住内容 | A | 推荐 | 关键是坚持: the key is to keep going. | 关键是坚持: la clave es la constancia.
+T 男：这次去沙漠旅行，你印象最深的是什么？ 女：是那里的夜晚。城市里很少能看到星星，可是在沙漠里，满天都是，好像伸手就能摸到。 男：晚上不冷吗？ 女：特别冷，白天三十多度，夜里只有几度，幸亏向导提醒我们多带了衣服。
+L4 @ ? 女的对什么印象最深？ | 白天的阳光 ; 沙漠里的动物 ; 沙漠的星空 ; 当地的美食 | C | 沙漠 | 是那里的夜晚……满天都是星星: the night sky full of stars. | 是那里的夜晚……满天都是星星: el cielo nocturno lleno de estrellas.
+L4 @ ? 关于沙漠的夜晚，可以知道什么？ | 温度很低 ; 经常下雨 ; 风很大 ; 非常热闹 | A | 沙漠 | 夜里只有几度: only a few degrees at night. | 夜里只有几度: solo unos pocos grados por la noche.
+T 有一家公司的电梯总是很慢，员工们每天都抱怨。经理本来打算换一部新电梯，可是费用太高。后来，一位心理学专业的员工提了一个建议：在电梯旁边装几面大镜子。镜子装好以后，抱怨的人果然少了。其实电梯的速度一点儿也没变，只是大家等电梯的时候忙着照镜子、整理衣服，就不觉得时间长了。
+L4 @ ? 经理为什么没有换电梯？ | 电梯没有坏 ; 费用太高 ; 员工反对 ; 没有时间 | B | 抱怨 | 可是费用太高: but it cost too much. | 可是费用太高: pero costaba demasiado.
+L4 @ ? 那位员工提了什么建议？ | 让大家走楼梯 ; 提高电梯速度 ; 改变上班时间 ; 在电梯旁装镜子 | D | 装 | 在电梯旁边装几面大镜子: put large mirrors next to the lift. | 在电梯旁边装几面大镜子: poner espejos grandes junto al ascensor.
+L4 @ ? 抱怨的人为什么少了？ | 电梯变快了 ; 人变少了 ; 不觉得等的时间长了 ; 公司给了补偿 | C | 果然 | The lift was as slow as before, but people were busy with the mirror: 就不觉得时间长了. | El ascensor seguía igual de lento, pero la gente se entretenía con el espejo: 就不觉得时间长了.
+T 蜜蜂是一种非常勤劳的昆虫。为了酿一公斤蜂蜜，它们要飞行几十万公里，访问上百万朵花。更有趣的是，蜜蜂会用“跳舞”的方式告诉同伴花在哪儿：如果花离得近，它们就转圆圈；如果离得远，它们跳的舞看起来像数字“8”。科学家还发现，如果没有蜜蜂，很多植物就不能结果，人类的食物也会大大减少。
+L4 @ ? 蜜蜂怎么告诉同伴花的位置？ | 跳舞 ; 唱歌 ; 留下气味 ; 带同伴去 | A | 昆虫 | 用“跳舞”的方式告诉同伴: they tell the others by dancing. | 用“跳舞”的方式告诉同伴: avisan a las demás bailando.
+L4 @ ? 如果花离得远，蜜蜂会怎么做？ | 转圆圈 ; 飞得很高 ; 跳像“8”的舞 ; 停在原地 | C | 数字 | 离得远……像数字“8”. The circle is for flowers nearby. | 离得远……像数字“8”. El círculo es para flores cercanas.
+L4 @ ? 如果没有蜜蜂，会怎么样？ | 花会更多 ; 食物会减少 ; 天气会变化 ; 昆虫会增加 | B | 人类 | 人类的食物也会大大减少: there would be much less food for people. | 人类的食物也会大大减少: habría mucha menos comida para las personas.
+T 我第一次当主持人时，紧张得把准备好的话全忘了，在台上站了将近一分钟。那一分钟对我来说好像一年那么长。最后我只好笑着说：“对不起，我太激动了，把词都忘了。”没想到观众不但没有批评我，反而热烈地鼓起掌来。从那以后我明白了，真诚比完美更能打动人。
+L4 @ ? 说话人第一次主持时怎么了？ | 迟到了 ; 说错了名字 ; 忘了要说的话 ; 摔倒了 | C | 主持 | 把准备好的话全忘了: he forgot everything he had prepared. | 把准备好的话全忘了: olvidó todo lo preparado.
+L4 @ ? 观众有什么反应？ | 热烈鼓掌 ; 提前离开 ; 大声批评 ; 要求退票 | A | 鼓掌 | 观众……热烈地鼓起掌来: the audience applauded warmly. | 观众……热烈地鼓起掌来: el público aplaudió con ganas.
+L4 @ ? 说话人明白了什么？ | 准备越多越好 ; 不要当主持人 ; 观众很难满意 ; 真诚比完美重要 | D | 真诚 | 真诚比完美更能打动人: sincerity moves people more than perfection. | 真诚比完美更能打动人: la sinceridad emociona más que la perfección.
+T 一项针对两千名上班族的调查显示，超过六成的人每天坐着的时间在八小时以上。专家指出，长时间坐着不仅会引起腰疼，还会增加得心脏病的风险。他们建议，每工作一小时就站起来活动五分钟，比如倒杯水、伸伸胳膊，或者走到同事面前谈事情，而不是发消息。
+L4 @ ? 调查的对象是什么人？ | 大学生 ; 上班族 ; 医生 ; 退休老人 | B | 调查 | 针对两千名上班族的调查: a survey of two thousand office workers. | 针对两千名上班族的调查: una encuesta a dos mil oficinistas.
+L4 @ ? 专家建议每工作一小时做什么？ | 喝杯咖啡 ; 睡一会儿 ; 给同事发消息 ; 活动五分钟 | D | 专家 | 每工作一小时就站起来活动五分钟: move for five minutes every hour. | 每工作一小时就站起来活动五分钟: moverse cinco minutos cada hora.
+T 清明节前后，南方的茶农就开始忙起来了。这个时候采的茶叶叫“明前茶”，因为天气还比较凉，茶树长得慢，叶子又嫩又小，数量也少，所以价格比较高。采茶一般在早晨进行，而且必须用手工，因为机器容易弄坏嫩叶。一个熟练的工人忙一整天，采下来的茶叶最后也只能做成半公斤左右的干茶。
+L4 @ ? “明前茶”为什么价格高？ | 数量少 ; 颜色好看 ; 机器采的 ; 只在北方有 | A | 数量 | 叶子又嫩又小，数量也少，所以价格比较高. | Las hojas son tiernas y pequeñas y hay pocas, por eso es cara: 数量也少.
+L4 @ ? 采明前茶必须怎么做？ | 用机器采 ; 在晚上采 ; 等到夏天 ; 用手工采 | D | 手工 | 必须用手工: it must be done by hand, because machines damage the leaves. | 必须用手工: hay que hacerlo a mano, porque las máquinas dañan las hojas.
+T 有个年轻人向一位著名的书法家学习写字。他总觉得自己进步很慢，就问老师有没有什么秘密。老师把他带到院子里，指着一口大水缸说：“我年轻的时候，练字用完了十八缸水。”年轻人听了很不好意思，从此再也不问什么秘密，每天认真练习，几年以后，他的字也出名了。
+L4 @ ? 年轻人为什么去问老师？ | 想买老师的字 ; 觉得自己进步慢 ; 不想学了 ; 要搬家 | B | 进步 | 他总觉得自己进步很慢: he felt that he was improving slowly. | 他总觉得自己进步很慢: sentía que avanzaba despacio.
+L4 @ ? 老师的话是什么意思？ | 水很重要 ; 要节约用水 ; 只有多练习才能写好 ; 年轻人太懒 | C | 秘密 | Eighteen vats of water for ink means years of practice: there is no secret. | Dieciocho tinajas de agua para la tinta son años de práctica: no hay secreto.
+L4 尊敬的旅客，由于前方路段正在维修，本次列车将在此站临时停车大约十五分钟。请您在车厢内耐心等待，不要下车。给您带来的不便，我们深表歉意。 ? 列车为什么停车？ | 有乘客生病 ; 前面的路在维修 ; 天气不好 ; 到了终点站 | B | 维修 | 前方路段正在维修: the track ahead is being repaired. | 前方路段正在维修: están reparando la vía más adelante.
+T 说起打包行李，很多人习惯把衣服叠得整整齐齐，其实把衣服卷起来更（1）空间，而且不容易出现折痕。另外，鞋子里面也可以（2）利用，比如放袜子或充电器。液体要单独装进密封袋，以免漏出来弄脏衣服。最后，别忘了在箱子上（3）一个明显的标志，这样取行李时一眼就能认出来。
+R5 @ ? （1） | 节省 ; 减少 ; 限制 ; 占用 | A | 节省 | 节省空间 is to save space. 占用 is the opposite. | 节省空间 es ahorrar espacio. 占用 es lo contrario.
+R5 @ ? （2） | 充满 ; 严格 ; 充分 ; 逐渐 | C | 充分 | 充分利用 is a fixed pair: to make full use of. | 充分利用 es una combinación fija: aprovechar al máximo.
+R5 @ ? （3） | 插 ; 贴 ; 挂号 ; 抄 | B | 贴 | 贴 is to stick on, for example a label. | 贴 es pegar, por ejemplo una etiqueta.
+T 有一位画家，画画儿从不用昂贵的颜料，（4）用咖啡、茶和酱油。朋友们觉得奇怪，他却说：“重要的不是材料，而是你怎么（5）这个世界。”他的作品颜色虽然简单，却给人一种温暖的感觉。去年，他的作品在博物馆（6），吸引了上万名观众。
+R5 @ ? （4） | 即使 ; 而是 ; 因而 ; 哪怕 | B | 重要 | 不……而是……: not this, but that. | 不……而是……: no esto, sino aquello.
+R5 @ ? （5） | 观察 ; 检查 ; 参观 ; 访问 | A | 观察 | 观察世界 is to look at the world closely. 参观 is for places you visit. | 观察世界 es observar el mundo. 参观 es para lugares que se visitan.
+R5 @ ? （6） | 展开 ; 表演 ; 出版 ; 展出 | D | 展出 | Works of art in a museum are 展出 (on display). | Las obras de arte en un museo se 展出 (exponen).
+T 为什么人在紧张的时候手心会出汗？科学家认为，这跟人类的祖先有关。在古代，人们遇到危险时需要马上爬树或者拿起工具，手心有一点儿汗能（7）摩擦力，抓东西更牢。（8），现代人很少遇到这样的危险，但是身体还（9）着这种反应。所以，下次考试前手心出汗时，不必担心，那只是身体在告诉你：“我已经（10）！”
+R5 @ ? （7） | 增强 ; 降低 ; 改正 ; 扩大 | A | 增强 | 增强 goes with force and ability. 扩大 is for size and range. | 增强 va con fuerza y capacidad. 扩大 es para tamaño y alcance.
+R5 @ ? （8） | 总之 ; 比如 ; 于是 ; 尽管如此 | D | 如此 | 尽管如此 (even so) turns to today: the danger is gone, but the reaction stays. | 尽管如此 (aun así) pasa al presente: el peligro ya no está, pero la reacción sigue.
+R5 @ ? （9） | 保护 ; 保留 ; 保证 ; 保险 | B | 保留 | 保留 is to keep something from before. | 保留 es conservar algo de antes.
+R5 @ ? （10） | 不想再等了 ; 完全忘记了 ; 准备好了 ; 没有力气了 | C | 反应 | The reaction gets the body ready for danger: 准备好了. | La reacción prepara el cuerpo para el peligro: 准备好了.
+BANK 可是，马的主人带着很多钱走遍全国，三年过去了，一匹千里马也没买到。 ; 古时候，有一位国王非常喜欢马，愿意用一千两黄金买一匹千里马。 ; 消息传开以后，人们都相信国王是真心爱马。不到一年，就有人送来了三匹千里马。 ; 国王知道后非常生气：“我要的是活马，你怎么花这么多钱买一匹死马回来？” ; 这时，一位大臣主动要求去买马。三个月后，他终于找到了一匹，可惜马已经死了，他还是用五百两黄金买下了马骨头。
+R7 五个段落（A–E）组成一个完整的故事。 ? 第一段是： | B | 黄金 | 古时候 opens the story and presents the king. | 古时候 (hace mucho tiempo) abre el cuento y presenta al rey.
+R7 五个段落（A–E）组成一个完整的故事。 ? 第二段是： | A | 匹 | 可是 turns the wish into a problem: three years and no horse. | 可是 convierte el deseo en problema: tres años sin caballo.
+R7 五个段落（A–E）组成一个完整的故事。 ? 第三段是： | E | 主动 | 这时 follows the failure: a minister offers to go. | 这时 sigue al fracaso: un ministro se ofrece a ir.
+R7 五个段落（A–E）组成一个完整的故事。 ? 第四段是： | D | 活 | The king is angry about the dead horse from the paragraph before. | El rey se enfada por el caballo muerto del párrafo anterior.
+R7 五个段落（A–E）组成一个完整的故事。 ? 第五段是： | C | 传 | 不到一年 gives the happy end: people now trust the king. | 不到一年 da el final feliz: la gente ya confía en el rey.
+BANK 她先向邻居请教种菜的方法，又在网上看了大量视频，还专门做了笔记。 ; 去年退休以后，张阿姨突然觉得生活没有了目标，整天坐在沙发上看电视。 ; 第一次收获的时候，她把蔬菜分给了整个楼的邻居，大家都夸她种得好。 ; 女儿看在眼里，急在心里，就建议她在楼顶种点儿蔬菜，既能锻炼身体，又能打发时间。 ; 如今，在她的带动下，楼里已经有十几家人在楼顶种起了菜，邻居之间的关系也越来越亲近了。
+R7 五个段落（A–E）组成一篇完整的文章。 ? 第一段是： | B | 退休 | It presents 张阿姨 and the problem after she retired. | Presenta a 张阿姨 y el problema tras jubilarse.
+R7 五个段落（A–E）组成一篇完整的文章。 ? 第二段是： | D | 蔬菜 | The daughter sees the problem and has an idea. | La hija ve el problema y tiene una idea.
+R7 五个段落（A–E）组成一篇完整的文章。 ? 第三段是： | A | 请教 | 她先……: first she learns how to grow vegetables. | 她先……: primero aprende a cultivar verduras.
+R7 五个段落（A–E）组成一篇完整的文章。 ? 第四段是： | C | 收获 | After learning comes the first harvest (第一次收获). | Tras aprender llega la primera cosecha (第一次收获).
+R7 五个段落（A–E）组成一篇完整的文章。 ? 第五段是： | E | 如今 | 如今 (nowadays) closes the text with the result. | 如今 (hoy en día) cierra el texto con el resultado.
+T 在云南的一个小山村里，有一所只有十二个学生的小学。学校里的老师叫杨明，他已经在这里教了二十三年书。¶刚来的时候，学校连一张像样的桌子都没有，冬天教室里冷得像冰箱。跟他一起来的几位老师先后离开了，杨明也曾经想过放弃。可是临走的那天早晨，他看见孩子们站在路口，手里拿着自己家种的苹果，谁也不说话。他把行李又背了回去。¶这些年来，杨明既是老师，又是厨师、医生，还是修理工。他自己动手修好了教室，还教孩子们唱歌、画画儿。为了让孩子们看到外面的世界，他用自己的工资买了一台旧电视。如今，他教过的学生里，有三十多人考上了大学，其中两个人毕业后回到村里，成了他的同事。¶有记者问他后悔不后悔，他想了想，说：“城市里不缺我这样一个老师，可是这里缺。”
+R4 @ ? 杨明刚来时，学校怎么样？ | 学生很多 ; 条件很差 ; 刚刚建好 ; 离城市很近 | B | 条件 | 连一张像样的桌子都没有: there was not even one decent desk. | 连一张像样的桌子都没有: no había ni una mesa decente.
+R4 @ ? 杨明为什么没有离开？ | 找不到别的工作 ; 工资提高了 ; 家人反对 ; 舍不得孩子们 | D | 舍不得 | The children waited for him with apples, and he took his luggage back. | Los niños lo esperaban con manzanas, y él volvió con su equipaje.
+R4 @ ? 杨明用自己的工资做了什么？ | 买了一台电视 ; 修了路 ; 送学生上大学 ; 买了新桌子 | A | 工资 | 用自己的工资买了一台旧电视, to show the children the outside world. | 用自己的工资买了一台旧电视, para mostrarles el mundo a los niños.
+R4 @ ? 杨明最后的话是什么意思？ | 他不喜欢城市 ; 城市里老师太多 ; 这里更需要他 ; 他打算去城市 | C | 缺 | 这里缺 (here they lack one): the village needs him more. | 这里缺 (aquí falta): el pueblo lo necesita más.
+T 近年来，“二手经济”在年轻人中越来越流行。过去，不少人觉得用别人用过的东西没有面子，而现在，买卖二手商品已经成了一种时髦的生活方式。¶最初，人们在网上出售的主要是旧书和旧手机。现在，从衣服、家具到乐器、相机，几乎什么都可以买到。有人算过一笔账：一台用了一年的相机，价格往往只有新的一半，而质量几乎没有差别。¶除了省钱，环保也是重要的原因。生产一条牛仔裤大约需要几千升水，如果一条裤子能多穿几年，就等于节约了大量的水。很多年轻人表示，让闲着的东西找到新主人，自己也会觉得很满足。¶当然，二手交易也存在一些问题。比如，有的卖家不说明商品的缺点，买家收到以后才发现上当了。因此，专家提醒消费者，交易前要仔细询问，保留聊天记录，并尽量选择有保障的平台。
+R4 @ ? 过去，有些人为什么不愿意用二手商品？ | 价格太高 ; 觉得没面子 ; 质量太差 ; 不容易买到 | B | 二手 | 觉得用别人用过的东西没有面子: they felt ashamed to use other people's things. | 觉得用别人用过的东西没有面子: les daba vergüenza usar cosas de otros.
+R4 @ ? 第二段举相机的例子，是为了说明二手商品： | 种类很多 ; 容易坏 ; 又便宜又好用 ; 不受欢迎 | C | 商品 | Half the price and almost the same quality: 质量几乎没有差别. | La mitad del precio y casi la misma calidad: 质量几乎没有差别.
+R4 @ ? 文章提到牛仔裤，是想说明： | 二手交易很环保 ; 牛仔裤很流行 ; 水的价格很高 ; 年轻人爱买衣服 | A | 牛仔裤 | Wearing trousers longer saves a lot of water, so it is good for the environment (环保). | Usar más tiempo un pantalón ahorra mucha agua, así que es bueno para el medio ambiente (环保).
+R4 @ ? 关于二手交易，专家有什么建议？ | 只买新商品 ; 不要相信卖家 ; 马上付款 ; 保留聊天记录 | D | 交易 | 交易前要仔细询问，保留聊天记录. | Preguntar bien antes y guardar el chat: 保留聊天记录.
+T 你有没有过这样的经历：明明有很多事情要做，却总是不想开始，一会儿看看手机，一会儿收拾收拾桌子，直到最后一刻才急急忙忙地完成？这就是“拖延”。¶很多人认为，拖延是因为懒。但心理学家发现，拖延往往跟情绪有关。当一件事让我们感到有压力、担心做不好的时候，大脑就会想办法躲开它，去做一些轻松的事。也就是说，我们躲的不是事情本身，而是它带来的不愉快的感觉。¶那么，怎样才能克服拖延呢？首先，可以把大任务分成小任务。“写一篇论文”听起来很可怕，“今天写二百字”就容易多了。其次，可以试试“五分钟法”：告诉自己只做五分钟，五分钟以后想停就停。奇怪的是，大多数人一旦开始了，就会继续做下去。最后，不要因为一次拖延就批评自己。研究表明，能原谅自己的学生，下一次考试前反而更少拖延。
+R4 @ ? 心理学家认为拖延的主要原因是： | 太懒 ; 时间太多 ; 想躲开不愉快的感觉 ; 不会安排时间 | C | 情绪 | 我们躲的不是事情本身，而是它带来的不愉快的感觉. | No huimos de la tarea, sino de la sensación desagradable: 不愉快的感觉.
+R4 @ ? 作者举写论文的例子，是为了说明： | 论文很难写 ; 应该把大任务分小 ; 写论文要快 ; 每天要写很多字 | B | 论文 | 把大任务分成小任务: split a large task into small ones. | 把大任务分成小任务: dividir una tarea grande en pequeñas.
+R4 @ ? 关于“五分钟法”，可以知道： | 开始后多数人会继续 ; 五分钟后必须停 ; 每天做五次 ; 只适合学生 | A | 一旦 | 大多数人一旦开始了，就会继续做下去. | Una vez que empiezan (一旦开始了), la mayoría sigue.
+R4 @ ? 根据最后一段，拖延以后应该： | 严厉批评自己 ; 请别人监督 ; 放弃任务 ; 原谅自己 | D | 克服 | 能原谅自己的学生……反而更少拖延: students who forgive themselves put things off less. | 能原谅自己的学生……反而更少拖延: los alumnos que se perdonan postergan menos.
+T 中国人过春节时喜欢贴“福”字，而且常常把它倒过来贴。这是为什么呢？¶因为“倒”和“到”的发音一样，“福倒了”听起来就像“福到了”，意思是幸福已经来到家里。关于这个习惯，还有一个传说：古代有一户人家，让不认识字的仆人去贴“福”字，结果他贴倒了。主人非常生气，正要罚他，旁边一个聪明的人赶紧说：“恭喜恭喜，福到了！”主人听了，马上高兴起来。¶不过，民俗专家指出，并不是所有的“福”字都要倒着贴。大门上的“福”字应该正着贴，因为大门是一个家的脸面，要显得正式。倒着贴的“福”字一般贴在屋里的柜子上，表示福气到了家里，不会再跑出去。
+R4 @ ? 人们为什么把“福”字倒着贴？ | 这样更好看 ; “倒”和“到”发音一样 ; 古代的法律规定 ; 方便客人看 | B | 福 | “福倒了”听起来就像“福到了”: it sounds like happiness has arrived. | “福倒了”听起来就像“福到了”: suena como la felicidad ha llegado.
+R4 @ ? 传说中，主人后来为什么高兴了？ | 仆人道歉了 ; 仆人认识字了 ; 他得到了礼物 ; 有人说“福到了” | D | 传说 | 旁边一个聪明的人赶紧说：“恭喜恭喜，福到了！” | Una persona lista dijo enseguida que la felicidad había llegado: 福到了.
+R4 @ ? 根据专家的说法，大门上的“福”字应该： | 正着贴 ; 倒着贴 ; 贴两个 ; 不要贴 | A | 显得 | 大门上的“福”字应该正着贴: upright on the main door. | 大门上的“福”字应该正着贴: en la puerta principal va derecho.
+W4 请根据下面四张图，写一篇不少于100字的作文，写出发生在李明和伙伴们身上的故事。¶1 ⛺🎒　2 🌧️⚡　3 🏠👵　4 🍲😊 | - | 100 | 上个周末，李明和几个伙伴背着包去山里露营。刚搭好帐篷，天突然黑了下来，接着就下起了大雨，还不停地打雷。帐篷很快就湿了，大家又冷又怕。这时，李明看见不远处有一座小房子，就带着伙伴们跑了过去。开门的是一位老奶奶，她热情地让他们进屋，还给他们煮了一大锅热汤。大家一边喝汤，一边听老奶奶讲故事，心里暖暖的。李明说，这是他最难忘的一次露营。 | Say something about each of the four pictures and join them with words like 突然, 这时 and 最后. | Di algo de cada una de las cuatro imágenes y únelas con palabras como 突然, 这时 y 最后.
+W4 有人说：“习惯决定未来。”请写一篇不少于200字的作文，谈谈一个对你有帮助的好习惯，以及你是怎么养成它的。 | - | 200 | 我最好的习惯是每天写日记。刚上大学的时候，我一个人在陌生的城市生活，常常觉得孤单，又不好意思跟别人说。有一天，我在书店里看到一个漂亮的本子，就买了下来，开始写日记。¶一开始很难坚持。有时候太累，有时候觉得没什么可写。后来我给自己定了一个简单的规则：每天只写三句话，一句写今天发生的事，一句写自己的感受，一句写明天的计划。因为要求不高，我很快就习惯了，现在不写反而睡不着。¶这个习惯给我带来了很多好处。首先，它让我更了解自己，遇到问题时更加冷静。其次，我的写作水平也提高了不少。每当翻开以前的日记，看到自己一点点进步，我就充满了信心。我想，好习惯不需要多么伟大，只要每天坚持一点儿，就能慢慢改变我们的生活。 | Name the habit, how it began, what was hard, and what it changed. One paragraph for each works well. | Di cuál es el hábito, cómo empezó, qué fue difícil y qué cambió. Funciona bien un párrafo para cada cosa.

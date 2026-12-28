@@ -41,9 +41,11 @@ Spanish from Spain), with corrections. Spanish examples lean towards Latin Ameri
 
 ## Mock exams
 
-Mock exams are in `content/mock/hskN.txt` (HSK 1 for now): 40 questions of our own in the eight parts of the new exam.
-The format is described in `scripts/build-mock.mjs`, which also adds the pinyin, checks that every word belongs to the
-level, and writes `src/lib/mockData.ts`. Run it after editing. Recordings are read by the phone's Chinese voice.
+Every level of the three courses has one, in `content/mock/`: `hskN.txt` (HSK), `deleN.txt` (DELE A1 to C1) and `engN.txt`
+(Cambridge A1 to C1, then IELTS), N being the level in the course. The questions are our own, in the parts of the official
+exam; its texts are often shorter here, and the A1 English exam is only modelled on Cambridge's. The format is described in
+`scripts/build-mock.mjs`, which checks the files, adds the pinyin for HSK 1 and 2 and writes `src/lib/mockData.ts`. Run it
+after editing. Recordings are read by the phone's voice. Learners rate their own texts and spoken answers next to an example.
 
 ## Stages: grammar, conversations and tests
 

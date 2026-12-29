@@ -11,7 +11,7 @@ Expo (React Native) app for Android and iPhone: word paths for the whole new HSK
 in 29 themed units, the rest in lessons of 10 words), each word with
 pinyin, English and Spanish meaning and an example
 sentence; flashcards with audio,
-quizzes, review of missed words, weekly friends ranking, live PK, group game rooms, quiz alarm, and
+quizzes, daily spaced review of words and mock exam mistakes, weekly friends ranking, live PK, group game rooms, quiz alarm, and
 speaking practice with pronunciation scores from Azure AI Speech.
 
 ## Content
@@ -62,6 +62,18 @@ the whole level comes last. HSK 1 and DELE A1 have them; the other levels are st
 - Chinese sentences have a space between words. That gives the pinyin (from the word list) and the tiles to put in order.
 
 "Find my level" asks a few words of each level and suggests where to start. Nothing is locked between levels.
+
+## Daily review
+
+Everything learned comes back after 1, 3, 7, 14, 30, 60 and then every 120 days (`src/lib/srs.ts`). A mistake, in a lesson, a game,
+an exam or the review itself, is due the same day and starts again. A review round has up to 20 words, and a missed one is asked
+again at the end of the round. The plan is `cards` in the saved progress and follows the account.
+
+Questions answered wrong in a mock exam are planned the same way (`src/lib/mistakes.ts`) and practised on their own screen, with the
+explanation. Their key is a hash of the question, so an edited question drops out. Open answers and questions left empty are not saved.
+
+Progress from versions before this plan is converted when it is loaded: old mistakes are due at once, words of finished lessons
+come in portions of 20 a day.
 
 ## Languages
 

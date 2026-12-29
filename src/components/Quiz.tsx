@@ -12,9 +12,11 @@ type Props = {
   onAnswer: (it: Item, good: boolean) => boolean;
   onDone: () => void;
   onQuit: () => void;
+  /** Answers so far count even when the learner leaves. */
+  kept?: boolean;
 };
 
-export function Quiz({ items: start, onAnswer, onDone, onQuit }: Props) {
+export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
   const { t, lang } = useStore();
   const [items, setItems] = useState(start);
   const [i, setI] = useState(0);
@@ -93,7 +95,7 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit }: Props) {
         </View>
       )}
     </View>
-      <LeaveSheet open={leaving} onStay={() => setLeaving(false)} onLeave={() => { setLeaving(false); onQuit(); }} />
+      <LeaveSheet open={leaving} kept={kept} onStay={() => setLeaving(false)} onLeave={() => { setLeaving(false); onQuit(); }} />
     </View>
   );
 }

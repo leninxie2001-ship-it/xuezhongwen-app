@@ -50,6 +50,7 @@ export default function Root() {
         <Stack.Screen name="stage" options={{ gestureEnabled: false }} />
         <Stack.Screen name="place" />
         <Stack.Screen name="review-quiz" />
+        <Stack.Screen name="review-mock" />
         <Stack.Screen name="account" />
         <Stack.Screen name="parents" />
         <Stack.Screen name="duel" options={{ gestureEnabled: false }} />

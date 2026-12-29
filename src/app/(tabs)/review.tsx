@@ -1,43 +1,62 @@
 import { router } from 'expo-router';
-import { Pressable, ScrollView, Text, View } from 'react-native';
-import { BY } from '../../lib/data';
-import { meaning } from '../../lib/quiz';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Bear } from '../../components/Bear';
+import { allAsks, comingWords, useDue } from '../../lib/due';
 import { useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 import { useWide } from '../../lib/wide';
 
+const SHOWN = 40;
+
 export default function Review() {
-  const { s, t, lang } = useStore();
+  const { s, t } = useStore();
   const { wide } = useWide();
-  const ws = Object.keys(s.wrong).map((k) => BY[k]).filter((w) => w?.c === s.learn);
+  const { words, asks } = useDue();
+  const soon = comingWords(s.cards, s.learn, 1), week = comingWords(s.cards, s.learn, 7);
+  const saved = allAsks(s.cards, s.learn).length;
+  const btn = [S.btn, { marginTop: 14 }, wide && st.btnW];
   return (
     <ScrollView style={S.screen} contentContainerStyle={[S.pad, wide && S.page]}>
       <Text style={S.h2}>{t.review}</Text>
       <Text style={S.sub}>{t.revS}</Text>
-      {ws.length === 0 ? (
-        <View style={{ alignItems: 'center', padding: 30 }}>
-          <Bear size={120} mood="right" />
-          <Text style={{ color: C.mute }}>{t.revEmpty}</Text>
-        </View>
-      ) : (<>
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginBottom: 18 }}>
-          {ws.map((w) => wide ? (
-            <View key={w.key} style={{ width: '32%', borderWidth: 2, borderColor: C.line, borderRadius: 16, padding: 16 }}>
-              <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline', gap: 8 }}>
-                <Text style={{ fontSize: 26, fontWeight: '800', color: C.ink, flexShrink: 1 }}>{w.h}</Text><Text style={{ fontSize: 14, color: C.mute }}>{s.wrong[w.key]}/3</Text>
-              </View>
-              <Text style={{ color: C.red, fontSize: 15 }}>{w.p}</Text>
-              <Text style={{ color: C.mute, fontSize: 15 }} numberOfLines={2}>{meaning(w, lang)}</Text>
+      <View style={wide && { flexDirection: 'row', gap: 20, alignItems: 'flex-start' }}>
+        <View style={[S.panel, wide && { flex: 1, padding: 24 }]}>
+          <Text style={st.head}>{t.revWords}</Text>
+          {words.length > 0 ? (<>
+            <Text style={st.due}>{t.revDue(words.length)}</Text>
+            <View style={st.chips}>
+              {words.slice(0, SHOWN).map((w) => <View key={w.key} style={st.chip}><Text style={{ fontSize: s.learn === 'zh' ? 20 : 17, color: C.ink }}>{w.h}</Text></View>)}
+              {words.length > SHOWN && <View style={st.chip}><Text style={{ fontSize: 17, color: C.mute }}>+{words.length - SHOWN}</Text></View>}
             </View>
-          ) : (
-            <View key={w.key} style={{ backgroundColor: C.soft, borderRadius: 10, paddingVertical: 4, paddingHorizontal: 10, flexDirection: 'row', alignItems: 'baseline', gap: 4 }}>
-              <Text style={{ fontSize: 20, color: C.ink }}>{w.h}</Text><Text style={{ fontSize: 13, color: C.mute }}>{s.wrong[w.key]}/3</Text>
+          </>) : (
+            <View style={{ alignItems: 'center', paddingVertical: 12, gap: 8 }}>
+              <Bear size={96} mood={week ? 'right' : 'normal'} />
+              <Text style={{ color: C.mute, fontSize: 16, textAlign: 'center' }}>{week ? t.revNone : t.revFirst}</Text>
             </View>
-          ))}
+          )}
+          {week > 0 && <Text style={st.info}>{t.revNext(soon, week)}</Text>}
+          {words.length > 0 && <Pressable accessibilityRole="button" style={btn} onPress={() => router.push('/review-quiz')}><Text style={S.btnT}>{t.revStart}</Text></Pressable>}
         </View>
-        <Pressable style={[S.btn, wide && { alignSelf: 'flex-start', minWidth: 280 }]} onPress={() => router.push('/review-quiz')}><Text style={S.btnT}>{t.revStart} ({Math.min(10, ws.length)})</Text></Pressable>
-      </>)}
+        <View style={[S.panel, wide && { flex: 1, padding: 24 }]}>
+          <Text style={st.head}>{t.mkT}</Text>
+          <Text style={[S.sub, { marginBottom: 0 }]}>{saved ? t.mkS : t.mkNone}</Text>
+          {saved > 0 && <Text style={st.info}>{t.mkDue(asks.length, saved)}</Text>}
+          {saved > 0 && (
+            <Pressable accessibilityRole="button" style={[...btn, !asks.length && S.ghost]} onPress={() => router.push('/review-mock')}>
+              <Text style={asks.length ? S.btnT : S.ghostT}>{asks.length ? t.mkGo : t.mkAgain}</Text>
+            </Pressable>
+          )}
+        </View>
+      </View>
     </ScrollView>
   );
 }
+
+const st = StyleSheet.create({
+  head: { fontSize: 15, fontWeight: '800', color: C.mute, marginBottom: 4 },
+  due: { fontSize: 24, fontWeight: '800', color: C.ink, marginBottom: 12 },
+  info: { fontSize: 15, color: C.mute, marginTop: 12 },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+  chip: { backgroundColor: C.soft, borderRadius: 10, paddingVertical: 4, paddingHorizontal: 10, justifyContent: 'center' },
+  btnW: { alignSelf: 'flex-start', minWidth: 240 },
+});

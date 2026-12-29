@@ -12,7 +12,7 @@ import { C, S } from '../../lib/theme';
 export default function Lesson() {
   const unit = Number(useLocalSearchParams<{ unit: string }>().unit) || 0;
   const u = UNITS[unit];
-  const { lang, t, addXP, missed, finishLesson, streakNow } = useStore();
+  const { lang, t, addXP, missed, known, finishLesson, streakNow } = useStore();
   const [phase, setPhase] = useState<'cards' | 'quiz' | 'result'>('cards');
   const [i, setI] = useState(0);
   const [run, setRun] = useState(0);
@@ -29,7 +29,7 @@ export default function Lesson() {
       <Stack.Screen options={{ gestureEnabled: false }} />
       <Quiz key={run} items={items} onQuit={() => router.back()}
         onAnswer={(it, good) => {
-          if (good) { if (!missedSet.has(it.w.key)) stats.ok++; stats.gain += addXP(10); return false; }
+          if (good) { if (!missedSet.has(it.w.key)) stats.ok++; stats.gain += addXP(10); known(it.w.key); return false; }
           missedSet.add(it.w.key); missed(it.w.key); return true;
         }}
         onDone={() => {

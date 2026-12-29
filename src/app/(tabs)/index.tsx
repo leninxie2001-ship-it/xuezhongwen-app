@@ -6,6 +6,7 @@ import { unitTitle } from '../../lib/quiz';
 import { useAccount } from '../../lib/account';
 import { pkConfigured } from '../../lib/room';
 import { today, useStore } from '../../lib/store';
+import { useDue } from '../../lib/due';
 import { levelTestId, levelTestOpen, PASS, stagesOf, stageUnits, stepId, stepOpen, STEPS, title } from '../../lib/teach';
 import { C, S } from '../../lib/theme';
 import { useWide } from '../../lib/wide';
@@ -54,7 +55,18 @@ export default function Learn() {
         ))}
       </View>
   );
+  const due = useDue(), left = due.words.length + due.asks.length;
   const actions = (<>
+      {left > 0 && (
+        <Pressable style={st.rev} accessibilityRole="button" onPress={() => router.navigate('/review')}>
+          <Text style={st.revHz}>复</Text>
+          <View style={{ flex: 1 }}>
+            <Text style={st.nt}>{t.homeRev}</Text>
+            <Text style={st.nd}>{t.homeRevS(due.words.length, due.asks.length)}</Text>
+          </View>
+          <Text style={{ fontWeight: '800', fontSize: 17, color: C.red }}>›</Text>
+        </Pressable>
+      )}
       {next && (
         <View style={st.next}>
           <View style={st.nextTop}>
@@ -186,6 +198,8 @@ const st = StyleSheet.create({
   stageT: { fontSize: 22, fontWeight: '800', color: C.ink },
   lvRow: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 14 },
   lvL: { fontWeight: '800', color: C.mute, marginRight: 4 },
+  rev: { flexDirection: 'row', gap: 14, alignItems: 'center', borderWidth: 2, borderBottomWidth: 4, borderColor: C.red, borderRadius: 16, padding: 14, marginBottom: 14, minHeight: 64 },
+  revHz: { fontSize: 32, fontWeight: '900', color: C.red },
   next: { backgroundColor: C.soft, borderRadius: 20, padding: 16, gap: 14, marginBottom: 20 },
   nextTop: { flexDirection: 'row', alignItems: 'center', gap: 16 },
   nextHz: { fontSize: 60, fontWeight: '900', color: C.red },

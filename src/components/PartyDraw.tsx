@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Keyboard, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
-import { checkGuess, clearInk, drawChoices, DrawGame, drawOptions, dropInk, Ink, nextDrawing, Party, PartySeat, PICK_MS, quizPoints, ranking, sendInk, sendPick, sendQuizPoints, sendTry, setGame, size, TRY_MAX, watchInk, wipeInk } from '../lib/party';
+import { DRAW_WIN_MIN, checkGuess, clearInk, drawChoices, DrawGame, drawOptions, dropInk, Ink, nextDrawing, Party, PartySeat, PICK_MS, quizPoints, ranking, sendInk, sendPick, sendQuizPoints, sendTry, setGame, size, TRY_MAX, watchInk, wipeInk } from '../lib/party';
 import { fit, meaning } from '../lib/quiz';
 import { serverNow } from '../lib/room';
 import { useBlocked } from '../lib/safety';
@@ -74,7 +74,7 @@ export function PartyDraw({ party, game, seat, status, onQuit }: { party: Party;
 
   if (over) {
     const rows = ranking(party, game);
-    return <Podium rows={rows} me={rows.find((r) => r.uid === uid)} host={host} hostName={name(party.host)} status={status} onQuit={onQuit} onBack={() => setGame(pin, null)} />;
+    return <Podium kind="draw" id={`${pin}-${game.n}`} joined={game.order.includes(uid)} counts={game.order.length >= DRAW_WIN_MIN} rows={rows} me={rows.find((r) => r.uid === uid)} host={host} hostName={name(party.host)} status={status} onQuit={onQuit} onBack={() => setGame(pin, null)} />;
   }
 
   const small = box.h > 0 && box.h < 470; // the keyboard is open

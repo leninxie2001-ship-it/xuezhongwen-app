@@ -1,5 +1,6 @@
+import { useId } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
-import Svg, { Circle, Ellipse, G, Path } from 'react-native-svg';
+import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, Stop } from 'react-native-svg';
 import { isLook, Look, readLook } from '../lib/look';
 
 // The bear family. The head has the same shape as the bear of the brand, see Bear.tsx.
@@ -22,11 +23,24 @@ const FUR: Record<Look['fur'], Fur | null> = {
   mint: { f: '#9ED8BF', o: '#4E9A7C', m: '#EAF8F1', e: '#D2F0E3' },
   sky: { f: '#9CC9EC', o: '#4C86B5', m: '#EAF4FC', e: '#D3E8F8' },
   grape: { f: '#B9A3DE', o: '#7A61A8', m: '#F2ECFB', e: '#DDD0F2' },
+  rainbow: { f: '', o: '#7A61A8', m: '#FFFFFF', e: '#FFF3DC' }, // f is a gradient, see below
 };
-const BG: Record<Look['bg'], string> = { sky: '#CFE6F7', honey: '#FFE3A6', rose: '#FBD3CF', mint: '#CDEBDD', lilac: '#E3D9F5', cream: '#FFE9C9' };
+const RAINBOW = ['#F58C9B', '#FFC98A', '#FFE98F', '#A5E0B5', '#9CC9EC', '#C3A8EA'];
+const BG: Record<Look['bg'], string> = { sky: '#CFE6F7', honey: '#FFE3A6', rose: '#FBD3CF', mint: '#CDEBDD', lilac: '#E3D9F5', cream: '#FFE9C9', night: '#34407A' };
+const STARS = [[14, 2, 1.8], [30, -7, 1.3], [72, -9, 1.6], [-1, 24, 1.4], [99, 26, 1.8], [4, 44, 1.1], [103, 48, 1.3], [58, -11, 1.1], [92, 12, 1.2]];
 
 const Line = ({ d, c, w = 3.5 }: { d: string; c: string; w?: number }) => <Path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
 const Dot = ({ x, y, r, c }: { x: number; y: number; r: number; c: string }) => <Circle cx={x} cy={y} r={r} fill={c} />;
+
+const star = (x: number, y: number, r: number) => `${Array.from({ length: 10 }, (_, i) => {
+  const a = (i * Math.PI) / 5, d = i % 2 ? r * 0.5 : r;
+  return `${i ? 'L' : 'M'}${(x + d * Math.sin(a)).toFixed(1)} ${(y - d * Math.cos(a)).toFixed(1)}`;
+}).join('')}Z`;
+const Medal = ({ c, edge }: { c: string; edge: string }) => (<>
+  <Line d="M30 80L50 89L70 80" c="#2F6FD6" w={5} />
+  <Circle cx={50} cy={91.5} r={8} fill={c} stroke={edge} strokeWidth={2} />
+  <Path d={star(50, 92, 4.6)} fill={edge} />
+</>);
 
 const HAT: Record<Look['hat'], React.ReactNode> = {
   none: null,
@@ -62,6 +76,37 @@ const HAT: Record<Look['hat'], React.ReactNode> = {
     <Path d="M31 24L26 1L39 11L50 -6L61 11L74 1L69 24Q50 13 31 24Z" fill="#FFC247" stroke="#D9963A" strokeWidth={2.5} strokeLinejoin="round" />
     <Dot x={50} y={10} r={3.4} c="#E5383B" /><Dot x={37} y={14.5} r={2.4} c="#4FA3E0" /><Dot x={63} y={14.5} r={2.4} c="#0C7A58" />
   </>),
+  beret: (<>
+    <Line d="M47 0L50 -7" c="#8E1F33" w={4} />
+    <Path d="M22 25Q13 4 44 -1Q82 -5 86 13Q87 24 68 22Q44 16 31 29Q24 31 22 25Z" fill="#C8324A" />
+    <Line d="M30 28Q46 15 69 21" c="#8E1F33" w={4} />
+  </>),
+  phones: (<>
+    <Line d="M14 46Q12 7 50 7Q88 7 86 46" c="#E5383B" w={6.5} />
+    {[13, 87].map((x) => <Ellipse key={x} cx={x} cy={52} rx={7.5} ry={12.5} fill="#4FA3E0" stroke="#FFFFFF" strokeWidth={3} />)}
+  </>),
+  helmet: (<>
+    <Path d="M50 -5Q62 -16 74 -8Q66 -6 64 2Q58 -4 50 2Z" fill="#E5383B" />
+    <Line d="M50 4V-6" c="#D9963A" w={4.5} />
+    <Path d="M15 41Q14 2 50 2Q86 2 85 41Q50 19 15 41Z" fill="#8F99A8" stroke="#5F6876" strokeWidth={2} strokeLinejoin="round" />
+    <Line d="M33 9Q28 18 27 28M67 9Q72 18 73 28" c="#5F6876" w={2} />
+    <Line d="M15 41Q50 19 85 41" c="#FFC247" w={6.5} />
+    <Path d="M50 8L58 18L50 27L42 18Z" fill="#FFC247" /><Dot x={50} y={17.5} r={3.4} c="#E5383B" />
+  </>),
+  laurel: (<>
+    <Line d="M19 35Q20 10 46 6M81 35Q80 10 54 6" c="#B9851B" w={2.5} />
+    {[[17, 31, -80], [25, 24, -20], [21, 18, -60], [32, 16, -5], [30, 7, -45], [42, 10, 10], [41, 1, -25]].map(([x, y, a]) => (
+      <G key={`${x}-${y}`}>
+        <Ellipse cx={x} cy={y} rx={7} ry={3.5} fill="#FFC247" stroke="#B9851B" strokeWidth={1.4} transform={`rotate(${a} ${x} ${y})`} />
+        <Ellipse cx={100 - x} cy={y} rx={7} ry={3.5} fill="#FFC247" stroke="#B9851B" strokeWidth={1.4} transform={`rotate(${-a} ${100 - x} ${y})`} />
+      </G>
+    ))}
+  </>),
+  palette: (<>
+    <Path d="M50 -10Q88 -10 88 8Q88 24 64 21Q56 20 52 23Q46 27 34 23Q12 18 12 5Q14 -10 50 -10Z" fill="#E9BE8A" stroke="#A8743C" strokeWidth={2.5} strokeLinejoin="round" />
+    <Dot x={28} y={5} r={5} c="#E5383B" /><Dot x={41} y={-2} r={5} c="#FFC247" /><Dot x={56} y={-2} r={5} c="#0C7A58" /><Dot x={70} y={3} r={5} c="#4FA3E0" /><Dot x={75} y={13} r={4} c="#8E5BD0" />
+    <Ellipse cx={46} cy={13} rx={6} ry={4} fill="#A8743C" />
+  </>),
 };
 const EYES: Record<Look['eyes'], React.ReactNode> = {
   none: null,
@@ -79,6 +124,18 @@ const EYES: Record<Look['eyes'], React.ReactNode> = {
     <Line d="M17 41H83" c="#FFC247" w={3} />
     <Line d="M23 46L28 53M59 46L64 53" c="#8D8C98" w={2.5} />
   </>),
+  race: (<>
+    <Path d="M12 38L48 43L43 59H23ZM88 38L52 43L57 59H77Z" fill="#1F7AE0" stroke="#FFFFFF" strokeWidth={3} strokeLinejoin="round" />
+    <Line d="M44 46H56" c="#FFFFFF" w={3} />
+    <Line d="M23 45L30 54M77 45L70 54" c="#9CC9EC" w={2.5} />
+  </>),
+  star: (<>
+    {[32, 68].map((x) => <Path key={x} d={star(x, 50, 16)} fill="#FFE98F" fillOpacity={0.55} stroke="#E0651B" strokeWidth={3} strokeLinejoin="round" />)}
+    <Line d="M46 46H54" c="#E0651B" w={3} />
+  </>),
+  paint: (<>
+    <Line d="M17 60L27 62M83 60L73 62" c="#E5383B" w={3.4} /><Line d="M18 66.5L28 67M82 66.5L72 67" c="#FFC247" w={3.4} /><Line d="M21 73L30 72M79 73L70 72" c="#4FA3E0" w={3.4} />
+  </>),
 };
 const NECK: Record<Look['neck'], React.ReactNode> = {
   none: null,
@@ -95,6 +152,13 @@ const NECK: Record<Look['neck'], React.ReactNode> = {
     <Line d="M27 80Q50 95 73 80" c="#E5383B" />
     <Path d="M50 85L58 93L50 101L42 93Z" fill="#E5383B" /><Path d="M50 89.5L53.5 93L50 96.5L46.5 93Z" fill="#FFC247" />
   </>),
+  bronze: <Medal c="#D58A4E" edge="#8F5222" />,
+  silver: <Medal c="#D5DBE3" edge="#7C8794" />,
+  gold: <Medal c="#FFD34D" edge="#B9851B" />,
+  rainbow: (<>
+    <Path d="M57 86L62 86L66 109L61 110Z" fill="#E5383B" /><Path d="M62 86L67 85.5L71.5 108L66 109Z" fill="#FFC247" /><Path d="M67 85.5L72 84.5L77 107L71.5 108Z" fill="#4FA3E0" />
+    <Line d="M22 78.5Q50 96.5 78 78.5" c="#E5383B" w={5} /><Line d="M22 82.5Q50 101 78 82.5" c="#FFC247" w={4.5} /><Line d="M23 86.5Q50 105 77 86.5" c="#4FA3E0" w={4.5} />
+  </>),
 };
 
 const Eye = ({ x, b }: { x: number; b: Kind }) => (b.whites
@@ -104,14 +168,17 @@ const Eye = ({ x, b }: { x: number; b: Kind }) => (b.whites
 
 /** A bear in a circle. Decoration only: the name is always beside it. */
 export function Avatar({ look, size }: { look: Look; size: number }) {
-  const b: Kind = { ...BEAR[look.bear], ...FUR[look.fur] }, limb = b.dark ?? b.f, ear = b.baby ? 14 : 12.5;
+  const b: Kind = { ...BEAR[look.bear], ...FUR[look.fur] }, shade = `fur${useId().replace(/\W/g, '')}`;
+  if (look.fur === 'rainbow') b.f = `url(#${shade})`;
+  const limb = b.dark ?? b.f, ear = b.baby ? 14 : 12.5;
   const place = `${look.hat === 'none' ? 'translate(-7 -11) scale(1.14)' : ''} ${b.baby ? 'translate(7 14) scale(0.86)' : ''}`.trim();
   return (
     <View style={{ width: size, height: size, borderRadius: size / 2, overflow: 'hidden', backgroundColor: BG[look.bg] }} aria-hidden>
       <Svg width={size} height={size} viewBox="-9 -15 118 118">
+        {look.fur === 'rainbow' && <Defs><LinearGradient id={shade} x1="0" y1="0" x2="1" y2="1">{RAINBOW.map((c, i) => <Stop key={c} offset={i / (RAINBOW.length - 1)} stopColor={c} />)}</LinearGradient></Defs>}
+        {look.bg === 'night' && STARS.map(([x, y, r]) => <Dot key={x} x={x} y={y} r={r} c="#FFE98F" />)}
         <G {...(place && { transform: place })}>
           <Path d="M50 80C78 80 92 94 95 116H5C8 94 22 80 50 80Z" fill={b.f === '#FFFFFF' && !b.dark ? b.m : limb} stroke={b.o} strokeWidth={2.5} />
-          {b.old && NECK[look.neck]}
           {(b.baby ? [21, 79] : [25, 75]).map((x) => <G key={x}><Circle cx={x} cy={29} r={ear} fill={limb} stroke={b.dark ?? b.o} strokeWidth={2.5} /><Dot x={x} y={29} r={ear * 0.52} c={b.e} /></G>)}
           <Path d="M50 19C73 19 87 34 87 54C87 75 72 86 50 86C28 86 13 75 13 54C13 34 27 19 50 19Z" fill={b.f} stroke={b.o} strokeWidth={2.5} />
           {b.dark && <><Ellipse cx={31} cy={50} rx={9.5} ry={11.5} fill={b.dark} transform="rotate(25 31 50)" /><Ellipse cx={69} cy={50} rx={9.5} ry={11.5} fill={b.dark} transform="rotate(-25 69 50)" /></>}
@@ -124,7 +191,7 @@ export function Avatar({ look, size }: { look: Look; size: number }) {
           <Line d="M50 66V70M42 71Q46 77 50 71Q54 77 58 71" c={INK} w={b.baby ? 3 : 3.5} />
           {EYES[look.eyes]}
           {HAT[look.hat]}
-          {!b.old && NECK[look.neck]}
+          {NECK[look.neck]}
         </G>
       </Svg>
     </View>

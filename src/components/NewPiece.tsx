@@ -2,7 +2,7 @@ import { router, usePathname } from 'expo-router';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFriends } from '../lib/friends';
-import { LOOK_TEXT, readLook } from '../lib/look';
+import { LOOK_TEXT, nextPiece, readLook, Won } from '../lib/look';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 import { useWide } from '../lib/wide';
@@ -31,6 +31,25 @@ export function NewPiece() {
       </View>
       <Pressable style={[S.btn, { minHeight: 44 }]} accessibilityRole="button" onPress={() => router.push('/look')}><Text style={[S.btnT, { fontSize: 15 }]}>{x.see}</Text></Pressable>
       <Pressable hitSlop={10} accessibilityRole="button" accessibilityLabel={t.sfClose} onPress={hide}><Text style={{ fontSize: 24, color: C.mute }}>×</Text></Pressable>
+    </View>
+  );
+}
+
+/** On the result of a game: how far the next piece is. */
+export function NextPiece({ kinds }: { kinds: Won[] }) {
+  const { s, lang } = useStore();
+  const x = LOOK_TEXT[lang], n = nextPiece(kinds, s.games, s.got);
+  if (!n) return null;
+  const [part, v] = n.id.split(':');
+  return (
+    <View style={[S.panel, { flexDirection: 'row', alignItems: 'center', gap: 12, marginTop: 14 }]}>
+      <Avatar look={{ ...readLook(s.look), [part]: v }} size={56} />
+      <View style={{ flex: 1 }}>
+        <Text style={{ color: C.mute, fontSize: 13 }}>{x.next}</Text>
+        <Text style={{ fontWeight: '800', color: C.ink }}>{x.names[n.id]}</Text>
+        <Text style={{ color: C.mute, fontSize: 13 }} testID="next">{x.goal(n.goal)} · {x.now(n.have, n.goal)}</Text>
+        <View style={[S.bar, { height: 6, marginTop: 6 }]}><View style={[S.barFill, { width: `${Math.min(100, (n.have / n.goal.need) * 100)}%` }]} /></View>
+      </View>
     </View>
   );
 }

@@ -1,6 +1,9 @@
+import { useEffect } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Face } from './Avatar';
+import { NextPiece } from './NewPiece';
 import { Rank } from '../lib/party';
+import { played } from '../lib/look';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
@@ -16,8 +19,11 @@ export const RankLine = ({ r, mine }: { r: Rank; mine: boolean }) => (
 );
 
 /** The end of a game: the best three, then everyone else. */
-export function Podium({ rows, me, host, hostName, status, onQuit, onBack }: { rows: Rank[]; me?: Rank; host: boolean; hostName: string; status: string; onQuit: () => void; onBack: () => void }) {
-  const { t } = useStore();
+export function Podium({ kind, id, joined, counts = true, rows, me, host, hostName, status, onQuit, onBack }: { kind: 'quiz' | 'draw'; id: string; joined: boolean; /** Whether a win here counts for the bear. */ counts?: boolean; rows: Rank[]; me?: Rank; host: boolean; hostName: string; status: string; onQuit: () => void; onBack: () => void }) {
+  const { t, set } = useStore();
+  // Counted at once: the ranking changes when players leave the room afterwards.
+  const won = !!me && me.total > 0 && me.place === 1 && rows.length > 1 && rows.filter((r) => r.place === 1).length === 1;
+  useEffect(() => { if (counts && (joined || won)) set((x) => ({ ...x, games: played(x.games, kind, id, won) })); }, [id]);
   const steps = [rows[1], rows[0], rows[2]]; // second, first, third
   const look = [{ h: 92, c: C.mute }, { h: 128, c: C.red }, { h: 64, c: '#b45309' }];
   return (
@@ -39,6 +45,7 @@ export function Podium({ rows, me, host, hostName, status, onQuit, onBack }: { r
           ))}
         </View>
         {rows.length > 3 && <View style={S.panel}>{rows.slice(3).map((r) => <RankLine key={r.uid} r={{ ...r, last: 0 }} mine={r === me} />)}</View>}
+        <NextPiece kinds={kind === 'draw' ? ['draw', 'run'] : ['quiz']} />
         {!!status && <Text style={st.status}>{status}</Text>}
       </ScrollView>
       <View style={S.foot}>

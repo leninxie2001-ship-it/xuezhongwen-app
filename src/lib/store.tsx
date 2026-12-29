@@ -4,7 +4,7 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useR
 import { ALL, BY, Course, COURSES, UNITS, Word } from './data';
 import { Lang, STRINGS, Strings } from './i18n';
 import { moveProgress } from './migrate';
-import { earned } from './look';
+import { earned, Games, mergeGames, NO_GAMES } from './look';
 import { isMistakeKey } from './mistakes';
 import { Cards, forgotten, mergeCards, plan, remembered } from './srs';
 import { unitOpen } from './teach';
@@ -31,6 +31,7 @@ export type State = {
   week: { k: string; xp: number };
   look: string; // my bear, see lib/look.ts; empty until it is changed
   got: string[]; // pieces earned for it; they stay, also when a streak ends
+  games: Games; // games won against others
   fresh: string[]; // earned and not looked at yet, on this phone
   alarm: { time: string; on: boolean; need: number; notifId?: string };
 };
@@ -43,7 +44,7 @@ const device = deviceLang();
 
 const DEF: State = {
   lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'en' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, cards: {}, wrong: {},
-  day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 }, look: '', got: [], fresh: [],
+  day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 }, look: '', games: NO_GAMES, got: [], fresh: [],
   alarm: { time: '07:00', on: false, need: 3 },
 };
 
@@ -65,7 +66,7 @@ export const blankState = (phone: State): State => roll({ ...DEF, lang: phone.la
 /** The part of the state that an account keeps online. */
 export const packState = ({ lang, alarm, fresh, ...s }: State) => JSON.stringify(s);
 /** Changes when there is something new to save. */
-export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards, s.look, s.got]);
+export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards, s.look, s.got, s.games]);
 export const unpackState = (v: string, phone: State): State => roll({ ...migrate(JSON.parse(v)), lang: phone.lang, alarm: phone.alarm, fresh: phone.fresh });
 /** Joins the progress of this phone and of the account, when both have something new. Nothing learned is lost. */
 export function mergeState(cloud: State, phone: State): State {
@@ -75,7 +76,7 @@ export function mergeState(cloud: State, phone: State): State {
   const top = <T extends { xp: number }>(a: T, b: T) => (b.xp > a.xp ? b : a); // both are rolled to today and this week
   return {
     ...cloud, best, cards: mergeCards(cloud.cards, phone.cards), xp: Math.max(cloud.xp, phone.xp),
-    look: cloud.look || phone.look, got: [...new Set([...cloud.got, ...phone.got])],
+    look: cloud.look || phone.look, games: mergeGames(cloud.games, phone.games), got: [...new Set([...cloud.got, ...phone.got])],
     streak: later.streak, last: later.last, day: top(cloud.day, roll(phone).day), week: top(cloud.week, roll(phone).week),
   };
 }
@@ -130,7 +131,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     if (!ready) return;
     const add = earned(s).filter((id) => !s.got.includes(id));
     if (add.length) set((x) => ({ ...x, got: [...x.got, ...add], fresh: [...x.fresh, ...add] }));
-  }, [ready, s.best, s.xp, s.streak, s.cards, s.got]);
+  }, [ready, s.best, s.xp, s.streak, s.cards, s.got, s.games]);
 
   const addXP = useCallback((n: number) => { const [ns, g] = withXP(ref.current, n); set(() => ns); return g; }, [set]);
   const missed = useCallback((k: string) => {

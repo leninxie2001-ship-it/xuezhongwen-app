@@ -53,7 +53,7 @@ export function PartyQuiz({ party, game, seat, status, onQuit }: { party: Party;
   live.current = tick;
   useEffect(() => { const id = setInterval(() => live.current(), 100); return () => clearInterval(id); }, []);
 
-  if (over) return <Podium rows={rows} me={me} host={host} hostName={hostName} onQuit={onQuit} onBack={() => setGame(seat.pin, null)} status={status} />;
+  if (over) return <Podium kind="quiz" id={`${seat.pin}-${game.n}`} joined={!!me?.total} rows={rows} me={me} host={host} hostName={hostName} onQuit={onQuit} onBack={() => setGame(seat.pin, null)} status={status} />;
 
   const right = pick != null && pick >= 0 && q.opts[pick].h === q.w.h;
   const top = rows.slice(0, 5);

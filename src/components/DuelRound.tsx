@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { LIMIT, points, Question, ROUNDS } from '../lib/duel';
+import { FIRST_LOOK } from '../lib/look';
 import { meaning } from '../lib/quiz';
 import { Game, lead, nextQuestion, oppOf, ptsOf, Room, Seat, sendPoints, serverNow, sum, timeUp } from '../lib/room';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { Face } from './Avatar';
 import { QuestionCard } from './QuestionCard';
 
 type Props = {
@@ -17,7 +19,7 @@ type Props = {
 
 /** One live game. Everything shown follows from the room and the server clock, so both phones stay in step. */
 export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQuit }: Props) {
-  const { t, lang } = useStore();
+  const { s, t, lang } = useStore();
   const [now, setNow] = useState(serverNow);
   const [picks, setPicks] = useState<Record<number, number>>({}); // question -> option, -1 = time ran out
 
@@ -70,9 +72,9 @@ export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQu
       </View>
 
       <View style={st.scores}>
-        <View style={st.score}><Text style={st.who}>{t.you}</Text><Text testID="mine" style={[st.pts, { color: C.red }]}>{sum(mine)}</Text></View>
+        <View style={st.score}><Face look={s.look || FIRST_LOOK} name={t.you} id={seat.uid} size={44} /><Text style={st.who}>{t.you}</Text><Text testID="mine" style={[st.pts, { color: C.red }]}>{sum(mine)}</Text></View>
         <Text style={st.vs}>PK</Text>
-        <View style={st.score}><Text style={st.who} numberOfLines={1}>{opp?.name}</Text><Text testID="theirs" style={st.pts}>{sum(theirs)}</Text></View>
+        <View style={st.score}>{opp && <Face look={opp.look} name={opp.name} id={oppId ?? ''} size={44} />}<Text style={st.who} numberOfLines={1}>{opp?.name}</Text><Text testID="theirs" style={st.pts}>{sum(theirs)}</Text></View>
       </View>
 
       {!q ? (

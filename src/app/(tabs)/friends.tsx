@@ -2,8 +2,10 @@ import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SocialGate } from '../../components/AgeGate';
+import { Avatar, Face } from '../../components/Avatar';
 import { AddFriendPanel, NamePanel, PrivacyPanel } from '../../components/FriendPanels';
 import { canPlay, Friend, useFriends } from '../../lib/friends';
+import { GOALS, isLook, LOOK_TEXT, PART_KEYS, pieceId, readLook } from '../../lib/look';
 import { pkConfigured } from '../../lib/room';
 import { block, report } from '../../lib/safety';
 import { monday, today, useStore } from '../../lib/store';
@@ -11,15 +13,16 @@ import { C, S } from '../../lib/theme';
 import { useWide } from '../../lib/wide';
 
 const GOAL_EACH = 600; // weekly XP per person, about two full days
-const COLORS = ['#0c7a58', '#2f6fd6', '#c2410c', '#7c3aed', '#b45309'];
-const colorOf = (uid: string) => COLORS[[...uid].reduce((a, c) => a + c.charCodeAt(0), 0) % COLORS.length];
+/** What a friend wears that had to be earned. */
+const worn = (look?: string) => { const l = readLook(isLook(look) ? look : ''); return PART_KEYS.map((p) => pieceId(p, l[p])).filter((id) => GOALS[id]); };
 
 export default function FriendsTab() {
   return <SocialGate><Friends /></SocialGate>;
 }
 
 function Friends() {
-  const { s, t } = useStore();
+  const { s, lang, t } = useStore();
+  const lk = LOOK_TEXT[lang];
   const { wide, rail } = useWide();
   const { me, friends, notice, busy, clearNotice, removeFriend, sendInvite } = useFriends();
   const [open, setOpen] = useState(''); // friend whose details are unfolded
@@ -49,10 +52,10 @@ function Friends() {
           {friends.length > 0 && <Text testID="online" style={[st.name, { paddingHorizontal: 8, marginBottom: 6 }]}>{t.frOnline(friends.filter((f) => f.online).length, friends.length)}</Text>}
           {list.map(({ key, name, xp, f }, k) => (
             <View key={key}>
-              <Pressable disabled={!f} accessibilityRole={f ? 'button' : undefined} accessibilityState={f && { expanded: open === key }}
-                onPress={() => setOpen(open === key ? '' : key)} style={[st.row, !f && st.me]}>
+              <Pressable accessibilityRole="button" accessibilityState={f && { expanded: open === key }}
+                onPress={() => (f ? setOpen(open === key ? '' : key) : router.push('/look'))} style={[st.row, !f && st.me]}>
                 <Text style={st.rank}>{k + 1}</Text>
-                <View style={[st.face, { backgroundColor: f ? colorOf(f.uid) : C.red }]}><Text style={st.faceT}>{[...name][0]}</Text>
+                <View>{f ? <Face look={f.look} name={name} id={f.uid} size={44} /> : <Avatar look={readLook(s.look)} size={44} />}
                   {f?.online && <View style={st.on} />}
                 </View>
                 <View style={{ flex: 1 }}>
@@ -64,6 +67,15 @@ function Friends() {
               {f && open === key && (
                 <View style={st.more}>
                   <Text style={{ color: C.ink }}>{t.frLessons(f.lessons)} · {t.frCommon(f.common)}</Text>
+                  {worn(f.look).length > 0 && (
+                    <View style={st.worn}>
+                      <Face look={f.look} name={name} id={f.uid} size={72} />
+                      <View style={{ flex: 1 }}>
+                        <Text style={{ color: C.mute, fontSize: 13 }}>{lk.wears}</Text>
+                        {worn(f.look).map((id) => <Text key={id} style={{ color: C.ink, lineHeight: 21 }}><Text style={st.name}>{lk.names[id]}</Text> · {lk.goal(GOALS[id])}</Text>)}
+                      </View>
+                    </View>
+                  )}
                   <View style={[S.row, { marginTop: 10 }]}>
                     <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => { setOpen(''); removeFriend(f.uid); }}>
                       <Text style={[S.ghostT, { color: C.bad, fontSize: 15 }]}>{t.pkRemove}</Text>
@@ -120,8 +132,7 @@ const st = StyleSheet.create({
   row: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 8, borderRadius: 14, borderWidth: 2, borderColor: 'transparent' },
   me: { backgroundColor: C.soft, borderColor: C.red },
   rank: { minWidth: 22, textAlign: 'center', fontWeight: '800', color: C.mute },
-  face: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center' },
-  faceT: { color: '#fff', fontWeight: '800', fontSize: 18 },
+  worn: { flexDirection: 'row', alignItems: 'center', gap: 12, marginTop: 10 },
   on: { position: 'absolute', right: -1, bottom: -1, width: 14, height: 14, borderRadius: 7, borderWidth: 2, borderColor: C.card, backgroundColor: C.jade },
   report: { minHeight: 44, alignItems: 'center', justifyContent: 'center', marginTop: 8 },
   name: { fontWeight: '800', color: C.ink },

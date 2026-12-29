@@ -1,0 +1,141 @@
+import { StyleSheet, Text, View } from 'react-native';
+import Svg, { Circle, Ellipse, G, Path } from 'react-native-svg';
+import { isLook, Look, readLook } from '../lib/look';
+
+// The bear family. The head has the same shape as the bear of the brand, see Bear.tsx.
+
+const INK = '#2B170A';
+type Fur = { f: string; o: string; m: string; e: string }; // fur, outline, muzzle, inner ear
+type Kind = Fur & { dark?: string; whites?: boolean; old?: boolean; baby?: boolean }; // dark = ears, eye patches and body of the panda
+const BEAR: Record<Look['bear'], Kind> = {
+  snow: { f: '#FFFFFF', o: '#BCCFE0', m: '#E3EFF9', e: '#F6C1C4' },
+  brown: { f: '#B87443', o: '#7A4321', m: '#F6DDBB', e: '#EBB58A' },
+  black: { f: '#4A4350', o: '#26212B', m: '#D9C4AE', e: '#8A7C8C', whites: true },
+  panda: { f: '#FFFFFF', o: '#3A3338', m: '#F3EFEA', e: '#5B5258', dark: '#3A3338', whites: true },
+  grandpa: { f: '#C9BFB4', o: '#8F8378', m: '#F7F2EC', e: '#E8C6BA', old: true },
+  baby: { f: '#FFD58A', o: '#D9963A', m: '#FFF3DC', e: '#F9B8A6', baby: true },
+};
+const FUR: Record<Look['fur'], Fur | null> = {
+  own: null,
+  honey: { f: '#F2B950', o: '#B97A1E', m: '#FFF0CF', e: '#F9D9A0' },
+  sakura: { f: '#F7B9C4', o: '#C9728A', m: '#FFEFF1', e: '#FFDCE2' },
+  mint: { f: '#9ED8BF', o: '#4E9A7C', m: '#EAF8F1', e: '#D2F0E3' },
+  sky: { f: '#9CC9EC', o: '#4C86B5', m: '#EAF4FC', e: '#D3E8F8' },
+  grape: { f: '#B9A3DE', o: '#7A61A8', m: '#F2ECFB', e: '#DDD0F2' },
+};
+const BG: Record<Look['bg'], string> = { sky: '#CFE6F7', honey: '#FFE3A6', rose: '#FBD3CF', mint: '#CDEBDD', lilac: '#E3D9F5', cream: '#FFE9C9' };
+
+const Line = ({ d, c, w = 3.5 }: { d: string; c: string; w?: number }) => <Path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
+const Dot = ({ x, y, r, c }: { x: number; y: number; r: number; c: string }) => <Circle cx={x} cy={y} r={r} fill={c} />;
+
+const HAT: Record<Look['hat'], React.ReactNode> = {
+  none: null,
+  bow: (<>
+    <Path d="M73 17L58 7Q55 17 60 27ZM73 17L88 7Q91 17 86 27Z" fill="#EE6C8A" stroke="#C94566" strokeWidth={2} strokeLinejoin="round" />
+    <Circle cx={73} cy={17} r={4.5} fill="#F9A8BC" stroke="#C94566" strokeWidth={2} />
+  </>),
+  beanie: (<>
+    <Path d="M27 27Q27 -5 50 -5Q73 -5 73 27Q50 11 27 27Z" fill="#E5383B" />
+    <Line d="M40 -1Q36 8 37 17M50 -4V14M60 -1Q64 8 63 17" c="#C22A2D" w={2.5} />
+    <Line d="M26 28Q50 11 74 28" c="#FFF3DC" w={9} />
+    <Dot x={50} y={-7} r={7} c="#FFF3DC" />
+  </>),
+  straw: (<>
+    <Path d="M50 -12L95 27Q50 10 5 27Z" fill="#E9BE6E" stroke="#B98533" strokeWidth={2.5} strokeLinejoin="round" />
+    <Line d="M50 -8L27 19M50 -8V14M50 -8L73 19M31 8Q50 0 69 8" c="#B98533" w={1.8} />
+  </>),
+  grad: (<>
+    <Path d="M31 10V26Q50 14 69 26V10Z" fill="#2F3A5F" />
+    <Path d="M50 -8L90 7L50 21L10 7Z" fill="#3F4E80" />
+    <Line d="M50 6L79 11V23" c="#FFC247" w={2.5} />
+    <Path d="M75 22H83L84.5 32H73.5Z" fill="#FFC247" />
+  </>),
+  tiger: (<>
+    {[24, 76].map((x) => <Circle key={x} cx={x} cy={6} r={6.75} fill="#FFF3DC" stroke="#F28C28" strokeWidth={4.5} />)}
+    <Path d="M14 41Q12 -4 50 -4Q88 -4 86 41Q50 18 14 41Z" fill="#F28C28" />
+    <Line d="M43 0H57M43 5.5H57M42 11H58M50 0V11M17 24L25 25M83 24L75 25M20 15L25 18M80 15L75 18" c={INK} w={2.6} />
+    <Dot x={33} y={13} r={4.6} c="#FFFFFF" /><Dot x={67} y={13} r={4.6} c="#FFFFFF" />
+    <Dot x={33.6} y={13.6} r={2.4} c={INK} /><Dot x={66.4} y={13.6} r={2.4} c={INK} />
+    <Line d="M14 41Q50 18 86 41" c="#E5383B" w={6} />
+  </>),
+  crown: (<>
+    <Path d="M31 24L26 1L39 11L50 -6L61 11L74 1L69 24Q50 13 31 24Z" fill="#FFC247" stroke="#D9963A" strokeWidth={2.5} strokeLinejoin="round" />
+    <Dot x={50} y={10} r={3.4} c="#E5383B" /><Dot x={37} y={14.5} r={2.4} c="#4FA3E0" /><Dot x={63} y={14.5} r={2.4} c="#0C7A58" />
+  </>),
+};
+const EYES: Record<Look['eyes'], React.ReactNode> = {
+  none: null,
+  round: (<>
+    {[32, 68].map((x) => <Circle key={x} cx={x} cy={49} r={11.5} fill="#FFFFFF" fillOpacity={0.33} stroke="#7A4321" strokeWidth={3.4} />)}
+    <Line d="M43.5 48Q50 43 56.5 48" c="#7A4321" w={3.4} />
+  </>),
+  lens: (<>
+    <Line d="M79 60L89 73" c="#FFC247" w={8} />
+    <Circle cx={69} cy={47} r={14.5} fill="#DDF0FF" stroke="#FFC247" strokeWidth={5.5} />
+    <Dot x={69} y={47} r={8} c={INK} /><Dot x={72} y={44} r={2.6} c="#FFFFFF" />
+  </>),
+  sun: (<>
+    <Path d="M17 41H47Q48 59 33 59Q18 59 17 41ZM53 41H83Q82 59 67 59Q52 59 53 41Z" fill="#2B2A3A" stroke="#FFC247" strokeWidth={2.6} strokeLinejoin="round" />
+    <Line d="M17 41H83" c="#FFC247" w={3} />
+    <Line d="M23 46L28 53M59 46L64 53" c="#8D8C98" w={2.5} />
+  </>),
+};
+const NECK: Record<Look['neck'], React.ReactNode> = {
+  none: null,
+  tie: (<>
+    <Path d="M50 93L33 84V102ZM50 93L67 84V102Z" fill="#0C7A58" stroke="#0C7A58" strokeWidth={2} strokeLinejoin="round" />
+    <Dot x={50} y={93} r={4.6} c="#085B42" />
+  </>),
+  scarf: (<>
+    <Path d="M57 88L71 86L75 108L62 110Z" fill="#E5383B" />
+    <Line d="M22 82Q50 101 78 82" c="#E5383B" w={12} />
+    <Line d="M35 86L33 93M50 89V96M65 86L67 93" c="#F29B9D" w={2.4} />
+  </>),
+  knot: (<>
+    <Line d="M27 80Q50 95 73 80" c="#E5383B" />
+    <Path d="M50 85L58 93L50 101L42 93Z" fill="#E5383B" /><Path d="M50 89.5L53.5 93L50 96.5L46.5 93Z" fill="#FFC247" />
+  </>),
+};
+
+const Eye = ({ x, b }: { x: number; b: Kind }) => (b.whites
+  ? <><Dot x={x} y={49} r={6.6} c="#FFFFFF" /><Dot x={x} y={49.4} r={4.6} c={INK} /><Dot x={x + 1.6} y={47.6} r={1.5} c="#FFFFFF" /></>
+  : b.baby ? <><Dot x={x} y={51} r={6.6} c={INK} /><Dot x={x + 2} y={48.8} r={2} c="#FFFFFF" /></>
+  : <Dot x={x} y={49} r={5.5} c={INK} />);
+
+/** A bear in a circle. Decoration only: the name is always beside it. */
+export function Avatar({ look, size }: { look: Look; size: number }) {
+  const b: Kind = { ...BEAR[look.bear], ...FUR[look.fur] }, limb = b.dark ?? b.f, ear = b.baby ? 14 : 12.5;
+  const place = `${look.hat === 'none' ? 'translate(-7 -11) scale(1.14)' : ''} ${b.baby ? 'translate(7 14) scale(0.86)' : ''}`.trim();
+  return (
+    <View style={{ width: size, height: size, borderRadius: size / 2, overflow: 'hidden', backgroundColor: BG[look.bg] }} aria-hidden>
+      <Svg width={size} height={size} viewBox="-9 -15 118 118">
+        <G {...(place && { transform: place })}>
+          <Path d="M50 80C78 80 92 94 95 116H5C8 94 22 80 50 80Z" fill={b.f === '#FFFFFF' && !b.dark ? b.m : limb} stroke={b.o} strokeWidth={2.5} />
+          {b.old && NECK[look.neck]}
+          {(b.baby ? [21, 79] : [25, 75]).map((x) => <G key={x}><Circle cx={x} cy={29} r={ear} fill={limb} stroke={b.dark ?? b.o} strokeWidth={2.5} /><Dot x={x} y={29} r={ear * 0.52} c={b.e} /></G>)}
+          <Path d="M50 19C73 19 87 34 87 54C87 75 72 86 50 86C28 86 13 75 13 54C13 34 27 19 50 19Z" fill={b.f} stroke={b.o} strokeWidth={2.5} />
+          {b.dark && <><Ellipse cx={31} cy={50} rx={9.5} ry={11.5} fill={b.dark} transform="rotate(25 31 50)" /><Ellipse cx={69} cy={50} rx={9.5} ry={11.5} fill={b.dark} transform="rotate(-25 69 50)" /></>}
+          {b.old ? <Path d="M27 66Q24 88 37 92Q42 100 50 99Q58 100 63 92Q76 88 73 66Q62 58 50 60Q38 58 27 66Z" fill="#FFFFFF" stroke="#D8CFC6" strokeWidth={2} />
+            : <Ellipse cx={50} cy={68} rx={b.baby ? 16 : 19} ry={b.baby ? 12 : 14} fill={b.m} />}
+          {b.baby && <><Ellipse cx={21} cy={63} rx={5.5} ry={3.8} fill="#F58E7D" fillOpacity={0.6} /><Ellipse cx={79} cy={63} rx={5.5} ry={3.8} fill="#F58E7D" fillOpacity={0.6} /><Line d="M50 19Q46 11 51 8M50 19Q54 13 58 13" c={b.o} w={3} /></>}
+          <Ellipse cx={50} cy={b.baby ? 63 : 61} rx={b.baby ? 5.5 : 7} ry={b.baby ? 4 : 5} fill={INK} />
+          <Eye x={32} b={b} />{look.eyes !== 'lens' && <Eye x={68} b={b} />}
+          {b.old && <Line d="M22 38Q30 31 40 37M78 38Q70 31 60 37" c="#FFFFFF" w={6} />}
+          <Line d="M50 66V70M42 71Q46 77 50 71Q54 77 58 71" c={INK} w={b.baby ? 3 : 3.5} />
+          {EYES[look.eyes]}
+          {HAT[look.hat]}
+          {!b.old && NECK[look.neck]}
+        </G>
+      </Svg>
+    </View>
+  );
+}
+
+const COLORS = ['#0c7a58', '#2f6fd6', '#c2410c', '#7c3aed', '#b45309'];
+/** Another player: the bear, or the first letter of the name when their app does not send one yet. */
+export function Face({ look, name, id, size }: { look?: string; name: string; id: string; size: number }) {
+  if (isLook(look)) return <Avatar look={readLook(look)} size={size} />;
+  const color = COLORS[[...id].reduce((a, c) => a + c.charCodeAt(0), 0) % COLORS.length];
+  return <View style={[st.letter, { width: size, height: size, borderRadius: size / 2, backgroundColor: color }]}><Text style={{ color: '#fff', fontWeight: '800', fontSize: size * 0.45 }}>{[...name][0]}</Text></View>;
+}
+const st = StyleSheet.create({ letter: { alignItems: 'center', justifyContent: 'center' } });

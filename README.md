@@ -160,6 +160,14 @@ The host's phone moves the game on, so it pauses while the host is offline and t
 words are stored apart from the room (`partySecrets`), where each player can read only their own. The host's phone deals
 the words, so it can read them all. The drawing on screen is in `partyInk` and is deleted with each new turn. A room is good for 3 hours; after that its number can be used again. These rooms need the current `server/database.rules.json`.
 
+### The bear family (avatars)
+
+Everyone picks a bear and dresses it (`src/app/look.tsx`). Bears and backgrounds are free; fur colours, hats, glasses and
+neckwear are earned by learning. What each piece asks for is in `GOALS` in `src/lib/look.ts`, the drawings are in
+`src/components/Avatar.tsx`. Earned pieces are saved with the progress (`got`) and stay, also when a streak ends.
+Friends receive the bear as six characters in `users/{uid}/look`, and other players in the same field of their room. Until the current
+`server/database.rules.json` is published, the server refuses only that field: everything else works and others see a letter.
+
 ### Reporting, blocking and deleting data
 
 Names, clues and guesses pass a word filter (`src/lib/safety.ts`). Players can report and block from every room and from the

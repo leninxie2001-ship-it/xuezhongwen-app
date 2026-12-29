@@ -2,9 +2,10 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update } from 'firebase/database';
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { AppState } from 'react-native';
+import { FIRST_LOOK } from './look';
 import { packUnits, ROUNDS, sharedUnits, unitCount, wordCount } from './duel';
 import { onIdTokenChanged } from 'firebase/auth';
-import { clearWins, connect, createRoom, dropMyRooms, forgetUser, guarded, joinRoom, loadWins, Me, openAuth, pkConfigured, raiseWins, roomError, Seat, serverNow, setReady, signIn } from './room';
+import { clearWins, connect, createRoom, dropMyRooms, forgetUser, guarded, joinRoom, loadWins, Me, openAuth, pkConfigured, raiseWins, roomError, Seat, sendLook, serverNow, setReady, signIn } from './room';
 import { leaveLastParty, PARTY_NAME_KEY } from './party';
 import { mask, useBlocked } from './safety';
 import { monday, useStore } from './store';
@@ -16,7 +17,7 @@ import { monday, useStore } from './store';
 /** common: words in lessons both finished. lessons: lessons the friend finished. xp: earned since Monday. */
 export type Friend = Me & { uid: string; online: boolean; busy: boolean; common: number; lessons: number; xp: number };
 /** room: a PK. party: a game room for a group. */
-export type Invite = { from: string; name: string; wins: number; room?: string; party?: string; at: number };
+export type Invite = { from: string; name: string; wins: number; look?: string; room?: string; party?: string; at: number };
 type Saved = { uid: string; name: string; code: string };
 type Week = { k: string; xp: number }; // k = the Monday it started
 type User = Me & { code: string; online: boolean; busy: boolean; week?: Week };
@@ -67,11 +68,12 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   const units = useMemo(() => packUnits(s.learn, (id) => s.best[id] != null), [s.best, s.learn]);
   const week: Week = { k: s.week.k, xp: Math.min(WEEK_MAX, s.week.xp) };
   const away = !!seat || inParty;
-  const live = useRef({ units, away, t, week });
-  live.current = { units, away, t, week };
+  const look = s.look || FIRST_LOOK;
+  const live = useRef({ units, away, t, week, look });
+  live.current = { units, away, t, week, look };
   const uid = me?.uid;
 
-  const myself = async (name: string): Promise<Me> => ({ name, units: live.current.units, wins: await loadWins() });
+  const myself = async (name: string): Promise<Me> => ({ name, units: live.current.units, wins: await loadWins(), look: live.current.look });
   const failed = (e: unknown) => {
     const { t: x } = live.current;
     setNotice({ offline: x.pkNoNet, missing: x.pkGoneInvite, full: x.pkGoneInvite, version: x.pkVersion }[roomError(e)]);
@@ -142,14 +144,16 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
       if (!connected) return;
       const front = AppState.currentState !== 'background';
       try {
-        await update(mine, { ...(await myself(me.name)), code: me.code, online: front, busy: live.current.away, ...(live.current.week.k && { week: live.current.week }) });
+        const { look: bear, ...who } = await myself(me.name);
+        await update(mine, { ...who, code: me.code, online: front, busy: live.current.away, ...(live.current.week.k && { week: live.current.week }) });
+        sendLook(`users/${me.uid}`, bear);
         await onDisconnect(ref(db, `users/${me.uid}/online`)).set(false);
       } catch { /* sent again on the next connection */ }
     };
     const off = onValue(ref(db, '.info/connected'), (v) => { connected = !!v.val(); publish(); });
     const sub = AppState.addEventListener('change', (st) => { if (st !== 'inactive') publish(); });
     return () => { off(); sub.remove(); };
-  }, [me, ready, units, away]);
+  }, [me, ready, units, away, look]);
 
   // Weekly XP for the friends ranking.
   useEffect(() => {
@@ -187,7 +191,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     }, () => setInvites([]));
   }, [uid]);
   const fresh = invites.filter((i) => users[i.from] && !blocked.has(i.from) && serverNow() - i.at < INVITE_MS).sort((a, b) => a.at - b.at)
-    .map((i) => ({ ...i, name: mask(users[i.from].name), wins: users[i.from].wins }));
+    .map((i) => ({ ...i, name: mask(users[i.from].name), wins: users[i.from].wins, look: users[i.from].look }));
   useEffect(() => {
     if (!fresh.length) return;
     const id = setTimeout(() => redraw((n) => n + 1), Math.max(0, fresh[0].at + INVITE_MS - serverNow()) + 50);
@@ -323,7 +327,8 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
       const profile = ref(db, `users/${id}`);
       if (!(await get(profile)).exists()) {
         const mine: Saved = { uid: id, name: old.name, code: await codeOf(id) };
-        await set(profile, { ...(await myself(old.name)), code: mine.code, online: true, busy: false });
+        const { look: _, ...who } = await myself(old.name); // the bear follows with the next publish
+        await set(profile, { ...who, code: mine.code, online: true, busy: false });
         await AsyncStorage.setItem(KEY, JSON.stringify(mine));
         setMe(mine);
       }

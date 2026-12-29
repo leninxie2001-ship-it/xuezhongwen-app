@@ -1,4 +1,5 @@
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Face } from './Avatar';
 import { Rank } from '../lib/party';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
@@ -7,6 +8,7 @@ import { C, S } from '../lib/theme';
 export const RankLine = ({ r, mine }: { r: Rank; mine: boolean }) => (
   <View style={[st.line, mine && st.mine]}>
     <Text style={st.place}>{r.place}</Text>
+    <Face look={r.look} name={r.name} id={r.uid} size={32} />
     <Text style={[st.name, { flex: 1 }]} numberOfLines={1}>{r.name}</Text>
     {r.last > 0 && <Text style={{ color: C.jade, fontWeight: '700' }}>+{r.last}</Text>}
     <Text style={[st.name, st.num]}>{r.total}</Text>
@@ -28,7 +30,8 @@ export function Podium({ rows, me, host, hostName, status, onQuit, onBack }: { r
           {steps.map((r, k) => (
             <View key={k} style={{ flex: 1, alignItems: 'center' }}>
               {r && (<>
-                <Text style={[st.name, { textAlign: 'center' }]} numberOfLines={2}>{r.name}</Text>
+                <Face look={r.look} name={r.name} id={r.uid} size={56} />
+                <Text style={[st.name, { textAlign: 'center', marginTop: 6 }]} numberOfLines={2}>{r.name}</Text>
                 <Text style={{ color: C.mute, marginBottom: 6 }}>{r.total}</Text>
                 <View style={[st.step, { height: look[k].h, backgroundColor: look[k].c }]}><Text style={st.stepT}>{r.place}</Text></View>
               </>)}

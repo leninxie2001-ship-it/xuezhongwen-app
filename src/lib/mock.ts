@@ -1,4 +1,5 @@
 import * as Speech from 'expo-speech';
+import type { Voice } from './audioId';
 import { Course, LOCALE } from './data';
 import { MOCKS } from './mockData';
 
@@ -67,6 +68,10 @@ export function score(e: Exam, c: Course, ans: Answer[], rates: Rates) {
   });
   return { parts, total: parts.reduce((a, x) => a + x.pts, 0) };
 }
+
+/** What a listening question reads aloud, and in which voice: in the Chinese course with its question, elsewhere that is on the screen. */
+export const mockLines = (q: MockQ, c: Course): { s: string; p?: string; v: Voice }[] =>
+  [...q.lines, ...(q.q && c === 'zh' ? [{ ...q.q, s: `问：${q.q.s}`, p: q.q.p && `Wèn: ${q.q.p}` }] : [])].map((l) => ({ s: l.s.replace(/_+/g, ' … '), p: l.p, v: l.who ?? 'f' }));
 
 let turn = 0;
 let timer: ReturnType<typeof setTimeout> | undefined;

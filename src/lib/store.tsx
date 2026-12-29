@@ -1,9 +1,11 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getLocales } from 'expo-localization';
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
-import { ALL, Course, UNITS, Word } from './data';
+import { ALL, BY, Course, COURSES, UNITS, Word } from './data';
 import { Lang, STRINGS, Strings } from './i18n';
 import { moveProgress } from './migrate';
+import { isMistakeKey } from './mistakes';
+import { Cards, forgotten, mergeCards, plan, remembered } from './srs';
 import { unitOpen } from './teach';
 
 const KEY = 'xuezhongwen-v1';
@@ -22,7 +24,8 @@ export type State = {
   xp: number; streak: number; last: string;
   best: Record<string, number>; // unit id -> best %, all courses
   levels: Record<Course, number>; course: string;
-  wrong: Record<string, number>; // word key -> right answers in a row since last mistake
+  cards: Cards; // what to review and when
+  wrong: Record<string, number>; // mistakes by word key, from app versions before `cards`; always empty here, but those versions need it
   day: { d: string; xp: number; lessons: number };
   week: { k: string; xp: number };
   alarm: { time: string; on: boolean; need: number; notifId?: string };
@@ -35,7 +38,7 @@ function deviceLang() {
 const device = deviceLang();
 
 const DEF: State = {
-  lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'en' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, wrong: {},
+  lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'en' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, cards: {}, wrong: {},
   day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 },
   alarm: { time: '07:00', on: false, need: 3 },
 };
@@ -44,7 +47,11 @@ const DEF: State = {
 // Saves without `learn` are from before the English and Spanish courses, so they stay in the Chinese one.
 function migrate({ level, ...v }: Partial<State> & { level?: number }): State {
   const s: State = { ...DEF, learn: 'zh', ...v, levels: { ...DEF.levels, ...(level && { zh: level }), ...v.levels } };
-  return v.course === COURSE ? s : { ...s, course: COURSE, best: moveProgress(s.best) };
+  const best = v.course === COURSE ? s.best : moveProgress(s.best);
+  // Mistakes and finished lessons from versions without a review plan, also when such a version still runs on another phone.
+  let cards = plan(s.cards, Object.keys(s.wrong).filter((k) => BY[k]), []);
+  for (const c of COURSES) cards = plan(cards, [], UNITS.filter((u) => u.c === c && best[u.id] != null).flatMap((u) => u.words.map((w) => w.key)));
+  return { ...s, course: COURSE, best, cards, wrong: {} };
 }
 
 // ---- progress of an account (lib/account.tsx) ----
@@ -54,7 +61,7 @@ export const blankState = (phone: State): State => roll({ ...DEF, lang: phone.la
 /** The part of the state that an account keeps online. */
 export const packState = ({ lang, alarm, ...s }: State) => JSON.stringify(s);
 /** Changes when there is something new to save. */
-export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.wrong]);
+export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards]);
 export const unpackState = (v: string, phone: State): State => roll({ ...migrate(JSON.parse(v)), lang: phone.lang, alarm: phone.alarm });
 /** Joins the progress of this phone and of the account, when both have something new. Nothing learned is lost. */
 export function mergeState(cloud: State, phone: State): State {
@@ -63,7 +70,7 @@ export function mergeState(cloud: State, phone: State): State {
   const later = phone.last === cloud.last ? (phone.streak > cloud.streak ? phone : cloud) : phone.last > cloud.last ? phone : cloud;
   const top = <T extends { xp: number }>(a: T, b: T) => (b.xp > a.xp ? b : a); // both are rolled to today and this week
   return {
-    ...cloud, best, wrong: { ...phone.wrong, ...cloud.wrong }, xp: Math.max(cloud.xp, phone.xp),
+    ...cloud, best, cards: mergeCards(cloud.cards, phone.cards), xp: Math.max(cloud.xp, phone.xp),
     streak: later.streak, last: later.last, day: top(cloud.day, roll(phone).day), week: top(cloud.week, roll(phone).week),
   };
 }
@@ -84,8 +91,10 @@ type Ctx = {
   s: State; lang: Lang; t: Strings; ready: boolean;
   set: (f: (s: State) => State) => void;
   addXP: (n: number) => number;
+  /** A wrong answer: the word or exam question is due for review today. */
   missed: (key: string) => void;
-  reviewRight: (key: string) => boolean;
+  /** A right answer: plans the next review. A word without a plan gets one, an exam question does not. */
+  known: (key: string) => void;
   /** Saves a result and counts it as today's lesson. Returns the bonus XP. */
   finish: (id: string, pct: number) => number;
   finishLesson: (unit: number, pct: number) => { gain: number; newUnlock: boolean };
@@ -113,13 +122,12 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const set = useCallback((f: (s: State) => State) => { ref.current = f(ref.current); setS(ref.current); }, []);
 
   const addXP = useCallback((n: number) => { const [ns, g] = withXP(ref.current, n); set(() => ns); return g; }, [set]);
-  const missed = useCallback((h: string) => set((x) => ({ ...x, wrong: { ...x.wrong, [h]: 0 } })), [set]);
-  const reviewRight = useCallback((h: string) => {
-    const c = (ref.current.wrong[h] ?? 0) + 1;
-    const w = { ...ref.current.wrong };
-    if (c >= 3) delete w[h]; else w[h] = c;
-    set((x) => ({ ...x, wrong: w }));
-    return c >= 3;
+  const missed = useCallback((k: string) => {
+    if (BY[k] || isMistakeKey(k)) set((x) => ({ ...x, cards: { ...x.cards, [k]: forgotten() } }));
+  }, [set]);
+  const known = useCallback((k: string) => {
+    const old = ref.current.cards[k], n = old != null || BY[k] ? remembered(old) : undefined;
+    if (n != null && n !== old) set((x) => ({ ...x, cards: { ...x.cards, [k]: n } }));
   }, [set]);
   const finish = useCallback((id: string, pct: number) => {
     let x = roll(ref.current);
@@ -144,7 +152,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   const lang: Lang = s.learn === 'zh' ? s.lang : 'zh';
   const value = useMemo<Ctx>(() => ({
-    s, lang, t: STRINGS[lang], ready, set, addXP, missed, reviewRight, finish, finishLesson,
+    s, lang, t: STRINGS[lang], ready, set, addXP, missed, known, finish, finishLesson,
     streakNow: () => (s.last === today() || s.last === yday() ? s.streak : 0),
     bestOf: (i) => s.best[UNITS[i].id],
     // The first lesson of every level is open, so learners can start at their own level. Finished lessons stay
@@ -154,7 +162,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       const ws = ALL.filter((w) => w.c === s.learn && s.best[UNITS[w.u].id] != null);
       return ws.length >= 8 ? ws : UNITS.filter((u) => u.c === s.learn).slice(0, 3).flatMap((u) => u.words);
     },
-  }), [s, lang, ready, set, addXP, missed, reviewRight, finish, finishLesson]);
+  }), [s, lang, ready, set, addXP, missed, known, finish, finishLesson]);
 
   return <C.Provider value={value}>{children}</C.Provider>;
 }

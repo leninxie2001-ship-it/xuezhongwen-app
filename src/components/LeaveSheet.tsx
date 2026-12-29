@@ -4,7 +4,7 @@ import { C, S } from '../lib/theme';
 import { useWide } from '../lib/wide';
 
 /** Asks before a started practice is thrown away. */
-export function LeaveSheet({ open, onStay, onLeave }: { open: boolean; onStay: () => void; onLeave: () => void }) {
+export function LeaveSheet({ open, kept, onStay, onLeave }: { open: boolean; kept?: boolean; onStay: () => void; onLeave: () => void }) {
   const { t } = useStore();
   const { wide } = useWide();
   return (
@@ -12,7 +12,7 @@ export function LeaveSheet({ open, onStay, onLeave }: { open: boolean; onStay: (
       <View style={st.shade}>
         <View style={[st.sheet, wide && { margin: 'auto', width: 440, padding: 28, borderRadius: 24 }]}>
           <Text style={S.h2}>{t.quitT}</Text>
-          <Text style={S.sub}>{t.quitS}</Text>
+          <Text style={S.sub}>{kept ? t.quitKept : t.quitS}</Text>
           <Pressable style={S.btn} onPress={onStay}><Text style={S.btnT}>{t.quitStay}</Text></Pressable>
           <Pressable style={st.leave} onPress={onLeave}><Text style={st.leaveT}>{t.quitGo}</Text></Pressable>
         </View>

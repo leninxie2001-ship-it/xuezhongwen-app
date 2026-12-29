@@ -107,7 +107,7 @@ const en = {
   aloud: 'Say your answer aloud. Tap when you are done.', said: 'I said it', saidOk: '✓ Done',
   rateT: 'How good was yours?', rate: ['Not yet', 'Partly', 'Good'], short: 'Too short, or a word is missing, so it does not count.', rateAll: 'Rate your own texts below to complete your score.', sample: 'Example answer',
   pass: 'You reached the target!', fail: (n: number) => `Not at ${n} yet. Look at your mistakes below and try again.`,
-  saved: (n: number) => (n === 1 ? '1 word was added to Review.' : `${n} words were added to Review.`), xp: (n: number) => `+${n} XP`,
+  saved: (n: number, q: number) => `Added to Review: ${n === 1 ? '1 word' : `${n} words`}${q ? ` and ${q === 1 ? '1 question' : `${q} questions`}` : ''}.`, xp: (n: number) => `+${n} XP`,
   answers: 'Answers', wrongOnly: 'Mistakes', all: 'All', none: 'No mistakes. Great work!', yours: 'Your answer', noAns: 'no answer', right: 'Right answer', again: 'Try again', home: 'Back to path',
   parts: {
     L1: 'Listen and pick the picture.', L2: 'Listen and pick the right reply.', L3: 'Listen to the conversation and pick the picture.', L4: 'Listen and answer the question.', L5: 'Listen and pick the option that matches.', L6: 'Listen and pick the statement that is true.', L7: 'Listen and fill in the blank.',
@@ -134,7 +134,7 @@ const es: typeof en = {
   aloud: 'Di tu respuesta en voz alta. Toca cuando termines.', said: 'Ya la dije', saidOk: '✓ Listo',
   rateT: '¿Qué tal la tuya?', rate: ['Todavía no', 'En parte', 'Bien'], short: 'Es muy corta o falta una palabra, así que no cuenta.', rateAll: 'Califica tus propios textos abajo para completar el puntaje.', sample: 'Respuesta de ejemplo',
   pass: '¡Llegaste a la meta!', fail: (n) => `Todavía no llegas a ${n}. Mira tus errores abajo e inténtalo otra vez.`,
-  saved: (n) => (n === 1 ? 'Se agregó 1 palabra a Repaso.' : `Se agregaron ${n} palabras a Repaso.`), xp: (n) => `+${n} XP`,
+  saved: (n, q) => `En Repaso: ${n === 1 ? '1 palabra' : `${n} palabras`}${q ? ` y ${q === 1 ? '1 pregunta' : `${q} preguntas`}` : ''}.`, xp: (n) => `+${n} XP`,
   answers: 'Respuestas', wrongOnly: 'Errores', all: 'Todas', none: 'Sin errores. ¡Excelente!', yours: 'Tu respuesta', noAns: 'sin responder', right: 'Respuesta correcta', again: 'Repetir', home: 'Volver al camino',
   parts: {
     L1: 'Escucha y elige la imagen.', L2: 'Escucha y elige la respuesta adecuada.', L3: 'Escucha la conversación y elige la imagen.', L4: 'Escucha y responde la pregunta.', L5: 'Escucha y elige la opción que corresponde.', L6: 'Escucha y elige la afirmación correcta.', L7: 'Escucha y completa el espacio.',
@@ -161,7 +161,7 @@ const zh: typeof en = {
   aloud: '大声说出你的回答，说完后点一下。', said: '我说完了', saidOk: '✓ 完成',
   rateT: '你觉得自己答得怎么样？', rate: ['还不行', '一部分对', '很好'], short: '太短，或者缺了要用的词，所以不计分。', rateAll: '请在下面给自己的写作和口语打分，分数才完整。', sample: '参考答案',
   pass: '达到目标了！', fail: (n) => `还没到 ${n} 分。看看下面的错题，再试一次。`,
-  saved: (n) => `${n} 个词加进了复习。`, xp: (n) => `+${n} XP`,
+  saved: (n, q) => `${n} 个词${q ? `和 ${q} 道错题` : ''}加进了复习。`, xp: (n) => `+${n} XP`,
   answers: '答案', wrongOnly: '错题', all: '全部', none: '全部答对，太棒了！', yours: '你的答案', noAns: '没有答', right: '正确答案', again: '再考一次', home: '返回',
   parts: {
     L1: '听录音，选图片。', L2: '听录音，选合适的回答。', L3: '听对话，选图片。', L4: '听录音，回答问题。', L5: '听录音，选对应的选项。', L6: '听录音，选正确的说法。', L7: '听录音，填空。',

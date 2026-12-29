@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    "site": "xuezhongwen-audio",
+    "public": "files",
+    "ignore": ["**/.*", "**/*.part"],
+    "headers": [
+      { "source": "**/*.mp3", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] }
+    ]
+  }
+}

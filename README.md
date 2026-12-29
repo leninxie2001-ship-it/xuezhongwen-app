@@ -86,9 +86,11 @@ come in portions of 20 a day.
 ## Recordings
 
 Everything the app reads aloud (about 33,600 words and texts) is recorded with [Kokoro](https://github.com/hexgrad/kokoro)
-(Apache 2.0): a woman, and a man for conversations and exams; English is British. The files are not in this repository. They are hosted apart from
-the app, and `EXPO_PUBLIC_AUDIO_URL` says where; phones keep the ones they have played. Without that setting, or when a recording
-does not load, the voice of the phone reads the text (`src/lib/voice.ts`).
+(Apache 2.0): a woman, and a man for conversations and exams; English is British. The files are not in this repository. They are on a
+hosting site of their own, https://xuezhongwen-audio.web.app, so publishing the app leaves them alone; phones keep the ones they have
+played. When a recording does not load, the voice of the phone reads the text (`src/lib/voice.ts`). To publish recordings, put the
+folders `zh`, `en` and `es` with **all** files in `server/audio/files`, then in `server/audio/`:
+`firebase deploy --only hosting --project xuezhongwen-app`. Files that are missing there disappear from the site.
 
 A file is named after its text (`src/lib/audioId.ts`), so a changed text needs a new recording:
 `node scripts/audio/list.mjs lines.jsonl` lists all texts, and `scripts/audio/record.py` records the missing ones, listens to

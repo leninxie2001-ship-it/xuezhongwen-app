@@ -53,7 +53,7 @@ type Ctx = {
 const C = createContext<Ctx | null>(null);
 
 export function FriendsProvider({ children }: { children: React.ReactNode }) {
-  const { s, t, ready } = useStore();
+  const { s, t, ready, set: setState } = useStore();
   const [me, setMe] = useState<Saved | null>(null);
   const [allIds, setIds] = useState<string[]>([]);
   const blocked = useBlocked();
@@ -154,6 +154,12 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     const sub = AppState.addEventListener('change', (st) => { if (st !== 'inactive') publish(); });
     return () => { off(); sub.remove(); };
   }, [me, ready, units, away, look]);
+
+  // PKs won count for the bear too, also those from before it existed.
+  useEffect(() => {
+    if (!uid || !ready) return;
+    loadWins().then((pk) => setState((x) => (pk > x.games.pk ? { ...x, games: { ...x.games, pk } } : x)));
+  }, [uid, ready]);
 
   // Weekly XP for the friends ranking.
   useEffect(() => {

@@ -183,12 +183,13 @@ export const raiseWins = async (wins: number) => {
 };
 export const clearWins = () => AsyncStorage.removeItem(WINS_KEY);
 /** Counts a won game once, even if the result screen opens again. */
-export async function addWin({ code, uid }: Seat, room: Room, n: number) {
+export async function addWin({ code, uid }: Seat, room: Room, n: number): Promise<number> {
   const w = await readWins();
   const id = `${code}-${room.created}-${n}`;
-  if (w.last === id) return;
+  if (w.last === id) return w.wins;
   await AsyncStorage.setItem(WINS_KEY, JSON.stringify({ wins: w.wins + 1, last: id })).catch(() => {});
   for (const at of [`rooms/${code}/players/${uid}`, `users/${uid}`]) await set(ref(connect().db, `${at}/wins`), w.wins + 1).catch(() => {});
+  return w.wins + 1;
 }
 
 export function leaveRoom({ code, uid }: Seat, room: Room | null) {

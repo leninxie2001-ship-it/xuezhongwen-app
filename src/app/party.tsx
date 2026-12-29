@@ -13,8 +13,8 @@ import { levelsOf, levelTitle, UNITS } from '../lib/data';
 import { unitTitle } from '../lib/quiz';
 import { cleanName, NAME_MAX, packUnits, sharedUnits, wordCount } from '../lib/duel';
 import { useFriends } from '../lib/friends';
-import { courseOf, createParty, DRAW_MAX, DRAW_MIN, drawUpTo, joinParty, lastSeat, leaveParty, pairsUpTo, Party, PARTY_NAME_KEY, PartySeat, removePlayer, SPY_MAX, SPY_MIN, startDraw, startQuiz, startSpy, watchParty } from '../lib/party';
-import { FIRST_LOOK } from '../lib/look';
+import { courseOf, createParty, DRAW_MAX, DRAW_MIN, DRAW_WIN_MIN, drawUpTo, joinParty, lastSeat, leaveParty, pairsUpTo, Party, PARTY_NAME_KEY, PartySeat, removePlayer, SPY_MAX, SPY_MIN, startDraw, startQuiz, startSpy, watchParty } from '../lib/party';
+import { FIRST_LOOK, played } from '../lib/look';
 import { pkConfigured, roomError } from '../lib/room';
 import { mask, safeParty, useBlocked } from '../lib/safety';
 import { useStore } from '../lib/store';
@@ -120,7 +120,7 @@ function Entry({ left, notice, setNotice, onSeat }: { left: boolean; notice: str
 }
 
 function RoomView({ seat, onExit }: { seat: PartySeat; onExit: (closed: boolean) => void }) {
-  const { t } = useStore();
+  const { t, set } = useStore();
   const [raw, setParty] = useState<Party | null>(null);
   const blocked = useBlocked();
   const party = useMemo(() => raw && safeParty(raw, blocked), [raw, blocked]);
@@ -146,6 +146,11 @@ function RoomView({ seat, onExit }: { seat: PartySeat; onExit: (closed: boolean)
 
   const host = party.host === seat.uid;
   const hostName = party.players[party.host]?.name ?? '';
+  // Leaving in the middle of a drawing game loses it, so that a row of wins cannot be kept that way.
+  const giveUp = () => {
+    const g = party.game;
+    if (g?.kind === 'draw' && g.i < g.count && g.order.length >= DRAW_WIN_MIN && g.order.includes(seat.uid)) set((x) => ({ ...x, games: played(x.games, 'draw', `${seat.pin}-${g.n}`, false) }));
+  };
   const status = !online ? t.pkOffline : !host && !party.players[party.host]?.here ? t.gmHostGone(hostName) : '';
   const props = { party, seat, status, onQuit: () => setQuitting(true) };
   return (
@@ -154,7 +159,7 @@ function RoomView({ seat, onExit }: { seat: PartySeat; onExit: (closed: boolean)
         <View style={[S.note, { margin: 16 }]}>
           <Text style={S.noteT}>{host ? t.gmQuitHost : t.gmQuitS}</Text>
           <View style={[S.row, { marginTop: 10 }]}>
-            <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => { leave(); onExit(false); }}><Text style={S.ghostT}>{t.gmQuit}</Text></Pressable>
+            <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => { giveUp(); leave(); onExit(false); }}><Text style={S.ghostT}>{t.gmQuit}</Text></Pressable>
             <Pressable style={[S.btn, { flex: 1 }]} accessibilityRole="button" onPress={() => setQuitting(false)}><Text style={S.btnT}>{t.gmStay}</Text></Pressable>
           </View>
         </View>

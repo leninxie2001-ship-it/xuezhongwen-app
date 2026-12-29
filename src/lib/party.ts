@@ -20,6 +20,7 @@ export const SPY_MAX = 12;
 export const clueMax = (c: Course) => (c === 'zh' ? 40 : 80);
 export const DRAW_MIN = 2;
 export const DRAW_MAX = 12;
+export const DRAW_WIN_MIN = 3; // with two, who draws earns the same as who guesses, so it is always a tie
 export const PICK_MS = 15_000; // to choose a word to draw
 export const TRY_MAX = 30;
 const STALE = 3 * 3600_000;

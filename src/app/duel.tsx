@@ -5,6 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Face } from '../components/Avatar';
 import { DuelRound } from '../components/DuelRound';
 import { SocialGate } from '../components/AgeGate';
+import { NextPiece } from '../components/NewPiece';
 import { AddFriendPanel, NamePanel } from '../components/FriendPanels';
 import { LIMIT, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
 import { canPlay, PkSeat, useFriends } from '../lib/friends';
@@ -78,7 +79,7 @@ function Lobby() {
 
 /** Waiting for the answer, then game and result. */
 function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
-  const { s, t, addXP, missed } = useStore();
+  const { s, t, addXP, missed, set } = useStore();
   const [room, setRoom] = useState<Room | null>(null);
   const [online, setOnline] = useState(true);
   const [quitting, setQuitting] = useState(false);
@@ -115,7 +116,7 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   const diff = room && game ? sum(ptsOf(room, game.n, seat.uid)) - sum(ptsOf(room, game.n, oppId)) : 0;
   const finished = !!game && (over ? doneN >= game.n || !!opp?.left : !!opp?.left);
   const won = finished && ((!!opp?.left && !over) || diff > 0); // leaving in the middle gives the game away
-  useEffect(() => { if (won && room && game) addWin(seat, room, game.n); }, [won, game?.n]);
+  useEffect(() => { if (won && room && game) addWin(seat, room, game.n).then((pk) => set((x) => ({ ...x, games: { ...x.games, pk: Math.max(pk, x.games.pk) } }))); }, [won, game?.n]);
 
   if (!room) return <View style={S.pad}><Close onPress={onExit} label={t.pkQuit} /><Text style={S.sub}>{t.pkConnecting}</Text></View>;
 
@@ -165,6 +166,7 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
             </View>
           ))}
         </View>
+        <NextPiece kinds={['pk']} />
         {gain.current.n === game.n && gain.current.xp > 0 && <View style={S.tip}><Text style={S.tipT}>+{gain.current.xp} XP</Text></View>}
         {opp?.left ? <View style={S.note}><Text style={S.noteT}>{t.pkLeft(opp.name)}</Text></View> : (<>
           {oppReady && !iAmReady && <View style={S.note}><Text style={S.noteT}>{t.pkOppAgain(opp?.name ?? '')}</Text></View>}

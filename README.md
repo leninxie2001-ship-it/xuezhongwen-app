@@ -173,6 +173,8 @@ the words, so it can read them all. The drawing on screen is in `partyInk` and i
 Everyone picks a bear and dresses it (`src/app/look.tsx`). Bears and backgrounds are free; fur colours, hats, glasses and
 neckwear are earned by learning. What each piece asks for is in `GOALS` in `src/lib/look.ts`, the drawings are in
 `src/components/Avatar.tsx`. Earned pieces are saved with the progress (`got`) and stay, also when a streak ends.
+Some pieces are for winning games: PKs, question races, and draw and guess (also several in a row). The wins are in `games` of the
+progress. Only an unshared first place counts, and draw and guess needs three players, because with two it is always a tie.
 Friends receive the bear as six characters in `users/{uid}/look`, and other players in the same field of their room. Until the current
 `server/database.rules.json` is published, the server refuses only that field: everything else works and others see a letter.
 

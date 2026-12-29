@@ -45,7 +45,7 @@ Every level of the three courses has one, in `content/mock/`: `hskN.txt` (HSK), 
 (Cambridge A1 to C1, then IELTS), N being the level in the course. The questions are our own, in the parts of the official
 exam; its texts are often shorter here, and the A1 English exam is only modelled on Cambridge's. The format is described in
 `scripts/build-mock.mjs`, which checks the files, adds the pinyin for HSK 1 and 2 and writes `src/lib/mockData.ts`. Run it
-after editing. The emoji in the files are shown as drawings from Microsoft's Fluent Emoji (MIT), or our own from
+after editing. The emoji in the files (and in the stories) are shown as drawings from Microsoft's Fluent Emoji (MIT), or our own from
 `content/pics/` where the file has `:name:`: `scripts/build-pics.mjs` writes them to `src/lib/pics.ts`. Recordings are read by the phone's voice. Learners rate their own texts and spoken answers next to an example.
 
 ## Stages: grammar, conversations and tests
@@ -62,6 +62,14 @@ the whole level comes last. HSK 1 and DELE A1 have them; the other levels are st
 - Chinese sentences have a space between words. That gives the pinyin (from the word list) and the tiles to put in order.
 
 "Find my level" asks a few words of each level and suggests where to start. Nothing is locked between levels.
+
+## Short stories
+
+A1 and HSK 1 have six stories each, in `content/stories/`. Each comes after some lessons in the path and is open from the start; the
+"Short stories" button lists them all. Resting the mouse on a word, or tapping it, shows its meaning and sound, and adds it to
+Review. The meanings come from the app's own word lists, or from the file for names, verb forms and words that mean something
+else there, so no outside dictionary is needed. The format is described in `scripts/build-stories.mjs`, which stops when a word
+has no meaning and writes `src/lib/storyData.ts`. Run it after editing, and `scripts/build-pics.mjs` after adding an emoji.
 
 ## Daily review
 
@@ -179,7 +187,7 @@ Without it, the Speak tab still records and plays back your voice next to the mo
 
 ## Layout
 
-- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `stage`, `place`, `mock`, `review-quiz`, `duel` (PK), `party` (game rooms), `ring`.
+- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `stage`, `stories`, `story`, `place`, `mock`, `review-quiz`, `duel` (PK), `party` (game rooms), `ring`.
 - `src/lib/` data (word list), i18n (English and Spanish), store (progress saved on the phone), quiz helpers, `pron.ts` (Azure scoring).
 - `server/functions/` the token function.
 

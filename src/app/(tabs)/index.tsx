@@ -1,18 +1,20 @@
 import { router } from 'expo-router';
 import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { MockEntry } from '../../components/MockEntry';
+import { StoryEntry } from '../../components/StoryEntry';
 import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
 import { unitTitle } from '../../lib/quiz';
 import { useAccount } from '../../lib/account';
 import { pkConfigured } from '../../lib/room';
 import { today, useStore } from '../../lib/store';
 import { useDue } from '../../lib/due';
+import { storiesOf, storyId } from '../../lib/story';
 import { levelTestId, levelTestOpen, PASS, stagesOf, stageUnits, stepId, stepOpen, STEPS, title } from '../../lib/teach';
 import { C, S } from '../../lib/theme';
 import { useWide } from '../../lib/wide';
 
 /** What the path shows, from top to bottom: stage headings, word lessons, and what follows the words. */
-type Node = { id: string; head?: string; unit?: number; step?: 'g' | 'd' | 't' | 'l'; k: number; open: boolean };
+type Node = { id: string; head?: string; unit?: number; step?: 'g' | 'd' | 'r' | 't' | 'l'; k: number; open: boolean };
 
 export default function Learn() {
   const { s, lang, t, set, unlocked, bestOf } = useStore();
@@ -28,20 +30,28 @@ export default function Learn() {
   // The lesson to do now: not tried yet, or tried but below the 80% that opens the next one.
   const stages = stagesOf(c, lv);
   const lesson = (i: number, k = 0): Node => ({ id: UNITS[i].id, unit: i, k, open: unlocked(i) });
-  const nodes: Node[] = !stages.length ? idx.map((i) => lesson(i)) : [
+  const stories = storiesOf(c, lv);
+  // The stories that come after lesson number n of the level. They are open from the start and hold nothing up.
+  const storiesAfter = (n: number) => stories.flatMap((x, k): Node[] => (x.after === n ? [{ id: storyId(c, lv, k), step: 'r', k, open: true }] : []));
+  const nodes: Node[] = !stages.length ? idx.flatMap((i, n) => [lesson(i), ...storiesAfter(n + 1)]) : [
     ...stages.flatMap((x, k): Node[] => [
       { id: `head${k}`, head: title(x.title, lang), k, open: false },
       ...stageUnits(c, lv, k).map((i) => lesson(i, k)),
-      ...STEPS.map((step): Node => ({ id: stepId(c, lv, k, step), step, k, open: stepOpen(s.best, c, lv, k, step) })),
+      ...STEPS.flatMap((step): Node[] => [
+        ...(step === 't' ? storiesAfter(stages.slice(0, k + 1).reduce((n, y) => n + y.units, 0)) : []),
+        { id: stepId(c, lv, k, step), step, k, open: stepOpen(s.best, c, lv, k, step) },
+      ]),
     ]),
     { id: levelTestId(c, lv), step: 'l', k: stages.length, open: levelTestOpen(s.best, c, lv) },
   ];
-  const next = nodes.find((n) => n.open && (s.best[n.id] ?? 0) < PASS);
+  // A story counts as done with any score, and is passed over when something after it is done.
+  const lastDone = nodes.findLastIndex((n) => n.step !== 'r' && s.best[n.id] != null);
+  const next = nodes.find((n, i) => n.open && (n.step === 'r' ? s.best[n.id] == null && i > lastDone : (s.best[n.id] ?? 0) < PASS));
   const nextU = next?.unit != null ? UNITS[next.unit] : undefined;
   const started = nodes.some((n) => s.best[n.id] != null);
-  const go = (n: Node) => (n.unit != null ? router.push(`/lesson/${n.unit}`) : router.push({ pathname: '/stage', params: { c, lv, k: n.k, step: n.step } }));
-  const stepName = (n: Node) => ({ g: t.gram, d: t.talks, t: t.stTest, l: t.lvTest })[n.step!];
-  const stepInfo = (n: Node) => (n.step === 'g' ? t.nPoints(stages[n.k].grammar.length) : n.step === 'd' ? t.nTalks(stages[n.k].talks.length) : t.nAsks(n.step === 't' ? 12 : 20));
+  const go = (n: Node) => (n.unit != null ? router.push(`/lesson/${n.unit}`) : n.step === 'r' ? router.push({ pathname: '/story', params: { c, lv, k: n.k } }) : router.push({ pathname: '/stage', params: { c, lv, k: n.k, step: n.step } }));
+  const stepName = (n: Node) => (n.step === 'r' ? title(stories[n.k].title, lang) : { g: t.gram, d: t.talks, t: t.stTest, l: t.lvTest }[n.step!]);
+  const stepInfo = (n: Node) => (n.step === 'g' ? t.nPoints(stages[n.k].grammar.length) : n.step === 'd' ? t.nTalks(stages[n.k].talks.length) : n.step === 'r' ? t.stories : t.nAsks(n.step === 't' ? 12 : 20));
   const dayXP = s.day.d === today() ? s.day.xp : 0;
 
   const levelRow = (
@@ -73,7 +83,7 @@ export default function Learn() {
             <Text style={[st.nextHz, (c !== 'zh' || !nextU) && { fontSize: 32 }]}>{!nextU ? GLYPH[next.step!] : c === 'zh' ? nextU.words[0].h.slice(0, 1) : levelName(c, lv)}</Text>
             <View style={{ flex: 1 }}>
               <Text style={st.nextT}>{nextU ? unitTitle(nextU, lang) : stepName(next)}</Text>
-              <Text style={st.nd}>{nextU ? `${nextU.words.length} ${t.words}` : next.step === 'l' ? levelTitle(c, lv) : title(stages[next.k].title, lang)}</Text>
+              <Text style={st.nd}>{nextU ? `${nextU.words.length} ${t.words}` : next.step === 'l' ? levelTitle(c, lv) : next.step === 'r' ? t.stories : title(stages[next.k].title, lang)}</Text>
               <Text style={[st.goal, doneToday && { color: C.jade }]}>{doneToday ? `✓ ${t.goalOk} · ${dayXP} XP` : t.goalLeft}</Text>
             </View>
           </View>
@@ -88,6 +98,7 @@ export default function Learn() {
         </Pressable>
       )}
       <Pressable style={st.place} accessibilityRole="button" onPress={() => router.push('/place')}><Text style={{ color: C.red, fontWeight: '800' }}>{t.place}</Text></Pressable>
+      <StoryEntry c={c} lv={lv} />
       <MockEntry c={c} lv={lv} />
   </>);
   const heading = (<>
@@ -175,7 +186,7 @@ export default function Learn() {
   );
 }
 
-const GLYPH = { g: '文', d: '话', t: '考', l: '级' };
+const GLYPH = { g: '文', d: '话', r: '读', t: '考', l: '级' };
 
 // Windows draws a thick scroll bar, here between the two columns. Browser-only styles, unknown to React Native's types.
 const THIN = { scrollbarWidth: 'thin', scrollbarColor: `${C.line} transparent` } as object;

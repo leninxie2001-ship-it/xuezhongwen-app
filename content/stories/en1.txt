@@ -1,0 +1,139 @@
+W Amy|-|艾米（人名）
+W Mr|-|先生（用在姓的前面）
+W Brown|-|布朗（姓）
+W Tom|-|汤姆（人名）
+W Ben|-|本（人名）
+W Lucy|-|露西（人名）
+W Kate|-|凯特（人名）
+W Anna|-|安娜（人名）
+W Sam|-|萨姆（人名）
+W Sam's|-|萨姆的
+W Dad's|dad|爸爸的
+W Li|-|李（姓）
+W Ming|-|明（人名）
+W London|-|伦敦
+W English|-|英语
+W a|-|一个
+W an|-|一个（用在元音前面）
+W the|-|这个；那个（说的是哪一个很清楚）
+W am|be|是（和 I 一起用）
+W is|be|是；在（单数）
+W are|be|是；在（和 you、复数一起用）
+W was|be|以前是；以前在
+W has|have|他（她、它）有
+W does|do|（和 not 一起表示“不”）
+W not|-|不；没有
+W goes|go|他（她）去
+W him|he|他
+W it|-|它
+W me|I|我
+W tired|-|累的
+W Sunday|-|星期天
+W Saturday|-|星期六
+W evening|-|晚上
+W floor|-|地板；地上
+W puts|put|他（她）放
+W pounds|pound|英镑
+W snowman|-|雪人
+W carrot|-|胡萝卜
+W can't|can|不能
+W too|too|也
+W there|there|那里（there is / there are = 有）
+W excuse|-|原谅（Excuse me = 打扰一下）
+W thank|thank|谢谢
+W home|home|家
+W oh|oh|哦（Oh no! = 糟糕！）
+W mum|mum|妈妈
+W smiles|-|他（她）微笑
+W gets|get up|起（gets up = 起床）
+W up|get up|起来（gets up = 起床）
+W now|now|现在
+W old|old|年纪大的；旧的
+W works|work|他（她）工作
+W leaves|leave|他（她、它）离开
+W behind|behind|在……后面
+W how|how|怎样（how much = 多少钱）
+W late|late|迟到的；晚的
+== 4|👩‍🏫|The new teacher（新老师）
+- Hello! My name is Amy, and I am a student.|你好！我叫艾米，我是学生。
+- Today we have a new teacher.|今天我们有一位新老师。
+- He is an old man with a big bag.|他是一位年纪大的男士，带着一个大包。
+- "Good morning! What is your name?" he asks.|他问：“早上好！你叫什么名字？”
+- "My name is Amy," I say. "And you?"|我说：“我叫艾米。您呢？”
+- "I am Mr Brown. I am your English teacher."|“我是布朗先生，是你们的英语老师。”
+- At home, my mother asks, "Who is your new teacher?"|在家里，妈妈问：“你的新老师是谁？”
+- "His name is Mr Brown," I say.|我说：“他叫布朗先生。”
+- "Mr Brown?" says my mother. "He was my teacher too!"|妈妈说：“布朗先生？他以前也是我的老师！”
+? 布朗先生教什么？|英语;中文;音乐
+? 谁问艾米新老师是谁？|妈妈;爸爸;同学
+? 妈妈为什么认识布朗先生？|他也教过妈妈;他是妈妈的哥哥;他是妈妈的医生
+== 8|😴|Tom is late（汤姆迟到了）
+- Tom is a doctor, and he works in a hospital.|汤姆是医生，在一家医院工作。
+- Every day he gets up at six and drinks tea.|他每天六点起床，喝茶。
+- Today Tom is very tired, and he sleeps for ten hours.|今天汤姆很累，睡了十个小时。
+- He gets up at nine!|他九点才起床！
+- "Oh no! I am late for work!" he says.|他说：“糟糕！我上班迟到了！”
+- He does not eat breakfast. He runs to the hospital.|他没有吃早饭，跑去医院。
+- "Good morning, Tom," says a friend. "Why are you here?"|一个朋友说：“早上好，汤姆。你怎么在这里？”
+- "It is nine, and I start at eight!" says Tom.|汤姆说：“九点了，我八点上班！”
+- "No, Tom. Today you start at eight in the evening!"|“不对，汤姆。你今天是晚上八点上班！”
+? 汤姆做什么工作？|医生;老师;司机
+? 他今天几点起床？|九点;六点;八点
+? 他今天应该几点上班？|晚上八点;早上八点;早上九点
+== 11|🍞|Breakfast for Mum（给妈妈的早餐）
+- It is Sunday morning, and Mum is in bed.|星期天早上，妈妈还在床上。
+- Ben and Lucy want to make breakfast for her.|本和露西想给她做早餐。
+- They go to the kitchen.|他们去了厨房。
+- There are eggs, bread and milk on the table.|桌上有鸡蛋、面包和牛奶。
+- Ben cooks the eggs, and Lucy makes a cup of tea.|本煮鸡蛋，露西泡了一杯茶。
+- Now the eggs are black, and the milk is on the floor!|现在鸡蛋黑了，牛奶洒在了地上！
+- Mum opens the kitchen door. "What is this?" she asks.|妈妈打开厨房的门，问：“这是什么？”
+- "It is your breakfast!" says Lucy.|露西说：“这是你的早餐！”
+- Mum looks at the black eggs and smiles.|妈妈看着黑黑的鸡蛋，笑了。
+- "Thank you! Now we can all go to a restaurant."|“谢谢你们！现在我们可以一起去餐厅了。”
+? 谁做早餐？|本和露西;妈妈;爸爸
+? 鸡蛋怎么了？|变黑了;掉在地上了;被吃完了
+? 他们最后要去哪里？|餐厅;学校;超市
+== 14|👒|Two blue hats（两顶蓝帽子）
+W much|much|多（how much = 多少钱）
+- It is Dad's birthday tomorrow.|明天是爸爸的生日。
+- Kate goes to a shop to buy a hat for him.|凯特去商店给他买帽子。
+- She sees a green hat and a blue hat.|她看见一顶绿帽子和一顶蓝帽子。
+- The green hat is cheap, but the blue hat is beautiful.|绿帽子很便宜，但是蓝帽子很漂亮。
+- "How much is the blue hat?" she asks.|她问：“蓝帽子多少钱？”
+- "It is ten pounds," says the woman in the shop.|店里的女士说：“十英镑。”
+- Kate buys the hat and puts it in her bag.|凯特买了帽子，放进包里。
+- Today is Dad's birthday, and Kate gives him the hat.|今天是爸爸的生日，凯特把帽子送给他。
+- "Thank you!" he says. "Now look at this. It is from your brother."|他说：“谢谢！你来看这个，是你哥哥送的。”
+- It is a blue hat too!|那也是一顶蓝帽子！
+? 凯特为什么买帽子？|爸爸过生日;她自己想要;天气很冷
+? 蓝帽子怎么样？|很漂亮;很便宜;太大了
+? 哥哥送了什么？|一顶蓝帽子;一顶绿帽子;一个包
+== 17|🚉|Where is the station?（车站在哪里？）
+- Li Ming is in London, and he wants to go to the station.|李明在伦敦，他想去车站。
+- He asks an old man, "Excuse me, where is the station?"|他问一位老人：“打扰一下，车站在哪里？”
+- "Go left here," says the man. "It is near the big hotel."|老人说：“在这里往左走，就在大酒店附近。”
+- Li Ming walks for ten minutes.|李明走了十分钟。
+- He sees the hotel, but he does not see the station.|他看见了酒店，但是没看见车站。
+- There is a big red bus in the street.|街上有一辆红色的大公交车。
+- He asks a girl, "Where is the station?"|他问一个女孩：“车站在哪里？”
+- "Wait one minute," she says.|她说：“等一分钟。”
+- The bus leaves, and now Li Ming can see the station.|公交车开走了，现在李明看见了车站。
+- It was behind the bus!|它就在公交车后面！
+? 车站在什么附近？|大酒店;医院;机场
+? 李明走了多久？|十分钟;一分钟;一个小时
+? 他为什么看不见车站？|公交车挡住了;天黑了;他走错了路
+== 21|⛄|The snowman（雪人）
+- It is Saturday, and the weather is very cold.|今天是星期六，天气很冷。
+- "Snow!" says Anna. She is very happy.|安娜说：“下雪了！”她非常高兴。
+- She calls her friend Sam. "Do you want to play in the snow?"|她给朋友萨姆打电话：“你想在雪里玩吗？”
+- "Yes, but I can't find my coat," says Sam.|萨姆说：“想，但是我找不到我的大衣。”
+- Anna takes two coats and walks to his house.|安娜拿了两件大衣，走到他家。
+- They make a big snowman in the street.|他们在街上堆了一个大雪人。
+- Sam gives the snowman his hat, but it has no nose.|萨姆把自己的帽子给了雪人，但是它没有鼻子。
+- Sam's dog comes from the kitchen with a carrot.|萨姆的狗从厨房叼来一根胡萝卜。
+- "Good dog! Thank you for your help!" says Sam.|萨姆说：“好狗！谢谢你帮忙！”
+- Now the snowman has a nose.|现在雪人有鼻子了。
+? 萨姆找不到什么？|大衣;帽子;钥匙
+? 他们在哪里堆雪人？|街上;学校;厨房里
+? 雪人的鼻子是什么做的？|胡萝卜;苹果;石头

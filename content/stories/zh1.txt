@@ -1,0 +1,83 @@
+W 小白|Xiǎobái|Xiaobai, “Whitey” (a name)|Xiaobai, «Blanquito» (nombre)
+W 小黑|Xiǎohēi|Xiaohei, “Blackie” (a name)|Xiaohei, «Negrito» (nombre)
+W 二十|èrshí|twenty|veinte
+W 星期六|xīngqīliù|Saturday|sábado
+== 5|🏠|他是谁？|Who is he?|¿Quién es él?
+- 我 叫 安娜 。 这 是 我 的 家 。|My name is Anna. This is my home.|Me llamo Ana. Esta es mi casa.
+- 我 家 有 爸爸 、 妈妈 、 弟弟 和 我 。|In my family there are Dad, Mum, my little brother and me.|En mi familia somos papá, mamá, mi hermano menor y yo.
+- 今天 ， 我 的 朋友 大卫 来 我 家 。|Today my friend David is coming to my home.|Hoy mi amigo David viene a mi casa.
+- 弟弟 问 ： “ 你 是 谁 ？ ”|My brother asks: “Who are you?”|Mi hermano pregunta: «¿Quién eres?».
+- 大卫 说 ： “ 你好 ！ 我 叫 大卫 。 ”|David says: “Hello! My name is David.”|David dice: «¡Hola! Me llamo David».
+- 弟弟 问 ： “ 你 是 我 姐姐 的 男朋友 吗 ？ ”|My brother asks: “Are you my sister's boyfriend?”|Mi hermano pregunta: «¿Eres el novio de mi hermana?».
+- 大卫 说 ： “ 不 是 ， 我们 是 朋友 。 ”|David says: “No, we are friends.”|David dice: «No, somos amigos».
+- 弟弟 说 ： “ 对不起 ！ ”|My brother says: “Sorry!”|Mi hermano dice: «¡Perdón!».
+- 大卫 说 ： “ 没关系 ！ ”|David says: “That's all right!”|David dice: «¡No pasa nada!».
+- 现在 ， 弟弟 也 是 大卫 的 朋友 。|Now my brother is David's friend too.|Ahora mi hermano también es amigo de David.
+? Who comes to Anna's home?|¿Quién viene a casa de Ana?|David;Li Ming;A teacher|David;Li Ming;Un profesor
+? Who does the little brother think David is?|¿Quién cree el hermano que es David?|Anna's boyfriend;Anna's brother;A doctor|El novio de Ana;El hermano de Ana;Un médico
+? Who are David's friends at the end?|¿Quiénes son amigos de David al final?|Anna and her brother;Only Anna;Only the brother|Ana y su hermano;Solo Ana;Solo el hermano
+== 10|🐱|小白在哪儿？|Where is Xiaobai?|¿Dónde está Xiaobai?
+- 李明 家 有 两 只 猫 。|There are two cats in Li Ming's home.|En casa de Li Ming hay dos gatos.
+- 一 只 叫 小白 ， 一 只 叫 小黑 。|One is called Xiaobai and one is called Xiaohei.|Uno se llama Xiaobai y el otro, Xiaohei.
+- 小白 两 岁 ， 小黑 三 岁 。|Xiaobai is two years old, Xiaohei is three.|Xiaobai tiene dos años y Xiaohei, tres.
+- 今天 小黑 在 家 ， 小白 不 在 。|Today Xiaohei is at home, but Xiaobai is not.|Hoy Xiaohei está en casa, pero Xiaobai no.
+- 小白 在 哪儿 ？|Where is Xiaobai?|¿Dónde está Xiaobai?
+- 桌子 下 没有 猫 ， 椅子 下 也 没有 。|There is no cat under the table, and none under the chairs.|No hay ningún gato debajo de la mesa, y debajo de las sillas tampoco.
+- 李明 去 外边 找 ， 外边 也 没有 。|Li Ming goes outside to look, but it is not outside either.|Li Ming sale a buscarlo, pero fuera tampoco está.
+- 妈妈 说 ： “ 你 看 ， 小白 在 那儿 ！ ”|Mum says: “Look, Xiaobai is over there!”|Mamá dice: «¡Mira, Xiaobai está allí!».
+- 小白 在 爸爸 的 车 里 ！|Xiaobai is in Dad's car!|¡Xiaobai está en el coche de papá!
+? How many cats are there?|¿Cuántos gatos hay?|Two;One;Three|Dos;Uno;Tres
+? How old is Xiaobai?|¿Cuántos años tiene Xiaobai?|Two;Three;Ten|Dos;Tres;Diez
+? Where is Xiaobai?|¿Dónde está Xiaobai?|In Dad's car;Under the table;Under a chair|En el coche de papá;Debajo de la mesa;Debajo de una silla
+== 14|⌚|今天星期几？|What day is it today?|¿Qué día es hoy?
+- 现在 是 早上 八 点 ， 大卫 起床 了 。|It is eight in the morning. David gets up.|Son las ocho de la mañana. David se levanta.
+- 他 八 点 半 上课 ， 没有 时间 吃 早饭 。|His class is at half past eight, so he has no time for breakfast.|Tiene clase a las ocho y media, así que no tiene tiempo de desayunar.
+- 八 点 二十 分 ， 大卫 到 了 学校 。|At twenty past eight, David arrives at school.|A las ocho y veinte, David llega a la escuela.
+- 学校 里 没有 人 。|There is nobody at school.|En la escuela no hay nadie.
+- 老师 在 哪儿 ？ 同学 在 哪儿 ？|Where is the teacher? Where are the classmates?|¿Dónde está el profesor? ¿Dónde están los compañeros?
+- 大卫 给 安娜 打电话 ： “ 你们 怎么 不 来 上课 ？ ”|David phones Anna: “Why aren't you all coming to class?”|David llama a Ana: «¿Por qué no venís a clase?».
+- 安娜 说 ： “ 大卫 ， 今天 是 星期天 ！ ”|Anna says: “David, today is Sunday!”|Ana dice: «David, ¡hoy es domingo!».
+- 大卫 回 家 睡觉 了 。|David goes home to sleep.|David vuelve a casa a dormir.
+? What time does David think his class starts?|¿A qué hora cree David que empieza su clase?|8:30;8:00;8:20|8:30;8:00;8:20
+? Why is nobody at school?|¿Por qué no hay nadie en la escuela?|It is Sunday;It is too early;The teacher is ill|Es domingo;Es demasiado pronto;El profesor está enfermo
+? What does David do at the end?|¿Qué hace David al final?|He goes home to sleep;He eats breakfast;He waits for Anna|Vuelve a casa a dormir;Desayuna;Espera a Ana
+== 18|🎁|鸡蛋呢？|Where are the eggs?|¿Y los huevos?
+- 今天 妈妈 很 忙 ， 李明 去 买 东西 。|Mum is very busy today, so Li Ming goes shopping.|Hoy mamá está muy ocupada, así que Li Ming va a comprar.
+- 妈妈 说 ： “ 请 买 六 个 鸡蛋 和 一些 水果 。 ”|Mum says: “Please buy six eggs and some fruit.”|Mamá dice: «Compra seis huevos y algo de fruta, por favor».
+- 超市 的 苹果 很 好吃 ， 也 很 便宜 。|The apples in the supermarket are tasty, and cheap too.|Las manzanas del supermercado están ricas y además son baratas.
+- 李明 买 了 鸡蛋 和 苹果 。|Li Ming buys the eggs and some apples.|Li Ming compra los huevos y unas manzanas.
+- 超市 外边 有 一 个 小 店 ， 店 里 有 一 件 漂亮 的 衣服 。|Outside the supermarket there is a small shop with a pretty piece of clothing.|Fuera del supermercado hay una tienda pequeña con una prenda muy bonita.
+- 李明 问 ： “ 这 件 衣服 多少 钱 ？ ”|Li Ming asks: “How much is this?”|Li Ming pregunta: «¿Cuánto cuesta esta prenda?».
+- “ 一 百 块 。 ” 李明 买 了 这 件 衣服 。|“A hundred yuan.” Li Ming buys it.|«Cien yuanes». Li Ming la compra.
+- 他 回 家 说 ： “ 妈妈 ， 这 件 衣服 是 给 你 的 ！ ”|Back home he says: “Mum, this is for you!”|Vuelve a casa y dice: «Mamá, ¡esto es para ti!».
+- 妈妈 非常 高兴 。 她 问 ： “ 鸡蛋 呢 ？ ”|Mum is very happy. She asks: “And the eggs?”|Mamá se pone muy contenta. Pregunta: «¿Y los huevos?».
+- 李明 说 ： “ 对不起 ， 鸡蛋 在 那个 店 里 ！ ”|Li Ming says: “Sorry, the eggs are in that shop!”|Li Ming dice: «¡Perdón, los huevos están en aquella tienda!».
+? What does Mum ask Li Ming to buy?|¿Qué le pide mamá a Li Ming?|Eggs and fruit;Milk and bread;Clothes|Huevos y fruta;Leche y pan;Ropa
+? How much does he pay in the small shop?|¿Cuánto paga en la tienda pequeña?|100 yuan;6 yuan;10 yuan|100 yuanes;6 yuanes;10 yuanes
+? Where are the eggs?|¿Dónde están los huevos?|In the small shop;In the supermarket;At home|En la tienda pequeña;En el supermercado;En casa
+== 23|💊|医生的字|The doctor's handwriting|La letra del médico
+- 大卫 在 中国 工作 。|David works in China.|David trabaja en China.
+- 他 白天 上班 ， 晚上 学习 中文 。|He works during the day and studies Chinese in the evening.|De día trabaja y por la noche estudia chino.
+- 他 会 说 一点儿 汉语 ， 也 认识 一些 汉字 。|He can speak a little Chinese and knows some characters.|Sabe hablar un poco de chino y conoce algunos caracteres.
+- 今天 大卫 生病 了 ， 他 去 医院 看病 。|Today David is ill, so he goes to the hospital.|Hoy David está enfermo y va al hospital.
+- 医生 问 ： “ 你 怎么 了 ？ ”|The doctor asks: “What's wrong?”|El médico pregunta: «¿Qué te pasa?».
+- 大卫 说 ： “ 我 觉得 很 冷 ， 不 想 吃 东西 。 ”|David says: “I feel cold and don't want to eat anything.”|David dice: «Tengo frío y no quiero comer nada».
+- 医生 说 ： “ 多 喝 水 ， 多 休息 。 ” 他 写 了 几 个 字 。|The doctor says: “Drink plenty of water and get plenty of rest.” He writes a few characters.|El médico dice: «Bebe mucha agua y descansa mucho». Escribe unos caracteres.
+- 大卫 看 了 一下 ， 说 ： “ 对不起 ， 我 不 认识 这些 字 。 ”|David takes a look and says: “Sorry, I can't read these characters.”|David los mira y dice: «Perdón, no conozco estos caracteres».
+- 医生 说 ： “ 没关系 ， 我 的 学生 也 不 认识 ！ ”|The doctor says: “That's all right, my students can't read them either!”|El médico dice: «No pasa nada, ¡mis alumnos tampoco los entienden!».
+? When does David study Chinese?|¿Cuándo estudia chino David?|In the evening;In the morning;On Sundays|Por la noche;Por la mañana;Los domingos
+? What does the doctor tell him to do?|¿Qué le dice el médico?|Drink water and rest;Go to work;Eat more|Que beba agua y descanse;Que vaya a trabajar;Que coma más
+? What is the problem with the characters?|¿Qué pasa con los caracteres?|Nobody can read the doctor's writing;They are in English;There are too many|Nadie entiende la letra del médico;Están en inglés;Hay demasiados
+== 29|☔|手机在哪儿？|Where is the phone?|¿Dónde está el móvil?
+- 今天 是 星期六 ， 安娜 和 大卫 想 去 看 电影 。|It is Saturday. Anna and David want to go and see a film.|Es sábado. Ana y David quieren ir a ver una película.
+- 外边 下雨 ， 他们 坐 出租车 去 电影院 。|It is raining outside, so they take a taxi to the cinema.|Fuera llueve, así que van al cine en taxi.
+- 到 了 电影院 ， 大卫 说 ： “ 我 的 手机 呢 ？ ”|At the cinema, David says: “Where is my phone?”|Al llegar al cine, David dice: «¿Y mi móvil?».
+- 手机 还 在 出租车 里 ！|The phone is still in the taxi!|¡El móvil sigue en el taxi!
+- 安娜 给 大卫 的 手机 打电话 。|Anna calls David's phone.|Ana llama al móvil de David.
+- 开车 的 先生 说 ： “ 我 现在 去 找 你们 。 ”|The driver says: “I'll come and find you now.”|El conductor dice: «Ahora voy a buscaros».
+- 十 分钟 后 ， 出租车 来 了 。|Ten minutes later, the taxi arrives.|Diez minutos después llega el taxi.
+- 大卫 非常 高兴 ： “ 谢谢 您 ！ 您 想 和 我们 看 电影 吗 ？ ”|David is very happy: “Thank you! Would you like to see the film with us?”|David está muy contento: «¡Gracias! ¿Quiere ver la película con nosotros?».
+- 先生 说 ： “ 谢谢 ， 我 还 要 工作 。 再见 ！ ”|The man says: “Thanks, but I still have to work. Goodbye!”|El señor dice: «Gracias, pero todavía tengo que trabajar. ¡Adiós!».
+? How do they go to the cinema?|¿Cómo van al cine?|By taxi;By train;On foot|En taxi;En tren;A pie
+? Where did David leave his phone?|¿Dónde se dejó David el móvil?|In the taxi;At home;In the cinema|En el taxi;En casa;En el cine
+? Why doesn't the driver watch the film?|¿Por qué el conductor no ve la película?|He has to work;He doesn't like films;He is ill|Tiene que trabajar;No le gustan las películas;Está enfermo

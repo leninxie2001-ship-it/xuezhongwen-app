@@ -130,7 +130,7 @@ the alarm belong to the device. Publish `server/database.rules.json` before the 
 
 ### Children
 
-Before an account and before Friends, PK and game rooms, the app asks the month and year of birth. Under 15 (`KID_AGE`), Google
+Before creating an account and before Friends, PK and game rooms, the app asks the month and year of birth. Signing in to an account does not ask: the device remembers the answer for the accounts used on it (`past` in `src/lib/account.tsx`), and a new device asks when Friends opens. Under 15 (`KID_AGE`), Google
 sign-in is hidden and a parent creates the account with their own email. `kids/{uid}` then blocks everything social, in the app
 and in the database rules, until an admin sets `ok` on the "Children to approve" page (account page, admins only). Approve only
 with the signed `public/consent.html` in hand. Make someone an admin by adding `admins/{their account ID}: true` in the Firebase

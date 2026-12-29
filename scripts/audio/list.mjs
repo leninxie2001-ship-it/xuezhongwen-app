@@ -39,7 +39,7 @@ for (const c of COURSES) for (const lv of levelsOf(c)) {
     for (const k of tokens(c, l.s)) { const e = lookUp(c, st, k, 'en', {}); add(c, 'f', e.form, c === 'zh' ? { p: e.p } : {}); }
   }
   const exam = examOf(c, lv);
-  for (const q of exam?.qs ?? []) if (isListening(q)) for (const l of mockLines(q, c)) add(c, l.v, l.s, l.p ? { p: l.p } : {});
+  for (const q of exam?.qs ?? []) if (isListening(q)) for (const l of mockLines(q, c)) add(c, l.who ?? 'f', l.s, l.p ? { p: l.p } : {});
 }
 const all = [...out.values()];
 writeFileSync(resolve(process.argv[2]), all.map((x) => JSON.stringify(x)).join('\n') + '\n');

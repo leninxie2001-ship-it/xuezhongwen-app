@@ -6,7 +6,7 @@ import { useStore } from '../lib/store';
 import { pinyin, show, Talk, title, tx } from '../lib/teach';
 import { C, S } from '../lib/theme';
 
-const PITCH: Record<string, number> = { A: 1.15, B: 0.85 }; // two voices
+const WHO: Record<string, 'f' | 'm'> = { A: 'f', B: 'm' }; // two voices
 
 /** A conversation: listen to it, then take the part of B. */
 export function TalkView({ c, talk, onDone }: { c: Course; talk: Talk; onDone: () => void }) {
@@ -19,7 +19,7 @@ export function TalkView({ c, talk, onDone }: { c: Course; talk: Talk; onDone: (
   useEffect(() => hush, []);
 
   const lines = talk.lines;
-  const voice = (i: number, onDone?: () => void) => say(show(c, lines[i].s), c, { pitch: PITCH[lines[i].who], onDone });
+  const voice = (i: number, onDone?: () => void) => say(show(c, lines[i].s), c, { who: WHO[lines[i].who], onDone });
   const playFrom = (i: number) => { setAt(i); voice(i, () => (i + 1 < lines.length ? playFrom(i + 1) : setAt(-1))); };
   const goRole = (i: number) => { setAt(i); setShown(false); if (lines[i].who === 'A') voice(i); };
   const mine = role && lines[at]?.who === 'B' && !shown;

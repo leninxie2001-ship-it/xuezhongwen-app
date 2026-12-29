@@ -46,7 +46,7 @@ Every level of the three courses has one, in `content/mock/`: `hskN.txt` (HSK), 
 exam; its texts are often shorter here, and the A1 English exam is only modelled on Cambridge's. The format is described in
 `scripts/build-mock.mjs`, which checks the files, adds the pinyin for HSK 1 and 2 and writes `src/lib/mockData.ts`. Run it
 after editing. The emoji in the files (and in the stories) are shown as drawings from Microsoft's Fluent Emoji (MIT), or our own from
-`content/pics/` where the file has `:name:`: `scripts/build-pics.mjs` writes them to `src/lib/pics.ts`. Recordings are read by the phone's voice. Learners rate their own texts and spoken answers next to an example.
+`content/pics/` where the file has `:name:`: `scripts/build-pics.mjs` writes them to `src/lib/pics.ts`. Listening texts are read aloud as described under Recordings. Learners rate their own texts and spoken answers next to an example.
 
 ## Stages: grammar, conversations and tests
 
@@ -82,6 +82,17 @@ explanation. Their key is a hash of the question, so an edited question drops ou
 
 Progress from versions before this plan is converted when it is loaded: old mistakes are due at once, words of finished lessons
 come in portions of 20 a day.
+
+## Recordings
+
+Everything the app reads aloud (about 33,600 words and texts) is recorded with [Kokoro](https://github.com/hexgrad/kokoro)
+(Apache 2.0): a woman, and a man for conversations and exams; English is British. The files are not in this repository. They are hosted apart from
+the app, and `EXPO_PUBLIC_AUDIO_URL` says where; phones keep the ones they have played. Without that setting, or when a recording
+does not load, the voice of the phone reads the text (`src/lib/voice.ts`).
+
+A file is named after its text (`src/lib/audioId.ts`), so a changed text needs a new recording:
+`node scripts/audio/list.mjs lines.jsonl` lists all texts, and `scripts/audio/record.py` records the missing ones, listens to
+them with Whisper and tries again where it understood something else. Chinese follows the pinyin of the word list.
 
 ## Languages
 

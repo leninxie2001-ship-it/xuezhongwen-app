@@ -4,6 +4,7 @@ import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
 import { Platform, View } from 'react-native';
 import { InviteBanner } from '../components/InviteBanner';
+import { NewPiece } from '../components/NewPiece';
 import { AccountProvider } from '../lib/account';
 import { FriendsProvider } from '../lib/friends';
 import { StoreProvider } from '../lib/store';
@@ -54,11 +55,13 @@ export default function Root() {
         <Stack.Screen name="review-quiz" />
         <Stack.Screen name="review-mock" />
         <Stack.Screen name="account" />
+        <Stack.Screen name="look" />
         <Stack.Screen name="parents" />
         <Stack.Screen name="duel" options={{ gestureEnabled: false }} />
         <Stack.Screen name="party" options={{ gestureEnabled: false }} />
         <Stack.Screen name="ring" options={{ gestureEnabled: false, presentation: 'fullScreenModal' }} />
       </Stack>
+      <NewPiece />
       <InviteBanner />
       </AccountProvider>
       </FriendsProvider>

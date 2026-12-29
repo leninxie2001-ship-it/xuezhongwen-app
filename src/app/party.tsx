@@ -3,6 +3,7 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackHandler, FlatList, KeyboardAvoidingView, Platform, Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { Face } from '../components/Avatar';
 import { SocialGate } from '../components/AgeGate';
 import { PartyDraw } from '../components/PartyDraw';
 import { PartyQuiz } from '../components/PartyQuiz';
@@ -13,6 +14,7 @@ import { unitTitle } from '../lib/quiz';
 import { cleanName, NAME_MAX, packUnits, sharedUnits, wordCount } from '../lib/duel';
 import { useFriends } from '../lib/friends';
 import { courseOf, createParty, DRAW_MAX, DRAW_MIN, drawUpTo, joinParty, lastSeat, leaveParty, pairsUpTo, Party, PARTY_NAME_KEY, PartySeat, removePlayer, SPY_MAX, SPY_MIN, startDraw, startQuiz, startSpy, watchParty } from '../lib/party';
+import { FIRST_LOOK } from '../lib/look';
 import { pkConfigured, roomError } from '../lib/room';
 import { mask, safeParty, useBlocked } from '../lib/safety';
 import { useStore } from '../lib/store';
@@ -59,7 +61,7 @@ function Entry({ left, notice, setNotice, onSeat }: { left: boolean; notice: str
   const enter = async (pinNow: string | null, nameNow = clean) => {
     setBusy(true); setNotice('');
     try {
-      const who = { name: mask(nameNow), units: packUnits(s.learn, (id) => s.best[id] != null) };
+      const who = { name: mask(nameNow), units: packUnits(s.learn, (id) => s.best[id] != null), look: s.look || FIRST_LOOK };
       const seat = pinNow ? await joinParty(pinNow, who) : await createParty(who);
       AsyncStorage.setItem(PARTY_NAME_KEY, nameNow).catch(() => {});
       onSeat(seat);
@@ -199,6 +201,7 @@ function Lobby({ party, seat, status, onQuit }: { party: Party; seat: PartySeat;
         <View style={st.wrap}>
           {uids.map((u) => (
             <View key={u} style={[st.player, u === seat.uid && { borderColor: C.red }, !party.players[u].here && { opacity: 0.4 }]}>
+              <Face look={party.players[u].look} name={party.players[u].name} id={u} size={36} />
               <Text style={st.bold}>{party.players[u].name}{u === party.host && <Text style={{ color: C.mute, fontWeight: '400' }}> · {t.gmHost}</Text>}</Text>
               {host && u !== seat.uid && <Pressable hitSlop={12} accessibilityRole="button" accessibilityLabel={t.gmKick(party.players[u].name)} onPress={() => removePlayer(seat.pin, u)}><Text style={{ color: C.mute, fontSize: 18 }}>×</Text></Pressable>}
             </View>

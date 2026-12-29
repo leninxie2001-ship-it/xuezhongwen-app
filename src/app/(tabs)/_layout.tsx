@@ -3,8 +3,10 @@ import { BottomTabBar, type BottomTabBarProps, Tabs } from 'expo-router/js-tabs'
 import { useState } from 'react';
 import { ColorValue, Modal, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { Avatar } from '../../components/Avatar';
 import { Bear } from '../../components/Bear';
 import { useAccount } from '../../lib/account';
+import { LOOK_TEXT, readLook } from '../../lib/look';
 import { pkConfigured } from '../../lib/room';
 import { Course, COURSES } from '../../lib/data';
 import { useStore } from '../../lib/store';
@@ -18,14 +20,13 @@ const FULL: Record<Course, [string, string]> = { // each course in the language 
 
 function Header() {
   const [open, setOpen] = useState(false);
-  const { s, t, set, streakNow } = useStore();
-  const { login, called } = useAccount();
+  const { s, lang, t, set, streakNow } = useStore();
   const top = useSafeAreaInsets().top;
   const chip = { backgroundColor: 'rgba(0,0,0,.18)', borderRadius: 99, paddingVertical: 5, paddingHorizontal: 11 } as const;
   return (
-    <View style={{ backgroundColor: C.red, paddingTop: top + 8, paddingBottom: 12, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-      <Pressable onPress={() => setOpen(true)} accessibilityRole="button" accessibilityLabel={`${TITLE[s.learn]}. ${t.course}`} style={{ flex: 1, minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-        <Bear size={36} />
+    <View style={{ backgroundColor: C.red, paddingTop: top + 8, paddingBottom: 12, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', gap: 7 }}>
+      <Pressable onPress={() => setOpen(true)} accessibilityRole="button" accessibilityLabel={`${TITLE[s.learn]}. ${t.course}`} style={{ flex: 1, minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+        <Bear size={30} />
         <Text style={{ color: '#fff', fontSize: 22, fontWeight: '900', flexShrink: 1 }} numberOfLines={1}>{TITLE[s.learn]} ▾</Text>
       </Pressable>
       <View style={chip}><Text style={{ color: '#fff', fontWeight: '800' }}>印 {streakNow()}</Text></View>
@@ -34,12 +35,10 @@ function Header() {
         style={{ borderWidth: 2, borderColor: 'rgba(255,255,255,.7)', borderRadius: 10, paddingVertical: 4, paddingHorizontal: 10 }}>
         <Text style={{ color: '#fff', fontWeight: '800' }}>{s.lang === 'en' ? 'ES' : 'EN'}</Text>
       </Pressable>}
-      {pkConfigured && (
-        <Pressable onPress={() => router.push('/account')} accessibilityRole="button" accessibilityLabel={t.acT} hitSlop={8}
-          style={{ width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: '#fff', backgroundColor: login ? '#fff' : 'transparent' }}>
-          <Text style={{ color: login ? C.red : '#fff', fontWeight: '900' }}>{[...(called || '我')][0]}</Text>
-        </Pressable>
-      )}
+      <Pressable onPress={() => router.push(pkConfigured ? '/account' : '/look')} accessibilityRole="button" accessibilityLabel={pkConfigured ? t.acT : LOOK_TEXT[lang].mine} hitSlop={8}
+        style={{ borderRadius: 20, borderWidth: 2, borderColor: '#fff' }}>
+        <Avatar look={readLook(s.look)} size={32} />
+      </Pressable>
       <CourseSheet open={open} onClose={() => setOpen(false)} />
     </View>
   );
@@ -69,8 +68,8 @@ function CourseSheet({ open, onClose }: { open: boolean; onClose: () => void }) 
 /** The menu on a computer. It also holds what the phone shows in the brown header. */
 function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps) {
   const [open, setOpen] = useState(false);
-  const { s, t, set, streakNow } = useStore();
-  const { login, called } = useAccount();
+  const { s, lang, t, set, streakNow } = useStore();
+  const { called } = useAccount();
   return (
     <View style={sd.side}>
       <View style={sd.brand}><Bear size={40} /><Text style={sd.brandT}>{t.brand}</Text></View>
@@ -96,12 +95,10 @@ function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps)
         <View style={{ flex: 1 }}><Text style={sd.statN}>{streakNow()}</Text><Text style={sd.statL}>{t.streak}</Text></View>
         <View style={{ flex: 1 }}><Text style={sd.statN}>{s.xp}</Text><Text style={sd.statL}>XP</Text></View>
       </View>
-      {pkConfigured && (
-        <Pressable onPress={() => router.push('/account')} accessibilityRole="button" accessibilityLabel={called ? `${t.acT}: ${called}` : t.acT} style={sd.item}>
-          <View style={[sd.me, login && { backgroundColor: C.red }]}><Text style={{ color: login ? '#fff' : C.red, fontWeight: '900', fontSize: 13 }}>{[...(called || '我')][0]}</Text></View>
-          <Text style={sd.itemT} numberOfLines={1}>{called || t.acT}</Text>
-        </Pressable>
-      )}
+      <Pressable onPress={() => router.push(pkConfigured ? '/account' : '/look')} accessibilityRole="button" accessibilityLabel={called ? `${t.acT}: ${called}` : pkConfigured ? t.acT : LOOK_TEXT[lang].mine} style={sd.item}>
+        <View style={{ marginHorizontal: -7 }}><Avatar look={readLook(s.look)} size={36} /></View>
+        <Text style={sd.itemT} numberOfLines={1}>{called || (pkConfigured ? t.acT : LOOK_TEXT[lang].mine)}</Text>
+      </Pressable>
       {s.learn === 'zh' && (
         <View style={sd.langs}>
           {(['es', 'en'] as const).map((l) => (
@@ -127,7 +124,6 @@ const sd = StyleSheet.create({
   stats: { flexDirection: 'row', gap: 12, paddingHorizontal: 14, marginBottom: 14 },
   statN: { fontSize: 22, fontWeight: '800', color: C.ink },
   statL: { fontSize: 13, color: C.mute },
-  me: { width: 26, height: 26, marginLeft: -3, marginRight: -3, borderRadius: 13, borderWidth: 2, borderColor: C.red, alignItems: 'center', justifyContent: 'center' },
   langs: { flexDirection: 'row', backgroundColor: C.soft, borderRadius: 12, padding: 4, marginTop: 10 },
   lang: { flex: 1, minHeight: 36, borderRadius: 9, alignItems: 'center', justifyContent: 'center' },
 });

@@ -8,7 +8,7 @@ import { contentPrint, LIMIT, ROUNDS } from './duel';
 
 // Live PK rooms in Firebase Realtime Database. Rules: server/database.rules.json.
 
-export type Me = { name: string; units: string; wins: number };
+export type Me = { name: string; units: string; wins: number; look?: string }; // look: see lib/look.ts
 /** units: finished lessons, see packUnits. wins: PKs won so far, on this phone. */
 export type RoomPlayer = Me & { here: boolean; left?: boolean };
 /** n = game number in this room, i = question number, at = server time when question i was called. */
@@ -111,7 +111,10 @@ export async function dropMyRooms() {
   await AsyncStorage.removeItem(ROOMS_KEY);
 }
 
-export const createRoom = (me: Me) => guarded((async (): Promise<Seat> => {
+/** On its own, so that a server whose rules do not know bears yet only refuses the bear. */
+export const sendLook = (path: string, look?: string) => { if (look) set(ref(connect().db, `${path}/look`), look).catch(() => {}); };
+
+export const createRoom = ({ look, ...me }: Me) => guarded((async (): Promise<Seat> => {
   const { db, uid } = await signIn();
   for (let tries = 0; tries < 8; tries++) {
     const code = String(Math.floor(Math.random() * 1e6)).padStart(6, '0');
@@ -119,6 +122,7 @@ export const createRoom = (me: Me) => guarded((async (): Promise<Seat> => {
     if (old && old.created > serverNow() - STALE) continue;
     try {
       await set(ref(db, `rooms/${code}`), { print: contentPrint(), created: serverTimestamp(), host: uid, players: { [uid]: { ...me, here: true } } });
+      sendLook(`rooms/${code}/players/${uid}`, look);
       await remember(code);
       return { code, uid };
     } catch { /* someone took this code first: try another */ }
@@ -126,13 +130,14 @@ export const createRoom = (me: Me) => guarded((async (): Promise<Seat> => {
   return fail('offline');
 })());
 
-export const joinRoom = (code: string, me: Me) => guarded((async (): Promise<Seat> => {
+export const joinRoom = (code: string, { look, ...me }: Me) => guarded((async (): Promise<Seat> => {
   const { db, uid } = await signIn();
   const room = (await get(ref(db, `rooms/${code}`))).val() as Room | null;
   if (!room || room.created < serverNow() - STALE || Object.values(room.players ?? {}).some((p) => p.left)) return fail('missing');
   if (room.print !== contentPrint()) return fail('version');
   try { await set(ref(db, `rooms/${code}/guest`), uid); } catch { return fail('full'); }
   await set(ref(db, `rooms/${code}/players/${uid}`), { ...me, here: true });
+  sendLook(`rooms/${code}/players/${uid}`, look);
   await remember(code);
   return { code, uid };
 })());

@@ -5,6 +5,7 @@ import { aliveIn, clueError, clueMax, cluesOf, courseOf, nextTurn, Party, PartyS
 import { fit, meaning } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { Face } from './Avatar';
 
 // Beginnings that help a learner give a clue.
 const STARTERS: Record<Course, string[]> = {
@@ -161,6 +162,7 @@ export function PartySpy({ party, game, seat, status, onQuit }: { party: Party; 
             {inGame && alive.filter((u) => u !== uid).map((u) => (
               <Pressable key={u} testID={`vote-${name(u)}`} disabled={!!votes[uid]} accessibilityRole="button" accessibilityState={{ selected: votes[uid] === u }}
                 onPress={() => sendVote(seat, game, u)} style={[st.vote, votes[uid] === u && { borderColor: C.red, backgroundColor: C.soft }, !!votes[uid] && votes[uid] !== u && { opacity: 0.5 }]}>
+                <Face look={party.players[u]?.look} name={name(u)} id={u} size={36} />
                 <Text style={st.bold}>{name(u)}</Text>
               </Pressable>
             ))}
@@ -193,6 +195,6 @@ const st = StyleSheet.create({
   starters: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginVertical: 10 },
   chip: { borderWidth: 2, borderColor: C.line, borderRadius: 12, minHeight: 44, paddingHorizontal: 12, justifyContent: 'center' },
   link: { minHeight: 44, alignItems: 'center', justifyContent: 'center', marginTop: 4 },
-  vote: { borderWidth: 2, borderColor: C.line, borderRadius: 14, minHeight: 52, paddingHorizontal: 14, justifyContent: 'center', marginBottom: 8 },
+  vote: { borderWidth: 2, borderColor: C.line, borderRadius: 14, minHeight: 52, paddingHorizontal: 14, flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 8 },
   status: { color: C.mute, textAlign: 'center', paddingVertical: 8 },
 });

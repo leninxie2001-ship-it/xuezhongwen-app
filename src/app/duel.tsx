@@ -2,11 +2,13 @@ import { router } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackHandler, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { Face } from '../components/Avatar';
 import { DuelRound } from '../components/DuelRound';
 import { SocialGate } from '../components/AgeGate';
 import { AddFriendPanel, NamePanel } from '../components/FriendPanels';
 import { LIMIT, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
 import { canPlay, PkSeat, useFriends } from '../lib/friends';
+import { FIRST_LOOK } from '../lib/look';
 import { addWin, leaveRoom, oppOf, pkConfigured, ptsOf, Room, setReady, startGame, sum, watchRoom } from '../lib/room';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
@@ -51,7 +53,7 @@ function Lobby() {
               return (
                 <View key={f.uid}>
                   <View style={st.item}>
-                    <View style={[st.on, { backgroundColor: f.online ? C.jade : C.line }]} />
+                    <View><Face look={f.look} name={f.name} id={f.uid} size={44} /><View style={[st.on, { backgroundColor: f.online ? C.jade : C.line }]} /></View>
                     <Pressable style={{ flex: 1 }} accessibilityRole="button" onPress={() => setOpen(open === f.uid ? '' : f.uid)}>
                       <Text style={{ fontWeight: '800', color: C.ink }} numberOfLines={1}>{f.name}</Text>
                       <Text style={{ color: C.mute, fontSize: 13 }}>{t.pkWins(f.wins)} · {!f.online ? t.pkAway : f.busy ? t.pkBusy : canPlay(f) ? t.pkOnline : t.pkNoCommon}</Text>
@@ -76,7 +78,7 @@ function Lobby() {
 
 /** Waiting for the answer, then game and result. */
 function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
-  const { t, addXP, missed } = useStore();
+  const { s, t, addXP, missed } = useStore();
   const [room, setRoom] = useState<Room | null>(null);
   const [online, setOnline] = useState(true);
   const [quitting, setQuitting] = useState(false);
@@ -144,7 +146,7 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   );
 
   if (game) {
-    const sides = [{ name: t.you, wins: room.players[seat.uid].wins, pts: ptsOf(room, game.n, seat.uid) }, { name: opp?.name ?? '', wins: opp?.wins ?? 0, pts: ptsOf(room, game.n, oppId) }];
+    const sides = [{ id: seat.uid, look: s.look || FIRST_LOOK, name: t.you, wins: room.players[seat.uid].wins, pts: ptsOf(room, game.n, seat.uid) }, { id: oppId ?? '', look: opp?.look, name: opp?.name ?? '', wins: opp?.wins ?? 0, pts: ptsOf(room, game.n, oppId) }];
     const tie = !won && diff === 0;
     return (
       <ScrollView contentContainerStyle={S.pad}>
@@ -154,7 +156,8 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
         <View style={{ flexDirection: 'row', gap: 10 }}>
           {sides.map((p, k) => (
             <View key={k} style={[st.side, k === 0 && { borderColor: C.red }]}>
-              <Text style={st.label} numberOfLines={1}>{p.name}</Text>
+              <Face look={p.look} name={p.name} id={p.id} size={64} />
+              <Text style={[st.label, { marginTop: 8 }]} numberOfLines={1}>{p.name}</Text>
               <Text style={st.total}>{sum(p.pts)}</Text>
               <Text style={{ color: C.mute }}>{t.pkRight(p.pts.filter((x) => x).length, ROUNDS)}</Text>
               <Text style={{ color: C.mute }}>{t.pkWins(p.wins)}</Text>
@@ -189,7 +192,7 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
 const st = StyleSheet.create({
   mark: { fontSize: 84, fontWeight: '900', color: C.red, textAlign: 'center' },
   label: { fontWeight: '800', color: C.ink, marginBottom: 8 },
-  on: { width: 10, height: 10, borderRadius: 5 },
+  on: { position: 'absolute', right: -1, bottom: -1, width: 14, height: 14, borderRadius: 7, borderWidth: 2, borderColor: C.card },
   off: { opacity: 0.4 },
   side: { flex: 1, borderWidth: 2, borderColor: C.line, borderRadius: 18, padding: 14, alignItems: 'center' },
   total: { fontSize: 38, fontWeight: '900', color: C.ink },

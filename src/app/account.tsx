@@ -8,6 +8,7 @@ import { AccountError, PASSWORD_MIN, Past, useAccount } from '../lib/account';
 import { cleanName, NAME_MAX } from '../lib/duel';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { MyBear } from '../components/MyBear';
 
 // Google refuses to sign in inside the browsers of other apps, where links from chats open.
 const inApp = Platform.OS === 'web' && typeof navigator !== 'undefined' && /MicroMessenger|WhatsApp|FBAN|FBAV|Instagram|Line\/|; wv\)/.test(navigator.userAgent);
@@ -66,6 +67,7 @@ export default function Account() {
       <ScrollView contentContainerStyle={[S.pad, { paddingTop: top + 8 }]} keyboardShouldPersistTaps="handled">
         <Pressable style={st.link} accessibilityRole="button" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}><Text style={{ color: C.red, fontWeight: '800', fontSize: 16 }}>‹ {t.back}</Text></Pressable>
         <Text style={S.h2}>{t.acT}</Text>
+        <MyBear />
 
         {login ? (<>
           <View style={S.panel}>

@@ -28,12 +28,15 @@ regenerate `src/lib/content.ts`.
 Progress is saved by lesson id. `src/lib/legacy.ts` keeps the lessons of the old HSK 2.0 course so that
 `src/lib/migrate.ts` can carry old progress over. If words move between lessons again, that needs a new migration.
 
-### Moving pictures of verbs
+### Pictures of words
 
-In 20 pictures the bear acts out verbs of HSK 1. A lesson card shows the picture with the word; a quiz shows it only after the
+In 20 moving pictures the bear acts out verbs of HSK 1. A lesson card shows the picture with the word; a quiz shows it only after the
 answer. `src/lib/actions.ts` says which word has which picture, `src/components/ActionPic.tsx` draws them in code, without files.
 The pictures have no text, so words of the English and Spanish courses can use them too: add their ids (`en:…`, see `key` in
 `src/lib/data.ts`) to the list.
+
+Things such as 苹果 have a still picture from Fluent Emoji, shown at the same moments. They are in `PIC_OF` in the same file; run
+`node scripts/build-pics.mjs` after a change.
 
 ### English and Spanish courses
 

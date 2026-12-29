@@ -1,4 +1,4 @@
-Pictures in the mock exams and stories: Fluent Emoji (https://github.com/microsoft/fluentui-emoji).
+Pictures in the mock exams, stories and lessons: Fluent Emoji (https://github.com/microsoft/fluentui-emoji).
 Some of them were changed or combined for this app.
 
 MIT License

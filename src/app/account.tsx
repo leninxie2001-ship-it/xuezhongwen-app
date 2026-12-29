@@ -1,10 +1,10 @@
 import { router } from 'expo-router';
-import { useEffect, useState } from 'react';
-import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { useEffect, useRef, useState } from 'react';
+import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, type TextInputInstance, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AgePanel, ConsentFields, KidStatus } from '../components/AgeGate';
 import { PrivacyPanel } from '../components/FriendPanels';
-import { AccountError, PASSWORD_MIN, useAccount } from '../lib/account';
+import { AccountError, PASSWORD_MIN, Past, useAccount } from '../lib/account';
 import { cleanName, NAME_MAX } from '../lib/duel';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
@@ -14,9 +14,12 @@ const inApp = Platform.OS === 'web' && typeof navigator !== 'undefined' && /Micr
 
 export default function Account() {
   const { t } = useStore();
-  const { login, ready, busy, saved, age, admin, called: known, rename, signUp, logIn, google, forgot, verify, logOut } = useAccount();
+  const { login, ready, busy, saved, age, admin, called: known, rename, signUp, logIn, google, forgot, verify, logOut, past, forget } = useAccount();
   const top = useSafeAreaInsets().top;
   const [fresh, setFresh] = useState(true); // creating an account, or signing in to one
+  const [asking, setAsking] = useState(false); // the age, before Google can create an account
+  useEffect(() => { if (past.length) setFresh(false); }, [past.length > 0]);
+  const secret = useRef<TextInputInstance>(null);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [name, setName] = useState('');
@@ -41,7 +44,17 @@ export default function Account() {
     if (fresh && password.length < PASSWORD_MIN) { setNote(''); setError('short'); return; }
     if (await act(fresh ? signUp(address, password, called, forKid ? parent.trim() : undefined) : logIn(address, password))) setPassword('');
   };
-  const pick = (x: boolean) => { setFresh(x); setNote(''); setError(''); };
+  const pick = (x: boolean) => { setFresh(x); setAsking(false); setNote(''); setError(''); };
+  const web = Platform.OS === 'web';
+  // Signing in to an account that exists needs no age. Creating one does, and Google may create one.
+  const ask = age === 'unknown' && (fresh || asking);
+  const back = (p: Past) => {
+    if (p.google) { act(google(p.email)); return; }
+    pick(false);
+    setEmail(p.email);
+    secret.current?.focus();
+  };
+  const usable = past.filter((p) => !p.google || (web && !inApp && !p.kid));
 
   const messages = (<>
     {!!error && <Text style={[st.msg, { color: C.bad }]} accessibilityLiveRegion="polite">{t.acErr[error]}</Text>}
@@ -74,15 +87,29 @@ export default function Account() {
           {age === 'kid' && <KidStatus />}
           {admin && <Pressable style={[S.btn, { marginBottom: 14 }]} accessibilityRole="button" onPress={() => router.push('/parents')}><Text style={S.btnT}>{t.kdList}</Text></Pressable>}
           {messages}
-          <Text style={S.sub}>{t.acOutS}</Text>
+          <Text style={S.sub}>{t.acStay} {t.acOutS}</Text>
           <Pressable style={[S.btn, S.ghost, { marginBottom: 20 }, busy && st.off]} disabled={busy} accessibilityRole="button" onPress={() => act(logOut())}><Text style={S.ghostT}>{busy ? t.acWait : t.acOut}</Text></Pressable>
-        </>) : age === 'loading' ? null : age === 'unknown' ? <AgePanel /> : (<>
+        </>) : age === 'loading' ? null : (<>
           <Text style={S.sub}>{age === 'kid' ? t.kdSign : t.acS}</Text>
+          {usable.length > 0 && (
+            <View style={S.panel}>
+              <Text style={st.label}>{t.acPast}</Text>
+              {usable.map((p) => (
+                <View key={p.uid} style={st.past}>
+                  <Pressable style={[st.pastB, busy && st.off]} disabled={busy || !ready} accessibilityRole="button" onPress={() => back(p)}>
+                    <Text style={{ fontWeight: '800', fontSize: 16, color: C.ink }} numberOfLines={1}>{p.name || p.email}</Text>
+                    <Text style={{ color: C.mute, fontSize: 14 }} numberOfLines={1}>{p.google ? 'Google · ' : ''}{p.email}</Text>
+                  </Pressable>
+                  <Pressable style={st.pastX} accessibilityRole="button" accessibilityLabel={`${t.acForget}: ${p.email}`} onPress={() => forget(p.uid)}><Text style={{ fontSize: 20, color: C.mute }}>×</Text></Pressable>
+                </View>
+              ))}
+            </View>
+          )}
           {/* Google does not want its sign-in used by children. */}
-          {age !== 'kid' && Platform.OS === 'web' && (inApp
+          {!ask && age !== 'kid' && web && (inApp
             ? <View style={[S.note, { marginTop: 0, marginBottom: 14 }]}><Text style={S.noteT}>{t.acInApp}</Text></View>
-            : <Pressable style={[S.btn, S.ghost, (busy || !ready) && st.off]} disabled={busy || !ready} accessibilityRole="button" onPress={() => act(google())}><Text style={S.ghostT}>{t.acGoogle}</Text></Pressable>)}
-          {age !== 'kid' && Platform.OS === 'web' && !inApp && <Text style={st.or}>{t.acOr}</Text>}
+            : <Pressable style={[S.btn, S.ghost, (busy || !ready) && st.off]} disabled={busy || !ready} accessibilityRole="button" onPress={() => (age === 'unknown' ? setAsking(true) : act(google()))}><Text style={S.ghostT}>{t.acGoogle}</Text></Pressable>)}
+          {!ask && age !== 'kid' && web && !inApp && <Text style={st.or}>{t.acOr}</Text>}
           <View style={S.panel}>
             <View style={st.tabs}>
               {[true, false].map((x) => (
@@ -91,11 +118,12 @@ export default function Account() {
                 </Pressable>
               ))}
             </View>
+            {ask ? <AgePanel plain /> : (<>
             {fresh && <Text style={st.label}>{forKid ? t.acCallKid : t.acCall}</Text>}
             {fresh && <TextInput style={st.input} value={name} onChangeText={setName} maxLength={NAME_MAX} placeholder={t.acCallHint} accessibilityLabel={t.acCall} placeholderTextColor={C.mute} autoCorrect={false} autoComplete={forKid ? 'off' : 'nickname'} />}
             <TextInput style={st.input} value={email} onChangeText={setEmail} placeholder={forKid ? t.kdEmail : t.acEmail} accessibilityLabel={t.acEmail} placeholderTextColor={C.mute}
               keyboardType="email-address" autoCapitalize="none" autoCorrect={false} autoComplete="email" textContentType="username" />
-            <TextInput style={st.input} value={password} onChangeText={setPassword} placeholder={fresh ? t.acPassNew : t.acPass} accessibilityLabel={t.acPass} placeholderTextColor={C.mute}
+            <TextInput ref={secret} style={st.input} value={password} onChangeText={setPassword} placeholder={fresh ? t.acPassNew : t.acPass} accessibilityLabel={t.acPass} placeholderTextColor={C.mute}
               secureTextEntry autoCapitalize="none" autoComplete={fresh ? 'new-password' : 'current-password'} textContentType={fresh ? 'newPassword' : 'password'} onSubmitEditing={send} />
             {forKid && <ConsentFields parent={parent} setParent={setParent} agreed={agreed} setAgreed={setAgreed} />}
             {messages}
@@ -105,6 +133,7 @@ export default function Account() {
                 <Text style={st.linkT}>{t.acForgot}</Text>
               </Pressable>
             )}
+            </>)}
           </View>
           <Text style={S.sub}>{t.acAgree}</Text>
         </>)}
@@ -121,6 +150,9 @@ const st = StyleSheet.create({
   label: { fontWeight: '800', color: C.ink, marginBottom: 8 },
   msg: { fontWeight: '700', lineHeight: 21, marginBottom: 12 },
   or: { textAlign: 'center', color: C.mute, marginVertical: 12 },
+  past: { flexDirection: 'row', alignItems: 'center', gap: 8, marginBottom: 8 },
+  pastB: { flex: 1, minWidth: 0, minHeight: 56, justifyContent: 'center', borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, borderRadius: 14, paddingHorizontal: 14, paddingVertical: 8 },
+  pastX: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
   tabs: { flexDirection: 'row', gap: 8, marginBottom: 14 },
   tab: { flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center', borderBottomWidth: 3, borderBottomColor: C.line },
   tabOn: { borderBottomColor: C.red },

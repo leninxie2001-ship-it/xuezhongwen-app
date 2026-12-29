@@ -26,6 +26,11 @@ const KID_KEY = 'xuezhongwen-kid'; // the answer to the age question, for this p
 export type Age = 'loading' | 'unknown' | 'kid' | 'adult';
 type Kid = { parent: string; ok?: boolean };
 
+// Accounts used on this device, newest first. Signing in again is quicker, and the age question is not asked again.
+const PAST_KEY = 'xuezhongwen-past';
+const PAST_MAX = 4;
+export type Past = { uid: string; email: string; name: string; google: boolean; kid: boolean };
+
 /** name: what the learner wants to be called. Only friends see a name, and only after joining on the Friends tab. */
 export type Login = { uid: string; name: string; email: string; verified: boolean; password: boolean };
 export type AccountError = 'wrong' | 'used' | 'email' | 'short' | 'many' | 'popup' | 'off' | 'closed' | 'offline';
@@ -63,13 +68,17 @@ type Ctx = {
   /** Runs the app: may approve children. */
   admin: boolean;
   setKid: (kid: boolean) => void;
+  /** Accounts used on this device before. */
+  past: Past[];
+  forget: (uid: string) => void;
   /** A parent agrees for the account that is signed in. */
   agree: (parent: string) => Result;
   /** parent: the name of the parent who signs up for a child. */
   signUp: (email: string, password: string, name: string, parent?: string) => Result;
   rename: (name: string) => Result;
   logIn: (email: string, password: string) => Result;
-  google: () => Result;
+  /** email: go straight to this Google account. */
+  google: (email?: string) => Result;
   forgot: (email: string) => Result;
   verify: () => Result;
   logOut: () => Result;
@@ -112,6 +121,24 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
   }, [uid]);
   const age: Age = answer === undefined || !ready || (uid && kid === undefined) ? 'loading' : (uid && kid) || answer ? 'kid' : answer === null ? 'unknown' : 'adult';
   const social = !pkConfigured || age === 'adult' || (!!uid && kid?.ok === true);
+
+  const [past, setPast] = useState<Past[] | null>(null); // null = still loading
+  useEffect(() => { AsyncStorage.getItem(PAST_KEY).then((v) => setPast(v ? JSON.parse(v) : [])).catch(() => setPast([])); }, []);
+  const editPast = (f: (old: Past[]) => Past[]) => setPast((old) => {
+    const next = f(old ?? []);
+    AsyncStorage.setItem(PAST_KEY, JSON.stringify(next)).catch(() => {});
+    return next;
+  });
+  const forget = (id: string) => editPast((old) => old.filter((p) => p.uid !== id));
+  const name = me?.name || user?.name || '', loaded = past != null;
+  useEffect(() => {
+    if (!uid || !loaded) return;
+    // The answer of this account from the last time. Someone new on this device is still asked.
+    const before = past?.find((p) => p.uid === uid);
+    if (age === 'unknown' && before) { setKid(before.kid); return; }
+    if (age !== 'kid' && age !== 'adult') return;
+    editPast((old) => [{ uid, email: user!.email, name, google: !user!.password, kid: age === 'kid' }, ...old.filter((p) => p.uid !== uid)].slice(0, PAST_MAX));
+  }, [uid, loaded, age, name, user?.email, user?.password]);
   const setKid = (yes: boolean) => {
     setAnswer(yes);
     AsyncStorage.setItem(KID_KEY, yes ? '1' : '0').catch(() => {});
@@ -213,7 +240,7 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
   const mail = (u: User) => { openAuth().auth.languageCode = lang === 'zh' ? 'zh-CN' : lang; return sendEmailVerification(u); };
 
   const value: Ctx = {
-    login: user, called: me?.name || user?.name || '', ready, busy, saved, age, kid: (uid && kid) || null, social, admin, setKid,
+    login: user, called: me?.name || user?.name || '', ready, busy, saved, age, kid: (uid && kid) || null, social, admin, setKid, past: past ?? [], forget,
     agree: (parent) => run(() => agree(parent)),
     rename: (name) => run(async () => {
       const u = openAuth().auth.currentUser;
@@ -231,10 +258,10 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
       if (parent) await agree(parent);
     }),
     logIn: (email, password) => run(() => enter(EmailAuthProvider.credential(email, password))),
-    google: () => run(async () => {
+    google: (email) => run(async () => {
       const { auth } = openAuth();
       const provider = new GoogleAuthProvider();
-      provider.setCustomParameters({ prompt: 'select_account' }); // shared computers
+      provider.setCustomParameters(email ? { login_hint: email } : { prompt: 'select_account' }); // shared computers
       // Nothing may wait before the window opens, or the browser blocks it.
       if (!auth.currentUser) { await signInWithPopup(auth, provider); return; }
       try { await linkWithPopup(auth.currentUser, provider); } catch (e) {
@@ -271,6 +298,7 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
         await AsyncStorage.removeItem(META);
       }
       if (!(await deleteOnline())) throw new Error('offline');
+      if (u) forget(u.uid);
     }),
   };
   return <C.Provider value={value}>{children}</C.Provider>;

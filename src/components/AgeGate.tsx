@@ -7,7 +7,7 @@ import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
 /** Month and year of birth. A plain question: it does not say which answer opens what. */
-export function AgePanel() {
+export function AgePanel({ plain }: { plain?: boolean }) {
   const { t } = useStore();
   const { setKid } = useAccount();
   const [year, setYear] = useState('');
@@ -20,7 +20,7 @@ export function AgePanel() {
     setKid(months <= KID_AGE * 12); // in the birthday month the day is not known: still a child
   };
   return (
-    <View style={S.panel}>
+    <View style={!plain && S.panel}>
       <Text style={st.title}>{t.kdAge}</Text>
       <Text style={S.sub}>{t.kdAgeS}</Text>
       <View style={{ flexDirection: 'row', gap: 8 }}>

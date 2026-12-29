@@ -1,4 +1,4 @@
-// Writes src/lib/pics.ts: the drawings shown in place of the emoji in the mock exams and stories, the same on every device.
+// Writes src/lib/pics.ts: the drawings shown in place of the emoji in the mock exams, stories and lessons, the same on every device.
 // They come from Microsoft's Fluent Emoji (MIT). Where no emoji says clearly what is meant, the exams have :name: for our own content/pics/name.svg.
 import { readdirSync, readFileSync, writeFileSync } from 'fs';
 
@@ -17,8 +17,9 @@ function draw(e) {
 }
 
 const pics = {};
-for (const f of ['mock', 'stories'].flatMap((d) => readdirSync(`content/${d}`).sort().map((x) => `${d}/${x}`))) {
-  const text = readFileSync(`content/${f}`, 'utf8');
+const files = ['mock', 'stories'].flatMap((d) => readdirSync(`content/${d}`).sort().map((x) => `content/${d}/${x}`));
+for (const f of [...files, 'src/lib/actions.ts']) {
+  const text = readFileSync(f, 'utf8');
   for (const [e] of text.matchAll(/:[a-z][\w-]*:/g)) pics[e] ??= draw(e);
   for (const { segment: e } of new Intl.Segmenter().segment(text)) if (/\p{Extended_Pictographic}/u.test(e)) pics[e] ??= draw(e);
 }

@@ -1,10 +1,11 @@
 import React, { useEffect, useState } from 'react';
-import { BackHandler, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { BackHandler, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { exMeaning, fit, gapped, Item, meaning, options, say } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 import { Bear } from './Bear';
 import { LeaveSheet } from './LeaveSheet';
+import { WordPic } from './WordPic';
 
 type Props = {
   items: Item[];
@@ -18,6 +19,7 @@ type Props = {
 
 export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
   const { t, lang } = useStore();
+  const high = useWindowDimensions().height;
   const [items, setItems] = useState(start);
   const [i, setI] = useState(0);
   const [ans, setAns] = useState<number | null>(null);
@@ -87,8 +89,14 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
     <View style={st.foot}>
       {ans != null && (
         <View style={[st.fb, { backgroundColor: good ? C.jadebg : C.badbg }]}>
-          <View style={st.fbHead}><Bear size={48} mood={good ? 'right' : 'wrong'} /><Text style={[st.fbT, { color: good ? C.jade : C.bad }]}>{good ? t.right : t.wrong}</Text></View>
-          <Text style={{ color: good ? C.jade : C.bad, fontSize: 16 }}>{it.w.h}  {it.w.p} · {meaning(it.w, lang)}</Text>
+          <View style={st.fbRow}>
+            <View style={{ flex: 1 }}>
+              <View style={st.fbHead}><Bear size={48} mood={good ? 'right' : 'wrong'} /><Text style={[st.fbT, { color: good ? C.jade : C.bad }]}>{good ? t.right : t.wrong}</Text></View>
+              <Text style={{ color: good ? C.jade : C.bad, fontSize: 16 }}>{it.w.h}  {it.w.p} · {meaning(it.w, lang)}</Text>
+            </View>
+            {/* Only here, after the answer: the picture gives it away. */}
+            <WordPic w={it.w} size={high < 700 ? 88 : 112} />
+          </View>
           <Pressable style={[S.btn, { marginTop: 12 }, good && { backgroundColor: C.jade, borderBottomColor: '#08553e' }]} onPress={next}>
             <Text style={S.btnT}>{t.cont}</Text>
           </Pressable>
@@ -118,6 +126,7 @@ const st = StyleSheet.create({
   optHz: { fontSize: 30, fontWeight: '900' },
   foot: { minHeight: 162, paddingHorizontal: 16, paddingBottom: 16, justifyContent: 'flex-end' },
   fb: { borderRadius: 16, padding: 14 },
+  fbRow: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   fbHead: { flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 4 },
   fbT: { fontSize: 19, fontWeight: '800', marginBottom: 2 },
 });

@@ -2,7 +2,8 @@ import Svg, { Circle, Ellipse, Path } from 'react-native-svg';
 
 export type Mood = 'normal' | 'right' | 'wrong' | 'party';
 
-const HEAD = (
+/** Ears, head, muzzle and nose, without a face. Also used by ActionPic.tsx. */
+export const HEAD = (
   <>
     <Circle cx={25} cy={29} r={12.5} fill="#FFFFFF" stroke="#BCCFE0" strokeWidth={2.5} />
     <Circle cx={75} cy={29} r={12.5} fill="#FFFFFF" stroke="#BCCFE0" strokeWidth={2.5} />

@@ -3,6 +3,7 @@ import { AccessibilityInfo } from 'react-native';
 import Svg, { Circle, Ellipse, G, Path, Rect } from 'react-native-svg';
 import type { Action } from '../lib/actions';
 import { HEAD } from './Bear';
+import { Film, FILMS } from './BearFilms';
 
 // The bear acts out a verb. Every scene is a function of the time in its loop, from 0 to 1, drawn on 200 x 200.
 // Scenes have no text in them, so all courses can use them.
@@ -68,7 +69,10 @@ const Apple = ({ x, y }: { x: number; y: number }) => <><Circle cx={x} cy={y} r=
 
 type Scene = { bg: string; /** Length of the loop in seconds. */ s: number; /** The moment shown when the phone asks for less motion. */ still: number; draw: (t: number) => React.ReactNode };
 
+const film = ({ bg, ms, still, draw }: Film): Scene => ({ bg, s: ms / 1000, still: still / ms, draw: (t) => draw(t * ms) });
+
 const SCENES: Record<Action, Scene> = {
+  hesitate: film(FILMS.hesitate), regret: film(FILMS.regret), farewell: film(FILMS.farewell), flee: film(FILMS.flee),
   sleep: { bg: '#C9CFEE', s: 3.6, still: 0.3, draw: (t) => (<>
     <Window night /><Bed /><Head y={106 - 1.5 * wave(t)} r={-5} eyes="shut" mouth={0.25 + 0.2 * wave(t)} /><Bed front puff={3 + 3 * wave(t)} />
     {[0, 1, 2].map((i) => { const p = (t + i / 3) % 1, k = 5 + 7 * p, x = 54 - 26 * p, y = 72 - 52 * p; return <Line key={i} d={`M${x - k} ${y - k}H${x + k}L${x - k} ${y + k}H${x + k}`} c="#34407A" w={4} o={Math.sin(Math.PI * p)} />; })}
@@ -304,7 +308,7 @@ const SCENES: Record<Action, Scene> = {
 const FPS = 20;
 /** Time in the loop, from 0 to 1. Stands still when the phone is set to reduce motion. */
 function useLoop({ s, still }: Scene) {
-  const [t, setT] = useState(still);
+  const [t, setT] = useState(0);
   useEffect(() => {
     let id: ReturnType<typeof setInterval> | undefined, gone = false;
     const run = (calm: boolean) => {

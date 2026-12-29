@@ -1,0 +1,175 @@
+W me|-|我（自己）
+W llamo|llamarse|我叫……
+W soy|ser|我是
+W España|-|西班牙
+W se|-|自己（和动词一起用）
+W llama|llamarse|他（她）叫……
+W Lucía|-|露西亚（人名）
+W Carmen|-|卡门（人名）
+W Carlos|-|卡洛斯（人名）
+W Pablo|-|巴勃罗（人名）
+W Rosa|-|罗莎（人名）
+W Ana|-|安娜（人名）
+W María|-|玛丽亚（人名）
+W Li|-|李（姓）
+W Ming|-|明（人名）
+W China|-|中国
+W Barcelona|-|巴塞罗那（城市）
+W Madrid|-|马德里（西班牙首都）
+W Valencia|-|巴伦西亚（城市）
+W tengo|tener|我有
+W tiene|tener|他（她）有
+W un|uno|一个（阳性）
+W una|uno|一个（阴性）
+W la|-|这个（阴性的“the”）
+W el|-|这个（阳性的“the”）
+W los|-|这些（阳性复数的“the”）
+W las|-|这些（阴性复数的“the”）
+W al|a|到；向（a + el）
+W en|en|在……里；在……上
+W eres|ser|你是
+W es|ser|他（她、它）是
+W somos|ser|我们是
+W está|estar|他（她、它）在；处于
+W están|estar|他们在；处于
+W estás|estar|你在；处于
+W estamos|estar|我们在
+W pregunta|preguntar|他（她）问
+W dice|decir|他（她）说
+W vive|vivir|他（她）住
+W trabaja|trabajar|他（她）工作
+W levanta|levantarse|他（她）起床（se levanta）
+W ducha|ducharse|他（她）洗澡（se ducha）
+W bebe|beber|他（她）喝
+W sale|salir|他（她）出去
+W estudia|estudiar|他（她）学习
+W habla|hablar|他（她）说话
+W escribe|escribir|他（她）写
+W lee|leer|他（她）读
+W duerme|dormir|他（她）睡觉
+W hace|hacer|他（她）做
+W pone|poner|他（她）放
+W llegan|llegar|他们到达
+W abre|abrir|他（她）打开
+W comen|comer|他们吃
+W quiere|querer|他（她）想要
+W quieres|querer|你想要
+W va|ir|他（她、它）去
+W cuesta|costar|价格是
+W lleva|llevar|他（她）穿着
+W mira|-|他（她）看
+W ve|ver|他（她）看见
+W pueden|poder|他们能
+W gusta|gustar|使喜欢（me gusta = 我喜欢）
+W llueve|llover|下雨
+W juegan|jugar|他们玩；他们踢（球）
+W esta|este|这个（阴性）
+W profesora|el profesor|女老师
+W amiga|el amigo|女性朋友
+W todos|todo|所有的；大家
+W felices|feliz|幸福的；高兴的（复数）
+W mí|yo|我（用在 para 等词后面）
+W sus|su|他的；她的（复数）
+W euros|-|欧元
+W adónde|dónde|去哪里
+W sábado|-|星期六
+W conmigo|-|和我一起
+W que|que|……的（连接后面的说明）
+W mujer|la mujer|女人；女士
+W abuela|la abuela|奶奶；外婆
+W bonito|bonito|漂亮的
+W después|después|后来；以后
+W gratis|gratis|免费的
+W sin|sin|没有；不带
+W por|por|在（时段）；通过
+W siete|siete|七（las siete = 七点）
+W nueve|nueve|九（las nueve = 九点）
+== 4|👵|¿Quién es ella?（她是谁？）
+- Hola, me llamo Lucía y soy de España.|你好，我叫露西亚，我是西班牙人。
+- Mi madre se llama Carmen y mi padre se llama Carlos.|我妈妈叫卡门，我爸爸叫卡洛斯。
+- Tengo un hermano. Él se llama Pablo.|我有一个弟弟，他叫巴勃罗。
+- Hoy hay una mujer en casa.|今天家里有一位女士。
+- Pablo pregunta: «¿Quién eres tú?».|巴勃罗问：“你是谁？”
+- «Yo soy Rosa, la madre de tu madre», dice ella.|她说：“我是罗莎，你妈妈的妈妈。”
+- ¡Es mi abuela!|是我外婆！
+- Mi abuela vive en China, muy lejos de aquí.|我外婆住在中国，离这里很远。
+- Hoy estamos todos en casa y somos muy felices.|今天我们全家都在，我们非常开心。
+? Pablo 是谁？|露西亚的弟弟;露西亚的爸爸;露西亚的朋友
+? 家里的那位女士是谁？|外婆;老师;邻居
+? 外婆住在哪里？|中国;西班牙;没有说
+== 9|📖|El día de Ana（安娜的一天）
+W llama|llamar|他（她）打电话
+W pregunta|la pregunta|问题
+W él|él|他
+- Ana es profesora y trabaja en una escuela.|安娜是老师，在一所学校工作。
+- Todos los días se levanta a las siete.|她每天七点起床。
+- Se ducha, bebe un café y sale de casa.|她洗澡，喝一杯咖啡，然后出门。
+- Por la mañana trabaja y por la tarde estudia chino.|她上午工作，下午学中文。
+- Por la noche habla con su amigo Li Ming, que vive en China.|晚上她和住在中国的朋友李明聊天。
+- Hoy Ana está muy cansada y no llama a Li Ming.|今天安娜很累，没有给李明打电话。
+- Él escribe: «Hola, Ana. ¿Estás bien?».|他写道：“你好，安娜。你还好吗？”
+- Pero Ana no lee la pregunta.|但是安娜没有看到这个问题。
+- ¡Ana duerme con el libro de chino en la mano!|安娜手里拿着中文书睡着了！
+? 安娜几点起床？|七点;八点;六点
+? 她什么时候学中文？|下午;上午;周末
+? 安娜为什么没有回答？|她睡着了;她生气了;她在工作
+== 12|🍳|La cena de Carlos（卡洛斯的晚餐）
+- Esta noche Carlos hace la cena para sus amigos.|今晚卡洛斯给朋友们做晚饭。
+- En la cocina hay arroz, huevos y un pescado grande.|厨房里有米饭、鸡蛋和一条大鱼。
+- Carlos pone los vasos en la mesa.|卡洛斯把杯子放在桌上。
+- A las nueve llegan María y Li Ming.|九点，玛丽亚和李明到了。
+- «¡Tengo mucha hambre!», dice Li Ming.|李明说：“我好饿！”
+- Carlos abre la puerta de la cocina, pero el pescado no está.|卡洛斯打开厨房的门，可是鱼不见了。
+- «¿Dónde está el pescado?», pregunta María.|玛丽亚问：“鱼在哪里？”
+- El gato está en la silla y está muy feliz.|猫坐在椅子上，非常开心。
+- «¡El gato también tiene hambre!», dice Carlos.|卡洛斯说：“猫也饿了！”
+- Los tres amigos comen arroz con huevo.|三个朋友吃了鸡蛋配米饭。
+? 谁做晚饭？|卡洛斯;玛丽亚;李明
+? 鱼去哪儿了？|被猫吃了;还在厨房里;被朋友们吃了
+? 最后他们吃什么？|米饭和鸡蛋;鱼;面包
+== 15|🧥|El abrigo rojo（红大衣）
+W hace|hacer|做（hace frío = 天气冷）
+- Hace frío y María quiere un abrigo nuevo.|天气很冷，玛丽亚想要一件新大衣。
+- Va a una tienda con su amiga Ana.|她和朋友安娜去一家商店。
+- En la tienda hay abrigos negros, azules y rojos.|店里有黑色、蓝色和红色的大衣。
+- El abrigo rojo es muy bonito, pero es caro.|红大衣很漂亮，但是很贵。
+- «¿Cuánto cuesta?», pregunta María.|玛丽亚问：“多少钱？”
+- «Cuesta cien euros», dice el señor de la tienda.|店里的先生说：“一百欧元。”
+- María no tiene cien euros en la bolsa.|玛丽亚的包里没有一百欧元。
+- Ana dice: «Yo tengo un abrigo rojo en casa. Es pequeño para mí».|安娜说：“我家里有一件红大衣，我穿太小了。”
+- Hoy María lleva el abrigo de Ana.|今天玛丽亚穿着安娜的大衣。
+- ¡Es muy bonito y es gratis!|它很漂亮，而且不要钱！
+? 商店的红大衣怎么样？|漂亮但是贵;便宜但是小;又旧又贵
+? 红大衣多少钱？|一百欧元;十欧元;五十欧元
+? 玛丽亚的大衣是哪里来的？|安娜给的;在商店买的;妈妈给的
+== 18|🚆|El tren a Madrid（去马德里的火车）
+W sube|-|他（她）上（车）
+- Li Ming está en la estación de Barcelona y quiere ir a Madrid.|李明在巴塞罗那的车站，他想去马德里。
+- Pregunta a una mujer: «Perdón, ¿dónde está el tren a Madrid?».|他问一位女士：“打扰一下，去马德里的火车在哪里？”
+- «Está allí, cerca de la puerta», dice ella.|她说：“在那里，门的附近。”
+- Hay dos trenes cerca de la puerta.|门的附近有两列火车。
+- Li Ming sube a un tren y lee un libro.|李明上了一列火车，看起书来。
+- Después mira por la ventana y ve el mar.|后来他看向窗外，看见了大海。
+- «¡Pero en Madrid no hay mar!»|“可是马德里没有海啊！”
+- Pregunta a un señor: «¿Adónde va este tren?».|他问一位先生：“这列火车去哪里？”
+- «Va a Valencia», dice el señor.|先生说：“去巴伦西亚。”
+- Li Ming no está en Madrid, pero está feliz: ¡el mar es muy bonito!|李明没有到马德里，但是他很开心：大海真美！
+? 李明想去哪里？|马德里;巴伦西亚;巴塞罗那
+? 他怎么知道坐错了车？|他看见了大海;火车没有开;他听见了广播
+? 这列火车去哪里？|巴伦西亚;马德里;北京
+== 21|⚽|Un amigo nuevo（新朋友）
+W llama|llamar|他（她）打电话
+W hace|hacer|做（hace sol = 出太阳）
+- Es sábado y hace sol.|今天是星期六，出太阳了。
+- Pablo quiere jugar al fútbol en el parque.|巴勃罗想在公园里踢足球。
+- Llama a sus amigos, pero ellos no pueden ir.|他给朋友们打电话，但是他们都不能去。
+- Ana trabaja y Carlos está en casa porque está cansado.|安娜要上班，卡洛斯累了，待在家里。
+- Pablo va al parque sin sus amigos.|巴勃罗自己去了公园，没有朋友陪他。
+- Allí hay un niño con una camisa verde.|那里有一个穿绿衬衫的小男孩。
+- «Hola, ¿quieres jugar conmigo?», pregunta Pablo.|巴勃罗问：“你好，你想和我一起踢球吗？”
+- «¡Sí! Me gusta mucho el fútbol», dice el niño.|男孩说：“想！我很喜欢足球。”
+- Ahora llueve, pero ellos juegan y están muy felices.|现在下雨了，但是他们还在踢，非常开心。
+- Pablo tiene un amigo nuevo.|巴勃罗有了一个新朋友。
+? 巴勃罗想做什么？|踢足球;看电影;游泳
+? 他的朋友们为什么没来？|一个上班，一个累了;他们不喜欢足球;下雨了
+? 小男孩穿什么？|绿衬衫;红大衣;蓝衬衫

@@ -48,6 +48,8 @@ export default function Root() {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="lesson/[unit]" />
         <Stack.Screen name="stage" options={{ gestureEnabled: false }} />
+        <Stack.Screen name="stories" />
+        <Stack.Screen name="story" options={{ gestureEnabled: false }} />
         <Stack.Screen name="place" />
         <Stack.Screen name="review-quiz" />
         <Stack.Screen name="review-mock" />

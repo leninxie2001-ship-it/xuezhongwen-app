@@ -21,7 +21,7 @@ export const stagesOf = (c: Course, lv: number): Stage[] => TEACH[`${c}-${lv}`] 
 /** Steps after the word lessons of a stage: grammar, conversations, test. */
 export type Step = 'g' | 'd' | 't';
 export const STEPS: Step[] = ['g', 'd', 't'];
-const prefix = (c: Course, lv: number) => `${c === 'zh' ? '' : `${c}-`}${lv}`;
+export const prefix = (c: Course, lv: number) => `${c === 'zh' ? '' : `${c}-`}${lv}`;
 /** Ids in saved progress, next to the lesson ids. */
 export const stepId = (c: Course, lv: number, k: number, step: Step) => `${prefix(c, lv)}-s${k}-${step}`;
 export const levelTestId = (c: Course, lv: number) => `${prefix(c, lv)}-test`;
@@ -74,13 +74,16 @@ function spoken(w: string, next = '') {
   if (w === '一' && '个件本口百千块些'.includes(next || '-')) return fourth || next === '个' ? 'yí' : 'yì';
   return undefined;
 }
+/** Pinyin of one word before the next one. Empty when it is not in the word list. */
+export const wordPinyin = (w: string, next?: string) => spoken(w, next) ?? NAMES[w] ?? BY[w]?.p ?? '';
+export const isName = (w: string) => !!NAMES[w];
 /** Pinyin from the word list. */
 export function pinyin(s: string) {
   let out = '', cap = true;
   const words = s.split(' ');
   for (const [i, w] of words.entries()) {
     if (MARKS[w]) { out += MARKS[w]; if ('。？！'.includes(w)) cap = true; continue; }
-    const p = spoken(w, words[i + 1]) ?? NAMES[w] ?? BY[w]?.p ?? w;
+    const p = wordPinyin(w, words[i + 1]) || w;
     out += (out ? ' ' : '') + (cap ? p[0].toUpperCase() + p.slice(1) : p);
     cap = false;
   }

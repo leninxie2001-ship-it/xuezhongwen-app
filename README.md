@@ -28,6 +28,13 @@ regenerate `src/lib/content.ts`.
 Progress is saved by lesson id. `src/lib/legacy.ts` keeps the lessons of the old HSK 2.0 course so that
 `src/lib/migrate.ts` can carry old progress over. If words move between lessons again, that needs a new migration.
 
+### Moving pictures of verbs
+
+In 20 pictures the bear acts out verbs of HSK 1. A lesson card shows the picture with the word; a quiz shows it only after the
+answer. `src/lib/actions.ts` says which word has which picture, `src/components/ActionPic.tsx` draws them in code, without files.
+The pictures have no text, so words of the English and Spanish courses can use them too: add their ids (`en:…`, see `key` in
+`src/lib/data.ts`) to the list.
+
 ### English and Spanish courses
 
 `content/en1.txt` … `en6.txt` (A1, A2 Key, B1 Preliminary, B2 First, C1 Advanced, IELTS; about 2,600 words) and

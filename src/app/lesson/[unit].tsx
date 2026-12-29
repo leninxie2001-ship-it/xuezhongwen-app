@@ -1,9 +1,11 @@
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { ActionPic } from '../../components/ActionPic';
 import { Bear } from '../../components/Bear';
 import { Quiz } from '../../components/Quiz';
+import { actionOf } from '../../lib/actions';
 import { UNITS } from '../../lib/data';
 import { exMeaning, fit, lessonTypes, makeItems, meaning, say, unitTitle } from '../../lib/quiz';
 import { useStore } from '../../lib/store';
@@ -12,6 +14,7 @@ import { C, S } from '../../lib/theme';
 export default function Lesson() {
   const unit = Number(useLocalSearchParams<{ unit: string }>().unit) || 0;
   const u = UNITS[unit];
+  const high = useWindowDimensions().height;
   const { lang, t, addXP, missed, known, finishLesson, streakNow } = useStore();
   const [phase, setPhase] = useState<'cards' | 'quiz' | 'result'>('cards');
   const [i, setI] = useState(0);
@@ -20,7 +23,7 @@ export default function Lesson() {
   const missedSet = useMemo(() => new Set<string>(), [run]);
   const stats = useMemo(() => ({ ok: 0, gain: 0 }), [run]);
   const items = useMemo(() => makeItems(u.words, lessonTypes(u.c), lang), [run, unit]);
-  const w = u.words[i];
+  const w = u.words[i], action = actionOf(w);
 
   useEffect(() => { if (phase === 'cards') say(w.h, u.c); }, [i, phase]);
 
@@ -78,7 +81,8 @@ export default function Lesson() {
         </View>
         <View style={[S.card, { flexGrow: 1, justifyContent: 'center' }]}>
           <Text style={S.sub}>{unitTitle(u, lang)}</Text>
-          <Text style={[st.big, { fontSize: fit(w, 96) }]}>{w.h}</Text>
+          {action && <ActionPic key={action} action={action} size={high < 700 ? 128 : 168} />}
+          <Text style={[st.big, { fontSize: fit(w, action ? 72 : 96) }]}>{w.h}</Text>
           <Text style={st.py}>{w.p}</Text>
           <Text style={st.mean}>{meaning(w, lang)}</Text>
           <Pressable style={st.spk} onPress={() => say(w.h, u.c)}><Text style={{ fontWeight: '700' }}>🔊 {t.listen}</Text></Pressable>

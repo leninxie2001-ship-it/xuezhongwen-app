@@ -1,12 +1,13 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update } from 'firebase/database';
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import { router, usePathname } from 'expo-router';
 import { AppState } from 'react-native';
 import { FIRST_LOOK } from './look';
 import { packUnits, ROUNDS, sharedUnits, unitCount, wordCount } from './duel';
 import { onIdTokenChanged } from 'firebase/auth';
-import { clearWins, connect, createRoom, dropMyRooms, forgetUser, guarded, joinRoom, loadWins, Me, openAuth, pkConfigured, raiseWins, roomError, Seat, sendLook, serverNow, setReady, signIn } from './room';
-import { canMatch, findRival, pkScore } from './match';
+import { clearWins, connect, createRoom, dropMyRooms, dropOpen, forgetUser, guarded, joinRoom, loadOpen, loadWins, Me, openAuth, pkConfigured, raiseWins, roomError, Seat, sendLook, serverNow, setReady, signIn, stateOf } from './room';
+import { canMatch, findRival, leftGame, pauseLeft, pkScore, QUIT_COST } from './match';
 import { leaveLastParty, PARTY_NAME_KEY } from './party';
 import { mask, useBlocked } from './safety';
 import { monday, useStore } from './store';
@@ -24,7 +25,7 @@ type Week = { k: string; xp: number }; // k = the Monday it started
 type User = Me & { code: string; online: boolean; busy: boolean; week?: Week };
 /** to: the friend I invited, while I wait for the answer. */
 /** rival: found by matching, so not somebody I know. */
-export type PkSeat = Seat & { to?: { uid: string; name: string }; rival?: boolean };
+export type PkSeat = Seat & { to?: { uid: string; name: string }; rival?: boolean; /** The game that was running when the page closed. */ back?: number };
 
 const KEY = 'xuezhongwen-pk-me';
 export const INVITE_MS = 30_000;
@@ -79,8 +80,9 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   const away = !!seat || inParty || matching;
   const score = pkScore(units, s.games.rec);
   const look = s.look || FIRST_LOOK;
-  const live = useRef({ units, away, t, week, look, score, blocked });
-  live.current = { units, away, t, week, look, score, blocked };
+  const path = usePathname();
+  const live = useRef({ units, away, t, week, look, score, blocked, path });
+  live.current = { units, away, t, week, look, score, blocked, path };
   const uid = me?.uid;
 
   const myself = async (name: string): Promise<Me> => ({ name, units: live.current.units, wins: await loadWins(), look: live.current.look });
@@ -274,6 +276,8 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   const startMatch = () => {
     if (!me || busy || seat) return false;
     if (!canMatch(units)) { setNotice(t.mtFirst); return false; }
+    const pause = pauseLeft(s.games.rec, Date.now());
+    if (pause) { setNotice(t.mtPause(Math.ceil(pause / 60_000))); return false; }
     setNotice('');
     setMatching(true);
     return true;
@@ -295,6 +299,25 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     const sub = AppState.addEventListener('change', (st) => { clearTimeout(id); if (st === 'background') id = setTimeout(() => setMatching(false), 15_000); });
     return () => { over = true; stop(); clearTimeout(id); sub.remove(); };
   }, [matching, uid]);
+
+  // The page was closed in the middle of a matched game: go on with it, or count it as left.
+  useEffect(() => {
+    if (!uid || !ready) return;
+    let over = false;
+    (async () => {
+      const g = await loadOpen();
+      if (!g || over) return;
+      if (g.uid !== uid) { dropOpen(); return; }
+      const how = await stateOf(g).catch(() => null);
+      if (over || !how || how === 'elsewhere') return;
+      if (how === 'on') { setSeat({ code: g.code, uid, rival: true, back: g.n }); if (live.current.path !== '/duel') router.push('/duel'); return; }
+      dropOpen();
+      if (how === 'fair') return;
+      setState((x) => ({ ...x, games: { ...x.games, rec: leftGame(x.games.rec) } }));
+      setNotice(live.current.t.mtLeft(QUIT_COST));
+    })();
+    return () => { over = true; };
+  }, [uid, ready]);
 
   // Two friends inviting each other at the same moment: one of the phones simply accepts.
   const crossed = seat?.to && uid && uid > seat.to.uid ? fresh.find((i) => i.room && i.from === seat.to!.uid) : undefined;

@@ -10,8 +10,9 @@ import { AddFriendPanel, NamePanel } from '../components/FriendPanels';
 import { LIMIT, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
 import { useAccount } from '../lib/account';
 import { canPlay, PkSeat, useFriends } from '../lib/friends';
-import { FIRST_LOOK } from '../lib/look';
-import { addWin, leaveRoom, oppOf, pkConfigured, ptsOf, Room, setReady, startGame, sum, watchRoom } from '../lib/room';
+import { FIRST_LOOK, PkRecord } from '../lib/look';
+import { leftGame, pauseLeft, playedOut, QUIT_COST } from '../lib/match';
+import { addWin, dropOpen, keepOpen, leaveRoom, oppOf, pkConfigured, ptsOf, Room, setReady, startGame, sum, watchRoom } from '../lib/room';
 import { block, mask, report } from '../lib/safety';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
@@ -55,10 +56,13 @@ function Searching() {
 
 /** Friends, who is online, and the invite button. */
 function Lobby() {
-  const { t } = useStore();
+  const { s, t } = useStore();
   const { me, friends, notice, busy, removeFriend, sendInvite, startMatch, score } = useFriends();
   const { kid } = useAccount();
   const [open, setOpen] = useState(''); // friend whose row is unfolded
+  const [, redraw] = useState(0);
+  const pause = Math.ceil(pauseLeft(s.games.rec, Date.now()) / 1000);
+  useEffect(() => { if (!pause) return; const id = setTimeout(() => redraw((n) => n + 1), 1000); return () => clearTimeout(id); }, [pause]);
 
   return (
     <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
@@ -74,7 +78,7 @@ function Lobby() {
             <Text style={st.label}>{t.mtGo}</Text>
             <Text style={[S.sub, { marginBottom: 6 }]}>{t.mtHow}</Text>
             <Text style={st.label}>{t.mtScore(score)}</Text>
-            <Pressable style={[S.btn, busy && st.off]} disabled={busy} accessibilityRole="button" onPress={startMatch}><Text style={S.btnT}>{t.mtStart}</Text></Pressable>
+            <Pressable style={[S.btn, (busy || pause > 0) && st.off]} disabled={busy || pause > 0} accessibilityRole="button" onPress={startMatch}><Text style={S.btnT}>{pause ? t.mtPauseIn(`${Math.floor(pause / 60)}:${String(pause % 60).padStart(2, '0')}`) : t.mtStart}</Text></Pressable>
           </View>
         )}
         {me && (
@@ -117,13 +121,14 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   const [quitting, setQuitting] = useState(false);
   const [doneN, setDoneN] = useState(0); // last game whose result is on screen
   const last = useRef<Room | null>(null);
+  const gone = useRef(false);
   const gain = useRef({ n: 0, xp: 0 });
 
   useEffect(() => {
     const stop = watchRoom(seat, (raw) => {
       const r = raw?.players ? { ...raw, players: Object.fromEntries(Object.entries(raw.players).map(([u, p]) => [u, { ...p, name: mask(p.name ?? '') }])) } : raw;
       if (r?.players?.[seat.uid]) { last.current = r; setRoom(r); }
-      else if (last.current) onExit(); // the room is gone
+      else if (last.current) { gone.current = true; onExit(); } // the room is gone
     }, setOnline);
     return () => { stop(); leaveRoom(seat, last.current); onExit(); };
   }, [seat.code]);
@@ -152,14 +157,18 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   useEffect(() => { if (won && room && game) addWin(seat, room, game.n).then((pk) => set((x) => ({ ...x, games: { ...x.games, pk: Math.max(pk, x.games.pk) } }))); }, [won, game?.n]);
 
   // For matching: a game counts from its start, so leaving in the middle is a loss.
-  const counted = useRef({ n: 0, done: false });
+  const counted = useRef({ n: seat.back ?? 0, done: false });
   const tied = finished && !won && diff === 0;
-  const rec = (n: number, w: number) => set((x) => ({ ...x, games: { ...x.games, rec: { n: (x.games.rec?.n ?? 0) + n, w: (x.games.rec?.w ?? 0) + w } } }));
+  const rec = (f: (r?: PkRecord) => PkRecord) => set((x) => ({ ...x, games: { ...x.games, rec: f(x.games.rec) } }));
   useEffect(() => {
     if (!game) return;
-    if (counted.current.n !== game.n) { counted.current = { n: game.n, done: false }; rec(1, 0); }
-    if (finished && !counted.current.done) { counted.current.done = true; if (won || tied) rec(0, won ? 1 : 0.5); }
+    if (counted.current.n !== game.n) { counted.current = { n: game.n, done: false }; rec((r) => ({ ...r, n: (r?.n ?? 0) + 1, w: r?.w ?? 0 })); if (seat.rival) keepOpen({ code: seat.code, uid: seat.uid, n: game.n }); }
+    if (finished && !counted.current.done) { counted.current.done = true; dropOpen(); rec((r) => playedOut(r, won ? 1 : tied ? 0.5 : 0)); }
   }, [game?.n, finished]);
+  // Whoever leaves a matched game before the last question, also with the back button, pays for it.
+  const running = useRef(false);
+  running.current = !!seat.rival && !!game && !over && !opp?.left;
+  useEffect(() => () => { if (running.current && !gone.current) { dropOpen(); rec(leftGame); } }, []);
   const [told, setTold] = useState(false);
   const tellOn = () => { if (oppId && opp) { report(oppId, opp.name); block(oppId); setTold(true); onExit(); } };
 
@@ -167,7 +176,7 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
 
   const quitBox = quitting && (
     <View style={[S.note, { margin: 16 }]}>
-      <Text style={S.noteT}>{t.pkQuitS}</Text>
+      <Text style={S.noteT}>{running.current ? t.mtQuitS(QUIT_COST) : t.pkQuitS}</Text>
       <View style={[S.row, { marginTop: 10 }]}>
         <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={onExit}><Text style={S.ghostT}>{t.pkQuit}</Text></Pressable>
         <Pressable style={[S.btn, { flex: 1 }]} accessibilityRole="button" onPress={() => setQuitting(false)}><Text style={S.btnT}>{t.pkKeep}</Text></Pressable>

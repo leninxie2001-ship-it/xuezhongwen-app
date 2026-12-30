@@ -6,7 +6,8 @@ import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
 import { unitTitle } from '../../lib/quiz';
 import { useAccount } from '../../lib/account';
 import { pkConfigured } from '../../lib/room';
-import { today, useStore } from '../../lib/store';
+import { canFetchOld, fetchOld } from '../../lib/move';
+import { hasProgress, today, useStore } from '../../lib/store';
 import { useDue } from '../../lib/due';
 import { storiesOf, storyId } from '../../lib/story';
 import { levelTestId, levelTestOpen, PASS, stagesOf, stageUnits, stepId, stepOpen, STEPS, title } from '../../lib/teach';
@@ -95,6 +96,11 @@ export default function Learn() {
       {pkConfigured && ready && !login && (
         <Pressable style={[S.tip, { minHeight: 44, marginTop: 0 }]} accessibilityRole="button" onPress={() => router.push('/account')}>
           <Text style={S.tipT}>{t.acKeep} ›</Text>
+        </Pressable>
+      )}
+      {!hasProgress(s) && canFetchOld() && (
+        <Pressable style={[S.tip, { minHeight: 44, marginTop: 0 }]} accessibilityRole="button" onPress={fetchOld}>
+          <Text style={S.tipT}>{t.fetchOld} ›</Text>
         </Pressable>
       )}
       <Pressable style={st.place} accessibilityRole="button" onPress={() => router.push('/place')}><Text style={{ color: C.red, fontWeight: '800' }}>{t.place}</Text></Pressable>

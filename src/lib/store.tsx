@@ -9,7 +9,7 @@ import { isMistakeKey } from './mistakes';
 import { Cards, forgotten, mergeCards, plan, remembered } from './srs';
 import { unitOpen } from './teach';
 
-const KEY = 'xuezhongwen-v1';
+export const KEY = 'xuezhongwen-v1';
 const DAY_CAP = 300;
 const COURSE = 'hsk-2025'; // syllabus that the lesson ids in `best` belong to
 
@@ -81,6 +81,10 @@ export function mergeState(cloud: State, phone: State): State {
   };
 }
 
+/** Saved progress as the app uses it. */
+export const readState = (v: string): State => roll(migrate(JSON.parse(v)));
+export const hasProgress = (s: State) => s.xp > 0 || Object.keys(s.best).length > 0 || Object.keys(s.cards).length > 0;
+
 function roll(s: State): State {
   let n = s;
   if (n.day.d !== today()) n = { ...n, day: { d: today(), xp: 0, lessons: 0 } };
@@ -119,7 +123,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     AsyncStorage.getItem(KEY)
-      .then((v) => { if (v) setS(roll(migrate(JSON.parse(v)))); else setS(roll(DEF)); })
+      .then((v) => { if (v) setS(readState(v)); else setS(roll(DEF)); })
       .catch(() => setS(roll(DEF)))
       .finally(() => setReady(true));
   }, []);

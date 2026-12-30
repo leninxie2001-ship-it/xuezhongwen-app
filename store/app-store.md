@@ -39,7 +39,7 @@ open ios/*.xcworkspace
 ## App Store Connect 里要填的
 
 - 名称、副标题、关键词、介绍：`listing-en.md`（英语）和 `listing-es.md`（西语）。
-- 隐私政策网址：https://xuezhongwen-app.web.app/privacy.html
+- 隐私政策网址：https://aprendoso.web.app/privacy.html
 - 类别：教育。
 - 截图：iPhone 6.9 寸，1320 x 2868 或 1290 x 2796，至少 1 张，最多 10 张。装上 TestFlight 版以后在手机上截。
 - App 隐私（按现在的代码，都用于“App 功能”，关联到账号，没注册的人是匿名账号，不用于跟踪）：

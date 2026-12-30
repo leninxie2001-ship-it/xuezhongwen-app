@@ -136,6 +136,15 @@ phone and computer use the same Expo account, so it does not work for sharing wi
 In a browser window 900 px or wider the app uses a computer layout (`src/lib/wide.ts`): menu at the side, lessons in two
 columns, and lessons, games and forms in a centred column. Phones and the installed app keep the phone layout.
 
+### The address
+
+The browser version is at https://aprendoso.web.app. The old address, https://xuezhongwen-app.web.app, only has
+`server/moved/index.html`: it opens the same page at the new address and hands over what the browser had saved (progress, friend
+code, sign-in), which `src/lib/move.ts` takes in once. Never publish the app to the old address again, and keep that page online:
+whoever has not come back yet still has their progress there. `server/firebase.json` publishes both. The Google sign-in window
+and the links in account emails still use xuezhongwen-app.firebaseapp.com. A new address has to be added to the authorised
+domains of Firebase Authentication, or Google sign-in is refused there.
+
 ## Friends and live PK
 
 The Friends tab ranks you and your friends by XP earned since Monday. Each phone publishes its own weekly XP in its

@@ -8,3 +8,206 @@ process|a [long] process|漫长的过程|the [learning] process|学习过程
 hang|hang a [picture]|挂画|hang up your [coat]|把大衣挂起来
 content|[online] content|网上的内容|the content of the [book]|书的内容
 cough|a [bad] cough|咳得很厉害|cough all [night]|咳了一整夜
+wipe|wipe the [table]|擦桌子|wipe your [hands]|擦手
+actual|the actual [cost]|实际费用
+salary|a [high] salary|高工资|a [monthly] salary|月薪
+friendly|a friendly [smile]|友好的微笑|[environmentally] friendly|环保的
+lobby|the [hotel] lobby|酒店大堂
+purchase|purchase a [ticket]|买票
+postpone|postpone a [meeting]|推迟会议
+salty|salty [food]|咸的食物
+praise|praise a [student]|表扬学生
+nod|nod your [head]|点头
+deposit|[pay] a deposit|付押金
+wealthy|a wealthy [family]|富有的家庭
+mature|a mature [attitude]|成熟的态度
+tidy|a tidy [room]|整洁的房间
+deepen|deepen your [understanding]|加深理解
+project|a [research] project|研究项目|[finish] a project|完成项目
+psychology|[study] psychology|学心理学
+conference|a [press] conference|记者招待会
+data|[collect] data|收集数据|[personal] data|个人数据
+opponent|[beat] an opponent|打败对手
+risk|[take] a risk|冒险|a [high] risk|高风险
+route|the [shortest] route|最短的路线|a [bus] route|公交路线
+contract|[sign] a contract|签合同|a [work] contract|劳动合同
+experiment|[do] an experiment|做实验
+phase|the [final] phase|最后阶段
+upgrade|upgrade your [phone]|升级手机
+width|the width of the [road]|路的宽度
+accommodation|[student] accommodation|学生宿舍|[find] accommodation|找住处
+factor|a [key] factor|关键因素
+divorce|[get] a divorce|离婚
+advance|[in] advance|提前|advance [slowly]|缓慢前进
+withdraw|withdraw [money]|取钱
+balance|[lose] your balance|失去平衡|a balanced [diet]|均衡的饮食
+legend|an [old] legend|古老的传说
+energy|[save] energy|节约能源|[solar] energy|太阳能
+transport|[public] transport|公共交通
+profit|[make] a profit|赚钱
+cherish|cherish the [memory]|珍惜回忆
+decorate|decorate the [room]|装饰房间|decorate a [cake]|装饰蛋糕
+revise|revise for the [exam]|复习备考
+invent|invent a [machine]|发明机器
+optimistic|optimistic about the [future]|对未来乐观
+thesis|[write] a thesis|写论文
+renovate|renovate a [house]|装修房子
+enhance|enhance your [skills]|提高技能
+strive|strive for [success]|努力争取成功
+implement|implement a [plan]|实行计划
+reform|[economic] reform|经济改革
+donate|donate [money]|捐钱|donate [blood]|献血
+import|import [goods]|进口货物
+relieve|relieve [stress]|缓解压力|relieve [pain]|止痛
+wound|a [deep] wound|很深的伤口
+submit|submit an [application]|提交申请|submit your [homework]|交作业
+resident|a [local] resident|当地居民
+flexible|flexible [working hours]|弹性工作时间
+underground|an underground [car park]|地下停车场
+housework|[do] the housework|做家务
+shorten|shorten the [distance]|缩短距离
+scissors|a [pair] of scissors|一把剪刀
+pedestrian|a pedestrian [crossing]|人行横道
+diligent|a diligent [student]|勤奋的学生
+naughty|a naughty [child]|调皮的孩子
+client|[meet] a client|见客户
+community|the [local] community|当地社区|a community [centre]|社区中心
+theme|a theme [park]|主题公园
+sensitive|sensitive [skin]|敏感的皮肤
+burden|a [heavy] burden|沉重的负担
+user|a user [name]|用户名
+update|update the [software]|更新软件
+recycle|recycle [paper]|回收纸张
+certificate|a [birth] certificate|出生证明
+volunteer|[work] as a volunteer|做志愿者
+equal|equal [rights]|平等的权利
+nerve|[lose] your nerve|失去勇气
+spare|spare [time]|空闲时间|a spare [key]|备用钥匙
+loan|a [bank] loan|银行贷款|[pay] back a loan|还贷款
+stock|[out] of stock|缺货|the stock [market]|股市
+revolution|the [industrial] revolution|工业革命
+object|a [sharp] object|尖锐的物体
+core|the core of the [problem]|问题的核心
+quarrel|quarrel with a [friend]|和朋友争吵
+imitate|imitate a [voice]|模仿声音
+authentic|authentic [food]|地道的菜
+obey|obey the [rules]|遵守规则
+mock|a mock [exam]|模拟考试
+throat|a [sore] throat|嗓子疼
+contemporary|contemporary [art]|当代艺术
+modest|a modest [person]|谦虚的人
+benefit|[health] benefits|对健康的好处
+dense|a dense [forest]|茂密的森林|dense [traffic]|车流密集
+progress|[make] progress|取得进步|[rapid] progress|快速进展
+comment|[leave] a comment|留下评论
+barrier|a [language] barrier|语言障碍
+draft|the [first] draft|初稿
+hint|[give] a hint|给提示
+expectation|[high] expectations|很高的期望
+peel|peel an [orange]|剥橙子
+finance|[personal] finance|个人理财
+potential|[full] potential|全部潜力
+impulsive|an impulsive [decision]|冲动的决定
+massage|a [back] massage|背部按摩
+desire|a [strong] desire|强烈的愿望
+plot|the plot of the [film]|电影情节
+version|the [latest] version|最新版本
+poisonous|a poisonous [mushroom]|毒蘑菇
+disturb|disturb the [neighbours]|打扰邻居
+recruit|recruit new [staff]|招新员工
+overlook|overlook a [mistake]|忽略错误
+fulfil|fulfil a [promise]|履行诺言|fulfil a [dream]|实现梦想
+heritage|[cultural] heritage|文化遗产
+exception|[make] an exception|破例
+injection|[give] an injection|打针
+devote|devote [time] to|投入时间
+exquisite|exquisite [jewellery]|精美的珠宝
+mend|mend a [shirt]|补衬衫
+vitamin|vitamin [C]|维生素C|[take] vitamins|吃维生素
+supply|[water] supply|供水
+instinct|a [natural] instinct|本能
+flash|a flash of [lightning]|一道闪电
+minister|the [prime] minister|首相
+feedback|[give] feedback|给反馈|[customer] feedback|顾客反馈
+humid|humid [weather]|潮湿的天气
+earring|a [pair] of earrings|一对耳环
+flaw|a [serious] flaw|严重的漏洞
+grand|a grand [piano]|三角钢琴
+sweep|sweep the [floor]|扫地
+threaten|threaten to [leave]|威胁要离开
+leak|a [gas] leak|煤气泄漏
+reward|[offer] a reward|悬赏
+sharp|a sharp [knife]|锋利的刀|a sharp [pain]|剧痛
+trace|[without] a trace|无影无踪
+luxurious|a luxurious [hotel]|豪华酒店
+protest|[peaceful] protest|和平抗议
+criminal|a criminal [record]|犯罪记录
+tender|tender [meat]|嫩肉|a tender [kiss]|温柔的吻
+considerate|a considerate [husband]|体贴的丈夫
+secondary|a secondary [school]|中学
+riddle|[solve] a riddle|猜谜语
+decline|decline an [invitation]|谢绝邀请
+smash|smash a [window]|砸碎窗户
+sacrifice|[make] a sacrifice|做出牺牲
+rocket|[launch] a rocket|发射火箭
+trial|[on] trial|受审|a [free] trial|免费试用
+temptation|[resist] temptation|抵制诱惑
+violate|violate the [law]|违法
+nest|a [bird's] nest|鸟窝
+struggle|struggle for [survival]|为生存挣扎
+guarantee|a [money-back] guarantee|退款保证
+pound|[ten] pounds|十英镑
+betray|betray a [friend]|背叛朋友
+tunnel|a [train] tunnel|火车隧道
+sponsor|sponsor a [team]|赞助球队
+surrender|surrender to the [enemy]|向敌人投降
+tolerate|tolerate [noise]|容忍噪音
+flame|[burst] into flames|烧起来
+compromise|[reach] a compromise|达成妥协
+false|false [teeth]|假牙|a false [name]|假名
+ignorant|ignorant of the [law]|不懂法律
+witness|witness an [accident]|目睹事故
+quote|quote a [writer]|引用作家的话
+cheat|cheat in an [exam]|考试作弊
+appeal|appeal for [help]|呼吁帮助
+chop|chop [vegetables]|切菜|chop [wood]|劈柴
+collapse|the [building] collapsed|大楼倒塌了
+dawn|[at] dawn|黎明时
+territory|[enemy] territory|敌方领土
+suppress|suppress your [anger]|压制怒火
+rub|rub your [eyes]|揉眼睛
+relief|[breathe] a sigh of relief|松一口气|[pain] relief|止痛
+sail|sail a [boat]|驾帆船
+fierce|a fierce [dog]|凶狗|fierce [competition]|激烈的竞争
+seal|seal an [envelope]|封信封
+scar|[leave] a scar|留下疤痕
+consciousness|[lose] consciousness|失去知觉
+keen|keen on [sport]|热爱运动|a keen [sense] of smell|灵敏的嗅觉
+parallel|parallel [lines]|平行线
+picky|a picky [eater]|挑食的人
+antique|antique [furniture]|古董家具
+stiff|a stiff [neck]|脖子僵硬
+ambiguous|an ambiguous [answer]|模棱两可的回答
+pulse|[take] his pulse|给他量脉搏
+reverse|in reverse [order]|倒序
+abolish|abolish a [law]|废除法律
+dissolve|dissolve in [water]|溶于水
+powder|[washing] powder|洗衣粉
+carve|carve [wood]|雕刻木头
+bow|bow to the [audience]|向观众鞠躬
+cast|cast a [vote]|投票
+soak|soak in the [bath]|泡澡
+chew|chew [gum]|嚼口香糖
+shrug|shrug your [shoulders]|耸肩
+hasty|a hasty [decision]|仓促的决定
+clumsy|a clumsy [waiter]|笨手笨脚的服务员
+sigh|a [deep] sigh|深深的叹气
+abuse|[drug] abuse|滥用药物
+hail|a hail [storm]|冰雹
+knot|[tie] a knot|打结
+humble|a humble [home]|简陋的家
+profound|a profound [effect]|深远的影响
+hostile|a hostile [attitude]|敌对的态度
+gossip|[office] gossip|办公室闲话
+outrageous|an outrageous [price]|离谱的价格
+muddy|muddy [shoes]|沾泥的鞋|muddy [water]|浑水

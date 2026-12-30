@@ -4,7 +4,7 @@ el pasatiempo|mi pasatiempo [favorito]|我最喜欢的消遣
 el gerente|el gerente del [hotel]|酒店经理
 la pierna|una pierna [rota]|骨折的腿
 el tenis|[jugar] al tenis|打网球|una [pista] de tenis|网球场
-fresco|pescado [fresco]|新鲜的鱼|aire [fresco]|新鲜空气
+fresco|[pescado] fresco|新鲜的鱼|[aire] fresco|新鲜空气
 el diccionario|[consultar] el diccionario|查词典
 practicar|practicar [deporte]|做运动|practicar el [español]|练习西班牙语
 el helado|un helado de [chocolate]|巧克力冰淇淋|[tomar] un helado|吃冰淇淋
@@ -15,15 +15,15 @@ la bebida|una bebida [fría]|冷饮
 nacer|nacer en [España]|在西班牙出生
 prestar|prestar [dinero]|借钱给人|prestar [atención]|注意
 la escalera|[subir] la escalera|上楼梯|la escalera [mecánica]|自动扶梯
-delgado|un chico [delgado]|瘦男孩
+delgado|un [chico] delgado|瘦男孩
 afectar|afectar a la [salud]|影响健康
 el colega|un colega de [trabajo]|同事
-sucio|ropa [sucia]|脏衣服|las [manos] sucias|脏手
+sucio|[ropa] sucia|脏衣服|las [manos] sucias|脏手
 necesitar|necesitar [ayuda]|需要帮助|necesitar [tiempo]|需要时间
 el pintor|un pintor [famoso]|著名画家
 saltar|saltar [alto]|跳得高|saltar a la [cuerda]|跳绳
 el pastel|un pastel de [chocolate]|巧克力蛋糕|[cortar] el pastel|切蛋糕
-satisfecho|un cliente [satisfecho]|满意的顾客
+satisfecho|un [cliente] satisfecho|满意的顾客
 separar|separar la [basura]|垃圾分类
 la hierba|la hierba [verde]|绿草
 la oreja|orejas [grandes]|大耳朵
@@ -42,7 +42,7 @@ el paraguas|[abrir] el paraguas|撑开伞|[llevar] paraguas|带伞
 anotar|anotar el [número]|记下号码|anotar un [gol]|进球
 charlar|charlar con los [amigos]|和朋友聊天
 la cuchara|una cuchara de [sopa]|汤勺
-adorable|un bebé [adorable]|可爱的宝宝
+adorable|un [bebé] adorable|可爱的宝宝
 el plátano|[pelar] un plátano|剥香蕉
 la pizarra|[escribir] en la pizarra|写在黑板上
 el semáforo|el semáforo en [rojo]|红灯
@@ -50,7 +50,7 @@ la amistad|una [larga] amistad|长久的友谊
 el cliente|[atender] a un cliente|接待顾客|un cliente [habitual]|老顾客
 proteger|proteger la [naturaleza]|保护自然|proteger la [piel]|保护皮肤
 reducir|reducir los [gastos]|减少开支|reducir la [velocidad]|减速
-parar|parar el [coche]|停车|sin [parar]|不停地
+parar|parar el [coche]|停车|[sin] parar|不停地
 el salón|el salón de [belleza]|美容院
 el bosque|[pasear] por el bosque|在森林里散步|un [incendio] en el bosque|森林火灾
 la sal|una [pizca] de sal|一撮盐|[añadir] sal|加盐
@@ -60,19 +60,19 @@ permitir|permitir la [entrada]|允许进入
 la temperatura|la temperatura [sube]|温度上升|[tomar] la temperatura|量体温
 el brazo|[romperse] el brazo|摔断胳膊|[abrir] los brazos|张开双臂
 la impresión|la [primera] impresión|第一印象|[causar] buena impresión|留下好印象
-profundo|un río [profundo]|很深的河|un [sueño] profundo|熟睡
+profundo|un [río] profundo|很深的河|un [sueño] profundo|熟睡
 el aviso|sin [previo] aviso|没有事先通知
 la enseñanza|la enseñanza [secundaria]|中等教育
-exacto|la hora [exacta]|准确的时间
+exacto|la [hora] exacta|准确的时间
 la encuesta|[hacer] una encuesta|做调查
-la infancia|una infancia [feliz]|快乐的童年|un amigo de la [infancia]|儿时的朋友
+la infancia|una infancia [feliz]|快乐的童年|un [amigo] de la infancia|儿时的朋友
 celebrar|celebrar el [cumpleaños]|庆祝生日|celebrar una [fiesta]|办聚会
-falso|una noticia [falsa]|假新闻|un [billete] falso|假钞
+falso|una [noticia] falsa|假新闻|un [billete] falso|假钞
 el salario|el salario [mínimo]|最低工资|[subir] el salario|涨工资
 crecer|crecer en el [campo]|在乡下长大|crecer [rápido]|长得快
 la fábrica|una fábrica de [coches]|汽车厂
 superar|superar una [dificultad]|克服困难
-peligroso|una carretera [peligrosa]|危险的公路|un [animal] peligroso|危险的动物
+peligroso|una [carretera] peligrosa|危险的公路|un [animal] peligroso|危险的动物
 el cantante|un cantante [famoso]|著名歌手
 el fracaso|un fracaso [total]|彻底的失败
 el aceite|aceite de [oliva]|橄榄油
@@ -88,11 +88,11 @@ tonto|una [pregunta] tonta|傻问题
 el entrenador|un entrenador de [fútbol]|足球教练
 revisar|revisar los [deberes]|检查作业|revisar el [coche]|检修汽车
 investigar|investigar un [caso]|调查案件
-gracioso|un chiste [gracioso]|好笑的笑话
+gracioso|un [chiste] gracioso|好笑的笑话
 tirar|tirar la [basura]|扔垃圾|tirar una [pelota]|扔球
 organizar|organizar un [viaje]|组织旅行|organizar una [fiesta]|组织聚会
-virtual|una clase [virtual]|网课
-valiente|un soldado [valiente]|勇敢的士兵
+virtual|una [clase] virtual|网课
+valiente|un [soldado] valiente|勇敢的士兵
 la hoja|una hoja de [papel]|一张纸|las hojas [caen]|叶子落下
 la profesión|una profesión [difícil]|辛苦的职业
 el asiento|un asiento [libre]|空座位|[reservar] un asiento|预订座位
@@ -108,7 +108,7 @@ la fila|la [primera] fila|第一排|[hacer] fila|排队
 el paisaje|un paisaje [bonito]|美丽的风景
 el chiste|[contar] un chiste|讲笑话
 la aldea|una aldea [pequeña]|小村庄
-el alquiler|[pagar] el alquiler|付房租|un coche de [alquiler]|租来的车
+el alquiler|[pagar] el alquiler|付房租|un [coche] de alquiler|租来的车
 la dificultad|[superar] una dificultad|克服困难
 contestar|contestar el [teléfono]|接电话|contestar una [pregunta]|回答问题
 el océano|el océano [Pacífico]|太平洋
@@ -131,11 +131,11 @@ ahorrar|ahorrar [dinero]|存钱|ahorrar [agua]|节约用水
 la beca|[conseguir] una beca|获得奖学金
 la sopa|sopa de [verduras]|蔬菜汤|un [plato] de sopa|一盘汤
 el oso|un oso [polar]|北极熊
-guapo|un chico [guapo]|帅小伙|[muy] guapo|很帅
+guapo|un [chico] guapo|帅小伙|[muy] guapo|很帅
 el cuchillo|[cortar] con el cuchillo|用刀切
 instalar|instalar un [programa]|安装程序
 prohibir|prohibir [fumar]|禁止吸烟
-la nube|nubes [negras]|乌云|un cielo sin [nubes]|万里无云
+la nube|nubes [negras]|乌云|un [cielo] sin nubes|万里无云
 sonar|suena el [teléfono]|电话响了
 el tomate|una [ensalada] de tomate|番茄沙拉|[salsa] de tomate|番茄酱
 romántico|una [cena] romántica|浪漫的晚餐
@@ -149,23 +149,23 @@ soñar|soñar con el [futuro]|梦想未来
 molestar|molestar a los [vecinos]|打扰邻居
 grueso|un [libro] grueso|厚书
 calcular|calcular el [precio]|计算价格
-valer|valer la [pena]|值得|¿cuánto [vale]?|多少钱？
+valer|valer la [pena]|值得|¿[cuánto] vale?|多少钱？
 la chaqueta|una chaqueta de [cuero]|皮夹克|[ponerse] la chaqueta|穿上外套
 loco|[volverse] loco|发疯
 el cielo|el cielo [azul]|蓝天|un cielo [nublado]|多云的天空
 la industria|la industria del [automóvil]|汽车工业
-pobre|un país [pobre]|贫穷的国家
+pobre|un [país] pobre|贫穷的国家
 la victoria|[celebrar] la victoria|庆祝胜利
 el suelo|[barrer] el suelo|扫地|[caer] al suelo|掉在地上
 el transporte|el transporte [público]|公共交通
 el informe|[escribir] un informe|写报告
-perfecto|un día [perfecto]|完美的一天
+perfecto|un [día] perfecto|完美的一天
 la pareja|una pareja [feliz]|幸福的一对|[vivir] en pareja|两人同居
-completo|el [nombre] completo|全名|un hotel [completo]|客满的酒店
+completo|el [nombre] completo|全名|un [hotel] completo|客满的酒店
 el deseo|[pedir] un deseo|许愿
 la propuesta|[aceptar] una propuesta|接受提议
 legal|un [documento] legal|法律文件
-el motivo|el motivo del [viaje]|旅行的原因|sin [motivo]|无缘无故
+el motivo|el motivo del [viaje]|旅行的原因|[sin] motivo|无缘无故
 el riesgo|[correr] un riesgo|冒险
 la práctica|[poner] en práctica|付诸实践
 la aplicación|[descargar] una aplicación|下载应用
@@ -182,16 +182,16 @@ participar|participar en un [concurso]|参加比赛
 la escena|una escena de la [película]|电影的一个场景
 la enfermedad|una enfermedad [grave]|重病|[curar] una enfermedad|治好病
 el empleo|[buscar] empleo|找工作
-independiente|un país [independiente]|独立的国家
+independiente|un [país] independiente|独立的国家
 la papa|papas [fritas]|薯条
-enorme|una casa [enorme]|巨大的房子
+enorme|una [casa] enorme|巨大的房子
 el personaje|el personaje [principal]|主角
 compartir|compartir [piso]|合租|compartir la [comida]|分享食物
 la generación|la [nueva] generación|新一代
 la altura|la altura del [edificio]|楼的高度
 el tratamiento|un tratamiento [médico]|治疗
 antiguo|un [edificio] antiguo|古老的建筑|[muebles] antiguos|古董家具
-la piedra|una casa de [piedra]|石头房子|[tirar] una piedra|扔石头
+la piedra|una [casa] de piedra|石头房子|[tirar] una piedra|扔石头
 la literatura|la literatura [española]|西班牙文学
 construir|construir una [casa]|盖房子|construir un [puente]|建桥
 la pantalla|la pantalla del [móvil]|手机屏幕
@@ -200,7 +200,7 @@ el compañero|un compañero de [clase]|同班同学|un compañero de [piso]|室�
 subir|subir la [escalera]|上楼梯|subir al [autobús]|上公交车|subir el [volumen]|调高音量
 la rosa|un [ramo] de rosas|一束玫瑰
 el secreto|[guardar] un secreto|保守秘密
-la madera|una mesa de [madera]|木桌
+la madera|una [mesa] de madera|木桌
 el accidente|un accidente de [tráfico]|交通事故|[tener] un accidente|出事故
 formar|formar un [equipo]|组队|formar una [familia]|组建家庭
 el enemigo|[vencer] al enemigo|战胜敌人
@@ -222,14 +222,14 @@ disfrutar|disfrutar de las [vacaciones]|享受假期|disfrutar de la [música]|�
 el volumen|[bajar] el volumen|调低音量
 la fotografía|una fotografía en [color]|彩色照片
 romper|romper un [vaso]|打碎杯子|romper el [silencio]|打破沉默
-ilegal|una actividad [ilegal]|违法活动
+ilegal|una [actividad] ilegal|违法活动
 el ruido|[hacer] ruido|弄出响声|un ruido [fuerte]|巨响
 maduro|una [fruta] madura|熟水果
 la herramienta|una [caja] de herramientas|工具箱
-la emergencia|una salida de [emergencia]|紧急出口
+la emergencia|una [salida] de emergencia|紧急出口
 la máquina|una máquina de [café]|咖啡机|[lavar] a máquina|机洗
 la variedad|una [gran] variedad|多种多样
-amplio|un salón [amplio]|宽敞的客厅
+amplio|un [salón] amplio|宽敞的客厅
 la pista|una pista de [baile]|舞池|una pista de [tenis]|网球场
 el tono|un tono de [voz]|语气
 la arena|un [castillo] de arena|沙堡
@@ -240,16 +240,16 @@ el bar|[tomar] algo en el bar|在酒吧喝点东西
 andar|andar en [bicicleta]|骑自行车|andar [despacio]|慢慢走
 preguntar|preguntar la [hora]|问时间|preguntar al [profesor]|问老师
 visitar|visitar a los [abuelos]|看望祖父母|visitar un [museo]|参观博物馆
-clásico|música [clásica]|古典音乐
+clásico|[música] clásica|古典音乐
 el talento|talento [natural]|天赋
 la regla|[seguir] las reglas|遵守规则|las reglas del [juego]|游戏规则
 la ventaja|una [gran] ventaja|很大的优势
 el aniversario|el aniversario de [boda]|结婚纪念日
 la pared|[pintar] la pared|刷墙|un [reloj] de pared|挂钟
-oscuro|una habitación [oscura]|黑暗的房间|[azul] oscuro|深蓝色
+oscuro|una [habitación] oscura|黑暗的房间|[azul] oscuro|深蓝色
 el lago|[nadar] en el lago|在湖里游泳
 el dedo|[cortarse] el dedo|切到手指
-moderno|un edificio [moderno]|现代建筑
+moderno|un [edificio] moderno|现代建筑
 el documental|un documental sobre [animales]|动物纪录片
 publicar|publicar un [libro]|出版书
 el empleado|un empleado de [banco]|银行职员
@@ -258,7 +258,7 @@ comprender|comprender el [problema]|理解问题
 el ingeniero|un ingeniero [informático]|计算机工程师
 manejar|manejar una [máquina]|操作机器
 el laboratorio|un laboratorio de [química]|化学实验室
-importar|no [importa]|没关系
+importar|[no] importa|没关系
 el paquete|[enviar] un paquete|寄包裹|un paquete de [galletas]|一包饼干
 imaginar|imaginar el [futuro]|想象未来
 la boda|un [vestido] de boda|婚纱|[invitar] a la boda|邀请参加婚礼
@@ -269,27 +269,27 @@ el episodio|el [último] episodio|最后一集
 observar|observar las [estrellas]|观察星星
 detener|detener al [ladrón]|逮捕小偷
 el experto|un experto en [economía]|经济专家
-débil|una voz [débil]|微弱的声音
+débil|una [voz] débil|微弱的声音
 el traje|un traje de [baño]|泳衣|[llevar] traje|穿西装
 la habilidad|una habilidad [especial]|特殊技能
 cortar|cortar el [pan]|切面包|cortar el [pelo]|剪头发
 el reto|un [gran] reto|巨大的挑战
-la lástima|¡qué [lástima]!|真可惜！
+la lástima|¡[qué] lástima!|真可惜！
 el desierto|[cruzar] el desierto|穿越沙漠
 entregar|entregar los [deberes]|交作业|entregar un [paquete]|送包裹
 incluir|incluir el [desayuno]|含早餐
 asumir|asumir la [responsabilidad]|承担责任
 el equilibrio|[perder] el equilibrio|失去平衡
 la tesis|[escribir] la tesis|写论文
-poderoso|un país [poderoso]|强国
+poderoso|un [país] poderoso|强国
 atender|atender al [cliente]|接待顾客|atender el [teléfono]|接电话
-negativo|una respuesta [negativa]|否定的回答
+negativo|una [respuesta] negativa|否定的回答
 aprovechar|aprovechar la [oportunidad]|抓住机会|aprovechar el [tiempo]|利用时间
 la emoción|[llorar] de emoción|激动得流泪
 la gasolina|[echar] gasolina|加油
-gris|el pelo [gris]|灰白头发|un cielo [gris]|灰色的天空
+gris|el [pelo] gris|灰白头发|un [cielo] gris|灰色的天空
 el tesoro|[encontrar] un tesoro|找到宝藏
-fijo|un precio [fijo]|固定价格|un trabajo [fijo]|稳定的工作
+fijo|un [precio] fijo|固定价格|un [trabajo] fijo|稳定的工作
 el desconocido|[hablar] con un desconocido|和陌生人说话
 la alimentación|una alimentación [sana]|健康饮食
 guardar|guardar un [secreto]|保守秘密|guardar el [archivo]|保存文件
@@ -299,9 +299,9 @@ asistir|asistir a una [reunión]|参加会议|asistir a [clase]|上课
 renunciar|renunciar al [trabajo]|辞职
 sobrevivir|sobrevivir al [accidente]|在事故中生还
 permanecer|permanecer en [silencio]|保持沉默
-integral|pan [integral]|全麦面包
-amable|una persona [amable]|和气的人|[muy] amable|很和气
-estable|un trabajo [estable]|稳定的工作
+integral|[pan] integral|全麦面包
+amable|una [persona] amable|和气的人|[muy] amable|很和气
+estable|un [trabajo] estable|稳定的工作
 la naranja|[zumo] de naranja|橙汁|[pelar] una naranja|剥橙子
 recoger|recoger la [mesa]|收拾餐桌|recoger a los [niños]|接孩子
 el apartamento|[alquilar] un apartamento|租公寓
@@ -316,21 +316,21 @@ oficial|la [lengua] oficial|官方语言
 la serie|[ver] una serie|看电视剧|una serie de [televisión]|电视剧
 la justicia|[pedir] justicia|要求公正
 la vista|una vista al [mar]|海景|a [primera] vista|乍一看
-la vuelta|[dar] una vuelta|转一圈|un billete de ida y [vuelta]|往返票
+la vuelta|[dar] una vuelta|转一圈|un [billete] de ida y vuelta|往返票
 la opinión|[cambiar] de opinión|改变主意|[dar] su opinión|发表意见
-la acción|una película de [acción]|动作片
-popular|una canción [popular]|流行歌曲
+la acción|una [película] de acción|动作片
+popular|una [canción] popular|流行歌曲
 la red|las redes [sociales]|社交网络|[pescar] con red|用网捕鱼
 la prueba|una prueba de [sangre]|验血
-la plata|una medalla de [plata]|银牌
+la plata|una [medalla] de plata|银牌
 el puerto|un puerto [pesquero]|渔港
-la época|en aquella [época]|在那个时代
-natural|la belleza [natural]|自然美|los recursos [naturales]|自然资源
+la época|en [aquella] época|在那个时代
+natural|la [belleza] natural|自然美|los [recursos] naturales|自然资源
 mantener|mantener la [calma]|保持冷静|mantener [contacto]|保持联系
 la costa|[viajar] por la costa|沿海旅行
 la culpa|[tener] la culpa|有错
 la crisis|una crisis [económica]|经济危机
-la sangre|[donar] sangre|献血|un análisis de [sangre]|验血
+la sangre|[donar] sangre|献血|un [análisis] de sangre|验血
 la vía|la vía del [tren]|铁轨
 la decisión|[tomar] una decisión|做决定
 el club|un club de [fútbol]|足球俱乐部
@@ -340,25 +340,25 @@ el origen|el origen de la [palabra]|词的来源
 el peso|[perder] peso|减肥|[ganar] peso|长胖
 el canal|[cambiar] de canal|换台
 la prensa|la prensa [deportiva]|体育报刊
-el alma|con toda el [alma]|全心全意
+el alma|con [toda] el alma|全心全意
 el ambiente|un [buen] ambiente|好气氛|el [medio] ambiente|环境
 la lengua|la lengua [materna]|母语|[sacar] la lengua|伸舌头
-económico|una crisis [económica]|经济危机|un hotel [económico]|经济型酒店
+económico|una [crisis] económica|经济危机|un [hotel] económico|经济型酒店
 pedir|pedir la [cuenta]|要账单|pedir [ayuda]|求助
 el comercio|el comercio [exterior]|对外贸易
 el plazo|a [corto] plazo|短期
 el crecimiento|el crecimiento [económico]|经济增长
 el diseño|el diseño de [moda]|时装设计
-el hogar|las tareas del [hogar]|家务
+el hogar|las [tareas] del hogar|家务
 cumplir|cumplir una [promesa]|履行诺言|cumplir [años]|过生日
 el maestro|un maestro de [escuela]|小学老师
 el matrimonio|un matrimonio [feliz]|幸福的婚姻
 el golpe|[dar] un golpe|打一下
-duro|el pan [duro]|硬面包|un [trabajo] duro|辛苦的工作
+duro|el [pan] duro|硬面包|un [trabajo] duro|辛苦的工作
 el objeto|objetos [perdidos]|失物
 el documento|[firmar] un documento|签文件
 votar|votar en las [elecciones]|在选举中投票
-el gas|agua con [gas]|气泡水|la [cocina] de gas|煤气灶
+el gas|[agua] con gas|气泡水|la [cocina] de gas|煤气灶
 el pedido|[hacer] un pedido|下订单
 la inteligencia|la inteligencia [artificial]|人工智能
 el conflicto|[resolver] un conflicto|解决冲突
@@ -375,13 +375,13 @@ luchar|luchar contra la [pobreza]|与贫穷斗争
 el arma|un arma de [fuego]|枪支
 la moda|[estar] de moda|流行|un [desfile] de moda|时装秀
 la agencia|una agencia de [viajes]|旅行社
-constante|un ruido [constante]|持续的噪音
+constante|un [ruido] constante|持续的噪音
 el cuello|[dolor] de cuello|脖子疼|el cuello de la [camisa]|衬衫领子
 la tasa|la tasa de [paro]|失业率
 la información|[buscar] información|查找信息|[pedir] información|询问信息
-la razón|[tener] razón|有道理|sin [razón]|无缘无故
+la razón|[tener] razón|有道理|[sin] razón|无缘无故
 propio|su propia [casa]|自己的房子
 la llama|la llama de la [vela]|蜡烛的火焰
 cambiar|cambiar [dinero]|换钱|cambiar de [ropa]|换衣服|cambiar de [trabajo]|换工作
 el objetivo|[lograr] un objetivo|实现目标
-serio|un problema [serio]|严重的问题|una persona [seria]|严肃的人
+serio|un [problema] serio|严重的问题|una [persona] seria|严肃的人

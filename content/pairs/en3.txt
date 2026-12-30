@@ -1,4 +1,4 @@
-season|the [rainy] season|雨季|the four [seasons]|四季
+season|the [rainy] season|雨季|the [four] seasons|四季
 watermelon|a [slice] of watermelon|一片西瓜
 luggage|[hand] luggage|手提行李
 affect|affect your [health]|影响健康
@@ -45,7 +45,7 @@ scholarship|[win] a scholarship|获得奖学金
 professor|a [university] professor|大学教授
 invitation|a [wedding] invitation|婚礼请柬|[accept] an invitation|接受邀请
 effective|an effective [method]|有效的方法
-doubt|without a [doubt]|毫无疑问
+doubt|[without] a doubt|毫无疑问
 skin|[dry] skin|干性皮肤|skin [cream]|护肤霜
 waste|waste [time]|浪费时间|waste [money]|浪费钱
 respect|respect your [parents]|尊敬父母|[show] respect|表示尊重
@@ -84,13 +84,13 @@ install|install [software]|安装软件
 department|the [sales] department|销售部门
 memorize|memorize new [words]|背新单词
 exit|the [emergency] exit|紧急出口
-signal|a [phone] signal|手机信号|a traffic [signal]|交通信号
+signal|a [phone] signal|手机信号|a [traffic] signal|交通信号
 cancel|cancel a [flight]|取消航班|cancel a [meeting]|取消会议
 landlord|[pay] the landlord|付钱给房东
 snack|a [quick] snack|简单的点心
 drum|[play] the drums|打鼓
 trust|trust a [friend]|信任朋友
-limit|the [speed] limit|限速|a time [limit]|时间限制
+limit|the [speed] limit|限速|a [time] limit|时间限制
 noisy|a noisy [street]|吵闹的街道|noisy [children]|吵闹的孩子
 round|a round [table]|圆桌
 interrupt|interrupt a [conversation]|打断谈话
@@ -111,7 +111,7 @@ reality|[virtual] reality|虚拟现实
 concentrate|concentrate on your [work]|专心工作
 politics|[talk] about politics|谈论政治
 insurance|[travel] insurance|旅行保险|[car] insurance|车险
-theory|in [theory]|理论上
+theory|[in] theory|理论上
 announce|announce the [result]|宣布结果
 platform|the [train] platform|火车站台
 damage|damage your [health]|损害健康|[serious] damage|严重损坏
@@ -126,10 +126,10 @@ unexpected|an unexpected [visitor]|不速之客
 flat|a flat [tyre]|瘪了的轮胎|a flat [screen]|平板屏幕
 observe|observe the [stars]|观察星星
 publish|publish a [book]|出版书
-rise|the sun [rises]|太阳升起|prices [rise]|价格上涨
+rise|the [sun] rises|太阳升起|[prices] rise|价格上涨
 independent|an independent [country]|独立的国家
-angle|a right [angle]|直角
-pity|what a [pity]|真可惜
+angle|a [right] angle|直角
+pity|[what] a pity|真可惜
 loss|[weight] loss|体重下降|a [heavy] loss|惨重的损失
 reasonable|a reasonable [price]|合理的价格
 scary|a scary [film]|恐怖的电影
@@ -160,11 +160,11 @@ pond|a [fish] pond|鱼池
 treasure|[hidden] treasure|宝藏
 intense|intense [heat]|酷热
 courage|[lose] courage|失去勇气
-charge|charge your [phone]|给手机充电|free of [charge]|免费
+charge|charge your [phone]|给手机充电|[free] of charge|免费
 finger|[cut] your finger|切到手指|your [little] finger|小指
 conclusion|[draw] a conclusion|得出结论
 corn|corn on the [cob]|玉米棒
-duty|on [duty]|值班
+duty|[on] duty|值班
 miracle|[work] miracles|创造奇迹
 silent|a silent [film]|无声电影|[remain] silent|保持沉默
 unique|a unique [experience]|独特的经历
@@ -223,18 +223,18 @@ agreement|[sign] an agreement|签协议|[reach] an agreement|达成协议
 disease|[heart] disease|心脏病
 internal|internal [organs]|内脏
 height|the height of the [mountain]|山的高度
-demand|supply and [demand]|供求
+demand|[supply] and demand|供求
 bride|the bride and [groom]|新娘和新郎
 current|the current [situation]|目前的情况
 sand|[soft] sand|细软的沙子
 dial|dial a [number]|拨号
-gap|the [generation] gap|代沟|mind the [gap]|小心缝隙
+gap|the [generation] gap|代沟|[mind] the gap|小心缝隙
 railway|a railway [station]|火车站
 harmful|harmful to your [health]|对健康有害
 screen|a [computer] screen|电脑屏幕|a [touch] screen|触摸屏
 vocabulary|[build] your vocabulary|扩大词汇量
 insect|an insect [bite]|虫子咬的包
-balloon|[blow] up a balloon|吹气球|a hot-air [balloon]|热气球
+balloon|[blow] up a balloon|吹气球|a [hot-air] balloon|热气球
 expand|expand a [business]|扩展生意
 lead|lead the [way]|带路|lead a [team]|带领团队
 measure|measure the [temperature]|测量温度
@@ -248,7 +248,7 @@ weapon|a [dangerous] weapon|危险武器
 cloth|a [piece] of cloth|一块布
 official|the official [language]|官方语言|an official [website]|官方网站
 ski|a ski [resort]|滑雪胜地
-force|by [force]|用武力
+force|[by] force|用武力
 coal|a coal [mine]|煤矿
 marriage|a [happy] marriage|幸福的婚姻
 virus|a [computer] virus|电脑病毒
@@ -280,12 +280,12 @@ mix|mix the [ingredients]|混合配料
 abstract|abstract [art]|抽象艺术
 disaster|a [natural] disaster|自然灾害
 solid|solid [food]|固体食物
-paste|copy and [paste]|复制粘贴
+paste|[copy] and paste|复制粘贴
 army|[join] the army|参军
 total|the total [cost]|总费用|a total of [ten]|共计十个
 series|a [TV] series|电视剧
 ceremony|a [wedding] ceremony|婚礼|an [opening] ceremony|开幕式
-shine|the sun [shines]|阳光照耀
+shine|the [sun] shines|阳光照耀
 routine|a [daily] routine|日常安排
 general|general [knowledge]|常识
 pure|pure [gold]|纯金|pure [water]|纯净水
@@ -304,7 +304,7 @@ instruction|[follow] the instructions|按说明做
 medium|medium [size]|中号
 switch|switch on the [light]|开灯
 suffer|suffer from [headaches]|头痛
-present|a [birthday] present|生日礼物|at [present]|目前
+present|a [birthday] present|生日礼物|[at] present|目前
 part|a [spare] part|备用零件|[take] part in|参加
 occasion|a [special] occasion|特别的场合
 crisp|a crisp [apple]|脆苹果

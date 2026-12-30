@@ -4,9 +4,9 @@ child|a [young] child|年幼的孩子|[raise] a child|养育孩子
 home|[go] home|回家|[stay] at home|待在家
 half|half an [hour]|半小时|half [price]|半价
 outside|[play] outside|在外面玩|outside the [house]|在房子外面
-minute|ten [minutes]|十分钟|[wait] a minute|等一下
+minute|[ten] minutes|十分钟|[wait] a minute|等一下
 hour|[half] an hour|半小时|[rush] hour|高峰时间
-afternoon|[good] afternoon|下午好|in the [afternoon]|在下午
+afternoon|[good] afternoon|下午好|[in] the afternoon|在下午
 early|[wake] up early|早醒|an early [bus]|早班车
 late|[stay] up late|熬夜|[arrive] late|迟到
 lunch|[have] lunch|吃午饭|a [packed] lunch|自带的午餐
@@ -68,14 +68,14 @@ run|run [fast]|跑得快|run a [business]|经营生意
 move|move [house]|搬家|move the [table]|移动桌子
 hand|[wash] your hands|洗手|[shake] hands|握手|[hold] hands|牵手
 sunny|a sunny [day]|晴天
-past|in the [past]|在过去|the past [week]|过去一周
+past|[in] the past|在过去|the past [week]|过去一周
 spend|spend [money]|花钱|spend [time]|花时间
 remember|remember his [name]|记得他的名字
 building|a [tall] building|高楼|an [office] building|办公楼
 teach|teach [English]|教英语|teach [children]|教孩子
 draw|draw a [picture]|画画|draw a [map]|画地图
 bird|[feed] the birds|喂鸟|a bird's [nest]|鸟巢
-moment|at the [moment]|此刻|[wait] a moment|等一会儿
+moment|[at] the moment|此刻|[wait] a moment|等一会儿
 comfortable|a comfortable [bed]|舒服的床|[feel] comfortable|感到舒服
 subway|the subway [station]|地铁站（美式）
 pants|a [pair] of pants|一条裤子（美式）
@@ -86,7 +86,7 @@ forget|forget her [name]|忘记她的名字|forget your [keys]|忘带钥匙
 close|close the [door]|关门|a close [friend]|亲密的朋友
 boat|a [fishing] boat|渔船|[row] a boat|划船
 newspaper|[read] the newspaper|看报
-spring|spring [flowers]|春天的花|in [spring]|在春天
+spring|spring [flowers]|春天的花|[in] spring|在春天
 summer|summer [holidays]|暑假|a [hot] summer|炎热的夏天
 autumn|autumn [leaves]|秋叶
 winter|a [cold] winter|寒冷的冬天|winter [clothes]|冬衣
@@ -141,7 +141,7 @@ office|[work] in an office|在办公室工作|the [post] office|邮局
 leg|a [broken] leg|摔断的腿|[long] legs|长腿
 athlete|a [professional] athlete|职业运动员
 court|a [tennis] court|网球场|[go] to court|上法庭
-jump|jump [high]|跳得高|the high [jump]|跳高
+jump|jump [high]|跳得高|the [high] jump|跳高
 climb|climb a [tree]|爬树|climb the [stairs]|爬楼梯
 careful|[be] careful|小心|a careful [driver]|谨慎的司机
 animal|a [wild] animal|野生动物|a [farm] animal|农场动物
@@ -164,7 +164,7 @@ yellow|a yellow [flower]|黄花|yellow [leaves]|黄叶
 park|[walk] in the park|在公园散步|a [car] park|停车场
 warm|warm [clothes]|暖和的衣服|a warm [welcome]|热情的欢迎
 ride|ride a [bike]|骑自行车|ride a [horse]|骑马
-river|[cross] the river|过河|a [river] bank|河岸
+river|[cross] the river|过河|a river [bank]|河岸
 clean|clean the [room]|打扫房间|clean [water]|干净的水
 grass|[cut] the grass|割草|[green] grass|绿草
 sweet|sweet [potato]|红薯|a sweet [smell]|香味
@@ -177,7 +177,7 @@ guest|[welcome] a guest|欢迎客人|a [hotel] guest|酒店客人
 bowl|a bowl of [soup]|一碗汤|a [salad] bowl|沙拉碗
 brush|brush your [teeth]|刷牙|brush your [hair]|梳头
 neighbour|a [friendly] neighbour|友好的邻居|a [next-door] neighbour|隔壁邻居
-festival|the Spring [Festival]|春节|a [music] festival|音乐节
+festival|the [Spring] Festival|春节|a [music] festival|音乐节
 map|[read] a map|看地图|a [street] map|街道图
 exercise|[do] exercise|做运动|[regular] exercise|经常锻炼
 library|a library [card]|借书证|the [school] library|学校图书馆
@@ -233,7 +233,7 @@ pass|pass the [exam]|通过考试|pass me the [salt]|把盐递给我
 friendship|a [lasting] friendship|长久的友谊
 accept|accept an [invitation]|接受邀请|accept a [job]|接受工作
 success|a [great] success|巨大的成功
-example|for [example]|例如|[give] an example|举例
+example|[for] example|例如|[give] an example|举例
 coach|[travel] by coach|坐大巴旅行|a [football] coach|足球教练
 graduate|a [university] graduate|大学毕业生
 pull|pull the [door]|拉门
@@ -250,7 +250,7 @@ society|[modern] society|现代社会
 bottom|the bottom of the [page]|页面底部
 dream|[have] a dream|做梦|a dream [job]|理想的工作
 nature|[protect] nature|保护自然
-opinion|in my [opinion]|在我看来|a [different] opinion|不同意见
+opinion|[in] my opinion|在我看来|a [different] opinion|不同意见
 writer|a [famous] writer|著名作家
 experience|[work] experience|工作经验|an [unforgettable] experience|难忘的经历
 address|an [email] address|邮箱地址|my [home] address|我家地址
@@ -267,15 +267,15 @@ piano|[play] the piano|弹钢琴|a piano [lesson]|钢琴课
 manage|manage a [team]|管理团队
 lawyer|[hire] a lawyer|请律师
 audience|a [large] audience|很多观众
-purpose|on [purpose]|故意地|the [main] purpose|主要目的
+purpose|[on] purpose|故意地|the [main] purpose|主要目的
 international|an international [airport]|国际机场
 push|push the [button]|按按钮|push the [door]|推门
 knife|a [sharp] knife|锋利的刀|knife and [fork]|刀叉
 science|[computer] science|计算机科学|science [fiction]|科幻
 chef|a [head] chef|主厨
-mood|in a good [mood]|心情好
+mood|in a [good] mood|心情好
 free|a free [ticket]|免费票|free [time]|空闲时间
-air|[fresh] air|新鲜空气|by [air]|坐飞机
+air|[fresh] air|新鲜空气|[by] air|坐飞机
 singer|a [pop] singer|流行歌手
 idea|a [good] idea|好主意|[have] an idea|有个想法
 increase|increase the [price]|涨价|a [sharp] increase|急剧增加
@@ -298,7 +298,7 @@ funny|a funny [story]|好笑的故事
 public|public [transport]|公共交通|[speak] in public|当众讲话
 stay|stay at a [hotel]|住酒店|stay [awake]|保持清醒
 article|a [newspaper] article|报纸文章
-age|[old] age|老年|the same [age]|同岁
+age|[old] age|老年|the [same] age|同岁
 enter|enter the [room]|进入房间|enter a [password]|输入密码
 brand|a [famous] brand|名牌
 bridge|[cross] the bridge|过桥
@@ -312,7 +312,7 @@ romantic|a romantic [dinner]|浪漫的晚餐
 hard|hard [work]|辛苦的工作|a hard [question]|难题
 business|a business [trip]|出差|[start] a business|创业
 difference|a [big] difference|很大的差别|[make] a difference|有影响
-future|in the [future]|将来|[plan] for the future|规划未来
+future|[in] the future|将来|[plan] for the future|规划未来
 novel|a [detective] novel|侦探小说
 row|the [front] row|前排|a row of [seats]|一排座位
 theatre|[go] to the theatre|去看戏
@@ -326,7 +326,7 @@ bucket|a bucket of [water]|一桶水
 brave|a brave [soldier]|勇敢的士兵
 chocolate|a [bar] of chocolate|一块巧克力|[hot] chocolate|热巧克力
 personality|a [strong] personality|个性强
-interview|a job [interview]|求职面试
+interview|a [job] interview|求职面试
 forest|a [thick] forest|茂密的森林|a forest [fire]|森林火灾
 pollution|[air] pollution|空气污染
 temperature|a [high] temperature|高温；发烧|the temperature [drops]|温度下降
@@ -349,7 +349,7 @@ seat|[take] a seat|请坐|a [window] seat|靠窗的座位
 diary|[keep] a diary|写日记
 mirror|[look] in the mirror|照镜子
 strength|[physical] strength|体力
-order|in the right [order]|按正确的顺序|order [food]|点菜
+order|in the [right] order|按正确的顺序|order [food]|点菜
 lazy|a lazy [student]|懒学生
 box|a [cardboard] box|纸箱|a box of [chocolates]|一盒巧克力
 towel|a [bath] towel|浴巾
@@ -358,7 +358,7 @@ join|join a [club]|加入俱乐部
 video|[watch] a video|看视频|[make] a video|拍视频
 print|print a [document]|打印文件
 countryside|[live] in the countryside|住在乡下
-grammar|English [grammar]|英语语法|a grammar [mistake]|语法错误
+grammar|[English] grammar|英语语法|a grammar [mistake]|语法错误
 village|a [small] village|小村子
 bake|bake a [cake]|烤蛋糕|bake [bread]|烤面包
 heavy|a heavy [bag]|很重的包|heavy [rain]|大雨|heavy [traffic]|交通拥挤
@@ -367,7 +367,7 @@ goal|[achieve] a goal|实现目标|[score] a goal|进球
 staff|[hotel] staff|酒店员工
 pour|pour the [tea]|倒茶
 carry|carry a [bag]|提包
-second|a few [seconds]|几秒钟
+second|a [few] seconds|几秒钟
 achieve|achieve [success]|取得成功
 empty|an empty [bottle]|空瓶子|an empty [room]|空房间
 jacket|a [leather] jacket|皮夹克
@@ -377,9 +377,9 @@ team|a [football] team|足球队|team [work]|团队合作
 watch|watch [television]|看电视|watch a [match]|看比赛
 mistake|[make] a mistake|犯错
 file|[open] a file|打开文件
-blow|the wind [blows]|刮风|blow out the [candles]|吹蜡烛
+blow|the [wind] blows|刮风|blow out the [candles]|吹蜡烛
 cash|[pay] in cash|付现金|a cash [machine]|取款机
-step|[step] by step|一步一步|the [first] step|第一步
+step|step [by] step|一步一步|the [first] step|第一步
 cost|the cost of [living]|生活费
 worker|a [factory] worker|工厂工人|a [hard] worker|勤劳的人
 smell|smell the [flowers]|闻花香|a [bad] smell|难闻的气味
@@ -427,14 +427,14 @@ behaviour|[bad] behaviour|不良行为
 design|design a [building]|设计建筑
 wet|wet [hair]|湿头发|[get] wet|淋湿
 square|a square [table]|方桌|the [town] square|城市广场
-fact|in [fact]|事实上
+fact|[in] fact|事实上
 enjoy|enjoy the [party]|玩得开心（聚会）|enjoy your [meal]|用餐愉快
 search|search for [information]|查找信息
 boss|a [strict] boss|严厉的老板
 silly|a silly [mistake]|愚蠢的错误
-reason|the [main] reason|主要原因|for no [reason]|无缘无故
+reason|the [main] reason|主要原因|[for] no reason|无缘无故
 perfect|a perfect [day]|完美的一天
-true|a true [story]|真实的故事|come [true]|实现
+true|a true [story]|真实的故事|[come] true|实现
 space|a [parking] space|停车位|a space [ship]|宇宙飞船
 product|a [new] product|新产品
 create|create [jobs]|创造就业
@@ -496,25 +496,25 @@ weight|[lose] weight|减肥|[put] on weight|长胖
 desert|the [Sahara] desert|撒哈拉沙漠
 shape|a [heart] shape|心形
 bell|[ring] the bell|按铃
-stage|on the [stage]|在舞台上
+stage|[on] the stage|在舞台上
 speech|[give] a speech|发表演讲
 lake|[swim] in the lake|在湖里游泳
 fill|fill the [glass]|倒满杯子
 brain|a brain [operation]|脑部手术
 generation|the [younger] generation|年轻一代
 throw|throw a [ball]|扔球|throw [away]|扔掉
-degree|a [university] degree|大学学位|ten [degrees]|十度
+degree|a [university] degree|大学学位|[ten] degrees|十度
 skill|[computer] skills|电脑技能|[learn] a skill|学技能
 tour|a [guided] tour|有导游的游览
 account|a [bank] account|银行账户
 type|a [blood] type|血型
 event|a [sports] event|体育赛事
-accident|a [car] accident|车祸|by [accident]|偶然
+accident|a [car] accident|车祸|[by] accident|偶然
 area|a [quiet] area|安静的区域|a [play] area|游乐区
 source|a source of [energy]|能源
 survive|survive the [winter]|熬过冬天
 release|release an [album]|发行专辑
-speed|at high [speed]|高速地|the speed [limit]|限速
+speed|at [high] speed|高速地|the speed [limit]|限速
 pack|pack your [bags]|收拾行李
 seed|[plant] seeds|播种
 diet|a [healthy] diet|健康的饮食|[go] on a diet|节食
@@ -543,7 +543,7 @@ war|a [world] war|世界大战
 gun|[fire] a gun|开枪
 hero|a [national] hero|民族英雄
 club|a [tennis] club|网球俱乐部|[join] a club|加入俱乐部
-fashion|a fashion [show]|时装秀|out of [fashion]|过时
+fashion|a fashion [show]|时装秀|[out] of fashion|过时
 peace|[world] peace|世界和平|peace and [quiet]|清静
 island|a [desert] island|荒岛
 power|[electric] power|电力|a power [cut]|停电
@@ -551,7 +551,7 @@ chest|chest [pain]|胸痛
 marry|[get] married|结婚
 silver|a silver [ring]|银戒指
 medal|[win] a medal|获得奖牌
-coast|along the [coast]|沿着海岸
+coast|[along] the coast|沿着海岸
 neck|a [stiff] neck|脖子僵硬
 lonely|[feel] lonely|感到寂寞
 truth|[tell] the truth|说实话
@@ -580,7 +580,7 @@ blood|blood [pressure]|血压
 click|click the [button]|点击按钮
 instrument|a [musical] instrument|乐器
 ending|a [happy] ending|圆满的结局
-case|in that [case]|那样的话
+case|in [that] case|那样的话
 intelligence|[artificial] intelligence|人工智能
 capital|the capital [city]|首都
 baseball|[play] baseball|打棒球

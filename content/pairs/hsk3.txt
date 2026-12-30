@@ -93,7 +93,7 @@
 节目|[电视] 节目|TV programme|programa de televisión|[看] 节目|to watch a programme|ver un programa
 养|养 [狗]|to keep a dog|tener un perro|养 [花]|to grow flowers|cultivar flores
 开花|[春天] 开花|to bloom in spring|florecer en primavera
-健康|身体 [健康]|good health|buena salud|健康 [生活]|healthy life|vida sana
+健康|[身体] 健康|good health|buena salud|健康 [生活]|healthy life|vida sana
 差|[成绩] 差|poor marks|malas notas|差 [五] 分 八 点|five to eight|las ocho menos cinco
 结婚|[跟] 她 结婚|to marry her|casarse con ella|[准备] 结婚|to be about to get married|estar a punto de casarse
 短|短 [头发]|short hair|pelo corto
@@ -238,7 +238,7 @@
 加|加 [糖]|to add sugar|añadir azúcar
 查|查 [字典]|to look up in a dictionary|consultar el diccionario|查 [地图]|to check a map|consultar el mapa
 发生|发生 [变化]|to change|producirse un cambio|发生 [什么] 事|what happened|qué ha pasado
-安全|注意 [安全]|to mind one's safety|tener cuidado|安全 的 [地方]|a safe place|un lugar seguro
+安全|[注意] 安全|to mind one's safety|tener cuidado|安全 的 [地方]|a safe place|un lugar seguro
 发|发 [邮件]|to send an email|enviar un correo|发 [照片]|to send a photo|enviar una foto
 方法|[学习] 方法|study method|método de estudio|[好] 方法|good method|buen método
 选|选 [礼物]|to choose a present|elegir un regalo

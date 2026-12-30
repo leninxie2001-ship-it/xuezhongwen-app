@@ -129,7 +129,7 @@
 教|教 [汉语]|to teach Chinese|enseñar chino|教 [学生]|to teach students|enseñar a los alumnos
 画|画 [花]|to draw flowers|dibujar flores|[看] 画|to look at a picture|mirar un cuadro
 班|班 [里]|in the class|en la clase|[我们] 班|our class|nuestra clase
-坏|[手机] 坏 了|the phone is broken|se ha estropeado el móvil|[坏] 人|bad person|mala persona
+坏|[手机] 坏 了|the phone is broken|se ha estropeado el móvil|坏 [人]|bad person|mala persona
 鸟|[小] 鸟|little bird|pajarito|[一] 只 鸟|a bird|un pájaro
 疼|[头] 疼|to have a headache|dolor de cabeza|[很] 疼|very painful|duele mucho
 帮忙|[请] 朋友 帮忙|to ask a friend for help|pedir ayuda a un amigo|[来] 帮忙|to come to help|venir a ayudar

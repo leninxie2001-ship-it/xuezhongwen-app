@@ -33,11 +33,11 @@ el médico|[ir] al médico|去看医生
 el trabajo|[buscar] trabajo|找工作|un trabajo [nuevo]|一份新工作
 la gente|[mucha] gente|很多人|la gente [joven]|年轻人
 mucho|mucho [tiempo]|很多时间|mucha [gente]|很多人
-poco|poco [dinero]|很少的钱|un [poco]|一点儿
+poco|poco [dinero]|很少的钱|[un] poco|一点儿
 todo|todo el [día]|一整天|todos los [días]|每天
 más|más [tarde]|晚些时候|más [grande]|更大
-la hora|¿qué [hora] es?|几点了？|[media] hora|半小时
-el día|[buenos] días|早上好|todo el [día]|一整天
+la hora|¿[qué] hora es?|几点了？|[media] hora|半小时
+el día|[buenos] días|早上好|[todo] el día|一整天
 la semana|la semana [pasada]|上星期|la semana que [viene]|下星期
 el mes|el mes [pasado]|上个月
 el año|el año [nuevo]|新年|el año [pasado]|去年
@@ -45,7 +45,7 @@ mañana|[hasta] mañana|明天见|mañana por la [tarde]|明天下午
 ayer|ayer por la [noche]|昨天晚上
 hoy|hoy por la [tarde]|今天下午
 ahora|ahora [mismo]|就是现在
-la noche|[buenas] noches|晚安|por la [noche]|在晚上
+la noche|[buenas] noches|晚安|[por] la noche|在晚上
 levantarse|levantarse [temprano]|早起
 comer|comer [fruta]|吃水果|comer en un [restaurante]|在餐馆吃饭
 beber|beber [agua]|喝水|beber [vino]|喝酒
@@ -110,8 +110,8 @@ la tienda|una tienda de [ropa]|服装店|la tienda está [cerrada]|商店关门�
 comprar|comprar [ropa]|买衣服|comprar un [billete]|买票
 el dinero|[gastar] dinero|花钱|[ganar] dinero|赚钱
 costar|costar [mucho]|很贵
-barato|un hotel [barato]|便宜的旅馆|un vuelo [barato]|便宜的航班
-caro|un coche [caro]|一辆昂贵的车|[muy] caro|很贵
+barato|un [hotel] barato|便宜的旅馆|un [vuelo] barato|便宜的航班
+caro|un [coche] caro|一辆昂贵的车|[muy] caro|很贵
 la ropa|[lavar] la ropa|洗衣服|ropa de [invierno]|冬天的衣服
 la camisa|una camisa [blanca]|一件白衬衫|[planchar] la camisa|熨衬衫
 el zapato|un [par] de zapatos|一双鞋|zapatos [cómodos]|舒服的鞋
@@ -119,7 +119,7 @@ el abrigo|un abrigo de [invierno]|一件冬天的大衣|[ponerse] el abrigo|穿�
 el autobús|la [parada] de autobús|公交车站|[coger] el autobús|坐公交车
 el tren|un [billete] de tren|一张火车票|[perder] el tren|错过火车
 el coche|[conducir] un coche|开车|[aparcar] el coche|停车
-el avión|[viajar] en avión|坐飞机旅行|un billete de [avión]|一张机票
+el avión|[viajar] en avión|坐飞机旅行|un [billete] de avión|一张机票
 la estación|la estación de [tren]|火车站|la estación de [metro]|地铁站
 la calle|[cruzar] la calle|过马路|una calle [tranquila]|一条安静的街
 la ciudad|una ciudad [grande]|一座大城市|el [centro] de la ciudad|市中心
@@ -132,10 +132,10 @@ lejos|lejos de [casa]|离家很远|[muy] lejos|很远
 con|café con [leche]|牛奶咖啡|con mis [amigos]|和我的朋友们一起
 sin|sin [azúcar]|不加糖|sin [dinero]|没有钱
 muy|muy [bien]|很好|muy [grande]|很大
-feliz|feliz [cumpleaños]|生日快乐|una familia [feliz]|一个幸福的家庭
+feliz|feliz [cumpleaños]|生日快乐|una [familia] feliz|一个幸福的家庭
 cansado|[muy] cansado|很累|cansado de [trabajar]|工作累了
-el tiempo|hace buen [tiempo]|天气好|[tener] tiempo|有时间
-el sol|[tomar] el sol|晒太阳|gafas de [sol]|太阳镜
+el tiempo|hace [buen] tiempo|天气好|[tener] tiempo|有时间
+el sol|[tomar] el sol|晒太阳|[gafas] de sol|太阳镜
 llover|llover [mucho]|下大雨
 el frío|[hace] frío|天气冷|[tener] frío|觉得冷
 el calor|[hace] calor|天气热|[mucho] calor|很热

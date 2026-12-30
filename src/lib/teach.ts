@@ -72,13 +72,17 @@ const NAMES: Record<string, string> = { 大卫: 'Dàwèi', 安娜: 'Ānnà', 李
 const EXTRA: Record<string, string> = { 没: 'méi', 话: 'huà', 北京: 'Běijīng', 英语: 'Yīngyǔ', 小猫: 'xiǎomāo', 小狗: 'xiǎogǒu', 您好: 'nín hǎo',
   瓶: 'píng', 杯: 'bēi', 盒: 'hé', 人们: 'rénmen', 年轻人: 'niánqīngrén', 来说: 'láishuō', 长大: 'zhǎngdà', 还给: 'huángěi', 分之: 'fēn zhī', 百分之: 'bǎi fēn zhī',
   来不了: 'lái bùliǎo', 去不了: 'qù bùliǎo', 吃不了: 'chī bùliǎo', 拿不了: 'ná bùliǎo', 受得了: 'shòu déliǎo', 走过: 'zǒuguò', 回到: 'huídào', 想家: 'xiǎng jiā', 钱包: 'qiánbāo',
-  抽烟: 'chōuyān', 班长: 'bānzhǎng', 上海: 'Shànghǎi', 王: 'Wáng' };
-const fourthTone = (w: string) => /^[^aeiouüāáǎēéěīíǐōóǒūúǔǖǘǚ]*[aeiouü]*[àèìòùǜ]/.test(BY[w]?.p ?? '');
+  抽烟: 'chōuyān', 班长: 'bānzhǎng', 上海: 'Shànghǎi', 王: 'Wáng', 李: 'Lǐ', 妈: 'mā', 房: 'fáng', 袋: 'dài',
+  想到: 'xiǎngdào', 想起: 'xiǎngqǐ', 用不着: 'yòngbuzháo', 为的是: 'wèi de shì', 要不然: 'yàobùrán', 不见不散: 'bújiàn-búsàn', 没日没夜: 'méirì-méiyè', 大大小小: 'dàdà-xiǎoxiǎo',
+  还好: 'háihǎo', 下雪: 'xiàxuě', 天天: 'tiāntiān', 型: 'xíng', 吉他: 'jítā', 金色: 'jīnsè', 轻轻: 'qīngqīng', 西班牙语: 'Xībānyáyǔ', 国外: 'guówài', 睡着: 'shuìzháo', 早起: 'zǎoqǐ', 那天: 'nà tiān', 春节: 'Chūnjié', 中国人: 'Zhōngguórén', 不少: 'bùshǎo', 记住: 'jìzhù', 抓住: 'zhuāzhù',
+  火车站: 'huǒchēzhàn', 考上: 'kǎoshàng', 开门: 'kāimén', 出汗: 'chūhàn', 有人: 'yǒurén', 单词: 'dāncí', 想要: 'xiǎngyào', 对门: 'duìmén', 画儿: 'huàr', 白费: 'báifèi', 不停: 'bùtíng', 一路: 'yílù', 海水: 'hǎishuǐ' };
+const fourthTone = (w: string) => /^[^aeiouüāáǎēéěīíǐōóǒūúǔǖǘǚ]*[aeiouü]*[àèìòùǜ]/.test(BY[w]?.p ?? EXTRA[w] ?? '');
 /** 一 before a measure word: yí or yì. */
 export const oneBefore = (next: string) => (next === '个' || fourthTone(next) ? 'yí' : 'yì');
-/** Words that make a 一 before them change its tone. */
-const UNITS_OF = [...'个件本口百千块些次条位间名只家包万天年张双层封页辆节所段头句碗盘遍声场顿趟棵台幅盒杯群朵颗匹架支根批副串滴枝扇番份种把边瓶座首', '方面'];
+/** Before these 一 keeps its tone: numbers, dates and floors. */
+const COUNTED = [...'零一二三四五六七八九月号日楼级', '年级', '点钟'];
 const TWICE = '看听说走问写想试找等坐尝谈聊读用玩';
+const SUBJECT = ['我', '你', '您', '他', '她', '它', '我们', '你们', '他们', '她们', '咱们', '居然', '也', '还', '都', '就', '总'];
 /** 不 and 一 change their tone before other words. Not in dates and numbers like 一号, 十一 and 第一次. */
 function spoken(w: string, next = '', prev = '') {
   const fourth = fourthTone(next);
@@ -88,7 +92,15 @@ function spoken(w: string, next = '', prev = '') {
   // 只 is zhī after a number or 这, and zhǐ (only) elsewhere.
   if (w === '只' && prev && !'一两二三四五六七八九十几这那每半哪'.includes(prev)) return 'zhǐ';
   if (w === '不' && fourth) return 'bú';
-  if (w === '一' && prev !== '第' && prev !== '十' && UNITS_OF.includes(next)) return oneBefore(next);
+  if (w === '一' && (BY[next] || EXTRA[next]) && !COUNTED.includes(next) && !['第', '分之', '百分之', '星期', '周', '初', ...'零一二三四五六七八九十'].includes(prev)) return oneBefore(next);
+  // Words with two readings.
+  if (w === '地' && ('上里'.includes(next || '-') || prev === '空')) return 'dì';
+  if (w === '得' && (next === '了' || next === '到') && !!prev && SUBJECT.includes(prev)) return 'dé';
+  if (w === '得' && SUBJECT.includes(prev)) return 'děi';
+  if (w === '种' && !'一两二三四五六七八九十几这那每各哪多半'.includes(prev || '-')) return 'zhòng';
+  if (w === '过' && ('河得'.includes(next || '-') || (!!MARKS[prev] && next !== '了'))) return 'guò';
+  if (w === '着' && prev === '不') return 'zháo';
+  if (w === '长' && next === '得') return 'zhǎng';
   return undefined;
 }
 /** Pinyin of one word before the next one. Empty when it is not in the word list. */
@@ -99,9 +111,9 @@ export function pinyin(s: string) {
   let out = '', cap = true, open = false; // open: right after an opening quotation mark, so no space
   const words = s.split(' ');
   for (const [i, w] of words.entries()) {
-    if (w === '“' || w === '《') { out += (out ? ' ' : '') + (w === '“' ? '“' : '«'); open = true; if (w === '“') cap = true; continue; }
+    if (w === '“' || w === '《') { out += (out ? ' ' : '') + (w === '“' ? '“' : '«'); open = true; if (w === '“' && (!i || MARKS[words[i - 1]])) cap = true; continue; }
     if (w === '”' || w === '》') { out += w === '”' ? '”' : '»'; continue; }
-    if (MARKS[w]) { out += MARKS[w]; if ('。？！'.includes(w)) cap = true; continue; }
+    if (MARKS[w]) { out += (MARKS[w] === '…' && /[?!]$/.test(out) ? ' ' : '') + MARKS[w]; if ('。？！'.includes(w)) cap = true; continue; }
     const p = wordPinyin(w, words[i + 1], words[i - 1]) || w;
     out += (out && !open ? ' ' : '') + (cap ? p[0].toUpperCase() + p.slice(1) : p);
     cap = open = false;

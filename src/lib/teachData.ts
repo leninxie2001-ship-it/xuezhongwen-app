@@ -14488,6 +14488,9856 @@ export const TEACH: Record<string, Stage[]> = {
    ]
   }
  ],
+ "zh-5": [
+  {
+   "units": 10,
+   "title": [
+    "家里的猴子",
+    "The monkey next door",
+    "El mono del vecino"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "高兴 得 跳 起来",
+      "得 + a whole phrase",
+      "得 + una frase entera"
+     ],
+     "text": [
+      "After 得 there can be a verb phrase or even a sentence that shows how far it goes: 高兴得跳起来 = so happy that one jumps, 笑得肚子疼 = laugh until one's stomach hurts. No 很 before the adjective.",
+      "Después de 得 puede ir un verbo con su complemento o incluso una frase que muestra hasta qué punto: 高兴得跳起来 = tan contento que salta, 笑得肚子疼 = reír hasta que duele la barriga. Sin 很 delante del adjetivo."
+     ],
+     "ex": [
+      {
+       "s": "听 到 这个 消息 ， 她 高兴 得 跳 了 起来 。",
+       "m": [
+        "When she heard the news she was so happy that she jumped.",
+        "Al oír la noticia se puso tan contenta que saltó."
+       ]
+      },
+      {
+       "s": "他 累 得 一 句 话 也 不 想 说 。",
+       "m": [
+        "He is so tired that he doesn't want to say a word.",
+        "Está tan cansado que no quiere decir ni una palabra."
+       ]
+      },
+      {
+       "s": "外面 吵 得 我 没有 办法 睡觉 。",
+       "m": [
+        "It's so noisy outside that I can't sleep.",
+        "Hay tanto ruido fuera que no puedo dormir."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 紧张 ____ 手 都 出汗 了 。",
+       "opts": [
+        "得",
+        "的",
+        "地"
+       ],
+       "m": [
+        "He was so nervous that his hands were sweating.",
+        "Estaba tan nervioso que le sudaban las manos."
+       ]
+      },
+      {
+       "s": "妹妹 感动 得 ____ 。",
+       "opts": [
+        "哭 了 起来",
+        "很 哭",
+        "哭 很 多"
+       ],
+       "m": [
+        "My sister was so moved that she started crying.",
+        "Mi hermana se emocionó tanto que se echó a llorar."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 忙 得 没有 时间 吃 饭 。",
+      "m": [
+       "I'm so busy that I have no time to eat.",
+       "Estoy tan ocupado que no tengo tiempo de comer."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "果然",
+      "果然: just as expected",
+      "果然: tal como se esperaba"
+     ],
+     "text": [
+      "果然 (guǒrán) goes before the verb and says that what somebody said or guessed turned out to be true. The opposite is 居然 or 竟然, for something you did not expect.",
+      "果然 (guǒrán) va antes del verbo y dice que lo que alguien dijo o supuso resultó cierto. Lo contrario es 居然 o 竟然, para lo que no se esperaba."
+     ],
+     "ex": [
+      {
+       "s": "他 说 会 下雨 ， 下午 果然 下 了 。",
+       "m": [
+        "He said it would rain, and sure enough it did in the afternoon.",
+        "Dijo que llovería y, en efecto, llovió por la tarde."
+       ]
+      },
+      {
+       "s": "大家 都 说 这 家 店 好吃 ， 我 去 了 一 次 ， 果然 不错 。",
+       "m": [
+        "Everyone says this place is good. I went once, and indeed it was.",
+        "Todos dicen que aquí se come bien. Fui una vez y, efectivamente, está muy bien."
+       ]
+      },
+      {
+       "s": "我 猜 他 不 会 同意 ， 果然 他 拒绝 了 。",
+       "m": [
+        "I guessed he wouldn't agree, and sure enough he refused.",
+        "Supuse que no aceptaría y, en efecto, se negó."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "天气 预报 说 今天 有 雪 ， 早上 起来 一 看 ， ____ 下 了 。",
+       "opts": [
+        "果然",
+        "竟然 没",
+        "如何"
+       ],
+       "m": [
+        "The forecast said snow, and when I looked this morning, sure enough it had snowed.",
+        "El pronóstico decía nieve y, al mirar por la mañana, efectivamente había nevado."
+       ]
+      },
+      {
+       "s": "老师 说 这 道 题 会 考 ， 考试 的 时候 ____ 有 。",
+       "opts": [
+        "果然",
+        "根本",
+        "所"
+       ],
+       "m": [
+        "The teacher said this question would come up, and sure enough it did.",
+        "El profesor dijo que saldría esta pregunta y, en efecto, salió."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 果然 没有 骗 我 。",
+      "m": [
+       "He really hadn't lied to me, just as I thought.",
+       "Tal como pensaba, no me había mentido."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "把 门 一 关",
+      "一 + verb: one quick action",
+      "一 + verbo: una acción rápida"
+     ],
+     "text": [
+      "一 right before a verb shows a short, sudden action, and something follows at once: 他把门一关就走了 = he shut the door and was gone. You often meet it with 把 and with 看, 听, 想.",
+      "一 justo antes de un verbo muestra una acción corta y repentina, y enseguida pasa algo: 他把门一关就走了 = cerró la puerta y se fue. Es frecuente con 把 y con 看, 听, 想."
+     ],
+     "ex": [
+      {
+       "s": "他 把 包 一 放 就 出去 了 。",
+       "m": [
+        "He dropped his bag and went out.",
+        "Dejó la bolsa y salió."
+       ]
+      },
+      {
+       "s": "我 打开 门 一 看 ， 外面 没有 人 。",
+       "m": [
+        "I opened the door and looked: there was nobody outside.",
+        "Abrí la puerta, miré y no había nadie."
+       ]
+      },
+      {
+       "s": "她 把 头 一 低 ， 什么 也 不 说 。",
+       "m": [
+        "She lowered her head and said nothing.",
+        "Bajó la cabeza y no dijo nada."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 把 书 ____ 合 ， 不 看 了 。",
+       "opts": [
+        "一",
+        "就",
+        "再"
+       ],
+       "m": [
+        "He snapped the book shut and stopped reading.",
+        "Cerró el libro de golpe y dejó de leer."
+       ]
+      },
+      {
+       "s": "我 仔细 一 ____ ， 原来 是 我 错 了 。",
+       "opts": [
+        "想",
+        "想 过",
+        "想 着"
+       ],
+       "m": [
+        "I thought about it carefully, and it turned out that I was wrong.",
+        "Lo pensé bien y resulta que el equivocado era yo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 把 手机 一 关 就 睡 了 。",
+      "m": [
+       "He switched off his phone and went to sleep.",
+       "Apagó el teléfono y se durmió."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "聪明的猴子",
+      "The clever monkey",
+      "El mono listo"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "从前 ， 有 一 位 老人 在 山 下 卖 帽子 。",
+       "m": [
+        "Once there was an old man who sold hats at the foot of a mountain.",
+        "Había una vez un anciano que vendía sombreros al pie de una montaña."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "有 一 天 他 累 了 ， 就 把 帽子 往 地 上 一 放 ， 在 树 下 睡着 了 。",
+       "m": [
+        "One day he was tired. He put the hats down and fell asleep under a tree.",
+        "Un día estaba cansado, dejó los sombreros en el suelo y se durmió bajo un árbol."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "醒 来 一 看 ， 帽子 都 不见 了 ！ 他 急 得 到处 找 。",
+       "m": [
+        "When he woke up, all the hats were gone! He was so worried that he looked everywhere.",
+        "Al despertar, ¡no había ningún sombrero! Se angustió tanto que los buscó por todas partes."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "原来 ， 帽子 被 一 群 猴子 拿 走 了 。 它们 坐 在 树 上 ， 每 只 都 戴 着 一 个 。",
+       "m": [
+        "A group of monkeys had taken them. They were sitting in the tree, each wearing one.",
+        "Resulta que se los había llevado un grupo de monos. Estaban en el árbol, cada uno con un sombrero puesto."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "老人 想起 猴子 喜欢 学 人 ， 就 把 自己 的 帽子 往 地 上 一 扔 。",
+       "m": [
+        "The old man remembered that monkeys like to copy people, so he threw his own hat on the ground.",
+        "El anciano recordó que a los monos les gusta imitar a la gente y tiró su propio sombrero al suelo."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "果然 ， 猴子 们 也 都 把 帽子 扔 了 下来 。 老人 高兴 得 笑 了 起来 。",
+       "m": [
+        "Sure enough, the monkeys threw down their hats too. The old man was so happy that he burst out laughing.",
+        "En efecto, los monos también tiraron los suyos. El anciano se alegró tanto que se echó a reír."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Where were the hats?",
+        "¿Dónde estaban los sombreros?"
+       ],
+       "opts": [
+        [
+         "On the monkeys' heads",
+         "In a shop",
+         "Under the tree"
+        ],
+        [
+         "En la cabeza de los monos",
+         "En una tienda",
+         "Debajo del árbol"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How did the old man get them back?",
+        "¿Cómo los recuperó?"
+       ],
+       "opts": [
+        [
+         "He threw down his own hat",
+         "He climbed the tree",
+         "He gave them food"
+        ],
+        [
+         "Tiró su propio sombrero",
+         "Subió al árbol",
+         "Les dio comida"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "过去的事",
+    "Things of the past",
+    "Cosas del pasado"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "曾经",
+      "曾经: once, in the past",
+      "曾经: una vez, en el pasado"
+     ],
+     "text": [
+      "曾经 (céngjīng) goes before the verb and speaks of something that was so in the past and is over now. The verb usually takes 过 or 了. The negative is 没有 … 过 or, in writing, 不曾.",
+      "曾经 (céngjīng) va antes del verbo y habla de algo que fue así en el pasado y ya terminó. El verbo suele llevar 过 o 了. La negación es 没有 … 过 o, por escrito, 不曾."
+     ],
+     "ex": [
+      {
+       "s": "我 曾经 在 上海 住 过 两 年 。",
+       "m": [
+        "I once lived in Shanghai for two years.",
+        "Una vez viví dos años en Shanghái."
+       ]
+      },
+      {
+       "s": "他们 曾经 是 很 好 的 朋友 。",
+       "m": [
+        "They were once very good friends.",
+        "En otro tiempo fueron muy buenos amigos."
+       ]
+      },
+      {
+       "s": "这里 曾经 发生 过 一 件 大 事 。",
+       "m": [
+        "Something important once happened here.",
+        "Aquí ocurrió una vez algo importante."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "爷爷 ____ 当 过 老师 。",
+       "opts": [
+        "曾经",
+        "正在",
+        "如何"
+       ],
+       "m": [
+        "Grandpa was once a teacher.",
+        "El abuelo fue profesor en otro tiempo."
+       ]
+      },
+      {
+       "s": "我 曾经 学 ____ 三 年 法律 。",
+       "opts": [
+        "过",
+        "着",
+        "起来"
+       ],
+       "m": [
+        "I once studied law for three years.",
+        "Una vez estudié Derecho tres años."
+       ]
+      }
+     ],
+     "order": {
+      "s": "她 曾经 参加 过 国际 比赛 。",
+      "m": [
+       "She once took part in an international competition.",
+       "Una vez participó en una competición internacional."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "根本 不 …",
+      "根本: not at all",
+      "根本: en absoluto"
+     ],
+     "text": [
+      "根本 (gēnběn) before 不 or 没 makes the negative total: 我根本不认识他 = I don't know him at all. 完全 can also go with positive sentences; 根本 as an adverb is almost always negative.",
+      "根本 (gēnběn) delante de 不 o 没 hace total la negación: 我根本不认识他 = no lo conozco en absoluto. 完全 también va en frases afirmativas; 根本, como adverbio, casi siempre es negativo."
+     ],
+     "ex": [
+      {
+       "s": "我 根本 不 认识 他 。",
+       "m": [
+        "I don't know him at all.",
+        "No lo conozco en absoluto."
+       ]
+      },
+      {
+       "s": "他 根本 没 听 我 说话 。",
+       "m": [
+        "He wasn't listening to me at all.",
+        "No me estaba escuchando en absoluto."
+       ]
+      },
+      {
+       "s": "这个 问题 根本 不 存在 。",
+       "m": [
+        "This problem doesn't exist at all.",
+        "Este problema no existe en absoluto."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "你 ____ 不 明白 我 的 意思 。",
+       "opts": [
+        "根本",
+        "曾经",
+        "似乎 也"
+       ],
+       "m": [
+        "You don't understand what I mean at all.",
+        "No entiendes en absoluto lo que quiero decir."
+       ]
+      },
+      {
+       "s": "我 说 了 半 天 ， 他 根本 ____ 听 。",
+       "opts": [
+        "没",
+        "有",
+        "得"
+       ],
+       "m": [
+        "I talked for ages, but he wasn't listening at all.",
+        "Hablé un buen rato, pero no me escuchó para nada."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 根本 不 知道 这 件 事 。",
+      "m": [
+       "He doesn't know about this at all.",
+       "No sabe nada de esto."
+      ],
+      "also": [
+       "这 件 事 他 根本 不 知道 。"
+      ]
+     }
+    },
+    {
+     "title": [
+      "如此 ， 以及 ， 便",
+      "如此, 以及, 便: words of written Chinese",
+      "如此, 以及, 便: palabras del chino escrito"
+     ],
+     "text": [
+      "In books and news you meet other words for things you know: 如此 = 这么, 以及 = 和 (the last item is often less important), 便 = 就, 如何 = 怎么, 同 = 和, 与 = 和.",
+      "En libros y noticias verás otras palabras para lo que ya conoces: 如此 = 这么, 以及 = 和 (lo último suele ser menos importante), 便 = 就, 如何 = 怎么, 同 y 与 = 和."
+     ],
+     "ex": [
+      {
+       "s": "没 想到 事情 会 如此 简单 。",
+       "m": [
+        "I didn't expect it to be so simple.",
+        "No esperaba que fuera tan sencillo."
+       ]
+      },
+      {
+       "s": "老师 、 学生 以及 他们 的 家长 都 来 了 。",
+       "m": [
+        "The teachers, the students and their parents all came.",
+        "Vinieron los profesores, los alumnos y también sus padres."
+       ]
+      },
+      {
+       "s": "他 说 完 便 走 了 。",
+       "m": [
+        "He finished speaking and left.",
+        "Terminó de hablar y se fue."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "请 填写 您 的 姓名 、 地址 ____ 电话 。",
+       "opts": [
+        "以及",
+        "便",
+        "如此"
+       ],
+       "m": [
+        "Please write down your name, address and telephone number.",
+        "Escriba su nombre, dirección y teléfono."
+       ]
+      },
+      {
+       "s": "我们 应该 ____ 解决 这个 问题 ？",
+       "opts": [
+        "如何",
+        "以及",
+        "如此 的"
+       ],
+       "m": [
+        "How should we solve this problem?",
+        "¿Cómo deberíamos resolver este problema?"
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 看 了 一 眼 便 明白 了 。",
+      "m": [
+       "He took one look and understood.",
+       "Echó un vistazo y lo entendió."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "老照片",
+      "The old photo",
+      "La foto antigua"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "收拾 房间 的 时候 ， 我 在 箱子 里 发现 了 一 张 老 照片 。",
+       "m": [
+        "When I was tidying up, I found an old photo in a box.",
+        "Ordenando la habitación encontré una foto antigua en una caja."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "照片 上 有 一 个 年轻人 ， 长 得 很 帅 ， 似乎 在 哪里 见 过 。",
+       "m": [
+        "It shows a handsome young man. I seemed to have seen him somewhere.",
+        "En ella hay un joven muy guapo. Me parecía haberlo visto en alguna parte."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 拿 着 照片 去 问 奶奶 ， 她 看 了 一 眼 ， 便 笑 了 ： “ 这 是 你 爷爷 啊 ！ ”",
+       "m": [
+        "I took it to Grandma. She took one look and smiled: “That's your grandfather!”",
+        "Se la llevé a mi abuela. Echó un vistazo y sonrió: «¡Es tu abuelo!»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 根本 没 想到 ， 爷爷 曾经 如此 帅 ！",
+       "m": [
+        "I had never imagined that Grandpa was once so handsome!",
+        "¡Jamás habría imaginado que mi abuelo fue tan guapo!"
+       ]
+      },
+      {
+       "who": "N",
+       "s": "奶奶 说 ， 爷爷 年轻 时 曾经 在 山区 工作 过 五 年 ， 给 她 写 了 二 百 多 封 信 。",
+       "m": [
+        "Grandma said that as a young man he had worked in the mountains for five years and written her over two hundred letters.",
+        "La abuela contó que de joven trabajó cinco años en la montaña y que le escribió más de doscientas cartas."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "那些 信 ， 她 到 现在 还 保存 着 。",
+       "m": [
+        "She still keeps those letters today.",
+        "Todavía hoy guarda esas cartas."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Who is in the photo?",
+        "¿Quién aparece en la foto?"
+       ],
+       "opts": [
+        [
+         "The grandfather",
+         "An uncle",
+         "A stranger"
+        ],
+        [
+         "El abuelo",
+         "Un tío",
+         "Un desconocido"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What does Grandma still keep?",
+        "¿Qué guarda todavía la abuela?"
+       ],
+       "opts": [
+        [
+         "The letters",
+         "The watch",
+         "The camera"
+        ],
+        [
+         "Las cartas",
+         "El reloj",
+         "La cámara"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "勇气",
+    "Courage",
+    "Valor"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "一旦 … 就 …",
+      "一旦 … 就 …: once",
+      "一旦 … 就 …: una vez que"
+     ],
+     "text": [
+      "一旦 (yídàn) speaks of something that may happen one day and would change everything; 就 or 便 gives the result: 一旦决定，就不能改 = once decided, it can't be changed.",
+      "一旦 (yídàn) habla de algo que puede ocurrir un día y lo cambiaría todo; 就 o 便 da el resultado: 一旦决定，就不能改 = una vez decidido, no se puede cambiar."
+     ],
+     "ex": [
+      {
+       "s": "一旦 开始 ， 就 不要 放弃 。",
+       "m": [
+        "Once you've started, don't give up.",
+        "Una vez que empieces, no te rindas."
+       ]
+      },
+      {
+       "s": "一旦 发现 问题 ， 请 马上 告诉 我 。",
+       "m": [
+        "As soon as you find a problem, tell me at once.",
+        "En cuanto descubras un problema, dímelo enseguida."
+       ]
+      },
+      {
+       "s": "习惯 一旦 形成 ， 就 很 难 改变 。",
+       "m": [
+        "Once a habit has formed, it's hard to change.",
+        "Una vez que se forma un hábito, es difícil cambiarlo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ 你 答应 了 ， 就 必须 做 到 。",
+       "opts": [
+        "一旦",
+        "曾经",
+        "显然"
+       ],
+       "m": [
+        "Once you've promised, you must do it.",
+        "Una vez que lo prometes, tienes que cumplirlo."
+       ]
+      },
+      {
+       "s": "一旦 错过 这 次 机会 ， ____ 没有 第 二 次 了 。",
+       "opts": [
+        "就",
+        "却",
+        "才"
+       ],
+       "m": [
+        "Once you miss this chance, there won't be another.",
+        "Una vez que pierdas esta oportunidad, no habrá otra."
+       ]
+      }
+     ],
+     "order": {
+      "s": "一旦 有 消息 我 就 通知 你 。",
+      "m": [
+       "As soon as there's news I'll let you know.",
+       "En cuanto haya noticias te aviso."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "居然",
+      "居然: of all things",
+      "居然: ¡quién lo diría!"
+     ],
+     "text": [
+      "居然 (jūrán) means the same as 竟然: the speaker is surprised. It goes before the verb and works for good and bad surprises. It is a little more common in speech.",
+      "居然 (jūrán) significa lo mismo que 竟然: quien habla se sorprende. Va antes del verbo y sirve para sorpresas buenas y malas. Es algo más frecuente al hablar."
+     ],
+     "ex": [
+      {
+       "s": "他 居然 一 个 人 完成 了 所有 工作 。",
+       "m": [
+        "He actually finished all the work by himself.",
+        "¡Terminó todo el trabajo él solo!"
+       ]
+      },
+      {
+       "s": "你 居然 不 知道 他 是 谁 ？",
+       "m": [
+        "You really don't know who he is?",
+        "¿De verdad no sabes quién es?"
+       ]
+      },
+      {
+       "s": "十 年 没 见 ， 她 居然 还 记得 我 的 名字 。",
+       "m": [
+        "After ten years she actually still remembered my name.",
+        "Después de diez años, ¡todavía recordaba mi nombre!"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这么 重要 的 事 ， 你 ____ 忘 了 ！",
+       "opts": [
+        "居然",
+        "果然",
+        "一旦"
+       ],
+       "m": [
+        "How could you forget something so important!",
+        "¡Cómo pudiste olvidar algo tan importante!"
+       ]
+      },
+      {
+       "s": "他 只 学 了 三 个 月 ， 居然 说 得 ____ 。",
+       "opts": [
+        "这么 好",
+        "不 好",
+        "很 差"
+       ],
+       "m": [
+        "He studied only three months, and yet he speaks so well.",
+        "Solo estudió tres meses y habla así de bien."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他们 居然 赢 了 冠军 队 。",
+      "m": [
+       "They actually beat the champions.",
+       "¡Le ganaron al equipo campeón!"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "的确 ， 显然",
+      "的确, 显然: indeed, obviously",
+      "的确, 显然: en efecto, evidentemente"
+     ],
+     "text": [
+      "的确 (díquè) agrees that something is true: 他的确很努力. 显然 (xiǎnrán) says that anyone can see it: 他显然没准备好. 相当 (xiāngdāng) = rather, quite. All go before the verb or adjective.",
+      "的确 (díquè) confirma que algo es cierto: 他的确很努力. 显然 (xiǎnrán) dice que salta a la vista: 他显然没准备好. 相当 (xiāngdāng) = bastante. Todos van antes del verbo o adjetivo."
+     ],
+     "ex": [
+      {
+       "s": "你 说 得 对 ， 这 件 事 的确 很 难 。",
+       "m": [
+        "You're right, this is indeed hard.",
+        "Tienes razón, esto es realmente difícil."
+       ]
+      },
+      {
+       "s": "他 不 说话 ， 显然 是 生气 了 。",
+       "m": [
+        "He isn't talking. He's obviously angry.",
+        "No habla; evidentemente, está enfadado."
+       ]
+      },
+      {
+       "s": "她 的 汉语 水平 相当 高 。",
+       "m": [
+        "Her Chinese is quite advanced.",
+        "Su nivel de chino es bastante alto."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 连 题目 都 没 看 懂 ， ____ 没有 复习 。",
+       "opts": [
+        "显然",
+        "的确 是",
+        "居然 会"
+       ],
+       "m": [
+        "He didn't even understand the questions, so he obviously hadn't revised.",
+        "Ni siquiera entendió las preguntas; evidentemente no había repasado."
+       ]
+      },
+      {
+       "s": "我 以前 不 相信 ， 现在 看 ， 他 说 的 ____ 是 真 的 。",
+       "opts": [
+        "的确",
+        "未来",
+        "其"
+       ],
+       "m": [
+        "I didn't believe it before, but what he said is indeed true.",
+        "Antes no lo creía, pero lo que dijo es realmente cierto."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 显然 不 想 回答 这个 问题 。",
+      "m": [
+       "He obviously doesn't want to answer this question.",
+       "Evidentemente no quiere responder a esta pregunta."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "第一次演讲",
+      "My first speech",
+      "Mi primer discurso"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "你 居然 报名 参加 了 演讲 比赛 ？ 你 平时 连 上课 回答 问题 都 害怕 ！",
+       "m": [
+        "You actually signed up for the speech contest? You're usually afraid even to answer in class!",
+        "¿De verdad te apuntaste al concurso de oratoria? ¡Si hasta te da miedo responder en clase!"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "的确 ， 我 现在 就 后悔 了 。 可是 一旦 报名 ， 就 不 能 取消 。",
+       "m": [
+        "True, and I'm already sorry. But once you've signed up, you can't cancel.",
+        "Es verdad, y ya me arrepiento. Pero una vez que te apuntas, no se puede cancelar."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "别 怕 。 你 准备 得 怎么样 了 ？",
+       "m": [
+        "Don't be afraid. How is your preparation going?",
+        "No tengas miedo. ¿Cómo llevas la preparación?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "内容 我 都 记住 了 ， 但是 一 看见 很 多 人 ， 我 就 紧张 得 说 不 出 话 。",
+       "m": [
+        "I know it all by heart, but as soon as I see a lot of people I get so nervous that I can't speak.",
+        "Me lo sé todo, pero en cuanto veo a mucha gente me pongo tan nervioso que no me sale la voz."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "那 你 先 对 着 我 说 ， 明天 我 再 叫 几 个 朋友 来 听 。",
+       "m": [
+        "Then say it to me first, and tomorrow I'll get some friends to come and listen.",
+        "Entonces dímelo primero a mí, y mañana traigo a unos amigos a escucharte."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "好 主意 ！ 听众 一 天 比 一 天 多 ， 我 就 不 怕 了 。",
+       "m": [
+        "Good idea! If the audience grows day by day, I won't be afraid.",
+        "¡Buena idea! Si el público crece día a día, dejaré de tener miedo."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What is B afraid of?",
+        "¿De qué tiene miedo B?"
+       ],
+       "opts": [
+        [
+         "Speaking in front of many people",
+         "Forgetting the text",
+         "Losing the contest"
+        ],
+        [
+         "De hablar ante mucha gente",
+         "De olvidar el texto",
+         "De perder el concurso"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What is A's plan?",
+        "¿Cuál es el plan de A?"
+       ],
+       "opts": [
+        [
+         "More listeners step by step",
+         "Cancelling the contest",
+         "Writing a new speech"
+        ],
+        [
+         "Aumentar el público poco a poco",
+         "Cancelar el concurso",
+         "Escribir otro discurso"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "时间的压力",
+    "Against the clock",
+    "Contra el reloj"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "立刻 ， 早已 ， 即将",
+      "立刻, 早已, 即将: when exactly",
+      "立刻, 早已, 即将: cuándo exactamente"
+     ],
+     "text": [
+      "立刻 (lìkè) = at once, a stronger 马上. 早已 (zǎoyǐ) = long since: 他早已离开. 即将 (jíjiāng) = soon, in formal language: 火车即将到站. 渐渐 (jiànjiàn) = gradually. All stand before the verb.",
+      "立刻 (lìkè) = en el acto, un 马上 más fuerte. 早已 (zǎoyǐ) = hace ya mucho: 他早已离开. 即将 (jíjiāng) = en breve, en lengua formal: 火车即将到站. 渐渐 (jiànjiàn) = poco a poco. Todos van antes del verbo."
+     ],
+     "ex": [
+      {
+       "s": "接 到 电话 ， 他 立刻 出发 了 。",
+       "m": [
+        "He set out as soon as he got the call.",
+        "En cuanto recibió la llamada, salió."
+       ]
+      },
+      {
+       "s": "等 我 到 的 时候 ， 他们 早已 离开 了 。",
+       "m": [
+        "By the time I got there they had long since left.",
+        "Cuando llegué, ya hacía mucho que se habían ido."
+       ]
+      },
+      {
+       "s": "比赛 即将 开始 ， 请 大家 坐 好 。",
+       "m": [
+        "The match is about to begin, please take your seats.",
+        "El partido está a punto de empezar, tomen asiento."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "孩子 一 看见 妈妈 ， ____ 跑 了 过去 。",
+       "opts": [
+        "立刻",
+        "即将",
+        "早晚"
+       ],
+       "m": [
+        "As soon as the child saw its mother, it ran to her.",
+        "En cuanto el niño vio a su madre, corrió hacia ella."
+       ]
+      },
+      {
+       "s": "那 件 事 我 ____ 忘 了 。",
+       "opts": [
+        "早已",
+        "即将",
+        "尽快"
+       ],
+       "m": [
+        "I forgot about that long ago.",
+        "Hace ya mucho que lo olvidé."
+       ]
+      }
+     ],
+     "order": {
+      "s": "飞机 即将 起飞 。",
+      "m": [
+       "The plane is about to take off.",
+       "El avión está a punto de despegar."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "简直 ， 反正",
+      "简直, 反正: really; anyway",
+      "简直, 反正: realmente; de todos modos"
+     ],
+     "text": [
+      "简直 (jiǎnzhí) exaggerates: 简直像画一样 = it's really like a painting. 反正 (fǎnzhèng) = anyway, whatever happens the result is the same; it often stands before the subject: 反正我不去.",
+      "简直 (jiǎnzhí) exagera: 简直像画一样 = es realmente como un cuadro. 反正 (fǎnzhèng) = de todos modos, pase lo que pase el resultado es igual; suele ir antes del sujeto: 反正我不去."
+     ],
+     "ex": [
+      {
+       "s": "这里 的 风景 简直 像 画 一样 。",
+       "m": [
+        "The scenery here is really like a painting.",
+        "El paisaje es realmente como un cuadro."
+       ]
+      },
+      {
+       "s": "今天 热 得 简直 受不了 。",
+       "m": [
+        "Today it's so hot, it's simply unbearable.",
+        "Hoy hace un calor sencillamente insoportable."
+       ]
+      },
+      {
+       "s": "你 别 急 ， 反正 还 有 时间 。",
+       "m": [
+        "Don't hurry, there's time anyway.",
+        "No te apures, de todos modos hay tiempo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "你 去 不 去 都 行 ， ____ 我 要 去 。",
+       "opts": [
+        "反正",
+        "简直",
+        "果然"
+       ],
+       "m": [
+        "Go or don't go, I'm going anyway.",
+        "Ve o no vayas, yo voy de todos modos."
+       ]
+      },
+      {
+       "s": "她 唱 得 太 好 了 ， ____ 跟 明星 一样 ！",
+       "opts": [
+        "简直",
+        "反正",
+        "早已"
+       ],
+       "m": [
+        "She sings so well, simply like a star!",
+        "Canta tan bien que parece realmente una estrella."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 说 的 简直 不 是 人 话 。",
+      "m": [
+       "What he says simply isn't decent.",
+       "Lo que dice es sencillamente una barbaridad."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "… ， 不然 …",
+      "不然, 要不然: or else",
+      "不然, 要不然: si no"
+     ],
+     "text": [
+      "不然 (bùrán), 要不然 and 要不 are the spoken forms of 否则: 快走吧，不然就晚了. They can also offer another way: 要不我们明天去吧 = or shall we go tomorrow?",
+      "不然 (bùrán), 要不然 y 要不 son las formas habladas de 否则: 快走吧，不然就晚了. También ofrecen otra opción: 要不我们明天去吧 = ¿o vamos mañana?"
+     ],
+     "ex": [
+      {
+       "s": "快 走 吧 ， 不然 就 来不及 了 。",
+       "m": [
+        "Let's hurry, or we'll be too late.",
+        "Vámonos ya, si no, no llegamos."
+       ]
+      },
+      {
+       "s": "你 得 告诉 她 ， 不然 她 会 担心 的 。",
+       "m": [
+        "You must tell her, or she'll worry.",
+        "Tienes que decírselo, si no se preocupará."
+       ]
+      },
+      {
+       "s": "今天 太 晚 了 ， 要不 我们 明天 再 去 吧 。",
+       "m": [
+        "It's too late today. Shall we go tomorrow instead?",
+        "Hoy es muy tarde. ¿Y si vamos mañana?"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "你 把 闹钟 打开 ， ____ 明天 起 不 来 。",
+       "opts": [
+        "不然",
+        "反正",
+        "一旦"
+       ],
+       "m": [
+        "Set the alarm, or you won't get up tomorrow.",
+        "Pon el despertador, si no mañana no te levantas."
+       ]
+      },
+      {
+       "s": "还好 你 提醒 我 ， ____ 我 就 忘 了 。",
+       "opts": [
+        "要不然",
+        "不但",
+        "即使"
+       ],
+       "m": [
+        "Lucky you reminded me, or I would have forgotten.",
+        "Menos mal que me lo recordaste, si no se me habría olvidado."
+       ]
+      }
+     ],
+     "order": {
+      "s": "多 穿 一点儿 不然 会 着凉 。",
+      "m": [
+       "Put on more clothes, or you'll catch a cold.",
+       "Abrígate más, si no te resfriarás."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "闹钟的故事",
+      "The alarm clock",
+      "El despertador"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "我 每 天 早上 都 起 不 来 ， 闹钟 响 三 遍 也 没 用 。",
+       "m": [
+        "I can never get up in the morning. Even three alarms are no use.",
+        "Nunca consigo levantarme por la mañana. Ni tres alarmas sirven."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "上 周 一 有 一 个 重要 的 会议 ， 我 告诉 自己 千万 不 能 迟到 ， 不然 老板 会 生气 。",
+       "m": [
+        "Last Monday there was an important meeting. I told myself that I mustn't be late, or the boss would be angry.",
+        "El lunes pasado había una reunión importante. Me dije que no podía llegar tarde, si no el jefe se enfadaría."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "于是 我 买 了 一 个 会 “ 跑步 ” 的 闹钟 ： 它 一 响 ， 就 立刻 从 桌子 上 跳 下来 ， 到处 跑 。",
+       "m": [
+        "So I bought an alarm clock that “goes running”: as soon as it rings, it jumps off the table and runs around.",
+        "Así que compré un despertador que «sale a correr»: en cuanto suena, salta de la mesa y corre por todas partes."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "那天 早上 ， 我 追 着 它 跑 了 五 分钟 ， 简直 像 在 参加 运动会 。",
+       "m": [
+        "That morning I chased it for five minutes. It was really like a sports day.",
+        "Esa mañana lo perseguí cinco minutos; parecía realmente una competición."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "抓住 它 的 时候 ， 我 早已 完全 醒 了 。",
+       "m": [
+        "By the time I caught it, I had long been wide awake.",
+        "Cuando lo atrapé, ya hacía rato que estaba bien despierto."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 第 一 个 到 了 公司 ， 才 发现 会议 改 到 了 星期 二 。 反正 ， 我 终于 早起 了 一 次 ！",
+       "m": [
+        "I was the first at the office, only to find that the meeting had been moved to Tuesday. Anyway, for once I got up early!",
+        "Llegué el primero a la oficina y descubrí que la reunión se había cambiado al martes. En fin, ¡por una vez madrugué!"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What is special about the alarm clock?",
+        "¿Qué tiene de especial el despertador?"
+       ],
+       "opts": [
+        [
+         "It runs away",
+         "It speaks",
+         "It makes coffee"
+        ],
+        [
+         "Se escapa",
+         "Habla",
+         "Hace café"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What happened at the office?",
+        "¿Qué pasó en la oficina?"
+       ],
+       "opts": [
+        [
+         "The meeting was on another day",
+         "The boss was angry",
+         "Nobody spoke to him"
+        ],
+        [
+         "La reunión era otro día",
+         "El jefe se enfadó",
+         "Nadie le habló"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "网上的生活",
+    "Life online",
+    "La vida en línea"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "自从 … 以后",
+      "自从, 以来: ever since",
+      "自从, 以来: desde que"
+     ],
+     "text": [
+      "自从 (zìcóng) looks back to a point in the past: 自从来中国以后. 以来 (yǐlái) follows the time and reaches up to now: 三年以来, 毕业以来. Use 从 for the present and future.",
+      "自从 (zìcóng) mira a un punto del pasado: 自从来中国以后. 以来 (yǐlái) va detrás del tiempo y llega hasta ahora: 三年以来, 毕业以来. Para el presente y el futuro se usa 从."
+     ],
+     "ex": [
+      {
+       "s": "自从 搬 到 这里 以后 ， 他 每 天 走路 上班 。",
+       "m": [
+        "Ever since he moved here, he has walked to work.",
+        "Desde que se mudó aquí, va al trabajo caminando."
+       ]
+      },
+      {
+       "s": "自从 有 了 孩子 ， 她 很 少 出去 玩 。",
+       "m": [
+        "Since she had a child she hardly ever goes out.",
+        "Desde que tuvo un hijo, sale muy poco."
+       ]
+      },
+      {
+       "s": "毕业 以来 ， 我们 一直 没 见 过 面 。",
+       "m": [
+        "We haven't met since we finished school.",
+        "Desde que nos graduamos no nos hemos visto."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ 认识 他 以后 ， 我 开心 多 了 。",
+       "opts": [
+        "自从",
+        "当作",
+        "凭"
+       ],
+       "m": [
+        "Ever since I met him I've been much happier.",
+        "Desde que lo conocí estoy mucho más contento."
+       ]
+      },
+      {
+       "s": "三 年 ____ ， 他 每 天 坚持 跑步 。",
+       "opts": [
+        "以来",
+        "以内 的",
+        "自从"
+       ],
+       "m": [
+        "For three years now he has been running every day.",
+        "Desde hace tres años corre todos los días."
+       ]
+      }
+     ],
+     "order": {
+      "s": "自从 生病 以后 他 就 不 喝 酒 了 。",
+      "m": [
+       "Since his illness he no longer drinks.",
+       "Desde que enfermó ya no bebe."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "凭 … ， 据 …",
+      "凭, 据: relying on, according to",
+      "凭, 据: basándose en, según"
+     ],
+     "text": [
+      "凭 (píng) = relying on, by means of: 凭票入场 = entry by ticket, 凭经验 = from experience. 据 (jù) = according to a source: 据说, 据他介绍. 按照 is for rules and plans.",
+      "凭 (píng) = basándose en, por medio de: 凭票入场 = entrada con billete, 凭经验 = por experiencia. 据 (jù) = según una fuente: 据说, 据他介绍. 按照 es para normas y planes."
+     ],
+     "ex": [
+      {
+       "s": "请 凭 身份证 登记 。",
+       "m": [
+        "Please register with your ID card.",
+        "Regístrese con el documento de identidad."
+       ]
+      },
+      {
+       "s": "他 凭 自己 的 努力 获得 了 成功 。",
+       "m": [
+        "He succeeded through his own efforts.",
+        "Tuvo éxito gracias a su propio esfuerzo."
+       ]
+      },
+      {
+       "s": "据 报道 ， 今年 的 游客 比 去年 多 。",
+       "m": [
+        "According to reports, there are more tourists this year than last.",
+        "Según las noticias, este año hay más turistas que el pasado."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "老人 可以 ____ 证件 免费 坐 车 。",
+       "opts": [
+        "凭",
+        "据",
+        "以来"
+       ],
+       "m": [
+        "Old people can travel free with their card.",
+        "Los mayores viajan gratis con su documento."
+       ]
+      },
+      {
+       "s": "____ 他 介绍 ， 这 座 桥 有 八 百 年 的 历史 。",
+       "opts": [
+        "据",
+        "凭",
+        "朝"
+       ],
+       "m": [
+        "According to him, this bridge is eight hundred years old.",
+        "Según él, este puente tiene ochocientos años."
+       ]
+      }
+     ],
+     "order": {
+      "s": "你 凭 什么 说 是 我 做 的 ？",
+      "m": [
+       "What makes you say that I did it?",
+       "¿En qué te basas para decir que fui yo?"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "尽量 ， 亲自",
+      "尽量, 亲自: how you go about it",
+      "尽量, 亲自: cómo lo haces"
+     ],
+     "text": [
+      "尽量 (jǐnliàng) = as far as possible: 尽量早点来. 亲自 (qīnzì) = in person, although somebody else could do it: 经理亲自来了. 主动 (zhǔdòng) = without being asked. They stand before the verb.",
+      "尽量 (jǐnliàng) = en lo posible: 尽量早点来. 亲自 (qīnzì) = en persona, aunque podría hacerlo otro: 经理亲自来了. 主动 (zhǔdòng) = por iniciativa propia. Van antes del verbo."
+     ],
+     "ex": [
+      {
+       "s": "我 会 尽量 早 一点儿 到 。",
+       "m": [
+        "I'll try to arrive as early as possible.",
+        "Intentaré llegar lo antes posible."
+       ]
+      },
+      {
+       "s": "这 份 礼物 是 她 亲自 做 的 。",
+       "m": [
+        "She made this present herself.",
+        "Este regalo lo hizo ella misma."
+       ]
+      },
+      {
+       "s": "他 总是 主动 帮助 别人 。",
+       "m": [
+        "He always helps others without being asked.",
+        "Siempre ayuda a los demás por iniciativa propia."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "晚上 ____ 不要 喝 咖啡 。",
+       "opts": [
+        "尽量",
+        "亲自",
+        "自从"
+       ],
+       "m": [
+        "As far as possible, don't drink coffee in the evening.",
+        "En lo posible, no tomes café por la noche."
+       ]
+      },
+      {
+       "s": "校长 ____ 到 门口 迎接 客人 。",
+       "opts": [
+        "亲自",
+        "尽量 不",
+        "凭"
+       ],
+       "m": [
+        "The headmaster went to the entrance in person to welcome the guests.",
+        "El director fue en persona a la entrada a recibir a los invitados."
+       ]
+      }
+     ],
+     "order": {
+      "s": "请 尽量 说 慢 一点儿 。",
+      "m": [
+       "Please speak as slowly as you can.",
+       "Por favor, habla lo más despacio posible."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "不用手机的一天",
+      "A day without a phone",
+      "Un día sin teléfono"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "自从 买 了 新 手机 以后 ， 你 连 吃 饭 的 时候 都 在 看 视频 。",
+       "m": [
+        "Ever since you bought the new phone, you've been watching videos even at meals.",
+        "Desde que compraste el teléfono nuevo, ves vídeos hasta en la comida."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "有 那么 严重 吗 ？ 我 只是 随便 看 看 。",
+       "m": [
+        "Is it that bad? I'm only having a look.",
+        "¿Tan grave es? Solo miro un poco."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "据 我 观察 ， 你 昨天 看 了 六 个 小时 ！",
+       "m": [
+        "According to my observations, you watched for six hours yesterday!",
+        "Según he observado, ¡ayer estuviste seis horas!"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "好 吧 ， 从 明天 开始 ， 我 尽量 少 看 。",
+       "m": [
+        "All right, from tomorrow I'll watch as little as I can.",
+        "Está bien, desde mañana miraré lo menos posible."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "“ 尽量 ” 可 不行 。 我们 试 一 天 不用 手机 ， 怎么样 ？",
+       "m": [
+        "“As little as you can” won't do. How about trying a whole day without a phone?",
+        "«Lo menos posible» no basta. ¿Y si probamos un día entero sin teléfono?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "行 ！ 输 的 人 要 亲自 做 一 个 星期 的 晚饭 。",
+       "m": [
+        "Fine! Whoever loses has to cook dinner in person for a week.",
+        "¡Vale! Quien pierda tiene que cocinar la cena una semana."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "How long did B watch yesterday?",
+        "¿Cuánto tiempo miró B ayer?"
+       ],
+       "opts": [
+        [
+         "Six hours",
+         "One hour",
+         "All day"
+        ],
+        [
+         "Seis horas",
+         "Una hora",
+         "Todo el día"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What happens to the loser?",
+        "¿Qué le pasa a quien pierda?"
+       ],
+       "opts": [
+        [
+         "Cooking for a week",
+         "Buying a phone",
+         "Paying for dinner"
+        ],
+        [
+         "Cocina una semana",
+         "Compra un teléfono",
+         "Paga la cena"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "生活的道理",
+    "What life teaches",
+    "Lecciones de la vida"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "毕竟",
+      "毕竟: after all",
+      "毕竟: al fin y al cabo"
+     ],
+     "text": [
+      "毕竟 (bìjìng) reminds the listener of a basic fact that explains or excuses something: 他毕竟还是个孩子 = he is only a child, after all. It stands before the verb or before the subject.",
+      "毕竟 (bìjìng) recuerda un hecho básico que explica o disculpa algo: 他毕竟还是个孩子 = al fin y al cabo, es un niño. Va antes del verbo o del sujeto."
+     ],
+     "ex": [
+      {
+       "s": "别 生气 了 ， 他 毕竟 是 个 孩子 。",
+       "m": [
+        "Don't be angry, he's a child after all.",
+        "No te enfades, al fin y al cabo es un niño."
+       ]
+      },
+      {
+       "s": "他 毕竟 刚 来 ， 还 不 熟悉 情况 。",
+       "m": [
+        "He has only just arrived after all, and doesn't know his way around yet.",
+        "Al fin y al cabo acaba de llegar y aún no conoce la situación."
+       ]
+      },
+      {
+       "s": "毕竟 是 冬天 ， 穿 得 太 少 会 感冒 的 。",
+       "m": [
+        "It's winter after all, you'll catch a cold in such thin clothes.",
+        "Al fin y al cabo es invierno, con tan poca ropa te resfriarás."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "她 汉语 说 得 不错 ， ____ 学 了 五 年 了 。",
+       "opts": [
+        "毕竟",
+        "不然",
+        "居然"
+       ],
+       "m": [
+        "Her Chinese is good. She has studied for five years, after all.",
+        "Habla bien chino; al fin y al cabo lleva cinco años estudiando."
+       ]
+      },
+      {
+       "s": "你 去 看 看 他 吧 ， 他 毕竟 是 ____ 。",
+       "opts": [
+        "你 父亲",
+        "谁 啊",
+        "不 认识"
+       ],
+       "m": [
+        "Go and see him. He is your father, after all.",
+        "Ve a verlo, al fin y al cabo es tu padre."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我们 毕竟 是 老 朋友 。",
+      "m": [
+       "We are old friends, after all.",
+       "Al fin y al cabo somos viejos amigos."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "像 … 似的",
+      "似的: as if",
+      "似的: como si"
+     ],
+     "text": [
+      "似的 (shìde) closes a comparison: 像孩子似的 = like a child. 好像 or 像 before it can be left out. It also describes the way something is done: 飞似的跑了 = ran as if flying.",
+      "似的 (shìde) cierra una comparación: 像孩子似的 = como un niño. El 好像 o 像 de delante se puede quitar. También describe cómo se hace algo: 飞似的跑了 = corrió como si volara."
+     ],
+     "ex": [
+      {
+       "s": "他 高兴 得 像 孩子 似的 。",
+       "m": [
+        "He is as happy as a child.",
+        "Está contento como un niño."
+       ]
+      },
+      {
+       "s": "房间 乱 得 像 从来 没 收拾 过 似的 。",
+       "m": [
+        "The room is in such a mess, as if it had never been tidied.",
+        "La habitación está tan revuelta como si nunca la hubieran ordenado."
+       ]
+      },
+      {
+       "s": "她 好像 什么 都 不 知道 似的 。",
+       "m": [
+        "She acts as if she knew nothing.",
+        "Actúa como si no supiera nada."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 吃 得 真 快 ， 好像 三 天 没 吃 饭 ____ 。",
+       "opts": [
+        "似的",
+        "毕竟",
+        "一般 来说"
+       ],
+       "m": [
+        "He eats so fast, as if he hadn't eaten for three days.",
+        "Come tan rápido como si llevara tres días sin comer."
+       ]
+      },
+      {
+       "s": "雨 大 得 ____ 有 人 从 天 上 倒 水 似的 。",
+       "opts": [
+        "像",
+        "是",
+        "比"
+       ],
+       "m": [
+        "It's raining as if someone were pouring water from the sky.",
+        "Llueve como si alguien echara agua desde el cielo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "她 的 脸 红 得 像 苹果 似的 。",
+      "m": [
+       "Her face is as red as an apple.",
+       "Tiene la cara roja como una manzana."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "从 … 来 看",
+      "从 … 来看: judging by",
+      "从 … 来看: a juzgar por"
+     ],
+     "text": [
+      "从 + noun + 来看 (lái kàn) says from which side you look at something: 从结果来看 = judging by the result. 对 … 来说 names the person it matters to; 从 … 来看 names the evidence.",
+      "从 + sustantivo + 来看 (lái kàn) dice desde qué lado miras algo: 从结果来看 = a juzgar por el resultado. 对 … 来说 nombra a la persona a quien afecta; 从 … 来看, el indicio."
+     ],
+     "ex": [
+      {
+       "s": "从 结果 来 看 ， 这个 办法 不错 。",
+       "m": [
+        "Judging by the result, this method is good.",
+        "A juzgar por el resultado, este método es bueno."
+       ]
+      },
+      {
+       "s": "从 长远 来 看 ， 学 外语 很 有用 。",
+       "m": [
+        "In the long run it's useful to learn languages.",
+        "A largo plazo, aprender idiomas es muy útil."
+       ]
+      },
+      {
+       "s": "从 他 的 表情 来 看 ， 他 不 太 满意 。",
+       "m": [
+        "Judging by his face, he isn't very satisfied.",
+        "A juzgar por su cara, no está muy satisfecho."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ 目前 的 情况 来 看 ， 我们 能 按时 完成 。",
+       "opts": [
+        "从",
+        "对",
+        "凭 着"
+       ],
+       "m": [
+        "Judging by the present situation, we can finish on time.",
+        "A juzgar por la situación actual, podemos terminar a tiempo."
+       ]
+      },
+      {
+       "s": "从 质量 ____ ， 这 双 鞋 更 好 。",
+       "opts": [
+        "来 看",
+        "来说 了",
+        "看 去"
+       ],
+       "m": [
+        "In terms of quality, this pair of shoes is better.",
+        "En cuanto a la calidad, estos zapatos son mejores."
+       ]
+      }
+     ],
+     "order": {
+      "s": "从 价格 来 看 这 家 酒店 更 合适 。",
+      "m": [
+       "In terms of price, this hotel is more suitable.",
+       "Por el precio, este hotel es más adecuado."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "半杯水",
+      "Half a glass of water",
+      "Medio vaso de agua"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "两 个 商人 在 沙漠 里 走 了 三 天 ， 每 人 只 剩 下 半 杯 水 。",
+       "m": [
+        "Two merchants had walked in the desert for three days, and each had only half a glass of water left.",
+        "Dos comerciantes llevaban tres días caminando por el desierto y a cada uno le quedaba solo medio vaso de agua."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "第 一 个 人 看 着 杯子 ， 难过 得 要 哭 似的 ： “ 唉 ， 只 有 半 杯 了 ！ ”",
+       "m": [
+        "The first looked at his glass as if he were about to cry: “Oh dear, only half a glass!”",
+        "El primero miró el vaso como si fuera a llorar: «¡Ay, solo queda medio vaso!»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "他 觉得 没有 希望 ， 坐 下来 不 走 了 。",
+       "m": [
+        "He felt there was no hope, sat down and would go no further.",
+        "Pensó que no había esperanza, se sentó y no siguió."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "第 二 个 人 却 笑 着 说 ： “ 太 好 了 ， 还 有 半 杯 呢 ！ ” 他 继续 往 前 走 ， 晚上 就 走 出 了 沙漠 。",
+       "m": [
+        "The second, however, smiled: “Great, there's still half a glass!” He walked on and was out of the desert that same evening.",
+        "El segundo, en cambio, sonrió: «¡Qué bien, todavía queda medio vaso!». Siguió caminando y esa misma noche salió del desierto."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "从 数量 来 看 ， 他们 的 水 是 一样 多 的 。",
+       "m": [
+        "In terms of quantity they had the same amount of water.",
+        "En cantidad, los dos tenían la misma agua."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "毕竟 ， 决定 命运 的 往往 不 是 我们 有 多少 ， 而 是 我们 怎么 看 。",
+       "m": [
+        "After all, what decides our fate is often not how much we have but how we look at it.",
+        "Al fin y al cabo, lo que decide nuestro destino no suele ser cuánto tenemos, sino cómo lo vemos."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What did the first man do?",
+        "¿Qué hizo el primero?"
+       ],
+       "opts": [
+        [
+         "He gave up",
+         "He drank the water",
+         "He helped the other"
+        ],
+        [
+         "Se rindió",
+         "Se bebió el agua",
+         "Ayudó al otro"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What is the point of the story?",
+        "¿Qué enseña la historia?"
+       ],
+       "opts": [
+        [
+         "Attitude matters most",
+         "Always carry water",
+         "Never travel alone"
+        ],
+        [
+         "Lo que cuenta es la actitud",
+         "Hay que llevar agua",
+         "No viajar nunca solo"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "坚持与放弃",
+    "Holding on, letting go",
+    "Seguir o dejarlo"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "始终",
+      "始终: from beginning to end",
+      "始终: de principio a fin"
+     ],
+     "text": [
+      "始终 (shǐzhōng) = all along, without a change from beginning to end. It often goes with a negative: 始终没有回答. 一直 can also speak of the future; 始终 can't, and it takes no length of time: 等了三天, not 始终等了三天.",
+      "始终 (shǐzhōng) = todo el tiempo, sin cambio de principio a fin. A menudo va con negación: 始终没有回答. 一直 también habla del futuro; 始终 no, y no admite duración."
+     ],
+     "ex": [
+      {
+       "s": "他 始终 没有 放弃 自己 的 理想 。",
+       "m": [
+        "He never gave up his ideals.",
+        "Nunca renunció a sus ideales."
+       ]
+      },
+      {
+       "s": "我 始终 相信 你 。",
+       "m": [
+        "I've believed in you all along.",
+        "Siempre he creído en ti."
+       ]
+      },
+      {
+       "s": "大家 讨论 了 很 久 ， 始终 没有 结果 。",
+       "m": [
+        "They discussed it for a long time but came to no result.",
+        "Lo discutieron mucho tiempo, pero no llegaron a nada."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "不管 多 困难 ， 她 ____ 微笑 着 面对 。",
+       "opts": [
+        "始终",
+        "毕竟",
+        "立刻"
+       ],
+       "m": [
+        "However hard things were, she always faced them with a smile.",
+        "Por difícil que fuera, siempre lo afrontó con una sonrisa."
+       ]
+      },
+      {
+       "s": "我 问 了 他 三 遍 ， 他 始终 ____ 。",
+       "opts": [
+        "不 回答",
+        "说 了 吧",
+        "快 说"
+       ],
+       "m": [
+        "I asked him three times, but he never answered.",
+        "Le pregunté tres veces, pero nunca respondió."
+       ]
+      }
+     ],
+     "order": {
+      "s": "父母 始终 支持 我 的 选择 。",
+      "m": [
+       "My parents have always supported my choice.",
+       "Mis padres siempre han apoyado mi decisión."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "把 A 当作 B",
+      "把 A 当作 B: to treat A as B",
+      "把 A 当作 B: tratar A como B"
+     ],
+     "text": [
+      "With two objects, 把 takes the first and the verb the second: 把他当作朋友 = treat him as a friend. In the same way 把…看作 (see as), 把…叫作 (call), 把…翻译成 (translate into), 把…变成 (turn into).",
+      "Con dos objetos, 把 lleva el primero y el verbo, el segundo: 把他当作朋友 = tratarlo como amigo. Igual: 把…看作 (ver como), 把…叫作 (llamar), 把…翻译成 (traducir a), 把…变成 (convertir en)."
+     ],
+     "ex": [
+      {
+       "s": "她 把 学生 当作 自己 的 孩子 。",
+       "m": [
+        "She treats her students like her own children.",
+        "Trata a sus alumnos como a sus propios hijos."
+       ]
+      },
+      {
+       "s": "我 把 这 次 失败 看作 一 次 学习 的 机会 。",
+       "m": [
+        "I see this failure as a chance to learn.",
+        "Veo este fracaso como una oportunidad de aprender."
+       ]
+      },
+      {
+       "s": "他 把 这 本 小说 翻译 成 了 西班牙语 。",
+       "m": [
+        "He translated this novel into Spanish.",
+        "Tradujo esta novela al español."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "大家 都 ____ 他 当作 老师 。",
+       "opts": [
+        "把",
+        "被",
+        "对"
+       ],
+       "m": [
+        "Everyone treats him as a teacher.",
+        "Todos lo tratan como a un profesor."
+       ]
+      },
+      {
+       "s": "不要 把 帮助 看作 ____ 的 事 。",
+       "opts": [
+        "应该",
+        "被 应该",
+        "应该 过"
+       ],
+       "m": [
+        "Don't take help for granted.",
+        "No des la ayuda por supuesta."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 一直 把 她 当作 姐姐 。",
+      "m": [
+       "I've always thought of her as an elder sister.",
+       "Siempre la he considerado una hermana mayor."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "老是 ， 时常 ， 通常",
+      "老是, 时常, 通常: how often",
+      "老是, 时常, 通常: con qué frecuencia"
+     ],
+     "text": [
+      "老是 (lǎoshì) = always, and the speaker is annoyed: 他老是迟到. 时常 (shícháng) = often. 通常 (tōngcháng) = usually, by rule; it can open the sentence.",
+      "老是 (lǎoshì) = siempre, y a quien habla le molesta: 他老是迟到. 时常 (shícháng) = a menudo. 通常 (tōngcháng) = normalmente, por regla; puede abrir la frase."
+     ],
+     "ex": [
+      {
+       "s": "你 怎么 老是 忘 带 钥匙 ？",
+       "m": [
+        "Why do you always forget your key?",
+        "¿Por qué siempre olvidas la llave?"
+       ]
+      },
+      {
+       "s": "我们 时常 在 一起 聊天儿 。",
+       "m": [
+        "We often chat together.",
+        "Charlamos a menudo."
+       ]
+      },
+      {
+       "s": "我 通常 七 点 吃 晚饭 。",
+       "m": [
+        "I usually have dinner at seven.",
+        "Normalmente ceno a las siete."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这 台 电脑 ____ 坏 ， 真 麻烦 。",
+       "opts": [
+        "老是",
+        "通常 不",
+        "始终 没"
+       ],
+       "m": [
+        "This computer keeps breaking down, what a nuisance.",
+        "Este ordenador siempre se estropea, qué lata."
+       ]
+      },
+      {
+       "s": "____ ， 从 这儿 到 机场 需要 四 十 分钟 。",
+       "opts": [
+        "通常",
+        "老是",
+        "亲自"
+       ],
+       "m": [
+        "Usually it takes forty minutes from here to the airport.",
+        "Normalmente se tardan cuarenta minutos de aquí al aeropuerto."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 老是 说 自己 很 忙 。",
+      "m": [
+       "He is always saying how busy he is.",
+       "Siempre anda diciendo que está muy ocupado."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "种树的人",
+      "The man who planted trees",
+      "El hombre que plantaba árboles"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "三 十 年 前 ， 这里 还 是 一 片 沙漠 ， 时常 刮 大 风 。",
+       "m": [
+        "Thirty years ago this was still a desert, often with strong winds.",
+        "Hace treinta años esto todavía era un desierto y soplaban a menudo vientos fuertes."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "老 王 带 着 妻子 来 种 树 ， 村 里 人 都 把 他 当作 傻 子 。",
+       "m": [
+        "Old Wang came with his wife to plant trees, and the villagers took him for a fool.",
+        "El viejo Wang vino con su mujer a plantar árboles, y la gente del pueblo lo tomaba por tonto."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "头 一 年 ， 他们 种 了 一 千 棵 ， 只 活 了 十 几 棵 。",
+       "m": [
+        "In the first year they planted a thousand trees, and only a dozen or so lived.",
+        "El primer año plantaron mil árboles y solo sobrevivieron unos diez."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "有人 劝 他 放弃 ， 他 却 说 ： “ 能 活 十 棵 ， 就 能 活 一 百 棵 。 ”",
+       "m": [
+        "People advised him to give up, but he said: “If ten can live, a hundred can.”",
+        "Le aconsejaron dejarlo, pero él decía: «Si viven diez, pueden vivir cien»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "三 十 年 来 ， 他 始终 没有 停止 ， 两 只 手 变 得 像 树 一样 粗 。",
+       "m": [
+        "For thirty years he never stopped, and his hands became as rough as a tree.",
+        "En treinta años nunca paró, y las manos se le pusieron ásperas como un árbol."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "现在 ， 沙漠 变成 了 森林 ， 每 年 都 有 很 多 人 来 参观 。",
+       "m": [
+        "Now the desert has become a forest, and many people come to visit every year.",
+        "Ahora el desierto es un bosque y cada año viene mucha gente a visitarlo."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What did the villagers think at first?",
+        "¿Qué pensaba al principio la gente?"
+       ],
+       "opts": [
+        [
+         "That he was a fool",
+         "That he was rich",
+         "That he was a hero"
+        ],
+        [
+         "Que era tonto",
+         "Que era rico",
+         "Que era un héroe"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What is there now?",
+        "¿Qué hay ahora?"
+       ],
+       "opts": [
+        [
+         "A forest",
+         "A village",
+         "A desert"
+        ],
+        [
+         "Un bosque",
+         "Un pueblo",
+         "Un desierto"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "意外",
+    "The unexpected",
+    "Lo inesperado"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "不但 不 … ， 反而 …",
+      "反而: on the contrary",
+      "反而: al contrario"
+     ],
+     "text": [
+      "反而 (fǎn'ér) says that the opposite of what you would expect happened: 吃了药，病反而更重了. In the full form 不但不 or 不但没有 comes first. It is not a simple “but”: use it only for a result against expectation.",
+      "反而 (fǎn'ér) dice que pasó lo contrario de lo esperado: 吃了药，病反而更重了. En la forma completa va antes 不但不 o 不但没有. No es un simple «pero»: solo sirve para un resultado contrario a lo esperado."
+     ],
+     "ex": [
+      {
+       "s": "吃 了 药 ， 他 不但 没有 好 ， 反而 更 严重 了 。",
+       "m": [
+        "After taking the medicine he didn't get better but worse.",
+        "Tomó la medicina y no solo no mejoró, sino que empeoró."
+       ]
+      },
+      {
+       "s": "我 帮 了 他 ， 他 反而 生气 了 。",
+       "m": [
+        "I helped him, and he got angry instead.",
+        "Lo ayudé y, en vez de agradecerlo, se enfadó."
+       ]
+      },
+      {
+       "s": "春天 来 了 ， 天气 反而 更 冷 了 。",
+       "m": [
+        "Spring has come, and yet it has got colder.",
+        "Llegó la primavera y, sin embargo, hace más frío."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "休息 了 一 天 ， 我 ____ 觉得 更 累 了 。",
+       "opts": [
+        "反而",
+        "果然 不",
+        "毕竟"
+       ],
+       "m": [
+        "After resting for a day I feel even more tired.",
+        "Descansé un día y me siento todavía más cansado."
+       ]
+      },
+      {
+       "s": "失败 不但 ____ 让 他 放弃 ， 反而 使 他 更 努力 。",
+       "opts": [
+        "没有",
+        "有",
+        "才"
+       ],
+       "m": [
+        "Failure didn't make him give up, on the contrary it made him work harder.",
+        "El fracaso no solo no lo hizo rendirse, sino que lo hizo esforzarse más."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 不但 不 害怕 反而 笑 了 。",
+      "m": [
+       "He wasn't afraid at all, on the contrary he laughed.",
+       "No solo no tuvo miedo, sino que se rio."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "假如 … 就 …",
+      "假如: supposing",
+      "假如: supongamos que"
+     ],
+     "text": [
+      "假如 (jiǎrú) is a more formal 如果 and suits things you only imagine: 假如我是你 = if I were you. 假如 … 的话 is possible too. The second half has 就, 会 or a question.",
+      "假如 (jiǎrú) es un 如果 más formal y va bien con lo imaginado: 假如我是你 = si yo fuera tú. También se dice 假如 … 的话. La segunda parte lleva 就, 会 o una pregunta."
+     ],
+     "ex": [
+      {
+       "s": "假如 我 是 你 ， 我 就 接受 这 份 工作 。",
+       "m": [
+        "If I were you, I'd accept the job.",
+        "Si yo fuera tú, aceptaría el trabajo."
+       ]
+      },
+      {
+       "s": "假如 没有 手机 ， 我们 的 生活 会 怎么样 ？",
+       "m": [
+        "What would our life be like without phones?",
+        "¿Cómo sería nuestra vida sin teléfonos?"
+       ]
+      },
+      {
+       "s": "假如 有 一 天 你 有 了 很 多 钱 ， 你 会 做 什么 ？",
+       "m": [
+        "Supposing one day you had a lot of money, what would you do?",
+        "Supongamos que un día tuvieras mucho dinero: ¿qué harías?"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ 时间 可以 回去 ， 你 想 改变 什么 ？",
+       "opts": [
+        "假如",
+        "反而",
+        "由于"
+       ],
+       "m": [
+        "If time could go back, what would you change?",
+        "Si el tiempo pudiera volver atrás, ¿qué cambiarías?"
+       ]
+      },
+      {
+       "s": "假如 他 不 同意 ， 我们 ____ 换 一 个 计划 。",
+       "opts": [
+        "就",
+        "反而",
+        "才 能 不"
+       ],
+       "m": [
+        "If he doesn't agree, we'll change the plan.",
+        "Si no está de acuerdo, cambiamos de plan."
+       ]
+      }
+     ],
+     "order": {
+      "s": "假如 明天 下雨 会议 就 取消 。",
+      "m": [
+       "If it rains tomorrow, the meeting will be cancelled.",
+       "Si mañana llueve, se cancela la reunión."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "由 … 组成",
+      "由 … 组成: made up of",
+      "由 … 组成: compuesto por"
+     ],
+     "text": [
+      "The whole + 由 + the parts + 组成 (zǔchéng): 我们队由五个人组成 = our team is made up of five people. In the same way 由 … 构成. It is formal language; in speech you say 有.",
+      "El todo + 由 + las partes + 组成 (zǔchéng): 我们队由五个人组成 = nuestro equipo está formado por cinco personas. Igual: 由 … 构成. Es lengua formal; al hablar se dice 有."
+     ],
+     "ex": [
+      {
+       "s": "这个 队 由 十 名 运动员 组成 。",
+       "m": [
+        "This team is made up of ten athletes.",
+        "Este equipo está formado por diez deportistas."
+       ]
+      },
+      {
+       "s": "考试 由 听力 、 阅读 和 写作 三 部分 组成 。",
+       "m": [
+        "The exam consists of three parts: listening, reading and writing.",
+        "El examen consta de tres partes: comprensión auditiva, lectura y escritura."
+       ]
+      },
+      {
+       "s": "水 是 由 什么 组成 的 ？",
+       "m": [
+        "What is water made of?",
+        "¿De qué está compuesta el agua?"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这个 句子 ____ 两 个 部分 组成 。",
+       "opts": [
+        "由",
+        "被",
+        "把"
+       ],
+       "m": [
+        "This sentence is made up of two parts.",
+        "Esta frase consta de dos partes."
+       ]
+      },
+      {
+       "s": "我们 的 小组 由 四 个 年轻人 ____ 。",
+       "opts": [
+        "组成",
+        "组织 的 人",
+        "完成"
+       ],
+       "m": [
+        "Our group is made up of four young people.",
+        "Nuestro grupo está formado por cuatro jóvenes."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我们 的 小组 由 五 个 国家 的 学生 组成 。",
+      "m": [
+       "Our group is made up of students from five countries.",
+       "Nuestro grupo está formado por estudiantes de cinco países."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "丢了的钱包",
+      "The lost wallet",
+      "La cartera perdida"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "听说 你 昨天 捡 到 了 一 个 钱包 ？",
+       "m": [
+        "I hear you found a wallet yesterday?",
+        "¿Es verdad que ayer encontraste una cartera?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "是 啊 ， 里面 有 三 千 块 钱 ， 我 马上 联系 了 它 的 主人 。",
+       "m": [
+        "Yes, with three thousand yuan in it. I contacted the owner at once.",
+        "Sí, con tres mil yuanes dentro. Contacté enseguida con el dueño."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "他 肯定 很 感谢 你 吧 ？",
+       "m": [
+        "He must have been very grateful?",
+        "Estaría muy agradecido, ¿no?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "没有 ！ 他 不但 没 说 谢谢 ， 反而 说 里面 原来 有 五 千 块 。",
+       "m": [
+        "No! Not only did he not say thank you, he said there had been five thousand in it.",
+        "¡No! No solo no me dio las gracias, sino que dijo que antes había cinco mil."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "太 过分 了 ！ 后来 呢 ？",
+       "m": [
+        "That's too much! And then?",
+        "¡Qué descaro! ¿Y después?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "警察 说 ： “ 假如 你 的 钱包 里 有 五 千 块 ， 那 这个 就 不 是 你 的 。 ” 他 的 脸 立刻 红 了 。",
+       "m": [
+        "The policeman said: “If your wallet had five thousand in it, then this one isn't yours.” His face went red at once.",
+        "El policía dijo: «Si en su cartera había cinco mil, entonces esta no es la suya». Se puso rojo en el acto."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "How much money was in the wallet?",
+        "¿Cuánto dinero había en la cartera?"
+       ],
+       "opts": [
+        [
+         "3,000 yuan",
+         "5,000 yuan",
+         "300 yuan"
+        ],
+        [
+         "3000 yuanes",
+         "5000 yuanes",
+         "300 yuanes"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Why did the owner's face go red?",
+        "¿Por qué se puso rojo el dueño?"
+       ],
+       "opts": [
+        [
+         "The policeman saw through his lie",
+         "He was ill",
+         "He was running"
+        ],
+        [
+         "El policía descubrió su mentira",
+         "Estaba enfermo",
+         "Había corrido"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "梦想",
+    "Dreams",
+    "Sueños"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "哪怕 … 也 …",
+      "哪怕 … 也 …: even if",
+      "哪怕 … 也 …: aunque sea"
+     ],
+     "text": [
+      "哪怕 (nǎpà) is the spoken 即使 and names an extreme case: 哪怕只有一个人来，我也讲 = I'll speak even if only one person comes. The second half has 也 or 都.",
+      "哪怕 (nǎpà) es el 即使 del habla y nombra un caso extremo: 哪怕只有一个人来，我也讲 = hablaré aunque venga una sola persona. La segunda parte lleva 也 o 都."
+     ],
+     "ex": [
+      {
+       "s": "哪怕 再 忙 ， 你 也 要 吃 早饭 。",
+       "m": [
+        "However busy you are, you should have breakfast.",
+        "Por muy ocupado que estés, tienes que desayunar."
+       ]
+      },
+      {
+       "s": "哪怕 只 有 一点儿 希望 ， 我 也 不 放弃 。",
+       "m": [
+        "Even if there's only a little hope, I won't give up.",
+        "Aunque solo haya un poco de esperanza, no me rindo."
+       ]
+      },
+      {
+       "s": "哪怕 花 再 多 钱 ， 他 也 要 救 这 只 狗 。",
+       "m": [
+        "He wants to save this dog, whatever it costs.",
+        "Quiere salvar a este perro cueste lo que cueste."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ 大家 都 反对 ， 我 也 要 试 一 试 。",
+       "opts": [
+        "哪怕",
+        "既然",
+        "从而"
+       ],
+       "m": [
+        "Even if everyone is against it, I want to try.",
+        "Aunque todos se opongan, quiero intentarlo."
+       ]
+      },
+      {
+       "s": "哪怕 工作 到 半夜 ， 他 ____ 要 把 事情 做 完 。",
+       "opts": [
+        "也",
+        "就",
+        "才"
+       ],
+       "m": [
+        "Even if he has to work until midnight, he'll finish the job.",
+        "Aunque tenga que trabajar hasta medianoche, terminará el trabajo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "哪怕 下 大 雨 他 也 去 跑步 。",
+      "m": [
+       "He goes running even in heavy rain.",
+       "Sale a correr aunque llueva a cántaros."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "… ， 从而 …",
+      "从而: and in this way",
+      "从而: y de este modo"
+     ],
+     "text": [
+      "从而 (cóng'ér) belongs to written language. The first half gives an action or condition, the second the result it leads to. The subject stays the same and is not repeated.",
+      "从而 (cóng'ér) es de la lengua escrita. La primera parte da una acción o condición, y la segunda, el resultado al que lleva. El sujeto es el mismo y no se repite."
+     ],
+     "ex": [
+      {
+       "s": "我们 要 改进 方法 ， 从而 提高 效率 。",
+       "m": [
+        "We need to improve our methods and so raise efficiency.",
+        "Hay que mejorar los métodos y aumentar así la eficacia."
+       ]
+      },
+      {
+       "s": "他 每 天 坚持 锻炼 ， 从而 恢复 了 健康 。",
+       "m": [
+        "He exercised every day and in this way got his health back.",
+        "Hizo ejercicio todos los días y así recuperó la salud."
+       ]
+      },
+      {
+       "s": "公司 降低 了 成本 ， 从而 增加 了 利润 。",
+       "m": [
+        "The company lowered its costs and thus increased its profit.",
+        "La empresa redujo los costes y aumentó así el beneficio."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "多 读书 能 增加 知识 ， ____ 丰富 我们 的 生活 。",
+       "opts": [
+        "从而",
+        "哪怕",
+        "反而"
+       ],
+       "m": [
+        "Reading a lot adds to our knowledge and so makes our lives richer.",
+        "Leer mucho aumenta los conocimientos y enriquece así nuestra vida."
+       ]
+      },
+      {
+       "s": "他 改变 了 学习 方法 ， 从而 ____ 。",
+       "opts": [
+        "取得 了 进步",
+        "没有 进步 吗",
+        "他 他 进步"
+       ],
+       "m": [
+        "He changed the way he studied and so made progress.",
+        "Cambió su método de estudio y así progresó."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我们 应该 总结 经验 从而 避免 错误 。",
+      "m": [
+       "We should learn from experience and so avoid mistakes.",
+       "Debemos sacar conclusiones y evitar así los errores."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "亮 起来 ， 暗 下来",
+      "起来, 下来, 下去 after adjectives",
+      "起来, 下来, 下去 tras adjetivos"
+     ],
+     "text": [
+      "起来 marks a rising change (亮起来, 热闹起来, 胖起来), 下来 a falling one (暗下来, 安静下来, 瘦下来). 下去 means that a state goes on, often a bad one: 再冷下去. 过来 = back to normal: 醒过来.",
+      "起来 marca un cambio hacia arriba (亮起来, 热闹起来, 胖起来) y 下来, hacia abajo (暗下来, 安静下来, 瘦下来). 下去 dice que un estado sigue, a menudo malo: 再冷下去. 过来 = volver a lo normal: 醒过来."
+     ],
+     "ex": [
+      {
+       "s": "天 渐渐 亮 起来 了 。",
+       "m": [
+        "It is slowly getting light.",
+        "Poco a poco se hace de día."
+       ]
+      },
+      {
+       "s": "天 暗 下来 了 ， 我们 回去 吧 。",
+       "m": [
+        "It's getting dark, let's go back.",
+        "Está oscureciendo, volvamos."
+       ]
+      },
+      {
+       "s": "不 能 再 这样 瘦 下去 了 。",
+       "m": [
+        "You can't go on losing weight like this.",
+        "No puedes seguir adelgazando así."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "灯 一 关 ， 教室 立刻 安静 ____ 了 。",
+       "opts": [
+        "下来",
+        "起来",
+        "过去"
+       ],
+       "m": [
+        "As soon as the light went out, the classroom fell silent.",
+        "En cuanto se apagó la luz, el aula quedó en silencio."
+       ]
+      },
+      {
+       "s": "病人 终于 醒 ____ 了 。",
+       "opts": [
+        "过来",
+        "下去",
+        "起"
+       ],
+       "m": [
+        "The patient finally came round.",
+        "El paciente por fin despertó."
+       ]
+      }
+     ],
+     "order": {
+      "s": "她 的 身体 慢 慢 好 起来 了 。",
+      "m": [
+       "Her health is slowly getting better.",
+       "Su salud va mejorando poco a poco."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "不放弃的老人",
+      "Never too old",
+      "Nunca es tarde"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "李 奶奶 从小 的 梦想 是 上 大学 ， 可是 由于 家 里 穷 ， 十 二 岁 就 离开 了 学校 。",
+       "m": [
+        "Granny Li had dreamed of going to university since childhood, but because her family was poor she left school at twelve.",
+        "La abuela Li soñaba desde niña con ir a la universidad, pero como su familia era pobre, dejó la escuela a los doce años."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "退休 以后 ， 她 决定 重新 开始 学习 。",
+       "m": [
+        "After she retired, she decided to start learning again.",
+        "Al jubilarse decidió volver a estudiar."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "哪怕 天气 再 冷 ， 她 也 每 天 六 点 起床 背 单词 。",
+       "m": [
+        "However cold it was, she got up at six every day to learn words.",
+        "Por mucho frío que hiciera, se levantaba todos los días a las seis a memorizar palabras."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "刚 开始 ， 她 什么 都 记 不 住 ， 但是 她 不断 总结 方法 ， 从而 越 学 越 快 。",
+       "m": [
+        "At first she couldn't remember anything, but she kept improving her method and so learned faster and faster.",
+        "Al principio no recordaba nada, pero fue mejorando su método y así aprendía cada vez más rápido."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "七 十 岁 那 年 ， 她 终于 拿 到 了 大学 的 录取 通知 。",
+       "m": [
+        "In the year she turned seventy, she finally got her letter of admission.",
+        "El año en que cumplió setenta, recibió por fin la carta de admisión."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "看 着 通知 ， 她 的 眼睛 亮 了 起来 ： “ 只要 想 学 ， 什么 时候 都 不 晚 。 ”",
+       "m": [
+        "When she looked at the letter, her eyes lit up: “If you want to learn, it's never too late.”",
+        "Al mirar la carta se le iluminaron los ojos: «Si quieres aprender, nunca es tarde»."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Why did she leave school as a child?",
+        "¿Por qué dejó la escuela de niña?"
+       ],
+       "opts": [
+        [
+         "The family was poor",
+         "She was ill",
+         "The school closed"
+        ],
+        [
+         "Su familia era pobre",
+         "Estaba enferma",
+         "Cerraron la escuela"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What happened when she was seventy?",
+        "¿Qué pasó cuando tenía setenta años?"
+       ],
+       "opts": [
+        [
+         "She was admitted to university",
+         "She retired",
+         "She wrote a book"
+        ],
+        [
+         "La admitieron en la universidad",
+         "Se jubiló",
+         "Escribió un libro"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "自然",
+    "Nature",
+    "La naturaleza"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "仿佛 ， 似乎",
+      "仿佛, 似乎: it seems",
+      "仿佛, 似乎: parece"
+     ],
+     "text": [
+      "似乎 (sìhū) = it seems, a careful opinion: 他似乎不高兴. 仿佛 (fǎngfú) = as if, a comparison in literary style: 仿佛回到了过去. Both are written language; in speech 好像 does both jobs.",
+      "似乎 (sìhū) = parece, una opinión prudente: 他似乎不高兴. 仿佛 (fǎngfú) = como si, una comparación literaria: 仿佛回到了过去. Los dos son de la lengua escrita; al hablar, 好像 sirve para ambos."
+     ],
+     "ex": [
+      {
+       "s": "他 似乎 有 什么 烦恼 。",
+       "m": [
+        "He seems to have something on his mind.",
+        "Parece que algo le preocupa."
+       ]
+      },
+      {
+       "s": "听 着 这 首 歌 ， 我 仿佛 回到 了 童年 。",
+       "m": [
+        "Listening to this song, I feel as if I were back in my childhood.",
+        "Al escuchar esta canción siento como si volviera a la infancia."
+       ]
+      },
+      {
+       "s": "事情 似乎 没有 那么 简单 。",
+       "m": [
+        "Things don't seem to be that simple.",
+        "Las cosas no parecen tan sencillas."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "雪 后 的 城市 ____ 变成 了 另外 一 个 世界 。",
+       "opts": [
+        "仿佛",
+        "哪怕",
+        "从而"
+       ],
+       "m": [
+        "After the snow it was as if the city had become another world.",
+        "Tras la nieve, la ciudad parecía haberse convertido en otro mundo."
+       ]
+      },
+      {
+       "s": "他 看 了 我 一 眼 ， ____ 想 说 什么 。",
+       "opts": [
+        "似乎",
+        "根本",
+        "简直 是"
+       ],
+       "m": [
+        "He looked at me and seemed to want to say something.",
+        "Me miró y parecía querer decir algo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "时间 仿佛 停止 了 。",
+      "m": [
+       "It was as if time had stopped.",
+       "Era como si el tiempo se hubiera detenido."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "说 走 就 走",
+      "说 A 就 A: just like that",
+      "说 A 就 A: sin más"
+     ],
+     "text": [
+      "说 + verb + 就 + the same verb: somebody does it at once, without thinking twice, or it happens suddenly: 说走就走, 说下就下 (of rain).",
+      "说 + verbo + 就 + el mismo verbo: alguien lo hace en el acto, sin pensarlo dos veces, o sucede de repente: 说走就走, 说下就下 (la lluvia)."
+     ],
+     "ex": [
+      {
+       "s": "他 说 走 就 走 ， 连 行李 都 没 带 。",
+       "m": [
+        "He left just like that, without even taking his luggage.",
+        "Se fue sin más, ni siquiera llevó equipaje."
+       ]
+      },
+      {
+       "s": "夏天 的 雨 说 下 就 下 。",
+       "m": [
+        "In summer the rain comes just like that.",
+        "En verano la lluvia cae de repente."
+       ]
+      },
+      {
+       "s": "你 不 能 说 不 干 就 不 干 啊 ！",
+       "m": [
+        "You can't just stop working like that!",
+        "¡No puedes dejar de trabajar así, sin más!"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "她 的 脾气 不 好 ， 说 生气 ____ 生气 。",
+       "opts": [
+        "就",
+        "才",
+        "也"
+       ],
+       "m": [
+        "She has a bad temper and gets angry just like that.",
+        "Tiene mal genio, se enfada sin más."
+       ]
+      },
+      {
+       "s": "我们 来 一 次 ____ 的 旅行 吧 ！",
+       "opts": [
+        "说 走 就 走",
+        "走 说 就 走",
+        "就 说 走 走"
+       ],
+       "m": [
+        "Let's go on a trip just like that!",
+        "¡Hagamos un viaje sin pensarlo!"
+       ]
+      }
+     ],
+     "order": {
+      "s": "这 孩子 说 哭 就 哭 。",
+      "m": [
+       "This child starts crying just like that.",
+       "Este niño se echa a llorar sin más."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "不 见 不 散",
+      "不 A 不 B: no A, no B",
+      "不 A 不 B: si no A, no B"
+     ],
+     "text": [
+      "Two short negatives can form a condition: 不见不散 = we won't leave until we've met. 没有 A 就没有 B is the longer form: 没有水就没有生命 = without water there is no life. 再 … 也 … = however ….",
+      "Dos negaciones cortas pueden formar una condición: 不见不散 = no nos vamos hasta vernos. 没有 A 就没有 B es la forma larga: 没有水就没有生命 = sin agua no hay vida. 再 … 也 … = por muy …."
+     ],
+     "ex": [
+      {
+       "s": "明天 八 点 ， 学校 门口 ， 不见不散 ！",
+       "m": [
+        "Tomorrow at eight at the school gate, be sure to come!",
+        "Mañana a las ocho en la puerta de la escuela, ¡no faltes!"
+       ]
+      },
+      {
+       "s": "没有 水 就 没有 生命 。",
+       "m": [
+        "Without water there is no life.",
+        "Sin agua no hay vida."
+       ]
+      },
+      {
+       "s": "问题 再 难 ， 也 有 解决 的 办法 。",
+       "m": [
+        "However hard the problem, there is a solution.",
+        "Por difícil que sea el problema, hay solución."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "没有 大家 的 帮助 ， ____ 没有 我 今天 的 成绩 。",
+       "opts": [
+        "就",
+        "才",
+        "还"
+       ],
+       "m": [
+        "Without everyone's help I wouldn't have achieved this.",
+        "Sin la ayuda de todos no tendría este resultado."
+       ]
+      },
+      {
+       "s": "路 ____ 远 ， 我 也 要 去 看 你 。",
+       "opts": [
+        "再",
+        "才",
+        "更 加"
+       ],
+       "m": [
+        "However far it is, I'll come to see you.",
+        "Por lejos que esté, iré a verte."
+       ]
+      }
+     ],
+     "order": {
+      "s": "没有 努力 就 没有 成功 。",
+      "m": [
+       "Without effort there is no success.",
+       "Sin esfuerzo no hay éxito."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "说走就走的旅行",
+      "A trip on the spur of the moment",
+      "Un viaje sin planear"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "上 个 月 ， 我 工作 压力 很 大 ， 晚上 总是 睡 不 着 。",
+       "m": [
+        "Last month I was under a lot of pressure at work and could never sleep.",
+        "El mes pasado tenía mucha presión en el trabajo y nunca podía dormir."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "星期 五 下班 以后 ， 朋友 突然 打 来 电话 ： “ 我们 去 看 海 吧 ！ ”",
+       "m": [
+        "After work on Friday a friend suddenly called: “Let's go and see the sea!”",
+        "El viernes, después del trabajo, una amiga llamó de repente: «¡Vamos a ver el mar!»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我们 说 走 就 走 ， 坐 了 一 夜 的 火车 ， 早上 五 点 到 了 海 边 。",
+       "m": [
+        "We left just like that, sat in the train all night and reached the sea at five in the morning.",
+        "Nos fuimos sin más, viajamos toda la noche en tren y a las cinco de la mañana llegamos al mar."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "太阳 慢 慢 升 起来 ， 海水 变成 了 金色 ， 仿佛 整个 世界 都 安静 了 。",
+       "m": [
+        "The sun rose slowly and turned the water gold. It was as if the whole world had fallen silent.",
+        "El sol subió despacio y tiñó de oro el agua. Era como si el mundo entero hubiera callado."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 突然 觉得 ， 那些 烦恼 似乎 没有 那么 重要 了 。",
+       "m": [
+        "I suddenly felt that my worries no longer seemed so important.",
+        "De pronto sentí que aquellas preocupaciones ya no parecían tan importantes."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "回 家 的 路 上 ， 我们 约定 ： 明年 夏天 ， 同 一 个 地方 ， 不见不散 ！",
+       "m": [
+        "On the way home we agreed: next summer, same place, be there!",
+        "De vuelta a casa quedamos: el próximo verano, en el mismo lugar, ¡sin falta!"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Why did the writer sleep badly?",
+        "¿Por qué dormía mal?"
+       ],
+       "opts": [
+        [
+         "Pressure at work",
+         "Noise from the sea",
+         "An illness"
+        ],
+        [
+         "Por la presión del trabajo",
+         "Por el ruido del mar",
+         "Por una enfermedad"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What did they agree on?",
+        "¿En qué quedaron?"
+       ],
+       "opts": [
+        [
+         "Meeting there again next summer",
+         "Moving to the sea",
+         "Changing jobs"
+        ],
+        [
+         "En volver a verse allí el próximo verano",
+         "En mudarse al mar",
+         "En cambiar de trabajo"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "讨论",
+    "Discussions",
+    "Debates"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "说 来 说 去",
+      "V 来 V 去: over and over",
+      "V 来 V 去: una y otra vez"
+     ],
+     "text": [
+      "Verb + 来 + the same verb + 去: again and again, back and forth: 走来走去 = walk up and down. It often leads to a result with 还是 or 都是: 想来想去，还是不去了.",
+      "Verbo + 来 + el mismo verbo + 去: una y otra vez, de un lado a otro: 走来走去 = ir de acá para allá. A menudo lleva a un resultado con 还是 o 都是: 想来想去，还是不去了."
+     ],
+     "ex": [
+      {
+       "s": "他 在 房间 里 走 来 走 去 。",
+       "m": [
+        "He is walking up and down the room.",
+        "Anda de un lado a otro por la habitación."
+       ]
+      },
+      {
+       "s": "我 想 来 想 去 ， 还是 决定 不 买 了 。",
+       "m": [
+        "I thought it over again and again and decided not to buy it after all.",
+        "Le di muchas vueltas y al final decidí no comprarlo."
+       ]
+      },
+      {
+       "s": "说 来 说 去 ， 都 是 钱 的 问题 。",
+       "m": [
+        "However you put it, it's a question of money.",
+        "Por más vueltas que le demos, es cuestión de dinero."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "孩子 们 在 院子 里 跑 来 ____ 。",
+       "opts": [
+        "跑 去",
+        "去 跑",
+        "跑 回"
+       ],
+       "m": [
+        "The children are running around in the yard.",
+        "Los niños corren de un lado a otro en el patio."
+       ]
+      },
+      {
+       "s": "选 来 选 去 ， 我 ____ 觉得 第 一 件 最 好 。",
+       "opts": [
+        "还是",
+        "反而 不",
+        "从而"
+       ],
+       "m": [
+        "After looking at them all, I still think the first is best.",
+        "Después de mucho elegir, sigo pensando que el primero es el mejor."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我们 讨论 来 讨论 去 还是 没有 结果 。",
+      "m": [
+       "We discussed it over and over, still without a result.",
+       "Lo discutimos una y otra vez y seguimos sin resultado."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "什么 … 不 …",
+      "什么 X 不 X 的: never mind that",
+      "什么 X 不 X 的: qué importa eso"
+     ],
+     "text": [
+      "什么 A 不 A 的 brushes off a word that was just said: 什么谢不谢的，我们是朋友 = never mind the thanks, we're friends. Verb + 什么 is a sharp “stop that”: 笑什么！ 急什么！",
+      "什么 A 不 A 的 quita importancia a una palabra recién dicha: 什么谢不谢的，我们是朋友 = qué gracias ni qué nada, somos amigos. Verbo + 什么 es un «deja de …» brusco: 笑什么！ 急什么！"
+     ],
+     "ex": [
+      {
+       "s": "什么 钱 不 钱 的 ， 你 拿 去 用 吧 。",
+       "m": [
+        "Never mind the money, just take it and use it.",
+        "Qué dinero ni qué nada, llévatelo y úsalo."
+       ]
+      },
+      {
+       "s": "哭 什么 ！ 又 不 是 你 的 错 。",
+       "m": [
+        "What are you crying for! It isn't your fault.",
+        "¡Por qué lloras! Si no es culpa tuya."
+       ]
+      },
+      {
+       "s": "急 什么 ， 时间 还 早 呢 。",
+       "m": [
+        "What's the hurry? It's still early.",
+        "¿Qué prisa hay? Todavía es temprano."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ 贵 不 贵 的 ， 你 喜欢 就 好 。",
+       "opts": [
+        "什么",
+        "怎么",
+        "多么"
+       ],
+       "m": [
+        "Never mind whether it's expensive, as long as you like it.",
+        "Qué importa si es caro, si a ti te gusta."
+       ]
+      },
+      {
+       "s": "笑 ____ ！ 有 什么 好笑 的 ？",
+       "opts": [
+        "什么",
+        "怎么",
+        "哪里"
+       ],
+       "m": [
+        "What are you laughing at! What's so funny?",
+        "¡De qué te ríes! ¿Qué tiene de gracioso?"
+       ]
+      }
+     ],
+     "order": {
+      "s": "什么 好看 不 好看 的 能 穿 就 行 。",
+      "m": [
+       "Never mind whether it looks nice, as long as one can wear it.",
+       "Qué importa si es bonito, con que se pueda poner basta."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "白 去 了",
+      "白: for nothing",
+      "白: en vano, gratis"
+     ],
+     "text": [
+      "白 (bái) before a verb: in vain, 白去了一趟 = went for nothing; or free of charge, 白吃 = eat for free. 不X白不X = you'd be silly not to: 不吃白不吃.",
+      "白 (bái) delante de un verbo: en vano, 白去了一趟 = fue para nada; o gratis, 白吃 = comer gratis. 不X白不X = sería tonto no hacerlo: 不吃白不吃."
+     ],
+     "ex": [
+      {
+       "s": "商店 没 开门 ， 我 白 去 了 一 趟 。",
+       "m": [
+        "The shop was closed, I went for nothing.",
+        "La tienda estaba cerrada, fui para nada."
+       ]
+      },
+      {
+       "s": "你 的 努力 不 会 白费 。",
+       "m": [
+        "Your efforts won't be wasted.",
+        "Tu esfuerzo no será en vano."
+       ]
+      },
+      {
+       "s": "免费 的 ， 不 拿 白 不 拿 。",
+       "m": [
+        "It's free, you'd be silly not to take it.",
+        "Es gratis, sería una tontería no llevárselo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "比赛 取消 了 ， 我们 ____ 准备 了 一 个 月 。",
+       "opts": [
+        "白",
+        "光",
+        "刚"
+       ],
+       "m": [
+        "The match was cancelled, we prepared for a month for nothing.",
+        "Se canceló el partido, nos preparamos un mes para nada."
+       ]
+      },
+      {
+       "s": "他 总 想 ____ 吃 白 喝 。",
+       "opts": [
+        "白",
+        "白 不",
+        "很"
+       ],
+       "m": [
+        "He always wants to eat and drink for free.",
+        "Siempre quiere comer y beber gratis."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 等 了 他 两 个 小时 白 等 了 。",
+      "m": [
+       "I waited for him for two hours, for nothing.",
+       "Lo esperé dos horas en vano."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "买房还是租房？",
+      "Buy or rent?",
+      "¿Comprar o alquilar?"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "你们 讨论 来 讨论 去 ， 到底 买 不 买 房 ？",
+       "m": [
+        "You keep discussing it. Are you going to buy a flat or not?",
+        "Le dan vueltas y más vueltas. ¿Van a comprar casa o no?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "我 想 买 。 租 房 等于 每 个 月 白 给 别人 钱 。",
+       "m": [
+        "I'd like to. Renting means giving other people money for nothing every month.",
+        "Yo quiero. Alquilar es regalar dinero cada mes."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "可是 你 老公 说 ， 现在 房子 太 贵 ， 万一 换 工作 怎么办 ？",
+       "m": [
+        "But your husband says prices are too high now, and what if you change jobs?",
+        "Pero tu marido dice que ahora están muy caras, ¿y si cambian de trabajo?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "什么 贵 不 贵 的 ， 过 两 年 可能 更 贵 ！",
+       "m": [
+        "Never mind the prices, in two years they may be even higher!",
+        "Qué caras ni qué nada, ¡en dos años pueden estar aún más!"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "说 来 说 去 ， 你们 还是 应该 先 算 一 算 。 毕竟 ， 压力 太 大 的话 ， 生活 就 没有 乐趣 了 。",
+       "m": [
+        "All the same, you should do the sums first. After all, with too much pressure there's no fun in life.",
+        "Sea como sea, primero hagan cuentas. Al fin y al cabo, con demasiada presión la vida pierde la gracia."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "你 说 得 有 道理 。 今天 晚上 我们 就 算 。",
+       "m": [
+        "You have a point. We'll do it tonight.",
+        "Tienes razón. Lo calculamos esta noche."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Why does B want to buy?",
+        "¿Por qué B quiere comprar?"
+       ],
+       "opts": [
+        [
+         "Renting feels like wasted money",
+         "The flat is beautiful",
+         "Her husband insists"
+        ],
+        [
+         "Alquilar le parece tirar el dinero",
+         "La casa es preciosa",
+         "Su marido insiste"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What does A advise?",
+        "¿Qué aconseja A?"
+       ],
+       "opts": [
+        [
+         "Doing the sums first",
+         "Buying at once",
+         "Moving away"
+        ],
+        [
+         "Hacer cuentas primero",
+         "Comprar ya",
+         "Irse a otra ciudad"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "文化",
+    "Culture",
+    "Cultura"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "… ， 可见 …",
+      "可见: which shows that",
+      "可见: lo que muestra que"
+     ],
+     "text": [
+      "可见 (kějiàn) opens the second half and draws a conclusion from a fact: 他一次就通过了，可见准备得很好 = he passed first time, which shows that he was well prepared. 由此可见 = from this one can see.",
+      "可见 (kějiàn) abre la segunda parte y saca una conclusión de un hecho: 他一次就通过了，可见准备得很好 = aprobó a la primera, lo que muestra que se preparó bien. 由此可见 = de esto se deduce."
+     ],
+     "ex": [
+      {
+       "s": "他 一 次 就 通过 了 考试 ， 可见 准备 得 很 充分 。",
+       "m": [
+        "He passed the exam first time, which shows that he was well prepared.",
+        "Aprobó a la primera, lo que muestra que se preparó bien."
+       ]
+      },
+      {
+       "s": "这 首 歌 连 老人 都 会 唱 ， 可见 它 多么 流行 。",
+       "m": [
+        "Even old people can sing this song, which shows how popular it is.",
+        "Hasta los mayores cantan esta canción, lo que muestra lo popular que es."
+       ]
+      },
+      {
+       "s": "他 连 妈妈 的 电话 都 没 接 ， 可见 他 有 多 忙 。",
+       "m": [
+        "He didn't even answer his mother's call, which shows how busy he is.",
+        "Ni siquiera contestó a su madre, lo que muestra lo ocupado que está."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "地 上 是 湿 的 ， ____ 昨天 晚上 下雨 了 。",
+       "opts": [
+        "可见",
+        "哪怕",
+        "假如"
+       ],
+       "m": [
+        "The ground is wet, which shows that it rained last night.",
+        "El suelo está mojado, así que anoche llovió."
+       ]
+      },
+      {
+       "s": "十 个 人 里 有 九 个 选 了 他 ， 可见 大家 都 ____ 他 。",
+       "opts": [
+        "信任",
+        "怀疑",
+        "不 认识"
+       ],
+       "m": [
+        "Nine out of ten chose him, which shows that everyone trusts him.",
+        "Nueve de cada diez lo eligieron, lo que muestra que todos confían en él."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 一直 在 出汗 可见 他 很 紧张 。",
+      "m": [
+       "He keeps sweating, which shows how nervous he is.",
+       "No para de sudar, se ve que está nervioso."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "… ， 因而 …",
+      "因而: and therefore",
+      "因而: y por ello"
+     ],
+     "text": [
+      "因而 (yīn'ér) = 因此: cause first, then result, in written language. It can't be used at the start of a new paragraph the way 因此 can. 由于 can open the first half.",
+      "因而 (yīn'ér) = 因此: primero la causa y luego el resultado, en lengua escrita. No puede abrir un párrafo nuevo como 因此. 由于 puede abrir la primera parte."
+     ],
+     "ex": [
+      {
+       "s": "这里 四季 温暖 ， 因而 吸引 了 很 多 游客 。",
+       "m": [
+        "It is warm here all year round, and therefore many tourists come.",
+        "Aquí hace buen tiempo todo el año y por ello vienen muchos turistas."
+       ]
+      },
+      {
+       "s": "他 做 事 认真 ， 因而 受到 大家 的 尊敬 。",
+       "m": [
+        "He works conscientiously and is therefore respected by everyone.",
+        "Trabaja con seriedad y por ello todos lo respetan."
+       ]
+      },
+      {
+       "s": "由于 缺乏 经验 ， 因而 出现 了 不少 错误 。",
+       "m": [
+        "For lack of experience, quite a few mistakes were made.",
+        "Por falta de experiencia se cometieron bastantes errores."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这 座 城市 历史 悠久 ， ____ 游客 很 多 。",
+       "opts": [
+        "因而",
+        "可见 他",
+        "反而"
+       ],
+       "m": [
+        "This city has a long history and therefore many visitors.",
+        "Esta ciudad tiene una larga historia y por ello muchos visitantes."
+       ]
+      },
+      {
+       "s": "他 缺乏 信心 ， 因而 ____ 了 机会 。",
+       "opts": [
+        "失去",
+        "得到",
+        "获得"
+       ],
+       "m": [
+        "He lacked confidence and so lost the chance.",
+        "Le faltó confianza y por ello perdió la oportunidad."
+       ]
+      }
+     ],
+     "order": {
+      "s": "她 性格 很 好 因而 朋友 很 多 。",
+      "m": [
+       "She is good-natured and therefore many friends.",
+       "Tiene buen carácter y por eso tiene muchos amigos."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "格外 ， 过于 ， 相当",
+      "格外, 过于, 相当: how much",
+      "格外, 过于, 相当: hasta qué punto"
+     ],
+     "text": [
+      "格外 (géwài) = more than usual: 今天格外漂亮. 过于 (guòyú) = too much, formal: 过于紧张. 相当 (xiāngdāng) = quite. 极其 (jíqí) = extremely. They stand before the adjective, with no 很.",
+      "格外 (géwài) = más que de costumbre: 今天格外漂亮. 过于 (guòyú) = demasiado, formal: 过于紧张. 相当 (xiāngdāng) = bastante. 极其 (jíqí) = sumamente. Van antes del adjetivo, sin 很."
+     ],
+     "ex": [
+      {
+       "s": "下 过 雨 ， 空气 格外 新鲜 。",
+       "m": [
+        "After the rain the air is particularly fresh.",
+        "Después de la lluvia el aire está especialmente fresco."
+       ]
+      },
+      {
+       "s": "你 不要 过于 担心 。",
+       "m": [
+        "Don't worry too much.",
+        "No te preocupes demasiado."
+       ]
+      },
+      {
+       "s": "这 是 一 个 极其 重要 的 发现 。",
+       "m": [
+        "This is an extremely important discovery.",
+        "Es un descubrimiento sumamente importante."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "今天 晚上 的 月亮 ____ 圆 ， 格外 亮 。",
+       "opts": [
+        "格外",
+        "过于 的",
+        "可见"
+       ],
+       "m": [
+        "Tonight the moon is particularly round and bright.",
+        "Esta noche la luna está especialmente redonda y brillante."
+       ]
+      },
+      {
+       "s": "他 对 自己 的 要求 ____ 严格 ， 所以 总是 很 累 。",
+       "opts": [
+        "过于",
+        "通常 没",
+        "从而"
+       ],
+       "m": [
+        "He is too strict with himself, and so he's always tired.",
+        "Se exige demasiado, por eso siempre está cansado."
+       ]
+      }
+     ],
+     "order": {
+      "s": "春节 的 时候 街 上 格外 热闹 。",
+      "m": [
+       "During the Spring Festival the streets are particularly lively.",
+       "En la Fiesta de la Primavera las calles están especialmente animadas."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "十二生肖",
+      "The twelve animals",
+      "Los doce animales"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "在 中国 ， 每 个 人 都 有 自己 的 生肖 。",
+       "m": [
+        "In China everyone has their own zodiac animal.",
+        "En China cada persona tiene su propio animal del zodiaco."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "十 二 生肖 由 十 二 种 动物 组成 ， 每 年 一 种 ， 十 二 年 重复 一 次 。",
+       "m": [
+        "The zodiac is made up of twelve animals, one for every year, repeated every twelve years.",
+        "El zodiaco se compone de doce animales, uno por año, y se repite cada doce años."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "传说 很 久 以前 ， 动物 们 举行 了 一 场 过 河 比赛 ， 按照 到达 的 先后 排列 顺序 。",
+       "m": [
+        "Legend has it that long ago the animals held a race across a river and were ranked in the order in which they arrived.",
+        "Cuenta la leyenda que hace mucho los animales hicieron una carrera para cruzar un río y se ordenaron según llegaron."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "老鼠 个子 小 ， 游 得 慢 ， 就 坐 在 牛 的 背 上 。 比赛 快 结束 时 ， 它 往 前 一 跳 ， 居然 得 了 第 一 。",
+       "m": [
+        "The rat was small and swam slowly, so it sat on the back of the ox. Just before the end it jumped ahead and actually came first.",
+        "La rata era pequeña y nadaba despacio, así que se sentó en el lomo del buey. Casi en la meta saltó hacia delante y quedó primera."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "可见 ， 力气 大 不如 会 想 办法 。",
+       "m": [
+        "Which shows that finding a way is better than being strong.",
+        "Lo que muestra que más vale maña que fuerza."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "直到 今天 ， 中国人 过年 时 还 会 谈 起 自己 的 生肖 ， 因而 它 也 成为 了 传统 文化 的 一 部分 。",
+       "m": [
+        "Even today the Chinese talk about their animal at New Year, and so it has become part of traditional culture.",
+        "Todavía hoy los chinos hablan de su animal en Año Nuevo, y por ello forma parte de la cultura tradicional."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "How did the rat win?",
+        "¿Cómo ganó la rata?"
+       ],
+       "opts": [
+        [
+         "It rode on the ox",
+         "It swam fastest",
+         "It took a boat"
+        ],
+        [
+         "Fue sobre el buey",
+         "Nadó más rápido",
+         "Tomó una barca"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How often does an animal's year come round?",
+        "¿Cada cuánto vuelve el año de un animal?"
+       ],
+       "opts": [
+        [
+         "Every twelve years",
+         "Every year",
+         "Every ten years"
+        ],
+        [
+         "Cada doce años",
+         "Cada año",
+         "Cada diez años"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "分别",
+    "Saying goodbye",
+    "Despedidas"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "高兴 得 不得了",
+      "不得了: like anything",
+      "不得了: una barbaridad"
+     ],
+     "text": [
+      "Adjective + 得 + 不得了 (bùdéliǎo) = extremely: 高兴得不得了, 热得不得了. It also works with verbs of feeling: 想得不得了. Alone, 不得了了！ means that something terrible has happened.",
+      "Adjetivo + 得 + 不得了 (bùdéliǎo) = muchísimo: 高兴得不得了, 热得不得了. También va con verbos de sentimiento: 想得不得了. Solo, 不得了了！ dice que ha pasado algo terrible."
+     ],
+     "ex": [
+      {
+       "s": "收到 礼物 ， 孩子 高兴 得 不得了 。",
+       "m": [
+        "The child was overjoyed with the present.",
+        "El niño se puso contentísimo con el regalo."
+       ]
+      },
+      {
+       "s": "今年 夏天 热 得 不得了 。",
+       "m": [
+        "This summer is hot like anything.",
+        "Este verano hace un calor tremendo."
+       ]
+      },
+      {
+       "s": "他 后悔 得 不得了 。",
+       "m": [
+        "He regrets it terribly.",
+        "Se arrepiente muchísimo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "听说 你 要 来 ， 妈妈 开心 得 ____ 。",
+       "opts": [
+        "不得了",
+        "不得不",
+        "不行 吗"
+       ],
+       "m": [
+        "Mum is overjoyed to hear that you're coming.",
+        "Mamá está contentísima de que vengas."
+       ]
+      },
+      {
+       "s": "考试 那天 我 紧张 ____ 不得了 。",
+       "opts": [
+        "得",
+        "的",
+        "地"
+       ],
+       "m": [
+        "On the day of the exam I was terribly nervous.",
+        "El día del examen estaba nerviosísimo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "这 条 街 晚上 热闹 得 不得了 。",
+      "m": [
+       "This street is terribly lively at night.",
+       "Esta calle es animadísima por la noche."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "舍不得 ， 用不着",
+      "舍不得, 用不着: set verb phrases",
+      "舍不得, 用不着: expresiones fijas"
+     ],
+     "text": [
+      "舍不得 (shěbude) = can't bear to part with or to use: 舍不得走. The opposite is 舍得. 用不着 (yòngbuzháo) = there's no need: 用不着生气. 怪不得 (guàibude) = no wonder.",
+      "舍不得 (shěbude) = dar pena dejar o usar algo: 舍不得走. Lo contrario es 舍得. 用不着 (yòngbuzháo) = no hace falta: 用不着生气. 怪不得 (guàibude) = con razón."
+     ],
+     "ex": [
+      {
+       "s": "快 毕业 了 ， 我 舍不得 离开 同学 们 。",
+       "m": [
+        "We'll finish school soon, and I can't bear to leave my classmates.",
+        "Pronto nos graduamos y me da pena separarme de mis compañeros."
+       ]
+      },
+      {
+       "s": "这 件 衣服 太 贵 了 ， 她 舍不得 买 。",
+       "m": [
+        "This is so expensive that she can't bring herself to buy it.",
+        "Es tan cara que no se decide a comprarla."
+       ]
+      },
+      {
+       "s": "路 很 近 ， 用不着 打车 。",
+       "m": [
+        "It's very near, there's no need for a taxi.",
+        "Está muy cerca, no hace falta un taxi."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这 是 小 事 ， ____ 告诉 老板 。",
+       "opts": [
+        "用不着",
+        "舍不得",
+        "不得了"
+       ],
+       "m": [
+        "It's a small matter, there's no need to tell the boss.",
+        "Es poca cosa, no hace falta decírselo al jefe."
+       ]
+      },
+      {
+       "s": "奶奶 ____ 扔 这些 旧 东西 。",
+       "opts": [
+        "舍不得",
+        "用不着 了",
+        "不得了"
+       ],
+       "m": [
+        "Grandma can't bear to throw away these old things.",
+        "A la abuela le da pena tirar estas cosas viejas."
+       ]
+      }
+     ],
+     "order": {
+      "s": "你 用不着 为 我 担心 。",
+      "m": [
+       "You don't need to worry about me.",
+       "No hace falta que te preocupes por mí."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "连忙 ， 急忙 ， 尽快",
+      "连忙, 急忙, 尽快: in a hurry",
+      "连忙, 急忙, 尽快: con prisa"
+     ],
+     "text": [
+      "连忙 (liánmáng) and 急忙 (jímáng) tell how somebody reacted at once; they are only for the past or a story. For a request or plan use 赶快 or 尽快 (jǐnkuài) = as soon as possible.",
+      "连忙 (liánmáng) y 急忙 (jímáng) cuentan cómo alguien reaccionó enseguida; solo sirven para el pasado o un relato. Para una petición o un plan se usa 赶快 o 尽快 (jǐnkuài) = lo antes posible."
+     ],
+     "ex": [
+      {
+       "s": "看见 老人 上 车 ， 他 连忙 站 起来 。",
+       "m": [
+        "When he saw the old man get on, he stood up at once.",
+        "Al ver subir al anciano, se levantó enseguida."
+       ]
+      },
+      {
+       "s": "听 到 敲 门 声 ， 她 急忙 去 开门 。",
+       "m": [
+        "When she heard the knock, she hurried to open the door.",
+        "Al oír que llamaban, corrió a abrir la puerta."
+       ]
+      },
+      {
+       "s": "请 尽快 给 我 回答 。",
+       "m": [
+        "Please answer me as soon as possible.",
+        "Respóndame lo antes posible, por favor."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "我 不 小心 碰 到 了 他 ， ____ 说 对不起 。",
+       "opts": [
+        "连忙",
+        "尽快",
+        "即将"
+       ],
+       "m": [
+        "I bumped into him by accident and said sorry at once.",
+        "Choqué con él sin querer y enseguida le pedí perdón."
+       ]
+      },
+      {
+       "s": "你 要 ____ 完成 这 份 报告 。",
+       "opts": [
+        "尽快",
+        "连忙",
+        "急忙 地"
+       ],
+       "m": [
+        "You need to finish this report as soon as possible.",
+        "Tienes que terminar este informe lo antes posible."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 急忙 跑 到 车站 。",
+      "m": [
+       "He hurried to the station.",
+       "Corrió a toda prisa a la estación."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "站台上的父亲",
+      "Father on the platform",
+      "El padre en el andén"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "十 八 岁 那 年 ， 我 考上 了 北方 的 大学 ， 父亲 送 我 去 火车站 。",
+       "m": [
+        "When I was eighteen I got into a university in the north, and Father took me to the station.",
+        "A los dieciocho años entré en una universidad del norte y mi padre me llevó a la estación."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "一路 上 他 没 怎么 说话 ， 只是 说 ： “ 到 了 学校 ， 用不着 省 钱 。 ”",
+       "m": [
+        "He hardly spoke on the way, and only said: “When you're there, you needn't save money.”",
+        "Casi no habló por el camino, solo dijo: «Allí no hace falta que ahorres»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "火车 快 开 了 ， 他 突然 说 ： “ 等 一下 ！ ” 便 急忙 跑 了 出去 。",
+       "m": [
+        "The train was about to leave when he suddenly said: “Wait!” and hurried off.",
+        "El tren estaba por salir cuando de repente dijo: «¡Espera!», y salió corriendo."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "几 分钟 以后 ， 他 抱 着 一 袋 橘子 跑 回来 ， 热 得 满 头 是 汗 。",
+       "m": [
+        "A few minutes later he came running back with a bag of tangerines, dripping with sweat.",
+        "A los pocos minutos volvió corriendo con una bolsa de mandarinas, sudando a mares."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 连忙 接 过来 ， 心里 难受 得 不得了 ， 却 不 知道 说 什么 。",
+       "m": [
+        "I quickly took them. My heart ached terribly, but I didn't know what to say.",
+        "Las tomé enseguida. Me dolía muchísimo el corazón, pero no supe qué decir."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "火车 开 了 ， 父亲 站 在 那里 ， 越 来 越 小 。 我 才 明白 ， 他 有 多么 舍不得 我 。",
+       "m": [
+        "The train left, and Father stood there getting smaller and smaller. Only then did I understand how hard it was for him to let me go.",
+        "El tren arrancó y mi padre se quedó allí, cada vez más pequeño. Solo entonces entendí cuánto le costaba separarse de mí."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Why did Father run off?",
+        "¿Por qué salió corriendo el padre?"
+       ],
+       "opts": [
+        [
+         "To buy tangerines",
+         "To buy a ticket",
+         "To answer the phone"
+        ],
+        [
+         "Para comprar mandarinas",
+         "Para comprar un billete",
+         "Para contestar al teléfono"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What did the writer understand?",
+        "¿Qué comprendió quien escribe?"
+       ],
+       "opts": [
+        [
+         "How hard the farewell was for Father",
+         "That Father was angry",
+         "That the train was late"
+        ],
+        [
+         "Lo que le costaba al padre la despedida",
+         "Que su padre estaba enfadado",
+         "Que el tren iba con retraso"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 10,
+   "title": [
+    "现代生活",
+    "Modern life",
+    "La vida moderna"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "… ， 为的是 …",
+      "为的是: the aim being",
+      "为的是: con el fin de"
+     ],
+     "text": [
+      "为的是 (wèi de shì) comes in the second half and names the aim: 他拼命工作，为的是孩子 = he works so hard for his child's sake. 为了 usually comes first; 为的是 always second.",
+      "为的是 (wèi de shì) va en la segunda parte y nombra el fin: 他拼命工作，为的是孩子 = trabaja tanto por su hijo. 为了 suele ir primero; 为的是, siempre segundo."
+     ],
+     "ex": [
+      {
+       "s": "他 每 天 早起 ， 为的是 多 学 一点儿 。",
+       "m": [
+        "He gets up early every day in order to learn a bit more.",
+        "Madruga todos los días para aprender un poco más."
+       ]
+      },
+      {
+       "s": "我们 做 这些 调查 ， 为的是 了解 用户 的 需求 。",
+       "m": [
+        "We do these surveys to understand what users need.",
+        "Hacemos estas encuestas para conocer las necesidades de los usuarios."
+       ]
+      },
+      {
+       "s": "她 搬 到 这里 ， 为的是 离 父母 近 一些 。",
+       "m": [
+        "She moved here to be nearer to her parents.",
+        "Se mudó aquí para estar más cerca de sus padres."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 努力 存 钱 ， ____ 买 一 套 房子 。",
+       "opts": [
+        "为的是",
+        "因而 是",
+        "可见"
+       ],
+       "m": [
+        "He saves hard in order to buy a flat.",
+        "Ahorra mucho para comprar una casa."
+       ]
+      },
+      {
+       "s": "我 告诉 你 这些 ， 为的是 ____ 。",
+       "opts": [
+        "帮助 你",
+        "不 告诉 你",
+        "你 帮助 过"
+       ],
+       "m": [
+        "I'm telling you this to help you.",
+        "Te cuento esto para ayudarte."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 提前 出发 为的是 不 迟到 。",
+      "m": [
+       "I'm leaving early so as not to be late.",
+       "Salgo antes para no llegar tarde."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "昨天 晚上 在 家 跟 朋友 …",
+      "The order of time, place, manner",
+      "El orden de tiempo, lugar y modo"
+     ],
+     "text": [
+      "Several adverbials stand before the verb in a fixed order: time, place, with whom, manner, then the verb: 他昨天在公园跟朋友高兴地聊天. Time can also open the sentence.",
+      "Varios complementos van antes del verbo en un orden fijo: tiempo, lugar, con quién, modo y luego el verbo: 他昨天在公园跟朋友高兴地聊天. El tiempo también puede abrir la frase."
+     ],
+     "ex": [
+      {
+       "s": "我 昨天 在 图书馆 认真 地 看 了 三 个 小时 书 。",
+       "m": [
+        "Yesterday I read carefully in the library for three hours.",
+        "Ayer leí con atención tres horas en la biblioteca."
+       ]
+      },
+      {
+       "s": "他 每 天 早上 在 公园 跟 邻居 一起 跑步 。",
+       "m": [
+        "Every morning he runs in the park with his neighbour.",
+        "Todas las mañanas corre en el parque con su vecino."
+       ]
+      },
+      {
+       "s": "她 刚才 在 办公室 轻轻 地 对 我 说 了 一 句 话 。",
+       "m": [
+        "Just now, in the office, she said something to me in a low voice.",
+        "Hace un momento me dijo algo en voz baja en la oficina."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "我们 ____ 一起 吃 饭 。",
+       "opts": [
+        "明天 在 饭馆",
+        "在 饭馆 明天",
+        "一起 明天 在 饭馆"
+       ],
+       "m": [
+        "Tomorrow we are eating together in a restaurant.",
+        "Mañana comemos juntos en un restaurante."
+       ]
+      },
+      {
+       "s": "他 高兴 ____ 告诉 我 这个 消息 。",
+       "opts": [
+        "地",
+        "得",
+        "的"
+       ],
+       "m": [
+        "He told me the news happily.",
+        "Me contó contento la noticia."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 晚上 在 家 跟 妈妈 一起 做饭 。",
+      "m": [
+       "In the evening I cook at home with my mum.",
+       "Por la noche cocino en casa con mi mamá."
+      ],
+      "also": [
+       "晚上 我 在 家 跟 妈妈 一起 做饭 。"
+      ]
+     }
+    },
+    {
+     "title": [
+      "我 大 他 三 岁",
+      "A + adjective + B + how much",
+      "A + adjetivo + B + cuánto"
+     ],
+     "text": [
+      "In short comparisons 比 can disappear: 我大他三岁 = 我比他大三岁. It only works with a few one-syllable adjectives (大, 小, 高, 早, 晚) and needs the difference at the end.",
+      "En comparaciones cortas 比 puede desaparecer: 我大他三岁 = 我比他大三岁. Solo vale con algunos adjetivos de una sílaba (大, 小, 高, 早, 晚) y necesita la diferencia al final."
+     ],
+     "ex": [
+      {
+       "s": "我 大 他 三 岁 。",
+       "m": [
+        "I'm three years older than him.",
+        "Le llevo tres años."
+       ]
+      },
+      {
+       "s": "哥哥 高 我 一 头 。",
+       "m": [
+        "My brother is a head taller than me.",
+        "Mi hermano me saca una cabeza."
+       ]
+      },
+      {
+       "s": "她 早 我 两 年 毕业 。",
+       "m": [
+        "She graduated two years before me.",
+        "Se graduó dos años antes que yo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "妹妹 ____ 我 五 岁 。",
+       "opts": [
+        "小",
+        "比 小",
+        "小 比"
+       ],
+       "m": [
+        "My sister is five years younger than me.",
+        "Mi hermana es cinco años menor que yo."
+       ]
+      },
+      {
+       "s": "他 高 我 ____ 。",
+       "opts": [
+        "五 厘米",
+        "很 多 高",
+        "厘米 五"
+       ],
+       "m": [
+        "He is five centimetres taller than me.",
+        "Es cinco centímetros más alto que yo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 晚 他 一 年 进 公司 。",
+      "m": [
+       "I joined the company a year after him.",
+       "Entré en la empresa un año después que él."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "机器人同事",
+      "My colleague the robot",
+      "Mi compañero robot"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "听说 你们 公司 来 了 一 个 新 同事 ， 不用 吃 饭 ， 也 不用 睡觉 ？",
+       "m": [
+        "I hear your company has a new colleague who needs neither food nor sleep?",
+        "¿Es verdad que tienen un compañero nuevo que ni come ni duerme?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "对 ， 是 一 个 机器人 ！ 它 负责 回答 客户 的 问题 ， 比 我们 都 有 耐心 。",
+       "m": [
+        "Yes, it's a robot! It answers customers' questions and is more patient than all of us.",
+        "Sí, ¡es un robot! Responde a los clientes y tiene más paciencia que todos nosotros."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "你 不 担心 有 一 天 它 会 代替 你 吗 ？",
+       "m": [
+        "Aren't you worried that one day it will replace you?",
+        "¿No te preocupa que un día te sustituya?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "刚 开始 有点儿 担心 。 后来 我 发现 ， 公司 用 它 ， 为的是 让 我们 有 更 多 时间 做 重要 的 工作 。",
+       "m": [
+        "At first I was a little. Then I found that the company uses it so that we have more time for important work.",
+        "Al principio un poco. Luego vi que la empresa lo usa para que tengamos más tiempo para lo importante."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "那 它 有 没有 缺点 ？",
+       "m": [
+        "And has it any faults?",
+        "¿Y tiene algún defecto?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "有 ， 它 听 不 懂 笑话 。 昨天 我 在 办公室 给 它 讲 了 一 个 笑话 ， 它 认真 地 说 ： “ 这个 问题 我 需要 再 学习 。 ”",
+       "m": [
+        "Yes, it doesn't understand jokes. Yesterday in the office I told it one, and it said earnestly: “I need to study this question further.”",
+        "Sí, no entiende los chistes. Ayer en la oficina le conté uno y me dijo muy serio: «Necesito estudiar más esta cuestión»."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Why does the company use the robot?",
+        "¿Para qué usa la empresa el robot?"
+       ],
+       "opts": [
+        [
+         "To free time for important work",
+         "To save food",
+         "To replace everyone"
+        ],
+        [
+         "Para dejar tiempo a lo importante",
+         "Para ahorrar comida",
+         "Para sustituir a todos"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What can't the robot do?",
+        "¿Qué no sabe hacer el robot?"
+       ],
+       "opts": [
+        [
+         "Understand jokes",
+         "Answer questions",
+         "Be patient"
+        ],
+        [
+         "Entender chistes",
+         "Responder preguntas",
+         "Tener paciencia"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "准备好了吗？",
+    "Are you ready?",
+    "¿Listos?"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "万一 …",
+      "万一: just in case",
+      "万一: por si acaso"
+     ],
+     "text": [
+      "万一 (wànyī) is an “if” for something unlikely and usually unwelcome: 万一下雨怎么办？ = what if it rains? With 以防万一 = just in case.",
+      "万一 (wànyī) es un «si» para algo poco probable y normalmente malo: 万一下雨怎么办？ = ¿y si llueve? 以防万一 = por si acaso."
+     ],
+     "ex": [
+      {
+       "s": "带 上 药 吧 ， 万一 生病 了 呢 ？",
+       "m": [
+        "Take some medicine, what if you get ill?",
+        "Lleva medicinas, ¿y si te enfermas?"
+       ]
+      },
+      {
+       "s": "万一 迷路 了 ， 就 给 我 打电话 。",
+       "m": [
+        "If by any chance you get lost, call me.",
+        "Si por casualidad te pierdes, llámame."
+       ]
+      },
+      {
+       "s": "万一 他 不 来 ， 我们 怎么办 ？",
+       "m": [
+        "What shall we do if he doesn't come?",
+        "¿Y si no viene, qué hacemos?"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "早 点 出发 吧 ， ____ 堵车 呢 ？",
+       "opts": [
+        "万一",
+        "为的是",
+        "虽然"
+       ],
+       "m": [
+        "Let's leave early, what if there's a traffic jam?",
+        "Salgamos temprano, ¿y si hay atasco?"
+       ]
+      },
+      {
+       "s": "万一 丢 了 护照 ， ____ 联系 使馆 。",
+       "opts": [
+        "就",
+        "却",
+        "才"
+       ],
+       "m": [
+        "Should you lose your passport, contact the embassy.",
+        "Si por casualidad pierdes el pasaporte, contacta con la embajada."
+       ]
+      }
+     ],
+     "order": {
+      "s": "万一 失败 了 也 没关系 。",
+      "m": [
+       "Should it fail, it doesn't matter either.",
+       "Si por lo que sea sale mal, tampoco pasa nada."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "… ， 总之 …",
+      "总之: in short",
+      "总之: en resumen"
+     ],
+     "text": [
+      "总之 (zǒngzhī) sums up what came before: 有人喜欢，有人不喜欢，总之看法不一样. It can also mean “anyway”: 总之，你一定要来. It opens the last part and is followed by a pause or not.",
+      "总之 (zǒngzhī) resume lo anterior: 有人喜欢，有人不喜欢，总之看法不一样. También significa «en fin»: 总之，你一定要来. Abre la última parte, con pausa o sin ella."
+     ],
+     "ex": [
+      {
+       "s": "他 会 唱 歌 、 会 画 画 、 会 做饭 ， 总之 什么 都 会 。",
+       "m": [
+        "He sings, paints, cooks: in short, he can do everything.",
+        "Canta, pinta, cocina: en resumen, sabe hacer de todo."
+       ]
+      },
+      {
+       "s": "不管 怎么 说 ， 总之 是 我 不 对 。",
+       "m": [
+        "Whatever one may say, in short I was wrong.",
+        "Digan lo que digan, en fin, la culpa fue mía."
+       ]
+      },
+      {
+       "s": "有 人 坐 车 ， 有 人 走路 ， 总之 大家 都 到 了 。",
+       "m": [
+        "Some came by car, some on foot: in short, everyone got here.",
+        "Unos en coche, otros a pie: en fin, todos llegaron."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "吃 得 好 、 睡 得 好 、 多 运动 ， ____ 要 照顾 好 自己 。",
+       "opts": [
+        "总之",
+        "万一",
+        "哪怕"
+       ],
+       "m": [
+        "Eat well, sleep well, exercise: in short, take care of yourself.",
+        "Come bien, duerme bien, haz ejercicio: en resumen, cuídate."
+       ]
+      },
+      {
+       "s": "我 不 知道 为什么 ， ____ 我 不 喜欢 他 。",
+       "opts": [
+        "总之",
+        "因而",
+        "从而"
+       ],
+       "m": [
+        "I don't know why, but anyway I don't like him.",
+        "No sé por qué, pero en fin, no me cae bien."
+       ]
+      }
+     ],
+     "order": {
+      "s": "总之 这 次 活动 很 成功 。",
+      "m": [
+       "In short, the event was a success.",
+       "En resumen, la actividad fue un éxito."
+      ],
+      "also": [
+       "这 次 活动 总之 很 成功 。"
+      ]
+     }
+    },
+    {
+     "title": [
+      "说着 说着 就 哭 了",
+      "V着V着: while doing it",
+      "V着V着: mientras lo hacía"
+     ],
+     "text": [
+      "Verb + 着 twice: while someone was doing one thing, another happened without their noticing: 看着看着睡着了 = fell asleep while reading. 就 often follows.",
+      "Verbo + 着 dos veces: mientras alguien hacía una cosa, ocurrió otra sin darse cuenta: 看着看着睡着了 = se durmió leyendo. A menudo le sigue 就."
+     ],
+     "ex": [
+      {
+       "s": "他 看 着 看 着 书 就 睡着 了 。",
+       "m": [
+        "He fell asleep while reading.",
+        "Se quedó dormido leyendo."
+       ]
+      },
+      {
+       "s": "她 说 着 说 着 就 哭 了 起来 。",
+       "m": [
+        "She started to cry as she was speaking.",
+        "Mientras hablaba, se echó a llorar."
+       ]
+      },
+      {
+       "s": "我们 走 着 走 着 ， 天 就 黑 了 。",
+       "m": [
+        "As we walked and walked, it got dark.",
+        "Caminando, caminando, se hizo de noche."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "孩子 玩 着 ____ 就 忘 了 时间 。",
+       "opts": [
+        "玩 着",
+        "玩 了",
+        "在 玩"
+       ],
+       "m": [
+        "The child was playing and lost track of time.",
+        "El niño, jugando, se olvidó de la hora."
+       ]
+      },
+      {
+       "s": "他 听 着 听 着 ， 忽然 ____ 。",
+       "opts": [
+        "笑 了 起来",
+        "听 着",
+        "在 听"
+       ],
+       "m": [
+        "As he was listening, he suddenly started to laugh.",
+        "Mientras escuchaba, de repente se echó a reír."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 想 着 想 着 就 睡着 了 。",
+      "m": [
+       "I fell asleep while I was thinking.",
+       "Pensando, pensando, me quedé dormido."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "妈妈的箱子",
+      "Mum's suitcase",
+      "La maleta de mamá"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "我 第 一 次 出国 留学 的 时候 ， 妈妈 帮 我 收拾 行李 。",
+       "m": [
+        "When I went abroad to study for the first time, Mum helped me pack.",
+        "Cuando me fui a estudiar al extranjero por primera vez, mamá me ayudó a hacer la maleta."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "她 把 药 、 伞 、 毛衣 一 件 一 件 往 箱子 里 放 ， 嘴 里 不停 地 说 ： “ 万一 感冒 了 呢 ？ 万一 下雨 了 呢 ？ ”",
+       "m": [
+        "She put in medicine, an umbrella and jumpers, one after the other, saying all the time: “What if you catch a cold? What if it rains?”",
+        "Metía medicinas, un paraguas, jerséis, uno tras otro, sin dejar de decir: «¿Y si te resfrías? ¿Y si llueve?»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 笑 她 ： “ 妈 ， 国外 什么 都 能 买 到 ， 用不着 带 这么 多 。 ”",
+       "m": [
+        "I laughed at her: “Mum, you can buy everything abroad, there's no need to take so much.”",
+        "Me reí de ella: «Mamá, en el extranjero se puede comprar de todo, no hace falta llevar tanto»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "她 说 着 说 着 ， 眼睛 就 红 了 。",
+       "m": [
+        "As she was speaking, her eyes turned red.",
+        "Mientras hablaba, se le enrojecieron los ojos."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "到 了 国外 的 第 二 天 ， 我 果然 发烧 了 。 打开 箱子 ， 药 就 放 在 最 上面 。",
+       "m": [
+        "On my second day abroad I did get a fever. I opened the case, and the medicine lay right on top.",
+        "Al segundo día me dio fiebre, tal como ella temía. Abrí la maleta y la medicina estaba arriba del todo."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "总之 ， 无论 我 走 多 远 ， 妈妈 总是 比 我 先 想到 “ 万一 ” 。",
+       "m": [
+        "In short, however far I go, Mum always thinks of “what if” before I do.",
+        "En fin, por lejos que vaya, mamá siempre piensa en el «por si acaso» antes que yo."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What did Mum keep saying?",
+        "¿Qué repetía mamá?"
+       ],
+       "opts": [
+        [
+         "What if …?",
+         "Hurry up!",
+         "Save money!"
+        ],
+        [
+         "¿Y si…?",
+         "¡Date prisa!",
+         "¡Ahorra!"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What happened on the second day?",
+        "¿Qué pasó el segundo día?"
+       ],
+       "opts": [
+        [
+         "The writer had a fever",
+         "The suitcase was lost",
+         "It rained"
+        ],
+        [
+         "Tuvo fiebre",
+         "Se perdió la maleta",
+         "Llovió"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "回头看",
+    "Looking back",
+    "Mirar atrás"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "不是 … ， 还是 … 吗",
+      "Several ways to say “even so”",
+      "Varias formas de decir «aun así»"
+     ],
+     "text": [
+      "就算 and 哪怕 imagine a case, 尽管 states a fact. With a question: 他不是也失败过吗？ = didn't he fail too? Such questions tell the listener that the answer is clear.",
+      "就算 y 哪怕 imaginan un caso, 尽管 afirma un hecho. Con una pregunta: 他不是也失败过吗？ = ¿acaso no fracasó él también? Estas preguntas dan la respuesta por evidente."
+     ],
+     "ex": [
+      {
+       "s": "别 难过 ， 他 不 是 也 失败 过 吗 ？",
+       "m": [
+        "Don't be sad, didn't he fail too?",
+        "No te pongas triste, ¿acaso no fracasó él también?"
+       ]
+      },
+      {
+       "s": "你 不 是 还 有 机会 吗 ？",
+       "m": [
+        "You still have a chance, don't you?",
+        "¿Acaso no tienes otra oportunidad?"
+       ]
+      },
+      {
+       "s": "尽管 失败 了 ， 他 还是 很 感谢 大家 。",
+       "m": [
+        "Although he failed, he was still grateful to everyone.",
+        "Aunque fracasó, siguió agradecido con todos."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "你 ____ 说 过 不 后悔 吗 ？",
+       "opts": [
+        "不 是",
+        "是 不",
+        "没 是"
+       ],
+       "m": [
+        "Didn't you say you had no regrets?",
+        "¿No dijiste que no te arrepentías?"
+       ]
+      },
+      {
+       "s": "哪怕 走 得 慢 ， 我们 ____ 一直 在 前进 。",
+       "opts": [
+        "也",
+        "就",
+        "却 才"
+       ],
+       "m": [
+        "Even if we go slowly, we are still moving forward.",
+        "Aunque vayamos despacio, seguimos avanzando."
+       ]
+      }
+     ],
+     "order": {
+      "s": "这 不 是 你 一直 想要 的 吗 ？",
+      "m": [
+       "Isn't this what you've always wanted?",
+       "¿No es esto lo que siempre has querido?"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "没 完 没 了",
+      "没 A 没 B, A 着 A 着: four-character patterns",
+      "没 A 没 B: expresiones de cuatro caracteres"
+     ],
+     "text": [
+      "Some patterns make four-character phrases: 没完没了 = without end, 没日没夜 = day and night, 大大小小 = big and small. They work like an adjective or adverb and often take 地 or 的.",
+      "Algunos moldes forman frases de cuatro caracteres: 没完没了 = sin fin, 没日没夜 = día y noche, 大大小小 = grandes y pequeños. Funcionan como adjetivo o adverbio y a menudo llevan 地 o 的."
+     ],
+     "ex": [
+      {
+       "s": "他 没完没了 地 说 自己 的 事 。",
+       "m": [
+        "He talks about himself without end.",
+        "Habla de sí mismo sin parar."
+       ]
+      },
+      {
+       "s": "工人 们 没日没夜 地 工作 。",
+       "m": [
+        "The workers work day and night.",
+        "Los obreros trabajan día y noche."
+       ]
+      },
+      {
+       "s": "桌子 上 放 着 大大小小 的 盒子 。",
+       "m": [
+        "There are boxes of all sizes on the table.",
+        "En la mesa hay cajas de todos los tamaños."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "雨 ____ 地 下 了 一 个 星期 。",
+       "opts": [
+        "没完没了",
+        "大大小小",
+        "不见不散"
+       ],
+       "m": [
+        "It rained without end for a week.",
+        "Llovió sin parar una semana."
+       ]
+      },
+      {
+       "s": "为了 完成 项目 ， 他 ____ 地 干 了 一 个 月 。",
+       "opts": [
+        "没日没夜",
+        "大大小小",
+        "不见不散"
+       ],
+       "m": [
+        "To finish the project he worked day and night for a month.",
+        "Para terminar el proyecto trabajó día y noche un mes."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 没完没了 地 给 我 打电话 。",
+      "m": [
+       "He phones me without end.",
+       "Me llama sin parar."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "再 说 也 没 用",
+      "再 … 也 …: no matter how much",
+      "再 … 也 …: por más que"
+     ],
+     "text": [
+      "再 + adjective or verb + 也 …: however much, the result stays the same: 再贵也要买 = I'll buy it however expensive it is, 再说也没用 = it's no use saying more.",
+      "再 + adjetivo o verbo + 也 …: por más que, el resultado no cambia: 再贵也要买 = lo compro por caro que sea, 再说也没用 = de nada sirve decir más."
+     ],
+     "ex": [
+      {
+       "s": "事情 已经 决定 了 ， 再 说 也 没 用 。",
+       "m": [
+        "It's been decided, there's no use talking any more.",
+        "Ya está decidido, de nada sirve decir más."
+       ]
+      },
+      {
+       "s": "工作 再 忙 也 要 注意 身体 。",
+       "m": [
+        "However busy you are at work, look after your health.",
+        "Por mucho trabajo que tengas, cuida la salud."
+       ]
+      },
+      {
+       "s": "天 再 黑 ， 总 会 亮 的 。",
+       "m": [
+        "However dark the night, day will come.",
+        "Por oscura que sea la noche, siempre amanece."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "你 ____ 生气 也 不 能 解决 问题 。",
+       "opts": [
+        "再",
+        "更",
+        "最"
+       ],
+       "m": [
+        "However angry you get, it won't solve the problem.",
+        "Por más que te enfades, no se resuelve el problema."
+       ]
+      },
+      {
+       "s": "山 再 高 ， 我们 ____ 能 爬 上去 。",
+       "opts": [
+        "也",
+        "才",
+        "却"
+       ],
+       "m": [
+        "However high the mountain, we can climb it.",
+        "Por alta que sea la montaña, podemos subirla."
+       ]
+      }
+     ],
+     "order": {
+      "s": "路 再 远 我 也 要 去 。",
+      "m": [
+       "I'll go, however far it is.",
+       "Iré por lejos que esté."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "给十年后的自己",
+      "To myself in ten years",
+      "A mí mismo dentro de diez años"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "亲爱 的 我 ： 你 好 ！ 今天 老师 让 我们 给 十 年 后 的 自己 写 一 封 信 。",
+       "m": [
+        "Dear me, hello! Today the teacher asked us to write a letter to ourselves in ten years.",
+        "Querido yo: ¡hola! Hoy el profesor nos pidió escribir una carta a nosotros mismos dentro de diez años."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "现在 的 我 ， 每 天 有 没完没了 的 作业 ， 大大小小 的 考试 。",
+       "m": [
+        "At the moment I have homework without end every day, and exams big and small.",
+        "Ahora tengo deberes sin fin todos los días y exámenes grandes y pequeños."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "你 还 记得 吗 ？ 那 时 我们 最 大 的 梦想 ， 是 坐 着 火车 去 看 世界 。",
+       "m": [
+        "Do you remember? Our greatest dream then was to see the world by train.",
+        "¿Te acuerdas? Entonces nuestro mayor sueño era ver el mundo en tren."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 不 知道 你 现在 过 得 怎么样 。 也许 很 成功 ， 也许 很 普通 。",
+       "m": [
+        "I don't know how you are doing now. Perhaps you're successful, perhaps quite ordinary.",
+        "No sé cómo te va ahora. Quizás seas un éxito, quizás alguien muy normal."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "哪怕 梦想 没有 完全 实现 ， 你 也 不要 怪 自己 ， 我们 不 是 一直 在 努力 吗 ？",
+       "m": [
+        "Even if the dream hasn't quite come true, don't blame yourself. Haven't we been trying all along?",
+        "Aunque el sueño no se haya cumplido del todo, no te culpes. ¿Acaso no nos hemos esforzado siempre?"
+       ]
+      },
+      {
+       "who": "N",
+       "s": "工作 再 忙 ， 也 别 忘 了 抬头 看 看 天空 。 十 年 前 的 你",
+       "m": [
+        "However busy you are, don't forget to look up at the sky. Yourself, ten years ago",
+        "Por mucho trabajo que tengas, no olvides levantar la vista al cielo. Tú, hace diez años"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What was the greatest dream?",
+        "¿Cuál era el mayor sueño?"
+       ],
+       "opts": [
+        [
+         "Seeing the world by train",
+         "Becoming rich",
+         "Passing all exams"
+        ],
+        [
+         "Ver el mundo en tren",
+         "Hacerse rico",
+         "Aprobar todos los exámenes"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What does the letter ask for?",
+        "¿Qué pide la carta?"
+       ],
+       "opts": [
+        [
+         "Not to blame oneself and to look at the sky",
+         "To work harder",
+         "To write back"
+        ],
+        [
+         "No culparse y mirar el cielo",
+         "Trabajar más",
+         "Responder la carta"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "zh-6": [
+  {
+   "units": 9,
+   "title": [
+    "选择",
+    "Choices",
+    "Decisiones"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "除非 … 才 …",
+      "除非: only if, unless",
+      "除非: solo si, a menos que"
+     ],
+     "text": [
+      "除非 (chúfēi) names the only condition that would change things. With 才: 除非你去，我才去 = I'll go only if you do. With 否则 or 不然: 除非你去，否则我不去 = I won't go unless you do.",
+      "除非 (chúfēi) nombra la única condición que cambiaría las cosas. Con 才: 除非你去，我才去 = solo voy si vas tú. Con 否则 o 不然: 除非你去，否则我不去 = no voy a menos que vayas tú."
+     ],
+     "ex": [
+      {
+       "s": "除非 你 亲自 去 请 ， 他 才 会 来 。",
+       "m": [
+        "He'll come only if you invite him in person.",
+        "Solo vendrá si lo invitas en persona."
+       ]
+      },
+      {
+       "s": "除非 下 大 雨 ， 否则 比赛 按时 进行 。",
+       "m": [
+        "The match goes ahead unless it rains heavily.",
+        "El partido se juega salvo que llueva mucho."
+       ]
+      },
+      {
+       "s": "除非 有 特别 的 事 ， 不然 他 从来 不 请假 。",
+       "m": [
+        "He never takes time off unless there's something special.",
+        "Nunca pide permiso, salvo que haya algo especial."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ 你 答应 我 ， 否则 我 不 走 。",
+       "opts": [
+        "除非",
+        "即使",
+        "凡是"
+       ],
+       "m": [
+        "I won't leave unless you promise me.",
+        "No me voy a menos que me lo prometas."
+       ]
+      },
+      {
+       "s": "除非 大家 都 同意 ， 我 ____ 签字 。",
+       "opts": [
+        "才",
+        "就",
+        "却"
+       ],
+       "m": [
+        "I'll sign only if everyone agrees.",
+        "Solo firmaré si todos están de acuerdo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "除非 生病 否则 他 每 天 都 跑步 。",
+      "m": [
+       "He runs every day unless he's ill.",
+       "Corre todos los días a menos que esté enfermo."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "要么 … 要么 …",
+      "要么 … 要么 …: either … or …",
+      "要么 … 要么 …: o … o …"
+     ],
+     "text": [
+      "要么 (yàome) offers two ways, and one must be chosen. It can stand before the subject or the verb. It is stronger than 或者 and typical of speech.",
+      "要么 (yàome) ofrece dos caminos y hay que elegir uno. Puede ir antes del sujeto o del verbo. Es más fuerte que 或者 y propio del habla."
+     ],
+     "ex": [
+      {
+       "s": "要么 你 来 ， 要么 我 去 。",
+       "m": [
+        "Either you come or I go.",
+        "O vienes tú o voy yo."
+       ]
+      },
+      {
+       "s": "我们 要么 坐 火车 ， 要么 坐 飞机 。",
+       "m": [
+        "We'll go either by train or by plane.",
+        "Iremos o en tren o en avión."
+       ]
+      },
+      {
+       "s": "周末 他 要么 睡觉 ， 要么 玩 游戏 。",
+       "m": [
+        "At weekends he either sleeps or plays games.",
+        "Los fines de semana o duerme o juega."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "你 要么 说 实话 ， ____ 什么 都 别 说 。",
+       "opts": [
+        "要么",
+        "还是",
+        "而且"
+       ],
+       "m": [
+        "Either tell the truth or say nothing.",
+        "O dices la verdad o no digas nada."
+       ]
+      },
+      {
+       "s": "____ 现在 开始 ， 要么 永远 不 开始 。",
+       "opts": [
+        "要么",
+        "除非",
+        "不但"
+       ],
+       "m": [
+        "Either start now or never.",
+        "O empiezas ahora o nunca."
+       ]
+      }
+     ],
+     "order": {
+      "s": "你 要么 道歉 要么 离开 这里 。",
+      "m": [
+       "Either you apologise or you leave.",
+       "O te disculpas o te vas de aquí."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "去不去滑雪？",
+      "Skiing or not?",
+      "¿A esquiar o no?"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "寒假 快 到 了 ， 我们 一起 去 滑雪 吧 ！",
+       "m": [
+        "The winter holidays are nearly here, let's go skiing!",
+        "Ya casi son las vacaciones de invierno, ¡vamos a esquiar!"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "滑雪 ？ 除非 有人 教 我 ， 否则 我 不 敢 去 。",
+       "m": [
+        "Skiing? I don't dare to go unless someone teaches me.",
+        "¿Esquiar? No me atrevo, a menos que alguien me enseñe."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "那里 有 专业 的 老师 。 你 要么 跟 老师 学 ， 要么 跟 我 学 。",
+       "m": [
+        "There are professional teachers. You can learn either from them or from me.",
+        "Allí hay profesores. O aprendes con ellos o conmigo."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "跟 你 学 ？ 你 去年 不 是 把 腿 摔 坏 了 吗 ？",
+       "m": [
+        "From you? Didn't you hurt your leg last year?",
+        "¿Contigo? ¿No te lastimaste la pierna el año pasado?"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "所以 我 最 知道 什么 动作 不 能 做 嘛 ！",
+       "m": [
+        "That's why I know best what not to do!",
+        "¡Por eso sé mejor que nadie lo que no hay que hacer!"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "听 起来 真 “ 可靠 ” 。 我 还是 跟 老师 学 吧 。",
+       "m": [
+        "That sounds really “reliable”. I'd rather learn from a teacher.",
+        "Suena muy «fiable». Mejor aprendo con un profesor."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What is B's condition?",
+        "¿Qué condición pone B?"
+       ],
+       "opts": [
+        [
+         "That someone teaches him",
+         "That it's cheap",
+         "That it's near"
+        ],
+        [
+         "Que alguien le enseñe",
+         "Que sea barato",
+         "Que esté cerca"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What happened to A last year?",
+        "¿Qué le pasó a A el año pasado?"
+       ],
+       "opts": [
+        [
+         "A hurt leg",
+         "A lost ticket",
+         "A cold"
+        ],
+        [
+         "Se lastimó la pierna",
+         "Perdió el billete",
+         "Se resfrió"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "城市的变化",
+    "A changing city",
+    "Una ciudad que cambia"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "绿化 、 可能 性",
+      "化, 性, 式, 型: building words",
+      "化, 性, 式, 型: formar palabras"
+     ],
+     "text": [
+      "Endings that make new words: 化 = to make or become (现代化 modernise, 绿化 make green), 性 = -ness, -ity (可能性 possibility, 必要性), 式 = in the style of (中式), 型 = type (大型, 小型).",
+      "Terminaciones que forman palabras: 化 = hacer o volverse (现代化 modernizar, 绿化 poner verde), 性 = -dad, -cia (可能性 posibilidad, 必要性), 式 = al estilo de (中式), 型 = tipo (大型, 小型)."
+     ],
+     "ex": [
+      {
+       "s": "大家 都 明白 环保 的 必要 性 。",
+       "m": [
+        "Everyone understands the need to protect the environment.",
+        "Todos entienden la necesidad de cuidar el medio ambiente."
+       ]
+      },
+      {
+       "s": "这 座 城市 正在 现代化 。",
+       "m": [
+        "This city is modernising.",
+        "Esta ciudad se está modernizando."
+       ]
+      },
+      {
+       "s": "附近 新 开 了 一 家 大 型 超市 。",
+       "m": [
+        "A large supermarket has opened nearby.",
+        "Han abierto un hipermercado cerca."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 成功 的 可能 ____ 很 大 。",
+       "opts": [
+        "性",
+        "化",
+        "型"
+       ],
+       "m": [
+        "He has a good chance of succeeding.",
+        "Tiene muchas posibilidades de éxito."
+       ]
+      },
+      {
+       "s": "这里 的 生活 越 来 越 现代 ____ 。",
+       "opts": [
+        "化",
+        "性",
+        "型"
+       ],
+       "m": [
+        "Life here is becoming more and more modern.",
+        "La vida aquí es cada vez más moderna."
+       ]
+      }
+     ],
+     "order": {
+      "s": "这 种 小 型 汽车 很 受 欢迎 。",
+      "m": [
+       "Small cars like this are very popular.",
+       "Este tipo de coche pequeño es muy popular."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "偷偷 ， 特意",
+      "偷偷, 特意, 特地: how and why",
+      "偷偷, 特意, 特地: cómo y para qué"
+     ],
+     "text": [
+      "偷偷 (tōutōu) = secretly, without anyone noticing. 特意 (tèyì) and 特地 (tèdì) = specially, on purpose for somebody or something. They stand before the verb.",
+      "偷偷 (tōutōu) = a escondidas. 特意 (tèyì) y 特地 (tèdì) = expresamente, a propósito para alguien o algo. Van antes del verbo."
+     ],
+     "ex": [
+      {
+       "s": "她 偷偷 地 哭 了 。",
+       "m": [
+        "She cried in secret.",
+        "Lloró a escondidas."
+       ]
+      },
+      {
+       "s": "这 是 我 特意 为 你 准备 的 。",
+       "m": [
+        "I prepared this specially for you.",
+        "Lo preparé expresamente para ti."
+       ]
+      },
+      {
+       "s": "他 特地 从 北京 来 看 我 。",
+       "m": [
+        "He came from Beijing specially to see me.",
+        "Vino de Pekín expresamente para verme."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "弟弟 ____ 吃 了 我 的 巧克力 。",
+       "opts": [
+        "偷偷",
+        "要么",
+        "除非"
+       ],
+       "m": [
+        "My brother secretly ate my chocolate.",
+        "Mi hermano se comió mi chocolate a escondidas."
+       ]
+      },
+      {
+       "s": "知道 你 爱 吃 鱼 ， 妈妈 ____ 去 买 了 一 条 。",
+       "opts": [
+        "特意",
+        "偷偷 不",
+        "否则"
+       ],
+       "m": [
+        "Knowing that you love fish, Mum went specially to buy one.",
+        "Como te gusta el pescado, mamá fue expresamente a comprar uno."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他们 偷偷 地 结婚 了 。",
+      "m": [
+       "They got married in secret.",
+       "Se casaron a escondidas."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "楼下的小花园",
+      "The garden downstairs",
+      "El jardín de abajo"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "十 年 前 ， 我们 楼 下 是 一 块 空 地 ， 到处 都 是 垃圾 。",
+       "m": [
+        "Ten years ago there was an empty piece of land below our building, full of rubbish.",
+        "Hace diez años, abajo de nuestro edificio había un terreno vacío, lleno de basura."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "有 一 天 ， 我 发现 有人 偷偷 在 那里 种 了 几 朵 花 。",
+       "m": [
+        "One day I found that someone had secretly planted a few flowers there.",
+        "Un día descubrí que alguien había plantado allí unas flores a escondidas."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "后来 我 才 知道 ， 是 隔壁 的 老太太 。 她 说 她 特意 选 了 容易 活 的 花 。",
+       "m": [
+        "Later I learned that it was the old lady next door. She said that she had specially chosen flowers that grow easily.",
+        "Después supe que era la anciana de al lado. Dijo que había elegido expresamente flores fáciles de cuidar."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "邻居 们 看见 了 ， 也 都 来 帮忙 ， 有 的 拿 垃圾 ， 有 的 种 树 。",
+       "m": [
+        "When the neighbours saw it, they all came to help: some cleared rubbish, some planted trees.",
+        "Al verlo, los vecinos fueron a ayudar: unos recogían basura, otros plantaban árboles."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "现在 ， 那里 变成 了 一 个 小 型 花园 ， 孩子 们 每 天 都 去 玩 。",
+       "m": [
+        "Now it has become a small garden, and children play there every day.",
+        "Ahora es un pequeño jardín y los niños juegan allí todos los días."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "原来 ， 改变 一 座 城市 ， 可以 从 几 朵 花 开始 。",
+       "m": [
+        "It turns out that changing a city can begin with a few flowers.",
+        "Resulta que cambiar una ciudad puede empezar por unas flores."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Who planted the first flowers?",
+        "¿Quién plantó las primeras flores?"
+       ],
+       "opts": [
+        [
+         "The old lady next door",
+         "The children",
+         "The writer"
+        ],
+        [
+         "La anciana de al lado",
+         "Los niños",
+         "Quien escribe"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What was there before?",
+        "¿Qué había antes?"
+       ],
+       "opts": [
+        [
+         "Rubbish",
+         "A shop",
+         "A school"
+        ],
+        [
+         "Basura",
+         "Una tienda",
+         "Una escuela"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "搬家",
+    "Moving house",
+    "La mudanza"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "干脆",
+      "干脆: just do it",
+      "干脆: directamente"
+     ],
+     "text": [
+      "干脆 (gāncuì) before a verb: enough hesitating, let's take the simple, complete solution: 太晚了，干脆住这儿吧. As an adjective it describes a person who decides quickly.",
+      "干脆 (gāncuì) delante de un verbo: basta de dudar, tomemos la solución simple y completa: 太晚了，干脆住这儿吧. Como adjetivo describe a quien decide rápido."
+     ],
+     "ex": [
+      {
+       "s": "太 晚 了 ， 你 干脆 住 在 这儿 吧 。",
+       "m": [
+        "It's so late, why don't you just stay here.",
+        "Es muy tarde, quédate directamente aquí."
+       ]
+      },
+      {
+       "s": "他 不 接 电话 ， 我 干脆 去 他 家 找 他 。",
+       "m": [
+        "He doesn't answer the phone, so I'll simply go to his place.",
+        "No contesta el teléfono, así que voy directamente a su casa."
+       ]
+      },
+      {
+       "s": "她 做 决定 很 干脆 。",
+       "m": [
+        "She makes decisions quickly.",
+        "Decide sin rodeos."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "电脑 老是 坏 ， ____ 买 一 台 新 的 吧 。",
+       "opts": [
+        "干脆",
+        "特意 不",
+        "要么"
+       ],
+       "m": [
+        "The computer keeps breaking down, let's just buy a new one.",
+        "El ordenador siempre falla, compremos uno nuevo y ya está."
+       ]
+      },
+      {
+       "s": "等 了 半 天 车 也 没 来 ， 我们 ____ 走 着 去 吧 。",
+       "opts": [
+        "干脆",
+        "除非",
+        "偷偷 的"
+       ],
+       "m": [
+        "The bus hasn't come for ages, let's just walk.",
+        "El autobús no llega, vamos caminando y listo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "你 干脆 告诉 他 实话 吧 。",
+      "m": [
+       "Just tell him the truth.",
+       "Dile directamente la verdad."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "总算",
+      "总算: at long last",
+      "总算: por fin"
+     ],
+     "text": [
+      "总算 (zǒngsuàn) = finally, after a long time or much effort, with relief. It is more colloquial than 终于. It can also mean “at least, all things considered”: 总算不错.",
+      "总算 (zǒngsuàn) = por fin, tras mucho tiempo o esfuerzo, con alivio. Es más coloquial que 终于. También significa «al fin y al cabo, dentro de lo que cabe»: 总算不错."
+     ],
+     "ex": [
+      {
+       "s": "找 了 一 个 小时 ， 总算 找 到 了 。",
+       "m": [
+        "After an hour of looking, I found it at last.",
+        "Tras una hora buscando, por fin lo encontré."
+       ]
+      },
+      {
+       "s": "你 总算 来 了 ， 大家 都 在 等 你 。",
+       "m": [
+        "You're here at last, everyone's waiting for you.",
+        "Por fin llegas, todos te están esperando."
+       ]
+      },
+      {
+       "s": "考试 总算 结束 了 。",
+       "m": [
+        "The exams are over at last.",
+        "Por fin terminaron los exámenes."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "雨 下 了 三 天 ， 今天 ____ 停 了 。",
+       "opts": [
+        "总算",
+        "干脆",
+        "要么"
+       ],
+       "m": [
+        "It rained for three days, and today it stopped at last.",
+        "Llovió tres días y hoy por fin paró."
+       ]
+      },
+      {
+       "s": "试 了 很 多 次 ， 我 总算 ____ 了 。",
+       "opts": [
+        "成功",
+        "失败 过",
+        "不 会"
+       ],
+       "m": [
+        "After many tries I succeeded at last.",
+        "Después de muchos intentos, por fin lo logré."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 总算 明白 了 我 的 意思 。",
+      "m": [
+       "He has understood what I mean at last.",
+       "Por fin entendió lo que quiero decir."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "搬家那天",
+      "Moving day",
+      "El día de la mudanza"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "总算 搬 完 了 ！ 我 累 得 腰 都 直 不 起来 了 。",
+       "m": [
+        "We've moved at last! I'm so tired that I can't stand up straight.",
+        "¡Por fin terminamos la mudanza! Estoy tan cansado que no puedo ni enderezarme."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "还 有 二 十 个 箱子 没 打开 呢 。",
+       "m": [
+        "There are still twenty boxes to open.",
+        "Todavía quedan veinte cajas por abrir."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "啊 ？ 里面 都 是 什么 ？",
+       "m": [
+        "What? What's in all of them?",
+        "¿Eh? ¿Qué hay dentro?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "旧 书 、 旧 衣服 ， 还 有 你 小 时候 的 玩具 。",
+       "m": [
+        "Old books, old clothes, and the toys you had as a child.",
+        "Libros viejos, ropa vieja y tus juguetes de niño."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "这些 东西 我们 五 年 没 用 过 了 ， 干脆 送 人 吧 。",
+       "m": [
+        "We haven't used these things for five years. Let's just give them away.",
+        "Llevamos cinco años sin usar esas cosas. Regalémoslas y ya está."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "好 啊 。 早 知道 这样 ， 就 不用 搬 过来 了 ！",
+       "m": [
+        "Good. If we'd known, we needn't have brought them here!",
+        "Vale. ¡De haberlo sabido, no las habríamos traído!"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What does A suggest?",
+        "¿Qué propone A?"
+       ],
+       "opts": [
+        [
+         "Giving the old things away",
+         "Opening all boxes",
+         "Moving again"
+        ],
+        [
+         "Regalar las cosas viejas",
+         "Abrir todas las cajas",
+         "Mudarse otra vez"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How many boxes are still closed?",
+        "¿Cuántas cajas siguen cerradas?"
+       ],
+       "opts": [
+        [
+         "Twenty",
+         "Five",
+         "Two"
+        ],
+        [
+         "Veinte",
+         "Cinco",
+         "Dos"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "别太快下结论",
+    "Don't judge too fast",
+    "No juzgues tan rápido"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "凡是 … 都 …",
+      "凡是 … 都 …: every single",
+      "凡是 … 都 …: todo lo que"
+     ],
+     "text": [
+      "凡是 (fánshì) opens the sentence and means “everything or everyone that …, without exception”; 都 follows in the second half: 凡是我的朋友都知道.",
+      "凡是 (fánshì) abre la frase y significa «todo lo que, todos los que …, sin excepción»; 都 va en la segunda parte: 凡是我的朋友都知道."
+     ],
+     "ex": [
+      {
+       "s": "凡是 认识 他 的 人 都 喜欢 他 。",
+       "m": [
+        "Everyone who knows him likes him.",
+        "Todos los que lo conocen lo aprecian."
+       ]
+      },
+      {
+       "s": "凡是 妈妈 做 的 菜 ， 我 都 爱 吃 。",
+       "m": [
+        "I love every dish that Mum makes.",
+        "Me gusta todo lo que cocina mamá."
+       ]
+      },
+      {
+       "s": "凡是 参加 的 人 ， 都 有 礼物 。",
+       "m": [
+        "Everyone who takes part gets a present.",
+        "Todos los que participen recibirán un regalo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ 他 答应 的 事 ， 都 会 做 到 。",
+       "opts": [
+        "凡是",
+        "总算",
+        "要么"
+       ],
+       "m": [
+        "Whatever he promises, he does.",
+        "Todo lo que promete lo cumple."
+       ]
+      },
+      {
+       "s": "凡是 新 来 的 学生 ， ____ 要 参加 考试 。",
+       "opts": [
+        "都",
+        "才",
+        "却"
+       ],
+       "m": [
+        "All new students have to take the exam.",
+        "Todos los alumnos nuevos tienen que hacer el examen."
+       ]
+      }
+     ],
+     "order": {
+      "s": "凡是 这里 的 书 都 可以 借 。",
+      "m": [
+       "All the books here can be borrowed.",
+       "Todos los libros de aquí se pueden pedir prestados."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "未必",
+      "未必: not necessarily",
+      "未必: no necesariamente"
+     ],
+     "text": [
+      "未必 (wèibì) = 不一定: a polite doubt about something others take for granted: 贵的未必好 = what is expensive isn't necessarily good. It stands before the verb or adjective.",
+      "未必 (wèibì) = 不一定: una duda educada sobre algo que otros dan por hecho: 贵的未必好 = lo caro no es necesariamente bueno. Va antes del verbo o adjetivo."
+     ],
+     "ex": [
+      {
+       "s": "贵 的 东西 未必 好 。",
+       "m": [
+        "Expensive things aren't necessarily good.",
+        "Lo caro no es necesariamente bueno."
+       ]
+      },
+      {
+       "s": "他 说 的 未必 是 真 的 。",
+       "m": [
+        "What he says isn't necessarily true.",
+        "Lo que dice no tiene por qué ser verdad."
+       ]
+      },
+      {
+       "s": "有 钱 未必 就 幸福 。",
+       "m": [
+        "Being rich doesn't necessarily mean being happy.",
+        "Tener dinero no significa necesariamente ser feliz."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "你 喜欢 的 ， 别人 ____ 喜欢 。",
+       "opts": [
+        "未必",
+        "凡是",
+        "必须"
+       ],
+       "m": [
+        "What you like, others don't necessarily like.",
+        "Lo que te gusta a ti no tiene por qué gustar a otros."
+       ]
+      },
+      {
+       "s": "年龄 大 ____ 经验 多 。",
+       "opts": [
+        "未必",
+        "必须",
+        "没有"
+       ],
+       "m": [
+        "Being older doesn't necessarily mean having more experience.",
+        "Ser mayor no significa necesariamente tener más experiencia."
+       ]
+      }
+     ],
+     "order": {
+      "s": "这个 办法 未必 有用 。",
+      "m": [
+       "This method isn't necessarily useful.",
+       "Este método no es necesariamente útil."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "半个小时的朋友",
+      "A friend for half an hour",
+      "Amigo por media hora"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "晚上 十 点 ， 地铁 里 的 人 不 多 。 一 个 高大 的 男人 坐 到 了 我 旁边 。",
+       "m": [
+        "Ten in the evening, and the metro wasn't full. A big man sat down next to me.",
+        "Las diez de la noche y poca gente en el metro. Un hombre grande se sentó a mi lado."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "他 穿 得 很 旧 ， 表情 很 严肃 ， 一直 看 着 我 的 包 。",
+       "m": [
+        "His clothes were old, he looked serious, and he kept looking at my bag.",
+        "Llevaba ropa vieja, tenía cara seria y no dejaba de mirar mi bolso."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 有点儿 害怕 ， 把 包 抱 得 很 紧 ， 准备 下 一 站 就 下 车 。",
+       "m": [
+        "I was a little afraid, held on to my bag and got ready to get off at the next stop.",
+        "Me dio un poco de miedo, abracé el bolso y me preparé para bajar en la siguiente estación."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 站 起来 的 时候 ， 他 突然 说 ： “ 姑娘 ， 你 的 包 开 着 ， 小心 手机 掉 出来 。 ”",
+       "m": [
+        "When I stood up he suddenly said: “Miss, your bag is open, take care that your phone doesn't fall out.”",
+        "Cuando me levanté, de pronto dijo: «Señorita, lleva el bolso abierto, cuidado, que se le cae el teléfono»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 的 脸 立刻 红 了 。 原来 他 一直 在 想 怎么 提醒 我 。",
+       "m": [
+        "I blushed at once. He had been thinking all along about how to tell me.",
+        "Me puse roja en el acto. Todo ese tiempo había estado pensando cómo avisarme."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "从 那 以后 我 明白 了 ： 凡是 只 看 外表 的 判断 ， 都 未必 正确 。",
+       "m": [
+        "Since then I have known: no judgement by looks alone is necessarily right.",
+        "Desde entonces lo sé: ningún juicio basado solo en el aspecto es necesariamente correcto."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Why did the man look at the bag?",
+        "¿Por qué miraba el hombre el bolso?"
+       ],
+       "opts": [
+        [
+         "It was open",
+         "He wanted to steal it",
+         "He had the same one"
+        ],
+        [
+         "Estaba abierto",
+         "Quería robarlo",
+         "Tenía uno igual"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "How did the writer feel at the end?",
+        "¿Cómo se sintió al final quien escribe?"
+       ],
+       "opts": [
+        [
+         "Ashamed",
+         "Angry",
+         "Bored"
+        ],
+        [
+         "Avergonzada",
+         "Enfadada",
+         "Aburrida"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "别人的眼光",
+    "What others think",
+    "Lo que piensan los demás"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "人家",
+      "人家: other people, or me",
+      "人家: los demás, o yo"
+     ],
+     "text": [
+      "人家 (rénjia) in speech means other people: 人家都会，我不会. It can also stand for a person just mentioned: 快还给人家. Said by a (usually young) speaker about themselves, it sounds playful or offended.",
+      "人家 (rénjia), al hablar, son los demás: 人家都会，我不会. También puede ser alguien ya nombrado: 快还给人家. Dicho de uno mismo (sobre todo por jóvenes) suena mimoso u ofendido."
+     ],
+     "ex": [
+      {
+       "s": "人家 都 完成 了 ， 你 怎么 还 没 开始 ？",
+       "m": [
+        "The others have all finished, why haven't you started yet?",
+        "Los demás ya terminaron, ¿por qué tú todavía no has empezado?"
+       ]
+      },
+      {
+       "s": "这 是 人家 的 东西 ， 别 动 。",
+       "m": [
+        "These are someone else's things, don't touch.",
+        "Son cosas de otra persona, no las toques."
+       ]
+      },
+      {
+       "s": "人家 等 你 半 天 了 ！",
+       "m": [
+        "I've been waiting for you for ages!",
+        "¡Llevo un siglo esperándote!"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "快 把 书 还给 ____ 。",
+       "opts": [
+        "人家",
+        "自己 的",
+        "凡是"
+       ],
+       "m": [
+        "Give the book back to them quickly.",
+        "Devuélvele ya el libro."
+       ]
+      },
+      {
+       "s": "你 看 ____ 多 努力 ， 你 也 应该 加油 。",
+       "opts": [
+        "人家",
+        "未必",
+        "彼此"
+       ],
+       "m": [
+        "Look how hard others work, you should make an effort too.",
+        "Mira cuánto se esfuerzan los demás, tú también deberías."
+       ]
+      }
+     ],
+     "order": {
+      "s": "别 随便 批评 人家 。",
+      "m": [
+       "Don't criticise others lightly.",
+       "No critiques a los demás a la ligera."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "倒是",
+      "倒是: on the contrary, actually",
+      "倒是: más bien, en cambio"
+     ],
+     "text": [
+      "倒是 (dàoshì) softens a contrast: something is different from what you'd think, or you admit one point before a “but”: 东西倒是不错，就是太贵. In a request it shows impatience: 你倒是说话啊！",
+      "倒是 (dàoshì) suaviza un contraste: algo es distinto de lo esperado, o se admite un punto antes de un «pero»: 东西倒是不错，就是太贵. En una petición muestra impaciencia: 你倒是说话啊！"
+     ],
+     "ex": [
+      {
+       "s": "东西 倒是 不错 ， 就是 太 贵 了 。",
+       "m": [
+        "It's good all right, only too expensive.",
+        "Bueno sí que es, solo que es muy caro."
+       ]
+      },
+      {
+       "s": "我 不 紧张 ， 你 倒是 很 紧张 。",
+       "m": [
+        "I'm not nervous, it's you who's nervous.",
+        "Yo no estoy nervioso; más bien lo estás tú."
+       ]
+      },
+      {
+       "s": "你 倒是 说话 啊 ！",
+       "m": [
+        "Well, say something!",
+        "¡Pero di algo!"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "房间 ____ 不 大 ， 但是 很 舒服 。",
+       "opts": [
+        "倒是",
+        "未必",
+        "除非"
+       ],
+       "m": [
+        "The room isn't big, true, but it's comfortable.",
+        "La habitación no es grande, es verdad, pero es cómoda."
+       ]
+      },
+      {
+       "s": "他 没 说 什么 ， 他 妻子 ____ 生气 了 。",
+       "opts": [
+        "倒是",
+        "人家",
+        "要么"
+       ],
+       "m": [
+        "He said nothing. It was his wife who got angry.",
+        "Él no dijo nada; en cambio, su mujer se enfadó."
+       ]
+      }
+     ],
+     "order": {
+      "s": "这 件 衣服 样子 倒是 很 漂亮 。",
+      "m": [
+       "The style of this dress is pretty, I admit.",
+       "El modelo de esta prenda sí que es bonito."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "相亲",
+      "A blind date",
+      "Una cita a ciegas"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "妈 ， 我 说 过 了 ， 我 不 想 去 见 那个 人 。",
+       "m": [
+        "Mum, I've told you, I don't want to meet that man.",
+        "Mamá, ya te lo dije, no quiero conocer a ese hombre."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "人家 是 医生 ， 性格 好 ， 又 会 做饭 ， 你 为什么 不 见 ？",
+       "m": [
+        "He's a doctor, good-natured, and he can cook. Why won't you meet him?",
+        "Es médico, tiene buen carácter y sabe cocinar. ¿Por qué no?"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "听 起来 倒是 不错 ， 可是 我 现在 只 想 好好 工作 。",
+       "m": [
+        "He does sound nice, but right now I just want to work.",
+        "Suena bien, sí, pero ahora solo quiero centrarme en el trabajo."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "我 又 没 让 你 明天 就 结婚 ！ 喝 杯 咖啡 ， 聊 一 聊 ， 行 不 行 ？",
+       "m": [
+        "I'm not asking you to get married tomorrow! Have a coffee and a chat, will you?",
+        "¡No te pido que te cases mañana! Toma un café y charla un poco, ¿vale?"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "好 吧 ， 就 一 杯 咖啡 。 他 叫 什么 名字 ？",
+       "m": [
+        "All right, one coffee. What's his name?",
+        "Está bien, un café. ¿Cómo se llama?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "叫 小王 。 什么 ？ 你 认识 ？ 他 就 在 你们 医院 工作 ？",
+       "m": [
+        "Xiao Wang. What? You know him? He works at your hospital?",
+        "Se llama Xiao Wang. ¿Qué? ¿Lo conoces? ¿Trabaja en tu hospital?"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What does the daughter want to do now?",
+        "¿Qué quiere la hija ahora?"
+       ],
+       "opts": [
+        [
+         "Concentrate on work",
+         "Get married",
+         "Learn to cook"
+        ],
+        [
+         "Centrarse en el trabajo",
+         "Casarse",
+         "Aprender a cocinar"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What is the surprise at the end?",
+        "¿Cuál es la sorpresa final?"
+       ],
+       "opts": [
+        [
+         "She knows him",
+         "He is ill",
+         "He is not a doctor"
+        ],
+        [
+         "Lo conoce",
+         "Está enfermo",
+         "No es médico"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "提醒",
+    "A reminder",
+    "Un aviso"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "再三 ， 一再",
+      "再三, 一再: again and again",
+      "再三, 一再: repetidas veces"
+     ],
+     "text": [
+      "一再 (yízài) and 再三 (zàisān) = repeatedly. 一再 also fits bad things: 一再迟到. 再三 suits asking, thinking and thanking, and can follow the verb: 考虑再三.",
+      "一再 (yízài) y 再三 (zàisān) = repetidamente. 一再 vale también para lo malo: 一再迟到. 再三 va con pedir, pensar y agradecer, y puede ir tras el verbo: 考虑再三."
+     ],
+     "ex": [
+      {
+       "s": "医生 再三 提醒 他 不要 抽烟 。",
+       "m": [
+        "The doctor reminded him again and again not to smoke.",
+        "El médico le recordó una y otra vez que no fumara."
+       ]
+      },
+      {
+       "s": "他 一再 犯 同样 的 错误 。",
+       "m": [
+        "He makes the same mistake again and again.",
+        "Comete el mismo error una y otra vez."
+       ]
+      },
+      {
+       "s": "考虑 再三 ， 我 决定 留下 。",
+       "m": [
+        "After much thought I decided to stay.",
+        "Después de pensarlo mucho decidí quedarme."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "妈妈 ____ 告诉 我 路 上 要 小心 。",
+       "opts": [
+        "再三",
+        "未必",
+        "倒是 不"
+       ],
+       "m": [
+        "Mum told me again and again to take care on the way.",
+        "Mamá me repitió mil veces que tuviera cuidado en el camino."
+       ]
+      },
+      {
+       "s": "比赛 的 时间 ____ 推迟 。",
+       "opts": [
+        "一再",
+        "凡是",
+        "人家"
+       ],
+       "m": [
+        "The match was put off again and again.",
+        "El partido se aplazó una y otra vez."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 再三 向 我 表示 感谢 。",
+      "m": [
+       "He thanked me again and again.",
+       "Me dio las gracias una y otra vez."
+      ],
+      "also": [
+       "他 向 我 再三 表示 感谢 。"
+      ]
+     }
+    },
+    {
+     "title": [
+      "不时 ， 一时",
+      "不时, 一时: now and then; for a moment",
+      "不时, 一时: de vez en cuando; por un momento"
+     ],
+     "text": [
+      "不时 (bùshí) = from time to time: 他不时看手表. 一时 (yìshí) = for the moment, on the spur of the moment, often with 不 or 没: 一时想不起来 = can't remember just now.",
+      "不时 (bùshí) = de vez en cuando: 他不时看手表. 一时 (yìshí) = por el momento, en un impulso, a menudo con 不 o 没: 一时想不起来 = ahora mismo no me acuerdo."
+     ],
+     "ex": [
+      {
+       "s": "他 不时 地 看 手表 。",
+       "m": [
+        "He looks at his watch from time to time.",
+        "Mira el reloj de vez en cuando."
+       ]
+      },
+      {
+       "s": "我 一时 想 不 起来 他 的 名字 。",
+       "m": [
+        "I can't remember his name just now.",
+        "Ahora mismo no recuerdo su nombre."
+       ]
+      },
+      {
+       "s": "窗 外 不时 传 来 歌 声 。",
+       "m": [
+        "From time to time singing came through the window.",
+        "De vez en cuando se oían canciones por la ventana."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "听 到 这个 消息 ， 我 ____ 不 知道 说 什么 好 。",
+       "opts": [
+        "一时",
+        "不时",
+        "一再"
+       ],
+       "m": [
+        "When I heard the news I didn't know what to say for a moment.",
+        "Al oír la noticia, por un momento no supe qué decir."
+       ]
+      },
+      {
+       "s": "上课 的 时候 ， 他 ____ 看 窗 外 。",
+       "opts": [
+        "不时",
+        "一时 不",
+        "未必 也"
+       ],
+       "m": [
+        "In class he looks out of the window from time to time.",
+        "En clase mira por la ventana de vez en cuando."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 一时 忘 了 密码 。",
+      "m": [
+       "For a moment he forgot the password.",
+       "Por un momento olvidó la contraseña."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "忘不了的密码",
+      "The password",
+      "La contraseña"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "爷爷 八 十 岁 ， 最近 学会 了 用 手机 付 钱 ， 可是 他 总 忘 密码 。",
+       "m": [
+        "Grandpa is eighty. He has just learned to pay by phone, but he keeps forgetting the password.",
+        "Mi abuelo tiene ochenta años. Acaba de aprender a pagar con el móvil, pero siempre olvida la contraseña."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 再三 告诉 他 ， 密码 不 能 写 在 纸 上 。",
+       "m": [
+        "I told him again and again not to write it on paper.",
+        "Le dije mil veces que no la escribiera en un papel."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "有 一 天 在 超市 ， 他 一时 想 不 起来 ， 后面 的 人 都 在 等 。",
+       "m": [
+        "One day at the supermarket he couldn't remember it for the moment, and the people behind were all waiting.",
+        "Un día en el supermercado no la recordaba, y la gente de atrás esperaba."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 说 ： “ 爷爷 ， 换 一 个 你 忘 不 了 的 数字 吧 。 ”",
+       "m": [
+        "I said: “Grandpa, change it to a number you can't forget.”",
+        "Le dije: «Abuelo, cámbiala por un número que no puedas olvidar»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "从 那 以后 ， 他 再 也 没 忘 过 。 我 问 他 用 的 是 什么 数字 。",
+       "m": [
+        "From then on he never forgot it again. I asked him which number he used.",
+        "Desde entonces no la olvidó nunca más. Le pregunté qué número usaba."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "他 看 了 看 正在 做饭 的 奶奶 ， 小 声 说 ： “ 我们 第 一 次 见面 的 日子 。 ”",
+       "m": [
+        "He looked at Grandma, who was cooking, and said in a low voice: “The day we first met.”",
+        "Miró a la abuela, que estaba cocinando, y dijo en voz baja: «El día en que nos conocimos»."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What did Grandpa keep forgetting?",
+        "¿Qué olvidaba siempre el abuelo?"
+       ],
+       "opts": [
+        [
+         "The password",
+         "His phone",
+         "Grandma's birthday"
+        ],
+        [
+         "La contraseña",
+         "El teléfono",
+         "El cumpleaños de la abuela"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What is the new number?",
+        "¿Cuál es el nuevo número?"
+       ],
+       "opts": [
+        [
+         "The day they first met",
+         "His age",
+         "His address"
+        ],
+        [
+         "El día en que se conocieron",
+         "Su edad",
+         "Su dirección"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "出名以后",
+    "Becoming famous",
+    "La fama"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "… 啦 ， … 嘛",
+      "啦 and 嘛 at the end",
+      "啦 y 嘛 al final"
+     ],
+     "text": [
+      "啦 (la) = 了 + 啊, lively and warm: 下雪啦！ 嘛 (ma) says that something is obvious: 他还是孩子嘛 = he's a child, isn't he. 嘛 is not a question; 吗 is.",
+      "啦 (la) = 了 + 啊, vivo y cercano: 下雪啦！ 嘛 (ma) dice que algo es evidente: 他还是孩子嘛 = es que es un niño. 嘛 no pregunta; 吗 sí."
+     ],
+     "ex": [
+      {
+       "s": "下雪 啦 ！ 快 来 看 ！",
+       "m": [
+        "It's snowing! Come and look!",
+        "¡Está nevando! ¡Ven a ver!"
+       ]
+      },
+      {
+       "s": "别 急 嘛 ， 慢 慢 说 。",
+       "m": [
+        "Don't rush now, take your time.",
+        "No te apures, hombre, habla con calma."
+       ]
+      },
+      {
+       "s": "他 是 你 弟弟 嘛 ， 你 应该 帮 他 。",
+       "m": [
+        "He's your brother after all, you should help him.",
+        "Es tu hermano, claro que deberías ayudarlo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "有 问题 就 问 ____ ， 没关系 的 。",
+       "opts": [
+        "嘛",
+        "吗",
+        "呢 吧"
+       ],
+       "m": [
+        "Just ask if you have a question, it's all right.",
+        "Si tienes dudas, pregunta, hombre, no pasa nada."
+       ]
+      },
+      {
+       "s": "太 好 ____ ！ 我们 赢 了 ！",
+       "opts": [
+        "啦",
+        "嘛",
+        "吗"
+       ],
+       "m": [
+        "Great! We've won!",
+        "¡Qué bien! ¡Ganamos!"
+       ]
+      }
+     ],
+     "order": {
+      "s": "大家 快 来 吃 饭 啦 ！",
+      "m": [
+       "Come and eat, everyone!",
+       "¡Vengan todos a comer!"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "至于",
+      "至于: as for",
+      "至于: en cuanto a"
+     ],
+     "text": [
+      "至于 (zhìyú) turns to a new, related topic: 我同意，至于他，我不知道 = I agree; as for him, I don't know. 不至于 = it won't go that far. 关于 introduces the main topic; 至于 a second one.",
+      "至于 (zhìyú) pasa a un tema nuevo relacionado: 我同意，至于他，我不知道 = yo estoy de acuerdo; en cuanto a él, no sé. 不至于 = no llegará a tanto. 关于 presenta el tema principal; 至于, uno segundo."
+     ],
+     "ex": [
+      {
+       "s": "我 明天 出发 ， 至于 什么 时候 回来 ， 还 没 决定 。",
+       "m": [
+        "I leave tomorrow. As for when I'll be back, that's not decided yet.",
+        "Salgo mañana. En cuanto a cuándo vuelvo, aún no lo he decidido."
+       ]
+      },
+      {
+       "s": "先 看 看 房子 ， 至于 价格 ， 我们 可以 再 商量 。",
+       "m": [
+        "Look at the flat first. As for the price, we can talk about it.",
+        "Primero vea la casa; en cuanto al precio, podemos hablarlo."
+       ]
+      },
+      {
+       "s": "我 只 负责 设计 ， 至于 生产 ， 你 得 问 他 。",
+       "m": [
+        "I'm only in charge of design. As for production, you'll have to ask him.",
+        "Yo solo me encargo del diseño; en cuanto a la producción, pregúntale a él."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "工作 我 找 到 了 ， ____ 住 的 地方 ， 还 在 找 。",
+       "opts": [
+        "至于",
+        "凡是",
+        "除非"
+       ],
+       "m": [
+        "I've found a job. As for a place to live, I'm still looking.",
+        "Ya encontré trabajo; en cuanto a dónde vivir, sigo buscando."
+       ]
+      },
+      {
+       "s": "他 可能 会 生气 ， 但是 ____ 不 理 你 。",
+       "opts": [
+        "不至于",
+        "至于 不",
+        "一再"
+       ],
+       "m": [
+        "He may get angry, but he won't go so far as to ignore you.",
+        "Quizás se enfade, pero no llegará a dejar de hablarte."
+       ]
+      }
+     ],
+     "order": {
+      "s": "至于 结果 我们 明天 才 知道 。",
+      "m": [
+       "As for the result, we'll only know tomorrow.",
+       "En cuanto al resultado, no lo sabremos hasta mañana."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "一夜出名",
+      "Famous overnight",
+      "Famosa en una noche"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "你 看 新闻 了 吗 ？ 我们 学校 门口 卖 面条儿 的 阿姨 出名 啦 ！",
+       "m": [
+        "Have you seen the news? The noodle lady at our school gate has become famous!",
+        "¿Viste las noticias? ¡La señora que vende fideos en la puerta de la escuela se ha hecho famosa!"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "真 的 ？ 为什么 ？",
+       "m": [
+        "Really? Why?",
+        "¿De verdad? ¿Por qué?"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "有人 把 她 做 面条儿 的 视频 放 到 网 上 ， 一 天 有 几 百 万 人 看 。",
+       "m": [
+        "Someone put a video of her making noodles online, and millions watched it in one day.",
+        "Alguien subió un vídeo de ella haciendo fideos, y en un día lo vieron millones."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "她 的 面条儿 本来 就 好吃 嘛 ！ 那 现在 是 不 是 很 难 吃 到 了 ？",
+       "m": [
+        "Her noodles always were good! So is it hard to get any now?",
+        "¡Es que sus fideos siempre fueron buenos! ¿Y ahora será difícil conseguirlos?"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "对 ， 要 排队 两 个 小时 。 不过 价格 没 变 ， 还是 十 块 。",
+       "m": [
+        "Yes, you have to queue for two hours. But the price hasn't changed, it's still ten yuan.",
+        "Sí, hay que hacer dos horas de cola. Pero el precio no cambió, siguen a diez yuanes."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "她 真 了不起 。 至于 排队 ， 我们 早上 五 点 去 吧 ！",
+       "m": [
+        "She's amazing. As for the queue, let's go at five in the morning!",
+        "Es increíble. En cuanto a la cola, ¡vayamos a las cinco de la mañana!"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Why did she become famous?",
+        "¿Por qué se hizo famosa?"
+       ],
+       "opts": [
+        [
+         "Because of a video",
+         "She won a prize",
+         "She lowered the price"
+        ],
+        [
+         "Por un vídeo",
+         "Ganó un premio",
+         "Bajó el precio"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What has not changed?",
+        "¿Qué no ha cambiado?"
+       ],
+       "opts": [
+        [
+         "The price",
+         "The queue",
+         "The opening time"
+        ],
+        [
+         "El precio",
+         "La cola",
+         "El horario"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "误会",
+    "A misunderstanding",
+    "Un malentendido"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "明明",
+      "明明: plainly, and yet",
+      "明明: claramente, y sin embargo"
+     ],
+     "text": [
+      "明明 (míngmíng) stresses that a fact is perfectly clear, although someone acts as if it weren't: 明明是你错了，还怪我 = it's plainly your mistake and you blame me. A 却, 还 or a question usually follows.",
+      "明明 (míngmíng) subraya que un hecho está clarísimo, aunque alguien actúe como si no: 明明是你错了，还怪我 = está claro que es tu error y me culpas a mí. Suele seguir 却, 还 o una pregunta."
+     ],
+     "ex": [
+      {
+       "s": "明明 是 你 的 错 ， 你 还 怪 我 ！",
+       "m": [
+        "It's plainly your fault, and you blame me!",
+        "Está claro que es culpa tuya, ¡y me culpas a mí!"
+       ]
+      },
+      {
+       "s": "我 明明 把 钥匙 放 在 桌子 上 了 ， 怎么 不见 了 ？",
+       "m": [
+        "I'm sure I put the key on the table. Why is it gone?",
+        "Estoy segura de que dejé la llave en la mesa. ¿Cómo es que no está?"
+       ]
+      },
+      {
+       "s": "他 明明 知道 ， 却 说 不 知道 。",
+       "m": [
+        "He knows perfectly well, yet says he doesn't.",
+        "Lo sabe perfectamente y, sin embargo, dice que no."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "你 ____ 很 累 ， 为什么 不 休息 ？",
+       "opts": [
+        "明明",
+        "至于",
+        "不时"
+       ],
+       "m": [
+        "You're plainly tired, why don't you rest?",
+        "Se nota que estás cansado, ¿por qué no descansas?"
+       ]
+      },
+      {
+       "s": "他 明明 答应 了 ， 现在 ____ 不 来 了 。",
+       "opts": [
+        "却",
+        "就",
+        "才"
+       ],
+       "m": [
+        "He did promise, and now he isn't coming.",
+        "Lo prometió claramente y ahora no viene."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 明明 听见 有人 叫 我 。",
+      "m": [
+       "I plainly heard someone call me.",
+       "Oí claramente que alguien me llamaba."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "算了 ， 得了",
+      "算了, 得了: let it be",
+      "算了, 得了: déjalo"
+     ],
+     "text": [
+      "算了 (suànle) = forget it, let's leave it; alone or at the end: 不去算了. 得了 (déle) = that's enough, or that settles it: 得了，别说了. Both are for speech.",
+      "算了 (suànle) = olvídalo, dejémoslo; solo o al final: 不去算了. 得了 (déle) = ya basta, o listo: 得了，别说了. Los dos son del habla."
+     ],
+     "ex": [
+      {
+       "s": "算了 ， 别 跟 他 争论 了 。",
+       "m": [
+        "Forget it, don't argue with him any more.",
+        "Déjalo, no discutas más con él."
+       ]
+      },
+      {
+       "s": "他 不 想 来 就 算了 。",
+       "m": [
+        "If he doesn't want to come, never mind.",
+        "Si no quiere venir, pues nada."
+       ]
+      },
+      {
+       "s": "得了 ， 别 开玩笑 了 。",
+       "m": [
+        "That's enough, stop joking.",
+        "Ya basta, deja de bromear."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ ， 这 次 就 原谅 你 吧 。",
+       "opts": [
+        "算了",
+        "明明",
+        "倒是"
+       ],
+       "m": [
+        "Never mind, I'll forgive you this time.",
+        "Déjalo, esta vez te perdono."
+       ]
+      },
+      {
+       "s": "买 不 到 票 就 ____ ， 我们 在 家 看 电影 。",
+       "opts": [
+        "算了",
+        "总算",
+        "至于"
+       ],
+       "m": [
+        "If we can't get tickets, never mind, we'll watch a film at home.",
+        "Si no hay entradas, pues nada, vemos una película en casa."
+       ]
+      }
+     ],
+     "order": {
+      "s": "你 不 愿意 说 就 算了 。",
+      "m": [
+       "If you don't want to say it, never mind.",
+       "Si no quieres decirlo, déjalo."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "对门的邻居",
+      "The neighbour across the hall",
+      "El vecino de enfrente"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "我 对门 的 邻居 从来 不 跟 我 打招呼 。 我 明明 每 天 都 对 他 笑 ， 他 却 像 没 看见 似的 。",
+       "m": [
+        "The neighbour opposite never greets me. I smile at him every day, and yet he acts as if he hadn't seen me.",
+        "El vecino de enfrente nunca me saluda. Yo le sonrío todos los días, pero él hace como si no me viera."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 心里 想 ： 算了 ， 不 理 我 ， 我 也 不 理 你 。",
+       "m": [
+        "I thought: never mind, if you ignore me I'll ignore you.",
+        "Pensé: pues nada, si no me hablas, yo tampoco."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "有 一 天 晚上 ， 我 家 突然 停 电 了 ， 周围 一 片 黑暗 。",
+       "m": [
+        "One evening the power suddenly went off in my flat, and everything was dark.",
+        "Una noche se fue la luz de repente en mi casa y todo quedó a oscuras."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "忽然 有人 敲 门 。 我 开门 一 看 ， 是 他 ， 手 里 拿 着 一 个 灯 。",
+       "m": [
+        "Suddenly someone knocked. I opened the door, and it was him with a lamp in his hand.",
+        "De pronto llamaron a la puerta. Abrí y era él, con una lámpara en la mano."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "他 指 了 指 自己 的 耳朵 ， 又 在 手机 上 写 ： “ 我 听 不 见 ， 眼睛 也 不 太 好 。 你 一 个 人 ， 别 怕 。 ”",
+       "m": [
+        "He pointed at his ears and wrote on his phone: “I can't hear, and my eyes aren't good either. You're alone, don't be afraid.”",
+        "Se señaló los oídos y escribió en el móvil: «No oigo y tampoco veo muy bien. Estás sola, no tengas miedo»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "我 一时 说 不 出 话 来 ， 只 觉得 心里 又 温暖 又 不好意思 。",
+       "m": [
+        "For a moment I couldn't speak. I only felt warm and ashamed at the same time.",
+        "Por un momento no pude hablar. Solo sentí calor en el corazón y vergüenza."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Why did the neighbour never answer?",
+        "¿Por qué nunca respondía el vecino?"
+       ],
+       "opts": [
+        [
+         "He could hear and see badly",
+         "He was angry",
+         "He was shy"
+        ],
+        [
+         "Oía y veía mal",
+         "Estaba enfadado",
+         "Era tímido"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What did he bring?",
+        "¿Qué trajo?"
+       ],
+       "opts": [
+        [
+         "A lamp",
+         "A meal",
+         "A letter"
+        ],
+        [
+         "Una lámpara",
+         "Una comida",
+         "Una carta"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "坚持到底",
+    "To the very end",
+    "Hasta el final"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "到 … 为止",
+      "到 … 为止: until, up to",
+      "到 … 为止: hasta"
+     ],
+     "text": [
+      "到 + time or point + 为止 (wéizhǐ) marks where something ends: 到目前为止 = so far, 到学会为止 = until one has learned it. The rest of the sentence comes before or after it.",
+      "到 + momento o punto + 为止 (wéizhǐ) marca dónde termina algo: 到目前为止 = hasta ahora, 到学会为止 = hasta aprenderlo. El resto de la frase va antes o después."
+     ],
+     "ex": [
+      {
+       "s": "到 目前 为止 ， 一切 都 很 顺利 。",
+       "m": [
+        "So far, everything has gone well.",
+        "Hasta ahora todo ha ido bien."
+       ]
+      },
+      {
+       "s": "报名 到 星期 五 为止 。",
+       "m": [
+        "You can sign up until Friday.",
+        "La inscripción está abierta hasta el viernes."
+       ]
+      },
+      {
+       "s": "他 一直 练习 ， 到 满意 为止 。",
+       "m": [
+        "He keeps practising until he's satisfied.",
+        "Practica hasta quedar satisfecho."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "到 现在 ____ ， 我 还 没 收到 回信 。",
+       "opts": [
+        "为止",
+        "以来 的",
+        "起来"
+       ],
+       "m": [
+        "Up to now I haven't received a reply.",
+        "Hasta ahora no he recibido respuesta."
+       ]
+      },
+      {
+       "s": "我 要 问 ____ 明白 为止 。",
+       "opts": [
+        "到",
+        "从",
+        "在"
+       ],
+       "m": [
+        "I'll ask until I understand.",
+        "Preguntaré hasta entenderlo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "到 昨天 为止 已经 有 三 百 人 报名 。",
+      "m": [
+       "Up to yesterday three hundred people had signed up.",
+       "Hasta ayer se habían inscrito trescientas personas."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "左 想 右 想 ， 问 这 问 那",
+      "左A右B, A这A那: this way and that",
+      "左A右B, A这A那: de un lado a otro"
+     ],
+     "text": [
+      "左 + verb + 右 + verb: over and over, in every way: 左想右想 = rack one's brains. Verb + 这 + verb + 那: all sorts of things: 问这问那 = ask about this and that, often slightly annoyed.",
+      "左 + verbo + 右 + verbo: una y otra vez, de todas las formas: 左想右想 = darle mil vueltas. Verbo + 这 + verbo + 那: todo tipo de cosas: 问这问那 = preguntar esto y lo otro, a menudo con algo de fastidio."
+     ],
+     "ex": [
+      {
+       "s": "我 左 想 右 想 ， 也 想 不 出 办法 。",
+       "m": [
+        "I racked my brains, but couldn't think of a way.",
+        "Le di mil vueltas, pero no se me ocurrió nada."
+       ]
+      },
+      {
+       "s": "孩子 总 喜欢 问 这 问 那 。",
+       "m": [
+        "Children always like to ask about this and that.",
+        "A los niños les gusta preguntar de todo."
+       ]
+      },
+      {
+       "s": "她 左 看 右 看 ， 一 件 也 不 满意 。",
+       "m": [
+        "She looked at them all and wasn't happy with a single one.",
+        "Miró y remiró y no le gustó ninguna."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "我 左 等 ____ 等 ， 他 就是 不 来 。",
+       "opts": [
+        "右",
+        "又",
+        "再"
+       ],
+       "m": [
+        "I waited and waited, but he just didn't come.",
+        "Esperé y esperé, pero no vino."
+       ]
+      },
+      {
+       "s": "你 别 担心 这 担心 ____ 的 。",
+       "opts": [
+        "那",
+        "哪",
+        "什么"
+       ],
+       "m": [
+        "Stop worrying about this and that.",
+        "Deja de preocuparte por todo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 不 停 地 问 这 问 那 。",
+      "m": [
+       "He keeps asking about this and that.",
+       "No para de preguntar esto y lo otro."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "最后一名",
+      "The last runner",
+      "El último corredor"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "晚上 七 点 ， 比赛 早 就 结束 了 ， 观众 也 开始 离开 。",
+       "m": [
+        "Seven in the evening: the race was long over, and the spectators were starting to leave.",
+        "Las siete de la tarde: la carrera había terminado hacía mucho y el público empezaba a irse."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "突然 ， 广播 里 说 ： “ 请 大家 等 一下 ， 还 有 一 位 选手 没有 到 。 ”",
+       "m": [
+        "Suddenly an announcement: “Please wait, there is one more runner to come.”",
+        "De pronto anunciaron: «Esperen, por favor, todavía falta un corredor»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "他 的 腿 受伤 了 ， 流 着 血 ， 每 一 步 都 走 得 非常 慢 。",
+       "m": [
+        "His leg was hurt and bleeding, and every step was very slow.",
+        "Tenía la pierna herida, sangraba y cada paso era lentísimo."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "医生 左 劝 右 劝 ， 让 他 停 下来 ， 可是 他 摇 了 摇 头 。",
+       "m": [
+        "The doctor tried everything to make him stop, but he shook his head.",
+        "El médico intentó de mil maneras que parara, pero él negó con la cabeza."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "他 走过 终点 时 ， 全 场 的 人 都 站 起来 为 他 鼓掌 。",
+       "m": [
+        "When he crossed the finishing line, everyone stood up and clapped.",
+        "Cuando cruzó la meta, todos se pusieron de pie para aplaudirle."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "记者 问 他 为什么 不 放弃 。 他 说 ： “ 我 的 国家 送 我 来 ， 不 是 为了 开始 比赛 ， 而 是 为了 跑 完 比赛 。 ”",
+       "m": [
+        "A reporter asked why he hadn't given up. He said: “My country sent me here not to start the race but to finish it.”",
+        "Un periodista le preguntó por qué no se rindió. Dijo: «Mi país no me envió para empezar la carrera, sino para terminarla»."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Why was he so slow?",
+        "¿Por qué iba tan despacio?"
+       ],
+       "opts": [
+        [
+         "His leg was hurt",
+         "He was lost",
+         "He was old"
+        ],
+        [
+         "Tenía la pierna herida",
+         "Se había perdido",
+         "Era mayor"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What did he come for?",
+        "¿Para qué había venido?"
+       ],
+       "opts": [
+        [
+         "To finish the race",
+         "To win a prize",
+         "To meet reporters"
+        ],
+        [
+         "Para terminar la carrera",
+         "Para ganar un premio",
+         "Para ver periodistas"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "旅途中",
+    "On the road",
+    "De viaje"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "恰好",
+      "恰好: just right",
+      "恰好: justo"
+     ],
+     "text": [
+      "恰好 (qiàhǎo) = exactly, by a lucky coincidence of time, place or amount: 我恰好也在那儿. It is close to 正好 and 刚好, but a little more formal, and can stand before the subject.",
+      "恰好 (qiàhǎo) = justo, por una feliz coincidencia de tiempo, lugar o cantidad: 我恰好也在那儿. Se parece a 正好 y 刚好, pero es algo más formal, y puede ir antes del sujeto."
+     ],
+     "ex": [
+      {
+       "s": "我 去 找 他 的 时候 ， 他 恰好 在 家 。",
+       "m": [
+        "When I went to see him, he happened to be at home.",
+        "Cuando fui a verlo, justo estaba en casa."
+       ]
+      },
+      {
+       "s": "这 双 鞋 不 大 不 小 ， 恰好 合适 。",
+       "m": [
+        "These shoes are neither too big nor too small, just right.",
+        "Estos zapatos no son ni grandes ni pequeños, son justo de mi talla."
+       ]
+      },
+      {
+       "s": "今天 恰好 是 我 的 生日 。",
+       "m": [
+        "Today happens to be my birthday.",
+        "Justo hoy es mi cumpleaños."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "我 正 想 给 你 打电话 ， ____ 你 就 来 了 。",
+       "opts": [
+        "恰好",
+        "明明",
+        "至于"
+       ],
+       "m": [
+        "I was just going to call you, and here you are.",
+        "Justo iba a llamarte y llegaste tú."
+       ]
+      },
+      {
+       "s": "一共 一 百 块 ， 我 带 的 钱 ____ 够 。",
+       "opts": [
+        "恰好",
+        "未必 的",
+        "一再"
+       ],
+       "m": [
+        "It's a hundred altogether, and I have exactly enough money.",
+        "Son cien en total, y llevo justo lo suficiente."
+       ]
+      }
+     ],
+     "order": {
+      "s": "飞机 上 他 恰好 坐 在 我 旁边 。",
+      "m": [
+       "On the plane he happened to sit next to me.",
+       "En el avión, él estaba sentado justo a mi lado."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "糟糕 透 了",
+      "透了: thoroughly",
+      "透了: del todo"
+     ],
+     "text": [
+      "Adjective or verb + 透了 (tòu le) = completely, to the core, mostly for bad things: 坏透了, 湿透了, 伤心透了. It takes no 得 and no 很.",
+      "Adjetivo o verbo + 透了 (tòu le) = por completo, casi siempre para lo malo: 坏透了, 湿透了, 伤心透了. No lleva 得 ni 很."
+     ],
+     "ex": [
+      {
+       "s": "今天 的 天气 糟糕 透 了 。",
+       "m": [
+        "The weather is thoroughly awful today.",
+        "Hoy hace un tiempo pésimo."
+       ]
+      },
+      {
+       "s": "我 的 衣服 湿 透 了 。",
+       "m": [
+        "My clothes are wet through.",
+        "Tengo la ropa empapada."
+       ]
+      },
+      {
+       "s": "他 对 我 失望 透 了 。",
+       "m": [
+        "He's utterly disappointed in me.",
+        "Está completamente decepcionado conmigo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "听 到 这 句 话 ， 她 伤心 ____ 。",
+       "opts": [
+        "透 了",
+        "透 得",
+        "很 透"
+       ],
+       "m": [
+        "When she heard that, she was utterly heartbroken.",
+        "Al oír eso quedó completamente destrozada."
+       ]
+      },
+      {
+       "s": "等 了 三 个 小时 ， 我 烦 ____ 了 。",
+       "opts": [
+        "透",
+        "很",
+        "得"
+       ],
+       "m": [
+        "After three hours of waiting I was thoroughly fed up.",
+        "Después de tres horas esperando estaba harto del todo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "这个 人 真 是 坏 透 了 。",
+      "m": [
+       "This person is really rotten to the core.",
+       "Esta persona es mala de verdad, hasta los huesos."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "错过的火车",
+      "The missed train",
+      "El tren perdido"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "今天 真 是 糟糕 透 了 ！ 我 刚 到 站台 ， 火车 就 开 走 了 。",
+       "m": [
+        "Today is just rotten! I'd only just got to the platform when the train left.",
+        "¡Qué día más pésimo! Apenas llegué al andén, el tren se fue."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "我 也 是 ！ 下 一 班 要 等 三 个 小时 呢 。",
+       "m": [
+        "Me too! The next one is in three hours.",
+        "¡Yo también! El próximo sale en tres horas."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "你 也 去 上海 吗 ？ 去 旅游 ？",
+       "m": [
+        "Are you going to Shanghai too? On holiday?",
+        "¿Tú también vas a Shanghái? ¿De viaje?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "不 ， 我 去 参加 一 个 摄影 比赛 。 你 看 ， 这些 都 是 我 拍 的 。",
+       "m": [
+        "No, I'm taking part in a photo contest. Look, I took all these.",
+        "No, voy a un concurso de fotografía. Mira, todas estas las hice yo."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "太 漂亮 了 ！ 我 恰好 在 一 家 杂志 工作 ， 正在 找 会 摄影 的 人 。",
+       "m": [
+        "Beautiful! I happen to work for a magazine, and we're looking for a photographer.",
+        "¡Preciosas! Justo trabajo en una revista y buscamos fotógrafo."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "真 的 ？ 看来 ， 错过 火车 也 不 一定 是 坏 事 ！",
+       "m": [
+        "Really? So missing a train isn't always a bad thing!",
+        "¿De verdad? Parece que perder un tren no siempre es malo."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What do the two have in common?",
+        "¿Qué tienen en común los dos?"
+       ],
+       "opts": [
+        [
+         "They missed the same train",
+         "They work together",
+         "They won a contest"
+        ],
+        [
+         "Perdieron el mismo tren",
+         "Trabajan juntos",
+         "Ganaron un concurso"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What is A looking for?",
+        "¿Qué busca A?"
+       ],
+       "opts": [
+        [
+         "A photographer",
+         "A hotel",
+         "A magazine"
+        ],
+        [
+         "Un fotógrafo",
+         "Un hotel",
+         "Una revista"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "健康第一",
+    "Health first",
+    "La salud, lo primero"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "这 件 事 把 他 急 坏 了",
+      "把 with a thing as subject",
+      "把 con una cosa como sujeto"
+     ],
+     "text": [
+      "The subject of a 把 sentence can be a thing or event that puts someone in a state: 这个消息把她高兴坏了 = the news made her overjoyed. After 把 comes the person who feels it.",
+      "El sujeto de una frase con 把 puede ser una cosa o un hecho que pone a alguien en un estado: 这个消息把她高兴坏了 = la noticia la puso contentísima. Tras 把 va la persona que lo siente."
+     ],
+     "ex": [
+      {
+       "s": "这 件 事 把 他 急 坏 了 。",
+       "m": [
+        "This matter made him terribly worried.",
+        "Este asunto lo tenía angustiadísimo."
+       ]
+      },
+      {
+       "s": "那 场 大 雨 把 我 淋 湿 了 。",
+       "m": [
+        "That heavy rain got me wet.",
+        "Aquel aguacero me dejó mojado."
+       ]
+      },
+      {
+       "s": "孩子 的 话 把 大家 都 逗 笑 了 。",
+       "m": [
+        "What the child said made everyone laugh.",
+        "Lo que dijo el niño hizo reír a todos."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这个 好 消息 ____ 她 高兴 坏 了 。",
+       "opts": [
+        "把",
+        "被",
+        "对"
+       ],
+       "m": [
+        "The good news made her overjoyed.",
+        "La buena noticia la puso contentísima."
+       ]
+      },
+      {
+       "s": "一 天 的 工作 把 我 ____ 坏 了 。",
+       "opts": [
+        "累",
+        "很 累",
+        "累 得"
+       ],
+       "m": [
+        "The day's work wore me out.",
+        "El trabajo del día me dejó agotado."
+       ]
+      }
+     ],
+     "order": {
+      "s": "你 的 电话 把 我 吵 醒 了 。",
+      "m": [
+       "Your call woke me up.",
+       "Tu llamada me despertó."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "放 着 … 不 …",
+      "放着 X 不 Y: with X at hand",
+      "放着 X 不 Y: teniendo X"
+     ],
+     "text": [
+      "放着 + something good + 不 + verb: someone doesn't use what is right there, and the speaker finds it strange: 放着好好的床不睡，睡沙发. A second half usually says what they do instead.",
+      "放着 + algo bueno + 不 + verbo: alguien no usa lo que tiene a mano, y a quien habla le parece raro: 放着好好的床不睡，睡沙发. La segunda parte suele decir qué hace en su lugar."
+     ],
+     "ex": [
+      {
+       "s": "你 怎么 放 着 床 不 睡 ， 睡 沙发 ？",
+       "m": [
+        "Why do you sleep on the sofa when there's a bed?",
+        "¿Por qué duermes en el sofá teniendo cama?"
+       ]
+      },
+      {
+       "s": "他 放 着 汽车 不 开 ， 天天 走路 上班 。",
+       "m": [
+        "He has a car but doesn't drive it. He walks to work every day.",
+        "Tiene coche y no lo usa, va caminando al trabajo todos los días."
+       ]
+      },
+      {
+       "s": "她 放 着 作业 不 做 ， 在 看 电视 。",
+       "m": [
+        "She's leaving her homework undone and watching TV.",
+        "Deja los deberes sin hacer y mira la tele."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "你 放 着 好 工作 ____ 干 ， 去 做 什么 ？",
+       "opts": [
+        "不",
+        "没",
+        "别"
+       ],
+       "m": [
+        "You leave a good job to do what?",
+        "¿Dejas un buen trabajo para hacer qué?"
+       ]
+      },
+      {
+       "s": "他 ____ 家 里 的 饭 不 吃 ， 去 外面 吃 。",
+       "opts": [
+        "放 着",
+        "看 了",
+        "放 过"
+       ],
+       "m": [
+        "There's food at home, but he doesn't eat it and goes out to eat.",
+        "Hay comida en casa, pero no la come y sale a comer fuera."
+       ]
+      }
+     ],
+     "order": {
+      "s": "别 放 着 机会 不 用 。",
+      "m": [
+       "Don't leave a chance unused.",
+       "No dejes pasar la oportunidad que tienes."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "半夜的外卖",
+      "Midnight delivery",
+      "Comida a domicilio a medianoche"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "小李 在 网络 公司 工作 ， 每 天 工作 到 半夜 ， 晚饭 总是 点 外卖 。",
+       "m": [
+        "Xiao Li has a job at an internet company, works until midnight every day and always orders dinner.",
+        "Xiao Li trabaja en una empresa de internet hasta medianoche y siempre pide la cena a domicilio."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "妈妈 给 他 准备 了 很 多 健康 的 菜 ， 他 却 放 着 不 吃 。",
+       "m": [
+        "His mum prepared plenty of healthy food for him, but he left it uneaten.",
+        "Su madre le preparó mucha comida sana, pero él la dejaba sin comer."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "上 个 月 ， 他 突然 肚子 疼 得 站 不 起来 ， 这 可 把 同事 们 吓 坏 了 。",
+       "m": [
+        "Last month he suddenly had such a stomach ache that he couldn't stand. That gave his colleagues a terrible fright.",
+        "El mes pasado le dolió de repente tanto la barriga que no podía estar de pie. Sus compañeros se llevaron un susto tremendo."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "医生 检查 以后 说 ： “ 你 才 二 十 八 岁 ， 胃 却 像 五 十 岁 的 人 。 ”",
+       "m": [
+        "After the examination the doctor said: “You're only twenty-eight, but your stomach is that of a fifty-year-old.”",
+        "Tras examinarlo, el médico dijo: «Solo tiene veintiocho años, pero su estómago parece de cincuenta»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "从 医院 出来 ， 他 做 的 第 一 件 事 就是 给 妈妈 打电话 ： “ 妈 ， 你 做 的 菜 怎么 热 ？ ”",
+       "m": [
+        "The first thing he did after leaving hospital was to call his mum: “Mum, how do I heat up your food?”",
+        "Lo primero que hizo al salir del hospital fue llamar a su madre: «Mamá, ¿cómo se calienta tu comida?»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "健康 就 像 空气 ， 拥有 的 时候 感觉 不 到 ， 失去 的 时候 才 知道 珍惜 。",
+       "m": [
+        "Health is like air: you don't notice it while you have it, and only value it when it's gone.",
+        "La salud es como el aire: no la notas cuando la tienes y solo la valoras cuando la pierdes."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What did Xiao Li usually eat?",
+        "¿Qué solía comer Xiao Li?"
+       ],
+       "opts": [
+        [
+         "Delivered food",
+         "His mum's dishes",
+         "Only fruit"
+        ],
+        [
+         "Comida a domicilio",
+         "Lo que cocinaba su madre",
+         "Solo fruta"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What did he ask his mum?",
+        "¿Qué le preguntó a su madre?"
+       ],
+       "opts": [
+        [
+         "How to heat her food",
+         "For money",
+         "Where the hospital is"
+        ],
+        [
+         "Cómo calentar su comida",
+         "Si le daba dinero",
+         "Dónde está el hospital"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "父母与孩子",
+    "Parents and children",
+    "Padres e hijos"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "… 也好 ， … 也好",
+      "也好 … 也好: whether … or …",
+      "也好 … 也好: ya sea … o …"
+     ],
+     "text": [
+      "A 也好，B 也好 + 都: the result is the same in every case: 你来也好，不来也好，我都要去. A single 也好 at the end = that's not bad either: 这样也好.",
+      "A 也好，B 也好 + 都: el resultado es el mismo en todos los casos: 你来也好，不来也好，我都要去. Un solo 也好 al final = tampoco está mal: 这样也好."
+     ],
+     "ex": [
+      {
+       "s": "你 同意 也好 ， 反对 也好 ， 我 都 要 去 。",
+       "m": [
+        "Whether you agree or not, I'm going.",
+        "Estés de acuerdo o no, yo voy."
+       ]
+      },
+      {
+       "s": "茶 也好 ， 咖啡 也好 ， 我 都 喜欢 。",
+       "m": [
+        "Tea or coffee, I like both.",
+        "Ya sea té o café, me gustan los dos."
+       ]
+      },
+      {
+       "s": "早 点 知道 也好 。",
+       "m": [
+        "It's just as well to know early.",
+        "Mejor saberlo pronto."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "刮 风 ____ ， 下雨 也好 ， 他 每 天 都 去 。",
+       "opts": [
+        "也好",
+        "也 是",
+        "不错"
+       ],
+       "m": [
+        "Wind or rain, he goes every day.",
+        "Haga viento o llueva, va todos los días."
+       ]
+      },
+      {
+       "s": "成功 也好 ， 失败 也好 ， 我们 ____ 支持 你 。",
+       "opts": [
+        "都",
+        "才",
+        "却"
+       ],
+       "m": [
+        "Whether you succeed or fail, we support you.",
+        "Tengas éxito o fracases, te apoyamos."
+       ]
+      }
+     ],
+     "order": {
+      "s": "休息 几 天 也好 。",
+      "m": [
+       "It would be no bad thing to rest for a few days.",
+       "No estaría mal descansar unos días."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "生 于 一 九 九 八 年",
+      "于: in, at, from, than",
+      "于: en, de, que"
+     ],
+     "text": [
+      "于 (yú) is the written word for several prepositions, and stands after the verb: 生于1998年 = born in, 来自于 = come from, 大于 = greater than, 有利于 = good for. Before the verb it is like 在: 于上午八点出发.",
+      "于 (yú) es la palabra escrita para varias preposiciones y va tras el verbo: 生于1998年 = nacido en, 来自于 = venir de, 大于 = mayor que, 有利于 = bueno para. Antes del verbo equivale a 在: 于上午八点出发."
+     ],
+     "ex": [
+      {
+       "s": "他 生 于 一 个 普通 的 家庭 。",
+       "m": [
+        "He was born into an ordinary family.",
+        "Nació en una familia normal."
+       ]
+      },
+      {
+       "s": "会议 将 于 明天 上午 九 点 开始 。",
+       "m": [
+        "The meeting will begin at nine tomorrow morning.",
+        "La reunión empezará mañana a las nueve de la mañana."
+       ]
+      },
+      {
+       "s": "这 种 水果 产 于 南方 。",
+       "m": [
+        "This fruit is produced in the south.",
+        "Esta fruta se produce en el sur."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这 所 大学 建 ____ 一 九 二 零 年 。",
+       "opts": [
+        "于",
+        "从",
+        "往"
+       ],
+       "m": [
+        "This university was founded in 1920.",
+        "Esta universidad se fundó en 1920."
+       ]
+      },
+      {
+       "s": "今年 的 收入 高 ____ 去年 。",
+       "opts": [
+        "于",
+        "比",
+        "在"
+       ],
+       "m": [
+        "This year's income is higher than last year's.",
+        "Los ingresos de este año son mayores que los del pasado."
+       ]
+      }
+     ],
+     "order": {
+      "s": "飞机 将 于 下午 三 点 起飞 。",
+      "m": [
+       "The plane will take off at three in the afternoon.",
+       "El avión despegará a las tres de la tarde."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "女儿的选择",
+      "Our daughter's choice",
+      "La decisión de la hija"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "女儿 说 她 不 想 当 律师 了 ， 想 去 学 做 蛋糕 。",
+       "m": [
+        "Our daughter says she no longer wants to be a lawyer. She wants to learn to bake cakes.",
+        "La niña dice que ya no quiere ser abogada, que quiere aprender pastelería."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "什么 ？ 她 学 了 四 年 法律 ， 就 这样 放弃 ？",
+       "m": [
+        "What? Four years of law, and she gives up just like that?",
+        "¿Qué? Cuatro años de Derecho, ¿y lo deja así?"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "律师 也好 ， 做 蛋糕 也好 ， 只要 她 开心 ， 我 都 支持 。",
+       "m": [
+        "Lawyer or baker, as long as she's happy, I support her.",
+        "Abogada o pastelera, mientras sea feliz, la apoyo."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "你 说 得 容易 ， 开 店 要 花 很 多 钱 的 。",
+       "m": [
+        "Easy to say. Opening a shop costs a lot of money.",
+        "Es fácil decirlo. Abrir una tienda cuesta mucho dinero."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "你 别 忘 了 ， 你 当年 放弃 当 医生 ， 去 学 画 画儿 ， 你 爸爸 说 了 什么 ？",
+       "m": [
+        "Don't forget, when you gave up being a doctor and went to study painting, what did your father say?",
+        "No olvides que tú dejaste Medicina por la pintura. ¿Qué te dijo tu padre?"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "他 说 ： “ 路 是 你 自己 的 ， 走 累 了 就 回 家 。 ” 好 吧 ， 我 给 女儿 打 个 电话 。",
+       "m": [
+        "He said: “It's your own path. When you're tired of walking, come home.” All right, I'll call her.",
+        "Dijo: «El camino es tuyo. Cuando te canses de andar, vuelve a casa». Está bien, la llamo."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What does the daughter want to do?",
+        "¿Qué quiere hacer la hija?"
+       ],
+       "opts": [
+        [
+         "Bake cakes",
+         "Study law",
+         "Paint"
+        ],
+        [
+         "Hacer pasteles",
+         "Estudiar Derecho",
+         "Pintar"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What had B's father done?",
+        "¿Qué había hecho el padre de B?"
+       ],
+       "opts": [
+        [
+         "Supported B's choice",
+         "Forbidden painting",
+         "Opened a shop"
+        ],
+        [
+         "Apoyar su decisión",
+         "Prohibirle pintar",
+         "Abrir una tienda"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "科技与我们",
+    "Technology and us",
+    "La tecnología y nosotros"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "… ， 以便 …",
+      "以便: so that",
+      "以便: para que"
+     ],
+     "text": [
+      "以便 (yǐbiàn) opens the second half and names what becomes easier or possible: 请留下电话，以便联系 = leave your number so that we can reach you. It is formal. The opposite is 以免 = so as not to.",
+      "以便 (yǐbiàn) abre la segunda parte y nombra lo que se facilita: 请留下电话，以便联系 = deje su teléfono para que podamos contactarlo. Es formal. Lo contrario es 以免 = para no."
+     ],
+     "ex": [
+      {
+       "s": "请 留下 您 的 电话 ， 以便 我们 联系 您 。",
+       "m": [
+        "Please leave your number so that we can contact you.",
+        "Deje su teléfono para que podamos contactarlo."
+       ]
+      },
+      {
+       "s": "把 重点 写 下来 ， 以便 复习 。",
+       "m": [
+        "Write down the main points so that you can revise them.",
+        "Apunta lo importante para poder repasarlo."
+       ]
+      },
+      {
+       "s": "我们 提前 出发 ， 以便 准时 到达 。",
+       "m": [
+        "We're leaving early so as to arrive on time.",
+        "Salimos antes para llegar puntuales."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "请 提前 通知 ， ____ 我们 安排 时间 。",
+       "opts": [
+        "以便",
+        "以免",
+        "至于"
+       ],
+       "m": [
+        "Please let us know in advance so that we can arrange a time.",
+        "Avísenos con antelación para que podamos organizarnos."
+       ]
+      },
+      {
+       "s": "早 点 休息 ， ____ 影响 明天 的 工作 。",
+       "opts": [
+        "以免",
+        "以便",
+        "也好"
+       ],
+       "m": [
+        "Go to bed early so as not to affect tomorrow's work.",
+        "Descansa pronto para que no afecte al trabajo de mañana."
+       ]
+      }
+     ],
+     "order": {
+      "s": "请 保存 好 文件 以便 以后 查看 。",
+      "m": [
+       "Please save the file so that you can look at it later.",
+       "Guarda bien el archivo para poder consultarlo después."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "我 所 知道 的",
+      "所 + verb: that which",
+      "所 + verbo: lo que"
+     ],
+     "text": [
+      "所 (suǒ) before a verb, followed by 的, makes “what somebody does”: 我所知道的 = what I know. It is formal and can often be left out. With 为 or 被 it gives a passive: 为大家所喜爱 = loved by everyone.",
+      "所 (suǒ) delante de un verbo seguido de 的 forma «lo que alguien hace»: 我所知道的 = lo que sé. Es formal y a menudo se puede quitar. Con 为 o 被 da una pasiva: 为大家所喜爱 = querido por todos."
+     ],
+     "ex": [
+      {
+       "s": "我 所 知道 的 就是 这些 。",
+       "m": [
+        "This is all that I know.",
+        "Esto es todo lo que sé."
+       ]
+      },
+      {
+       "s": "这 正 是 我们 所 需要 的 人才 。",
+       "m": [
+        "This is exactly the kind of talent that we need.",
+        "Es justo el talento que necesitamos."
+       ]
+      },
+      {
+       "s": "他 的 歌 为 年轻人 所 喜爱 。",
+       "m": [
+        "His songs are loved by young people.",
+        "Sus canciones son muy queridas por los jóvenes."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 ____ 说 的 话 ， 我 一 句 也 不 信 。",
+       "opts": [
+        "所",
+        "于",
+        "以便"
+       ],
+       "m": [
+        "I don't believe a word of what he says.",
+        "No creo ni una palabra de lo que dice."
+       ]
+      },
+      {
+       "s": "你 所 做 ____ 一切 ， 大家 都 看见 了 。",
+       "opts": [
+        "的",
+        "得",
+        "地"
+       ],
+       "m": [
+        "Everyone has seen all that you do.",
+        "Todos han visto todo lo que haces."
+       ]
+      }
+     ],
+     "order": {
+      "s": "这 就是 我 所 担心 的 问题 。",
+      "m": [
+       "This is exactly the problem that I was worried about.",
+       "Este es justo el problema que me preocupaba."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "会说话的眼镜",
+      "The talking glasses",
+      "Las gafas que hablan"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "小王 从小 就 看 不 见 。 他 所 熟悉 的 世界 ， 是 由 声音 组成 的 。",
+       "m": [
+        "Xiao Wang has been blind since he was small. The world he knows is made up of sounds.",
+        "Xiao Wang es ciego desde pequeño. El mundo que conoce está hecho de sonidos."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "去年 ， 朋友 送 给 他 一 副 特别 的 眼镜 。",
+       "m": [
+        "Last year a friend gave him a special pair of glasses.",
+        "El año pasado un amigo le regaló unas gafas especiales."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "眼镜 上 有 一 个 小 型 摄像头 ， 它 能 把 看见 的 东西 告诉 他 ， 以便 他 安全 地 出门 。",
+       "m": [
+        "There's a small camera on them which tells him what it sees, so that he can go out safely.",
+        "Llevan una pequeña cámara que le dice lo que ve, para que pueda salir seguro."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "“ 前面 有 三 级 楼梯 。 ” “ 左边 有 一 只 小狗 ， 它 在 看 你 。 ”",
+       "m": [
+        "“Three steps in front.” “On the left there's a little dog, and it's looking at you.”",
+        "«Tres escalones delante». «A la izquierda hay un perrito que te está mirando»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "有 一 天 ， 他 戴 着 眼镜 走 到 妈妈 面前 ， 眼镜 说 ： “ 一 位 头发 白 了 的 女士 ， 正在 微笑 。 ”",
+       "m": [
+        "One day he walked up to his mother with the glasses on, and they said: “A lady with white hair, smiling.”",
+        "Un día se acercó a su madre con las gafas puestas y estas dijeron: «Una señora de pelo blanco, sonriendo»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "小王 哭 了 ： “ 妈 ， 原来 你 的 头发 已经 白 了 ， 你 从来 没 告诉 过 我 。 ”",
+       "m": [
+        "Xiao Wang wept: “Mum, so your hair has already turned white. You never told me.”",
+        "Xiao Wang lloró: «Mamá, así que ya tienes el pelo blanco. Nunca me lo dijiste»."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What do the glasses do?",
+        "¿Qué hacen las gafas?"
+       ],
+       "opts": [
+        [
+         "They describe what is in front",
+         "They play music",
+         "They heal eyes"
+        ],
+        [
+         "Describen lo que hay delante",
+         "Ponen música",
+         "Curan los ojos"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What did Xiao Wang learn about his mum?",
+        "¿Qué supo de su madre?"
+       ],
+       "opts": [
+        [
+         "Her hair had turned white",
+         "She was ill",
+         "She wore glasses"
+        ],
+        [
+         "Que tenía el pelo blanco",
+         "Que estaba enferma",
+         "Que llevaba gafas"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "环境",
+    "The environment",
+    "El medio ambiente"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "超 、 反 、 无 、 多 、 准",
+      "超, 反, 无, 多, 准: word beginnings",
+      "超, 反, 无, 多, 准: prefijos"
+     ],
+     "text": [
+      "Beginnings that make new words: 超 = super-, over- (超大, 超重), 反 = anti-, 无 = without, -less (无人, 无条件), 多 = multi- (多功能), 准 = nearly, future (准妈妈 = mother-to-be).",
+      "Comienzos que forman palabras: 超 = súper-, exceso (超大, 超重), 反 = anti-, 无 = sin (无人, 无条件), 多 = multi- (多功能), 准 = casi, futuro (准妈妈 = futura madre)."
+     ],
+     "ex": [
+      {
+       "s": "您 的 行李 超 重 了 。",
+       "m": [
+        "Your luggage is overweight.",
+        "Su equipaje tiene exceso de peso."
+       ]
+      },
+      {
+       "s": "这 是 一 家 无 人 商店 。",
+       "m": [
+        "This is a shop without staff.",
+        "Es una tienda sin personal."
+       ]
+      },
+      {
+       "s": "她 现在 是 准 妈妈 了 。",
+       "m": [
+        "She's a mother-to-be now.",
+        "Ya es una futura mamá."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这 是 一 辆 ____ 人 驾驶 的 汽车 。",
+       "opts": [
+        "无",
+        "反",
+        "超"
+       ],
+       "m": [
+        "This is a driverless car.",
+        "Es un coche sin conductor."
+       ]
+      },
+      {
+       "s": "这 台 机器 是 ____ 功能 的 。",
+       "opts": [
+        "多",
+        "反",
+        "准"
+       ],
+       "m": [
+        "This is a multifunctional machine.",
+        "Es una máquina multifunción."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他们 住 在 超 大 的 房子 里 。",
+      "m": [
+       "They live in an enormous house.",
+       "Viven en una casa enorme."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "一 番",
+      "番, 串, 滴, 枝, 卷: more measure words",
+      "番, 串, 滴, 枝, 卷: más clasificadores"
+     ],
+     "text": [
+      "一番 (yì fān) counts an effort or a long talk: 讨论了一番. 滴 (dī) = drop, 串 (chuàn) = string or bunch, 枝 (zhī) = long and thin (flowers), 扇 (shàn) = doors and windows, 卷 (juǎn) = roll.",
+      "一番 (yì fān) cuenta un esfuerzo o una charla larga: 讨论了一番. 滴 (dī) = gota, 串 (chuàn) = racimo, llavero, 枝 (zhī) = cosas largas y finas (flores), 扇 (shàn) = puertas y ventanas, 卷 (juǎn) = rollo."
+     ],
+     "ex": [
+      {
+       "s": "他们 认真 地 讨论 了 一 番 。",
+       "m": [
+        "They had a thorough discussion.",
+        "Lo discutieron a fondo."
+       ]
+      },
+      {
+       "s": "请 节约 每 一 滴 水 。",
+       "m": [
+        "Please save every drop of water.",
+        "Ahorra cada gota de agua."
+       ]
+      },
+      {
+       "s": "桌子 上 有 一 串 钥匙 。",
+       "m": [
+        "There's a bunch of keys on the table.",
+        "Hay un manojo de llaves en la mesa."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 送 给 她 一 ____ 花 。",
+       "opts": [
+        "枝",
+        "滴",
+        "扇"
+       ],
+       "m": [
+        "He gave her a flower.",
+        "Le regaló una flor."
+       ]
+      },
+      {
+       "s": "房间 里 有 两 ____ 窗户 。",
+       "opts": [
+        "扇",
+        "串",
+        "番"
+       ],
+       "m": [
+        "There are two windows in the room.",
+        "La habitación tiene dos ventanas."
+       ]
+      }
+     ],
+     "order": {
+      "s": "妈妈 把 我 批评 了 一 番 。",
+      "m": [
+       "Mum gave me a good telling-off.",
+       "Mamá me echó una buena regañina."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "最后一滴水",
+      "The last drop",
+      "La última gota"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "在 一 个 干旱 的 村庄 里 ， 人们 每 天 要 走 十 公里 去 取 水 。",
+       "m": [
+        "In a dry village, people had to walk ten kilometres every day to fetch water.",
+        "En un pueblo seco, la gente caminaba diez kilómetros cada día para buscar agua."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "那里 的 孩子 从小 就 知道 ， 每 一 滴 水 都 非常 珍贵 。",
+       "m": [
+        "The children there knew from an early age that every drop was precious.",
+        "Los niños de allí sabían desde pequeños que cada gota era preciosa."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "后来 ， 几 个 大学生 来 到 村 里 。 经过 一 番 调查 ， 他们 想 出 了 一 个 办法 。",
+       "m": [
+        "Then some university students came to the village. After a thorough investigation they thought of a way.",
+        "Luego llegaron unos universitarios. Tras investigar a fondo, se les ocurrió una idea."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "他们 用 大 网 把 早上 的 雾 变成 水 ， 不用 电 ， 也 没有 污染 。",
+       "m": [
+        "They used big nets to turn the morning fog into water, without electricity and without pollution.",
+        "Con grandes redes convertían la niebla de la mañana en agua, sin electricidad ni contaminación."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "第 一 天 ， 一 张 网 就 收集 了 两 百 升 水 。 村 里 的 老人 激动 得 流 下 了 眼泪 。",
+       "m": [
+        "On the first day, one net collected two hundred litres. The old people of the village were moved to tears.",
+        "El primer día, una red recogió doscientos litros. Los ancianos lloraron de emoción."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "一 个 女孩儿 说 ： “ 以前 我 每 天 去 取 水 ， 现在 我 可以 每 天 去 上学 了 。 ”",
+       "m": [
+        "A little girl said: “I used to fetch water every day, and now I can go to school every day.”",
+        "Una niña dijo: «Antes iba cada día por agua; ahora puedo ir cada día a la escuela»."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Where does the water come from now?",
+        "¿De dónde sale ahora el agua?"
+       ],
+       "opts": [
+        [
+         "From the fog",
+         "From a river",
+         "From another village"
+        ],
+        [
+         "De la niebla",
+         "De un río",
+         "De otro pueblo"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What can the girl do now?",
+        "¿Qué puede hacer ahora la niña?"
+       ],
+       "opts": [
+        [
+         "Go to school",
+         "Swim",
+         "Move to the city"
+        ],
+        [
+         "Ir a la escuela",
+         "Nadar",
+         "Mudarse a la ciudad"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "传统与现代",
+    "Old and new",
+    "Tradición y modernidad"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "较为 ， 异常 ， 大都",
+      "较为, 异常, 大都: written adverbs",
+      "较为, 异常, 大都: adverbios escritos"
+     ],
+     "text": [
+      "In written Chinese: 较为 (jiàowéi) = rather, comparatively, before two-syllable adjectives; 异常 (yìcháng) = unusually, extremely; 大都 (dàdū) = mostly; 净 (jìng) in speech = nothing but: 净说好话.",
+      "En chino escrito: 较为 (jiàowéi) = relativamente, ante adjetivos de dos sílabas; 异常 (yìcháng) = extraordinariamente; 大都 (dàdū) = en su mayoría; 净 (jìng), al hablar = nada más que: 净说好话."
+     ],
+     "ex": [
+      {
+       "s": "这里 的 交通 较为 方便 。",
+       "m": [
+        "Transport here is comparatively convenient.",
+        "Aquí el transporte es relativamente cómodo."
+       ]
+      },
+      {
+       "s": "今年 冬天 异常 寒冷 。",
+       "m": [
+        "This winter is unusually cold.",
+        "Este invierno es extraordinariamente frío."
+       ]
+      },
+      {
+       "s": "村 里 的 年轻人 大都 去 城市 工作 了 。",
+       "m": [
+        "Most of the young people have left the village to work in the city.",
+        "La mayoría de los jóvenes del pueblo se fue a trabajar a la ciudad."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这些 照片 ____ 是 十 年 前 拍 的 。",
+       "opts": [
+        "大都",
+        "较为",
+        "异常"
+       ],
+       "m": [
+        "Most of these photos were taken ten years ago.",
+        "La mayoría de estas fotos se hicieron hace diez años."
+       ]
+      },
+      {
+       "s": "听 到 这个 消息 ， 他 ____ 激动 。",
+       "opts": [
+        "异常",
+        "大都",
+        "净 是"
+       ],
+       "m": [
+        "He was extremely excited at the news.",
+        "Al oír la noticia se emocionó muchísimo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "这 是 一 种 较为 简单 的 方法 。",
+      "m": [
+       "This is a comparatively simple method.",
+       "Es un método relativamente sencillo."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "一向 ， 依旧 ， 仍旧",
+      "一向, 依旧, 仍旧: always, still",
+      "一向, 依旧, 仍旧: siempre, todavía"
+     ],
+     "text": [
+      "一向 (yíxiàng) = always, as a habit or character: 他一向很准时. 依旧 (yījiù) and 仍旧 (réngjiù) = still as before, for written language: 她依旧那么美.",
+      "一向 (yíxiàng) = siempre, por costumbre o carácter: 他一向很准时. 依旧 (yījiù) y 仍旧 (réngjiù) = todavía, como antes, en lengua escrita: 她依旧那么美."
+     ],
+     "ex": [
+      {
+       "s": "他 一向 很 准时 。",
+       "m": [
+        "He's always on time.",
+        "Siempre es puntual."
+       ]
+      },
+      {
+       "s": "十 年 过去 了 ， 这里 依旧 那么 安静 。",
+       "m": [
+        "Ten years have passed, and it's as quiet here as ever.",
+        "Pasaron diez años y esto sigue igual de tranquilo."
+       ]
+      },
+      {
+       "s": "虽然 很 累 ， 他 仍旧 坚持 工作 。",
+       "m": [
+        "Although tired, he still went on working.",
+        "Aunque estaba cansado, siguió trabajando."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "妈妈 ____ 不 喜欢 吃 辣 的 。",
+       "opts": [
+        "一向",
+        "依旧 了",
+        "以便"
+       ],
+       "m": [
+        "Mum has never liked spicy food.",
+        "A mamá nunca le ha gustado lo picante."
+       ]
+      },
+      {
+       "s": "退休 以后 ， 她 ____ 每 天 六 点 起床 。",
+       "opts": [
+        "依旧",
+        "恰好 不",
+        "大都"
+       ],
+       "m": [
+        "After retiring, she still gets up at six every day.",
+        "Después de jubilarse, sigue levantándose a las seis."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 对 别人 一向 很 热情 。",
+      "m": [
+       "He is always warm to others.",
+       "Siempre es amable con los demás."
+      ],
+      "also": [
+       "他 一向 对 别人 很 热情 。"
+      ]
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "修手表的老人",
+      "The watch repairer",
+      "El relojero"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "老 街 上 的 商店 大都 关 门 了 ， 只有 老 王 的 手表 店 依旧 开 着 。",
+       "m": [
+        "Most of the shops in the old street have closed. Only Old Wang's watch shop is still open.",
+        "La mayoría de las tiendas de la calle vieja han cerrado. Solo la relojería del viejo Wang sigue abierta."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "他 修 了 五 十 年 的 表 ， 一向 不 着急 ， 也 从来 不 多 收 钱 。",
+       "m": [
+        "He has repaired watches for fifty years, is never in a hurry and never charges too much.",
+        "Lleva cincuenta años arreglando relojes; nunca tiene prisa ni cobra de más."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "现在 的 人 大都 用 手机 看 时间 ， 来 修 表 的 人 越 来 越 少 。",
+       "m": [
+        "Nowadays most people look at the time on their phone, and fewer and fewer come with watches.",
+        "Ahora casi todos miran la hora en el móvil, y cada vez menos gente trae relojes."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "有人 劝 他 关 门 ， 他 说 ： “ 他们 送 来 的 不 是 表 ， 是 回忆 。 ”",
+       "m": [
+        "People advise him to close, but he says: “What they bring me isn't watches but memories.”",
+        "Le aconsejan cerrar, pero él dice: «Lo que me traen no son relojes, son recuerdos»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "去年 ， 他 的 孙女 为 他 拍 了 一 个 视频 ， 很 多 年轻人 看 了 都 异常 感动 。",
+       "m": [
+        "Last year his granddaughter made a video about him, and many young people were deeply moved.",
+        "El año pasado su nieta le hizo un vídeo y muchos jóvenes se emocionaron muchísimo."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "如今 ， 店 里 多 了 三 个 学生 。 老 街 上 ， 又 有 了 年轻人 的 笑 声 。",
+       "m": [
+        "Now there are three apprentices in the shop. The laughter of young people is heard again in the old street.",
+        "Hoy hay tres aprendices en la tienda. En la calle vieja se oyen otra vez risas de jóvenes."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What do people bring him, in his words?",
+        "Según él, ¿qué le trae la gente?"
+       ],
+       "opts": [
+        [
+         "Memories",
+         "Money",
+         "Videos"
+        ],
+        [
+         "Recuerdos",
+         "Dinero",
+         "Vídeos"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "Who made the video?",
+        "¿Quién hizo el vídeo?"
+       ],
+       "opts": [
+        [
+         "His granddaughter",
+         "A student",
+         "A journalist"
+        ],
+        [
+         "Su nieta",
+         "Un alumno",
+         "Un periodista"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "面对困难",
+    "Facing problems",
+    "Ante las dificultades"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "就算 … 也 …",
+      "就算 … 也 …: even if",
+      "就算 … 也 …: aunque"
+     ],
+     "text": [
+      "就算 (jiùsuàn) is the most colloquial word for “even if”: 就算下雪，我也去. It imagines a case or accepts one for the sake of argument: 就算你对，也不该这样说.",
+      "就算 (jiùsuàn) es la palabra más coloquial para «aunque»: 就算下雪，我也去. Imagina un caso o lo acepta por discutir: 就算你对，也不该这样说."
+     ],
+     "ex": [
+      {
+       "s": "就算 下 大 雪 ， 我 也 要 去 。",
+       "m": [
+        "I'm going even if it snows heavily.",
+        "Voy aunque nieve mucho."
+       ]
+      },
+      {
+       "s": "就算 他 是 老板 ， 也 不 能 这样 说话 。",
+       "m": [
+        "Even if he's the boss, he can't talk like that.",
+        "Aunque sea el jefe, no puede hablar así."
+       ]
+      },
+      {
+       "s": "就算 没 人 帮 我 ， 我 也 能 完成 。",
+       "m": [
+        "Even if nobody helps me, I can finish it.",
+        "Aunque nadie me ayude, puedo terminarlo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ 你 不 说 ， 我 也 知道 。",
+       "opts": [
+        "就算",
+        "凡是",
+        "要么"
+       ],
+       "m": [
+        "Even if you don't tell me, I know.",
+        "Aunque no me lo digas, lo sé."
+       ]
+      },
+      {
+       "s": "就算 再 给 我 一 天 ， 我 ____ 做 不 完 。",
+       "opts": [
+        "也",
+        "才",
+        "就"
+       ],
+       "m": [
+        "Even with another day I couldn't finish it.",
+        "Ni con un día más lo terminaría."
+       ]
+      }
+     ],
+     "order": {
+      "s": "就算 失败 我 也 不 后悔 。",
+      "m": [
+       "Even if I fail, I won't regret it.",
+       "Aunque fracase, no me arrepentiré."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "朋友 归 朋友",
+      "X 归 X: X is one thing",
+      "X 归 X: una cosa es X"
+     ],
+     "text": [
+      "X 归 (guī) X, + a contrast: one thing is X, but …: 朋友归朋友，工作归工作 = friendship is one thing, work another. 说归说，做归做 = saying is one thing, doing another.",
+      "X 归 (guī) X, + un contraste: una cosa es X, pero …: 朋友归朋友，工作归工作 = una cosa es la amistad y otra el trabajo. 说归说，做归做 = del dicho al hecho."
+     ],
+     "ex": [
+      {
+       "s": "朋友 归 朋友 ， 工作 归 工作 。",
+       "m": [
+        "Friendship is one thing, work is another.",
+        "Una cosa es la amistad y otra el trabajo."
+       ]
+      },
+      {
+       "s": "说 归 说 ， 真 做 起来 不 容易 。",
+       "m": [
+        "Talking is one thing, but actually doing it isn't easy.",
+        "Una cosa es decirlo; hacerlo no es fácil."
+       ]
+      },
+      {
+       "s": "吵架 归 吵架 ， 他们 还是 好 朋友 。",
+       "m": [
+        "They do quarrel, but they're still good friends.",
+        "Discutir, discuten, pero siguen siendo buenos amigos."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "喜欢 ____ 喜欢 ， 我 可 买 不 起 。",
+       "opts": [
+        "归",
+        "就",
+        "也"
+       ],
+       "m": [
+        "I do like it, but I can't afford it.",
+        "Gustarme, me gusta, pero no puedo pagarlo."
+       ]
+      },
+      {
+       "s": "聊天儿 归 ____ ， 别 忘 了 工作 。",
+       "opts": [
+        "聊天儿",
+        "工作 过",
+        "说话 的"
+       ],
+       "m": [
+        "Chatting is all very well, but don't forget your work.",
+        "Charlar está bien, pero no olvides el trabajo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "累 归 累 我 还是 很 高兴 。",
+      "m": [
+       "I'm tired all right, but still happy.",
+       "Cansado sí que estoy, pero contento."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "创业的压力",
+      "Starting a business",
+      "Montar un negocio"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "听说 你们 公司 这 个 月 又 亏 钱 了 ？",
+       "m": [
+        "I hear your company lost money again this month?",
+        "He oído que tu empresa volvió a perder dinero este mes."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "是 啊 ， 已经 连续 三 个 月 了 。 就算 我 不 拿 工资 ， 也 只 能 再 坚持 半 年 。",
+       "m": [
+        "Yes, for the third month running. Even if I take no salary, we can only hold on for another six months.",
+        "Sí, el tercer mes seguido. Aunque no cobre sueldo, solo aguantamos medio año más."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "作为 朋友 ， 我 可以 借 给 你 一些 。",
+       "m": [
+        "As a friend I can lend you some.",
+        "Como amigo, te puedo prestar algo."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "谢谢 ， 但是 朋友 归 朋友 ， 钱 归 钱 ， 我 不 想 影响 我们 的 关系 。",
+       "m": [
+        "Thanks, but friendship is one thing and money another. I don't want to affect our friendship.",
+        "Gracias, pero una cosa es la amistad y otra el dinero. No quiero que afecte a nuestra relación."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "那 我 不 借 钱 给 你 ， 我 投资 ！ 赚 了 一起 赚 ， 亏 了 一起 亏 。",
+       "m": [
+        "Then I won't lend you money, I'll invest! We win together or lose together.",
+        "Entonces no te lo presto: ¡invierto! Si ganamos, ganamos juntos; si perdemos, juntos."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "你 认真 的 ？ 那 我 得 先 给 你 看 看 我们 的 新 计划 。",
+       "m": [
+        "Are you serious? Then I have to show you our new plan first.",
+        "¿Lo dices en serio? Entonces primero te enseño nuestro nuevo plan."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Why doesn't B want a loan?",
+        "¿Por qué B no quiere un préstamo?"
+       ],
+       "opts": [
+        [
+         "To protect the friendship",
+         "The sum is too small",
+         "The firm is doing well"
+        ],
+        [
+         "Para cuidar la amistad",
+         "Es poco dinero",
+         "La empresa va bien"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What does A offer in the end?",
+        "¿Qué ofrece A al final?"
+       ],
+       "opts": [
+        [
+         "To invest",
+         "To work for free",
+         "To close the firm"
+        ],
+        [
+         "Invertir",
+         "Trabajar gratis",
+         "Cerrar la empresa"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "没想到",
+    "Who would have thought?",
+    "¿Quién lo diría?"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "… ， 不料 …",
+      "不料: unexpectedly",
+      "不料: inesperadamente"
+     ],
+     "text": [
+      "不料 (búliào) opens the second half and brings something nobody had reckoned with: 我们正要出门，不料下起雨来. 却, 竟 or 突然 may follow. It is more formal than 没想到.",
+      "不料 (búliào) abre la segunda parte y trae algo con lo que nadie contaba: 我们正要出门，不料下起雨来. Puede seguir 却, 竟 o 突然. Es más formal que 没想到."
+     ],
+     "ex": [
+      {
+       "s": "我们 正 要 出门 ， 不料 下 起 雨 来 了 。",
+       "m": [
+        "We were about to go out when it unexpectedly started to rain.",
+        "Íbamos a salir cuando, sin esperarlo, empezó a llover."
+       ]
+      },
+      {
+       "s": "我 特意 去 帮 他 ， 不料 他 反而 怪 我 。",
+       "m": [
+        "I went specially to help him, but to my surprise he blamed me.",
+        "Fui expresamente a ayudarlo y, para mi sorpresa, me culpó."
+       ]
+      },
+      {
+       "s": "大家 都 以为 他 会 赢 ， 不料 他 输 了 。",
+       "m": [
+        "Everyone thought he would win, but he lost.",
+        "Todos creían que ganaría, pero inesperadamente perdió."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 本来 要 坐 那 班 飞机 ， ____ 路 上 堵车 了 。",
+       "opts": [
+        "不料",
+        "以便",
+        "就算"
+       ],
+       "m": [
+        "He was going to take that flight, but unexpectedly there was a traffic jam.",
+        "Iba a tomar ese vuelo, pero inesperadamente hubo un atasco."
+       ]
+      },
+      {
+       "s": "天气 预报 说 是 晴 天 ， 不料 ____ 。",
+       "opts": [
+        "下雪 了",
+        "天气 晴",
+        "没 错 啊"
+       ],
+       "m": [
+        "The forecast said sun, but unexpectedly it snowed.",
+        "El pronóstico decía sol, pero inesperadamente nevó."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 去 找 他 不料 他 已经 搬 走 了 。",
+      "m": [
+       "I went to see him, but he had already moved away.",
+       "Fui a verlo, pero resultó que ya se había mudado."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "不禁 ， 赶忙",
+      "不禁, 赶忙: can't help; hurriedly",
+      "不禁, 赶忙: sin poder evitarlo; deprisa"
+     ],
+     "text": [
+      "不禁 (bùjīn) = can't help doing, for feelings that come by themselves: 不禁笑了. 赶忙 (gǎnmáng) = hurriedly, like 连忙, for something that has already happened. Both stand before the verb.",
+      "不禁 (bùjīn) = no poder evitar, para lo que surge solo: 不禁笑了. 赶忙 (gǎnmáng) = deprisa, como 连忙, para algo que ya pasó. Los dos van antes del verbo."
+     ],
+     "ex": [
+      {
+       "s": "看见 他 的 样子 ， 我 不禁 笑 了 起来 。",
+       "m": [
+        "When I saw the look of him, I couldn't help laughing.",
+        "Al verlo así no pude evitar reírme."
+       ]
+      },
+      {
+       "s": "想起 家 里 的 父母 ， 她 不禁 流 下 了 眼泪 。",
+       "m": [
+        "Thinking of her parents at home, she couldn't hold back her tears.",
+        "Al pensar en sus padres no pudo contener las lágrimas."
+       ]
+      },
+      {
+       "s": "听见 有人 敲 门 ， 他 赶忙 去 开 。",
+       "m": [
+        "When he heard a knock, he hurried to open.",
+        "Al oír que llamaban, corrió a abrir."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "看 到 这 张 老 照片 ， 他 ____ 想起 了 童年 。",
+       "opts": [
+        "不禁",
+        "不料 要",
+        "赶忙"
+       ],
+       "m": [
+        "Seeing the old photo, he couldn't help thinking of his childhood.",
+        "Al ver la foto antigua, no pudo evitar recordar su infancia."
+       ]
+      },
+      {
+       "s": "孩子 摔 倒 了 ， 她 ____ 把 他 抱 起来 。",
+       "opts": [
+        "赶忙",
+        "不禁 要",
+        "未必"
+       ],
+       "m": [
+        "The child fell, and she hurried to pick him up.",
+        "El niño se cayó y ella corrió a levantarlo."
+       ]
+      }
+     ],
+     "order": {
+      "s": "大家 不禁 为 他 鼓掌 。",
+      "m": [
+       "Everyone couldn't help applauding him.",
+       "Nadie pudo evitar aplaudirle."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "一把旧吉他",
+      "An old guitar",
+      "Una vieja guitarra"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "在 一 次 旧 货 市场 上 ， 有人 拿 出 一 把 旧 吉他 ， 卖 东西 的 人 说 ： “ 十 块 钱 ， 谁 要 ？ ”",
+       "m": [
+        "At a flea market somebody brought out an old guitar. The seller said: “Ten yuan, who wants it?”",
+        "En un mercadillo sacaron una vieja guitarra. El vendedor dijo: «Diez yuanes, ¿quién la quiere?»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "大家 都 笑 了 ， 没 人 说话 。",
+       "m": [
+        "Everyone laughed, and nobody spoke.",
+        "Todos se rieron y nadie habló."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "这 时 ， 一 位 老人 从 后面 走 上来 ， 轻轻 擦 了 擦 吉他 ， 开始 弹 了 起来 。",
+       "m": [
+        "Then an old man came up from the back, gently wiped the guitar and began to play.",
+        "Entonces un anciano subió desde atrás, limpió suavemente la guitarra y empezó a tocar."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "音乐 那么 美 ， 很 多 人 不禁 流 下 了 眼泪 。",
+       "m": [
+        "The music was so beautiful that many couldn't hold back their tears.",
+        "La música era tan bella que muchos no pudieron contener las lágrimas."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "卖 东西 的 人 赶忙 又 问 ： “ 现在 ， 谁 要 这 把 吉他 ？ ” 不料 ， 价格 一直 升 到 了 三 千 块 。",
+       "m": [
+        "The seller hurried to ask again: “Now, who wants this guitar?” Unexpectedly the price rose to three thousand.",
+        "El vendedor se apresuró a preguntar: «Y ahora, ¿quién la quiere?». Inesperadamente, el precio subió hasta tres mil."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "吉他 还是 那 把 吉他 ， 不同 的 是 ， 有人 让 大家 听 到 了 它 的 声音 。",
+       "m": [
+        "It was still the same guitar. The difference was that someone had let everyone hear its sound.",
+        "La guitarra era la misma. La diferencia es que alguien dejó que todos oyeran su voz."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Why did the price go up?",
+        "¿Por qué subió el precio?"
+       ],
+       "opts": [
+        [
+         "The old man played it",
+         "It was repaired",
+         "It belonged to a star"
+        ],
+        [
+         "El anciano la tocó",
+         "La repararon",
+         "Era de un famoso"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What was the first price?",
+        "¿Cuál fue el primer precio?"
+       ],
+       "opts": [
+        [
+         "Ten yuan",
+         "Three thousand yuan",
+         "A hundred yuan"
+        ],
+        [
+         "Diez yuanes",
+         "Tres mil yuanes",
+         "Cien yuanes"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "过去了就过去了",
+    "What's done is done",
+    "Lo pasado, pasado"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "好 不 容易 才 …",
+      "好容易 = 好不容易",
+      "好容易 = 好不容易"
+     ],
+     "text": [
+      "好容易 (hǎoróngyì) and 好不容易 mean the same: with great difficulty, only just. 才 usually follows: 好不容易才找到 = found it only after a lot of trouble.",
+      "好容易 (hǎoróngyì) y 好不容易 significan lo mismo: con mucho trabajo, a duras penas. Suele seguir 才: 好不容易才找到 = me costó mucho encontrarlo."
+     ],
+     "ex": [
+      {
+       "s": "我 好 不 容易 才 买 到 两 张 票 。",
+       "m": [
+        "I had a lot of trouble getting two tickets.",
+        "Me costó mucho conseguir dos entradas."
+       ]
+      },
+      {
+       "s": "他 好容易 才 找 到 工作 。",
+       "m": [
+        "He found a job only with great difficulty.",
+        "Le costó mucho encontrar trabajo."
+       ]
+      },
+      {
+       "s": "孩子 好 不 容易 睡着 了 ， 你 小 声 点 。",
+       "m": [
+        "The child has fallen asleep at last, keep your voice down.",
+        "Por fin se durmió el niño, habla bajito."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "我们 好 不 容易 ____ 爬 到 山顶 。",
+       "opts": [
+        "才",
+        "就",
+        "却"
+       ],
+       "m": [
+        "We got to the top only with great difficulty.",
+        "Nos costó mucho llegar a la cima."
+       ]
+      },
+      {
+       "s": "我 ____ 才 把 他 劝 回来 。",
+       "opts": [
+        "好容易",
+        "很 容易",
+        "不 容易 的"
+       ],
+       "m": [
+        "I had a hard time talking him into coming back.",
+        "Me costó mucho convencerlo de que volviera."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 好容易 才 考 上 大学 。",
+      "m": [
+       "He got into university only with great difficulty.",
+       "Le costó mucho entrar en la universidad."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "错 了 就 错 了 ， 看 你 的 了",
+      "错了就错了, 看你的: ready-made phrases",
+      "错了就错了, 看你的: frases hechas"
+     ],
+     "text": [
+      "Verb + 了就 + the same verb + 了: what's done is done: 丢了就丢了. 看你的了 = it's up to you now, show us. 看把你高兴得 … = look how happy you are!",
+      "Verbo + 了就 + el mismo verbo + 了: lo hecho, hecho está: 丢了就丢了. 看你的了 = ahora te toca a ti. 看把你高兴得 … = ¡mira qué contento estás!"
+     ],
+     "ex": [
+      {
+       "s": "丢 了 就 丢 了 ， 别 难过 了 。",
+       "m": [
+        "If it's lost, it's lost. Don't be sad.",
+        "Si se perdió, se perdió. No estés triste."
+       ]
+      },
+      {
+       "s": "我 已经 尽力 了 ， 现在 就 看 你 的 了 。",
+       "m": [
+        "I've done what I could, now it's up to you.",
+        "Hice lo que pude, ahora te toca a ti."
+       ]
+      },
+      {
+       "s": "看 把 你 高兴 得 ， 嘴 都 合 不 上 了 。",
+       "m": [
+        "Look how happy you are, you can't stop smiling!",
+        "Mira qué contento estás, no paras de sonreír."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "错 了 ____ 错 了 ， 改 过来 就 好 。",
+       "opts": [
+        "就",
+        "才",
+        "也"
+       ],
+       "m": [
+        "A mistake is a mistake, just correct it.",
+        "Un error es un error, se corrige y ya está."
+       ]
+      },
+      {
+       "s": "最后 一 场 比赛 ， 就 看 你 ____ 了 ！",
+       "opts": [
+        "的",
+        "得",
+        "吧"
+       ],
+       "m": [
+        "The last match: it's up to you now!",
+        "Último partido: ¡ahora todo depende de ti!"
+       ]
+      }
+     ],
+     "order": {
+      "s": "过去 了 就 过去 了 别 想 了 。",
+      "m": [
+       "What's past is past, don't think about it.",
+       "Lo pasado, pasado; no le des más vueltas."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "考试以后",
+      "After the exam",
+      "Después del examen"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "完 了 ， 最后 一 道 题 我 做 错 了 ！ 我 好 不 容易 才 复习 完 的 。",
+       "m": [
+        "Oh no, I got the last question wrong! And I had such a hard time revising it all.",
+        "¡Ay, fallé la última pregunta! Con lo que me costó repasarlo todo."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "错 了 就 错 了 ， 现在 想 也 没 用 。 走 ， 吃 饭 去 ！",
+       "m": [
+        "What's done is done, there's no use thinking about it now. Come on, let's eat!",
+        "Lo hecho, hecho está, ya no sirve pensarlo. ¡Venga, a comer!"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "我 哪儿 有 胃口 啊 ！ 我 妈 要 是 知道 了 ， 肯定 会 失望 。",
+       "m": [
+        "I've no appetite! When my mum finds out, she's sure to be disappointed.",
+        "¡Qué apetito voy a tener! Si mi madre se entera, seguro que se decepciona."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "看 把 你 急 得 ！ 一 道 题 才 五 分 。",
+       "m": [
+        "Look how worked up you are! One question is only five points.",
+        "¡Mira cómo te pones! Una pregunta son solo cinco puntos."
+       ]
+      },
+      {
+       "who": "A",
+       "s": "你 说 得 也 对 。 明天 还 有 英语 呢 。",
+       "m": [
+        "You're right too. There's still English tomorrow.",
+        "También tienes razón. Mañana queda inglés."
+       ]
+      },
+      {
+       "who": "B",
+       "s": "对 嘛 ！ 英语 是 你 最 好 的 科目 ， 明天 就 看 你 的 了 ！",
+       "m": [
+        "That's it! English is your best subject. Tomorrow it's your turn to shine!",
+        "¡Eso es! El inglés es lo tuyo. ¡Mañana te toca lucirte!"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What went wrong?",
+        "¿Qué salió mal?"
+       ],
+       "opts": [
+        [
+         "The last question",
+         "The English exam",
+         "The lunch"
+        ],
+        [
+         "La última pregunta",
+         "El examen de inglés",
+         "La comida"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What is tomorrow?",
+        "¿Qué hay mañana?"
+       ],
+       "opts": [
+        [
+         "The English exam",
+         "A holiday",
+         "A party"
+        ],
+        [
+         "El examen de inglés",
+         "Un día libre",
+         "Una fiesta"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 8,
+   "title": [
+    "人与动物",
+    "People and animals",
+    "Personas y animales"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "虽 … ， 却 …",
+      "虽 … 却 …: in writing",
+      "虽 … 却 …: en la escritura"
+     ],
+     "text": [
+      "虽 (suī) is the short written form of 虽然. It stands after the subject, never before it, and 却, 但 or 也 follows: 房间虽小，却很温暖.",
+      "虽 (suī) es la forma corta y escrita de 虽然. Va después del sujeto, nunca antes, y le sigue 却, 但 o 也: 房间虽小，却很温暖."
+     ],
+     "ex": [
+      {
+       "s": "房间 虽 小 ， 却 很 温暖 。",
+       "m": [
+        "The room is small but warm.",
+        "La habitación es pequeña, pero acogedora."
+       ]
+      },
+      {
+       "s": "他 年纪 虽 大 ， 精神 却 很 好 。",
+       "m": [
+        "He is old, but full of energy.",
+        "Es mayor, pero está lleno de energía."
+       ]
+      },
+      {
+       "s": "问题 虽 多 ， 但 都 能 解决 。",
+       "m": [
+        "There are many problems, but all can be solved.",
+        "Los problemas son muchos, pero todos tienen solución."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "路 虽 远 ， 他 ____ 每 天 都 来 。",
+       "opts": [
+        "却",
+        "就",
+        "才"
+       ],
+       "m": [
+        "It's far, and yet he comes every day.",
+        "Está lejos y, sin embargo, viene todos los días."
+       ]
+      },
+      {
+       "s": "东西 ____ 旧 ， 却 很 好 用 。",
+       "opts": [
+        "虽",
+        "就",
+        "凡是"
+       ],
+       "m": [
+        "The thing is old but works well.",
+        "Es viejo, pero funciona muy bien."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 个子 虽 小 力气 却 很 大 。",
+      "m": [
+       "He's small but very strong.",
+       "Es pequeño, pero muy fuerte."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "早 不 来 ， 晚 不 来",
+      "早不X，晚不X: of all moments",
+      "早不X，晚不X: justo ahora"
+     ],
+     "text": [
+      "早不 + verb + 晚不 + the same verb, then 偏偏 or 就: it happens at the worst moment: 早不下，晚不下，现在下雨. 好你个 + name! = you rascal! said half angry, half amused.",
+      "早不 + verbo + 晚不 + el mismo verbo, y luego 偏偏 o 就: ocurre en el peor momento: 早不下，晚不下，现在下雨. 好你个 + nombre! = ¡serás granuja!, medio enfadado, medio en broma."
+     ],
+     "ex": [
+      {
+       "s": "早 不 来 ， 晚 不 来 ， 我 刚 要 走 你 就 来 了 。",
+       "m": [
+        "Of all moments, you come just when I'm leaving.",
+        "Tenías que venir justo cuando me voy."
+       ]
+      },
+      {
+       "s": "手机 早 不 坏 ， 晚 不 坏 ， 今天 坏 了 。",
+       "m": [
+        "My phone had to break down today of all days.",
+        "El móvil tuvo que estropearse justo hoy."
+       ]
+      },
+      {
+       "s": "好 你 个 小王 ， 居然 骗 我 ！",
+       "m": [
+        "Xiao Wang, you rascal, you tricked me!",
+        "¡Serás granuja, Xiao Wang, me engañaste!"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "雨 早 不 下 ， ____ 不 下 ， 我 一 出门 就 下 。",
+       "opts": [
+        "晚",
+        "也",
+        "再"
+       ],
+       "m": [
+        "The rain had to start just when I went out.",
+        "Tenía que llover justo al salir yo."
+       ]
+      },
+      {
+       "s": "他 早 不 说 ， 晚 不 说 ， 现在 ____ 说 。",
+       "opts": [
+        "才",
+        "不",
+        "没"
+       ],
+       "m": [
+        "He had to tell me now of all times.",
+        "Tenía que decirlo justo ahora."
+       ]
+      }
+     ],
+     "order": {
+      "s": "你 怎么 早 不 告诉 我 晚 不 告诉 我 ？",
+      "m": [
+       "Why couldn't you tell me at a better time?",
+       "¿Por qué no me lo dijiste en mejor momento?"
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "等车的狗",
+      "The dog at the bus stop",
+      "El perro de la parada"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "每 天 下午 五 点 ， 有 一 只 黄 狗 会 准时 坐 在 车站 旁边 。",
+       "m": [
+        "Every afternoon at five a yellow dog sits by the bus stop, right on time.",
+        "Todas las tardes a las cinco, un perro amarillo se sienta puntual junto a la parada."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "它 的 主人 是 一 名 护士 ， 每 天 坐 这 班 车 回 家 。",
+       "m": [
+        "Its owner was a nurse who took this bus home every day.",
+        "Su dueña era una enfermera que volvía a casa cada día en ese autobús."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "去年 冬天 ， 她 去 外地 工作 了 ， 狗 却 不 明白 ， 依旧 天天 来 等 。",
+       "m": [
+        "Last winter she left to work in another place. The dog didn't understand and still came to wait every day.",
+        "El invierno pasado se fue a trabajar a otra ciudad. El perro no lo entendía y seguía viniendo a esperar."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "天气 虽 冷 ， 它 却 一 动 不 动 ， 眼睛 看 着 每 一 个 下 车 的 人 。",
+       "m": [
+        "Cold as it was, it sat without moving and looked at everyone who got off.",
+        "Aunque hacía frío, no se movía y miraba a cada persona que bajaba."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "司机 把 这 件 事 拍 成 视频 ， 发 给 了 那 位 护士 。",
+       "m": [
+        "The driver made a video of it and sent it to the nurse.",
+        "El conductor lo grabó y le envió el vídeo a la enfermera."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "一 个 星期 以后 ， 五 点 的 车 停 了 ， 那 只 狗 突然 跳 了 起来 。",
+       "m": [
+        "A week later the five o'clock bus stopped, and the dog suddenly jumped up.",
+        "Una semana después paró el autobús de las cinco, y el perro se levantó de un salto."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "Whom was the dog waiting for?",
+        "¿A quién esperaba el perro?"
+       ],
+       "opts": [
+        [
+         "The nurse",
+         "The driver",
+         "Another dog"
+        ],
+        [
+         "A la enfermera",
+         "Al conductor",
+         "A otro perro"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What probably happened at the end?",
+        "¿Qué pasó seguramente al final?"
+       ],
+       "opts": [
+        [
+         "The nurse came back",
+         "The bus broke down",
+         "It rained"
+        ],
+        [
+         "Volvió la enfermera",
+         "Se estropeó el autobús",
+         "Llovió"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 8,
+   "title": [
+    "未来",
+    "The future",
+    "El futuro"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "一时 … 一时 …",
+      "一时 A 一时 B; 东一 … 西一 …",
+      "一时 A 一时 B; 东一 … 西一 …"
+     ],
+     "text": [
+      "一时 … 一时 … = now this, now that: 一时冷一时热. 东一 + measure + 西一 + measure = scattered, without order: 东一句西一句. In the same way 你一句我一句 = everyone puts in a word.",
+      "一时 … 一时 … = ahora esto, ahora lo otro: 一时冷一时热. 东一 + clasificador + 西一 + clasificador = disperso, sin orden: 东一句西一句. Igual 你一句我一句 = cada uno dice algo."
+     ],
+     "ex": [
+      {
+       "s": "这 几 天 的 天气 一时 冷 ， 一时 热 。",
+       "m": [
+        "These days it's cold one moment and hot the next.",
+        "Estos días tan pronto hace frío como calor."
+       ]
+      },
+      {
+       "s": "他 说话 东 一 句 ， 西 一 句 ， 我 听 不 懂 。",
+       "m": [
+        "He jumps from one thing to another, I can't follow.",
+        "Salta de un tema a otro, no lo entiendo."
+       ]
+      },
+      {
+       "s": "大家 你 一 句 ， 我 一 句 ， 讨论 得 很 热闹 。",
+       "m": [
+        "Everyone put in a word, and the discussion was lively.",
+        "Todos fueron opinando y la discusión se animó."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "她 一时 哭 ， ____ 笑 ， 不 知道 怎么 了 。",
+       "opts": [
+        "一时",
+        "一再",
+        "一向"
+       ],
+       "m": [
+        "She cries one moment and laughs the next. I don't know what's wrong.",
+        "Tan pronto llora como ríe, no sé qué le pasa."
+       ]
+      },
+      {
+       "s": "衣服 东 一 件 ， ____ 一 件 ， 到处 都 是 。",
+       "opts": [
+        "西",
+        "南",
+        "左"
+       ],
+       "m": [
+        "There are clothes lying around everywhere.",
+        "Hay ropa tirada por todas partes."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 一时 说 去 一时 说 不 去 。",
+      "m": [
+       "One moment he says he's going, the next he isn't.",
+       "Tan pronto dice que va como que no va."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "这 也 不 行 ， 那 也 不 行",
+      "这也不X，那也不Y: nothing is right",
+      "这也不X，那也不Y: nada vale"
+     ],
+     "text": [
+      "这也不 … 那也不 …: a complaint that nothing is allowed or good enough: 这也不吃，那也不吃. 不X不…，一X… = until you do it, you don't know, and once you do, you're surprised: 不看不知道，一看吓一跳.",
+      "这也不 … 那也不 …: queja de que nada se permite o nada vale: 这也不吃，那也不吃. 不X不…，一X… = hasta que lo haces no lo sabes, y cuando lo haces te sorprende: 不看不知道，一看吓一跳."
+     ],
+     "ex": [
+      {
+       "s": "这 也 不 行 ， 那 也 不 行 ， 你 到底 想 怎么样 ？",
+       "m": [
+        "This won't do, that won't do. What do you want?",
+        "Esto no vale, aquello tampoco. ¿Qué es lo que quieres?"
+       ]
+      },
+      {
+       "s": "孩子 这 也 不 吃 ， 那 也 不 吃 。",
+       "m": [
+        "The child won't eat this and won't eat that.",
+        "El niño no come ni esto ni aquello."
+       ]
+      },
+      {
+       "s": "不 看 不 知道 ， 一 看 吓 一 跳 。",
+       "m": [
+        "If you haven't looked, you don't know. When you look, you're amazed.",
+        "Hasta que no lo ves no lo sabes, y cuando lo ves te asombras."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "妈妈 这 也 不 让 ， 那 ____ 不 让 。",
+       "opts": [
+        "也",
+        "却",
+        "才"
+       ],
+       "m": [
+        "Mum allows neither this nor that.",
+        "Mamá no deja hacer ni esto ni lo otro."
+       ]
+      },
+      {
+       "s": "不 学 不 知道 ， ____ 学 才 发现 汉语 很 有 意思 。",
+       "opts": [
+        "一",
+        "就",
+        "再"
+       ],
+       "m": [
+        "You don't know until you try. Once you study it, you find Chinese is really interesting.",
+        "No lo sabes hasta que lo estudias: el chino es muy interesante."
+       ]
+      }
+     ],
+     "order": {
+      "s": "她 这 也 不 买 那 也 不 买 。",
+      "m": [
+       "She buys neither this nor that.",
+       "No compra ni esto ni aquello."
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "学中文的这几年",
+      "My years of Chinese",
+      "Mis años de chino"
+     ],
+     "lines": [
+      {
+       "who": "N",
+       "s": "五 年 前 ， 我 开始 学 中文 。 第 一 课 只 有 五 个 字 ： 你 、 好 、 我 、 是 、 人 。",
+       "m": [
+        "Five years ago I began to learn Chinese. The first lesson had only five characters: 你, 好, 我, 是, 人.",
+        "Hace cinco años empecé a estudiar chino. La primera lección tenía solo cinco caracteres: 你, 好, 我, 是, 人."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "开始 的 时候 ， 我 的 学习 东 一 点 ， 西 一 点 ， 一时 想 继续 ， 一时 想 放弃 。",
+       "m": [
+        "At first I learned a bit here and a bit there, and wanted to go on one moment and give up the next.",
+        "Al principio aprendía un poco de aquí y otro de allá; tan pronto quería seguir como dejarlo."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "有 一 天 ， 我 在 街 上 遇到 一 位 迷路 的 中国 老人 ， 就 用 中文 给 他 指 了 路 。",
+       "m": [
+        "One day I met an old Chinese man in the street who was lost, and I showed him the way in Chinese.",
+        "Un día encontré en la calle a un anciano chino perdido y le indiqué el camino en chino."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "他 高兴 得 拉 着 我 的 手 说 ： “ 在 这么 远 的 地方 ， 能 听 到 自己 的 语言 ， 真 好 ！ ”",
+       "m": [
+        "He was so happy that he took my hand and said: “How good to hear one's own language so far away!”",
+        "Se puso tan contento que me tomó la mano: «¡Qué bueno oír la propia lengua tan lejos!»."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "从 那 以后 ， 我 再 也 没有 想 过 放弃 。",
+       "m": [
+        "Since then I have never again thought of giving up.",
+        "Desde entonces no he vuelto a pensar en dejarlo."
+       ]
+      },
+      {
+       "who": "N",
+       "s": "语言 不 只 是 单词 和 语法 ， 它 是 一 扇 门 ， 门 后面 是 另 一 个 世界 。",
+       "m": [
+        "A language isn't only words and grammar. It is a door, and behind it lies another world.",
+        "Una lengua no es solo palabras y gramática. Es una puerta, y detrás hay otro mundo."
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "What changed the writer's mind?",
+        "¿Qué hizo cambiar a quien escribe?"
+       ],
+       "opts": [
+        [
+         "Helping an old man",
+         "Passing an exam",
+         "A trip to China"
+        ],
+        [
+         "Ayudar a un anciano",
+         "Aprobar un examen",
+         "Un viaje a China"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "What is a language, according to the text?",
+        "¿Qué es una lengua, según el texto?"
+       ],
+       "opts": [
+        [
+         "A door to another world",
+         "A list of words",
+         "A game"
+        ],
+        [
+         "Una puerta a otro mundo",
+         "Una lista de palabras",
+         "Un juego"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "es-1": [
   {
    "units": 4,

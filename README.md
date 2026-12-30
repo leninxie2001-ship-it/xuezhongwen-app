@@ -236,7 +236,8 @@ the words, so it can read them all. The drawing on screen is in `partyInk` and i
 
 ### Start screen and my page
 
-Someone new on a phone first sees the start screen (`src/components/Welcome.tsx`): pick a course and start, or sign in. It is shown in place
+Someone new on a phone first sees the start screen (`src/components/Welcome.tsx`): Dr. Snow Bear (`Doctor.tsx`)
+greets in the language of the chosen course, out loud after a tap, and the learner picks a course and starts, or signs in. It is shown in place
 of the tabs until they start (`begun`, kept on the phone), sign in or have any progress, so nobody who already learns here sees it, and links to a
 game room do not pass through it. After signing out it comes back for the next person. The bear in the header opens my page (`src/app/me.tsx`):
 streak, XP, words, progress per course, games won and the settings.

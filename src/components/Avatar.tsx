@@ -42,7 +42,7 @@ const Medal = ({ c, edge }: { c: string; edge: string }) => (<>
   <Path d={star(50, 92, 4.6)} fill={edge} />
 </>);
 
-const HAT: Record<Look['hat'], React.ReactNode> = {
+export const HAT: Record<Look['hat'], React.ReactNode> = {
   none: null,
   bow: (<>
     <Path d="M73 17L58 7Q55 17 60 27ZM73 17L88 7Q91 17 86 27Z" fill="#EE6C8A" stroke="#C94566" strokeWidth={2} strokeLinejoin="round" />
@@ -108,7 +108,7 @@ const HAT: Record<Look['hat'], React.ReactNode> = {
     <Ellipse cx={46} cy={13} rx={6} ry={4} fill="#A8743C" />
   </>),
 };
-const EYES: Record<Look['eyes'], React.ReactNode> = {
+export const EYES: Record<Look['eyes'], React.ReactNode> = {
   none: null,
   round: (<>
     {[32, 68].map((x) => <Circle key={x} cx={x} cy={49} r={11.5} fill="#FFFFFF" fillOpacity={0.33} stroke="#7A4321" strokeWidth={3.4} />)}

@@ -1,0 +1,169 @@
+hello|[say] hello|打招呼
+goodbye|[say] goodbye|说再见
+thanks|[many] thanks|非常感谢
+name|[my] name|我的名字|[first] name|名（不含姓）
+morning|[good] morning|早上好|[in] the morning|在早上
+welcome|[warm] welcome|热情的欢迎|welcome [home]|欢迎回家
+family|a [big] family|一个大家庭|family [name]|姓
+mother|a [good] mother|一位好妈妈
+father|a [young] father|一位年轻的父亲
+brother|an [older] brother|一个哥哥|a [younger] brother|一个弟弟
+sister|a [younger] sister|一个妹妹|an [older] sister|一个姐姐
+son|her [little] son|她的小儿子
+daughter|[have] a daughter|有一个女儿
+husband|husband and [wife]|夫妻
+baby|[have] a baby|生孩子|a [newborn] baby|新生儿
+man|a [tall] man|一个高个子男人|an [old] man|一位老人
+woman|a [young] woman|一位年轻女士
+boy|a [little] boy|一个小男孩
+girl|a [little] girl|一个小女孩
+friend|my [best] friend|我最好的朋友|[make] friends|交朋友
+student|a [good] student|一个好学生|a [university] student|一名大学生
+teacher|an [English] teacher|一位英语老师|[ask] the teacher|问老师
+doctor|[see] a doctor|看医生
+job|[find] a job|找到工作|a [new] job|一份新工作
+people|[many] people|很多人|[young] people|年轻人
+hundred|[two] hundred|两百|a hundred [years]|一百年
+many|many [friends]|很多朋友|[how] many|多少
+much|[how] much|多少钱|much [better]|好得多
+some|some [water]|一些水|some [friends]|几个朋友
+all|all [day]|一整天|all the [time]|一直
+time|[have] time|有时间|[what] time|几点|[free] time|空闲时间
+day|[every] day|每天|a [nice] day|美好的一天
+week|[next] week|下星期|[last] week|上星期
+month|[last] month|上个月|[next] month|下个月
+year|[new] year|新年|[last] year|去年
+today|today's [weather]|今天的天气
+tomorrow|tomorrow [morning]|明天早上|[see] you tomorrow|明天见
+yesterday|yesterday [morning]|昨天早上
+now|[right] now|就是现在
+night|[good] night|晚安|[at] night|在夜里|[last] night|昨晚
+have|have [breakfast]|吃早饭|have a [good] time|玩得开心|have a [question]|有一个问题
+do|do your [homework]|做作业|do the [shopping]|购物|do [sport]|做运动
+go|go to [school]|去上学|go [home]|回家|go [shopping]|去购物
+come|come [home]|回家|come [back]|回来|come [in]|进来
+get up|get up [early]|早起|get up at [seven]|七点起床
+eat|eat [lunch]|吃午饭|eat [fruit]|吃水果
+drink|drink [water]|喝水|a [cold] drink|一杯冷饮
+sleep|sleep [well]|睡得好|[go] to sleep|入睡
+work|[go] to work|去上班|work [hard]|努力工作|work at a [hospital]|在医院工作
+like|like [music]|喜欢音乐|would like a [coffee]|想要一杯咖啡
+want|want to [go]|想去|want a [drink]|想喝点东西
+see|see a [film]|看电影|see a [doctor]|看医生
+look|look [at] me|看着我|look [happy]|看起来很开心|look [for] a job|找工作
+listen|listen to [music]|听音乐|listen to the [teacher]|听老师讲
+speak|speak [English]|说英语|speak [slowly]|说慢一点
+read|read a [book]|看书|read the [menu]|看菜单
+write|write a [letter]|写信|write your [name]|写你的名字
+know|know the [answer]|知道答案|[let] me know|告诉我
+live|live in a [city]|住在城市里|live [alone]|一个人住
+food|[Chinese] food|中国菜|[fast] food|快餐
+rice|a [bowl] of rice|一碗米饭|[fried] rice|炒饭
+bread|a [slice] of bread|一片面包|[fresh] bread|新鲜面包
+egg|a [boiled] egg|一个煮鸡蛋|a [fried] egg|一个煎蛋
+meat|[eat] meat|吃肉|[cold] meat|冷切肉
+fish|[catch] a fish|钓到一条鱼|[fresh] fish|新鲜的鱼
+apple|a [red] apple|一个红苹果|apple [juice]|苹果汁
+vegetable|[fresh] vegetables|新鲜蔬菜|vegetable [soup]|蔬菜汤
+breakfast|[have] breakfast|吃早饭|[make] breakfast|做早饭
+hungry|[feel] hungry|感到饿|[very] hungry|很饿
+water|a [glass] of water|一杯水|[cold] water|冷水
+tea|a [cup] of tea|一杯茶|[green] tea|绿茶
+coffee|[black] coffee|黑咖啡|[make] coffee|煮咖啡
+milk|a [bottle] of milk|一瓶牛奶|[hot] milk|热牛奶
+juice|[orange] juice|橙汁
+restaurant|a [Chinese] restaurant|一家中餐馆|[eat] at a restaurant|在餐馆吃饭
+menu|[look] at the menu|看菜单|the [dinner] menu|晚餐菜单
+bill|[pay] the bill|买单
+cup|a cup of [tea]|一杯茶|a [coffee] cup|一个咖啡杯
+house|a [big] house|一座大房子|[buy] a house|买房子
+room|a [quiet] room|一个安静的房间|[living] room|客厅
+kitchen|a [clean] kitchen|干净的厨房|the kitchen [table]|厨房的桌子
+bathroom|[clean] the bathroom|打扫卫生间
+door|[open] the door|开门|[close] the door|关门
+window|[open] the window|开窗|[close] the window|关窗
+table|[book] a table|订位子|a [kitchen] table|一张餐桌
+chair|[sit] on a chair|坐在椅子上|a [comfortable] chair|一把舒服的椅子
+bed|[go] to bed|上床睡觉|[make] the bed|铺床
+key|the [car] key|车钥匙|[lose] your keys|弄丢钥匙
+school|[go] to school|去上学|a [primary] school|一所小学
+class|an [English] class|一节英语课|[after] class|下课后
+book|[read] a book|看书|a [good] book|一本好书
+pen|a [red] pen|一支红笔|[borrow] a pen|借一支笔
+paper|a [piece] of paper|一张纸
+word|a [new] word|一个新单词|a [difficult] word|一个难词
+question|[ask] a question|问问题|[answer] a question|回答问题
+answer|the [right] answer|正确答案|answer the [phone]|接电话
+learn|learn [English]|学英语|learn to [swim]|学游泳
+homework|[do] your homework|做作业|[finish] your homework|写完作业
+shop|a [book] shop|一家书店|a [clothes] shop|一家服装店
+buy|buy a [ticket]|买票|buy [clothes]|买衣服
+money|[spend] money|花钱|[save] money|存钱
+price|a [good] price|好价钱|a [high] price|高价
+cheap|a cheap [hotel]|便宜的旅馆|cheap [clothes]|便宜的衣服
+expensive|an expensive [car]|一辆昂贵的车|[too] expensive|太贵了
+market|a [fish] market|鱼市场|[go] to the market|去市场
+bag|a [shopping] bag|购物袋|[pack] your bag|收拾包
+card|a [birthday] card|生日贺卡|[pay] by card|刷卡付款
+size|the [right] size|合适的尺码|a [small] size|小号
+clothes|[wear] clothes|穿衣服|[wash] clothes|洗衣服|[new] clothes|新衣服
+shirt|a [clean] shirt|一件干净的衬衫|[wear] a shirt|穿衬衫
+shoe|a [pair] of shoes|一双鞋|[running] shoes|跑鞋
+coat|a [warm] coat|一件暖和的大衣|[put] on your coat|穿上大衣
+hat|[wear] a hat|戴帽子|a [sun] hat|遮阳帽
+red|a red [apple]|一个红苹果|red [wine]|红酒
+blue|the blue [sky]|蓝天|blue [eyes]|蓝眼睛
+green|green [tea]|绿茶|a green [light]|绿灯
+black|black [coffee]|黑咖啡|black [hair]|黑头发
+white|white [bread]|白面包|a white [shirt]|一件白衬衫
+bus|[take] the bus|坐公交车|a bus [stop]|公交车站
+train|[catch] a train|赶火车|a train [ticket]|一张火车票
+car|[drive] a car|开车|[park] the car|停车
+plane|a plane [ticket]|一张机票
+station|a [train] station|火车站|a [police] station|派出所
+street|a [busy] street|一条热闹的街|[cross] the street|过马路
+city|a [big] city|一座大城市|the city [centre]|市中心
+hotel|[book] a hotel|订酒店|a hotel [room]|酒店房间
+hospital|[go] to hospital|去医院|a [children's] hospital|儿童医院
+airport|[arrive] at the airport|到达机场
+left|[turn] left|向左转|your left [hand]|你的左手
+right|[turn] right|向右转|the right [answer]|正确答案
+near|near the [station]|在车站附近
+far|far [away]|很远|[too] far|太远
+in|in the [room]|在房间里|in the [morning]|在早上
+on|on the [table]|在桌子上|on [Monday]|在星期一
+under|under the [table]|在桌子下面
+big|a big [house]|一座大房子|a big [city]|一座大城市
+small|a small [town]|一座小镇|a small [room]|一个小房间
+good|good [luck]|祝你好运|a good [idea]|一个好主意|good [at] maths|擅长数学
+bad|bad [weather]|坏天气|bad [news]|坏消息|a bad [habit]|一个坏习惯
+new|a new [phone]|一部新手机|new [clothes]|新衣服
+old|an old [friend]|一位老朋友|an old [man]|一位老人
+hot|hot [water]|热水|hot [weather]|炎热的天气
+cold|cold [water]|冷水|[catch] a cold|感冒
+happy|happy [birthday]|生日快乐|[feel] happy|感到开心
+beautiful|a beautiful [girl]|一个漂亮的女孩|a beautiful [place]|一个美丽的地方
+weather|[good] weather|好天气|the weather [forecast]|天气预报
+sun|[in] the sun|在阳光下|the sun [rises]|太阳升起
+rain|[heavy] rain|大雨|[in] the rain|在雨中
+snow|[heavy] snow|大雪|[play] in the snow|在雪地里玩
+play|play [football]|踢足球|play the [piano]|弹钢琴|play a [game]|玩游戏
+music|[listen] to music|听音乐|[pop] music|流行音乐
+film|[watch] a film|看电影|a [horror] film|恐怖片
+walk|[go] for a walk|去散步|walk the [dog]|遛狗
+swim|swim in the [sea]|在海里游泳|[go] for a swim|去游泳
+weekend|[next] weekend|下个周末|have a [nice] weekend|周末愉快
+with|with my [friends]|和我的朋友们一起
+for|wait for the [bus]|等公交车|for [example]|例如
+at|at [home]|在家|at [school]|在学校
+very|very [good]|非常好|thank you very [much]|非常感谢
+make|make a [mistake]|犯错|make a [cake]|做蛋糕|make [friends]|交朋友
+take|take a [photo]|拍照|take the [bus]|坐公交车|take a [shower]|洗澡
+give|give [advice]|给建议|give a [present]|送礼物
+start|start [work]|开始工作|start a [business]|创业
+leave|leave [home]|离开家|leave a [message]|留言
+call|call the [police]|报警|call a [taxi]|叫出租车
+find|find a [job]|找到工作|find the [way]|找到路
+think|think about the [future]|考虑未来|think [carefully]|仔细想
+say|say [sorry]|道歉|say [goodbye]|说再见
+help|[ask] for help|求助|help your [mother]|帮妈妈的忙

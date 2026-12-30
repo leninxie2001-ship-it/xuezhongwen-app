@@ -1,0 +1,635 @@
+ask|ask a [question]|问问题|ask for [help]|求助
+lady|an [old] lady|一位老太太
+child|a [young] child|年幼的孩子|[raise] a child|养育孩子
+home|[go] home|回家|[stay] at home|待在家
+half|half an [hour]|半小时|half [price]|半价
+outside|[play] outside|在外面玩|outside the [house]|在房子外面
+minute|[ten] minutes|十分钟|[wait] a minute|等一下
+hour|[half] an hour|半小时|[rush] hour|高峰时间
+afternoon|[good] afternoon|下午好|[in] the afternoon|在下午
+early|[wake] up early|早醒|an early [bus]|早班车
+late|[stay] up late|熬夜|[arrive] late|迟到
+lunch|[have] lunch|吃午饭|a [packed] lunch|自带的午餐
+dinner|[have] dinner|吃晚饭|[cook] dinner|做晚饭
+cook|cook a [meal]|做一顿饭|a [good] cook|厨艺好的人
+delicious|a delicious [meal]|美味的一餐|[smell] delicious|闻起来很香
+fruit|[fresh] fruit|新鲜水果|a [piece] of fruit|一块水果
+sell|sell [flowers]|卖花|sell a [house]|卖房子
+supermarket|[shop] at the supermarket|在超市购物
+wear|wear [glasses]|戴眼镜|wear a [uniform]|穿制服
+university|[go] to university|上大学|a university [student]|大学生
+study|study [English]|学英语|study [hard]|努力学习
+country|a [foreign] country|外国|[visit] a country|访问一个国家
+talk|talk to a [friend]|和朋友聊天|talk [loudly]|大声说话
+hear|hear a [noise]|听到响声|hear the [news]|听到消息
+company|a [large] company|大公司|[run] a company|经营公司
+busy|a busy [day]|忙碌的一天|a busy [street]|热闹的街道
+rest|[take] a rest|休息一下|[need] a rest|需要休息
+problem|[solve] a problem|解决问题|a [serious] problem|严重的问题
+taxi|[take] a taxi|坐出租车|a taxi [driver]|出租车司机
+sit|sit [down]|坐下|sit on a [chair]|坐在椅子上
+computer|a computer [game]|电脑游戏|[turn] on the computer|打开电脑
+cat|[feed] the cat|喂猫|a [black] cat|一只黑猫
+dog|[walk] the dog|遛狗|a [guide] dog|导盲犬
+song|[sing] a song|唱歌|a [pop] song|流行歌曲
+fun|[have] fun|玩得开心|[great] fun|非常好玩
+love|[fall] in love|坠入爱河|love [music]|热爱音乐
+pretty|a pretty [dress]|漂亮的裙子
+again|[try] again|再试一次|[see] you again|再见到你
+open|open the [door]|开门|open a [bank account]|开银行账户
+together|[work] together|一起工作|[live] together|住在一起
+online|[shop] online|网上购物|an online [course]|网络课程
+hope|[lose] hope|失去希望|hope for the [best]|往好处想
+long|long [hair]|长头发|a long [time]|很长时间
+tell|tell the [truth]|说实话|tell a [story]|讲故事|tell a [joke]|讲笑话
+tall|a tall [building]|高楼|a tall [man]|高个子男人
+prepare|prepare a [meal]|准备饭菜|prepare for an [exam]|准备考试
+every|every [day]|每天|every [week]|每星期
+laugh|laugh [loudly]|大声笑|[make] me laugh|逗我笑
+finish|finish your [homework]|写完作业|finish [work]|下班
+wrong|the wrong [answer]|错误的答案|the wrong [number]|打错了电话
+understand|understand the [question]|理解问题|understand [English]|懂英语
+medicine|[take] medicine|吃药|[Chinese] medicine|中药
+introduce|introduce a [friend]|介绍朋友|introduce [yourself]|自我介绍
+eye|[close] your eyes|闭上眼睛|[blue] eyes|蓝眼睛
+ticket|[buy] a ticket|买票|a [train] ticket|火车票|a [return] ticket|往返票
+wash|wash your [hands]|洗手|wash the [dishes]|洗碗
+birthday|a birthday [party]|生日聚会|[happy] birthday|生日快乐
+exam|[take] an exam|参加考试|[pass] an exam|通过考试|[fail] an exam|考试不及格
+slow|a slow [train]|慢车|slow [down]|慢下来
+colour|a [bright] colour|鲜艳的颜色|my [favourite] colour|我最喜欢的颜色
+notebook|[write] in a notebook|写在笔记本上
+basketball|[play] basketball|打篮球|a basketball [team]|篮球队
+travel|travel [abroad]|出国旅行|travel by [train]|坐火车旅行
+cloudy|a cloudy [day]|阴天|a cloudy [sky]|多云的天空
+classroom|a [quiet] classroom|安静的教室
+ball|[throw] a ball|扔球|[kick] the ball|踢球
+run|run [fast]|跑得快|run a [business]|经营生意
+move|move [house]|搬家|move the [table]|移动桌子
+hand|[wash] your hands|洗手|[shake] hands|握手|[hold] hands|牵手
+sunny|a sunny [day]|晴天
+past|[in] the past|在过去|the past [week]|过去一周
+spend|spend [money]|花钱|spend [time]|花时间
+remember|remember his [name]|记得他的名字
+building|a [tall] building|高楼|an [office] building|办公楼
+teach|teach [English]|教英语|teach [children]|教孩子
+draw|draw a [picture]|画画|draw a [map]|画地图
+bird|[feed] the birds|喂鸟|a bird's [nest]|鸟巢
+moment|[at] the moment|此刻|[wait] a moment|等一会儿
+comfortable|a comfortable [bed]|舒服的床|[feel] comfortable|感到舒服
+subway|the subway [station]|地铁站（美式）
+pants|a [pair] of pants|一条裤子（美式）
+hobby|[take] up a hobby|培养爱好|my [favourite] hobby|我最大的爱好
+wait|wait for a [bus]|等公交车|wait a [minute]|等一下
+boring|a boring [film]|无聊的电影|a boring [job]|乏味的工作
+forget|forget her [name]|忘记她的名字|forget your [keys]|忘带钥匙
+close|close the [door]|关门|a close [friend]|亲密的朋友
+boat|a [fishing] boat|渔船|[row] a boat|划船
+newspaper|[read] the newspaper|看报
+spring|spring [flowers]|春天的花|[in] spring|在春天
+summer|summer [holidays]|暑假|a [hot] summer|炎热的夏天
+autumn|autumn [leaves]|秋叶
+winter|a [cold] winter|寒冷的冬天|winter [clothes]|冬衣
+raincoat|[wear] a raincoat|穿雨衣
+sea|[swim] in the sea|在海里游泳|the [deep] sea|深海
+mountain|[climb] a mountain|爬山|a [high] mountain|高山
+use|use a [computer]|用电脑|use your [phone]|用手机
+need|need [help]|需要帮助|need a [rest]|需要休息
+ice|ice [cream]|冰淇淋|[thin] ice|薄冰
+bring|bring an [umbrella]|带伞|bring a [friend]|带朋友来
+kind|a kind of [fruit]|一种水果|[different] kinds|不同种类
+same|the same [age]|同岁|the same [time]|同时
+world|[travel] the world|环游世界|the world [cup]|世界杯
+important|an important [meeting]|重要的会议|[very] important|很重要
+place|a [quiet] place|安静的地方|[take] place|发生；举行
+worry|[don't] worry|别担心|worry about [money]|为钱发愁
+put|put on a [coat]|穿上大衣|put your [phone] away|把手机收起来
+first|the first [time]|第一次|first [prize]|一等奖
+choose|choose a [present]|挑礼物|choose [carefully]|仔细选
+opportunity|a [great] opportunity|好机会|[miss] an opportunity|错过机会
+letter|[write] a letter|写信|a [capital] letter|大写字母
+solve|solve a [problem]|解决问题
+road|[cross] the road|过马路|a [busy] road|繁忙的道路
+tourist|a [foreign] tourist|外国游客|a tourist [attraction]|旅游景点
+game|[play] a game|玩游戏|a [video] game|电子游戏
+horse|[ride] a horse|骑马|a horse [race]|赛马
+change|change your [mind]|改变主意|change [clothes]|换衣服|change [trains]|换乘火车
+face|[wash] your face|洗脸|a [round] face|圆脸
+pair|a pair of [shoes]|一双鞋|a pair of [glasses]|一副眼镜
+easy|an easy [question]|简单的问题|easy to [use]|容易使用
+suitcase|[pack] a suitcase|收拾行李箱|a [heavy] suitcase|很重的箱子
+camera|a [digital] camera|数码相机
+zoo|[visit] the zoo|参观动物园
+chicken|[fried] chicken|炸鸡|chicken [soup]|鸡汤
+cow|[milk] a cow|挤牛奶
+simple|a simple [question]|简单的问题|a simple [meal]|简单的饭菜
+photo|[take] a photo|拍照|a [family] photo|全家福
+bank|a bank [account]|银行账户|[work] in a bank|在银行工作
+story|[tell] a story|讲故事|a [love] story|爱情故事
+cute|a cute [baby]|可爱的宝宝
+news|[good] news|好消息|[watch] the news|看新闻
+voice|a [loud] voice|大嗓门|[lose] your voice|嗓子哑了
+history|[Chinese] history|中国历史|a history [book]|历史书
+cry|[start] to cry|哭起来|a baby is [crying]|宝宝在哭
+garden|a [flower] garden|花园|[work] in the garden|在花园干活
+campus|[live] on campus|住校
+short|short [hair]|短发|a short [story]|短篇小说
+agree|agree with [you]|同意你|[totally] agree|完全同意
+practice|[piano] practice|练钢琴|[need] practice|需要练习
+young|young [people]|年轻人|a young [woman]|年轻女士
+office|[work] in an office|在办公室工作|the [post] office|邮局
+leg|a [broken] leg|摔断的腿|[long] legs|长腿
+athlete|a [professional] athlete|职业运动员
+court|a [tennis] court|网球场|[go] to court|上法庭
+jump|jump [high]|跳得高|the [high] jump|跳高
+climb|climb a [tree]|爬树|climb the [stairs]|爬楼梯
+careful|[be] careful|小心|a careful [driver]|谨慎的司机
+animal|a [wild] animal|野生动物|a [farm] animal|农场动物
+tree|[plant] a tree|种树|a [Christmas] tree|圣诞树
+borrow|borrow a [book]|借书|borrow [money]|借钱
+hair|[cut] your hair|剪头发|[brush] your hair|梳头
+culture|[Chinese] culture|中国文化|culture [shock]|文化冲击
+strange|a strange [noise]|奇怪的响声|a strange [dream]|奇怪的梦
+gift|a [birthday] gift|生日礼物|[give] a gift|送礼物
+improve|improve your [English]|提高英语
+driver|a [bus] driver|公交车司机|a [careful] driver|谨慎的司机
+manager|the [hotel] manager|酒店经理|a [sales] manager|销售经理
+patient|[treat] a patient|治疗病人|[be] patient|要有耐心
+meet|meet a [friend]|见朋友|[nice] to meet you|很高兴认识你
+clever|a clever [boy]|聪明的男孩|a clever [idea]|聪明的主意
+convenient|a convenient [time]|方便的时间
+sugar|a [spoonful] of sugar|一勺糖|[brown] sugar|红糖
+tooth|[brush] your teeth|刷牙|a [loose] tooth|松动的牙
+yellow|a yellow [flower]|黄花|yellow [leaves]|黄叶
+park|[walk] in the park|在公园散步|a [car] park|停车场
+warm|warm [clothes]|暖和的衣服|a warm [welcome]|热情的欢迎
+ride|ride a [bike]|骑自行车|ride a [horse]|骑马
+river|[cross] the river|过河|a river [bank]|河岸
+clean|clean the [room]|打扫房间|clean [water]|干净的水
+grass|[cut] the grass|割草|[green] grass|绿草
+sweet|sweet [potato]|红薯|a sweet [smell]|香味
+quiet|a quiet [place]|安静的地方|[keep] quiet|保持安静
+beer|a [glass] of beer|一杯啤酒|[cold] beer|冰啤酒
+cake|[bake] a cake|烤蛋糕|a [birthday] cake|生日蛋糕
+fresh|fresh [air]|新鲜空气|fresh [fruit]|新鲜水果
+sad|a sad [story]|伤心的故事|[feel] sad|感到难过
+guest|[welcome] a guest|欢迎客人|a [hotel] guest|酒店客人
+bowl|a bowl of [soup]|一碗汤|a [salad] bowl|沙拉碗
+brush|brush your [teeth]|刷牙|brush your [hair]|梳头
+neighbour|a [friendly] neighbour|友好的邻居|a [next-door] neighbour|隔壁邻居
+festival|the [Spring] Festival|春节|a [music] festival|音乐节
+map|[read] a map|看地图|a [street] map|街道图
+exercise|[do] exercise|做运动|[regular] exercise|经常锻炼
+library|a library [card]|借书证|the [school] library|学校图书馆
+full|a full [glass]|满满的一杯|full [moon]|满月
+chat|chat [online]|网上聊天|[have] a chat|聊一聊
+feel|feel [tired]|感到累|feel [happy]|感到开心
+dress|a [red] dress|红裙子|a [wedding] dress|婚纱
+banana|[peel] a banana|剥香蕉
+umbrella|[open] an umbrella|撑开伞|[bring] an umbrella|带伞
+famous|a famous [singer]|著名歌手|a famous [city]|名城
+review|review your [notes]|复习笔记
+pencil|[sharpen] a pencil|削铅笔
+sentence|[write] a sentence|写句子|a [long] sentence|长句
+life|[daily] life|日常生活|a [happy] life|幸福的生活
+happen|[what] happened|发生了什么
+last|last [week]|上星期|last [night]|昨晚|the last [bus]|末班车
+send|send an [email]|发邮件|send a [message]|发消息
+seem|seem [happy]|好像很开心
+develop|develop a [skill]|培养技能|develop the [economy]|发展经济
+try|try [again]|再试一次|try your [best]|尽力
+mouth|[open] your mouth|张嘴
+lose|lose your [key]|丢钥匙|lose [weight]|减肥|lose the [game]|输掉比赛
+language|a [foreign] language|外语|[learn] a language|学语言|[body] language|肢体语言
+different|a different [colour]|不同的颜色|[completely] different|完全不同
+useful|useful [advice]|有用的建议|a useful [tool]|有用的工具
+number|a [phone] number|电话号码|a [large] number|大量
+page|[turn] the page|翻页|a [web] page|网页
+sofa|[sit] on the sofa|坐在沙发上
+dirty|dirty [clothes]|脏衣服|dirty [hands]|脏手
+tennis|[play] tennis|打网球|a tennis [racket]|网球拍
+bottle|a bottle of [water]|一瓶水|an [empty] bottle|空瓶子
+badminton|[play] badminton|打羽毛球
+dictionary|[look] it up in a dictionary|查词典
+cool|cool [weather]|凉爽的天气|[look] cool|看起来很酷
+semester|the [first] semester|第一学期
+spoon|a [soup] spoon|汤勺
+entrance|the [main] entrance|正门
+explain|explain the [rules]|解释规则|explain [clearly]|解释清楚
+check|check your [email]|查看邮件|check the [answer]|检查答案
+result|the [exam] results|考试结果|a [good] result|好结果
+thin|a thin [slice]|薄片|a thin [book]|薄书
+holiday|[go] on holiday|去度假|the [summer] holidays|暑假
+low|a low [price]|低价|a low [voice]|低声
+cloud|[dark] clouds|乌云|[white] clouds|白云
+nose|a [runny] nose|流鼻涕|[blow] your nose|擤鼻涕
+grape|a [bunch] of grapes|一串葡萄
+passenger|a [train] passenger|火车乘客
+form|[fill] in a form|填表
+turn|turn [left]|向左转|turn off the [light]|关灯|[wait] your turn|等轮到你
+pay|pay the [bill]|买单|pay in [cash]|付现金
+situation|a [difficult] situation|困难的处境
+pass|pass the [exam]|通过考试|pass me the [salt]|把盐递给我
+friendship|a [lasting] friendship|长久的友谊
+accept|accept an [invitation]|接受邀请|accept a [job]|接受工作
+success|a [great] success|巨大的成功
+example|[for] example|例如|[give] an example|举例
+coach|[travel] by coach|坐大巴旅行|a [football] coach|足球教练
+graduate|a [university] graduate|大学毕业生
+pull|pull the [door]|拉门
+survey|[do] a survey|做调查
+support|support your [family]|养家|[need] support|需要支持
+activity|[outdoor] activities|户外活动
+provide|provide [information]|提供信息|provide a [service]|提供服务
+task|a [difficult] task|艰巨的任务|[complete] a task|完成任务
+normal|a normal [day]|平常的一天
+technology|[modern] technology|现代技术
+factory|a [car] factory|汽车厂|a factory [worker]|工厂工人
+law|[break] the law|违法|[study] law|学法律
+society|[modern] society|现代社会
+bottom|the bottom of the [page]|页面底部
+dream|[have] a dream|做梦|a dream [job]|理想的工作
+nature|[protect] nature|保护自然
+opinion|[in] my opinion|在我看来|a [different] opinion|不同意见
+writer|a [famous] writer|著名作家
+experience|[work] experience|工作经验|an [unforgettable] experience|难忘的经历
+address|an [email] address|邮箱地址|my [home] address|我家地址
+nervous|[feel] nervous|感到紧张
+save|save [money]|存钱|save [time]|节省时间|save a [life]|救命
+difficulty|[have] difficulty|有困难
+rule|[follow] the rules|遵守规则|[break] a rule|违反规则
+correct|the correct [answer]|正确答案|correct a [mistake]|改正错误
+enough|enough [money]|足够的钱|enough [time]|足够的时间
+fire|[catch] fire|着火|[light] a fire|生火
+education|[higher] education|高等教育
+dangerous|a dangerous [road]|危险的路|dangerous [driving]|危险驾驶
+piano|[play] the piano|弹钢琴|a piano [lesson]|钢琴课
+manage|manage a [team]|管理团队
+lawyer|[hire] a lawyer|请律师
+audience|a [large] audience|很多观众
+purpose|[on] purpose|故意地|the [main] purpose|主要目的
+international|an international [airport]|国际机场
+push|push the [button]|按按钮|push the [door]|推门
+knife|a [sharp] knife|锋利的刀|knife and [fork]|刀叉
+science|[computer] science|计算机科学|science [fiction]|科幻
+chef|a [head] chef|主厨
+mood|in a [good] mood|心情好
+free|a free [ticket]|免费票|free [time]|空闲时间
+air|[fresh] air|新鲜空气|[by] air|坐飞机
+singer|a [pop] singer|流行歌手
+idea|a [good] idea|好主意|[have] an idea|有个想法
+increase|increase the [price]|涨价|a [sharp] increase|急剧增加
+handsome|a handsome [man]|英俊的男人
+art|[modern] art|现代艺术|an art [gallery]|美术馆
+trouble|[get] into trouble|惹麻烦|[cause] trouble|制造麻烦
+apply|apply for a [job]|申请工作
+performance|a [live] performance|现场演出
+competition|[win] a competition|赢得比赛
+century|the [last] century|上个世纪
+allow|allow [smoking]|允许吸烟
+common|a common [mistake]|常见错误|[have] in common|有共同点
+magazine|a [fashion] magazine|时尚杂志
+attitude|a [positive] attitude|积极的态度
+picture|[take] a picture|拍照|[draw] a picture|画画
+smoke|smoke a [cigarette]|抽烟|[thick] smoke|浓烟
+excellent|excellent [service]|优质的服务
+communicate|communicate with [customers]|和顾客交流
+funny|a funny [story]|好笑的故事
+public|public [transport]|公共交通|[speak] in public|当众讲话
+stay|stay at a [hotel]|住酒店|stay [awake]|保持清醒
+article|a [newspaper] article|报纸文章
+age|[old] age|老年|the [same] age|同岁
+enter|enter the [room]|进入房间|enter a [password]|输入密码
+brand|a [famous] brand|名牌
+bridge|[cross] the bridge|过桥
+earn|earn [money]|赚钱|earn a [living]|谋生
+guess|guess the [answer]|猜答案|[make] a guess|猜一猜
+soup|[tomato] soup|番茄汤|a [bowl] of soup|一碗汤
+strict|a strict [teacher]|严格的老师|strict [rules]|严格的规定
+rent|[pay] the rent|付房租|rent a [flat]|租公寓
+view|a [sea] view|海景|a [point] of view|观点
+romantic|a romantic [dinner]|浪漫的晚餐
+hard|hard [work]|辛苦的工作|a hard [question]|难题
+business|a business [trip]|出差|[start] a business|创业
+difference|a [big] difference|很大的差别|[make] a difference|有影响
+future|[in] the future|将来|[plan] for the future|规划未来
+novel|a [detective] novel|侦探小说
+row|the [front] row|前排|a row of [seats]|一排座位
+theatre|[go] to the theatre|去看戏
+customer|a [regular] customer|老顾客
+popular|a popular [song]|流行歌曲
+organize|organize a [party]|组织聚会
+quality|[high] quality|高质量
+parent|a [single] parent|单亲家长|[parents'] evening|家长会
+fall|fall [asleep]|睡着|fall [down]|摔倒
+bucket|a bucket of [water]|一桶水
+brave|a brave [soldier]|勇敢的士兵
+chocolate|a [bar] of chocolate|一块巧克力|[hot] chocolate|热巧克力
+personality|a [strong] personality|个性强
+interview|a [job] interview|求职面试
+forest|a [thick] forest|茂密的森林|a forest [fire]|森林火灾
+pollution|[air] pollution|空气污染
+temperature|a [high] temperature|高温；发烧|the temperature [drops]|温度下降
+opposite|in the opposite [direction]|朝相反方向
+salt|a [pinch] of salt|一撮盐|[add] salt|加盐
+flight|[book] a flight|订航班|a [direct] flight|直飞航班
+date|a [birth] date|出生日期|[go] on a date|去约会
+thick|a thick [book]|厚书|thick [fog]|浓雾
+miss|miss the [bus]|错过公交车|miss my [family]|想念家人
+reply|reply to an [email]|回复邮件
+joke|[tell] a joke|讲笑话
+plant|[water] the plants|浇花|plant a [tree]|种树
+knock|knock on the [door]|敲门
+scenery|[beautiful] scenery|美丽的风景
+furniture|a [piece] of furniture|一件家具
+oil|[olive] oil|橄榄油|oil [painting]|油画
+polite|a polite [way]|礼貌的方式
+plastic|a plastic [bag]|塑料袋
+seat|[take] a seat|请坐|a [window] seat|靠窗的座位
+diary|[keep] a diary|写日记
+mirror|[look] in the mirror|照镜子
+strength|[physical] strength|体力
+order|in the [right] order|按正确的顺序|order [food]|点菜
+lazy|a lazy [student]|懒学生
+box|a [cardboard] box|纸箱|a box of [chocolates]|一盒巧克力
+towel|a [bath] towel|浴巾
+shy|a shy [girl]|害羞的女孩
+join|join a [club]|加入俱乐部
+video|[watch] a video|看视频|[make] a video|拍视频
+print|print a [document]|打印文件
+countryside|[live] in the countryside|住在乡下
+grammar|[English] grammar|英语语法|a grammar [mistake]|语法错误
+village|a [small] village|小村子
+bake|bake a [cake]|烤蛋糕|bake [bread]|烤面包
+heavy|a heavy [bag]|很重的包|heavy [rain]|大雨|heavy [traffic]|交通拥挤
+message|[send] a message|发消息|[leave] a message|留言
+goal|[achieve] a goal|实现目标|[score] a goal|进球
+staff|[hotel] staff|酒店员工
+pour|pour the [tea]|倒茶
+carry|carry a [bag]|提包
+second|a [few] seconds|几秒钟
+achieve|achieve [success]|取得成功
+empty|an empty [bottle]|空瓶子|an empty [room]|空房间
+jacket|a [leather] jacket|皮夹克
+great|a great [idea]|好主意|great [success]|巨大的成功
+sweater|[knit] a sweater|织毛衣|a [wool] sweater|羊毛衫
+team|a [football] team|足球队|team [work]|团队合作
+watch|watch [television]|看电视|watch a [match]|看比赛
+mistake|[make] a mistake|犯错
+file|[open] a file|打开文件
+blow|the [wind] blows|刮风|blow out the [candles]|吹蜡烛
+cash|[pay] in cash|付现金|a cash [machine]|取款机
+step|step [by] step|一步一步|the [first] step|第一步
+cost|the cost of [living]|生活费
+worker|a [factory] worker|工厂工人|a [hard] worker|勤劳的人
+smell|smell the [flowers]|闻花香|a [bad] smell|难闻的气味
+celebrate|celebrate a [birthday]|庆祝生日
+course|a [training] course|培训课程|the [main] course|主菜
+party|[have] a party|开派对|a [birthday] party|生日聚会
+toilet|a [public] toilet|公共厕所|toilet [paper]|卫生纸
+wine|[red] wine|红酒|a [glass] of wine|一杯葡萄酒
+arm|[break] your arm|摔断胳膊
+essay|[write] an essay|写作文
+wonderful|a wonderful [time]|美好的时光
+count|count the [money]|数钱|count to [ten]|数到十
+childhood|a [happy] childhood|快乐的童年|a childhood [friend]|儿时的朋友
+repair|repair a [car]|修车
+arrive|arrive [early]|早到|arrive at the [station]|到达车站
+dance|a dance [class]|舞蹈课
+straight|[go] straight|直走|a straight [line]|直线
+clear|a clear [explanation]|清楚的解释|a clear [sky]|晴朗的天空
+plan|[make] a plan|制定计划|a plan for the [weekend]|周末计划
+receive|receive a [letter]|收到信|receive a [gift]|收到礼物
+suit|[wear] a suit|穿西装|a [business] suit|职业套装
+group|a group of [people]|一群人
+stop|a [bus] stop|公交站|stop [talking]|停止说话
+member|a [team] member|队员|a [family] member|家庭成员
+memory|a [good] memory|好记性|[happy] memories|快乐的回忆
+grow|grow [vegetables]|种菜|grow [up]|长大
+visit|visit a [museum]|参观博物馆|visit your [grandparents]|看望祖父母
+star|a [film] star|电影明星|a [shooting] star|流星
+dark|a dark [room]|黑暗的房间|dark [hair]|深色头发
+report|[write] a report|写报告|the [weather] report|天气预报
+local|local [food]|当地食物|local [people]|当地人
+wall|a [brick] wall|砖墙
+modern|modern [art]|现代艺术
+rich|a rich [man]|有钱人
+soft|a soft [pillow]|软枕头|soft [music]|轻柔的音乐
+wide|a wide [river]|宽阔的河
+poor|a poor [country]|贫穷的国家|poor [health]|身体不好
+style|a [hair] style|发型
+government|the [local] government|当地政府
+system|an [education] system|教育制度
+control|[lose] control|失去控制|[remote] control|遥控器
+crowd|a [large] crowd|一大群人
+centre|a [shopping] centre|购物中心
+behaviour|[bad] behaviour|不良行为
+design|design a [building]|设计建筑
+wet|wet [hair]|湿头发|[get] wet|淋湿
+square|a square [table]|方桌|the [town] square|城市广场
+fact|[in] fact|事实上
+enjoy|enjoy the [party]|玩得开心（聚会）|enjoy your [meal]|用餐愉快
+search|search for [information]|查找信息
+boss|a [strict] boss|严厉的老板
+silly|a silly [mistake]|愚蠢的错误
+reason|the [main] reason|主要原因|[for] no reason|无缘无故
+perfect|a perfect [day]|完美的一天
+true|a true [story]|真实的故事|[come] true|实现
+space|a [parking] space|停车位|a space [ship]|宇宙飞船
+product|a [new] product|新产品
+create|create [jobs]|创造就业
+build|build a [house]|盖房子
+secret|[keep] a secret|保守秘密
+tight|tight [jeans]|紧身牛仔裤
+special|a special [day]|特别的日子|a special [offer]|特价
+touch|[keep] in touch|保持联系
+cut|cut the [cake]|切蛋糕|cut your [finger]|切到手指
+lucky|a lucky [number]|幸运数字
+describe|describe a [picture]|描述图片
+share|share a [room]|合住一间房|share your [ideas]|分享想法
+emergency|an emergency [exit]|紧急出口
+advantage|[take] advantage of|利用|a [big] advantage|很大的优势
+avoid|avoid an [accident]|避免事故
+sign|sign your [name]|签名|a [road] sign|路标
+strong|a strong [wind]|大风|strong [coffee]|浓咖啡
+fair|a fair [price]|公道的价格
+final|the final [exam]|期末考试
+owner|the [shop] owner|店主
+background|background [music]|背景音乐
+wedding|a wedding [ring]|结婚戒指|a wedding [party]|婚宴
+glass|a glass of [water]|一杯水|[broken] glass|碎玻璃
+bite|bite your [nails]|咬指甲
+lock|lock the [door]|锁门
+machine|a [washing] machine|洗衣机
+gold|a gold [medal]|金牌|a gold [ring]|金戒指
+population|the [world] population|世界人口
+complete|complete a [form]|填完表格
+wish|[make] a wish|许愿|[best] wishes|最美好的祝愿
+grey|grey [hair]|白头发
+drive|drive a [car]|开车|drive [slowly]|慢慢开
+alone|[live] alone|一个人住
+bar|a bar of [soap]|一块肥皂|a [snack] bar|小吃店
+stomach|an [empty] stomach|空腹
+luck|[good] luck|祝你好运|[bad] luck|倒霉
+toy|a toy [car]|玩具车
+sky|the [blue] sky|蓝天|the [night] sky|夜空
+snake|a [poisonous] snake|毒蛇
+average|the average [age]|平均年龄
+record|[break] a record|打破纪录|a [world] record|世界纪录
+orange|orange [juice]|橙汁
+single|a single [room]|单人间
+fan|a [football] fan|足球迷|an [electric] fan|电风扇
+battery|[charge] the battery|给电池充电
+similar|[look] similar|看起来相似
+add|add [salt]|加盐
+museum|an [art] museum|美术馆|[visit] a museum|参观博物馆
+anniversary|a [wedding] anniversary|结婚纪念日
+bedroom|a bedroom [window]|卧室的窗户
+pet|a pet [dog]|宠物狗|[keep] a pet|养宠物
+bright|a bright [light]|明亮的灯光|a bright [future]|光明的未来
+prevent|prevent [accidents]|预防事故
+pick|pick [flowers]|摘花|pick up the [phone]|拿起电话
+ancient|an ancient [city]|古城
+copy|[make] a copy|复印一份
+exhibition|an [art] exhibition|艺术展
+weight|[lose] weight|减肥|[put] on weight|长胖
+desert|the [Sahara] desert|撒哈拉沙漠
+shape|a [heart] shape|心形
+bell|[ring] the bell|按铃
+stage|[on] the stage|在舞台上
+speech|[give] a speech|发表演讲
+lake|[swim] in the lake|在湖里游泳
+fill|fill the [glass]|倒满杯子
+brain|a brain [operation]|脑部手术
+generation|the [younger] generation|年轻一代
+throw|throw a [ball]|扔球|throw [away]|扔掉
+degree|a [university] degree|大学学位|[ten] degrees|十度
+skill|[computer] skills|电脑技能|[learn] a skill|学技能
+tour|a [guided] tour|有导游的游览
+account|a [bank] account|银行账户
+type|a [blood] type|血型
+event|a [sports] event|体育赛事
+accident|a [car] accident|车祸|[by] accident|偶然
+area|a [quiet] area|安静的区域|a [play] area|游乐区
+source|a source of [energy]|能源
+survive|survive the [winter]|熬过冬天
+release|release an [album]|发行专辑
+speed|at [high] speed|高速地|the speed [limit]|限速
+pack|pack your [bags]|收拾行李
+seed|[plant] seeds|播种
+diet|a [healthy] diet|健康的饮食|[go] on a diet|节食
+regular|regular [exercise]|经常锻炼
+title|the [book] title|书名
+head|[shake] your head|摇头|[nod] your head|点头
+stand|stand [up]|站起来|stand in a [line]|站成一排
+show|show your [passport]|出示护照|a [TV] show|电视节目
+interest|[show] interest|表现出兴趣
+plate|a plate of [food]|一盘食物
+drop|a drop of [water]|一滴水|drop your [phone]|摔手机
+natural|natural [beauty]|自然美
+ring|a [wedding] ring|结婚戒指|the phone is [ringing]|电话响了
+mind|[never] mind|没关系|[change] your mind|改变主意
+catch|catch a [bus]|赶公交车|catch a [cold]|感冒|catch a [ball]|接球
+smile|a [warm] smile|温暖的笑容
+collect|collect [stamps]|集邮
+symbol|a symbol of [peace]|和平的象征
+talent|a [natural] talent|天赋|a talent [show]|选秀节目
+test|a [driving] test|驾照考试|a [blood] test|验血
+agent|a [travel] agent|旅行代理人
+noise|[make] a noise|弄出声响|a [loud] noise|巨响
+line|a [straight] line|直线|[stand] in line|排队
+dry|dry [skin]|干性皮肤|dry your [hair]|吹干头发
+war|a [world] war|世界大战
+gun|[fire] a gun|开枪
+hero|a [national] hero|民族英雄
+club|a [tennis] club|网球俱乐部|[join] a club|加入俱乐部
+fashion|a fashion [show]|时装秀|[out] of fashion|过时
+peace|[world] peace|世界和平|peace and [quiet]|清静
+island|a [desert] island|荒岛
+power|[electric] power|电力|a power [cut]|停电
+chest|chest [pain]|胸痛
+marry|[get] married|结婚
+silver|a silver [ring]|银戒指
+medal|[win] a medal|获得奖牌
+coast|[along] the coast|沿着海岸
+neck|a [stiff] neck|脖子僵硬
+lonely|[feel] lonely|感到寂寞
+truth|[tell] the truth|说实话
+mouse|a [computer] mouse|鼠标
+bone|a [broken] bone|骨折
+wild|wild [animals]|野生动物|wild [flowers]|野花
+care|[take] care|保重|[health] care|医疗保健
+store|a [department] store|百货商店
+dust|a [layer] of dust|一层灰
+death|a [sudden] death|突然死亡
+vote|vote in an [election]|在选举中投票
+attack|a [heart] attack|心脏病发作
+fight|[have] a fight|打架
+promise|[keep] a promise|守信用|[break] a promise|食言
+offer|offer [help]|主动帮忙|a [job] offer|录用通知
+truck|a truck [driver]|卡车司机（美式）
+citizen|a [senior] citizen|老年人
+wheel|the [steering] wheel|方向盘
+effect|a [side] effect|副作用
+gas|[natural] gas|天然气
+explore|explore the [city]|探索城市
+contact|[eye] contact|眼神交流|contact [lenses]|隐形眼镜
+corner|the [street] corner|街角
+permission|[ask] for permission|请求许可
+blood|blood [pressure]|血压
+click|click the [button]|点击按钮
+instrument|a [musical] instrument|乐器
+ending|a [happy] ending|圆满的结局
+case|in [that] case|那样的话
+intelligence|[artificial] intelligence|人工智能
+capital|the capital [city]|首都
+baseball|[play] baseball|打棒球
+flood|a flood [warning]|洪水警报
+button|[press] the button|按按钮
+brown|brown [eyes]|棕色的眼睛|brown [bread]|黑面包
+direction|the [wrong] direction|错误的方向
+town|a [small] town|小镇
+loose|loose [clothes]|宽松的衣服
+journey|a [long] journey|漫长的旅程
+suitable|suitable for [children]|适合儿童
+net|a [fishing] net|渔网
+subject|my [favourite] subject|我最喜欢的科目
+sauce|[tomato] sauce|番茄酱|[soy] sauce|酱油
+chapter|the [first] chapter|第一章
+decide|decide to [leave]|决定离开
+smooth|smooth [skin]|光滑的皮肤
+radio|[listen] to the radio|听收音机
+raise|raise your [hand]|举手|raise a [child]|抚养孩子
+personal|personal [information]|个人信息
+programme|a [TV] programme|电视节目
+pocket|pocket [money]|零花钱
+kiss|a [goodnight] kiss|晚安吻
+remote|a remote [village]|偏远的村庄|remote [control]|遥控器
+cross|cross the [street]|过马路
+appearance|[physical] appearance|外貌
+cover|cover your [mouth]|捂住嘴
+follow|follow the [rules]|遵守规则|follow the [signs]|跟着标志走
+horror|a horror [film]|恐怖片
+clock|an [alarm] clock|闹钟
+excuse|[make] an excuse|找借口
+beach|a [sandy] beach|沙滩|[walk] on the beach|在海滩散步
+licence|a [driving] licence|驾照
+storm|a [snow] storm|暴风雪
+partner|a [business] partner|生意伙伴
+mark|a [question] mark|问号|[full] marks|满分
+knee|knee [pain]|膝盖疼
+uniform|a [school] uniform|校服
+magic|a magic [trick]|魔术
+extra|extra [money]|额外的钱
+strike|[go] on strike|罢工
+lie|[tell] a lie|撒谎|lie [down]|躺下
+string|a [piece] of string|一根绳子
+credit|a credit [card]|信用卡
+fly|fly a [kite]|放风筝|fly to [London]|飞往伦敦
+root|the root of the [problem]|问题的根源
+paint|paint the [wall]|刷墙|paint a [picture]|画画
+fault|my [own] fault|我自己的错
+leather|leather [shoes]|皮鞋
+circle|[draw] a circle|画圆
+list|a [shopping] list|购物清单
+pink|a pink [flower]|一朵粉色的花|a pink [shirt]|一件粉色的衬衫|a pink [pig]|一只粉色的猪

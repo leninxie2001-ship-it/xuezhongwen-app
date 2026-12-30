@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { BackHandler, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
-import { exMeaning, fit, gapped, Item, meaning, options, say } from '../lib/quiz';
+import { pairMeaning, pairParts, pairPinyin, pairText } from '../lib/pairs';
+import { exMeaning, fit, gapped, Item, meaning, options, say, shuffle } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 import { Bear } from './Bear';
@@ -37,12 +38,14 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
   }, [started]);
   if (!it) return null;
 
-  const hz = it.w.c === 'zh' && (it.type === 'hanzi' || it.type === 'listen');
+  const hz = it.w.c === 'zh' && (it.type === 'hanzi' || it.type === 'listen' || it.type === 'pair');
   const choose = (k: number) => {
     if (ans != null) return;
     setAns(k);
     const good = it.opts[k].ok;
+    if (it.pair) say(pairText(it.w.c, it.pair), it.w.c);
     if (onAnswer(it, good)) {
+      if (it.type === 'pair') { setItems((a) => [...a, { ...it, opts: shuffle(it.opts) }]); return; }
       const type = it.type === 'listen' ? 'mean' : it.type;
       setItems((a) => [...a, { w: it.w, type, opts: options(it.w, type, lang) }]);
     }
@@ -71,6 +74,7 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
           <Pressable style={[st.spk, { paddingVertical: 24, paddingHorizontal: 32 }]} onPress={() => say(it.w.h, it.w.c)}><Text style={[st.spkT, { fontSize: 18 }]}>🔊 {t.play}</Text></Pressable>
         </>)}
         {it.type === 'gap' && (<><Text style={st.lbl}>{t.qGap}</Text><Text style={st.m}>{gapped(it.w)}</Text><Text style={[st.lbl, { marginTop: 8 }]}>{exMeaning(it.w, lang)}</Text></>)}
+        {it.type === 'pair' && (<><Text style={st.lbl}>{t.qPair}</Text><Text style={[st.m, it.w.c === 'zh' && { fontSize: 48 }]}>{pairParts(it.w.c, it.pair).map((x, k) => (k === 1 ? '____' : x)).join('')}</Text><Text style={[st.lbl, { marginTop: 8 }]}>{pairMeaning(it.pair, lang)}</Text></>)}
         {it.type === 'py' && (<><Text style={st.lbl}>{t.qPy}</Text><Text style={[st.big, { fontSize: fit(it.w, 80) }]}>{it.w.h}</Text></>)}
       </View>
 
@@ -92,7 +96,9 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
           <View style={st.fbRow}>
             <View style={{ flex: 1 }}>
               <View style={st.fbHead}><Bear size={48} mood={good ? 'right' : 'wrong'} /><Text style={[st.fbT, { color: good ? C.jade : C.bad }]}>{good ? t.right : t.wrong}</Text></View>
-              <Text style={{ color: good ? C.jade : C.bad, fontSize: 16 }}>{it.w.h}  {it.w.p} · {meaning(it.w, lang)}</Text>
+              <Text style={{ color: good ? C.jade : C.bad, fontSize: 16 }}>{it.pair
+                ? `${pairText(it.w.c, it.pair)}${it.w.c === 'zh' ? `  ${pairPinyin(it.pair)}` : ''} · ${pairMeaning(it.pair, lang)}`
+                : `${it.w.h}  ${it.w.p} · ${meaning(it.w, lang)}`}</Text>
             </View>
             {/* Only here, after the answer: the picture gives it away. */}
             <WordPic w={it.w} size={high < 700 ? 88 : 112} />

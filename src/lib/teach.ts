@@ -66,12 +66,14 @@ export const show = (c: Course, s: string) => (c === 'zh' ? s.replace(/ /g, '') 
 
 const MARKS: Record<string, string> = { '。': '.', '，': ',', '？': '?', '！': '!', '、': ',', '：': ':', '…': '…' };
 const NAMES: Record<string, string> = { 大卫: 'Dàwèi', 安娜: 'Ānnà', 李明: 'Lǐ Míng' };
+const fourthTone = (w: string) => /^[^aeiouüāáǎēéěīíǐōóǒūúǔǖǘǚ]*[aeiouü]*[àèìòùǜ]/.test(BY[w]?.p ?? '');
+/** 一 before a measure word: yí or yì. */
+export const oneBefore = (next: string) => (next === '个' || fourthTone(next) ? 'yí' : 'yì');
 /** 不 and 一 change their tone before other words. Not in dates and numbers like 一号 and 十一. */
 function spoken(w: string, next = '') {
-  const p = BY[next]?.p ?? '';
-  const fourth = /^[^aeiouüāáǎēéěīíǐōóǒūúǔǖǘǚ]*[aeiouü]*[àèìòùǜ]/.test(p);
+  const fourth = fourthTone(next);
   if (w === '不' && fourth) return 'bú';
-  if (w === '一' && '个件本口百千块些'.includes(next || '-')) return fourth || next === '个' ? 'yí' : 'yì';
+  if (w === '一' && '个件本口百千块些'.includes(next || '-')) return oneBefore(next);
   return undefined;
 }
 /** Pinyin of one word before the next one. Empty when it is not in the word list. */

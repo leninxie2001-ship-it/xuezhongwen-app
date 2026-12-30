@@ -1,9 +1,11 @@
 import { ALL, Course, Unit, Word } from './data';
 import { Lang } from './i18n';
+import type { Pair } from './pairs';
 
 export type QType = 'mean' | 'hanzi' | 'listen' | 'py' | 'gap';
 export type Opt = { l: string; ok: boolean };
-export type Item = { w: Word; type: QType; opts: Opt[] };
+/** pair: which word goes with this one (lib/pairs.ts). */
+export type Item = { w: Word; opts: Opt[] } & ({ type: QType; pair?: undefined } | { type: 'pair'; pair: Pair });
 
 export const shuffle = <T,>(a: T[]): T[] => {
   const b = a.slice();

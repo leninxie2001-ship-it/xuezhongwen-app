@@ -11,9 +11,22 @@ export const MATCH_MS = 90_000;
 /** How far apart two scores may be, by how long the other one has been waiting. */
 const reach = (ms: number) => (ms < 8_000 ? 100 : ms < 18_000 ? 250 : Infinity);
 
+// Leaving a matched game in the middle is a loss and costs points; each game played to the end gives them back.
+export const QUIT_COST = 30;
+const QUIT_MAX = 5;
+const QUIT_SPAN = 30 * 60_000; // two or more within this time: a pause before the next match
+/** ms until the learner may look for an opponent again. */
+export function pauseLeft(r: PkRecord | undefined, now: number) {
+  const last = (r?.out ?? []).filter((t) => t <= now && now - t < QUIT_SPAN);
+  return last.length < 2 ? 0 : Math.max(0, last[last.length - 1] + (last.length === 2 ? 3 : 10) * 60_000 - now);
+}
+export const leftGame = (r: PkRecord = { n: 0, w: 0 }): PkRecord => ({ ...r, q: Math.min(QUIT_MAX, (r.q ?? 0) + 1), out: [...(r.out ?? []), Date.now()].slice(-QUIT_MAX) });
+/** w: 1 won, 0.5 tie, 0 lost. */
+export const playedOut = (r: PkRecord = { n: 0, w: 0 }, w: number): PkRecord => ({ ...r, w: r.w + w, q: Math.max(0, (r.q ?? 0) - 1) });
+
 /** Skill for finding an even match: finished words of the open course (0 to about 1000) and share of PKs won (0 to 400, 200 without any). */
 export const pkScore = (units: string, r: PkRecord = { n: 0, w: 0 }) =>
-  Math.round(100 * Math.log2(1 + wordsOf(units) / 10) + (400 * (r.w + 2)) / (r.n + 4));
+  Math.max(0, Math.round(100 * Math.log2(1 + wordsOf(units) / 10) + (400 * (r.w + 2)) / (r.n + 4) - QUIT_COST * (r.q ?? 0)));
 /** With too few finished words there is nothing to ask. */
 export const canMatch = (units: string) => unitCount(units) > 0 && wordsOf(units) >= ROUNDS;
 

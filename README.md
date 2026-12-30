@@ -35,7 +35,7 @@ One line per word, the partner in `[ ]`: `word|phrase|english|spanish|phrase|…
 words up to that level) and `word|phrase|chinese|phrase|…` in the others. A reading that
 differs from the word list goes in braces: `[种{zhòng}] 树`. Words without a natural partner (的, the) have no line. The
 card of the word shows its phrases, and a lesson ends with up to three questions about them; the wrong answers come from other
-phrases of the level. Run `node scripts/build-content.mjs` after editing. New phrases need recordings; until then the phone's voice
+phrases of the level, except words that share a meaning with the right one. Run `node scripts/build-content.mjs` after editing. New phrases need recordings; until then the phone's voice
 reads them.
 
 ### Pictures of words

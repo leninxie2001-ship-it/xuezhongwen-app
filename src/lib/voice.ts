@@ -7,6 +7,8 @@ import { playFile, stopFile } from './playFile';
 // EXPO_PUBLIC_AUDIO_URL is for trying recordings from another place.
 
 const BASE = (process.env.EXPO_PUBLIC_AUDIO_URL || 'https://xuezhongwen-audio.web.app').replace(/\/$/, '');
+// Raise it after publishing changed recordings: browsers and phones then forget the ones they kept.
+const TAKE = 2;
 const WAIT = 4000; // for a recording to start, in ms
 
 export type SayMore = { /** Who speaks in a conversation or exam. */ who?: 'm' | 'f'; onDone?: () => void; onError?: () => void };
@@ -24,7 +26,7 @@ export function say(text: string, c: Course, { who, onDone, onError }: SayMore =
   let state: 'wait' | 'on' | 'phone' = 'wait';
   const fall = only(() => { if (state === 'phone') return; state = 'phone'; clearTimeout(late); stopFile(); phone(); });
   const late = setTimeout(() => { if (state === 'wait') fall(); }, WAIT);
-  playFile(BASE, `${audioId(c, who ?? 'f', text)}.mp3`, {
+  playFile(BASE, `${audioId(c, who ?? 'f', text)}.mp3?v=${TAKE}`, {
     onStart: () => { if (state === 'wait') state = 'on'; clearTimeout(late); },
     onEnd: only(() => { if (state !== 'phone') { clearTimeout(late); onDone?.(); } }),
     onFail: fall,

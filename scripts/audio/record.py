@@ -24,10 +24,11 @@ import phonemes as P
 RATE = 24000
 VOICE = {'zh': {'f': 'zf_xiaoxiao', 'm': 'zm_yunxi'}, 'es': {'f': 'ef_dora', 'm': 'em_alex'}, 'en': {'f': 'bf_emma', 'm': 'bm_george'}}
 CODE = {'zh': 'z', 'es': 'e', 'en': 'b'}
-SPEED = 0.85
+SPEED = 1.0  # of the model: when it reads slowly itself, single words get extra sounds (seep -> "a zip")
+PACE = 0.85  # of the recording: the sound is stretched to this afterwards, the pitch stays
 DEVICE = 'cuda' if torch.cuda.is_available() else 'cpu'
 # Other ways to read a text that did not come out well: (speed, added at the end)
-WAYS = [(0.85, '.'), (0.75, '.'), (1.0, '.'), (0.85, '!'), (0.7, ''), (0.95, ',')]
+WAYS = [(1.0, '.'), (0.95, ''), (0.9, '.'), (1.1, '.'), (1.0, '!'), (0.85, '')]
 
 ap = argparse.ArgumentParser()
 ap.add_argument('lines')
@@ -68,10 +69,19 @@ class Studio:
             ps = ps[:510]
             with torch.no_grad():
                 y = self.model(ps, voice[len(ps) - 1], speed).numpy()
-            out += [trim(y), np.zeros(int(pause * RATE), 'float32')]
+            out += [trim(stretch(y, speed / PACE)), np.zeros(int(pause * RATE), 'float32')]
         y = np.concatenate(out[:-1])
         y = y * min(0.1 / (np.sqrt(np.mean(y[np.abs(y) > 0.01] ** 2)) + 1e-6), 0.97 / (np.abs(y).max() + 1e-6))  # same loudness everywhere
         return np.concatenate([np.zeros(int(0.05 * RATE)), y, np.zeros(int(0.12 * RATE))]).astype('float32')
+
+
+def stretch(y, k):
+    """k times as long, with the same pitch."""
+    import parselmouth
+    from parselmouth.praat import call
+    if abs(k - 1) < 0.01 or len(y) < RATE // 10:
+        return y
+    return call(parselmouth.Sound(y.astype('float64'), RATE), 'Lengthen (overlap-add)', 75, 600, k).values[0].astype('float32')
 
 
 def trim(y):
@@ -174,15 +184,19 @@ def show(n, total):
 if a.step == 'record':
     todo = [x for x in LINES if not path(x).exists()]
     print('to record:', len(todo), 'on', DEVICE)
-    studio, failed = Studio(), []
+    studio, failed, jobs = Studio(), [], []
     with ThreadPoolExecutor(4) as pool:
         for i, x in enumerate(todo, 1):
             try:
-                pool.submit(save, x, studio.read(x))
+                jobs.append((x, pool.submit(save, x, studio.read(x))))
             except Exception as e:
                 failed.append(x['id'])
                 print('failed:', x['id'], x['s'][:40], repr(e))
             show(i, len(todo))
+    for x, job in jobs:  # errors while writing the file
+        if job.exception():
+            failed.append(x['id'])
+            print('not saved:', x['id'], x['s'][:40], repr(job.exception()))
     print('failed:', len(failed))
 
 elif a.step == 'check':

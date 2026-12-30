@@ -96,16 +96,22 @@ come in portions of 20 a day.
 
 ## Recordings
 
-Everything the app reads aloud (about 33,600 words and texts) is recorded with [Kokoro](https://github.com/hexgrad/kokoro)
-(Apache 2.0): a woman, and a man for conversations and exams; English is British. The files are not in this repository. They are on a
+Everything the app reads aloud (about 33,600 words and texts) is recorded: Spanish and British English with
+[Kokoro](https://github.com/hexgrad/kokoro), Chinese with [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) CustomVoice, whose tones are right
+more often in single words (both Apache 2.0). A woman reads, and a man speaks in conversations and exams. The files are not in this repository. They are on a
 hosting site of their own, https://xuezhongwen-audio.web.app, so publishing the app leaves them alone; phones keep the ones they have
 played. When a recording does not load, the voice of the phone reads the text (`src/lib/voice.ts`). To publish recordings, put the
 folders `zh`, `en` and `es` with **all** files in `server/audio/files`, then in `server/audio/`:
 `firebase deploy --only hosting --project xuezhongwen-app`. Files that are missing there disappear from the site.
 
+About 7,050 single Chinese characters and short words are native speakers from Audio-CMN (CC BY-SA 4.0, credits in
+`public/licenses.txt`): `scripts/audio/human.py` cuts them and writes them over the computer voice, `human.tsv` says which file is used.
+After publishing changed recordings, raise `TAKE` in `src/lib/voice.ts` and publish the app, so nobody keeps hearing the old ones.
+
 A file is named after its text (`src/lib/audioId.ts`), so a changed text needs a new recording:
 `node scripts/audio/list.mjs lines.jsonl` lists all texts, and `scripts/audio/record.py` records the missing ones, listens to
-them with Whisper and tries again where it understood something else. Chinese follows the pinyin of the word list.
+them with Whisper and tries again where it understood something else. It is for Spanish and English; Chinese has a script of its own,
+which also checks the tone of each syllable.
 
 ## Languages
 

@@ -76,9 +76,9 @@ after editing. The emoji in the files (and in the stories) are shown as drawings
 ## Stages: grammar, conversations, texts and tests
 
 A level can have stages: some word lessons, then grammar, one or two conversations or texts and a test. 80% opens the next step,
-and a test of the whole level comes last. HSK 1 to 6 and DELE A1 have them; the other levels are still words only. The grammar
+and a test of the whole level comes last. HSK 1 to 6 and DELE A1 to C1 have them; HSK 7–9 and English are still words only. The grammar
 points of HSK 2 to 6 come from the official syllabus (November 2025); sentences and texts are our own. They are in
-`content/teach/hskN.txt` and `content/teach/es1.txt` and go into `src/lib/teachData.ts` with the same build script:
+`content/teach/hskN.txt` and `content/teach/esN.txt` and go into `src/lib/teachData.ts` with the same build script:
 
 - `== lessons|title` starts a stage and says how many word lessons it covers. The Chinese course has every text as
   `chinese|english|spanish`, the Spanish and English courses as `sentence|chinese`.

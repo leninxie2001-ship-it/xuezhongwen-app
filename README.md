@@ -151,11 +151,17 @@ The Friends tab ranks you and your friends by XP earned since Monday. Each phone
 profile (`users/{uid}/week`), a few seconds after it changes. Publish `server/database.rules.json` before or together with
 the app: older rules refuse the profile. Without the Firebase settings the tab shows only you.
 
-Friends > Start a PK shows your PK friends and who is online. Tap Invite; the friend gets a pop-up on whatever screen is
+Friends > Invite a friend shows your PK friends and who is online. Tap Invite; the friend gets a pop-up on whatever screen is
 open, and accepting starts the game on both phones: the same 10 questions at the same moment, only from lessons both have
 finished. Friends are added once with a friend code. Invitations reach friends who have the app open; waking a closed app
 would need push notifications. It uses Firebase Realtime Database. Guests are signed in
 anonymously, so without an account (next section) reinstalling the app means a new friend code.
+
+Friends > Find an opponent needs no friend (`src/lib/match.ts`). Everyone who is looking opens a room and lists it in `match/{uid}`; the
+one who came later joins the other. The score (`pkScore`) is made of the finished words of the open course and the share of PKs won
+since matching exists. It must be within 100 points at first, 250 after 8 seconds, and after 18 seconds anyone with a finished
+lesson in common will do. After 90 seconds without anybody it stops. Accounts of children cannot use it, also when a parent agreed: the
+consent form does not mention strangers. Publish `server/database.rules.json` before the app.
 
 1. In the [Firebase console](https://console.firebase.google.com), create a project and add a **Web app** to it.
 2. Authentication > Sign-in method: turn on **Anonymous**, **Email/Password** and **Google** (it asks for a support email, which

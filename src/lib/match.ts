@@ -30,10 +30,15 @@ export const pkScore = (units: string, r: PkRecord = { n: 0, w: 0 }) =>
 /** With too few finished words there is nothing to ask. */
 export const canMatch = (units: string) => unitCount(units) > 0 && wordsOf(units) >= ROUNDS;
 
+/** same = this account is looking on another device too. */
+export type MatchEnd = 'nobody' | 'same' | RoomError;
 type Entry = { room: string; units: string; score: number; print: number; at: number };
 
+/** Why the people who are looking right now do not fit: other lessons, another version of the app, another course. '' = there is nobody. */
+export type WhyNot = '' | 'lessons' | 'version' | 'course';
+
 /** Looks for an opponent until it finds one, gives up after MATCH_MS or is stopped. `onEnd` is called once, and never after stopping. */
-export function findRival(who: Me, uid: string, score: number, isBlocked: (uid: string) => boolean, onEnd: (r: Seat | 'nobody' | RoomError) => void) {
+export function findRival(who: Me, uid: string, score: number, isBlocked: (uid: string) => boolean, onWhy: (w: WhyNot) => void, onEnd: (r: Seat | MatchEnd) => void) {
   const { db } = connect();
   const mine = ref(db, `match/${uid}`);
   const tried = new Set<string>();
@@ -41,7 +46,7 @@ export function findRival(who: Me, uid: string, score: number, isBlocked: (uid: 
   let over = false, working = true, offGuest = () => {};
 
   const finish = () => { over = true; clearTimeout(late); clearInterval(tick); offList(); offGuest(); };
-  const end = (r: Seat | 'nobody' | RoomError) => { if (!over) { finish(); onEnd(r); } };
+  const end = (r: Seat | MatchEnd) => { if (!over) { finish(); onEnd(r); } };
   const roomRef = (code: string) => ref(db, `rooms/${code}`);
 
   /** Takes my room off the list. False when someone has just come in: then that is my opponent. */
@@ -78,8 +83,18 @@ export function findRival(who: Me, uid: string, score: number, isBlocked: (uid: 
 
   const step = async () => {
     const me = list[uid], room = own;
-    if (over || working || !room || me?.room !== room.code) return;
+    if (over || working || !room || !me) return;
+    if (me.room !== room.code) { // the entry belongs to the other device now, so only my room goes
+      end('same');
+      onDisconnect(mine).cancel().catch(() => {});
+      remove(roomRef(room.code)).catch(() => {});
+      return;
+    }
     const now = serverNow();
+    const others = Object.entries(list).filter(([id, e]) => id !== uid && !isBlocked(id) && now - e.at < MATCH_MS + 10_000).map(([, e]) => e);
+    const near = others.filter((e) => e.units[0] === who.units[0]);
+    onWhy(near.some((e) => e.print === me.print && wordCount(sharedUnits(e.units, who.units)) < ROUNDS) ? 'lessons'
+      : near.some((e) => e.print !== me.print) ? 'version' : others.length > near.length ? 'course' : '');
     const first = Object.entries(list).filter(([id, e]) => id !== uid && !tried.has(e.room) && !isBlocked(id) && e.print === me.print
       && now - e.at < MATCH_MS + 10_000 && (e.at < me.at || (e.at === me.at && id < uid))
       && Math.abs(e.score - score) <= reach(now - e.at) && wordCount(sharedUnits(e.units, who.units)) >= ROUNDS)

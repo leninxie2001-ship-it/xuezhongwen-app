@@ -7,7 +7,7 @@ import { FIRST_LOOK } from './look';
 import { packUnits, ROUNDS, sharedUnits, unitCount, wordCount } from './duel';
 import { onIdTokenChanged } from 'firebase/auth';
 import { clearWins, connect, createRoom, dropMyRooms, dropOpen, forgetUser, guarded, joinRoom, loadOpen, loadWins, Me, openAuth, pkConfigured, raiseWins, roomError, Seat, sendLook, serverNow, setReady, signIn, stateOf } from './room';
-import { canMatch, findRival, leftGame, pauseLeft, pkScore, QUIT_COST } from './match';
+import { canMatch, findRival, leftGame, pauseLeft, pkScore, QUIT_COST, WhyNot } from './match';
 import { leaveLastParty, PARTY_NAME_KEY } from './party';
 import { mask, useBlocked } from './safety';
 import { monday, useStore } from './store';
@@ -54,6 +54,8 @@ type Ctx = {
   /** My score for matching. */
   score: number;
   matching: boolean;
+  /** Why the others who are looking do not fit. */
+  whyNot: WhyNot;
   /** Looks for an opponent of about the same score, friend or not. False when there is no finished lesson yet. */
   startMatch: () => boolean;
   stopMatch: () => void;
@@ -72,6 +74,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   const [seat, setSeat] = useState<PkSeat | null>(null);
   const [inParty, setInParty] = useState(false);
   const [matching, setMatching] = useState(false);
+  const [whyNot, setWhyNot] = useState<WhyNot>('');
   const [notice, setNotice] = useState('');
   const [busy, setBusy] = useState(false);
   const [, redraw] = useState(0);
@@ -284,12 +287,14 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   };
   useEffect(() => {
     if (!matching || !me) return;
-    let stop = () => {}, over = false;
+    let stop = () => {}, over = false, why: WhyNot = '';
+    setWhyNot('');
     myself(me.name).then((who) => {
       if (over) return;
-      stop = findRival(who, me.uid, live.current.score, (id) => live.current.blocked.has(id), (r) => {
+      stop = findRival(who, me.uid, live.current.score, (id) => live.current.blocked.has(id), (w) => { why = w || why; setWhyNot(w); }, (r) => {
         if (typeof r === 'object') setSeat({ ...r, rival: true });
-        else if (r === 'nobody') setNotice(live.current.t.mtNobody);
+        else if (r === 'nobody') setNotice(why ? live.current.t.mtWhy[why] : live.current.t.mtNobody);
+        else if (r === 'same') setNotice(live.current.t.mtSame);
         else failed(Object.assign(new Error(r), { room: r }));
         setMatching(false);
       });
@@ -405,7 +410,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     <C.Provider value={{
       me, friends, seat, notice, busy, invite: away ? null : fresh[0] ?? null,
       clearNotice: () => setNotice(''), saveName, addFriend, removeFriend, deleteOnline, goAway, moveTo, sendInvite, inviteToParty, setInParty, accept,
-      score, matching, startMatch, stopMatch: () => setMatching(false),
+      score, matching, whyNot, startMatch, stopMatch: () => setMatching(false),
       decline: (i) => { if (me) dropInvite(me.uid, i.from); },
       leave: (room) => setSeat((x) => (x?.code === room ? null : x)),
     }}>{children}</C.Provider>

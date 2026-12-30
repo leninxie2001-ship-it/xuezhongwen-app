@@ -72,7 +72,8 @@ function Lobby() {
         {me && !kid && (
           <View style={[S.panel, { borderColor: C.red }]}>
             <Text style={st.label}>{t.mtGo}</Text>
-            <Text style={S.sub}>{t.mtHow} {t.mtScore(score)}.</Text>
+            <Text style={[S.sub, { marginBottom: 6 }]}>{t.mtHow}</Text>
+            <Text style={st.label}>{t.mtScore(score)}</Text>
             <Pressable style={[S.btn, busy && st.off]} disabled={busy} accessibilityRole="button" onPress={startMatch}><Text style={S.btnT}>{t.mtStart}</Text></Pressable>
           </View>
         )}

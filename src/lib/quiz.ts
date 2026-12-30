@@ -1,5 +1,4 @@
-import * as Speech from 'expo-speech';
-import { ALL, Course, LOCALE, Unit, Word } from './data';
+import { ALL, Course, Unit, Word } from './data';
 import { Lang } from './i18n';
 
 export type QType = 'mean' | 'hanzi' | 'listen' | 'py' | 'gap';
@@ -59,8 +58,4 @@ export function makeItems(words: Word[], types: QType[], lang: Lang): Item[] {
 /** Font size for a word on one line: hanzi keep the full size, long words get smaller. */
 export const fit = (w: Word, max: number, width = 300) => (w.c === 'zh' ? max : Math.round(Math.min(max * 0.7, width / (w.h.length * 0.62))));
 
-export function say(text: string, c: Course, more: { pitch?: number; onDone?: () => void } = {}) {
-  Speech.stop();
-  Speech.speak(text, { language: LOCALE[c], rate: 0.85, ...more });
-}
-export const hush = () => { Speech.stop(); };
+export { hush, say } from './voice';

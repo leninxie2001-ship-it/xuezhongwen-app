@@ -1,6 +1,6 @@
-import * as Speech from 'expo-speech';
-import { Course, LOCALE } from './data';
+import type { Course } from './data';
 import { MOCKS } from './mockData';
+import { hush, say } from './voice';
 
 // Mock exams with the parts of the official exams: HSK (汉考国际, 新版HSK考试结构与样题示例, December 2025), DELE, Cambridge English and IELTS.
 // All questions were written for this app: see content/mock/.
@@ -68,26 +68,28 @@ export function score(e: Exam, c: Course, ans: Answer[], rates: Rates) {
   return { parts, total: parts.reduce((a, x) => a + x.pts, 0) };
 }
 
+/** What a listening question reads aloud: in the Chinese course with its question, elsewhere that is on the screen. */
+export const mockLines = (q: MockQ, c: Course): Line[] =>
+  [...q.lines, ...(q.q && c === 'zh' ? [{ ...q.q, s: `问：${q.q.s}`, p: q.q.p && `Wèn: ${q.q.p}` }] : [])].map((l) => ({ ...l, s: l.s.replace(/_+/g, ' … ') }));
+
 let turn = 0;
 let timer: ReturnType<typeof setTimeout> | undefined;
-/** Reads a listening question aloud (in the Chinese course with its question, elsewhere that is on the screen), a man and a woman in different pitch. `onEnd` is not called after `quiet()`. */
+/** Reads a listening question aloud. `onEnd` is not called after `quiet()`. */
 export function playMock(q: MockQ, c: Course, times: number, onEnd: () => void) {
   quiet();
   const my = turn;
-  const lines = [...q.lines, ...(q.q && c === 'zh' ? [{ ...q.q, s: `问：${q.q.s}` }] : [])];
+  const lines = mockLines(q, c);
   const from = (i: number, left: number) => {
     if (my !== turn) return;
     if (i === lines.length) {
       if (left > 1) timer = setTimeout(() => from(0, left - 1), 1500); else onEnd();
       return;
     }
-    const pitch = { m: 0.8, f: 1.2, n: 1 }[lines[i].who ?? 'n'];
-    const next = () => { if (my === turn) timer = setTimeout(() => from(i + 1, left), 400); };
-    Speech.speak(lines[i].s.replace(/_+/g, ' … '), { language: LOCALE[c], rate: 0.85, pitch, onDone: next, onError: () => { if (my === turn) onEnd(); } });
+    say(lines[i].s, c, { who: lines[i].who, onDone: () => { timer = setTimeout(() => from(i + 1, left), 400); }, onError: onEnd });
   };
   from(0, times);
 }
-export function quiet() { turn++; clearTimeout(timer); Speech.stop(); }
+export function quiet() { turn++; clearTimeout(timer); hush(); }
 
 const en = {
   entry: 'Mock exam', entryS: (n: number, m: number) => `${n} questions · about ${m} min`, best: (n: number, max: number) => `Best ${n}/${max}`,

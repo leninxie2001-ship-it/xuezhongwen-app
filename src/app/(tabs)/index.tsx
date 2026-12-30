@@ -10,7 +10,7 @@ import { canFetchOld, fetchOld } from '../../lib/move';
 import { hasProgress, today, useStore } from '../../lib/store';
 import { useDue } from '../../lib/due';
 import { storiesOf, storyId } from '../../lib/story';
-import { levelTestId, levelTestOpen, PASS, stagesOf, stageUnits, stepId, stepOpen, STEPS, title } from '../../lib/teach';
+import { isText, levelTestId, levelTestOpen, PASS, stagesOf, stageUnits, stepId, stepOpen, STEPS, title } from '../../lib/teach';
 import { C, S } from '../../lib/theme';
 import { useWide } from '../../lib/wide';
 
@@ -51,8 +51,9 @@ export default function Learn() {
   const nextU = next?.unit != null ? UNITS[next.unit] : undefined;
   const started = nodes.some((n) => s.best[n.id] != null);
   const go = (n: Node) => (n.unit != null ? router.push(`/lesson/${n.unit}`) : n.step === 'r' ? router.push({ pathname: '/story', params: { c, lv, k: n.k } }) : router.push({ pathname: '/stage', params: { c, lv, k: n.k, step: n.step } }));
-  const stepName = (n: Node) => (n.step === 'r' ? title(stories[n.k].title, lang) : { g: t.gram, d: t.talks, t: t.stTest, l: t.lvTest }[n.step!]);
-  const stepInfo = (n: Node) => (n.step === 'g' ? t.nPoints(stages[n.k].grammar.length) : n.step === 'd' ? t.nTalks(stages[n.k].talks.length) : n.step === 'r' ? t.stories : t.nAsks(n.step === 't' ? 12 : 20));
+  const texts = (n: Node) => !!stages[n.k]?.talks.some(isText);
+  const stepName = (n: Node) => (n.step === 'r' ? title(stories[n.k].title, lang) : { g: t.gram, d: texts(n) ? t.texts : t.talks, t: t.stTest, l: t.lvTest }[n.step!]);
+  const stepInfo = (n: Node) => (n.step === 'g' ? t.nPoints(stages[n.k].grammar.length) : n.step === 'd' ? (texts(n) ? t.nTexts : t.nTalks)(stages[n.k].talks.length) : n.step === 'r' ? t.stories : t.nAsks(n.step === 't' ? 12 : 20));
   const dayXP = s.day.d === today() ? s.day.xp : 0;
 
   const levelRow = (

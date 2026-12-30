@@ -12,7 +12,9 @@ export type Line = { s: string; m: Tx };
 /** opts: the first one is right. */
 export type Fill = { s: string; opts: string[]; m: Tx };
 export type Grammar = { title: string[]; text: Tx; ex: Line[]; fill: Fill[]; order: Line & { also: string[] } };
+/** who: A and B in a conversation, N in a text that one voice reads. */
 export type Talk = { title: string[]; lines: (Line & { who: string })[]; qs: { q: Tx; opts: string[][] }[] };
+export const isText = (d: Talk) => d.lines[0]?.who === 'N';
 export type Stage = { units: number; title: string[]; grammar: Grammar[]; talks: Talk[] };
 
 export const PASS = 80;
@@ -66,18 +68,26 @@ export const show = (c: Course, s: string) => (c === 'zh' ? s.replace(/ /g, '') 
 
 const MARKS: Record<string, string> = { '。': '.', '，': ',', '？': '?', '！': '!', '、': ',', '：': ':', '…': '…' };
 const NAMES: Record<string, string> = { 大卫: 'Dàwèi', 安娜: 'Ānnà', 李明: 'Lǐ Míng' };
+/** Words the lessons use that the syllabus does not list by themselves. */
+const EXTRA: Record<string, string> = { 没: 'méi', 话: 'huà', 北京: 'Běijīng', 上海: 'Shànghǎi', 王: 'Wáng' };
 const fourthTone = (w: string) => /^[^aeiouüāáǎēéěīíǐōóǒūúǔǖǘǚ]*[aeiouü]*[àèìòùǜ]/.test(BY[w]?.p ?? '');
 /** 一 before a measure word: yí or yì. */
 export const oneBefore = (next: string) => (next === '个' || fourthTone(next) ? 'yí' : 'yì');
-/** 不 and 一 change their tone before other words. Not in dates and numbers like 一号 and 十一. */
-function spoken(w: string, next = '') {
+/** Words that make a 一 before them change its tone. */
+const UNITS_OF = [...'个件本口百千块些次条位间名只家包万天年张双层封页辆节所段头句碗盘遍声场顿趟棵台幅盒杯群朵颗匹架支根批副串滴枝扇番份种把边'];
+const TWICE = '看听说走问写想试找等坐尝谈聊读用玩';
+/** 不 and 一 change their tone before other words. Not in dates and numbers like 一号, 十一 and 第一次. */
+function spoken(w: string, next = '', prev = '') {
   const fourth = fourthTone(next);
+  if (w === '一' && prev && prev === next) return 'yi'; // 看一看
+  // 看看: the second time without a tone.
+  if (prev && (w === prev) && TWICE.includes(w)) return (BY[w]?.p ?? '').normalize('NFD').replace(/[\u0300\u0301\u0304\u030c]/g, '').normalize('NFC');
   if (w === '不' && fourth) return 'bú';
-  if (w === '一' && '个件本口百千块些'.includes(next || '-')) return oneBefore(next);
+  if (w === '一' && prev !== '第' && prev !== '十' && UNITS_OF.includes(next)) return oneBefore(next);
   return undefined;
 }
 /** Pinyin of one word before the next one. Empty when it is not in the word list. */
-export const wordPinyin = (w: string, next?: string) => spoken(w, next) ?? NAMES[w] ?? BY[w]?.p ?? '';
+export const wordPinyin = (w: string, next?: string, prev?: string) => spoken(w, next, prev) ?? NAMES[w] ?? BY[w]?.p ?? EXTRA[w] ?? '';
 export const isName = (w: string) => !!NAMES[w];
 /** Pinyin from the word list. */
 export function pinyin(s: string) {
@@ -85,7 +95,7 @@ export function pinyin(s: string) {
   const words = s.split(' ');
   for (const [i, w] of words.entries()) {
     if (MARKS[w]) { out += MARKS[w]; if ('。？！'.includes(w)) cap = true; continue; }
-    const p = wordPinyin(w, words[i + 1]) || w;
+    const p = wordPinyin(w, words[i + 1], words[i - 1]) || w;
     out += (out ? ' ' : '') + (cap ? p[0].toUpperCase() + p.slice(1) : p);
     cap = false;
   }
@@ -139,9 +149,12 @@ export const grammarAsks = (c: Course, g: Grammar, lang: Lang, t: Strings): Ask[
 function testOf(c: Course, units: number[], stages: Stage[], n: { words: number; grammar: number; sentences: number }, lang: Lang, t: Strings): Ask[] {
   const types = lessonTypes(c);
   const lines = stages.flatMap((s) => [...s.grammar.flatMap((g) => g.ex), ...s.talks.flatMap((d) => d.lines)]).filter((l) => l.s.split(' ').length > 3);
+  // One question from every grammar point first, then second ones when a stage has few points.
+  const byPoint = shuffle(stages.flatMap((s) => s.grammar)).map((g) => shuffle(grammarAsks(c, g, lang, t)));
+  const grammar = [0, 1, 2].flatMap((k) => byPoint.flatMap((a) => a.slice(k, k + 1)));
   return [
     ...shuffle(units.flatMap((i) => UNITS[i].words)).slice(0, n.words).map((w, i) => wordAsk(w, types[i % types.length], lang, t)),
-    ...shuffle(stages.flatMap((s) => s.grammar)).slice(0, n.grammar).map((g) => shuffle(grammarAsks(c, g, lang, t))[0]),
+    ...grammar.slice(0, n.grammar),
     ...shuffle(lines).slice(0, n.sentences).map((l, i) => sentenceAsk(c, l, lines, i % 2 === 0, lang, t)),
   ];
 }

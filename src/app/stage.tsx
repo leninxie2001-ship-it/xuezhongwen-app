@@ -7,7 +7,7 @@ import { TalkView } from '../components/TalkView';
 import { Course, levelsOf, levelTitle } from '../lib/data';
 import { say } from '../lib/quiz';
 import { useStore } from '../lib/store';
-import { Ask, grammarAsks, levelTest, levelTestId, Line, PASS, pinyin, show, stagesOf, stageTest, Step, stepId, talkAsks, title, tx } from '../lib/teach';
+import { Ask, grammarAsks, isText, levelTest, levelTestId, Line, PASS, pinyin, show, stagesOf, stageTest, Step, stepId, talkAsks, title, tx } from '../lib/teach';
 import { C, S } from '../lib/theme';
 
 /** The part of a stage after its words. step: g = grammar, d = conversations, t = stage test, l = test of the whole level. */
@@ -45,7 +45,7 @@ export default function StageScreen() {
         <ScrollView contentContainerStyle={[S.pad, { alignItems: 'center' }]}>
           <View style={[st.stamp, !pass && { borderColor: C.mute }]}><Text style={[st.stampT, !pass && { color: C.mute }]}>{pass ? '优' : '练'}</Text></View>
           <Text style={S.h2}>{step === 'l' ? levelTitle(c, lv) : title(stage.title, lang)}</Text>
-          <Text style={S.sub}>{{ g: t.gram, d: t.talks, t: t.stTest, l: t.lvTest }[step]}</Text>
+          <Text style={S.sub}>{{ g: t.gram, d: stage.talks.some(isText) ? t.texts : t.talks, t: t.stTest, l: t.lvTest }[step]}</Text>
           <View style={st.stats}>
             {[[`${end.pct}%`, t.acc], [`+${end.gain}`, t.xpE], [String(streakNow()), t.streak]].map(([b, l]) => <View key={l} style={st.stat}><Text style={st.statB}>{b}</Text><Text style={{ fontSize: 13, color: C.mute }}>{l}</Text></View>)}
           </View>
@@ -83,7 +83,7 @@ export default function StageScreen() {
           {g.ex.map((l) => <Example key={l.s} c={c} l={l} />)}
         </ScrollView>
         <View style={S.foot}><Pressable style={S.btn} accessibilityRole="button" onPress={() => setAsking(true)}><Text style={S.btnT}>{t.practice}</Text></Pressable></View>
-      </>) : <TalkView key={part} c={c} talk={stage.talks[part]} onDone={() => setAsking(true)} />}
+      </>) : <TalkView key={part} c={c} easy={lv <= 3} talk={stage.talks[part]} onDone={() => setAsking(true)} />}
     </SafeAreaView>
   );
 }

@@ -22,7 +22,7 @@
 北方|北方 [人]|northerner|persona del norte|北方 [很] 冷|the north is very cold|en el norte hace mucho frío
 南方|南方 [人]|southerner|persona del sur
 带|带 [孩子]|to look after children|cuidar a los niños
-种|种 [花]|to grow flowers|plantar flores|这 种 [水果]|this kind of fruit|este tipo de fruta
+种|种{zhòng} [花]|to grow flowers|plantar flores|这 种 [水果]|this kind of fruit|este tipo de fruta
 发现|发现 [问题]|to discover a problem|descubrir un problema
 世界|世界 [地图]|world map|mapa del mundo
 重要|重要 的 [事情]|an important matter|un asunto importante|[很] 重要|very important|muy importante
@@ -129,7 +129,7 @@
 小心|小心 [开车]|to drive carefully|conducir con cuidado|[不] 小心|carelessly, by accident|sin querer
 动物|[小] 动物|small animal|animalito|[喜欢] 动物|to like animals|gustarle los animales
 饿|[很] 饿|very hungry|tener mucha hambre
-树|[种] 树|to plant trees|plantar árboles|[大] 树|big tree|árbol grande
+树|[种{zhòng}] 树|to plant trees|plantar árboles|[大] 树|big tree|árbol grande
 水平|[中文] 水平|level of Chinese|nivel de chino|[提高] 水平|to raise the level|mejorar el nivel
 借|借 [书]|to borrow a book|tomar prestado un libro|借 [钱]|to borrow money|pedir dinero prestado
 头发|[长] 头发|long hair|pelo largo|[洗] 头发|to wash one's hair|lavarse el pelo
@@ -244,7 +244,7 @@
 选|选 [礼物]|to choose a present|elegir un regalo
 办|办 [护照]|to apply for a passport|sacarse el pasaporte|[怎么] 办|what to do|qué hacer
 服务|服务 [很] 好|very good service|muy buen servicio
-扫|扫 [地]|to sweep the floor|barrer el suelo
+扫|扫 [地{dì}]|to sweep the floor|barrer el suelo
 开会|[去] 开会|to go to a meeting|ir a una reunión|[正在] 开会|to be in a meeting|estar en una reunión
 坚持|坚持 [锻炼]|to keep exercising|seguir haciendo ejercicio|坚持 [学习]|to keep studying|seguir estudiando
 收|收 [信]|to receive a letter|recibir una carta|收 [钱]|to collect money|cobrar

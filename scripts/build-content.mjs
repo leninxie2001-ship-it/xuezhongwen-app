@@ -88,11 +88,13 @@ for (const [course, c] of Object.entries(COURSES)) {
       if (pairs[key]) bad('twice');
       pairs[key] = [];
       for (let i = 0; i < x.length; i += step) {
-        const s = x[i].trim();
+        // 种{zhòng} [花]: a reading that differs from the word list.
+        const r = {};
+        const s = x[i].trim().replace(/([^ [\]]+)\{([^}]+)\}/g, (_, y, p) => { r[y] = p; return y; });
         if (!/^[^[\]]*\[[^[\]]+\][^[\]]*$/.test(s)) bad(`no partner in ${s}`);
         // In Chinese the pinyin comes from the word list, and nobody should meet a harder word here.
         if (zh) for (const y of s.replace(/[[\]]/g, '').split(' ')) if (!words.has(y)) bad(`${y} is not in the word list up to this level`);
-        pairs[key].push({ s, m: x.slice(i + 1, i + step).map((y) => y.trim()) });
+        pairs[key].push({ s, m: x.slice(i + 1, i + step).map((y) => y.trim()), ...(Object.keys(r).length && { r }) });
         count++;
       }
       done++;

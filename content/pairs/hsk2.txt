@@ -80,7 +80,7 @@
 奶茶|[喝] 奶茶|to drink milk tea|beber té con leche
 肉|[吃] 肉|to eat meat|comer carne|[买] 肉|to buy meat|comprar carne
 本子|[写] 在 本子 上|to write in a notebook|escribir en el cuaderno|[买] 本子|to buy a notebook|comprar un cuaderno
-笔|[一] 只 笔|a pen|un bolígrafo
+笔|[红色] 的 笔|a red pen|un bolígrafo rojo
 书包|[黑色] 书包|black schoolbag|mochila negra|书包 [里]|in the schoolbag|en la mochila
 词|[新] 词|new word|palabra nueva|[写] 词|to write words|escribir palabras
 考|考 [大学]|to take the university entrance exam|presentarse al examen de acceso a la universidad|考 得 [好]|to do well in an exam|salir bien en un examen
@@ -107,7 +107,7 @@
 跑步|[早上] 跑步|to go running in the morning|correr por la mañana|[去] 跑步|to go running|ir a correr
 晴|[天] 晴 了|the sky cleared up|se ha despejado
 自己|自己 [做]|to do it oneself|hacerlo uno mismo|[我] 自己|I myself|yo mismo
-地|[洗] 地|to wash the floor|fregar el suelo
+地|[洗] 地{dì}|to wash the floor|fregar el suelo
 跟|跟 [朋友] 一起|together with a friend|junto con un amigo|跟 [我] 说|to say to me|decirme
 位|[一] 位 老师|a teacher (polite)|un profesor (formal)
 条|一 条 [鱼]|a fish|un pez|一 条 [裤子]|a pair of trousers|unos pantalones|一 条 [路]|a road|un camino

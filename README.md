@@ -32,7 +32,8 @@ Progress is saved by lesson id. `src/lib/legacy.ts` keeps the lessons of the old
 
 `content/pairs/hskN.txt`, `enN.txt` and `esN.txt` say what a word is often used with: 喝 + 水, transfer + money, una camisa + roja.
 One line per word, the partner in `[ ]`: `word|phrase|english|spanish|phrase|…` in the Chinese course (spaces between the words, only
-words up to that level) and `word|phrase|chinese|phrase|…` in the others. Words without a natural partner (的, the) have no line. The
+words up to that level) and `word|phrase|chinese|phrase|…` in the others. A reading that
+differs from the word list goes in braces: `[种{zhòng}] 树`. Words without a natural partner (的, the) have no line. The
 card of the word shows its phrases, and a lesson ends with up to three questions about them; the wrong answers come from other
 phrases of the level. Run `node scripts/build-content.mjs` after editing. New phrases need recordings; until then the phone's voice
 reads them.

@@ -2,18 +2,18 @@ import { ALL, Course, Word } from './data';
 import type { Lang } from './i18n';
 import { PAIRS } from './pairData';
 import { Item, shuffle } from './quiz';
-import { pinyin, show, Tx, tx } from './teach';
+import { show, Tx, tx, wordPinyin } from './teach';
 
 // Words that are often used together: 喝 + 水, transfer + money. Texts are in content/pairs/.
 
-/** s = the phrase, with the partner in [ ]. Chinese ones have spaces between the words. */
-export type Pair = { s: string; m: Tx };
+/** s = the phrase, with the partner in [ ]. Chinese ones have spaces between the words. r = readings that differ from the word list: 种 zhòng. */
+export type Pair = { s: string; m: Tx; r?: Record<string, string> };
 
 export const pairsOf = (w: Word): Pair[] => (Object.hasOwn(PAIRS, w.key) ? PAIRS[w.key] : []);
 /** The phrase in three parts: before the partner, the partner, after it. */
 export const pairParts = (c: Course, p: Pair) => p.s.split(/[[\]]/).map((x) => show(c, x));
 export const pairText = (c: Course, p: Pair) => pairParts(c, p).join('');
-export const pairPinyin = (p: Pair) => pinyin(p.s.replace(/[[\]]/g, '')).toLowerCase();
+export const pairPinyin = (p: Pair) => p.s.replace(/[[\]]/g, '').split(' ').map((w, i, all) => p.r?.[w] ?? wordPinyin(w, all[i + 1])).join(' ');
 export const pairMeaning = (p: Pair, lang: Lang) => tx(p.m, lang);
 
 const slot = (p: Pair) => (p.s[0] === '[' ? 'start' : p.s.endsWith(']') ? 'end' : 'middle');

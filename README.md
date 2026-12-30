@@ -32,7 +32,7 @@ Progress is saved by lesson id. `src/lib/legacy.ts` keeps the lessons of the old
 
 In 20 moving pictures the bear acts out verbs of HSK 1. A lesson card shows the picture with the word; a quiz shows it only after the
 answer. `src/lib/actions.ts` says which word has which picture, `src/components/ActionPic.tsx` draws them in code, without files.
-For harder words it plays short films of 6 to 8 seconds (`src/components/BearFilms.tsx`): 犹豫, 后悔, 告别 and 逃跑.
+For harder words it plays short films of 6 to 8 seconds (`src/components/BearFilms.tsx` and `BearFilms2.tsx`, drawn with the bear and the motion helpers of `filmKit.tsx`): 犹豫, 后悔, 告别, 逃跑, 误会, 道歉, 排队, 浪费, 放弃, 害羞, 迷路, 失眠, 安慰, 拥抱, 冒险 and 吵架.
 The pictures have no text, so words of the English and Spanish courses can use them too: add their ids (`en:…`, see `key` in
 `src/lib/data.ts`) to the list.
 

@@ -2,839 +2,555 @@
 import type { Pair } from './pairs';
 
 export const PAIRS: Record<string, Pair[]> = {
- "喝": [
-  {
-   "s": "喝 [水]",
-   "m": [
-    "drink water",
-    "beber agua"
-   ],
-   "no": [
-    "面包",
-    "饺子",
-    "苹果"
-   ]
-  },
-  {
-   "s": "喝 [茶]",
-   "m": [
-    "drink tea",
-    "beber té"
-   ],
-   "no": [
-    "米饭",
-    "鸡蛋",
-    "包子"
-   ]
-  },
-  {
-   "s": "喝 [牛奶]",
-   "m": [
-    "drink milk",
-    "beber leche"
-   ],
-   "no": [
-    "面包",
-    "水果",
-    "饺子"
-   ]
-  }
- ],
- "水": [
-  {
-   "s": "[喝] 水",
-   "m": [
-    "drink water",
-    "beber agua"
-   ],
-   "no": [
-    "吃",
-    "穿",
-    "坐"
-   ]
-  },
-  {
-   "s": "[热] 水",
-   "m": [
-    "hot water",
-    "agua caliente"
-   ],
-   "no": [
-    "贵",
-    "忙",
-    "高兴"
-   ]
-  }
- ],
- "茶": [
-  {
-   "s": "[喝] 茶",
-   "m": [
-    "drink tea",
-    "beber té"
-   ],
-   "no": [
-    "吃",
-    "穿",
-    "读"
-   ]
-  },
-  {
-   "s": "[热] 茶",
-   "m": [
-    "hot tea",
-    "té caliente"
-   ],
-   "no": [
-    "贵",
-    "漂亮",
-    "高兴"
-   ]
-  }
- ],
- "牛奶": [
-  {
-   "s": "[喝] 牛奶",
-   "m": [
-    "drink milk",
-    "beber leche"
-   ],
-   "no": [
-    "吃",
-    "穿",
-    "坐"
-   ]
-  },
-  {
-   "s": "[买] 牛奶",
-   "m": [
-    "buy milk",
-    "comprar leche"
-   ],
-   "no": [
-    "穿",
-    "坐",
-    "听"
-   ]
-  }
- ],
- "水果": [
-  {
-   "s": "[吃] 水果",
-   "m": [
-    "eat fruit",
-    "comer fruta"
-   ],
-   "no": [
-    "喝",
-    "穿",
-    "读"
-   ]
-  },
-  {
-   "s": "[买] 水果",
-   "m": [
-    "buy fruit",
-    "comprar fruta"
-   ],
-   "no": [
-    "喝",
-    "坐",
-    "听"
-   ]
-  }
- ],
- "苹果": [
-  {
-   "s": "[吃] 苹果",
-   "m": [
-    "eat an apple",
-    "comer una manzana"
-   ],
-   "no": [
-    "喝",
-    "穿",
-    "听"
-   ]
-  },
-  {
-   "s": "一 [个] 苹果",
-   "m": [
-    "one apple",
-    "una manzana"
-   ],
-   "no": [
-    "本",
-    "件",
-    "只"
-   ]
-  }
- ],
- "鸡蛋": [
-  {
-   "s": "[吃] 鸡蛋",
-   "m": [
-    "eat eggs",
-    "comer huevos"
-   ],
-   "no": [
-    "喝",
-    "穿",
-    "坐"
-   ]
-  },
-  {
-   "s": "两 [个] 鸡蛋",
-   "m": [
-    "two eggs",
-    "dos huevos"
-   ],
-   "no": [
-    "本",
-    "件",
-    "只"
-   ]
-  }
- ],
- "面包": [
-  {
-   "s": "[吃] 面包",
-   "m": [
-    "eat bread",
-    "comer pan"
-   ],
-   "no": [
-    "喝",
-    "穿",
-    "读"
-   ]
-  },
-  {
-   "s": "[买] 面包",
-   "m": [
-    "buy bread",
-    "comprar pan"
-   ],
-   "no": [
-    "喝",
-    "坐",
-    "听"
-   ]
-  }
- ],
- "饺子": [
-  {
-   "s": "[吃] 饺子",
-   "m": [
-    "eat dumplings",
-    "comer jiaozi"
-   ],
-   "no": [
-    "喝",
-    "穿",
-    "读"
-   ]
-  },
-  {
-   "s": "[做] 饺子",
-   "m": [
-    "make dumplings",
-    "hacer jiaozi"
-   ],
-   "no": [
-    "喝",
-    "坐",
-    "听"
-   ]
-  }
- ],
- "包子": [
-  {
-   "s": "[吃] 包子",
-   "m": [
-    "eat steamed buns",
-    "comer bollos al vapor"
-   ],
-   "no": [
-    "喝",
-    "穿",
-    "听"
-   ]
-  },
-  {
-   "s": "[买] 包子",
-   "m": [
-    "buy steamed buns",
-    "comprar bollos al vapor"
-   ],
-   "no": [
-    "喝",
-    "坐",
-    "读"
-   ]
-  }
- ],
- "杯子": [
-  {
-   "s": "一 [个] 杯子",
-   "m": [
-    "one cup",
-    "una taza"
-   ],
-   "no": [
-    "本",
-    "件",
-    "只"
-   ]
-  },
-  {
-   "s": "[大] 杯子",
-   "m": [
-    "a big cup",
-    "una taza grande"
-   ],
-   "no": [
-    "高兴",
-    "好吃",
-    "冷"
-   ]
-  }
- ],
- "en:pink": [
-  {
-   "s": "a pink [flower]",
-   "m": [
-    "一朵粉色的花"
-   ],
-   "no": [
-    "truth",
-    "coast",
-    "idea"
-   ]
-  },
-  {
-   "s": "a pink [shirt]",
-   "m": [
-    "一件粉色的衬衫"
-   ],
-   "no": [
-    "problem",
-    "story",
-    "city"
-   ]
-  },
-  {
-   "s": "a pink [pig]",
-   "m": [
-    "一只粉色的猪"
-   ],
-   "no": [
-    "song",
-    "question",
-    "river"
-   ]
-  }
- ],
- "en:transfer": [
-  {
-   "s": "transfer [money]",
-   "m": [
-    "转账"
-   ],
-   "no": [
-    "rain",
-    "weather",
-    "height"
-   ]
-  },
-  {
-   "s": "transfer to another [school]",
-   "m": [
-    "转学"
-   ],
-   "no": [
-    "apple",
-    "colour",
-    "song"
-   ]
-  },
-  {
-   "s": "transfer to another [train]",
-   "m": [
-    "换乘另一趟火车"
-   ],
-   "no": [
-    "flower",
-    "shirt",
-    "egg"
-   ]
-  }
- ],
- "en:suspend": [
-  {
-   "s": "suspend the [match]",
-   "m": [
-    "暂停比赛"
-   ],
-   "no": [
-    "apple",
-    "river",
-    "shirt"
-   ]
-  },
-  {
-   "s": "suspend a [student]",
-   "m": [
-    "让学生停学"
-   ],
-   "no": [
-    "cup",
-    "flower",
-    "shoe"
-   ]
-  }
- ],
- "en:portion": [
-  {
-   "s": "a [large] portion",
-   "m": [
-    "一大份"
-   ],
-   "no": [
-    "hungry",
-    "tall",
-    "angry"
-   ]
-  },
-  {
-   "s": "a portion of [rice]",
-   "m": [
-    "一份米饭"
-   ],
-   "no": [
-    "music",
-    "time",
-    "rain"
-   ]
-  }
- ],
- "en:hygienic": [
-  {
-   "s": "a hygienic [kitchen]",
-   "m": [
-    "卫生的厨房"
-   ],
-   "no": [
-    "song",
-    "story",
-    "idea"
-   ]
-  },
-  {
-   "s": "hygienic [conditions]",
-   "m": [
-    "卫生条件"
-   ],
-   "no": [
-    "songs",
-    "stories",
-    "ideas"
-   ]
-  }
- ],
- "en:defeat": [
-  {
-   "s": "defeat the [enemy]",
-   "m": [
-    "打败敌人"
-   ],
-   "no": [
-    "weather",
-    "kitchen",
-    "music"
-   ]
-  },
-  {
-   "s": "defeat the other [team]",
-   "m": [
-    "打败另一个队"
-   ],
-   "no": [
-    "chair",
-    "cup",
-    "shirt"
-   ]
-  }
- ],
- "en:embassy": [
-  {
-   "s": "[contact] the embassy",
-   "m": [
-    "联系大使馆"
-   ],
-   "no": [
-    "drink",
-    "wear",
-    "cook"
-   ]
-  },
-  {
-   "s": "[visit] the embassy",
-   "m": [
-    "去大使馆"
-   ],
-   "no": [
-    "eat",
-    "wear",
-    "sing"
-   ]
-  }
- ],
- "en:process": [
-  {
-   "s": "a [long] process",
-   "m": [
-    "漫长的过程"
-   ],
-   "no": [
-    "hungry",
-    "pink",
-    "angry"
-   ]
-  },
-  {
-   "s": "the [learning] process",
-   "m": [
-    "学习过程"
-   ],
-   "no": [
-    "raining",
-    "hungry",
-    "pink"
-   ]
-  }
- ],
- "en:hang": [
-  {
-   "s": "hang a [picture]",
-   "m": [
-    "挂画"
-   ],
-   "no": [
-    "song",
-    "story",
-    "river"
-   ]
-  },
-  {
-   "s": "hang up your [coat]",
-   "m": [
-    "把大衣挂起来"
-   ],
-   "no": [
-    "rice",
-    "soup",
-    "music"
-   ]
-  }
- ],
- "en:content": [
-  {
-   "s": "[online] content",
-   "m": [
-    "网上的内容"
-   ],
-   "no": [
-    "hungry",
-    "tall",
-    "thirsty"
-   ]
-  },
-  {
-   "s": "the content of the [book]",
-   "m": [
-    "书的内容"
-   ],
-   "no": [
-    "weather",
-    "colour",
-    "rain"
-   ]
-  }
- ],
- "en:cough": [
-  {
-   "s": "a [bad] cough",
-   "m": [
-    "咳得很厉害"
-   ],
-   "no": [
-    "tall",
-    "pink",
-    "hungry"
-   ]
-  },
-  {
-   "s": "cough all [night]",
-   "m": [
-    "咳了一整夜"
-   ],
-   "no": [
-    "house",
-    "table",
-    "street"
-   ]
-  }
- ],
- "es:rojo": [
-  {
-   "s": "una [camisa] roja",
-   "m": [
-    "一件红衬衫"
-   ],
-   "no": [
-    "vestido",
-    "coche",
-    "zapato"
-   ]
-  },
-  {
-   "s": "una [manzana] roja",
-   "m": [
-    "一个红苹果"
-   ],
-   "no": [
-    "libro",
-    "coche",
-    "vestido"
-   ]
-  }
- ],
- "es:azul": [
-  {
-   "s": "el [cielo] azul",
-   "m": [
-    "蓝天"
-   ],
-   "no": [
-    "casa",
-    "camisa",
-    "mesa"
-   ]
-  },
-  {
-   "s": "una [camisa] azul",
-   "m": [
-    "一件蓝衬衫"
-   ],
-   "no": [
-    "coche",
-    "vestido",
-    "libro"
-   ]
-  }
- ],
- "es:verde": [
-  {
-   "s": "el [té] verde",
-   "m": [
-    "绿茶"
-   ],
-   "no": [
-    "manzana",
-    "verdura",
-    "casa"
-   ]
-  },
-  {
-   "s": "una [manzana] verde",
-   "m": [
-    "一个青苹果"
-   ],
-   "no": [
-    "té",
-    "coche",
-    "libro"
-   ]
-  }
- ],
- "es:negro": [
-  {
-   "s": "un [gato] negro",
-   "m": [
-    "一只黑猫"
-   ],
-   "no": [
-    "camisa",
-    "casa",
-    "mesa"
-   ]
-  },
-  {
-   "s": "una [camisa] negra",
-   "m": [
-    "一件黑衬衫"
-   ],
-   "no": [
-    "gato",
-    "coche",
-    "vestido"
-   ]
-  }
- ],
- "es:blanco": [
-  {
-   "s": "el [vino] blanco",
-   "m": [
-    "白葡萄酒"
-   ],
-   "no": [
-    "leche",
-    "camisa",
-    "casa"
-   ]
-  },
-  {
-   "s": "una [casa] blanca",
-   "m": [
-    "一座白房子"
-   ],
-   "no": [
-    "coche",
-    "gato",
-    "vestido"
-   ]
-  }
- ],
- "es:grande": [
-  {
-   "s": "una [ciudad] grande",
-   "m": [
-    "一座大城市"
-   ],
-   "no": [
-    "piso",
-    "coche",
-    "libro"
-   ]
-  },
-  {
-   "s": "una [familia] grande",
-   "m": [
-    "一个大家庭"
-   ],
-   "no": [
-    "hermano",
-    "amigo",
-    "piso"
-   ]
-  }
- ],
- "es:pequeño": [
-  {
-   "s": "un [piso] pequeño",
-   "m": [
-    "一套小公寓"
-   ],
-   "no": [
-    "casa",
-    "ciudad",
-    "mesa"
-   ]
-  },
-  {
-   "s": "una [casa] pequeña",
-   "m": [
-    "一座小房子"
-   ],
-   "no": [
-    "piso",
-    "coche",
-    "gato"
-   ]
-  }
- ],
- "es:bueno": [
-  {
-   "s": "un buen [amigo]",
-   "m": [
-    "一个好朋友"
-   ],
-   "no": [
-    "familia",
-    "idea",
-    "comida"
-   ]
-  },
-  {
-   "s": "una buena [idea]",
-   "m": [
-    "一个好主意"
-   ],
-   "no": [
-    "libro",
-    "amigo",
-    "coche"
-   ]
-  }
- ],
- "es:malo": [
-  {
-   "s": "una mala [idea]",
-   "m": [
-    "一个坏主意"
-   ],
-   "no": [
-    "libro",
-    "amigo",
-    "día"
-   ]
-  },
-  {
-   "s": "un mal [día]",
-   "m": [
-    "糟糕的一天"
-   ],
-   "no": [
-    "idea",
-    "comida",
-    "semana"
-   ]
-  }
- ],
- "es:nuevo": [
-  {
-   "s": "un [coche] nuevo",
-   "m": [
-    "一辆新车"
-   ],
-   "no": [
-    "casa",
-    "camisa",
-    "ciudad"
-   ]
-  },
-  {
-   "s": "una [casa] nueva",
-   "m": [
-    "一座新房子"
-   ],
-   "no": [
-    "coche",
-    "trabajo",
-    "libro"
-   ]
-  },
-  {
-   "s": "un [trabajo] nuevo",
-   "m": [
-    "一份新工作"
-   ],
-   "no": [
-    "casa",
-    "camisa",
-    "ciudad"
-   ]
-  }
- ]
+"好":[{"s":"[很] 好","m":["very good","muy bien"]},{"s":"好 [朋友]","m":["good friend","buen amigo"]}],
+"是":[{"s":"是 [学生]","m":["to be a student","ser estudiante"]},{"s":"[不] 是","m":["is not","no es"]}],
+"叫":[{"s":"叫 [什么] 名字","m":["what is (your) name","cómo se llama"]}],
+"名字":[{"s":"[什么] 名字","m":["what name","qué nombre"]},{"s":"[写] 名字","m":["to write a name","escribir un nombre"]}],
+"再见":[{"s":"[说] 再见","m":["to say goodbye","decir adiós"]}],
+"谢谢":[{"s":"[说] 谢谢","m":["to say thank you","dar las gracias"]},{"s":"谢谢 [老师]","m":["thank you, teacher","gracias, profesor"]}],
+"对不起":[{"s":"[说] 对不起","m":["to say sorry","pedir perdón"]}],
+"请":[{"s":"请 [坐]","m":["please sit down","siéntese, por favor"]},{"s":"请 [喝] 茶","m":["please have some tea","tome té, por favor"]}],
+"问":[{"s":"问 [老师]","m":["to ask the teacher","preguntar al profesor"]},{"s":"问 [问题]","m":["to ask a question","hacer una pregunta"]}],
+"高兴":[{"s":"[很] 高兴","m":["very happy","muy contento"]},{"s":"认识 你 很 [高兴]","m":["nice to meet you","encantado de conocerte"]}],
+"大家":[{"s":"大家 [好]","m":["hello everyone","hola a todos"]}],
+"人":[{"s":"[中国] 人","m":["Chinese person","persona china"]},{"s":"[三] 个 人","m":["three people","tres personas"]}],
+"朋友":[{"s":"[好] 朋友","m":["good friend","buen amigo"]},{"s":"[找] 朋友","m":["to look for a friend","buscar a un amigo"]}],
+"小朋友":[{"s":"[三] 个 小朋友","m":["three children","tres niños"]}],
+"男":[{"s":"男 [同学]","m":["male classmate","compañero de clase"]},{"s":"男 [老师]","m":["male teacher","profesor"]}],
+"女":[{"s":"女 [同学]","m":["female classmate","compañera de clase"]},{"s":"女 [医生]","m":["female doctor","médica"]}],
+"家":[{"s":"[回] 家","m":["to go home","volver a casa"]},{"s":"[在] 家","m":["at home","en casa"]}],
+"家人":[{"s":"[我] 家人","m":["my family","mi familia"]},{"s":"[爱] 家人","m":["to love one's family","querer a la familia"]}],
+"爸爸":[{"s":"[我] 爸爸","m":["my dad","mi papá"]}],
+"妈妈":[{"s":"[爱] 妈妈","m":["to love mom","querer a mamá"]}],
+"孩子":[{"s":"[小] 孩子","m":["small child","niño pequeño"]},{"s":"[爱] 孩子","m":["to love children","querer a los niños"]}],
+"半":[{"s":"半 [个] 小时","m":["half an hour","media hora"]},{"s":"半 [年]","m":["half a year","medio año"]}],
+"两":[{"s":"两 [个] 人","m":["two people","dos personas"]},{"s":"两 [本] 书","m":["two books","dos libros"]}],
+"几":[{"s":"几 [个] 人","m":["how many people","cuántas personas"]},{"s":"几 [点]","m":["what time","qué hora"]}],
+"多少":[{"s":"多少 [钱]","m":["how much money","cuánto dinero"]},{"s":"多少 [人]","m":["how many people","cuánta gente"]}],
+"第":[{"s":"第 [一] 天","m":["the first day","el primer día"]}],
+"个":[{"s":"一 个 [人]","m":["one person","una persona"]},{"s":"一 个 [苹果]","m":["one apple","una manzana"]}],
+"岁":[{"s":"[八] 岁","m":["eight years old","ocho años"]},{"s":"[几] 岁","m":["how old (a child)","cuántos años"]}],
+"口":[{"s":"三 口 [人]","m":["a family of three","una familia de tres"]}],
+"这个":[{"s":"这个 [人]","m":["this person","esta persona"]},{"s":"这个 [字]","m":["this character","este carácter"]}],
+"那个":[{"s":"那个 [学校]","m":["that school","esa escuela"]}],
+"哪个":[{"s":"哪个 [学校]","m":["which school","qué escuela"]}],
+"这些":[{"s":"这些 [东西]","m":["these things","estas cosas"]}],
+"那些":[{"s":"那些 [书]","m":["those books","esos libros"]}],
+"在":[{"s":"在 [家]","m":["at home","en casa"]},{"s":"在 [学校]","m":["at school","en la escuela"]}],
+"上":[{"s":"[桌子] 上","m":["on the table","sobre la mesa"]},{"s":"上 [车]","m":["to get on (a vehicle)","subir al coche"]}],
+"下":[{"s":"[椅子] 下","m":["under the chair","debajo de la silla"]},{"s":"下 [车]","m":["to get off (a vehicle)","bajar del coche"]}],
+"里":[{"s":"[房间] 里","m":["in the room","en la habitación"]},{"s":"[杯子] 里","m":["in the cup","en la taza"]}],
+"外边":[{"s":"[学校] 外边","m":["outside the school","fuera de la escuela"]}],
+"来":[{"s":"来 [中国]","m":["to come to China","venir a China"]},{"s":"来 [我] 家","m":["to come to my home","venir a mi casa"]}],
+"去":[{"s":"去 [学校]","m":["to go to school","ir a la escuela"]},{"s":"去 [商店]","m":["to go to the shop","ir a la tienda"]}],
+"回":[{"s":"回 [家]","m":["to go home","volver a casa"]},{"s":"回 [国]","m":["to return to one's country","volver a su país"]}],
+"没有":[{"s":"没有 [钱]","m":["to have no money","no tener dinero"]},{"s":"没有 [时间]","m":["to have no time","no tener tiempo"]}],
+"有":[{"s":"有 [时间]","m":["to have time","tener tiempo"]},{"s":"有 [事]","m":["to be busy with something","tener algo que hacer"]}],
+"今天":[{"s":"今天 [上午]","m":["this morning","esta mañana"]},{"s":"今天 [晚上]","m":["tonight","esta noche"]}],
+"明天":[{"s":"明天 [见]","m":["see you tomorrow","hasta mañana"]},{"s":"明天 [早上]","m":["tomorrow morning","mañana por la mañana"]}],
+"昨天":[{"s":"昨天 [晚上]","m":["last night","anoche"]}],
+"天":[{"s":"[三] 天","m":["three days","tres días"]}],
+"年":[{"s":"[两] 年","m":["two years","dos años"]},{"s":"[一] 年","m":["one year","un año"]}],
+"月":[{"s":"[一] 个 月","m":["one month","un mes"]},{"s":"[八] 月","m":["August","agosto"]}],
+"号":[{"s":"[几] 号","m":["what date","qué día del mes"]},{"s":"[十] 号","m":["the tenth (of the month)","el día diez"]}],
+"点":[{"s":"[三] 点","m":["three o'clock","las tres"]},{"s":"[几] 点","m":["what time","qué hora"]}],
+"分":[{"s":"三 点 十 [分]","m":["ten past three","las tres y diez"]}],
+"分钟":[{"s":"[五] 分钟","m":["five minutes","cinco minutos"]},{"s":"[几] 分钟","m":["a few minutes","unos minutos"]}],
+"小时":[{"s":"[两] 个 小时","m":["two hours","dos horas"]},{"s":"[半] 个 小时","m":["half an hour","media hora"]}],
+"时间":[{"s":"[有] 时间","m":["to have time","tener tiempo"]},{"s":"[没有] 时间","m":["to have no time","no tener tiempo"]}],
+"时候":[{"s":"[什么] 时候","m":["when","cuándo"]},{"s":"[上课] 的 时候","m":["during class","durante la clase"]}],
+"星期":[{"s":"[一] 个 星期","m":["one week","una semana"]},{"s":"星期 [三]","m":["Wednesday","miércoles"]}],
+"早上":[{"s":"早上 [好]","m":["good morning","buenos días"]},{"s":"[明天] 早上","m":["tomorrow morning","mañana por la mañana"]}],
+"上午":[{"s":"[今天] 上午","m":["this morning","esta mañana"]}],
+"中午":[{"s":"中午 [休息]","m":["to rest at noon","descansar a mediodía"]}],
+"下午":[{"s":"下午 [好]","m":["good afternoon","buenas tardes"]},{"s":"下午 [三] 点","m":["three in the afternoon","las tres de la tarde"]}],
+"晚上":[{"s":"晚上 [好]","m":["good evening","buenas noches"]},{"s":"[昨天] 晚上","m":["last night","anoche"]}],
+"早":[{"s":"[很] 早","m":["very early","muy temprano"]},{"s":"早 [睡]","m":["to go to bed early","acostarse temprano"]}],
+"晚":[{"s":"[太] 晚","m":["too late","demasiado tarde"]},{"s":"晚 [睡]","m":["to go to bed late","acostarse tarde"]}],
+"起床":[{"s":"[七] 点 起床","m":["to get up at seven","levantarse a las siete"]},{"s":"[早] 起床","m":["to get up early","levantarse temprano"]}],
+"睡觉":[{"s":"[想] 睡觉","m":["to feel sleepy","tener ganas de dormir"]},{"s":"[十] 点 睡觉","m":["to go to bed at ten","acostarse a las diez"]}],
+"睡":[{"s":"睡 [八] 个 小时","m":["to sleep eight hours","dormir ocho horas"]}],
+"吃":[{"s":"吃 [饭]","m":["to have a meal","comer"]},{"s":"吃 [苹果]","m":["to eat an apple","comer una manzana"]},{"s":"吃 [面条儿]","m":["to eat noodles","comer fideos"]}],
+"饭":[{"s":"[吃] 饭","m":["to have a meal","comer"]},{"s":"[做] 饭","m":["to cook","cocinar"]}],
+"早饭":[{"s":"[吃] 早饭","m":["to have breakfast","desayunar"]},{"s":"[做] 早饭","m":["to make breakfast","preparar el desayuno"]}],
+"午饭":[{"s":"[吃] 午饭","m":["to have lunch","almorzar"]}],
+"晚饭":[{"s":"[吃] 晚饭","m":["to have dinner","cenar"]},{"s":"[做] 晚饭","m":["to make dinner","preparar la cena"]}],
+"做饭":[{"s":"[会] 做饭","m":["can cook","saber cocinar"]},{"s":"[在] 家 做饭","m":["to cook at home","cocinar en casa"]}],
+"菜":[{"s":"[中国] 菜","m":["Chinese food","comida china"]},{"s":"[做] 菜","m":["to cook dishes","preparar platos"]},{"s":"[买] 菜","m":["to buy vegetables","comprar verdura"]}],
+"好吃":[{"s":"[很] 好吃","m":["very tasty","muy rico"]},{"s":"好吃 的 [菜]","m":["a tasty dish","un plato rico"]}],
+"米饭":[{"s":"[吃] 米饭","m":["to eat rice","comer arroz"]},{"s":"[做] 米饭","m":["to cook rice","hacer arroz"]}],
+"面条儿":[{"s":"[吃] 面条儿","m":["to eat noodles","comer fideos"]},{"s":"[做] 面条儿","m":["to make noodles","hacer fideos"]}],
+"买":[{"s":"买 [东西]","m":["to go shopping","comprar cosas"]},{"s":"买 [衣服]","m":["to buy clothes","comprar ropa"]},{"s":"买 [书]","m":["to buy books","comprar libros"]}],
+"卖":[{"s":"卖 [水果]","m":["to sell fruit","vender fruta"]},{"s":"卖 [衣服]","m":["to sell clothes","vender ropa"]}],
+"钱":[{"s":"[多少] 钱","m":["how much money","cuánto dinero"]},{"s":"[有] 钱","m":["to have money","tener dinero"]}],
+"块":[{"s":"[十] 块 钱","m":["ten yuan","diez yuanes"]}],
+"贵":[{"s":"[太] 贵","m":["too expensive","demasiado caro"]},{"s":"[不] 贵","m":["not expensive","no es caro"]}],
+"便宜":[{"s":"[很] 便宜","m":["very cheap","muy barato"]},{"s":"便宜 的 [衣服]","m":["cheap clothes","ropa barata"]}],
+"东西":[{"s":"[买] 东西","m":["to go shopping","comprar cosas"]},{"s":"[吃] 东西","m":["to eat something","comer algo"]}],
+"商店":[{"s":"[去] 商店","m":["to go to the shop","ir a la tienda"]},{"s":"[小] 商店","m":["a small shop","una tienda pequeña"]}],
+"店":[{"s":"[书] 店","m":["bookshop","librería"]}],
+"超市":[{"s":"[去] 超市","m":["to go to the supermarket","ir al supermercado"]},{"s":"[大] 超市","m":["a big supermarket","un supermercado grande"]}],
+"衣服":[{"s":"[穿] 衣服","m":["to put on clothes","ponerse ropa"]},{"s":"[买] 衣服","m":["to buy clothes","comprar ropa"]},{"s":"[新] 衣服","m":["new clothes","ropa nueva"]}],
+"穿":[{"s":"穿 [衣服]","m":["to put on clothes","ponerse ropa"]},{"s":"穿 [什么]","m":["what to wear","qué ponerse"]}],
+"件":[{"s":"一 件 [衣服]","m":["a piece of clothing","una prenda"]},{"s":"一 件 [事]","m":["a matter","un asunto"]}],
+"本":[{"s":"一 本 [书]","m":["a book","un libro"]}],
+"只":[{"s":"一 只 [猫]","m":["a cat","un gato"]},{"s":"两 只 [狗]","m":["two dogs","dos perros"]}],
+"一些":[{"s":"一些 [水果]","m":["some fruit","algo de fruta"]},{"s":"一些 [人]","m":["some people","algunas personas"]}],
+"一点儿":[{"s":"一点儿 [水]","m":["a little water","un poco de agua"]},{"s":"[会] 一点儿 中文","m":["to know a little Chinese","saber un poco de chino"]}],
+"有点儿":[{"s":"有点儿 [冷]","m":["a bit cold","algo de frío"]},{"s":"有点儿 [贵]","m":["a bit expensive","algo caro"]}],
+"学校":[{"s":"[去] 学校","m":["to go to school","ir a la escuela"]},{"s":"[在] 学校","m":["at school","en la escuela"]}],
+"学生":[{"s":"[中学] 学生","m":["secondary school student","estudiante de secundaria"]},{"s":"[好] 学生","m":["good student","buen estudiante"]}],
+"老师":[{"s":"[中文] 老师","m":["Chinese teacher","profesor de chino"]},{"s":"[问] 老师","m":["to ask the teacher","preguntar al profesor"]}],
+"同学":[{"s":"[女] 同学","m":["female classmate","compañera de clase"]},{"s":"[新] 同学","m":["new classmate","compañero nuevo"]}],
+"小学":[{"s":"[上] 小学","m":["to go to primary school","ir a primaria"]}],
+"中学":[{"s":"[上] 中学","m":["to go to secondary school","ir a secundaria"]}],
+"大学":[{"s":"[上] 大学","m":["to go to university","ir a la universidad"]},{"s":"大学 [老师]","m":["university teacher","profesor de universidad"]}],
+"课":[{"s":"[上] 课","m":["to have class","tener clase"]},{"s":"[中文] 课","m":["Chinese class","clase de chino"]}],
+"上课":[{"s":"[八] 点 上课","m":["class starts at eight","la clase empieza a las ocho"]},{"s":"[在] 学校 上课","m":["to have class at school","tener clase en la escuela"]}],
+"下课":[{"s":"[几] 点 下课","m":["when does class end","a qué hora termina la clase"]}],
+"学":[{"s":"学 [中文]","m":["to learn Chinese","aprender chino"]},{"s":"学 [开车]","m":["to learn to drive","aprender a conducir"]}],
+"学习":[{"s":"学习 [汉语]","m":["to study Chinese","estudiar chino"]},{"s":"[喜欢] 学习","m":["to like studying","gustarle estudiar"]}],
+"读":[{"s":"读 [书]","m":["to read a book","leer un libro"]},{"s":"读 [汉字]","m":["to read characters","leer caracteres"]}],
+"书":[{"s":"[看] 书","m":["to read a book","leer un libro"]},{"s":"[买] 书","m":["to buy books","comprar libros"]},{"s":"[一] 本 书","m":["one book","un libro"]}],
+"书店":[{"s":"[去] 书店","m":["to go to the bookshop","ir a la librería"]}],
+"中国":[{"s":"[去] 中国","m":["to go to China","ir a China"]},{"s":"中国 [朋友]","m":["Chinese friend","amigo chino"]}],
+"中文":[{"s":"[说] 中文","m":["to speak Chinese","hablar chino"]},{"s":"[学] 中文","m":["to learn Chinese","aprender chino"]},{"s":"中文 [书]","m":["Chinese book","libro en chino"]}],
+"汉语":[{"s":"[学习] 汉语","m":["to study Chinese","estudiar chino"]},{"s":"汉语 [老师]","m":["Chinese teacher","profesor de chino"]}],
+"汉字":[{"s":"[写] 汉字","m":["to write characters","escribir caracteres"]},{"s":"[认识] 汉字","m":["to know characters","conocer caracteres"]}],
+"国":[{"s":"[哪] 国","m":["which country","qué país"]},{"s":"[回] 国","m":["to return to one's country","volver a su país"]}],
+"字":[{"s":"[写] 字","m":["to write","escribir caracteres"]},{"s":"[这个] 字","m":["this character","este carácter"]}],
+"写":[{"s":"写 [字]","m":["to write characters","escribir caracteres"]},{"s":"写 [名字]","m":["to write a name","escribir un nombre"]}],
+"说":[{"s":"说 [汉语]","m":["to speak Chinese","hablar chino"]},{"s":"说 [什么]","m":["to say what","decir qué"]}],
+"说话":[{"s":"[和] 朋友 说话","m":["to talk with a friend","hablar con un amigo"]},{"s":"[爱] 说话","m":["to be talkative","ser hablador"]}],
+"听":[{"s":"听 [歌]","m":["to listen to songs","escuchar canciones"]},{"s":"听 [老师] 说","m":["to listen to the teacher","escuchar al profesor"]}],
+"听见":[{"s":"[没有] 听见","m":["did not hear","no oír"]}],
+"工作":[{"s":"[找] 工作","m":["to look for a job","buscar trabajo"]},{"s":"[新] 工作","m":["new job","trabajo nuevo"]},{"s":"工作 很 [忙]","m":["busy at work","muy ocupado en el trabajo"]}],
+"公司":[{"s":"[大] 公司","m":["big company","empresa grande"]},{"s":"[在] 公司 上班","m":["to work at a company","trabajar en una empresa"]}],
+"上班":[{"s":"[去] 上班","m":["to go to work","ir a trabajar"]},{"s":"[九] 点 上班","m":["to start work at nine","empezar a trabajar a las nueve"]}],
+"下班":[{"s":"[六] 点 下班","m":["to finish work at six","salir del trabajo a las seis"]}],
+"忙":[{"s":"[很] 忙","m":["very busy","muy ocupado"]},{"s":"[不] 忙","m":["not busy","no estar ocupado"]}],
+"休息":[{"s":"休息 [一下]","m":["to rest a moment","descansar un momento"]},{"s":"[在] 家 休息","m":["to rest at home","descansar en casa"]}],
+"事":[{"s":"[有] 事","m":["to be busy with something","tener algo que hacer"]},{"s":"[什么] 事","m":["what matter","qué asunto"]}],
+"问题":[{"s":"[问] 问题","m":["to ask a question","hacer una pregunta"]},{"s":"[有] 问题","m":["to have a question","tener una pregunta"]},{"s":"[没有] 问题","m":["no problem","no hay problema"]}],
+"给":[{"s":"给 [朋友] 打电话","m":["to call a friend","llamar a un amigo"]},{"s":"给 [我] 钱","m":["to give me money","darme dinero"]}],
+"找":[{"s":"找 [工作]","m":["to look for a job","buscar trabajo"]},{"s":"找 [手机]","m":["to look for the phone","buscar el móvil"]}],
+"医生":[{"s":"[看] 医生","m":["to see a doctor","ir al médico"]},{"s":"[女] 医生","m":["female doctor","médica"]}],
+"医院":[{"s":"[去] 医院","m":["to go to the hospital","ir al hospital"]},{"s":"[在] 医院 工作","m":["to work in a hospital","trabajar en un hospital"]}],
+"病":[{"s":"[看] 病","m":["to see a doctor","ir al médico"]}],
+"看病":[{"s":"[去] 医院 看病","m":["to see a doctor at the hospital","ir al médico al hospital"]}],
+"看":[{"s":"看 [书]","m":["to read a book","leer un libro"]},{"s":"看 [电视]","m":["to watch TV","ver la televisión"]},{"s":"看 [电影]","m":["to watch a film","ver una película"]}],
+"看见":[{"s":"看见 [他]","m":["to see him","verlo"]},{"s":"[没有] 看见","m":["did not see","no ver"]}],
+"见":[{"s":"见 [朋友]","m":["to meet a friend","ver a un amigo"]},{"s":"[明天] 见","m":["see you tomorrow","hasta mañana"]}],
+"觉得":[{"s":"觉得 [冷]","m":["to feel cold","tener frío"]},{"s":"觉得 [怎么样]","m":["what (do you) think","qué te parece"]}],
+"一下":[{"s":"[看] 一下","m":["to have a look","echar un vistazo"]},{"s":"[休息] 一下","m":["to rest a moment","descansar un momento"]}],
+"车":[{"s":"[开] 车","m":["to drive","conducir"]},{"s":"[坐] 车","m":["to go by car","ir en coche"]},{"s":"[买] 车","m":["to buy a car","comprar un coche"]}],
+"开":[{"s":"开 [车]","m":["to drive","conducir"]},{"s":"开 [电视]","m":["to turn on the TV","encender la televisión"]}],
+"开车":[{"s":"[会] 开车","m":["can drive","saber conducir"]},{"s":"开车 [去] 公司","m":["to drive to work","ir en coche al trabajo"]}],
+"出租车":[{"s":"[坐] 出租车","m":["to take a taxi","ir en taxi"]}],
+"火车":[{"s":"[坐] 火车","m":["to take the train","ir en tren"]}],
+"飞机":[{"s":"[坐] 飞机","m":["to go by plane","ir en avión"]}],
+"坐":[{"s":"坐 [飞机]","m":["to go by plane","ir en avión"]},{"s":"坐 [火车]","m":["to take the train","ir en tren"]},{"s":"坐 在 [椅子] 上","m":["to sit on a chair","sentarse en una silla"]}],
+"到":[{"s":"到 [家]","m":["to arrive home","llegar a casa"]},{"s":"到 [学校]","m":["to arrive at school","llegar a la escuela"]}],
+"住":[{"s":"住 在 [中国]","m":["to live in China","vivir en China"]},{"s":"住 在 [学校]","m":["to live at school","vivir en la escuela"]}],
+"房间":[{"s":"[大] 房间","m":["big room","habitación grande"]},{"s":"[我] 的 房间","m":["my room","mi habitación"]}],
+"桌子":[{"s":"桌子 [上]","m":["on the table","sobre la mesa"]},{"s":"[大] 桌子","m":["big table","mesa grande"]}],
+"椅子":[{"s":"[坐] 在 椅子 上","m":["to sit on a chair","sentarse en una silla"]},{"s":"[一些] 椅子","m":["some chairs","algunas sillas"]}],
+"电视":[{"s":"[看] 电视","m":["to watch TV","ver la televisión"]},{"s":"[新] 电视","m":["new TV","televisión nueva"]}],
+"电脑":[{"s":"[买] 电脑","m":["to buy a computer","comprar un ordenador"]},{"s":"[新] 电脑","m":["new computer","ordenador nuevo"]}],
+"电话":[{"s":"[你] 的 电话","m":["your phone number","tu número de teléfono"]}],
+"打电话":[{"s":"[给] 妈妈 打电话","m":["to call mom","llamar a mamá"]}],
+"手机":[{"s":"[看] 手机","m":["to look at the phone","mirar el móvil"]},{"s":"[新] 手机","m":["new phone","móvil nuevo"]}],
+"猫":[{"s":"[一] 只 猫","m":["a cat","un gato"]},{"s":"[小] 猫","m":["kitten","gatito"]}],
+"狗":[{"s":"[大] 狗","m":["big dog","perro grande"]},{"s":"[两] 只 狗","m":["two dogs","dos perros"]}],
+"玩":[{"s":"玩 [手机]","m":["to play on the phone","jugar con el móvil"]},{"s":"[去] 朋友 家 玩","m":["to go to a friend's to have fun","ir a casa de un amigo a divertirse"]}],
+"电影":[{"s":"[看] 电影","m":["to watch a film","ver una película"]},{"s":"[中国] 电影","m":["Chinese film","película china"]}],
+"电影院":[{"s":"[去] 电影院","m":["to go to the cinema","ir al cine"]}],
+"唱":[{"s":"唱 [歌]","m":["to sing a song","cantar una canción"]}],
+"歌":[{"s":"[唱] 歌","m":["to sing a song","cantar una canción"]},{"s":"[听] 歌","m":["to listen to songs","escuchar canciones"]},{"s":"[中文] 歌","m":["Chinese song","canción china"]}],
+"好听":[{"s":"好听 的 [歌]","m":["a nice song","una canción bonita"]},{"s":"[很] 好听","m":["sounds very nice","suena muy bien"]}],
+"好看":[{"s":"好看 的 [衣服]","m":["nice clothes","ropa bonita"]},{"s":"好看 的 [电影]","m":["a good film","una buena película"]}],
+"好玩儿":[{"s":"[很] 好玩儿","m":["great fun","muy divertido"]}],
+"喜欢":[{"s":"喜欢 [唱] 歌","m":["to like singing","gustarle cantar"]},{"s":"喜欢 [你]","m":["to like you","gustarle tú"]}],
+"爱":[{"s":"爱 [家人]","m":["to love one's family","querer a la familia"]},{"s":"爱 [吃] 水果","m":["to love eating fruit","encantarle comer fruta"]}],
+"天气":[{"s":"天气 [很] 好","m":["the weather is very good","hace muy buen tiempo"]},{"s":"天气 [冷]","m":["cold weather","tiempo frío"]}],
+"冷":[{"s":"[很] 冷","m":["very cold","mucho frío"]},{"s":"冷 [水]","m":["cold water","agua fría"]}],
+"热":[{"s":"热 [水]","m":["hot water","agua caliente"]},{"s":"[太] 热","m":["too hot","demasiado calor"]}],
+"雨":[{"s":"[下] 雨","m":["to rain","llover"]},{"s":"[大] 雨","m":["heavy rain","lluvia fuerte"]}],
+"下雨":[{"s":"[明天] 下雨","m":["rain tomorrow","mañana llueve"]}],
+"雪":[{"s":"[下] 雪","m":["to snow","nevar"]},{"s":"[大] 雪","m":["heavy snow","gran nevada"]}],
+"大":[{"s":"大 [房间]","m":["big room","habitación grande"]},{"s":"大 [雨]","m":["heavy rain","lluvia fuerte"]}],
+"小":[{"s":"小 [狗]","m":["puppy","perrito"]},{"s":"小 [商店]","m":["a small shop","una tienda pequeña"]}],
+"多":[{"s":"[很] 多 人","m":["many people","mucha gente"]},{"s":"[太] 多","m":["too many","demasiado"]}],
+"少":[{"s":"[很] 少","m":["very few","muy poco"]},{"s":"少 [吃]","m":["to eat less","comer menos"]}],
+"新":[{"s":"新 [手机]","m":["new phone","móvil nuevo"]},{"s":"新 [衣服]","m":["new clothes","ropa nueva"]},{"s":"新 [朋友]","m":["new friend","amigo nuevo"]}],
+"漂亮":[{"s":"[很] 漂亮","m":["very pretty","muy bonito"]},{"s":"漂亮 的 [衣服]","m":["pretty clothes","ropa bonita"]}],
+"怎么":[{"s":"怎么 [去]","m":["how to get there","cómo ir"]},{"s":"怎么 [写]","m":["how to write it","cómo se escribe"]}],
+"怎么样":[{"s":"[天气] 怎么样","m":["how is the weather","qué tiempo hace"]}],
+"饭店":[{"s":"[去] 饭店 吃 饭","m":["to eat at a restaurant","comer en un restaurante"]},{"s":"[大] 饭店","m":["big hotel, big restaurant","restaurante grande"]}],
+"想":[{"s":"想 [睡觉]","m":["to want to sleep","querer dormir"]},{"s":"想 [家]","m":["to be homesick","echar de menos la casa"]}],
+"要":[{"s":"要 [喝] 水","m":["to want to drink water","querer beber agua"]},{"s":"要 [两] 个","m":["to want two","querer dos"]}],
+"会":[{"s":"会 [说] 中文","m":["can speak Chinese","saber hablar chino"]},{"s":"会 [开车]","m":["can drive","saber conducir"]}],
+"能":[{"s":"能 [来]","m":["can come","poder venir"]},{"s":"能 [听见]","m":["can hear","poder oír"]}],
+"可以":[{"s":"可以 [坐] 这儿","m":["may sit here","poder sentarse aquí"]},{"s":"可以 [问] 问题","m":["may ask questions","poder hacer preguntas"]}],
+"知道":[{"s":"[不] 知道","m":["not to know","no saber"]},{"s":"知道 他 的 [名字]","m":["to know his name","saber su nombre"]}],
+"认识":[{"s":"认识 [他]","m":["to know him","conocerlo"]},{"s":"认识 [汉字]","m":["to know characters","conocer caracteres"]}],
+"做":[{"s":"做 [饭]","m":["to cook","cocinar"]},{"s":"做 [什么]","m":["to do what","hacer qué"]},{"s":"做 [菜]","m":["to cook dishes","preparar platos"]}],
+"再":[{"s":"再 [说] 一下","m":["to say it again","decirlo otra vez"]},{"s":"再 [来]","m":["to come again","venir otra vez"]}],
+"正在":[{"s":"正在 [吃] 饭","m":["to be eating","estar comiendo"]},{"s":"正在 [上课]","m":["to be in class","estar en clase"]}],
+"喝":[{"s":"喝 [水]","m":["drink water","beber agua"]},{"s":"喝 [茶]","m":["drink tea","beber té"]},{"s":"喝 [牛奶]","m":["drink milk","beber leche"]}],
+"水":[{"s":"[喝] 水","m":["drink water","beber agua"]},{"s":"[热] 水","m":["hot water","agua caliente"]}],
+"茶":[{"s":"[喝] 茶","m":["drink tea","beber té"]},{"s":"[热] 茶","m":["hot tea","té caliente"]}],
+"牛奶":[{"s":"[喝] 牛奶","m":["drink milk","beber leche"]},{"s":"[买] 牛奶","m":["buy milk","comprar leche"]}],
+"水果":[{"s":"[吃] 水果","m":["eat fruit","comer fruta"]},{"s":"[买] 水果","m":["buy fruit","comprar fruta"]}],
+"苹果":[{"s":"[吃] 苹果","m":["eat an apple","comer una manzana"]},{"s":"一 [个] 苹果","m":["one apple","una manzana"]}],
+"鸡蛋":[{"s":"[吃] 鸡蛋","m":["eat eggs","comer huevos"]},{"s":"两 [个] 鸡蛋","m":["two eggs","dos huevos"]}],
+"面包":[{"s":"[吃] 面包","m":["eat bread","comer pan"]},{"s":"[买] 面包","m":["buy bread","comprar pan"]}],
+"饺子":[{"s":"[吃] 饺子","m":["eat dumplings","comer jiaozi"]},{"s":"[做] 饺子","m":["make dumplings","hacer jiaozi"]}],
+"包子":[{"s":"[吃] 包子","m":["eat steamed buns","comer bollos al vapor"]},{"s":"[买] 包子","m":["buy steamed buns","comprar bollos al vapor"]}],
+"杯子":[{"s":"一 [个] 杯子","m":["one cup","una taza"]},{"s":"[大] 杯子","m":["a big cup","una taza grande"]}],
+"en:hello":[{"s":"[say] hello","m":["打招呼"]}],
+"en:goodbye":[{"s":"[say] goodbye","m":["说再见"]}],
+"en:thanks":[{"s":"[many] thanks","m":["非常感谢"]}],
+"en:name":[{"s":"my [name]","m":["我的名字"]},{"s":"[first] name","m":["名（不含姓）"]}],
+"en:morning":[{"s":"[good] morning","m":["早上好"]},{"s":"in the [morning]","m":["在早上"]}],
+"en:welcome":[{"s":"[warm] welcome","m":["热情的欢迎"]},{"s":"welcome [home]","m":["欢迎回家"]}],
+"en:family":[{"s":"a [big] family","m":["一个大家庭"]},{"s":"family [name]","m":["姓"]}],
+"en:mother":[{"s":"a [good] mother","m":["一位好妈妈"]}],
+"en:father":[{"s":"a [young] father","m":["一位年轻的父亲"]}],
+"en:brother":[{"s":"an [older] brother","m":["一个哥哥"]},{"s":"a [younger] brother","m":["一个弟弟"]}],
+"en:sister":[{"s":"a [younger] sister","m":["一个妹妹"]},{"s":"an [older] sister","m":["一个姐姐"]}],
+"en:son":[{"s":"her [little] son","m":["她的小儿子"]}],
+"en:daughter":[{"s":"have a [daughter]","m":["有一个女儿"]}],
+"en:husband":[{"s":"[husband] and wife","m":["夫妻"]}],
+"en:baby":[{"s":"have a [baby]","m":["生孩子"]},{"s":"a [newborn] baby","m":["新生儿"]}],
+"en:man":[{"s":"a [tall] man","m":["一个高个子男人"]},{"s":"an [old] man","m":["一位老人"]}],
+"en:woman":[{"s":"a [young] woman","m":["一位年轻女士"]}],
+"en:boy":[{"s":"a [little] boy","m":["一个小男孩"]}],
+"en:girl":[{"s":"a [little] girl","m":["一个小女孩"]}],
+"en:friend":[{"s":"my [best] friend","m":["我最好的朋友"]},{"s":"[make] friends","m":["交朋友"]}],
+"en:student":[{"s":"a [good] student","m":["一个好学生"]},{"s":"a [university] student","m":["一名大学生"]}],
+"en:teacher":[{"s":"an English [teacher]","m":["一位英语老师"]},{"s":"[ask] the teacher","m":["问老师"]}],
+"en:doctor":[{"s":"[see] a doctor","m":["看医生"]}],
+"en:job":[{"s":"[find] a job","m":["找到工作"]},{"s":"a [new] job","m":["一份新工作"]}],
+"en:people":[{"s":"[many] people","m":["很多人"]},{"s":"[young] people","m":["年轻人"]}],
+"en:hundred":[{"s":"two [hundred]","m":["两百"]},{"s":"a hundred [years]","m":["一百年"]}],
+"en:many":[{"s":"many [friends]","m":["很多朋友"]},{"s":"how [many]","m":["多少"]}],
+"en:much":[{"s":"how [much]","m":["多少钱"]},{"s":"much [better]","m":["好得多"]}],
+"en:some":[{"s":"some [water]","m":["一些水"]},{"s":"some [friends]","m":["几个朋友"]}],
+"en:all":[{"s":"all [day]","m":["一整天"]},{"s":"all the [time]","m":["一直"]}],
+"en:time":[{"s":"[have] time","m":["有时间"]},{"s":"what [time]","m":["几点"]},{"s":"[free] time","m":["空闲时间"]}],
+"en:day":[{"s":"every [day]","m":["每天"]},{"s":"a [nice] day","m":["美好的一天"]}],
+"en:week":[{"s":"[next] week","m":["下星期"]},{"s":"[last] week","m":["上星期"]}],
+"en:month":[{"s":"[last] month","m":["上个月"]},{"s":"[next] month","m":["下个月"]}],
+"en:year":[{"s":"[new] year","m":["新年"]},{"s":"[last] year","m":["去年"]}],
+"en:today":[{"s":"today's [weather]","m":["今天的天气"]}],
+"en:tomorrow":[{"s":"tomorrow [morning]","m":["明天早上"]},{"s":"[see] you tomorrow","m":["明天见"]}],
+"en:yesterday":[{"s":"yesterday [morning]","m":["昨天早上"]}],
+"en:now":[{"s":"[right] now","m":["就是现在"]}],
+"en:night":[{"s":"[good] night","m":["晚安"]},{"s":"at [night]","m":["在夜里"]},{"s":"[last] night","m":["昨晚"]}],
+"en:have":[{"s":"have [breakfast]","m":["吃早饭"]},{"s":"have a [good] time","m":["玩得开心"]},{"s":"have a [question]","m":["有一个问题"]}],
+"en:do":[{"s":"do your [homework]","m":["做作业"]},{"s":"do the [shopping]","m":["购物"]},{"s":"do [sport]","m":["做运动"]}],
+"en:go":[{"s":"go to [school]","m":["去上学"]},{"s":"go [home]","m":["回家"]},{"s":"go [shopping]","m":["去购物"]}],
+"en:come":[{"s":"come [home]","m":["回家"]},{"s":"come [back]","m":["回来"]},{"s":"come [in]","m":["进来"]}],
+"en:get up":[{"s":"get up [early]","m":["早起"]},{"s":"get up at [seven]","m":["七点起床"]}],
+"en:eat":[{"s":"eat [lunch]","m":["吃午饭"]},{"s":"eat [fruit]","m":["吃水果"]}],
+"en:drink":[{"s":"drink [water]","m":["喝水"]},{"s":"a [cold] drink","m":["一杯冷饮"]}],
+"en:sleep":[{"s":"sleep [well]","m":["睡得好"]},{"s":"go to [sleep]","m":["入睡"]}],
+"en:work":[{"s":"go to [work]","m":["去上班"]},{"s":"work [hard]","m":["努力工作"]},{"s":"work at a [hospital]","m":["在医院工作"]}],
+"en:like":[{"s":"like [music]","m":["喜欢音乐"]},{"s":"would like a [coffee]","m":["想要一杯咖啡"]}],
+"en:want":[{"s":"want to [go]","m":["想去"]},{"s":"want a [drink]","m":["想喝点东西"]}],
+"en:see":[{"s":"see a [film]","m":["看电影"]},{"s":"see a [doctor]","m":["看医生"]}],
+"en:look":[{"s":"look [at] me","m":["看着我"]},{"s":"look [happy]","m":["看起来很开心"]},{"s":"look [for] a job","m":["找工作"]}],
+"en:listen":[{"s":"listen to [music]","m":["听音乐"]},{"s":"listen to the [teacher]","m":["听老师讲"]}],
+"en:speak":[{"s":"speak [English]","m":["说英语"]},{"s":"speak [slowly]","m":["说慢一点"]}],
+"en:read":[{"s":"read a [book]","m":["看书"]},{"s":"read the [menu]","m":["看菜单"]}],
+"en:write":[{"s":"write a [letter]","m":["写信"]},{"s":"write your [name]","m":["写你的名字"]}],
+"en:know":[{"s":"know the [answer]","m":["知道答案"]},{"s":"[let] me know","m":["告诉我"]}],
+"en:live":[{"s":"live in a [city]","m":["住在城市里"]},{"s":"live [alone]","m":["一个人住"]}],
+"en:food":[{"s":"[Chinese] food","m":["中国菜"]},{"s":"[fast] food","m":["快餐"]}],
+"en:rice":[{"s":"a [bowl] of rice","m":["一碗米饭"]},{"s":"[fried] rice","m":["炒饭"]}],
+"en:bread":[{"s":"a [slice] of bread","m":["一片面包"]},{"s":"[fresh] bread","m":["新鲜面包"]}],
+"en:egg":[{"s":"a [boiled] egg","m":["一个煮鸡蛋"]},{"s":"a [fried] egg","m":["一个煎蛋"]}],
+"en:meat":[{"s":"[eat] meat","m":["吃肉"]},{"s":"[cold] meat","m":["冷切肉"]}],
+"en:fish":[{"s":"[catch] a fish","m":["钓到一条鱼"]},{"s":"[fresh] fish","m":["新鲜的鱼"]}],
+"en:apple":[{"s":"a [red] apple","m":["一个红苹果"]},{"s":"apple [juice]","m":["苹果汁"]}],
+"en:vegetable":[{"s":"[fresh] vegetables","m":["新鲜蔬菜"]},{"s":"vegetable [soup]","m":["蔬菜汤"]}],
+"en:breakfast":[{"s":"[have] breakfast","m":["吃早饭"]},{"s":"[make] breakfast","m":["做早饭"]}],
+"en:hungry":[{"s":"[feel] hungry","m":["感到饿"]},{"s":"[very] hungry","m":["很饿"]}],
+"en:water":[{"s":"a [glass] of water","m":["一杯水"]},{"s":"[cold] water","m":["冷水"]}],
+"en:tea":[{"s":"a [cup] of tea","m":["一杯茶"]},{"s":"[green] tea","m":["绿茶"]}],
+"en:coffee":[{"s":"[black] coffee","m":["黑咖啡"]},{"s":"[make] coffee","m":["煮咖啡"]}],
+"en:milk":[{"s":"a [bottle] of milk","m":["一瓶牛奶"]},{"s":"[hot] milk","m":["热牛奶"]}],
+"en:juice":[{"s":"[orange] juice","m":["橙汁"]}],
+"en:restaurant":[{"s":"a [Chinese] restaurant","m":["一家中餐馆"]},{"s":"[eat] at a restaurant","m":["在餐馆吃饭"]}],
+"en:menu":[{"s":"[look] at the menu","m":["看菜单"]},{"s":"the [dinner] menu","m":["晚餐菜单"]}],
+"en:bill":[{"s":"[pay] the bill","m":["买单"]}],
+"en:cup":[{"s":"a cup of [tea]","m":["一杯茶"]},{"s":"a [coffee] cup","m":["一个咖啡杯"]}],
+"en:house":[{"s":"a [big] house","m":["一座大房子"]},{"s":"[buy] a house","m":["买房子"]}],
+"en:room":[{"s":"a [quiet] room","m":["一个安静的房间"]},{"s":"[living] room","m":["客厅"]}],
+"en:kitchen":[{"s":"a [clean] kitchen","m":["干净的厨房"]},{"s":"the kitchen [table]","m":["厨房的桌子"]}],
+"en:bathroom":[{"s":"[clean] the bathroom","m":["打扫卫生间"]}],
+"en:door":[{"s":"[open] the door","m":["开门"]},{"s":"[close] the door","m":["关门"]}],
+"en:window":[{"s":"[open] the window","m":["开窗"]},{"s":"[close] the window","m":["关窗"]}],
+"en:table":[{"s":"[book] a table","m":["订位子"]},{"s":"a [kitchen] table","m":["一张餐桌"]}],
+"en:chair":[{"s":"[sit] on a chair","m":["坐在椅子上"]},{"s":"a [comfortable] chair","m":["一把舒服的椅子"]}],
+"en:bed":[{"s":"go to [bed]","m":["上床睡觉"]},{"s":"[make] the bed","m":["铺床"]}],
+"en:key":[{"s":"the [car] key","m":["车钥匙"]},{"s":"[lose] your keys","m":["弄丢钥匙"]}],
+"en:school":[{"s":"[go] to school","m":["去上学"]},{"s":"a [primary] school","m":["一所小学"]}],
+"en:class":[{"s":"an [English] class","m":["一节英语课"]},{"s":"[after] class","m":["下课后"]}],
+"en:book":[{"s":"[read] a book","m":["看书"]},{"s":"a [good] book","m":["一本好书"]}],
+"en:pen":[{"s":"a [red] pen","m":["一支红笔"]},{"s":"[borrow] a pen","m":["借一支笔"]}],
+"en:paper":[{"s":"a [piece] of paper","m":["一张纸"]}],
+"en:word":[{"s":"a [new] word","m":["一个新单词"]},{"s":"a [difficult] word","m":["一个难词"]}],
+"en:question":[{"s":"[ask] a question","m":["问问题"]},{"s":"[answer] a question","m":["回答问题"]}],
+"en:answer":[{"s":"the [right] answer","m":["正确答案"]},{"s":"answer the [phone]","m":["接电话"]}],
+"en:learn":[{"s":"learn [English]","m":["学英语"]},{"s":"learn to [swim]","m":["学游泳"]}],
+"en:homework":[{"s":"[do] your homework","m":["做作业"]},{"s":"[finish] your homework","m":["写完作业"]}],
+"en:shop":[{"s":"a [book] shop","m":["一家书店"]},{"s":"a [clothes] shop","m":["一家服装店"]}],
+"en:buy":[{"s":"buy a [ticket]","m":["买票"]},{"s":"buy [clothes]","m":["买衣服"]}],
+"en:money":[{"s":"[spend] money","m":["花钱"]},{"s":"[save] money","m":["存钱"]}],
+"en:price":[{"s":"a [good] price","m":["好价钱"]},{"s":"a [high] price","m":["高价"]}],
+"en:cheap":[{"s":"a cheap [hotel]","m":["便宜的旅馆"]},{"s":"cheap [clothes]","m":["便宜的衣服"]}],
+"en:expensive":[{"s":"an expensive [car]","m":["一辆昂贵的车"]},{"s":"[too] expensive","m":["太贵了"]}],
+"en:market":[{"s":"a [fish] market","m":["鱼市场"]},{"s":"[go] to the market","m":["去市场"]}],
+"en:bag":[{"s":"a [shopping] bag","m":["购物袋"]},{"s":"[pack] your bag","m":["收拾包"]}],
+"en:card":[{"s":"a [birthday] card","m":["生日贺卡"]},{"s":"[pay] by card","m":["刷卡付款"]}],
+"en:size":[{"s":"the [right] size","m":["合适的尺码"]},{"s":"a [small] size","m":["小号"]}],
+"en:clothes":[{"s":"[wear] clothes","m":["穿衣服"]},{"s":"[wash] clothes","m":["洗衣服"]},{"s":"[new] clothes","m":["新衣服"]}],
+"en:shirt":[{"s":"a [clean] shirt","m":["一件干净的衬衫"]},{"s":"[wear] a shirt","m":["穿衬衫"]}],
+"en:shoe":[{"s":"a [pair] of shoes","m":["一双鞋"]},{"s":"[running] shoes","m":["跑鞋"]}],
+"en:coat":[{"s":"a [warm] coat","m":["一件暖和的大衣"]},{"s":"[put] on your coat","m":["穿上大衣"]}],
+"en:hat":[{"s":"[wear] a hat","m":["戴帽子"]},{"s":"a [sun] hat","m":["遮阳帽"]}],
+"en:red":[{"s":"a red [apple]","m":["一个红苹果"]},{"s":"red [wine]","m":["红酒"]}],
+"en:blue":[{"s":"the blue [sky]","m":["蓝天"]},{"s":"blue [eyes]","m":["蓝眼睛"]}],
+"en:green":[{"s":"green [tea]","m":["绿茶"]},{"s":"a green [light]","m":["绿灯"]}],
+"en:black":[{"s":"black [coffee]","m":["黑咖啡"]},{"s":"black [hair]","m":["黑头发"]}],
+"en:white":[{"s":"white [bread]","m":["白面包"]},{"s":"a white [shirt]","m":["一件白衬衫"]}],
+"en:bus":[{"s":"[take] the bus","m":["坐公交车"]},{"s":"a bus [stop]","m":["公交车站"]}],
+"en:train":[{"s":"[catch] a train","m":["赶火车"]},{"s":"a train [ticket]","m":["一张火车票"]}],
+"en:car":[{"s":"[drive] a car","m":["开车"]},{"s":"[park] the car","m":["停车"]}],
+"en:plane":[{"s":"a plane [ticket]","m":["一张机票"]}],
+"en:station":[{"s":"a [train] station","m":["火车站"]},{"s":"a [police] station","m":["派出所"]}],
+"en:street":[{"s":"a [busy] street","m":["一条热闹的街"]},{"s":"[cross] the street","m":["过马路"]}],
+"en:city":[{"s":"a [big] city","m":["一座大城市"]},{"s":"the city [centre]","m":["市中心"]}],
+"en:hotel":[{"s":"[book] a hotel","m":["订酒店"]},{"s":"a hotel [room]","m":["酒店房间"]}],
+"en:hospital":[{"s":"[go] to hospital","m":["去医院"]},{"s":"a [children's] hospital","m":["儿童医院"]}],
+"en:airport":[{"s":"[arrive] at the airport","m":["到达机场"]}],
+"en:left":[{"s":"turn [left]","m":["向左转"]},{"s":"your left [hand]","m":["你的左手"]}],
+"en:right":[{"s":"turn [right]","m":["向右转"]},{"s":"the right [answer]","m":["正确答案"]}],
+"en:near":[{"s":"near the [station]","m":["在车站附近"]}],
+"en:far":[{"s":"far [away]","m":["很远"]},{"s":"[too] far","m":["太远"]}],
+"en:in":[{"s":"in the [room]","m":["在房间里"]},{"s":"in the [morning]","m":["在早上"]}],
+"en:on":[{"s":"on the [table]","m":["在桌子上"]},{"s":"on [Monday]","m":["在星期一"]}],
+"en:under":[{"s":"under the [table]","m":["在桌子下面"]}],
+"en:big":[{"s":"a big [house]","m":["一座大房子"]},{"s":"a big [city]","m":["一座大城市"]}],
+"en:small":[{"s":"a small [town]","m":["一座小镇"]},{"s":"a small [room]","m":["一个小房间"]}],
+"en:good":[{"s":"good [luck]","m":["祝你好运"]},{"s":"a good [idea]","m":["一个好主意"]},{"s":"good [at] maths","m":["擅长数学"]}],
+"en:bad":[{"s":"bad [weather]","m":["坏天气"]},{"s":"bad [news]","m":["坏消息"]},{"s":"a bad [habit]","m":["一个坏习惯"]}],
+"en:new":[{"s":"a new [phone]","m":["一部新手机"]},{"s":"new [clothes]","m":["新衣服"]}],
+"en:old":[{"s":"an old [friend]","m":["一位老朋友"]},{"s":"an old [man]","m":["一位老人"]}],
+"en:hot":[{"s":"hot [water]","m":["热水"]},{"s":"hot [weather]","m":["炎热的天气"]}],
+"en:cold":[{"s":"cold [water]","m":["冷水"]},{"s":"[catch] a cold","m":["感冒"]}],
+"en:happy":[{"s":"happy [birthday]","m":["生日快乐"]},{"s":"[feel] happy","m":["感到开心"]}],
+"en:beautiful":[{"s":"a beautiful [girl]","m":["一个漂亮的女孩"]},{"s":"a beautiful [place]","m":["一个美丽的地方"]}],
+"en:weather":[{"s":"[good] weather","m":["好天气"]},{"s":"the weather [forecast]","m":["天气预报"]}],
+"en:sun":[{"s":"in the [sun]","m":["在阳光下"]},{"s":"the sun [rises]","m":["太阳升起"]}],
+"en:rain":[{"s":"[heavy] rain","m":["大雨"]},{"s":"in the [rain]","m":["在雨中"]}],
+"en:snow":[{"s":"[heavy] snow","m":["大雪"]},{"s":"[play] in the snow","m":["在雪地里玩"]}],
+"en:play":[{"s":"play [football]","m":["踢足球"]},{"s":"play the [piano]","m":["弹钢琴"]},{"s":"play a [game]","m":["玩游戏"]}],
+"en:music":[{"s":"[listen] to music","m":["听音乐"]},{"s":"[pop] music","m":["流行音乐"]}],
+"en:film":[{"s":"[watch] a film","m":["看电影"]},{"s":"a [horror] film","m":["恐怖片"]}],
+"en:walk":[{"s":"[go] for a walk","m":["去散步"]},{"s":"walk the [dog]","m":["遛狗"]}],
+"en:swim":[{"s":"swim in the [sea]","m":["在海里游泳"]},{"s":"[go] for a swim","m":["去游泳"]}],
+"en:weekend":[{"s":"[next] weekend","m":["下个周末"]},{"s":"have a [nice] weekend","m":["周末愉快"]}],
+"en:with":[{"s":"with my [friends]","m":["和我的朋友们一起"]}],
+"en:for":[{"s":"wait for the [bus]","m":["等公交车"]},{"s":"for [example]","m":["例如"]}],
+"en:at":[{"s":"at [home]","m":["在家"]},{"s":"at [school]","m":["在学校"]}],
+"en:very":[{"s":"very [good]","m":["非常好"]},{"s":"thank you very [much]","m":["非常感谢"]}],
+"en:make":[{"s":"make a [mistake]","m":["犯错"]},{"s":"make a [cake]","m":["做蛋糕"]},{"s":"make [friends]","m":["交朋友"]}],
+"en:take":[{"s":"take a [photo]","m":["拍照"]},{"s":"take the [bus]","m":["坐公交车"]},{"s":"take a [shower]","m":["洗澡"]}],
+"en:give":[{"s":"give [advice]","m":["给建议"]},{"s":"give a [present]","m":["送礼物"]}],
+"en:start":[{"s":"start [work]","m":["开始工作"]},{"s":"start a [business]","m":["创业"]}],
+"en:leave":[{"s":"leave [home]","m":["离开家"]},{"s":"leave a [message]","m":["留言"]}],
+"en:call":[{"s":"call the [police]","m":["报警"]},{"s":"call a [taxi]","m":["叫出租车"]}],
+"en:find":[{"s":"find a [job]","m":["找到工作"]},{"s":"find the [way]","m":["找到路"]}],
+"en:think":[{"s":"think about the [future]","m":["考虑未来"]},{"s":"think [carefully]","m":["仔细想"]}],
+"en:say":[{"s":"say [sorry]","m":["道歉"]},{"s":"say [goodbye]","m":["说再见"]}],
+"en:help":[{"s":"[ask] for help","m":["求助"]},{"s":"help your [mother]","m":["帮妈妈的忙"]}],
+"en:pink":[{"s":"a pink [flower]","m":["一朵粉色的花"]},{"s":"a pink [shirt]","m":["一件粉色的衬衫"]},{"s":"a pink [pig]","m":["一只粉色的猪"]}],
+"en:transfer":[{"s":"transfer [money]","m":["转账"]},{"s":"transfer to another [school]","m":["转学"]},{"s":"transfer to another [train]","m":["换乘另一趟火车"]}],
+"en:suspend":[{"s":"suspend the [match]","m":["暂停比赛"]},{"s":"suspend a [student]","m":["让学生停学"]}],
+"en:portion":[{"s":"a [large] portion","m":["一大份"]},{"s":"a portion of [rice]","m":["一份米饭"]}],
+"en:hygienic":[{"s":"a hygienic [kitchen]","m":["卫生的厨房"]},{"s":"hygienic [conditions]","m":["卫生条件"]}],
+"en:defeat":[{"s":"defeat the [enemy]","m":["打败敌人"]},{"s":"defeat the other [team]","m":["打败另一个队"]}],
+"en:embassy":[{"s":"[contact] the embassy","m":["联系大使馆"]},{"s":"[visit] the embassy","m":["去大使馆"]}],
+"en:process":[{"s":"a [long] process","m":["漫长的过程"]},{"s":"the [learning] process","m":["学习过程"]}],
+"en:hang":[{"s":"hang a [picture]","m":["挂画"]},{"s":"hang up your [coat]","m":["把大衣挂起来"]}],
+"en:content":[{"s":"[online] content","m":["网上的内容"]},{"s":"the content of the [book]","m":["书的内容"]}],
+"en:cough":[{"s":"a [bad] cough","m":["咳得很厉害"]},{"s":"cough all [night]","m":["咳了一整夜"]}],
+"es:hola":[{"s":"[decir] hola","m":["打招呼"]}],
+"es:adiós":[{"s":"[decir] adiós","m":["说再见"]}],
+"es:gracias":[{"s":"[muchas] gracias","m":["非常感谢"]},{"s":"[dar] las gracias","m":["道谢"]}],
+"es:perdón":[{"s":"[pedir] perdón","m":["道歉"]}],
+"es:bien":[{"s":"[muy] bien","m":["很好"]},{"s":"[dormir] bien","m":["睡得好"]}],
+"es:el nombre":[{"s":"el nombre [completo]","m":["全名"]},{"s":"[escribir] el nombre","m":["写名字"]}],
+"es:ser":[{"s":"ser [médico]","m":["是医生"]},{"s":"ser [alto]","m":["个子高"]}],
+"es:estar":[{"s":"estar [cansado]","m":["累了"]},{"s":"estar en [casa]","m":["在家"]}],
+"es:tener":[{"s":"tener [hambre]","m":["饿了"]},{"s":"tener [tiempo]","m":["有时间"]},{"s":"tener [años]","m":["……岁"]}],
+"es:hacer":[{"s":"hacer la [comida]","m":["做饭"]},{"s":"hacer [deporte]","m":["做运动"]},{"s":"hacer una [pregunta]","m":["提问"]}],
+"es:ir":[{"s":"ir a la [playa]","m":["去海滩"]},{"s":"ir en [autobús]","m":["坐公交车去"]}],
+"es:venir":[{"s":"venir a [casa]","m":["来家里"]}],
+"es:querer":[{"s":"querer [agua]","m":["想要水"]},{"s":"querer a la [familia]","m":["爱家人"]}],
+"es:poder":[{"s":"poder [entrar]","m":["可以进去"]}],
+"es:hay":[{"s":"hay [gente]","m":["有人"]}],
+"es:gustar":[{"s":"me gusta el [café]","m":["我喜欢咖啡"]},{"s":"me gusta [bailar]","m":["我喜欢跳舞"]}],
+"es:la familia":[{"s":"una familia [grande]","m":["一个大家庭"]},{"s":"[vivir] con la familia","m":["和家人住"]}],
+"es:la madre":[{"s":"el [día] de la madre","m":["母亲节"]}],
+"es:el padre":[{"s":"un [buen] padre","m":["一位好父亲"]}],
+"es:el hermano":[{"s":"el hermano [mayor]","m":["哥哥"]},{"s":"el hermano [pequeño]","m":["弟弟"]}],
+"es:la hermana":[{"s":"la hermana [mayor]","m":["姐姐"]},{"s":"la hermana [pequeña]","m":["妹妹"]}],
+"es:el hijo":[{"s":"[tener] un hijo","m":["有一个儿子"]},{"s":"el hijo [único]","m":["独生子"]}],
+"es:la hija":[{"s":"la hija [mayor]","m":["大女儿"]}],
+"es:el abuelo":[{"s":"[visitar] al abuelo","m":["看望爷爷"]}],
+"es:el hombre":[{"s":"un hombre [alto]","m":["一个高个子男人"]}],
+"es:la mujer":[{"s":"una mujer [joven]","m":["一位年轻女士"]}],
+"es:el niño":[{"s":"un niño [pequeño]","m":["一个小男孩"]}],
+"es:la niña":[{"s":"una niña [guapa]","m":["一个漂亮的小女孩"]}],
+"es:el amigo":[{"s":"mi [mejor] amigo","m":["我最好的朋友"]},{"s":"un amigo [íntimo]","m":["一位知心朋友"]}],
+"es:el estudiante":[{"s":"un [buen] estudiante","m":["一个好学生"]}],
+"es:el profesor":[{"s":"el profesor de [español]","m":["西班牙语老师"]}],
+"es:el médico":[{"s":"[ir] al médico","m":["去看医生"]}],
+"es:el trabajo":[{"s":"[buscar] trabajo","m":["找工作"]},{"s":"un trabajo [nuevo]","m":["一份新工作"]}],
+"es:la gente":[{"s":"[mucha] gente","m":["很多人"]},{"s":"la gente [joven]","m":["年轻人"]}],
+"es:mucho":[{"s":"mucho [tiempo]","m":["很多时间"]},{"s":"mucha [gente]","m":["很多人"]}],
+"es:poco":[{"s":"poco [dinero]","m":["很少的钱"]},{"s":"un [poco]","m":["一点儿"]}],
+"es:todo":[{"s":"todo el [día]","m":["一整天"]},{"s":"todos los [días]","m":["每天"]}],
+"es:más":[{"s":"más [tarde]","m":["晚些时候"]},{"s":"más [grande]","m":["更大"]}],
+"es:la hora":[{"s":"¿qué [hora] es?","m":["几点了？"]},{"s":"[media] hora","m":["半小时"]}],
+"es:el día":[{"s":"[buenos] días","m":["早上好"]},{"s":"todo el [día]","m":["一整天"]}],
+"es:la semana":[{"s":"la semana [pasada]","m":["上星期"]},{"s":"la semana que [viene]","m":["下星期"]}],
+"es:el mes":[{"s":"el mes [pasado]","m":["上个月"]}],
+"es:el año":[{"s":"el año [nuevo]","m":["新年"]},{"s":"el año [pasado]","m":["去年"]}],
+"es:mañana":[{"s":"[hasta] mañana","m":["明天见"]},{"s":"mañana por la [tarde]","m":["明天下午"]}],
+"es:ayer":[{"s":"ayer por la [noche]","m":["昨天晚上"]}],
+"es:hoy":[{"s":"hoy por la [tarde]","m":["今天下午"]}],
+"es:ahora":[{"s":"ahora [mismo]","m":["就是现在"]}],
+"es:la noche":[{"s":"[buenas] noches","m":["晚安"]},{"s":"por la [noche]","m":["在晚上"]}],
+"es:levantarse":[{"s":"levantarse [temprano]","m":["早起"]}],
+"es:comer":[{"s":"comer [fruta]","m":["吃水果"]},{"s":"comer en un [restaurante]","m":["在餐馆吃饭"]}],
+"es:beber":[{"s":"beber [agua]","m":["喝水"]},{"s":"beber [vino]","m":["喝酒"]}],
+"es:dormir":[{"s":"dormir [bien]","m":["睡得好"]},{"s":"dormir la [siesta]","m":["睡午觉"]}],
+"es:trabajar":[{"s":"trabajar en una [empresa]","m":["在公司工作"]},{"s":"trabajar [mucho]","m":["努力工作"]}],
+"es:estudiar":[{"s":"estudiar [español]","m":["学西班牙语"]},{"s":"estudiar en la [universidad]","m":["上大学"]}],
+"es:vivir":[{"s":"vivir [solo]","m":["一个人住"]},{"s":"vivir en [Madrid]","m":["住在马德里"]}],
+"es:salir":[{"s":"salir de [casa]","m":["出门"]},{"s":"salir con [amigos]","m":["和朋友出去"]}],
+"es:cenar":[{"s":"cenar [pescado]","m":["晚饭吃鱼"]},{"s":"cenar [tarde]","m":["很晚吃晚饭"]}],
+"es:ducharse":[{"s":"ducharse con agua [fría]","m":["洗冷水澡"]}],
+"es:hablar":[{"s":"hablar [español]","m":["说西班牙语"]},{"s":"hablar por [teléfono]","m":["打电话"]}],
+"es:escuchar":[{"s":"escuchar [música]","m":["听音乐"]},{"s":"escuchar la [radio]","m":["听广播"]}],
+"es:leer":[{"s":"leer un [libro]","m":["看书"]},{"s":"leer el [periódico]","m":["看报"]}],
+"es:escribir":[{"s":"escribir una [carta]","m":["写信"]},{"s":"escribir el [nombre]","m":["写名字"]}],
+"es:ver":[{"s":"ver la [televisión]","m":["看电视"]},{"s":"ver una [película]","m":["看电影"]}],
+"es:saber":[{"s":"saber [nadar]","m":["会游泳"]},{"s":"saber la [respuesta]","m":["知道答案"]}],
+"es:entender":[{"s":"entender la [pregunta]","m":["听懂问题"]},{"s":"entender [bien]","m":["听得很明白"]}],
+"es:aprender":[{"s":"aprender [español]","m":["学西班牙语"]},{"s":"aprender a [conducir]","m":["学开车"]}],
+"es:la pregunta":[{"s":"[hacer] una pregunta","m":["提问"]},{"s":"una pregunta [difícil]","m":["一个难题"]}],
+"es:la palabra":[{"s":"una palabra [nueva]","m":["一个生词"]},{"s":"[buscar] una palabra","m":["查单词"]}],
+"es:la comida":[{"s":"la comida [china]","m":["中国菜"]},{"s":"[hacer] la comida","m":["做饭"]}],
+"es:el arroz":[{"s":"arroz [blanco]","m":["白米饭"]},{"s":"arroz con [leche]","m":["牛奶米布丁"]}],
+"es:el pan":[{"s":"pan con [tomate]","m":["番茄面包"]},{"s":"una [barra] de pan","m":["一根长面包"]}],
+"es:el huevo":[{"s":"un huevo [frito]","m":["一个煎蛋"]},{"s":"huevos con [jamón]","m":["火腿鸡蛋"]}],
+"es:la carne":[{"s":"carne de [cerdo]","m":["猪肉"]},{"s":"[comer] carne","m":["吃肉"]}],
+"es:el pescado":[{"s":"pescado [fresco]","m":["新鲜的鱼"]},{"s":"[comer] pescado","m":["吃鱼"]}],
+"es:la fruta":[{"s":"fruta [fresca]","m":["新鲜水果"]},{"s":"[lavar] la fruta","m":["洗水果"]}],
+"es:la manzana":[{"s":"una manzana [roja]","m":["一个红苹果"]},{"s":"[comer] una manzana","m":["吃苹果"]}],
+"es:la verdura":[{"s":"verdura [fresca]","m":["新鲜蔬菜"]},{"s":"[sopa] de verdura","m":["蔬菜汤"]}],
+"es:el desayuno":[{"s":"[preparar] el desayuno","m":["做早饭"]},{"s":"un desayuno [rico]","m":["美味的早餐"]}],
+"es:el agua":[{"s":"un [vaso] de agua","m":["一杯水"]},{"s":"agua [fría]","m":["凉水"]}],
+"es:el té":[{"s":"té [verde]","m":["绿茶"]},{"s":"una [taza] de té","m":["一杯茶"]}],
+"es:el café":[{"s":"café con [leche]","m":["牛奶咖啡"]},{"s":"[tomar] un café","m":["喝杯咖啡"]}],
+"es:la leche":[{"s":"un [vaso] de leche","m":["一杯牛奶"]},{"s":"leche [caliente]","m":["热牛奶"]}],
+"es:el zumo":[{"s":"zumo de [naranja]","m":["橙汁"]}],
+"es:el restaurante":[{"s":"un restaurante [chino]","m":["一家中餐馆"]},{"s":"[cenar] en un restaurante","m":["在餐馆吃晚饭"]}],
+"es:la cuenta":[{"s":"[pagar] la cuenta","m":["买单"]},{"s":"[pedir] la cuenta","m":["要账单"]}],
+"es:el vaso":[{"s":"un vaso de [agua]","m":["一杯水"]}],
+"es:el hambre":[{"s":"[tener] hambre","m":["饿了"]},{"s":"[mucha] hambre","m":["很饿"]}],
+"es:la sed":[{"s":"[tener] sed","m":["口渴"]}],
+"es:la casa":[{"s":"una casa [grande]","m":["一座大房子"]},{"s":"[volver] a casa","m":["回家"]}],
+"es:la habitación":[{"s":"una habitación [doble]","m":["双人间"]},{"s":"[reservar] una habitación","m":["订房间"]}],
+"es:la cocina":[{"s":"[limpiar] la cocina","m":["打扫厨房"]},{"s":"la cocina [española]","m":["西班牙菜"]}],
+"es:el baño":[{"s":"el [cuarto] de baño","m":["卫生间"]}],
+"es:la puerta":[{"s":"[abrir] la puerta","m":["开门"]},{"s":"[cerrar] la puerta","m":["关门"]}],
+"es:la ventana":[{"s":"[abrir] la ventana","m":["开窗"]},{"s":"[cerrar] la ventana","m":["关窗"]}],
+"es:la mesa":[{"s":"[poner] la mesa","m":["摆餐具"]},{"s":"[reservar] una mesa","m":["订位子"]}],
+"es:la silla":[{"s":"una silla [cómoda]","m":["一把舒服的椅子"]}],
+"es:la cama":[{"s":"[hacer] la cama","m":["铺床"]},{"s":"una cama [doble]","m":["一张双人床"]}],
+"es:la llave":[{"s":"la llave del [coche]","m":["车钥匙"]},{"s":"[perder] las llaves","m":["弄丢钥匙"]}],
+"es:la escuela":[{"s":"[ir] a la escuela","m":["去上学"]}],
+"es:la clase":[{"s":"la clase de [español]","m":["西班牙语课"]},{"s":"[ir] a clase","m":["去上课"]}],
+"es:el libro":[{"s":"[leer] un libro","m":["看书"]},{"s":"un libro [interesante]","m":["一本有趣的书"]}],
+"es:el bolígrafo":[{"s":"un bolígrafo [azul]","m":["一支蓝色圆珠笔"]}],
+"es:el papel":[{"s":"una [hoja] de papel","m":["一张纸"]}],
+"es:el teléfono":[{"s":"el [número] de teléfono","m":["电话号码"]},{"s":"[contestar] el teléfono","m":["接电话"]}],
+"es:el móvil":[{"s":"un móvil [nuevo]","m":["一部新手机"]},{"s":"[cargar] el móvil","m":["给手机充电"]}],
+"es:el ordenador":[{"s":"[encender] el ordenador","m":["打开电脑"]},{"s":"un ordenador [portátil]","m":["笔记本电脑"]}],
+"es:la foto":[{"s":"[hacer] una foto","m":["拍照"]},{"s":"una foto [antigua]","m":["一张旧照片"]}],
+"es:la bolsa":[{"s":"una bolsa de [plástico]","m":["塑料袋"]}],
+"es:la tienda":[{"s":"una tienda de [ropa]","m":["服装店"]},{"s":"la tienda está [cerrada]","m":["商店关门了"]}],
+"es:comprar":[{"s":"comprar [ropa]","m":["买衣服"]},{"s":"comprar un [billete]","m":["买票"]}],
+"es:el dinero":[{"s":"[gastar] dinero","m":["花钱"]},{"s":"[ganar] dinero","m":["赚钱"]}],
+"es:costar":[{"s":"costar [mucho]","m":["很贵"]}],
+"es:barato":[{"s":"un hotel [barato]","m":["便宜的旅馆"]},{"s":"un vuelo [barato]","m":["便宜的航班"]}],
+"es:caro":[{"s":"un coche [caro]","m":["一辆昂贵的车"]},{"s":"[muy] caro","m":["很贵"]}],
+"es:la ropa":[{"s":"[lavar] la ropa","m":["洗衣服"]},{"s":"ropa de [invierno]","m":["冬天的衣服"]}],
+"es:la camisa":[{"s":"una camisa [blanca]","m":["一件白衬衫"]},{"s":"[planchar] la camisa","m":["熨衬衫"]}],
+"es:el zapato":[{"s":"un [par] de zapatos","m":["一双鞋"]},{"s":"zapatos [cómodos]","m":["舒服的鞋"]}],
+"es:el abrigo":[{"s":"un abrigo de [invierno]","m":["一件冬天的大衣"]},{"s":"[ponerse] el abrigo","m":["穿上大衣"]}],
+"es:el autobús":[{"s":"la [parada] de autobús","m":["公交车站"]},{"s":"[coger] el autobús","m":["坐公交车"]}],
+"es:el tren":[{"s":"un [billete] de tren","m":["一张火车票"]},{"s":"[perder] el tren","m":["错过火车"]}],
+"es:el coche":[{"s":"[conducir] un coche","m":["开车"]},{"s":"[aparcar] el coche","m":["停车"]}],
+"es:el avión":[{"s":"[viajar] en avión","m":["坐飞机旅行"]},{"s":"un billete de [avión]","m":["一张机票"]}],
+"es:la estación":[{"s":"la estación de [tren]","m":["火车站"]},{"s":"la estación de [metro]","m":["地铁站"]}],
+"es:la calle":[{"s":"[cruzar] la calle","m":["过马路"]},{"s":"una calle [tranquila]","m":["一条安静的街"]}],
+"es:la ciudad":[{"s":"una ciudad [grande]","m":["一座大城市"]},{"s":"el [centro] de la ciudad","m":["市中心"]}],
+"es:el hotel":[{"s":"[reservar] un hotel","m":["订酒店"]},{"s":"un hotel [barato]","m":["便宜的旅馆"]}],
+"es:el hospital":[{"s":"[estar] en el hospital","m":["住院"]}],
+"es:el aeropuerto":[{"s":"[llegar] al aeropuerto","m":["到达机场"]}],
+"es:aquí":[{"s":"aquí [cerca]","m":["就在附近"]},{"s":"[ven] aquí","m":["过来"]}],
+"es:cerca":[{"s":"cerca de la [estación]","m":["在车站附近"]},{"s":"[muy] cerca","m":["很近"]}],
+"es:lejos":[{"s":"lejos de [casa]","m":["离家很远"]},{"s":"[muy] lejos","m":["很远"]}],
+"es:con":[{"s":"café con [leche]","m":["牛奶咖啡"]},{"s":"con mis [amigos]","m":["和我的朋友们一起"]}],
+"es:sin":[{"s":"sin [azúcar]","m":["不加糖"]},{"s":"sin [dinero]","m":["没有钱"]}],
+"es:muy":[{"s":"muy [bien]","m":["很好"]},{"s":"muy [grande]","m":["很大"]}],
+"es:feliz":[{"s":"feliz [cumpleaños]","m":["生日快乐"]},{"s":"una familia [feliz]","m":["一个幸福的家庭"]}],
+"es:cansado":[{"s":"[muy] cansado","m":["很累"]},{"s":"cansado de [trabajar]","m":["工作累了"]}],
+"es:el tiempo":[{"s":"hace buen [tiempo]","m":["天气好"]},{"s":"[tener] tiempo","m":["有时间"]}],
+"es:el sol":[{"s":"[tomar] el sol","m":["晒太阳"]},{"s":"gafas de [sol]","m":["太阳镜"]}],
+"es:llover":[{"s":"llover [mucho]","m":["下大雨"]}],
+"es:el frío":[{"s":"[hace] frío","m":["天气冷"]},{"s":"[tener] frío","m":["觉得冷"]}],
+"es:el calor":[{"s":"[hace] calor","m":["天气热"]},{"s":"[mucho] calor","m":["很热"]}],
+"es:jugar":[{"s":"jugar al [fútbol]","m":["踢足球"]},{"s":"jugar con los [niños]","m":["和孩子们玩"]}],
+"es:la música":[{"s":"[escuchar] música","m":["听音乐"]},{"s":"música [clásica]","m":["古典音乐"]}],
+"es:la película":[{"s":"[ver] una película","m":["看电影"]},{"s":"una película de [terror]","m":["恐怖片"]}],
+"es:caminar":[{"s":"caminar por la [playa]","m":["在海滩上散步"]},{"s":"caminar [despacio]","m":["慢慢走"]}],
+"es:el fin de semana":[{"s":"[buen] fin de semana","m":["周末愉快"]},{"s":"el fin de semana [pasado]","m":["上个周末"]}],
+"es:dar":[{"s":"dar las [gracias]","m":["道谢"]},{"s":"dar un [paseo]","m":["散步"]}],
+"es:decir":[{"s":"decir la [verdad]","m":["说实话"]},{"s":"decir [adiós]","m":["说再见"]}],
+"es:llevar":[{"s":"llevar [gafas]","m":["戴眼镜"]},{"s":"llevar una [camisa]","m":["穿着衬衫"]}],
+"es:llegar":[{"s":"llegar [tarde]","m":["迟到"]},{"s":"llegar a [casa]","m":["到家"]}],
+"es:abrir":[{"s":"abrir la [puerta]","m":["开门"]},{"s":"abrir un [libro]","m":["打开书"]}],
+"es:cerrar":[{"s":"cerrar la [ventana]","m":["关窗"]},{"s":"cerrar los [ojos]","m":["闭上眼睛"]}],
+"es:llamar":[{"s":"llamar a un [taxi]","m":["叫出租车"]},{"s":"llamar a la [policía]","m":["报警"]}],
+"es:esperar":[{"s":"esperar el [autobús]","m":["等公交车"]},{"s":"esperar un [momento]","m":["等一会儿"]}],
+"es:ayudar":[{"s":"ayudar a un [amigo]","m":["帮助朋友"]},{"s":"ayudar en [casa]","m":["帮忙做家务"]}],
+"es:rojo":[{"s":"una [camisa] roja","m":["一件红衬衫"]},{"s":"una [manzana] roja","m":["一个红苹果"]}],
+"es:azul":[{"s":"el [cielo] azul","m":["蓝天"]},{"s":"una [camisa] azul","m":["一件蓝衬衫"]}],
+"es:verde":[{"s":"el [té] verde","m":["绿茶"]},{"s":"una [manzana] verde","m":["一个青苹果"]}],
+"es:negro":[{"s":"un [gato] negro","m":["一只黑猫"]},{"s":"una [camisa] negra","m":["一件黑衬衫"]}],
+"es:blanco":[{"s":"el [vino] blanco","m":["白葡萄酒"]},{"s":"una [casa] blanca","m":["一座白房子"]}],
+"es:grande":[{"s":"una [ciudad] grande","m":["一座大城市"]},{"s":"una [familia] grande","m":["一个大家庭"]}],
+"es:pequeño":[{"s":"un [piso] pequeño","m":["一套小公寓"]},{"s":"una [casa] pequeña","m":["一座小房子"]}],
+"es:bueno":[{"s":"un buen [amigo]","m":["一个好朋友"]},{"s":"una buena [idea]","m":["一个好主意"]}],
+"es:malo":[{"s":"una mala [idea]","m":["一个坏主意"]},{"s":"un mal [día]","m":["糟糕的一天"]}],
+"es:nuevo":[{"s":"un [coche] nuevo","m":["一辆新车"]},{"s":"una [casa] nueva","m":["一座新房子"]},{"s":"un [trabajo] nuevo","m":["一份新工作"]}],
 };

@@ -1,23 +1,206 @@
-喝|喝 [水]|drink water|beber agua|面包;饺子;苹果
-喝|喝 [茶]|drink tea|beber té|米饭;鸡蛋;包子
-喝|喝 [牛奶]|drink milk|beber leche|面包;水果;饺子
-水|[喝] 水|drink water|beber agua|吃;穿;坐
-水|[热] 水|hot water|agua caliente|贵;忙;高兴
-茶|[喝] 茶|drink tea|beber té|吃;穿;读
-茶|[热] 茶|hot tea|té caliente|贵;漂亮;高兴
-牛奶|[喝] 牛奶|drink milk|beber leche|吃;穿;坐
-牛奶|[买] 牛奶|buy milk|comprar leche|穿;坐;听
-水果|[吃] 水果|eat fruit|comer fruta|喝;穿;读
-水果|[买] 水果|buy fruit|comprar fruta|喝;坐;听
-苹果|[吃] 苹果|eat an apple|comer una manzana|喝;穿;听
-苹果|一 [个] 苹果|one apple|una manzana|本;件;只
-鸡蛋|[吃] 鸡蛋|eat eggs|comer huevos|喝;穿;坐
-鸡蛋|两 [个] 鸡蛋|two eggs|dos huevos|本;件;只
-面包|[吃] 面包|eat bread|comer pan|喝;穿;读
-面包|[买] 面包|buy bread|comprar pan|喝;坐;听
-饺子|[吃] 饺子|eat dumplings|comer jiaozi|喝;穿;读
-饺子|[做] 饺子|make dumplings|hacer jiaozi|喝;坐;听
-包子|[吃] 包子|eat steamed buns|comer bollos al vapor|喝;穿;听
-包子|[买] 包子|buy steamed buns|comprar bollos al vapor|喝;坐;读
-杯子|一 [个] 杯子|one cup|una taza|本;件;只
-杯子|[大] 杯子|a big cup|una taza grande|高兴;好吃;冷
+好|[很] 好|very good|muy bien|好 [朋友]|good friend|buen amigo
+是|是 [学生]|to be a student|ser estudiante|[不] 是|is not|no es
+叫|叫 [什么] 名字|what is (your) name|cómo se llama
+名字|[什么] 名字|what name|qué nombre|[写] 名字|to write a name|escribir un nombre
+再见|[说] 再见|to say goodbye|decir adiós
+谢谢|[说] 谢谢|to say thank you|dar las gracias|谢谢 [老师]|thank you, teacher|gracias, profesor
+对不起|[说] 对不起|to say sorry|pedir perdón
+请|请 [坐]|please sit down|siéntese, por favor|请 [喝] 茶|please have some tea|tome té, por favor
+问|问 [老师]|to ask the teacher|preguntar al profesor|问 [问题]|to ask a question|hacer una pregunta
+高兴|[很] 高兴|very happy|muy contento|认识 你 很 [高兴]|nice to meet you|encantado de conocerte
+大家|大家 [好]|hello everyone|hola a todos
+人|[中国] 人|Chinese person|persona china|[三] 个 人|three people|tres personas
+朋友|[好] 朋友|good friend|buen amigo|[找] 朋友|to look for a friend|buscar a un amigo
+小朋友|[三] 个 小朋友|three children|tres niños
+男|男 [同学]|male classmate|compañero de clase|男 [老师]|male teacher|profesor
+女|女 [同学]|female classmate|compañera de clase|女 [医生]|female doctor|médica
+家|[回] 家|to go home|volver a casa|[在] 家|at home|en casa
+家人|[我] 家人|my family|mi familia|[爱] 家人|to love one's family|querer a la familia
+爸爸|[我] 爸爸|my dad|mi papá
+妈妈|[爱] 妈妈|to love mom|querer a mamá
+孩子|[小] 孩子|small child|niño pequeño|[爱] 孩子|to love children|querer a los niños
+半|半 [个] 小时|half an hour|media hora|半 [年]|half a year|medio año
+两|两 [个] 人|two people|dos personas|两 [本] 书|two books|dos libros
+几|几 [个] 人|how many people|cuántas personas|几 [点]|what time|qué hora
+多少|多少 [钱]|how much money|cuánto dinero|多少 [人]|how many people|cuánta gente
+第|第 [一] 天|the first day|el primer día
+个|一 个 [人]|one person|una persona|一 个 [苹果]|one apple|una manzana
+岁|[八] 岁|eight years old|ocho años|[几] 岁|how old (a child)|cuántos años
+口|三 口 [人]|a family of three|una familia de tres
+这个|这个 [人]|this person|esta persona|这个 [字]|this character|este carácter
+那个|那个 [学校]|that school|esa escuela
+哪个|哪个 [学校]|which school|qué escuela
+这些|这些 [东西]|these things|estas cosas
+那些|那些 [书]|those books|esos libros
+在|在 [家]|at home|en casa|在 [学校]|at school|en la escuela
+上|[桌子] 上|on the table|sobre la mesa|上 [车]|to get on (a vehicle)|subir al coche
+下|[椅子] 下|under the chair|debajo de la silla|下 [车]|to get off (a vehicle)|bajar del coche
+里|[房间] 里|in the room|en la habitación|[杯子] 里|in the cup|en la taza
+外边|[学校] 外边|outside the school|fuera de la escuela
+来|来 [中国]|to come to China|venir a China|来 [我] 家|to come to my home|venir a mi casa
+去|去 [学校]|to go to school|ir a la escuela|去 [商店]|to go to the shop|ir a la tienda
+回|回 [家]|to go home|volver a casa|回 [国]|to return to one's country|volver a su país
+没有|没有 [钱]|to have no money|no tener dinero|没有 [时间]|to have no time|no tener tiempo
+有|有 [时间]|to have time|tener tiempo|有 [事]|to be busy with something|tener algo que hacer
+今天|今天 [上午]|this morning|esta mañana|今天 [晚上]|tonight|esta noche
+明天|明天 [见]|see you tomorrow|hasta mañana|明天 [早上]|tomorrow morning|mañana por la mañana
+昨天|昨天 [晚上]|last night|anoche
+天|[三] 天|three days|tres días
+年|[两] 年|two years|dos años|[一] 年|one year|un año
+月|[一] 个 月|one month|un mes|[八] 月|August|agosto
+号|[几] 号|what date|qué día del mes|[十] 号|the tenth (of the month)|el día diez
+点|[三] 点|three o'clock|las tres|[几] 点|what time|qué hora
+分|三 点 十 [分]|ten past three|las tres y diez
+分钟|[五] 分钟|five minutes|cinco minutos|[几] 分钟|a few minutes|unos minutos
+小时|[两] 个 小时|two hours|dos horas|[半] 个 小时|half an hour|media hora
+时间|[有] 时间|to have time|tener tiempo|[没有] 时间|to have no time|no tener tiempo
+时候|[什么] 时候|when|cuándo|[上课] 的 时候|during class|durante la clase
+星期|[一] 个 星期|one week|una semana|星期 [三]|Wednesday|miércoles
+早上|早上 [好]|good morning|buenos días|[明天] 早上|tomorrow morning|mañana por la mañana
+上午|[今天] 上午|this morning|esta mañana
+中午|中午 [休息]|to rest at noon|descansar a mediodía
+下午|下午 [好]|good afternoon|buenas tardes|下午 [三] 点|three in the afternoon|las tres de la tarde
+晚上|晚上 [好]|good evening|buenas noches|[昨天] 晚上|last night|anoche
+早|[很] 早|very early|muy temprano|早 [睡]|to go to bed early|acostarse temprano
+晚|[太] 晚|too late|demasiado tarde|晚 [睡]|to go to bed late|acostarse tarde
+起床|[七] 点 起床|to get up at seven|levantarse a las siete|[早] 起床|to get up early|levantarse temprano
+睡觉|[想] 睡觉|to feel sleepy|tener ganas de dormir|[十] 点 睡觉|to go to bed at ten|acostarse a las diez
+睡|睡 [八] 个 小时|to sleep eight hours|dormir ocho horas
+吃|吃 [饭]|to have a meal|comer|吃 [苹果]|to eat an apple|comer una manzana|吃 [面条儿]|to eat noodles|comer fideos
+饭|[吃] 饭|to have a meal|comer|[做] 饭|to cook|cocinar
+早饭|[吃] 早饭|to have breakfast|desayunar|[做] 早饭|to make breakfast|preparar el desayuno
+午饭|[吃] 午饭|to have lunch|almorzar
+晚饭|[吃] 晚饭|to have dinner|cenar|[做] 晚饭|to make dinner|preparar la cena
+做饭|[会] 做饭|can cook|saber cocinar|[在] 家 做饭|to cook at home|cocinar en casa
+菜|[中国] 菜|Chinese food|comida china|[做] 菜|to cook dishes|preparar platos|[买] 菜|to buy vegetables|comprar verdura
+好吃|[很] 好吃|very tasty|muy rico|好吃 的 [菜]|a tasty dish|un plato rico
+米饭|[吃] 米饭|to eat rice|comer arroz|[做] 米饭|to cook rice|hacer arroz
+面条儿|[吃] 面条儿|to eat noodles|comer fideos|[做] 面条儿|to make noodles|hacer fideos
+买|买 [东西]|to go shopping|comprar cosas|买 [衣服]|to buy clothes|comprar ropa|买 [书]|to buy books|comprar libros
+卖|卖 [水果]|to sell fruit|vender fruta|卖 [衣服]|to sell clothes|vender ropa
+钱|[多少] 钱|how much money|cuánto dinero|[有] 钱|to have money|tener dinero
+块|[十] 块 钱|ten yuan|diez yuanes
+贵|[太] 贵|too expensive|demasiado caro|[不] 贵|not expensive|no es caro
+便宜|[很] 便宜|very cheap|muy barato|便宜 的 [衣服]|cheap clothes|ropa barata
+东西|[买] 东西|to go shopping|comprar cosas|[吃] 东西|to eat something|comer algo
+商店|[去] 商店|to go to the shop|ir a la tienda|[小] 商店|a small shop|una tienda pequeña
+店|[书] 店|bookshop|librería
+超市|[去] 超市|to go to the supermarket|ir al supermercado|[大] 超市|a big supermarket|un supermercado grande
+衣服|[穿] 衣服|to put on clothes|ponerse ropa|[买] 衣服|to buy clothes|comprar ropa|[新] 衣服|new clothes|ropa nueva
+穿|穿 [衣服]|to put on clothes|ponerse ropa|穿 [什么]|what to wear|qué ponerse
+件|一 件 [衣服]|a piece of clothing|una prenda|一 件 [事]|a matter|un asunto
+本|一 本 [书]|a book|un libro
+只|一 只 [猫]|a cat|un gato|两 只 [狗]|two dogs|dos perros
+一些|一些 [水果]|some fruit|algo de fruta|一些 [人]|some people|algunas personas
+一点儿|一点儿 [水]|a little water|un poco de agua|[会] 一点儿 中文|to know a little Chinese|saber un poco de chino
+有点儿|有点儿 [冷]|a bit cold|algo de frío|有点儿 [贵]|a bit expensive|algo caro
+学校|[去] 学校|to go to school|ir a la escuela|[在] 学校|at school|en la escuela
+学生|[中学] 学生|secondary school student|estudiante de secundaria|[好] 学生|good student|buen estudiante
+老师|[中文] 老师|Chinese teacher|profesor de chino|[问] 老师|to ask the teacher|preguntar al profesor
+同学|[女] 同学|female classmate|compañera de clase|[新] 同学|new classmate|compañero nuevo
+小学|[上] 小学|to go to primary school|ir a primaria
+中学|[上] 中学|to go to secondary school|ir a secundaria
+大学|[上] 大学|to go to university|ir a la universidad|大学 [老师]|university teacher|profesor de universidad
+课|[上] 课|to have class|tener clase|[中文] 课|Chinese class|clase de chino
+上课|[八] 点 上课|class starts at eight|la clase empieza a las ocho|[在] 学校 上课|to have class at school|tener clase en la escuela
+下课|[几] 点 下课|when does class end|a qué hora termina la clase
+学|学 [中文]|to learn Chinese|aprender chino|学 [开车]|to learn to drive|aprender a conducir
+学习|学习 [汉语]|to study Chinese|estudiar chino|[喜欢] 学习|to like studying|gustarle estudiar
+读|读 [书]|to read a book|leer un libro|读 [汉字]|to read characters|leer caracteres
+书|[看] 书|to read a book|leer un libro|[买] 书|to buy books|comprar libros|[一] 本 书|one book|un libro
+书店|[去] 书店|to go to the bookshop|ir a la librería
+中国|[去] 中国|to go to China|ir a China|中国 [朋友]|Chinese friend|amigo chino
+中文|[说] 中文|to speak Chinese|hablar chino|[学] 中文|to learn Chinese|aprender chino|中文 [书]|Chinese book|libro en chino
+汉语|[学习] 汉语|to study Chinese|estudiar chino|汉语 [老师]|Chinese teacher|profesor de chino
+汉字|[写] 汉字|to write characters|escribir caracteres|[认识] 汉字|to know characters|conocer caracteres
+国|[哪] 国|which country|qué país|[回] 国|to return to one's country|volver a su país
+字|[写] 字|to write|escribir caracteres|[这个] 字|this character|este carácter
+写|写 [字]|to write characters|escribir caracteres|写 [名字]|to write a name|escribir un nombre
+说|说 [汉语]|to speak Chinese|hablar chino|说 [什么]|to say what|decir qué
+说话|[和] 朋友 说话|to talk with a friend|hablar con un amigo|[爱] 说话|to be talkative|ser hablador
+听|听 [歌]|to listen to songs|escuchar canciones|听 [老师] 说|to listen to the teacher|escuchar al profesor
+听见|[没有] 听见|did not hear|no oír
+工作|[找] 工作|to look for a job|buscar trabajo|[新] 工作|new job|trabajo nuevo|工作 很 [忙]|busy at work|muy ocupado en el trabajo
+公司|[大] 公司|big company|empresa grande|[在] 公司 上班|to work at a company|trabajar en una empresa
+上班|[去] 上班|to go to work|ir a trabajar|[九] 点 上班|to start work at nine|empezar a trabajar a las nueve
+下班|[六] 点 下班|to finish work at six|salir del trabajo a las seis
+忙|[很] 忙|very busy|muy ocupado|[不] 忙|not busy|no estar ocupado
+休息|休息 [一下]|to rest a moment|descansar un momento|[在] 家 休息|to rest at home|descansar en casa
+事|[有] 事|to be busy with something|tener algo que hacer|[什么] 事|what matter|qué asunto
+问题|[问] 问题|to ask a question|hacer una pregunta|[有] 问题|to have a question|tener una pregunta|[没有] 问题|no problem|no hay problema
+给|给 [朋友] 打电话|to call a friend|llamar a un amigo|给 [我] 钱|to give me money|darme dinero
+找|找 [工作]|to look for a job|buscar trabajo|找 [手机]|to look for the phone|buscar el móvil
+医生|[看] 医生|to see a doctor|ir al médico|[女] 医生|female doctor|médica
+医院|[去] 医院|to go to the hospital|ir al hospital|[在] 医院 工作|to work in a hospital|trabajar en un hospital
+病|[看] 病|to see a doctor|ir al médico
+看病|[去] 医院 看病|to see a doctor at the hospital|ir al médico al hospital
+看|看 [书]|to read a book|leer un libro|看 [电视]|to watch TV|ver la televisión|看 [电影]|to watch a film|ver una película
+看见|看见 [他]|to see him|verlo|[没有] 看见|did not see|no ver
+见|见 [朋友]|to meet a friend|ver a un amigo|[明天] 见|see you tomorrow|hasta mañana
+觉得|觉得 [冷]|to feel cold|tener frío|觉得 [怎么样]|what (do you) think|qué te parece
+一下|[看] 一下|to have a look|echar un vistazo|[休息] 一下|to rest a moment|descansar un momento
+车|[开] 车|to drive|conducir|[坐] 车|to go by car|ir en coche|[买] 车|to buy a car|comprar un coche
+开|开 [车]|to drive|conducir|开 [电视]|to turn on the TV|encender la televisión
+开车|[会] 开车|can drive|saber conducir|开车 [去] 公司|to drive to work|ir en coche al trabajo
+出租车|[坐] 出租车|to take a taxi|ir en taxi
+火车|[坐] 火车|to take the train|ir en tren
+飞机|[坐] 飞机|to go by plane|ir en avión
+坐|坐 [飞机]|to go by plane|ir en avión|坐 [火车]|to take the train|ir en tren|坐 在 [椅子] 上|to sit on a chair|sentarse en una silla
+到|到 [家]|to arrive home|llegar a casa|到 [学校]|to arrive at school|llegar a la escuela
+住|住 在 [中国]|to live in China|vivir en China|住 在 [学校]|to live at school|vivir en la escuela
+房间|[大] 房间|big room|habitación grande|[我] 的 房间|my room|mi habitación
+桌子|桌子 [上]|on the table|sobre la mesa|[大] 桌子|big table|mesa grande
+椅子|[坐] 在 椅子 上|to sit on a chair|sentarse en una silla|[一些] 椅子|some chairs|algunas sillas
+电视|[看] 电视|to watch TV|ver la televisión|[新] 电视|new TV|televisión nueva
+电脑|[买] 电脑|to buy a computer|comprar un ordenador|[新] 电脑|new computer|ordenador nuevo
+电话|[你] 的 电话|your phone number|tu número de teléfono
+打电话|[给] 妈妈 打电话|to call mom|llamar a mamá
+手机|[看] 手机|to look at the phone|mirar el móvil|[新] 手机|new phone|móvil nuevo
+猫|[一] 只 猫|a cat|un gato|[小] 猫|kitten|gatito
+狗|[大] 狗|big dog|perro grande|[两] 只 狗|two dogs|dos perros
+玩|玩 [手机]|to play on the phone|jugar con el móvil|[去] 朋友 家 玩|to go to a friend's to have fun|ir a casa de un amigo a divertirse
+电影|[看] 电影|to watch a film|ver una película|[中国] 电影|Chinese film|película china
+电影院|[去] 电影院|to go to the cinema|ir al cine
+唱|唱 [歌]|to sing a song|cantar una canción
+歌|[唱] 歌|to sing a song|cantar una canción|[听] 歌|to listen to songs|escuchar canciones|[中文] 歌|Chinese song|canción china
+好听|好听 的 [歌]|a nice song|una canción bonita|[很] 好听|sounds very nice|suena muy bien
+好看|好看 的 [衣服]|nice clothes|ropa bonita|好看 的 [电影]|a good film|una buena película
+好玩儿|[很] 好玩儿|great fun|muy divertido
+喜欢|喜欢 [唱] 歌|to like singing|gustarle cantar|喜欢 [你]|to like you|gustarle tú
+爱|爱 [家人]|to love one's family|querer a la familia|爱 [吃] 水果|to love eating fruit|encantarle comer fruta
+天气|天气 [很] 好|the weather is very good|hace muy buen tiempo|天气 [冷]|cold weather|tiempo frío
+冷|[很] 冷|very cold|mucho frío|冷 [水]|cold water|agua fría
+热|热 [水]|hot water|agua caliente|[太] 热|too hot|demasiado calor
+雨|[下] 雨|to rain|llover|[大] 雨|heavy rain|lluvia fuerte
+下雨|[明天] 下雨|rain tomorrow|mañana llueve
+雪|[下] 雪|to snow|nevar|[大] 雪|heavy snow|gran nevada
+大|大 [房间]|big room|habitación grande|大 [雨]|heavy rain|lluvia fuerte
+小|小 [狗]|puppy|perrito|小 [商店]|a small shop|una tienda pequeña
+多|[很] 多 人|many people|mucha gente|[太] 多|too many|demasiado
+少|[很] 少|very few|muy poco|少 [吃]|to eat less|comer menos
+新|新 [手机]|new phone|móvil nuevo|新 [衣服]|new clothes|ropa nueva|新 [朋友]|new friend|amigo nuevo
+漂亮|[很] 漂亮|very pretty|muy bonito|漂亮 的 [衣服]|pretty clothes|ropa bonita
+怎么|怎么 [去]|how to get there|cómo ir|怎么 [写]|how to write it|cómo se escribe
+怎么样|[天气] 怎么样|how is the weather|qué tiempo hace
+饭店|[去] 饭店 吃 饭|to eat at a restaurant|comer en un restaurante|[大] 饭店|big hotel, big restaurant|restaurante grande
+想|想 [睡觉]|to want to sleep|querer dormir|想 [家]|to be homesick|echar de menos la casa
+要|要 [喝] 水|to want to drink water|querer beber agua|要 [两] 个|to want two|querer dos
+会|会 [说] 中文|can speak Chinese|saber hablar chino|会 [开车]|can drive|saber conducir
+能|能 [来]|can come|poder venir|能 [听见]|can hear|poder oír
+可以|可以 [坐] 这儿|may sit here|poder sentarse aquí|可以 [问] 问题|may ask questions|poder hacer preguntas
+知道|[不] 知道|not to know|no saber|知道 他 的 [名字]|to know his name|saber su nombre
+认识|认识 [他]|to know him|conocerlo|认识 [汉字]|to know characters|conocer caracteres
+做|做 [饭]|to cook|cocinar|做 [什么]|to do what|hacer qué|做 [菜]|to cook dishes|preparar platos
+再|再 [说] 一下|to say it again|decirlo otra vez|再 [来]|to come again|venir otra vez
+正在|正在 [吃] 饭|to be eating|estar comiendo|正在 [上课]|to be in class|estar en clase
+喝|喝 [水]|drink water|beber agua|喝 [茶]|drink tea|beber té|喝 [牛奶]|drink milk|beber leche
+水|[喝] 水|drink water|beber agua|[热] 水|hot water|agua caliente
+茶|[喝] 茶|drink tea|beber té|[热] 茶|hot tea|té caliente
+牛奶|[喝] 牛奶|drink milk|beber leche|[买] 牛奶|buy milk|comprar leche
+水果|[吃] 水果|eat fruit|comer fruta|[买] 水果|buy fruit|comprar fruta
+苹果|[吃] 苹果|eat an apple|comer una manzana|一 [个] 苹果|one apple|una manzana
+鸡蛋|[吃] 鸡蛋|eat eggs|comer huevos|两 [个] 鸡蛋|two eggs|dos huevos
+面包|[吃] 面包|eat bread|comer pan|[买] 面包|buy bread|comprar pan
+饺子|[吃] 饺子|eat dumplings|comer jiaozi|[做] 饺子|make dumplings|hacer jiaozi
+包子|[吃] 包子|eat steamed buns|comer bollos al vapor|[买] 包子|buy steamed buns|comprar bollos al vapor
+杯子|一 [个] 杯子|one cup|una taza|[大] 杯子|a big cup|una taza grande

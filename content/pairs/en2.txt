@@ -1,3 +1,1 @@
-pink|a pink [flower]|一朵粉色的花|truth;coast;idea
-pink|a pink [shirt]|一件粉色的衬衫|problem;story;city
-pink|a pink [pig]|一只粉色的猪|song;question;river
+pink|a pink [flower]|一朵粉色的花|a pink [shirt]|一件粉色的衬衫|a pink [pig]|一只粉色的猪

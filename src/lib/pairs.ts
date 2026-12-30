@@ -1,4 +1,4 @@
-import type { Course, Word } from './data';
+import { ALL, Course, Word } from './data';
 import type { Lang } from './i18n';
 import { PAIRS } from './pairData';
 import { Item, shuffle } from './quiz';
@@ -6,8 +6,8 @@ import { pinyin, show, Tx, tx } from './teach';
 
 // Words that are often used together: 喝 + 水, transfer + money. Texts are in content/pairs/.
 
-/** s = the phrase, with the partner in [ ]. Chinese ones have spaces between the words. no = partners that do not fit. */
-export type Pair = { s: string; m: Tx; no: string[] };
+/** s = the phrase, with the partner in [ ]. Chinese ones have spaces between the words. */
+export type Pair = { s: string; m: Tx };
 
 export const pairsOf = (w: Word): Pair[] => (Object.hasOwn(PAIRS, w.key) ? PAIRS[w.key] : []);
 /** The phrase in three parts: before the partner, the partner, after it. */
@@ -16,9 +16,29 @@ export const pairText = (c: Course, p: Pair) => pairParts(c, p).join('');
 export const pairPinyin = (p: Pair) => pinyin(p.s.replace(/[[\]]/g, '')).toLowerCase();
 export const pairMeaning = (p: Pair, lang: Lang) => tx(p.m, lang);
 
+const slot = (p: Pair) => (p.s[0] === '[' ? 'start' : p.s.endsWith(']') ? 'end' : 'middle');
+/** Partners from other phrases of the level, from the same place in the phrase. The question shows the meaning, so they are wrong. */
+function wrongOnes(w: Word, p: Pair, level: { w: Word; p: Pair }[]): string[] {
+  const right = pairParts(w.c, p)[1];
+  // Not what goes with the same word in another phrase (a big house, a large house), nor what means the same.
+  const taken = new Set([right, ...pairsOf(w).map((x) => pairParts(w.c, x)[1])]);
+  const means = new Set(p.m);
+  const out: string[] = [];
+  for (const near of [true, false]) for (const x of shuffle(level)) {
+    if (out.length === 3) return out;
+    const l = pairParts(w.c, x.p)[1];
+    if ((near && slot(x.p) !== slot(p)) || taken.has(l) || x.p.m.some((m) => means.has(m))) continue;
+    taken.add(l);
+    out.push(l);
+  }
+  return out;
+}
+
 const PER_LESSON = 3;
 /** Questions about the partners of some words, for the end of a lesson. */
 export function pairItems(words: Word[]): Item[] {
+  if (!words.some((w) => pairsOf(w).length)) return [];
+  const level = ALL.filter((w) => w.c === words[0].c && w.lv === words[0].lv).flatMap((w) => pairsOf(w).map((p) => ({ w, p })));
   const used = new Set<string>();
   const out: Item[] = [];
   for (const w of shuffle(words)) {
@@ -26,8 +46,10 @@ export function pairItems(words: Word[]): Item[] {
     // 喝水 belongs to both 喝 and 水: ask it once.
     const pair = shuffle(pairsOf(w)).find((p) => !used.has(pairText(w.c, p)));
     if (!pair) continue;
+    const no = wrongOnes(w, pair, level);
+    if (no.length < 3) continue;
     used.add(pairText(w.c, pair));
-    out.push({ w, type: 'pair', pair, opts: shuffle([{ l: pairParts(w.c, pair)[1], ok: true }, ...pair.no.map((l) => ({ l, ok: false }))]) });
+    out.push({ w, type: 'pair', pair, opts: shuffle([{ l: pairParts(w.c, pair)[1], ok: true }, ...no.map((l) => ({ l, ok: false }))]) });
   }
   return out;
 }

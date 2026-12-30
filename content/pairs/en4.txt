@@ -1,21 +1,10 @@
-transfer|transfer [money]|转账|rain;weather;height
-transfer|transfer to another [school]|转学|apple;colour;song
-transfer|transfer to another [train]|换乘另一趟火车|flower;shirt;egg
-suspend|suspend the [match]|暂停比赛|apple;river;shirt
-suspend|suspend a [student]|让学生停学|cup;flower;shoe
-portion|a [large] portion|一大份|hungry;tall;angry
-portion|a portion of [rice]|一份米饭|music;time;rain
-hygienic|a hygienic [kitchen]|卫生的厨房|song;story;idea
-hygienic|hygienic [conditions]|卫生条件|songs;stories;ideas
-defeat|defeat the [enemy]|打败敌人|weather;kitchen;music
-defeat|defeat the other [team]|打败另一个队|chair;cup;shirt
-embassy|[contact] the embassy|联系大使馆|drink;wear;cook
-embassy|[visit] the embassy|去大使馆|eat;wear;sing
-process|a [long] process|漫长的过程|hungry;pink;angry
-process|the [learning] process|学习过程|raining;hungry;pink
-hang|hang a [picture]|挂画|song;story;river
-hang|hang up your [coat]|把大衣挂起来|rice;soup;music
-content|[online] content|网上的内容|hungry;tall;thirsty
-content|the content of the [book]|书的内容|weather;colour;rain
-cough|a [bad] cough|咳得很厉害|tall;pink;hungry
-cough|cough all [night]|咳了一整夜|house;table;street
+transfer|transfer [money]|转账|transfer to another [school]|转学|transfer to another [train]|换乘另一趟火车
+suspend|suspend the [match]|暂停比赛|suspend a [student]|让学生停学
+portion|a [large] portion|一大份|a portion of [rice]|一份米饭
+hygienic|a hygienic [kitchen]|卫生的厨房|hygienic [conditions]|卫生条件
+defeat|defeat the [enemy]|打败敌人|defeat the other [team]|打败另一个队
+embassy|[contact] the embassy|联系大使馆|[visit] the embassy|去大使馆
+process|a [long] process|漫长的过程|the [learning] process|学习过程
+hang|hang a [picture]|挂画|hang up your [coat]|把大衣挂起来
+content|[online] content|网上的内容|the content of the [book]|书的内容
+cough|a [bad] cough|咳得很厉害|cough all [night]|咳了一整夜

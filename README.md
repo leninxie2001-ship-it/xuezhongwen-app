@@ -31,11 +31,11 @@ Progress is saved by lesson id. `src/lib/legacy.ts` keeps the lessons of the old
 ### Words that go together
 
 `content/pairs/hskN.txt`, `enN.txt` and `esN.txt` say what a word is often used with: 喝 + 水, transfer + money, una camisa + roja.
-One phrase per line, the partner in `[ ]`: `word|phrase|english|spanish|wrong;wrong;wrong` in the Chinese course (spaces between
-the words, only words up to that level) and `word|phrase|chinese|wrong;wrong;wrong` in the others. The card of the word shows its
-phrases, and a lesson ends with up to three questions about them. Run `node scripts/build-content.mjs` after editing. So far
-only a sample: 吃喝 (HSK 1), the first B2 lesson, pink (A2) and the colours of DELE A1. New phrases need recordings; until then
-the phone's voice reads them.
+One line per word, the partner in `[ ]`: `word|phrase|english|spanish|phrase|…` in the Chinese course (spaces between the words, only
+words up to that level) and `word|phrase|chinese|phrase|…` in the others. Words without a natural partner (的, the) have no line. The
+card of the word shows its phrases, and a lesson ends with up to three questions about them; the wrong answers come from other
+phrases of the level. Run `node scripts/build-content.mjs` after editing. New phrases need recordings; until then the phone's voice
+reads them.
 
 ### Pictures of words
 

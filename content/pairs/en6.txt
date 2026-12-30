@@ -1,0 +1,89 @@
+soar|[prices] soar|价格飙升
+plummet|[temperatures] plummet|气温骤降
+fluctuate|fluctuate [wildly]|大幅波动
+plateau|[reach] a plateau|进入平稳期
+dip|a [slight] dip|小幅下降
+surge|a surge in [demand]|需求激增
+steadily|[rise] steadily|稳定上升
+sharply|[fall] sharply|急剧下降
+marginal|a marginal [increase]|微小的增长
+proportion|a [large] proportion|很大的比例
+percentage|a [high] percentage|很高的百分比
+approximately|approximately [half]|大约一半
+exceed|exceed the [limit]|超过限度
+account for|account for [half]|占一半
+constitute|constitute a [threat]|构成威胁
+threefold|a threefold [increase]|增长到三倍
+quarter|a quarter of the [population]|四分之一的人口|the [first] quarter|第一季度
+outnumber|[women] outnumber men|女性多于男性
+trend|an [upward] trend|上升趋势
+curriculum|the [school] curriculum|学校课程
+tuition|tuition [fees]|学费
+literacy|literacy [rate]|识字率|[digital] literacy|数字素养
+academic|academic [performance]|学业成绩
+discipline|[strict] discipline|严格的纪律
+compulsory|compulsory [education]|义务教育
+undergraduate|an undergraduate [degree]|本科学位
+vocational|vocational [training]|职业培训
+assessment|[continuous] assessment|平时考核
+plagiarism|[avoid] plagiarism|避免抄袭
+biodiversity|[loss] of biodiversity|生物多样性丧失
+emission|[carbon] emissions|碳排放
+renewable|renewable [energy]|可再生能源
+deforestation|[tropical] deforestation|热带森林砍伐
+sustainable|sustainable [development]|可持续发展
+habitat|[natural] habitat|自然栖息地
+ecosystem|a [fragile] ecosystem|脆弱的生态系统
+contaminate|contaminate the [water]|污染水源
+fossil fuel|[burn] fossil fuels|燃烧化石燃料
+conservation|[wildlife] conservation|野生动物保护
+urbanisation|[rapid] urbanisation|快速城市化
+infrastructure|[improve] infrastructure|改善基础设施
+congestion|[traffic] congestion|交通拥堵
+commuter|a commuter [train]|通勤列车
+suburb|[live] in the suburbs|住在郊区
+affordable|affordable [housing]|买得起的住房
+inequality|[social] inequality|社会不平等
+demographic|demographic [change]|人口结构变化
+welfare|[social] welfare|社会福利
+minority|an [ethnic] minority|少数民族
+innovation|[technological] innovation|技术创新
+automation|[factory] automation|工厂自动化
+artificial|artificial [intelligence]|人工智能
+obsolete|obsolete [technology]|过时的技术
+workforce|a [skilled] workforce|熟练的劳动力
+productivity|[increase] productivity|提高生产率
+remuneration|[fair] remuneration|合理的报酬
+entrepreneur|a [successful] entrepreneur|成功的企业家
+breakthrough|a [scientific] breakthrough|科学突破
+surveillance|surveillance [cameras]|监控摄像头
+obesity|[childhood] obesity|儿童肥胖
+sedentary|a sedentary [lifestyle]|久坐的生活方式
+nutrition|[good] nutrition|良好的营养
+epidemic|a [flu] epidemic|流感疫情
+longevity|the [secret] of longevity|长寿的秘诀
+chronic|a chronic [disease]|慢性病
+wellbeing|[mental] wellbeing|心理健康
+life expectancy|[average] life expectancy|平均预期寿命
+symptom|[common] symptoms|常见症状
+prevention|[crime] prevention|预防犯罪
+advocate|advocate [change]|提倡改变
+controversial|a controversial [issue]|有争议的问题
+drawback|a [major] drawback|主要缺点
+beneficial|beneficial [effects]|有益的作用
+detrimental|a detrimental [effect]|有害的影响
+inevitable|an inevitable [result]|不可避免的结果
+crucial|a crucial [role]|至关重要的作用
+viewpoint|an [opposing] viewpoint|相反的观点
+justify|justify a [decision]|证明决定合理
+outweigh|the [advantages] outweigh the disadvantages|利大于弊
+hypothesis|[test] a hypothesis|检验假设
+empirical|empirical [evidence]|实证证据
+phenomenon|a [natural] phenomenon|自然现象
+criterion|[meet] the criteria|符合标准
+interpret|interpret the [data]|解读数据
+derive|derive [pleasure] from|从中得到乐趣
+framework|a [legal] framework|法律框架
+implication|[serious] implications|严重的影响
+methodology|[research] methodology|研究方法
+coherent|a coherent [argument]|连贯的论证

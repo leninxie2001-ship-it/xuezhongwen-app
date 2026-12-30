@@ -1157,7 +1157,7 @@
 迫害|[遭受] 迫害|to suffer persecution|sufrir persecución
 颠倒|颠倒 [顺序]|to reverse the order|invertir el orden
 辛勤|辛勤 [工作]|to work hard|trabajar con esfuerzo
-解雇|解雇 [工人]|to lay off workers|despedir a los trabajadores
+解雇|解雇 [工人]|to lay off workers|despedir a los trabajadores|解雇 [员工]|to dismiss an employee|despedir a un empleado
 缝合|缝合 [伤口]|to stitch up a wound|coser una herida
 抹|抹 [眼泪]|to wipe away tears|secarse las lágrimas
 遗物|[整理] 遗物|to sort out a dead person's things|ordenar las pertenencias de un difunto
@@ -1409,3 +1409,702 @@
 清澈|清澈 的 [眼睛]|clear eyes|ojos límpidos
 耿直|耿直 的 [性格]|an upright character|un carácter recto
 配方|[秘密] 配方|secret recipe|fórmula secreta
+探测|探测 [地形]|to survey the terrain|explorar el terreno
+陷阱|[设] 陷阱|to set a trap|tender una trampa
+冤枉|冤枉 [别人]|to wrong someone|acusar injustamente a alguien
+虔诚|虔诚 的 [信仰]|devout faith|una fe devota
+议程|[会议] 议程|meeting agenda|orden del día
+监控|监控 [系统]|surveillance system|sistema de vigilancia
+样本|[血液] 样本|blood sample|muestra de sangre
+僻静|僻静 的 [地方]|a secluded place|un lugar tranquilo y apartado
+宣言|[发表] 宣言|to issue a declaration|publicar un manifiesto
+转达|转达 [问候]|to pass on greetings|transmitir saludos
+倡导|倡导 [环保]|to advocate environmental protection|promover el cuidado del medio ambiente
+遏制|遏制 [通货膨胀]|to curb inflation|frenar la inflación
+涮|涮 [火锅]|to eat hotpot|comer hotpot
+虚构|虚构 的 [人物]|a fictional character|un personaje ficticio
+芽|[发] 芽|to sprout|brotar
+发型|[时髦] 的 发型|a trendy hairstyle|un peinado de moda
+劝告|[听从] 劝告|to take advice|seguir un consejo
+嚼|嚼 [口香糖]|to chew gum|mascar chicle
+开销|[家庭] 开销|household expenses|gastos del hogar
+惋惜|[感到] 惋惜|to feel it is a pity|sentir lástima
+教养|[有] 教养|well-mannered|bien educado
+杂技|杂技 [表演]|acrobatic show|espectáculo de acrobacias
+响亮|响亮 的 [掌声]|loud applause|un sonoro aplauso
+劫持|劫持 [飞机]|to hijack a plane|secuestrar un avión
+透彻|透彻 的 [分析]|a thorough analysis|un análisis profundo
+挥舞|挥舞 [旗帜]|to wave a flag|ondear una bandera
+法则|[自然] 法则|law of nature|ley de la naturaleza
+领略|领略 [风光]|to take in the scenery|disfrutar del paisaje
+骚乱|[发生] 骚乱|a riot breaks out|producirse disturbios
+口香糖|[嚼] 口香糖|to chew gum|mascar chicle
+花纹|[美丽] 的 花纹|a beautiful pattern|un bonito estampado
+窒息|[感到] 窒息|to feel suffocated|sentir asfixia
+遵照|遵照 [指示]|to follow instructions|seguir las instrucciones
+咀嚼|咀嚼 [食物]|to chew food|masticar la comida
+更正|更正 [错误]|to correct a mistake|corregir un error
+章程|[公司] 章程|company's articles of association|estatutos de la empresa
+阻拦|阻拦 [车辆]|to stop vehicles|cortar el paso a los vehículos
+动荡|[社会] 动荡|social unrest|inestabilidad social
+指控|[否认] 指控|to deny a charge|negar una acusación
+肥料|[有机] 肥料|organic fertiliser|abono orgánico
+宽容|宽容 的 [态度]|a tolerant attitude|una actitud tolerante
+笼子|[鸟] 笼子|birdcage|jaula de pájaros
+天赋|[音乐] 天赋|musical gift|don para la música
+手枪|[一] 把 手枪|a pistol|una pistola
+微型|微型 [相机]|miniature camera|cámara en miniatura
+轿车|[驾驶] 轿车|to drive a car|conducir un turismo
+体制|[管理] 体制|management system|sistema de administración
+腥|腥 [味]|fishy smell|olor a pescado
+摘要|[论文] 摘要|abstract of a paper|resumen de una tesis
+和睦|和睦 的 [家庭]|a harmonious family|una familia bien avenida
+毅力|[顽强] 的 毅力|strong willpower|una gran fuerza de voluntad
+仓促|仓促 的 [决定]|a hasty decision|una decisión precipitada
+诚挚|诚挚 的 [感谢]|sincere thanks|un sincero agradecimiento
+粗鲁|粗鲁 的 [行为]|rude behaviour|un comportamiento grosero
+产值|[工业] 产值|industrial output|producción industrial
+合资|合资 [企业]|joint venture|empresa conjunta
+花卉|花卉 [市场]|flower market|mercado de flores
+温度计|[看] 温度计|to check the thermometer|mirar el termómetro
+孤儿|[收养] 孤儿|to adopt an orphan|adoptar a un huérfano
+安稳|安稳 的 [生活]|a stable life|una vida estable
+歌谣|[民间] 歌谣|folk rhyme|canción popular
+承包|承包 [工程]|to contract for a project|contratar una obra
+职能|[政府] 职能|functions of government|funciones del gobierno
+格局|[政治] 格局|political landscape|panorama político
+岳父|[拜访] 岳父|to visit one's father-in-law|visitar al suegro
+急迫|急迫 的 [任务]|an urgent task|una tarea urgente
+造价|[工程] 造价|project cost|coste de la obra
+节俭|节俭 的 [习惯]|thrifty habits|hábitos de ahorro
+离奇|离奇 的 [故事]|a bizarre story|una historia insólita
+准许|准许 [入境]|to permit entry|permitir la entrada
+匿名|匿名 [信]|anonymous letter|carta anónima
+透支|透支 [信用卡]|to overdraw a credit card|gastar en descubierto con la tarjeta
+嚣张|嚣张 的 [态度]|an arrogant manner|una actitud prepotente
+督促|督促 [孩子] 学习|to urge a child to study|insistir a un niño para que estudie
+滞留|滞留 [机场]|to be stranded at the airport|quedarse atrapado en el aeropuerto
+盛开|[鲜花] 盛开|flowers in full bloom|flores en plena floración
+周密|周密 的 [计划]|a careful plan|un plan minucioso
+机智|机智 的 [回答]|a witty answer|una respuesta ingeniosa
+素食|素食 [餐厅]|vegetarian restaurant|restaurante vegetariano
+纺织|纺织 [工业]|textile industry|industria textil
+丑恶|丑恶 的 [行为]|ugly behaviour|un comportamiento repugnante
+情商|[高] 情商|high emotional intelligence|alta inteligencia emocional
+引诱|引诱 [儿童]|to lure children|engatusar a los niños
+凶猛|凶猛 的 [野兽]|a ferocious beast|una fiera salvaje
+递交|递交 [申请]|to hand in an application|entregar una solicitud
+张贴|张贴 [海报]|to put up posters|pegar carteles
+私立|私立 [学校]|private school|colegio privado
+婚纱|[穿] 婚纱|to wear a wedding dress|llevar vestido de novia
+名贵|名贵 的 [药材]|precious medicinal materials|valiosas hierbas medicinales
+简陋|简陋 的 [房屋]|a simple, crude house|una casa muy humilde
+栽培|栽培 [植物]|to cultivate plants|cultivar plantas
+灌溉|灌溉 [农田]|to irrigate farmland|regar los campos
+向导|[当地] 向导|local guide|guía local
+敷衍|敷衍 [别人]|to fob people off|contestar con evasivas
+批发|批发 [市场]|wholesale market|mercado mayorista
+会谈|[双边] 会谈|bilateral talks|conversaciones bilaterales
+民意|民意 [调查]|opinion poll|encuesta de opinión
+担负|担负 [责任]|to shoulder responsibility|asumir la responsabilidad
+削减|削减 [预算]|to cut the budget|recortar el presupuesto
+逃亡|[被迫] 逃亡|to be forced to flee|verse obligado a huir
+预警|预警 [系统]|early warning system|sistema de alerta temprana
+致命|致命 的 [弱点]|a fatal weakness|un punto débil fatal
+露天|露天 [电影院]|open-air cinema|cine al aire libre
+疑虑|[消除] 疑虑|to dispel doubts|disipar las dudas
+滋生|滋生 [细菌]|to breed bacteria|criar bacterias
+辨别|辨别 [方向]|to find one's bearings|orientarse
+墓|[扫] 墓|to sweep a grave|limpiar una tumba
+橡胶|橡胶 [轮胎]|rubber tyre|neumático de goma
+治愈|治愈 [疾病]|to cure a disease|curar una enfermedad
+腐朽|腐朽 的 [木头]|rotten wood|madera podrida
+误差|[测量] 误差|measurement error|error de medición
+含糊|含糊 的 [回答]|a vague answer|una respuesta vaga
+攀登|攀登 [高峰]|to climb a high peak|escalar una cumbre
+沼泽|沼泽 [地带]|swampy area|zona pantanosa
+歪曲|歪曲 [事实]|to distort the facts|tergiversar los hechos
+嗅觉|嗅觉 [灵敏]|a keen sense of smell|un olfato fino
+吊销|吊销 [执照]|to revoke a licence|retirar una licencia
+放映|放映 [电影]|to show a film|proyectar una película
+挂失|挂失 [银行卡]|to report a bank card lost|denunciar la pérdida de la tarjeta bancaria
+士气|[鼓舞] 士气|to boost morale|subir la moral
+溺水|溺水 [儿童]|a drowning child|niño ahogado
+拐杖|[拄] 拐杖|to walk with a stick|apoyarse en un bastón
+落实|落实 [政策]|to put a policy into practice|aplicar una política
+凄凉|凄凉 的 [景象]|a dreary scene|una escena desoladora
+摧残|摧残 [身体]|to wreck one's health|destrozar el cuerpo
+英明|英明 的 [决定]|a wise decision|una decisión acertada
+羞耻|[感到] 羞耻|to feel shame|sentir vergüenza
+物种|[濒危] 物种|endangered species|especie en peligro
+输液|[给] 病人 输液|to put a patient on a drip|poner suero a un enfermo
+茂密|茂密 的 [森林]|a dense forest|un bosque frondoso
+野兽|[凶猛] 的 野兽|a fierce beast|una fiera
+流血|[伤口] 流血|the wound bleeds|la herida sangra
+吝啬|吝啬 的 [老板]|a stingy boss|un jefe tacaño
+急躁|急躁 的 [脾气]|an impatient temper|un carácter impaciente
+狼狈|狼狈 的 [样子]|a sorry state|un aspecto lamentable
+真挚|真挚 的 [感情]|sincere feelings|sentimientos sinceros
+糟蹋|糟蹋 [粮食]|to waste food|desperdiciar comida
+打猎|[去] 森林 打猎|to go hunting in the forest|ir de caza al bosque
+堡垒|[坚固] 的 堡垒|a strong fortress|una sólida fortaleza
+拨|拨 [电话]|to dial a number|marcar un número
+腼腆|腼腆 的 [笑容]|a shy smile|una sonrisa tímida
+疏导|疏导 [交通]|to ease traffic|descongestionar el tráfico
+会场|[布置] 会场|to set up a venue|preparar el lugar de la reunión
+阴影|[心理] 阴影|psychological scar|secuela psicológica
+体能|体能 [训练]|fitness training|entrenamiento físico
+手动|手动 [操作]|manual operation|manejo manual
+生硬|生硬 的 [语气]|a stiff tone|un tono seco
+赛跑|[参加] 赛跑|to run in a race|participar en una carrera
+疗效|[显著] 的 疗效|remarkable curative effect|un notable efecto curativo
+涂|涂 [油漆]|to apply paint|aplicar pintura
+新奇|新奇 的 [事物]|novel things|cosas novedosas
+典范|[成功] 的 典范|a model of success|un modelo de éxito
+细微|细微 的 [差别]|a slight difference|una pequeña diferencia
+病历|[写] 病历|to write up a medical record|redactar la historia clínica
+剃|剃 [头]|to have one's head shaved|raparse
+眼红|眼红 [别人]|to be envious of others|tener envidia de los demás
+效益|[经济] 效益|economic returns|beneficio económico
+提炼|提炼 [石油]|to refine oil|refinar petróleo
+停滞|[经济] 停滞|economic stagnation|estancamiento económico
+尖端|尖端 [技术]|cutting-edge technology|tecnología punta
+贝壳|[捡] 贝壳|to collect shells|recoger conchas
+丑闻|[政治] 丑闻|political scandal|escándalo político
+鄙视|鄙视 [别人]|to look down on others|despreciar a los demás
+稳重|稳重 的 [性格]|a steady character|un carácter sereno
+棘手|棘手 的 [问题]|a thorny problem|un problema espinoso
+地板|[擦] 地板|to scrub the floor|fregar el suelo
+绘制|绘制 [地图]|to draw a map|trazar un mapa
+传记|[人物] 传记|biography|biografía
+爽快|爽快 [答应]|to agree readily|aceptar sin dudar
+扎实|扎实 的 [基础]|a solid foundation|una base sólida
+肖像|肖像 [画]|portrait|retrato
+救治|救治 [伤员]|to treat the wounded|atender a los heridos
+献|献 [血]|to donate blood|donar sangre
+炮|[开] 炮|to fire a cannon|disparar un cañón
+夯实|夯实 [基础]|to lay a firm foundation|consolidar la base
+底线|[道德] 底线|moral bottom line|límite moral
+商讨|商讨 [对策]|to discuss countermeasures|deliberar sobre las medidas
+惨重|惨重 的 [损失]|heavy losses|graves pérdidas
+拓宽|拓宽 [道路]|to widen a road|ensanchar la carretera
+赤字|[财政] 赤字|budget deficit|déficit fiscal
+辫子|[扎] 辫子|to plait one's hair|hacerse trenzas
+别致|别致 的 [设计]|a distinctive design|un diseño original
+赞叹|[令] 人 赞叹|admirable|digno de admiración
+里程碑|[重要] 的 里程碑|an important milestone|un hito importante
+悠闲|悠闲 的 [生活]|a leisurely life|una vida relajada
+烘焙|烘焙 [面包]|to bake bread|hornear pan
+宠爱|宠爱 [孩子]|to dote on a child|mimar a un niño
+托|托 [朋友] 帮忙|to ask a friend to help|pedir ayuda a un amigo
+促成|促成 [合作]|to bring about cooperation|hacer posible la cooperación
+传媒|传媒 [公司]|media company|empresa de medios
+裁定|[法院] 裁定|court ruling|resolución del tribunal
+帖子|[发] 帖子|to post online|publicar una entrada
+悔恨|悔恨 的 [泪水]|tears of regret|lágrimas de arrepentimiento
+机灵|机灵 的 [孩子]|a quick-witted child|un niño espabilado
+品德|[高尚] 的 品德|noble character|una moral elevada
+刊物|[学术] 刊物|academic journal|revista académica
+端正|端正 [态度]|to correct one's attitude|corregir la actitud
+安详|安详 的 [表情]|a serene expression|una expresión serena
+筐|一 筐 [苹果]|a basket of apples|una cesta de manzanas
+攻克|攻克 [难关]|to overcome a difficulty|superar una dificultad
+草率|草率 的 [决定]|a rash decision|una decisión precipitada
+振作|振作 [精神]|to pull oneself together|recobrar el ánimo
+小费|[给] 小费|to give a tip|dar propina
+投稿|[向] 杂志 投稿|to submit work to a magazine|enviar un texto a una revista
+酿造|酿造 [啤酒]|to brew beer|elaborar cerveza
+肩负|肩负 [使命]|to shoulder a mission|asumir una misión
+包容|包容 [别人]|to be tolerant of others|ser tolerante con los demás
+编号|[产品] 编号|product number|número de producto
+辛酸|辛酸 的 [往事]|sad memories|amargos recuerdos
+随机|随机 [抽查]|random check|control aleatorio
+补助|[生活] 补助|living allowance|ayuda para la manutención
+笨拙|笨拙 的 [动作]|clumsy movements|movimientos torpes
+坚韧|坚韧 的 [意志]|a tenacious will|una voluntad tenaz
+水龙头|[关] 水龙头|to turn off the tap|cerrar el grifo
+征收|征收 [关税]|to levy customs duties|cobrar aranceles
+变迁|[社会] 变迁|social change|cambios sociales
+荒诞|荒诞 的 [梦]|an absurd dream|un sueño absurdo
+失控|[情绪] 失控|to lose control of one's emotions|perder el control de las emociones
+秘方|[祖传] 秘方|secret family recipe|receta secreta de la familia
+红利|[股票] 红利|share dividend|dividendo de las acciones
+薪酬|[高额] 薪酬|high pay|sueldo elevado
+享用|享用 [美食]|to enjoy good food|disfrutar de la buena comida
+简易|简易 的 [方法]|a simple method|un método sencillo
+民生|[改善] 民生|to improve people's livelihood|mejorar la vida del pueblo
+民办|民办 [学校]|privately run school|escuela privada
+敦促|敦促 [政府]|to urge the government|instar al gobierno
+兴建|兴建 [工厂]|to build a factory|construir una fábrica
+奸诈|奸诈 的 [商人]|a treacherous merchant|un comerciante taimado
+低落|[情绪] 低落|in low spirits|con el ánimo bajo
+越过|越过 [边境]|to cross the border|cruzar la frontera
+香料|[天然] 香料|natural spices|especias naturales
+充沛|[精力] 充沛|full of energy|lleno de energía
+简要|简要 [介绍]|to introduce briefly|presentar brevemente
+胸怀|[宽广] 的 胸怀|broad-mindedness|gran corazón
+学说|[创立] 学说|to found a theory|fundar una doctrina
+平坦|平坦 的 [道路]|a smooth road|un camino llano
+权衡|权衡 [利弊]|to weigh the pros and cons|sopesar los pros y los contras
+抉择|[艰难] 的 抉择|a difficult choice|una decisión difícil
+丢弃|丢弃 [垃圾]|to throw away rubbish|tirar la basura
+订阅|订阅 [杂志]|to subscribe to a magazine|suscribirse a una revista
+愉悦|愉悦 的 [心情]|a joyful mood|un ánimo alegre
+打发|打发 [时间]|to pass the time|pasar el tiempo
+庄重|庄重 的 [场合]|a solemn occasion|una ocasión solemne
+贬低|贬低 [别人]|to belittle others|menospreciar a los demás
+狭隘|狭隘 的 [观念]|narrow ideas|ideas estrechas
+山脉|[壮丽] 的 山脉|a magnificent mountain range|una cordillera majestuosa
+淡水|淡水 [资源]|freshwater resources|recursos de agua dulce
+款待|[热情] 款待|warm hospitality|una cálida acogida
+颠覆|颠覆 [政权]|to overthrow a regime|derrocar un régimen
+推卸|推卸 [责任]|to shirk responsibility|eludir la responsabilidad
+收割|收割 [小麦]|to harvest wheat|cosechar trigo
+明智|明智 的 [选择]|a sensible choice|una elección sensata
+螺丝|[拧] 螺丝|to turn a screw|atornillar
+隐形|隐形 [眼镜]|contact lenses|lentillas
+慈善|慈善 [活动]|charity event|acto benéfico
+注销|注销 [账户]|to close an account|cancelar una cuenta
+和蔼|和蔼 的 [老人]|a kindly old person|un anciano afable
+奥秘|[宇宙] 的 奥秘|the mysteries of the universe|los misterios del universo
+通俗|通俗 [小说]|popular fiction|novela popular
+精简|精简 [机构]|to streamline an organisation|simplificar la organización
+秀丽|秀丽 的 [风景]|beautiful scenery|un hermoso paisaje
+瞄准|瞄准 [目标]|to aim at a target|apuntar al objetivo
+触摸|触摸 [屏幕]|to touch the screen|tocar la pantalla
+线条|[流畅] 的 线条|flowing lines|líneas fluidas
+剪辑|剪辑 [视频]|to edit a video|editar un vídeo
+激活|激活 [账号]|to activate an account|activar una cuenta
+奇特|奇特 的 [现象]|a peculiar phenomenon|un fenómeno curioso
+护理|护理 [病人]|to nurse a patient|cuidar a un enfermo
+水利|水利 [工程]|water conservancy project|obra hidráulica
+清单|[购物] 清单|shopping list|lista de la compra
+筹划|筹划 [活动]|to plan an event|organizar un evento
+邪恶|邪恶 的 [力量]|evil forces|fuerzas malignas
+怀旧|怀旧 [歌曲]|nostalgic song|canción nostálgica
+海啸|[引发] 海啸|to trigger a tsunami|provocar un tsunami
+接纳|接纳 [移民]|to accept immigrants|acoger a inmigrantes
+缕|一 缕 [阳光]|a ray of sunlight|un rayo de sol
+瓶颈|[遇到] 瓶颈|to hit a bottleneck|llegar a un punto muerto
+短暂|短暂 的 [休息]|a short rest|un breve descanso
+活期|活期 [存款]|current account deposit|depósito a la vista
+湖泊|[巨大] 的 湖泊|a huge lake|un enorme lago
+列举|列举 [例子]|to list examples|enumerar ejemplos
+虚荣|虚荣 [心]|vanity|vanidad
+缴纳|缴纳 [费用]|to pay fees|pagar las tasas
+歌颂|歌颂 [英雄]|to sing the praises of heroes|cantar las alabanzas de los héroes
+后裔|[贵族] 后裔|of noble descent|descendiente de nobles
+扭曲|扭曲 [事实]|to twist the facts|distorsionar los hechos
+分担|分担 [家务]|to share the housework|compartir las tareas de casa
+静止|静止 [状态]|a state of rest|estado de reposo
+入侵|[敌人] 入侵|the enemy invades|invasión enemiga
+陈列|陈列 [商品]|to display goods|exponer productos
+投掷|投掷 [石头]|to throw stones|lanzar piedras
+愚昧|愚昧 [无知]|ignorant|ignorante
+洽谈|洽谈 [业务]|to discuss business|negociar
+菜肴|[丰盛] 的 菜肴|a rich spread of dishes|platos abundantes
+标语|[张贴] 标语|to put up slogans|pegar carteles con consignas
+稚嫩|稚嫩 的 [声音]|a childish voice|una voz infantil
+裂缝|[墙] 上 的 裂缝|a crack in the wall|una grieta en la pared
+运转|[机器] 运转|the machine runs|la máquina funciona
+高压|高压 [电线]|high-voltage cable|cable de alta tensión
+捷径|[走] 捷径|to take a short cut|tomar un atajo
+贵宾|[接待] 贵宾|to receive VIPs|recibir a invitados de honor
+丑陋|丑陋 的 [外表]|an ugly appearance|un aspecto feo
+油腻|油腻 的 [食物]|greasy food|comida grasienta
+迟缓|[行动] 迟缓|slow-moving|de movimientos lentos
+舒畅|[心情] 舒畅|to feel light-hearted|sentirse a gusto
+验收|验收 [工程]|to check and accept a project|dar el visto bueno a la obra
+顽皮|顽皮 的 [孩子]|a mischievous child|un niño travieso
+富翁|[亿万] 富翁|billionaire|multimillonario
+数据库|[建立] 数据库|to build a database|crear una base de datos
+推选|推选 [代表]|to elect a representative|elegir a un representante
+手册|[使用] 手册|user manual|manual de uso
+天鹅|[白] 天鹅|white swan|cisne blanco
+政党|[民主] 政党|democratic party|partido democrático
+镶嵌|镶嵌 [宝石]|to set gemstones|engastar piedras preciosas
+朴实|朴实 的 [语言]|plain language|un lenguaje sencillo
+礼节|[外交] 礼节|diplomatic etiquette|protocolo diplomático
+败坏|败坏 [名声]|to ruin a reputation|arruinar la reputación
+宽阔|宽阔 的 [马路]|a wide road|una calle ancha
+牵挂|牵挂 [家人]|to worry about one's family|estar pendiente de la familia
+家禽|[饲养] 家禽|to raise poultry|criar aves de corral
+适量|适量 [运动]|a moderate amount of exercise|ejercicio con moderación
+口才|[好] 口才|eloquence|facilidad de palabra
+深情|深情 的 [歌声]|soulful singing|un canto lleno de sentimiento
+视察|视察 [工作]|to inspect the work|inspeccionar el trabajo
+联赛|[足球] 联赛|football league|liga de fútbol
+牌照|[汽车] 牌照|car number plate|matrícula del coche
+事务所|[律师] 事务所|law firm|bufete de abogados
+田园|田园 [风光]|rural scenery|paisaje campestre
+增收|[农民] 增收|farmers earn more|aumentan los ingresos de los campesinos
+直观|直观 的 [印象]|a direct impression|una impresión directa
+奠定|奠定 [基础]|to lay the foundation|sentar las bases
+杜绝|杜绝 [浪费]|to put an end to waste|acabar con el despilfarro
+拟定|拟定 [计划]|to draw up a plan|elaborar un plan
+裁缝|[手艺] 高超 的 裁缝|a highly skilled tailor|un sastre muy hábil
+时事|时事 [新闻]|current affairs news|noticias de actualidad
+化肥|[使用] 化肥|to use chemical fertiliser|usar abono químico
+雄厚|雄厚 的 [资金]|ample funds|abundantes fondos
+判定|判定 [胜负]|to decide who wins|determinar quién gana
+搁浅|[轮船] 搁浅|the ship runs aground|el barco encalla
+证人|[寻找] 证人|to look for a witness|buscar un testigo
+遇难|遇难 [人员]|victims (of an accident)|víctimas mortales
+藏品|[博物馆] 藏品|museum collection|colección del museo
+饱和|[市场] 饱和|a saturated market|mercado saturado
+庸俗|庸俗 的 [趣味]|vulgar tastes|gustos vulgares
+背诵|背诵 [课文]|to recite the text|recitar el texto
+周转|[资金] 周转|cash flow|flujo de dinero
+荒凉|荒凉 的 [沙漠]|a desolate desert|un desierto desolado
+嘈杂|嘈杂 的 [环境]|noisy surroundings|un entorno ruidoso
+耕地|[保护] 耕地|to protect arable land|proteger las tierras de cultivo
+明媚|明媚 的 [阳光]|bright sunshine|un sol radiante
+冷气|[开] 冷气|to turn on the air conditioning|poner el aire acondicionado
+健美|健美 的 [身材]|a fit figure|una figura atlética
+梳|梳 [头发]|to comb one's hair|peinarse
+估算|估算 [成本]|to estimate the cost|calcular el coste
+柱子|[石头] 柱子|stone pillar|columna de piedra
+取缔|取缔 [非法] 组织|to ban an illegal organisation|prohibir una organización ilegal
+牢骚|[发] 牢骚|to grumble|quejarse
+弊端|[制度] 的 弊端|flaws in the system|los defectos del sistema
+调控|[宏观] 调控|macro-control|control macroeconómico
+竣工|[工程] 竣工|the project is completed|terminan las obras
+野餐|[去] 公园 野餐|to have a picnic in the park|ir de pícnic al parque
+遛|遛 [狗]|to walk the dog|pasear al perro
+接见|接见 [代表]|to receive representatives|recibir a los representantes
+祭奠|祭奠 [祖先]|to pay respects to ancestors|rendir homenaje a los antepasados
+雇|雇 [司机]|to hire a driver|contratar a un chófer
+审批|审批 [文件]|to approve documents|aprobar documentos
+低谷|[人生] 低谷|low point in life|el peor momento de la vida
+信贷|[银行] 信贷|bank credit|crédito bancario
+配音|配音 [演员]|voice actor|actor de doblaje
+财经|财经 [新闻]|financial news|noticias económicas
+庙会|[逛] 庙会|to go to a temple fair|ir a la feria del templo
+界线|[划分] 界线|to draw a line|trazar un límite
+裹|裹 [围巾]|to wrap a scarf round oneself|envolverse en una bufanda
+萌芽|[爱情] 的 萌芽|the first signs of love|el nacimiento del amor
+压榨|压榨 [工人]|to squeeze workers dry|exprimir a los obreros
+巨额|巨额 [财产]|vast property|una enorme fortuna
+踹|踹 [门]|to kick the door|dar una patada a la puerta
+选项|[正确] 选项|correct option|opción correcta
+克制|克制 [情绪]|to restrain one's emotions|contener las emociones
+疏通|疏通 [管道]|to unblock a pipe|desatascar una tubería
+坦克|[驾驶] 坦克|to drive a tank|conducir un tanque
+优雅|优雅 的 [动作]|elegant movements|movimientos elegantes
+隔阂|[消除] 隔阂|to remove barriers between people|eliminar las barreras entre las personas
+风气|[社会] 风气|social climate|ambiente social
+抱负|[实现] 抱负|to realise one's ambitions|cumplir las aspiraciones
+变更|变更 [地址]|to change one's address|cambiar de dirección
+资历|[丰富] 的 资历|a wealth of experience|un amplio historial profesional
+草药|[采] 草药|to gather herbs|recoger hierbas medicinales
+谋取|谋取 [利益]|to seek gain|buscar beneficio
+繁重|繁重 的 [家务]|heavy housework|pesadas tareas domésticas
+去除|去除 [皱纹]|to remove wrinkles|eliminar las arrugas
+勘探|勘探 [石油]|to explore for oil|buscar petróleo
+枯竭|[资源] 枯竭|resources run dry|se agotan los recursos
+答辩|[论文] 答辩|thesis defence|defensa de la tesis
+包庇|包庇 [罪犯]|to shield a criminal|encubrir a un criminal
+谦逊|谦逊 的 [态度]|a modest attitude|una actitud humilde
+倡议|[发出] 倡议|to launch an initiative|lanzar una iniciativa
+谋求|谋求 [发展]|to seek development|buscar el desarrollo
+下滑|[业绩] 下滑|results decline|bajan los resultados
+通报|通报 [情况]|to report on the situation|informar de la situación
+报案|[向] 警察 报案|to report a crime to the police|denunciar ante la policía
+摇篮|[婴儿] 摇篮|baby's cradle|cuna de bebé
+逃生|[紧急] 逃生|emergency escape|huida de emergencia
+流派|[艺术] 流派|school of art|corriente artística
+粗略|粗略 的 [估计]|a rough estimate|una estimación aproximada
+库存|[商品] 库存|stock of goods|existencias
+漫游|[国际] 漫游|international roaming|itinerancia internacional
+天花板|[刷] 天花板|to paint the ceiling|pintar el techo
+补给|[食物] 补给|food supplies|suministro de alimentos
+熨|熨 [衣服]|to iron clothes|planchar la ropa
+诬陷|诬陷 [别人]|to frame someone|incriminar falsamente a alguien
+蕴藏|蕴藏 [能量]|to hold energy within|encerrar energía
+兴旺|[生意] 兴旺|business is booming|el negocio prospera
+折叠|折叠 [椅子]|folding chair|silla plegable
+仇恨|[民族] 仇恨|ethnic hatred|odio étnico
+魔力|[神奇] 的 魔力|magical power|un poder mágico
+共识|[达成] 共识|to reach a consensus|llegar a un consenso
+气管|气管 [发炎]|inflamed windpipe|tráquea inflamada
+凶恶|凶恶 的 [敌人]|a vicious enemy|un enemigo feroz
+封建|封建 [社会]|feudal society|sociedad feudal
+深奥|深奥 的 [道理]|a profound truth|una verdad profunda
+扩充|扩充 [队伍]|to expand the ranks|ampliar las filas
+和气|和气 的 [老板]|a friendly boss|un jefe amable
+疑点|[案件] 的 疑点|doubtful points in a case|puntos dudosos del caso
+颓废|颓废 的 [生活]|a decadent life|una vida decadente
+国土|国土 [面积]|area of a country|superficie del país
+走势|[股票] 走势|share price trend|evolución de las acciones
+潦草|潦草 的 [字迹]|messy handwriting|una letra descuidada
+侵占|侵占 [土地]|to seize land|ocupar tierras
+启蒙|启蒙 [教育]|early education|educación inicial
+干部|[提拔] 干部|to promote officials|ascender a los cuadros
+枣|[红] 枣|red date|dátil rojo
+苦涩|苦涩 的 [味道]|a bitter taste|un sabor amargo
+疗法|[传统] 疗法|traditional therapy|terapia tradicional
+贫穷|贫穷 的 [国家]|a poor country|un país pobre
+飙升|[物价] 飙升|prices soar|se disparan los precios
+调剂|调剂 [生活]|to add variety to life|dar variedad a la vida
+开明|开明 的 [父母]|open-minded parents|padres de mente abierta
+外资|外资 [企业]|foreign-funded enterprise|empresa de capital extranjero
+态势|[发展] 态势|state of development|marcha del desarrollo
+团伙|[犯罪] 团伙|criminal gang|banda criminal
+退化|[视力] 退化|eyesight gets worse|deterioro de la vista
+办学|[私人] 办学|private running of schools|gestión privada de escuelas
+焦躁|焦躁 的 [心情]|a fretful mood|un ánimo inquieto
+药材|[名贵] 的 药材|precious medicinal materials|valiosas hierbas medicinales
+放宽|放宽 [限制]|to relax restrictions|suavizar las restricciones
+忌讳|[犯] 忌讳|to break a taboo|romper un tabú
+宏观|宏观 [经济]|macroeconomy|macroeconomía
+错觉|[产生] 错觉|to have an illusion|tener una ilusión engañosa
+通货膨胀|[控制] 通货膨胀|to control inflation|controlar la inflación
+废品|[回收] 废品|to recycle scrap|reciclar chatarra
+秉持|秉持 [原则]|to hold to a principle|mantener un principio
+冗长|冗长 的 [会议]|a long, tedious meeting|una reunión interminable
+搜查|搜查 [房间]|to search a room|registrar una habitación
+铭记|铭记 [历史]|to remember history|recordar siempre la historia
+沉甸甸|沉甸甸 的 [书包]|a heavy schoolbag|una mochila pesadísima
+飘扬|[国旗] 飘扬|the national flag flutters|ondea la bandera nacional
+请柬|[婚礼] 请柬|wedding invitation|invitación de boda
+文雅|文雅 的 [举止]|refined manners|modales refinados
+新潮|新潮 的 [发型]|a trendy hairstyle|un peinado de moda
+郁闷|郁闷 的 [心情]|a gloomy mood|un ánimo apagado
+打捞|打捞 [尸体]|to recover a body from the water|sacar un cadáver del agua
+传奇|传奇 [人物]|legendary figure|figura legendaria
+嗓音|[甜美] 的 嗓音|a sweet voice|una voz dulce
+疏散|疏散 [群众]|to evacuate people|evacuar a la gente
+笛子|[吹] 笛子|to play the flute|tocar la flauta
+起诉|起诉 [公司]|to sue a company|demandar a una empresa
+破案|[警察] 破案|the police solve a case|la policía resuelve un caso
+温习|温习 [课文]|to review the text|repasar el texto
+夸耀|夸耀 [财富]|to show off one's wealth|presumir de riqueza
+诚意|[表示] 诚意|to show sincerity|mostrar sinceridad
+拴|拴 [狗]|to tie up a dog|atar un perro
+威望|[崇高] 的 威望|great prestige|un gran prestigio
+抹杀|抹杀 [功劳]|to deny someone's merits|negar los méritos
+遮挡|遮挡 [视线]|to block the view|tapar la vista
+领事馆|[中国] 领事馆|Chinese consulate|consulado de China
+猖狂|猖狂 的 [小偷儿]|brazen thieves|ladrones descarados
+夸大|夸大 [事实]|to exaggerate the facts|exagerar los hechos
+破旧|破旧 的 [房屋]|a run-down house|una casa vieja y deteriorada
+泥泞|泥泞 的 [道路]|a muddy road|un camino embarrado
+裁决|[公正] 的 裁决|a fair ruling|un fallo justo
+立案|立案 [调查]|to open an investigation|abrir una investigación
+振兴|振兴 [经济]|to revitalise the economy|reactivar la economía
+壮丽|壮丽 的 [景色]|magnificent scenery|un paisaje majestuoso
+佳肴|[美味] 佳肴|delicious dishes|platos exquisitos
+尾声|[接近] 尾声|to draw to a close|acercarse al final
+段落|[文章] 段落|paragraph of an article|párrafo de un artículo
+环绕|环绕 [地球]|to go round the Earth|girar alrededor de la Tierra
+招牌|[商店] 招牌|shop sign|letrero de la tienda
+古朴|古朴 的 [建筑]|simple, old-style buildings|edificios antiguos y sencillos
+裸露|裸露 的 [皮肤]|bare skin|piel desnuda
+灯泡|[换] 灯泡|to change a light bulb|cambiar una bombilla
+抽签|抽签 [决定]|to decide by drawing lots|decidir por sorteo
+慈祥|慈祥 的 [奶奶]|a kindly grandmother|una abuela bondadosa
+追踪|追踪 [罪犯]|to track down a criminal|seguir la pista a un criminal
+强盗|[抓] 住 强盗|to catch a robber|atrapar a un bandido
+安定|安定 的 [社会]|a stable society|una sociedad estable
+感恩|感恩 [父母]|to be thankful to one's parents|dar gracias a los padres
+红润|红润 的 [脸色]|a rosy complexion|un color saludable
+填补|填补 [空白]|to fill a gap|llenar un vacío
+把关|把关 [质量]|to check on quality|controlar la calidad
+哺乳|哺乳 [动物]|mammal|mamífero
+谢绝|谢绝 [参观]|no visitors|prohibidas las visitas
+辽阔|辽阔 的 [草原]|vast grassland|una inmensa pradera
+丰厚|丰厚 的 [奖金]|a generous bonus|una generosa bonificación
+斗志|[激发] 斗志|to stir up fighting spirit|despertar el espíritu de lucha
+盛大|盛大 的 [宴会]|a grand banquet|un gran banquete
+健壮|健壮 的 [身体]|a strong body|un cuerpo robusto
+高血压|[患] 高血压|to have high blood pressure|tener hipertensión
+口罩|[戴] 口罩|to wear a mask|llevar mascarilla
+丰硕|丰硕 的 [成果]|rich results|abundantes frutos
+珍稀|珍稀 [动物]|rare animals|animales raros
+礼仪|礼仪 [培训]|etiquette training|curso de protocolo
+犀利|犀利 的 [语言]|sharp language|un lenguaje mordaz
+就任|就任 [总统]|to take office as president|asumir la presidencia
+正宗|正宗 的 [火锅]|authentic hotpot|auténtico hotpot
+抗生素|[服用] 抗生素|to take antibiotics|tomar antibióticos
+雄性|雄性 [动物]|male animal|animal macho
+牧场|[广阔] 的 牧场|vast pastures|amplios pastos
+喧闹|喧闹 的 [街道]|a noisy street|una calle ruidosa
+过量|过量 [运动]|too much exercise|exceso de ejercicio
+口碑|[良好] 的 口碑|a good reputation|buena fama
+团聚|[家人] 团聚|a family reunion|reunión familiar
+警报|[发出] 警报|to sound the alarm|dar la alarma
+外籍|外籍 [员工]|foreign employee|empleado extranjero
+显示器|[电脑] 显示器|computer monitor|monitor de ordenador
+拄|拄 [拐杖]|to lean on a walking stick|apoyarse en un bastón
+污蔑|污蔑 [别人]|to smear others|calumniar a los demás
+吹捧|吹捧 [领导]|to flatter the boss|adular al jefe
+开发区|[经济] 开发区|economic development zone|zona de desarrollo económico
+小品|小品 [演员]|comedy sketch actor|actor de sketches
+火热|火热 的 [太阳]|a blazing sun|un sol abrasador
+困境|[陷入] 困境|to get into difficulties|verse en apuros
+杀害|杀害 [人质]|to kill hostages|asesinar a los rehenes
+揭示|揭示 [真相]|to reveal the truth|revelar la verdad
+索取|索取 [赔偿]|to claim compensation|exigir una indemnización
+挟持|挟持 [人质]|to take hostages|tomar rehenes
+监管|监管 [部门]|regulatory department|organismo regulador
+严谨|严谨 的 [态度]|a rigorous attitude|una actitud rigurosa
+耐用|耐用 的 [家具]|durable furniture|muebles duraderos
+兴隆|[生意] 兴隆|business is thriving|el negocio va viento en popa
+查获|查获 [毒品]|to seize drugs|incautar drogas
+寓言|寓言 [故事]|fable|fábula
+调试|调试 [设备]|to adjust equipment|ajustar los equipos
+宣读|宣读 [判决]|to read out a verdict|leer la sentencia
+霸占|霸占 [土地]|to seize land by force|apropiarse de la tierra
+萝卜|[拔] 萝卜|to pull up radishes|arrancar rábanos
+稳固|稳固 的 [基础]|a firm foundation|una base firme
+单薄|单薄 的 [衣服]|thin clothing|ropa fina
+斟酌|斟酌 [词语]|to weigh one's words|medir las palabras
+盛产|盛产 [水果]|to abound in fruit|producir mucha fruta
+赤道|[穿越] 赤道|to cross the equator|cruzar el ecuador
+鹰|鹰 [飞翔]|an eagle soars|el águila vuela
+憧憬|憧憬 [未来]|to long for the future|soñar con el futuro
+口令|[喊] 口令|to shout commands|dar órdenes a voces
+无能|无能 的 [领导]|an incompetent leader|un jefe incompetente
+冰棍儿|[吃] 冰棍儿|to eat an ice lolly|comer un polo
+处方|[开] 处方|to write a prescription|hacer una receta
+空军|空军 [基地]|air force base|base aérea
+手帕|[丝绸] 手帕|silk handkerchief|pañuelo de seda
+炸弹|[投] 炸弹|to drop a bomb|lanzar una bomba
+解救|解救 [人质]|to rescue hostages|liberar a los rehenes
+挑拨|挑拨 [关系]|to sow discord|sembrar cizaña
+巴结|巴结 [领导]|to suck up to the boss|hacer la pelota al jefe
+害虫|[消灭] 害虫|to get rid of pests|eliminar plagas
+胶囊|[服用] 胶囊|to take a capsule|tomar una cápsula
+断裂|[骨头] 断裂|the bone breaks|se rompe el hueso
+驳回|驳回 [上诉]|to dismiss an appeal|desestimar un recurso
+资质|[企业] 资质|company qualifications|acreditación de la empresa
+诉说|诉说 [痛苦]|to tell of one's suffering|contar las penas
+抽样|抽样 [调查]|sample survey|encuesta por muestreo
+富足|富足 的 [生活]|a life of plenty|una vida holgada
+面孔|[陌生] 的 面孔|an unfamiliar face|una cara desconocida
+撬|撬 [锁]|to pick a lock|forzar la cerradura
+设定|设定 [目标]|to set a goal|fijar una meta
+乐谱|[看] 乐谱|to read sheet music|leer una partitura
+廉洁|廉洁 的 [官员]|an honest official|un funcionario íntegro
+边疆|[保卫] 边疆|to defend the frontier|defender la frontera
+陡峭|陡峭 的 [山坡]|a steep hillside|una ladera empinada
+亏待|亏待 [员工]|to treat staff unfairly|tratar mal a los empleados
+淡季|[旅游] 淡季|low season for tourism|temporada baja de turismo
+奶酪|奶酪 [蛋糕]|cheesecake|tarta de queso
+矿产|矿产 [资源]|mineral resources|recursos minerales
+攻读|攻读 [博士]|to study for a doctorate|cursar un doctorado
+狐狸|[狡猾] 的 狐狸|a sly fox|un zorro astuto
+坎坷|坎坷 的 [命运]|a life full of ups and downs|un destino lleno de dificultades
+含蓄|含蓄 的 [表达]|an implicit way of putting it|una expresión sutil
+深化|深化 [改革]|to deepen reform|profundizar la reforma
+茂盛|茂盛 的 [树木]|flourishing trees|árboles frondosos
+贫乏|[知识] 贫乏|lacking in knowledge|falto de conocimientos
+精湛|精湛 的 [演技]|superb acting|una interpretación magistral
+煤气|[打开] 煤气|to turn on the gas|abrir el gas
+痴迷|痴迷 [音乐]|to be crazy about music|estar loco por la música
+骏马|[奔跑] 的 骏马|a galloping steed|un corcel al galope
+违约|违约 [责任]|liability for breach of contract|responsabilidad por incumplimiento
+粉丝|[明星] 的 粉丝|a star's fans|los fans de una estrella
+老化|[人口] 老化|population ageing|envejecimiento de la población
+高贵|高贵 的 [气质]|a noble air|un aire distinguido
+修正|修正 [错误]|to correct a mistake|rectificar un error
+亮点|[演出] 的 亮点|the highlight of the show|lo mejor del espectáculo
+讥笑|讥笑 [别人]|to jeer at others|mofarse de los demás
+防疫|防疫 [措施]|epidemic prevention measures|medidas contra la epidemia
+谋害|谋害 [皇帝]|to plot to kill the emperor|tramar la muerte del emperador
+欠缺|欠缺 [经验]|to lack experience|faltar experiencia
+漆黑|漆黑 的 [夜晚]|a pitch-dark night|una noche oscurísima
+缆车|[坐] 缆车|to take a cable car|subir en teleférico
+外向|外向 的 [性格]|an outgoing character|un carácter extrovertido
+亭子|[公园] 里 的 亭子|the pavilion in the park|el pabellón del parque
+次品|[销毁] 次品|to destroy defective goods|destruir productos defectuosos
+催促|催促 [孩子] 起床|to hurry a child out of bed|meter prisa a un niño para que se levante
+仙女|[美丽] 的 仙女|a beautiful fairy|una hermosa hada
+发言人|[政府] 发言人|government spokesperson|portavoz del gobierno
+稀奇|稀奇 的 [事情]|a strange thing|una cosa rara
+廉价|廉价 [劳动力]|cheap labour|mano de obra barata
+绽放|[鲜花] 绽放|flowers bloom|se abren las flores
+烧毁|烧毁 [房屋]|to burn down a house|quemar una casa
+拎|拎 [包]|to carry a bag|llevar un bolso en la mano
+焚烧|焚烧 [垃圾]|to burn rubbish|incinerar la basura
+许愿|[对] 着 蜡烛 许愿|to make a wish over the candles|pedir un deseo ante las velas
+缝|缝 [衣服]|to sew clothes|coser ropa
+歼灭|歼灭 [敌人]|to wipe out the enemy|aniquilar al enemigo
+充裕|充裕 的 [时间]|plenty of time|tiempo de sobra
+混浊|混浊 的 [空气]|foul air|aire viciado
+畜牧|畜牧 [业]|animal husbandry|ganadería
+芯片|[电脑] 芯片|computer chip|chip de ordenador
+炫耀|炫耀 [财富]|to flaunt one's wealth|alardear de riqueza
+外星人|[寻找] 外星人|to look for aliens|buscar extraterrestres
+苦恼|[感到] 苦恼|to feel troubled|sentirse angustiado
+太极|[打] 太极|to do tai chi|practicar taichí
+冲洗|冲洗 [伤口]|to rinse a wound|lavar una herida
+低估|低估 [对手]|to underestimate an opponent|subestimar al rival
+温室|温室 [效应]|greenhouse effect|efecto invernadero
+囚犯|[释放] 囚犯|to release a prisoner|liberar a un preso
+农历|农历 [新年]|Lunar New Year|Año Nuevo lunar
+联欢|联欢 [活动]|get-together|fiesta de convivencia
+海盗|海盗 [船]|pirate ship|barco pirata
+清静|清静 的 [环境]|quiet surroundings|un entorno tranquilo
+羞愧|[感到] 羞愧|to feel ashamed|sentir vergüenza
+首饰|[戴] 首饰|to wear jewellery|llevar joyas
+艳丽|艳丽 的 [服装]|gorgeous, colourful clothes|ropa de colores vistosos
+坚守|坚守 [岗位]|to stay at one's post|mantenerse en su puesto
+陶冶|陶冶 [性情]|to refine one's character|cultivar el carácter
+梳理|梳理 [头发]|to comb one's hair|peinarse el pelo
+宝石|[珍贵] 的 宝石|a precious gem|una piedra preciosa
+序言|[写] 序言|to write a preface|escribir un prólogo
+旗袍|[穿] 旗袍|to wear a qipao|llevar un qipao
+稠密|[人口] 稠密|densely populated|densamente poblado
+切磋|切磋 [技艺]|to compare notes and learn skills|intercambiar técnicas
+扫帚|[一] 把 扫帚|a broom|una escoba
+栽|栽 [树]|to plant a tree|plantar un árbol
+毯子|[盖] 毯子|to cover with a blanket|taparse con una manta
+屠杀|[大] 屠杀|massacre|masacre
+烦躁|[心情] 烦躁|to feel irritable|estar irritado
+清新|清新 的 [空气]|fresh air|aire puro
+勾勒|勾勒 [轮廓]|to sketch an outline|trazar el contorno
+滋润|滋润 [皮肤]|to moisturise the skin|hidratar la piel
+精明|精明 的 [商人]|a shrewd businessperson|un comerciante astuto
+倔强|倔强 的 [性格]|a stubborn character|un carácter terco
+分割|分割 [财产]|to divide up property|repartir los bienes
+勤俭|勤俭 [节约]|hard-working and thrifty|trabajador y ahorrador
+昌盛|[国家] 昌盛|a prosperous country|un país próspero
+繁体字|[写] 繁体字|to write traditional characters|escribir caracteres tradicionales
+正直|正直 的 [人]|an upright person|una persona íntegra
+净化|净化 [空气]|to purify the air|purificar el aire
+火炬|[点燃] 火炬|to light the torch|encender la antorcha
+执法|执法 [人员]|law enforcement officers|agentes de la ley
+中性|中性 [笔]|gel pen|bolígrafo de gel
+图纸|[设计] 图纸|design drawing|plano de diseño
+萎缩|[肌肉] 萎缩|muscle wasting|atrofia muscular
+壁画|[古代] 壁画|ancient mural|mural antiguo
+权限|[管理] 权限|admin rights|permisos de administrador
+平稳|平稳 [发展]|steady development|desarrollo estable
+顶级|顶级 [酒店]|top hotel|hotel de primera
+华侨|[海外] 华侨|overseas Chinese|chinos residentes en el extranjero
+茁壮|茁壮 [成长]|to grow up strong and healthy|crecer sano y fuerte
+顺从|顺从 [父母]|to obey one's parents|obedecer a los padres
+底蕴|[文化] 底蕴|cultural heritage|riqueza cultural
+低下|[效率] 低下|low efficiency|baja eficiencia
+震动|[地面] 震动|the ground shakes|tiembla el suelo
+修补|修补 [漏洞]|to fix a loophole|reparar un fallo
+跨国|跨国 [公司]|multinational company|empresa multinacional
+对联|[贴] 对联|to put up couplets|pegar pareados
+武侠|武侠 [小说]|martial arts novel|novela de artes marciales
+恳切|恳切 的 [语气]|an earnest tone|un tono sincero
+温带|温带 [气候]|temperate climate|clima templado
+桂花|桂花 [茶]|osmanthus tea|té de osmanto
+天分|[艺术] 天分|artistic talent|talento artístico
+瓜分|瓜分 [财产]|to carve up property|repartirse los bienes
+寝室|[打扫] 寝室|to clean the dormitory|limpiar el dormitorio
+贴切|贴切 的 [比喻]|an apt metaphor|una metáfora acertada
+私营|私营 [企业]|private enterprise|empresa privada
+破灭|[希望] 破灭|hopes are dashed|se esfuma la esperanza
+外貌|外貌 [描写]|description of appearance|descripción física
+终端|终端 [设备]|terminal device|dispositivo terminal
+潜在|潜在 的 [危险]|potential danger|peligro potencial
+按钮|[按] 按钮|to press a button|pulsar un botón
+人气|人气 [明星]|popular star|estrella popular
+简体字|[学] 简体字|to learn simplified characters|aprender caracteres simplificados
+学识|[丰富] 的 学识|extensive knowledge|amplios conocimientos

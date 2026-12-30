@@ -4,7 +4,7 @@ import { cleanName, NAME_MAX } from '../lib/duel';
 import { AccountError, useAccount } from '../lib/account';
 import { useFriends } from '../lib/friends';
 import { pkConfigured } from '../lib/room';
-import { PRIVACY_URL } from '../lib/safety';
+import { LICENSES_URL, PRIVACY_URL } from '../lib/safety';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
@@ -59,7 +59,7 @@ export function NamePanel() {
   );
 }
 
-/** Rules, privacy policy, and deleting my data. */
+/** Rules, privacy policy, where the voices come from, and deleting my data. */
 export function PrivacyPanel() {
   const { t } = useStore();
   const { login, busy, erase } = useAccount();
@@ -76,6 +76,8 @@ export function PrivacyPanel() {
     <View style={S.panel}>
       <Text style={[S.sub, { marginBottom: 0 }]}>{t.sfAgree}</Text>
       <Pressable style={st.link} accessibilityRole="link" onPress={() => Linking.openURL(PRIVACY_URL).catch(() => {})}><Text style={{ color: C.red, fontWeight: '700' }}>{t.sfPrivacy}</Text></Pressable>
+      <Text style={[S.sub, { marginBottom: 0 }]}>{t.aiVoice}</Text>
+      <Pressable style={st.link} accessibilityRole="link" onPress={() => Linking.openURL(LICENSES_URL).catch(() => {})}><Text style={{ color: C.red, fontWeight: '700' }}>{t.credits}</Text></Pressable>
       {pkConfigured && step !== 'sure' && <Pressable style={st.link} accessibilityRole="button" onPress={() => setStep('sure')}><Text style={{ color: C.bad, fontWeight: '700' }}>{login ? t.acDelete : t.sfDelete}</Text></Pressable>}
       {step === 'done' && <Text style={{ color: C.jade, fontWeight: '700' }}>{t.sfDeleted}</Text>}
       {step === 'sure' && (<>

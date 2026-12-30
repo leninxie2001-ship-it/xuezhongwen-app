@@ -8,6 +8,7 @@ import { connect, guarded, signIn } from './room';
 
 /** Privacy policy and rules, from public/privacy.html. Change this if the page lives somewhere else. */
 export const PRIVACY_URL = 'https://xuezhongwen-app.web.app/privacy.html';
+export const LICENSES_URL = PRIVACY_URL.replace('privacy.html', 'licenses.txt');
 export const CONSENT_URL = 'https://xuezhongwen-app.web.app/consent.html'; // the form a parent signs
 
 const HIDDEN = '•••';

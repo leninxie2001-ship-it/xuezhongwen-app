@@ -53,3 +53,8 @@ Recordings of Chinese characters and short words: Audio-CMN (https://github.com/
 Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. Silence was cut and the volume evened. The changed recordings are
 available under the same license: Creative Commons Attribution-ShareAlike 4.0 International,
 https://creativecommons.org/licenses/by-sa/4.0/
+
+
+Computer voices (AI): the Spanish and English recordings are made with Supertonic 3 by Supertone Inc. (OpenRAIL-M,
+https://huggingface.co/Supertone/supertonic-3), the Chinese sentences with Qwen3-TTS by the Qwen team and the Chinese words
+without a native speaker with CosyVoice 3 by FunAudioLLM (both Apache License 2.0). No real person said these texts.

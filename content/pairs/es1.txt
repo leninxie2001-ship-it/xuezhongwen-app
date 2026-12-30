@@ -1,0 +1,165 @@
+hola|[decir] hola|打招呼
+adiós|[decir] adiós|说再见
+gracias|[muchas] gracias|非常感谢|[dar] las gracias|道谢
+perdón|[pedir] perdón|道歉
+bien|[muy] bien|很好|[dormir] bien|睡得好
+el nombre|el nombre [completo]|全名|[escribir] el nombre|写名字
+ser|ser [médico]|是医生|ser [alto]|个子高
+estar|estar [cansado]|累了|estar en [casa]|在家
+tener|tener [hambre]|饿了|tener [tiempo]|有时间|tener [años]|……岁
+hacer|hacer la [comida]|做饭|hacer [deporte]|做运动|hacer una [pregunta]|提问
+ir|ir a la [playa]|去海滩|ir en [autobús]|坐公交车去
+venir|venir a [casa]|来家里
+querer|querer [agua]|想要水|querer a la [familia]|爱家人
+poder|poder [entrar]|可以进去
+hay|hay [gente]|有人
+gustar|me gusta el [café]|我喜欢咖啡|me gusta [bailar]|我喜欢跳舞
+la familia|una familia [grande]|一个大家庭|[vivir] con la familia|和家人住
+la madre|el [día] de la madre|母亲节
+el padre|un [buen] padre|一位好父亲
+el hermano|el hermano [mayor]|哥哥|el hermano [pequeño]|弟弟
+la hermana|la hermana [mayor]|姐姐|la hermana [pequeña]|妹妹
+el hijo|[tener] un hijo|有一个儿子|el hijo [único]|独生子
+la hija|la hija [mayor]|大女儿
+el abuelo|[visitar] al abuelo|看望爷爷
+el hombre|un hombre [alto]|一个高个子男人
+la mujer|una mujer [joven]|一位年轻女士
+el niño|un niño [pequeño]|一个小男孩
+la niña|una niña [guapa]|一个漂亮的小女孩
+el amigo|mi [mejor] amigo|我最好的朋友|un amigo [íntimo]|一位知心朋友
+el estudiante|un [buen] estudiante|一个好学生
+el profesor|el profesor de [español]|西班牙语老师
+el médico|[ir] al médico|去看医生
+el trabajo|[buscar] trabajo|找工作|un trabajo [nuevo]|一份新工作
+la gente|[mucha] gente|很多人|la gente [joven]|年轻人
+mucho|mucho [tiempo]|很多时间|mucha [gente]|很多人
+poco|poco [dinero]|很少的钱|[un] poco|一点儿
+todo|todo el [día]|一整天|todos los [días]|每天
+más|más [tarde]|晚些时候|más [grande]|更大
+la hora|¿[qué] hora es?|几点了？|[media] hora|半小时
+el día|[buenos] días|早上好|[todo] el día|一整天
+la semana|la semana [pasada]|上星期|la semana que [viene]|下星期
+el mes|el mes [pasado]|上个月
+el año|el año [nuevo]|新年|el año [pasado]|去年
+mañana|[hasta] mañana|明天见|mañana por la [tarde]|明天下午
+ayer|ayer por la [noche]|昨天晚上
+hoy|hoy por la [tarde]|今天下午
+ahora|ahora [mismo]|就是现在
+la noche|[buenas] noches|晚安|[por] la noche|在晚上
+levantarse|levantarse [temprano]|早起
+comer|comer [fruta]|吃水果|comer en un [restaurante]|在餐馆吃饭
+beber|beber [agua]|喝水|beber [vino]|喝酒
+dormir|dormir [bien]|睡得好|dormir la [siesta]|睡午觉
+trabajar|trabajar en una [empresa]|在公司工作|trabajar [mucho]|努力工作
+estudiar|estudiar [español]|学西班牙语|estudiar en la [universidad]|上大学
+vivir|vivir [solo]|一个人住|vivir en [Madrid]|住在马德里
+salir|salir de [casa]|出门|salir con [amigos]|和朋友出去
+cenar|cenar [pescado]|晚饭吃鱼|cenar [tarde]|很晚吃晚饭
+ducharse|ducharse con agua [fría]|洗冷水澡
+hablar|hablar [español]|说西班牙语|hablar por [teléfono]|打电话
+escuchar|escuchar [música]|听音乐|escuchar la [radio]|听广播
+leer|leer un [libro]|看书|leer el [periódico]|看报
+escribir|escribir una [carta]|写信|escribir el [nombre]|写名字
+ver|ver la [televisión]|看电视|ver una [película]|看电影
+saber|saber [nadar]|会游泳|saber la [respuesta]|知道答案
+entender|entender la [pregunta]|听懂问题|entender [bien]|听得很明白
+aprender|aprender [español]|学西班牙语|aprender a [conducir]|学开车
+la pregunta|[hacer] una pregunta|提问|una pregunta [difícil]|一个难题
+la palabra|una palabra [nueva]|一个生词|[buscar] una palabra|查单词
+la comida|la comida [china]|中国菜|[hacer] la comida|做饭
+el arroz|arroz [blanco]|白米饭|arroz con [leche]|牛奶米布丁
+el pan|pan con [tomate]|番茄面包|una [barra] de pan|一根长面包
+el huevo|un huevo [frito]|一个煎蛋|huevos con [jamón]|火腿鸡蛋
+la carne|carne de [cerdo]|猪肉|[comer] carne|吃肉
+el pescado|pescado [fresco]|新鲜的鱼|[comer] pescado|吃鱼
+la fruta|fruta [fresca]|新鲜水果|[lavar] la fruta|洗水果
+la manzana|una manzana [roja]|一个红苹果|[comer] una manzana|吃苹果
+la verdura|verdura [fresca]|新鲜蔬菜|[sopa] de verdura|蔬菜汤
+el desayuno|[preparar] el desayuno|做早饭|un desayuno [rico]|美味的早餐
+el agua|un [vaso] de agua|一杯水|agua [fría]|凉水
+el té|té [verde]|绿茶|una [taza] de té|一杯茶
+el café|café con [leche]|牛奶咖啡|[tomar] un café|喝杯咖啡
+la leche|un [vaso] de leche|一杯牛奶|leche [caliente]|热牛奶
+el zumo|zumo de [naranja]|橙汁
+el restaurante|un restaurante [chino]|一家中餐馆|[cenar] en un restaurante|在餐馆吃晚饭
+la cuenta|[pagar] la cuenta|买单|[pedir] la cuenta|要账单
+el vaso|un vaso de [agua]|一杯水
+el hambre|[tener] hambre|饿了|[mucha] hambre|很饿
+la sed|[tener] sed|口渴
+la casa|una casa [grande]|一座大房子|[volver] a casa|回家
+la habitación|una habitación [doble]|双人间|[reservar] una habitación|订房间
+la cocina|[limpiar] la cocina|打扫厨房|la cocina [española]|西班牙菜
+el baño|el [cuarto] de baño|卫生间
+la puerta|[abrir] la puerta|开门|[cerrar] la puerta|关门
+la ventana|[abrir] la ventana|开窗|[cerrar] la ventana|关窗
+la mesa|[poner] la mesa|摆餐具|[reservar] una mesa|订位子
+la silla|una silla [cómoda]|一把舒服的椅子
+la cama|[hacer] la cama|铺床|una cama [doble]|一张双人床
+la llave|la llave del [coche]|车钥匙|[perder] las llaves|弄丢钥匙
+la escuela|[ir] a la escuela|去上学
+la clase|la clase de [español]|西班牙语课|[ir] a clase|去上课
+el libro|[leer] un libro|看书|un libro [interesante]|一本有趣的书
+el bolígrafo|un bolígrafo [azul]|一支蓝色圆珠笔
+el papel|una [hoja] de papel|一张纸
+el teléfono|el [número] de teléfono|电话号码|[contestar] el teléfono|接电话
+el móvil|un móvil [nuevo]|一部新手机|[cargar] el móvil|给手机充电
+el ordenador|[encender] el ordenador|打开电脑|un ordenador [portátil]|笔记本电脑
+la foto|[hacer] una foto|拍照|una foto [antigua]|一张旧照片
+la bolsa|una bolsa de [plástico]|塑料袋
+la tienda|una tienda de [ropa]|服装店|la tienda está [cerrada]|商店关门了
+comprar|comprar [ropa]|买衣服|comprar un [billete]|买票
+el dinero|[gastar] dinero|花钱|[ganar] dinero|赚钱
+costar|costar [mucho]|很贵
+barato|un [hotel] barato|便宜的旅馆|un [vuelo] barato|便宜的航班
+caro|un [coche] caro|一辆昂贵的车|[muy] caro|很贵
+la ropa|[lavar] la ropa|洗衣服|ropa de [invierno]|冬天的衣服
+la camisa|una camisa [blanca]|一件白衬衫|[planchar] la camisa|熨衬衫
+el zapato|un [par] de zapatos|一双鞋|zapatos [cómodos]|舒服的鞋
+el abrigo|un abrigo de [invierno]|一件冬天的大衣|[ponerse] el abrigo|穿上大衣
+el autobús|la [parada] de autobús|公交车站|[coger] el autobús|坐公交车
+el tren|un [billete] de tren|一张火车票|[perder] el tren|错过火车
+el coche|[conducir] un coche|开车|[aparcar] el coche|停车
+el avión|[viajar] en avión|坐飞机旅行|un [billete] de avión|一张机票
+la estación|la estación de [tren]|火车站|la estación de [metro]|地铁站
+la calle|[cruzar] la calle|过马路|una calle [tranquila]|一条安静的街
+la ciudad|una ciudad [grande]|一座大城市|el [centro] de la ciudad|市中心
+el hotel|[reservar] un hotel|订酒店|un hotel [barato]|便宜的旅馆
+el hospital|[estar] en el hospital|住院
+el aeropuerto|[llegar] al aeropuerto|到达机场
+aquí|aquí [cerca]|就在附近|[ven] aquí|过来
+cerca|cerca de la [estación]|在车站附近|[muy] cerca|很近
+lejos|lejos de [casa]|离家很远|[muy] lejos|很远
+con|café con [leche]|牛奶咖啡|con mis [amigos]|和我的朋友们一起
+sin|sin [azúcar]|不加糖|sin [dinero]|没有钱
+muy|muy [bien]|很好|muy [grande]|很大
+feliz|feliz [cumpleaños]|生日快乐|una [familia] feliz|一个幸福的家庭
+cansado|[muy] cansado|很累|cansado de [trabajar]|工作累了
+el tiempo|hace [buen] tiempo|天气好|[tener] tiempo|有时间
+el sol|[tomar] el sol|晒太阳|[gafas] de sol|太阳镜
+llover|llover [mucho]|下大雨
+el frío|[hace] frío|天气冷|[tener] frío|觉得冷
+el calor|[hace] calor|天气热|[mucho] calor|很热
+jugar|jugar al [fútbol]|踢足球|jugar con los [niños]|和孩子们玩
+la música|[escuchar] música|听音乐|música [clásica]|古典音乐
+la película|[ver] una película|看电影|una película de [terror]|恐怖片
+caminar|caminar por la [playa]|在海滩上散步|caminar [despacio]|慢慢走
+el fin de semana|[buen] fin de semana|周末愉快|el fin de semana [pasado]|上个周末
+dar|dar las [gracias]|道谢|dar un [paseo]|散步
+decir|decir la [verdad]|说实话|decir [adiós]|说再见
+llevar|llevar [gafas]|戴眼镜|llevar una [camisa]|穿着衬衫
+llegar|llegar [tarde]|迟到|llegar a [casa]|到家
+abrir|abrir la [puerta]|开门|abrir un [libro]|打开书
+cerrar|cerrar la [ventana]|关窗|cerrar los [ojos]|闭上眼睛
+llamar|llamar a un [taxi]|叫出租车|llamar a la [policía]|报警
+esperar|esperar el [autobús]|等公交车|esperar un [momento]|等一会儿
+ayudar|ayudar a un [amigo]|帮助朋友|ayudar en [casa]|帮忙做家务
+rojo|una [camisa] roja|一件红衬衫|una [manzana] roja|一个红苹果
+azul|el [cielo] azul|蓝天|una [camisa] azul|一件蓝衬衫
+verde|el [té] verde|绿茶|una [manzana] verde|一个青苹果
+negro|un [gato] negro|一只黑猫|una [camisa] negra|一件黑衬衫
+blanco|el [vino] blanco|白葡萄酒|una [casa] blanca|一座白房子
+grande|una [ciudad] grande|一座大城市|una [familia] grande|一个大家庭
+pequeño|un [piso] pequeño|一套小公寓|una [casa] pequeña|一座小房子
+bueno|un buen [amigo]|一个好朋友|una buena [idea]|一个好主意
+malo|una mala [idea]|一个坏主意|un mal [día]|糟糕的一天
+nuevo|un [coche] nuevo|一辆新车|una [casa] nueva|一座新房子|un [trabajo] nuevo|一份新工作

@@ -3,7 +3,8 @@ import { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar } from '../components/Avatar';
-import { GOALS, Look, LOOK_TEXT, packLook, Part, PART_KEYS, PARTS, pieceId, readLook, tally } from '../lib/look';
+import { TitleTag } from '../components/TitleTag';
+import { counted, GOALS, listed, Look, LOOK_TEXT, packLook, Part, PART_KEYS, PARTS, pieceId, progress, readLook, tally } from '../lib/look';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
@@ -18,9 +19,10 @@ export default function LookScreen() {
   useEffect(() => { if (s.fresh.length) set((y) => ({ ...y, fresh: [] })); }, [s.fresh]);
 
   const look = readLook(s.look);
-  const n = useMemo(() => tally(s), [s.best, s.xp, s.streak, s.cards]);
-  const all = Object.keys(GOALS), have = all.filter((id) => s.got.includes(id)).length;
+  const n = useMemo(() => tally(s), [s.best, s.xp, s.streak, s.cards, s.games, s.got]);
+  const [have, all] = progress(s.got);
   const withPiece = (v: string) => ({ ...look, [part]: v }) as Look;
+  const shown = trying ? withPiece(trying) : look;
   const goal = trying ? GOALS[pieceId(part, trying)] : undefined;
 
   const pick = (v: string, locked: boolean) => {
@@ -32,12 +34,12 @@ export default function LookScreen() {
     <View style={S.screen}>
       <View style={[st.head, { paddingTop: top + 8 }]}>
         <Pressable style={st.link} accessibilityRole="button" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}><Text style={{ color: C.red, fontWeight: '800', fontSize: 16 }}>‹ {t.goBack}</Text></Pressable>
-        <View style={{ alignItems: 'center' }}><Avatar look={trying ? withPiece(trying) : look} size={148} /></View>
+        <View style={{ alignItems: 'center', gap: 8 }}><Avatar look={shown} size={148} />{shown.title !== 'none' && <View><TitleTag look={packLook(shown)} big /></View>}</View>
         <View style={st.info} accessibilityLiveRegion="polite">
           {goal ? (<>
             <Text style={st.name}>{x.names[pieceId(part, trying)]} · {x.locked}</Text>
-            <Text style={{ color: C.mute, textAlign: 'center' }}>{x.goal(goal)} ({x.now(n[goal.kind], goal)})</Text>
-          </>) : <Text style={st.name} testID="count">{x.got(have, all.length)}</Text>}
+            <Text style={{ color: C.mute, textAlign: 'center' }}>{x.goal(goal)}{counted(goal) && ` (${x.now(n[goal.kind], goal)})`}</Text>
+          </>) : <Text style={st.name} testID="count">{x.got(have, all)}</Text>}
         </View>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, marginHorizontal: -16 }} contentContainerStyle={st.tabs}>
           {PART_KEYS.map((p) => (
@@ -49,16 +51,17 @@ export default function LookScreen() {
       </View>
       <ScrollView contentContainerStyle={S.pad}>
         <View style={st.grid}>
-          {PARTS[part].map((v) => {
+          {PARTS[part].filter((v) => listed(pieceId(part, v), s.got, s.learn)).map((v) => {
             const id = pieceId(part, v), g = GOALS[id], locked = !!g && !s.got.includes(id), on = look[part] === v;
             return (
               <Pressable key={v} testID={id} onPress={() => pick(v, locked)} accessibilityRole="button" accessibilityState={{ selected: on }} accessibilityLabel={`${x.names[id]}${locked ? `. ${x.locked}. ${x.goal(g)}` : ''}`}
                 style={[st.piece, on && { borderColor: C.red, backgroundColor: C.soft }, trying === v && { borderColor: C.mute }]}>
-                <View style={locked && { opacity: 0.4 }}><Avatar look={withPiece(v)} size={76} /></View>
-                <Text style={[st.name, { fontSize: 14, textAlign: 'center' }]}>{isNew.includes(id) && <Text style={{ color: C.jade }}>● </Text>}{x.names[id]}</Text>
+                {part === 'title' ? v !== 'none' && <View style={locked && { opacity: 0.4 }}><TitleTag look={packLook(withPiece(v))} big /></View>
+                  : <View style={locked && { opacity: 0.4 }}><Avatar look={withPiece(v)} size={76} /></View>}
+                {(part !== 'title' || v === 'none' || isNew.includes(id)) && <Text style={[st.name, { fontSize: 14, textAlign: 'center' }]}>{isNew.includes(id) && <Text style={{ color: C.jade }}>● </Text>}{part === 'title' && v !== 'none' ? '' : x.names[id]}</Text>}
                 {locked && (<>
                   <Text style={st.goal}>{x.goal(g)}</Text>
-                  <View style={[S.bar, st.bar]}><View style={[S.barFill, { width: `${Math.min(100, (n[g.kind] / g.need) * 100)}%` }]} /></View>
+                  {counted(g) && <View style={[S.bar, st.bar]}><View style={[S.barFill, { width: `${Math.min(100, (n[g.kind] / g.need) * 100)}%` }]} /></View>}
                 </>)}
               </Pressable>
             );

@@ -1,6 +1,7 @@
 import { useId } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, Stop } from 'react-native-svg';
+import { frameOf, HAIR, INNER, type Layer } from '../lib/flowers';
 import { isLook, Look, readLook } from '../lib/look';
 
 // The bear family. The head has the same shape as the bear of the brand, see Bear.tsx.
@@ -31,6 +32,8 @@ const STARS = [[14, 2, 1.8], [30, -7, 1.3], [72, -9, 1.6], [-1, 24, 1.4], [99, 2
 
 const Line = ({ d, c, w = 3.5 }: { d: string; c: string; w?: number }) => <Path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
 const Dot = ({ x, y, r, c }: { x: number; y: number; r: number; c: string }) => <Circle cx={x} cy={y} r={r} fill={c} />;
+
+const Layers = ({ of }: { of: Layer[] }) => of.map((l, i) => <Path key={i} d={l.d} fill={l.fill ?? 'none'} stroke={l.line} strokeWidth={l.w} strokeLinecap="round" strokeLinejoin="round" />);
 
 const star = (x: number, y: number, r: number) => `${Array.from({ length: 10 }, (_, i) => {
   const a = (i * Math.PI) / 5, d = i % 2 ? r * 0.5 : r;
@@ -107,6 +110,8 @@ export const HAT: Record<Look['hat'], React.ReactNode> = {
     <Dot x={28} y={5} r={5} c="#E5383B" /><Dot x={41} y={-2} r={5} c="#FFC247" /><Dot x={56} y={-2} r={5} c="#0C7A58" /><Dot x={70} y={3} r={5} c="#4FA3E0" /><Dot x={75} y={13} r={4} c="#8E5BD0" />
     <Ellipse cx={46} cy={13} rx={6} ry={4} fill="#A8743C" />
   </>),
+  sprout: <Layers of={HAIR.sprout} />, daisy: <Layers of={HAIR.daisy} />, bluet: <Layers of={HAIR.bluet} />, peony: <Layers of={HAIR.peony} />,
+  inky: <Layers of={HAIR.inky} />, golden: <Layers of={HAIR.golden} />, wreath: <Layers of={HAIR.wreath} />,
 };
 export const EYES: Record<Look['eyes'], React.ReactNode> = {
   none: null,
@@ -166,8 +171,20 @@ const Eye = ({ x, b }: { x: number; b: Kind }) => (b.whites
   : b.baby ? <><Dot x={x} y={51} r={6.6} c={INK} /><Dot x={x + 2} y={48.8} r={2} c="#FFFFFF" /></>
   : <Dot x={x} y={49} r={5.5} c={INK} />);
 
-/** A bear in a circle. Decoration only: the name is always beside it. */
+const FRAME_MIN = 40; // in smaller pictures the bear would be too small to see
+
+/** A bear in a circle, with its frame inside `size`. Decoration only: the name is always beside it. */
 export function Avatar({ look, size }: { look: Look; size: number }) {
+  if (look.frame === 'none' || size < FRAME_MIN) return <Head look={look} size={size} />;
+  return (
+    <View style={{ width: size, height: size, alignItems: 'center', justifyContent: 'center' }} aria-hidden>
+      <Head look={look} size={(size * INNER) / 50} />
+      <Svg style={{ position: 'absolute' }} width={size} height={size} viewBox="0 0 100 100"><Layers of={frameOf(look.frame)} /></Svg>
+    </View>
+  );
+}
+
+function Head({ look, size }: { look: Look; size: number }) {
   const b: Kind = { ...BEAR[look.bear], ...FUR[look.fur] }, shade = `fur${useId().replace(/\W/g, '')}`;
   if (look.fur === 'rainbow') b.f = `url(#${shade})`;
   const limb = b.dark ?? b.f, ear = b.baby ? 14 : 12.5;

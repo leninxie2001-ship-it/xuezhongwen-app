@@ -5,9 +5,10 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar } from '../../components/Avatar';
 import { CourseSheet, FULL } from '../../components/CourseSheet';
 import { LangSwitch } from '../../components/LangSwitch';
+import { TitleTag } from '../../components/TitleTag';
 import { useAccount } from '../../lib/account';
 import { Course, COURSES, levelsOf, levelTitle, UNITS } from '../../lib/data';
-import { GOALS, LOOK_TEXT, readLook, tally } from '../../lib/look';
+import { LOOK_TEXT, progress, readLook, tally } from '../../lib/look';
 import { pkConfigured } from '../../lib/room';
 import { today, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
@@ -21,8 +22,8 @@ export default function Me() {
   const top = useSafeAreaInsets().top;
   const [courses, setCourses] = useState(false);
   const x = LOOK_TEXT[lang];
-  const n = useMemo(() => tally(s), [s.best, s.xp, s.streak, s.cards, s.games]);
-  const pieces = Object.keys(GOALS), have = pieces.filter((id) => s.got.includes(id)).length;
+  const n = useMemo(() => tally(s), [s.best, s.xp, s.streak, s.cards, s.games, s.got]);
+  const [have, all] = progress(s.got);
   const dayXP = s.day.d === today() ? s.day.xp : 0;
 
   // The open course, and the others once something is done in them. Each shows the level it is set to.
@@ -40,8 +41,9 @@ export default function Me() {
           <Pressable style={st.face} accessibilityRole="button" accessibilityLabel={x.change} onPress={() => router.push('/look')}><Avatar look={readLook(s.look)} size={92} /></Pressable>
           <View style={{ flex: 1, alignItems: 'flex-start' }}>
             <Text style={st.name} numberOfLines={2} testID="name">{called || t.meGuest}</Text>
+            <View style={{ marginBottom: 4 }}><TitleTag look={s.look} /></View>
             {login && <Text style={{ color: '#fff' }}>{saved ? `✓ ${t.acSaved}` : t.acSaving}</Text>}
-            <Pressable style={st.dress} hitSlop={6} accessibilityRole="button" onPress={() => router.push('/look')}><Text style={{ color: '#fff', fontWeight: '800' }}>{x.change} · {have}/{pieces.length}</Text></Pressable>
+            <Pressable style={st.dress} hitSlop={6} accessibilityRole="button" onPress={() => router.push('/look')}><Text style={{ color: '#fff', fontWeight: '800' }}>{x.change} · {have}/{all}</Text></Pressable>
           </View>
         </View>
       </View>
@@ -105,7 +107,7 @@ function Row({ title, sub, line, onPress }: { title: string; sub?: string; line?
 const st = StyleSheet.create({
   hero: { backgroundColor: C.red, paddingHorizontal: 16, paddingBottom: 24, borderBottomLeftRadius: 28, borderBottomRightRadius: 28 },
   who: { flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 4 },
-  face: { borderRadius: 50, borderWidth: 4, borderColor: '#fff' },
+  face: { borderRadius: 50, borderWidth: 4, borderColor: '#fff', backgroundColor: '#fff' },
   name: { color: '#fff', fontSize: 26, fontWeight: '900' },
   dress: { minHeight: 36, justifyContent: 'center', backgroundColor: 'rgba(0,0,0,.18)', borderRadius: 99, paddingHorizontal: 14, marginTop: 8 },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginBottom: 14 },

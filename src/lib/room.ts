@@ -112,7 +112,12 @@ export async function dropMyRooms() {
 }
 
 /** On its own, so that a server whose rules do not know bears yet only refuses the bear. */
-export const sendLook = (path: string, look?: string) => { if (look) set(ref(connect().db, `${path}/look`), look).catch(() => {}); };
+export const sendLook = (path: string, look?: string) => { 
+  if (!look) return;
+  const at = ref(connect().db, `${path}/look`);
+  // Rules from before frames and titles take six characters: then the bear goes without them.
+  set(at, look).catch(() => { if (look.length > 6) set(at, look.slice(0, 6)).catch(() => {}); });
+};
 
 export const createRoom = ({ look, ...me }: Me) => guarded((async (): Promise<Seat> => {
   const { db, uid } = await signIn();

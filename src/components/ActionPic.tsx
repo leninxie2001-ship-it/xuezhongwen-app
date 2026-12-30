@@ -3,7 +3,9 @@ import { AccessibilityInfo } from 'react-native';
 import Svg, { Circle, Ellipse, G, Path, Rect } from 'react-native-svg';
 import type { Action } from '../lib/actions';
 import { HEAD } from './Bear';
-import { Film, FILMS } from './BearFilms';
+import { FILMS } from './BearFilms';
+import { FILMS2 } from './BearFilms2';
+import type { Film } from './filmKit';
 
 // The bear acts out a verb. Every scene is a function of the time in its loop, from 0 to 1, drawn on 200 x 200.
 // Scenes have no text in them, so all courses can use them.
@@ -73,6 +75,7 @@ const film = ({ bg, ms, still, draw }: Film): Scene => ({ bg, s: ms / 1000, stil
 
 const SCENES: Record<Action, Scene> = {
   hesitate: film(FILMS.hesitate), regret: film(FILMS.regret), farewell: film(FILMS.farewell), flee: film(FILMS.flee),
+  mistake: film(FILMS2.mistake), apologize: film(FILMS2.apologize), queue: film(FILMS2.queue), waste: film(FILMS2.waste), giveUp: film(FILMS2.giveUp), shy: film(FILMS2.shy), lost: film(FILMS2.lost), awake: film(FILMS2.awake), comfort: film(FILMS2.comfort), hug: film(FILMS2.hug), adventure: film(FILMS2.adventure), quarrel: film(FILMS2.quarrel),
   sleep: { bg: '#C9CFEE', s: 3.6, still: 0.3, draw: (t) => (<>
     <Window night /><Bed /><Head y={106 - 1.5 * wave(t)} r={-5} eyes="shut" mouth={0.25 + 0.2 * wave(t)} /><Bed front puff={3 + 3 * wave(t)} />
     {[0, 1, 2].map((i) => { const p = (t + i / 3) % 1, k = 5 + 7 * p, x = 54 - 26 * p, y = 72 - 52 * p; return <Line key={i} d={`M${x - k} ${y - k}H${x + k}L${x - k} ${y + k}H${x + k}`} c="#34407A" w={4} o={Math.sin(Math.PI * p)} />; })}

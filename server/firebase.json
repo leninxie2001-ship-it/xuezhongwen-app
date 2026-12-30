@@ -14,16 +14,60 @@
   "database": {
     "rules": "database.rules.json"
   },
-  "hosting": {
-    "public": "web",
-    "ignore": [
-      "**/.*"
-    ],
-    "rewrites": [
-      {
-        "source": "**",
-        "destination": "/index.html"
-      }
-    ]
-  }
+  "hosting": [
+    {
+      "site": "aprendoso",
+      "public": "web",
+      "ignore": [
+        "**/.*"
+      ],
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ]
+    },
+    {
+      "site": "xuezhongwen-app",
+      "public": "moved",
+      "ignore": [
+        "**/.*"
+      ],
+      "redirects": [
+        {
+          "source": "/privacy.html",
+          "destination": "https://aprendoso.web.app/privacy.html",
+          "type": 301
+        },
+        {
+          "source": "/consent.html",
+          "destination": "https://aprendoso.web.app/consent.html",
+          "type": 301
+        },
+        {
+          "source": "/licenses.txt",
+          "destination": "https://aprendoso.web.app/licenses.txt",
+          "type": 301
+        }
+      ],
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ],
+      "headers": [
+        {
+          "source": "**",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

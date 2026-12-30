@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="origin">
+<title>Aprendoso 学熊</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #FBF6EC; color: #2B2118; font: 18px/1.5 system-ui, sans-serif; text-align: center }
+  main { padding: 24px; max-width: 26em }
+  a { color: #A8321F; font-weight: 700 }
+</style>
+</head>
+<body>
+<main>
+  <p>Aprendoso tiene una dirección nueva. Estamos llevando tu progreso.<br>Aprendoso has a new address. We are bringing your progress along.<br>学熊换了新网址，正在把你的学习进度带过去。</p>
+  <p><a id="go" href="https://aprendoso.web.app/">aprendoso.web.app</a></p>
+</main>
+<script>
+// The old address of the app. A browser keeps saved progress per address, so this page hands everything the app
+// saved here to the new address, in the part of the link after #, which is never sent to a server.
+// src/lib/move.ts receives it. Nothing is deleted here.
+(async () => {
+  const NEW = 'https://aprendoso.web.app';
+  const page = NEW + location.pathname + location.search;
+  const link = document.getElementById('go');
+  link.href = page;
+
+  // Firebase keeps the sign-in in IndexedDB. Opening it must not create an empty database.
+  const signIn = () => new Promise((done) => {
+    const isUser = (k) => typeof k === 'string' && k.startsWith('firebase:authUser:') && k.endsWith(':[DEFAULT]');
+    const stored = Object.keys(localStorage).find(isUser);
+    const other = stored ? { key: stored, value: JSON.parse(localStorage.getItem(stored)) } : null;
+    setTimeout(() => done(other), 3000);
+    const open = indexedDB.open('firebaseLocalStorageDb');
+    open.onupgradeneeded = () => open.transaction.abort();
+    open.onerror = () => done(other);
+    open.onsuccess = () => {
+      try {
+        const all = open.result.transaction('firebaseLocalStorage').objectStore('firebaseLocalStorage').getAll();
+        all.onerror = () => done(other);
+        all.onsuccess = () => { const u = all.result.find((x) => isUser(x.fbase_key)); done(u ? { key: u.fbase_key, value: u.value } : other); };
+      } catch { done(other); }
+    };
+  });
+
+  const text = (bytes) => { let s = ''; for (let i = 0; i < bytes.length; i += 8192) s += String.fromCharCode(...bytes.subarray(i, i + 8192)); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+  const pack = async (value) => {
+    const raw = new TextEncoder().encode(JSON.stringify(value));
+    if (!window.CompressionStream) return 'r' + text(raw);
+    const small = new Blob([raw]).stream().pipeThrough(new CompressionStream('gzip'));
+    return 'z' + text(new Uint8Array(await new Response(small).arrayBuffer()));
+  };
+
+  const keys = {};
+  try { for (const k of Object.keys(localStorage)) if (k.startsWith('xuezhongwen-')) keys[k] = localStorage.getItem(k); } catch { /* storage is off: nothing was saved */ }
+  const user = await signIn().catch(() => null);
+  const url = page + '#move=' + await pack({ v: 1, keys, user });
+  link.href = url;
+  location.replace(url);
+})();
+</script>
+</body>
+</html>

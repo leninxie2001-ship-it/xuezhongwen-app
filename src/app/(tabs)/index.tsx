@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { FlatList, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { MockEntry } from '../../components/MockEntry';
 import { StoryEntry } from '../../components/StoryEntry';
 import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
@@ -106,6 +106,13 @@ export default function Learn() {
       )}
       <Pressable style={st.place} accessibilityRole="button" onPress={() => router.push('/place')}><Text style={{ color: C.red, fontWeight: '800' }}>{t.place}</Text></Pressable>
       <StoryEntry c={c} lv={lv} />
+      {Platform.OS !== 'web' && (
+        <Pressable style={[st.rev, { borderColor: C.line }]} accessibilityRole="button" onPress={() => router.navigate('/speak')}>
+          <Text style={st.revHz}>说</Text>
+          <View style={{ flex: 1 }}><Text style={st.nt}>{t.spT}</Text><Text style={st.nd}>{t.spS0}</Text></View>
+          <Text style={{ fontWeight: '800', fontSize: 17, color: C.red }}>›</Text>
+        </Pressable>
+      )}
       <MockEntry c={c} lv={lv} />
   </>);
   const heading = (<>

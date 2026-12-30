@@ -17,7 +17,7 @@ Notifications.setNotificationHandler({
 });
 
 // On a computer, lessons, games and forms stay in a readable column in the middle.
-const FORMS = ['account', 'me', 'duel', 'place', 'ring'];
+const FORMS = ['account', 'duel', 'place', 'ring'];
 function Column({ name, children }: { name: string; children: React.ReactNode }) {
   const { wide } = useWide();
   const on = wide && name !== '(tabs)';
@@ -57,7 +57,6 @@ export default function Root() {
         <Stack.Screen name="place" />
         <Stack.Screen name="review-quiz" />
         <Stack.Screen name="review-mock" />
-        <Stack.Screen name="me" />
         <Stack.Screen name="account" />
         <Stack.Screen name="look" />
         <Stack.Screen name="parents" />

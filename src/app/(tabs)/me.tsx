@@ -2,16 +2,16 @@ import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { Avatar } from '../components/Avatar';
-import { CourseSheet, FULL } from '../components/CourseSheet';
-import { LangSwitch } from '../components/LangSwitch';
-import { useAccount } from '../lib/account';
-import { Course, COURSES, levelsOf, levelTitle, UNITS } from '../lib/data';
-import { GOALS, LOOK_TEXT, readLook, tally } from '../lib/look';
-import { pkConfigured } from '../lib/room';
-import { today, useStore } from '../lib/store';
-import { C, S } from '../lib/theme';
-import { useWide } from '../lib/wide';
+import { Avatar } from '../../components/Avatar';
+import { CourseSheet, FULL } from '../../components/CourseSheet';
+import { LangSwitch } from '../../components/LangSwitch';
+import { useAccount } from '../../lib/account';
+import { Course, COURSES, levelsOf, levelTitle, UNITS } from '../../lib/data';
+import { GOALS, LOOK_TEXT, readLook, tally } from '../../lib/look';
+import { pkConfigured } from '../../lib/room';
+import { today, useStore } from '../../lib/store';
+import { C, S } from '../../lib/theme';
+import { useWide } from '../../lib/wide';
 
 /** My page: who I am, what I have learned and won, and the way to the settings. */
 export default function Me() {
@@ -31,12 +31,11 @@ export default function Me() {
     const units = UNITS.filter((u) => u.c === c && u.lv === lv);
     return { c, lv, all: units.length, done: units.filter((u) => s.best[u.id] != null).length };
   });
-  const open = (c: Course) => { set((y) => ({ ...y, learn: c })); router.dismissTo('/'); };
+  const open = (c: Course) => { set((y) => ({ ...y, learn: c })); router.navigate('/'); };
 
   return (
-    <ScrollView style={S.screen}>
-      <View style={[st.hero, { paddingTop: top + 8 }, wide && { borderRadius: 28 }]}>
-        <Pressable style={st.back} accessibilityRole="button" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}><Text style={{ color: '#fff', fontWeight: '800', fontSize: 16 }}>‹ {t.goBack}</Text></Pressable>
+    <ScrollView style={S.screen} contentContainerStyle={wide && { width: '100%', maxWidth: 680, alignSelf: 'center', paddingTop: 24 }}>
+      <View style={[st.hero, { paddingTop: top + 20 }, wide && { borderRadius: 28 }]}>
         <View style={st.who}>
           <Pressable style={st.face} accessibilityRole="button" accessibilityLabel={x.change} onPress={() => router.push('/look')}><Avatar look={readLook(s.look)} size={92} /></Pressable>
           <View style={{ flex: 1, alignItems: 'flex-start' }}>
@@ -85,7 +84,7 @@ export default function Me() {
         <View style={[S.panel, { paddingVertical: 4 }]}>
           {pkConfigured && <Row title={t.acT} sub={login?.email} onPress={() => router.push('/account')} />}
           <Row title={t.meCourse} line={pkConfigured} onPress={() => setCourses(true)} />
-          {Platform.OS !== 'web' && <Row title={t.alarm} line onPress={() => router.dismissTo('/alarm')} />}
+          {Platform.OS !== 'web' && <Row title={t.alarm} line onPress={() => router.navigate('/alarm')} />}
           {s.learn === 'zh' && <View style={[st.row, st.line]}><Text style={[st.bold, { flex: 1 }]}>{t.meLang}</Text><LangSwitch /></View>}
         </View>
       </View>
@@ -105,7 +104,6 @@ function Row({ title, sub, line, onPress }: { title: string; sub?: string; line?
 
 const st = StyleSheet.create({
   hero: { backgroundColor: C.red, paddingHorizontal: 16, paddingBottom: 24, borderBottomLeftRadius: 28, borderBottomRightRadius: 28 },
-  back: { minHeight: 44, justifyContent: 'center', alignSelf: 'flex-start' },
   who: { flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 4 },
   face: { borderRadius: 50, borderWidth: 4, borderColor: '#fff' },
   name: { color: '#fff', fontSize: 26, fontWeight: '900' },

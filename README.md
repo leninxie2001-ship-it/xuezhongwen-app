@@ -239,7 +239,7 @@ the words, so it can read them all. The drawing on screen is in `partyInk` and i
 Someone new on a phone first sees the start screen (`src/components/Welcome.tsx`): Dr. Snow Bear (`Doctor.tsx`)
 greets in the language of the chosen course, out loud after a tap, and the learner picks a course and starts, or signs in. It is shown in place
 of the tabs until they start (`begun`, kept on the phone), sign in or have any progress, so nobody who already learns here sees it, and links to a
-game room do not pass through it. After signing out it comes back for the next person. The bear in the header opens my page (`src/app/me.tsx`):
+game room do not pass through it. After signing out it comes back for the next person. My page is the fourth tab (`src/app/(tabs)/me.tsx`):
 streak, XP, words, progress per course, games won and the settings.
 
 ### The bear family (avatars)
@@ -271,7 +271,7 @@ Without it, the Speak tab still records and plays back your voice next to the mo
 
 ## Layout
 
-- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `me`, `account`, `lesson/[unit]`, `stage`, `stories`, `story`, `place`, `mock`, `review-quiz`, `duel` (PK), `party` (game rooms), `ring`.
+- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Friends and Me at the bottom, Speak (opened from Learn) and Alarm (from Me); `account`, `lesson/[unit]`, `stage`, `stories`, `story`, `place`, `mock`, `review-quiz`, `duel` (PK), `party` (game rooms), `ring`.
 - `src/lib/` data (word list), i18n (English and Spanish), store (progress saved on the phone), quiz helpers, `pron.ts` (Azure scoring).
 - `server/functions/` the token function.
 

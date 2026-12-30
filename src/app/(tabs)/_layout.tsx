@@ -35,7 +35,7 @@ function Header() {
         style={{ borderWidth: 2, borderColor: 'rgba(255,255,255,.7)', borderRadius: 10, paddingVertical: 4, paddingHorizontal: 10 }}>
         <Text style={{ color: '#fff', fontWeight: '800' }}>{s.lang === 'en' ? 'ES' : 'EN'}</Text>
       </Pressable>}
-      <Pressable onPress={() => router.push('/me')} accessibilityRole="button" accessibilityLabel={t.meT} hitSlop={8}
+      <Pressable onPress={() => router.navigate('/me')} accessibilityRole="button" accessibilityLabel={t.meT} hitSlop={8}
         style={{ borderRadius: 20, borderWidth: 2, borderColor: '#fff' }}>
         <Avatar look={readLook(s.look)} size={32} />
       </Pressable>
@@ -50,7 +50,6 @@ function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps)
   const [open, setOpen] = useState(false);
   const [streak, setStreak] = useState(false);
   const { s, t, streakNow } = useStore();
-  const { called } = useAccount();
   return (
     <View style={sd.side}>
       <View style={sd.brand}><Bear size={40} /><Text style={sd.brandT}>{t.brand}</Text></View>
@@ -61,7 +60,7 @@ function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps)
       <View style={{ gap: 6 }} accessibilityRole="tablist">
         {state.routes.map((r, k) => {
           const o = descriptors[r.key].options, on = k === state.index;
-          if (Platform.OS === 'web' && WEB_HIDDEN.includes(r.name)) return null;
+          if (EXTRA.includes(r.name)) return null;
           return (
             <Pressable key={r.key} accessibilityRole="tab" accessibilityState={{ selected: on }} style={[sd.item, on && { backgroundColor: C.soft }]}
               onPress={() => { const e = emitter.emit({ type: 'tabPress', target: r.key, canPreventDefault: true }); if (!on && !e.defaultPrevented) navigateToTab(r.key); }}>
@@ -76,10 +75,6 @@ function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps)
         <Pressable style={{ flex: 1 }} onPress={() => setStreak(true)} accessibilityRole="button" accessibilityLabel={t.stT(streakNow())}><Text style={sd.statN}>🔥 {streakNow()}</Text><Text style={sd.statL}>{t.streak}</Text></Pressable>
         <View style={{ flex: 1 }}><Text style={sd.statN}>{s.xp}</Text><Text style={sd.statL}>XP</Text></View>
       </View>
-      <Pressable onPress={() => router.push('/me')} accessibilityRole="button" accessibilityLabel={called ? `${t.meT}: ${called}` : t.meT} style={sd.item}>
-        <View style={{ marginHorizontal: -7 }}><Avatar look={readLook(s.look)} size={36} /></View>
-        <Text style={sd.itemT} numberOfLines={1}>{called || t.meT}</Text>
-      </Pressable>
       {s.learn === 'zh' && <View style={{ marginTop: 10 }}><LangSwitch /></View>}
       <StreakSheet open={streak} onClose={() => setStreak(false)} />
       <CourseSheet open={open} onClose={() => setOpen(false)} />
@@ -100,9 +95,8 @@ const sd = StyleSheet.create({
   statL: { fontSize: 13, color: C.mute },
 });
 
-// The browser version is for friends to try the app: recording and alarms need the installed app.
-const WEB_HIDDEN = ['speak', 'alarm'];
-const appOnly = Platform.OS === 'web' ? { href: null } : {};
+// Four places at the bottom. Speaking opens from Learn and the alarm from my page; both need the installed app, so browsers do not show them.
+const EXTRA = ['speak', 'alarm'];
 
 const icon = (ch: string) => ({ color }: { color: ColorValue }) => <Text style={{ fontSize: 20, color }}>{ch}</Text>;
 
@@ -121,9 +115,10 @@ export default function TabsLayout() {
         ...(Platform.OS === 'web' && { tabBarStyle: { height: 60 + bottom } }) }}>
       <Tabs.Screen name="index" options={{ title: t.learn, tabBarIcon: icon('学') }} />
       <Tabs.Screen name="review" options={{ title: t.review, tabBarIcon: icon('复') }} />
-      <Tabs.Screen name="speak" options={{ ...appOnly, title: t.speak, tabBarIcon: icon('说') }} />
+      <Tabs.Screen name="speak" options={{ href: null, title: t.speak }} />
       <Tabs.Screen name="friends" options={{ title: t.friends, tabBarIcon: icon('友') }} />
-      <Tabs.Screen name="alarm" options={{ ...appOnly, title: t.alarm, tabBarIcon: icon('钟') }} />
+      <Tabs.Screen name="me" options={{ title: t.meTab, tabBarIcon: icon('我'), headerShown: false }} />
+      <Tabs.Screen name="alarm" options={{ href: null, title: t.alarm }} />
     </Tabs>
   );
 }

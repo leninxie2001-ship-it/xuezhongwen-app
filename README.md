@@ -116,6 +116,7 @@ folders `zh`, `en` and `es` with **all** files in `server/audio/files`, then in 
 
 About 7,050 single Chinese characters and short words are native speakers from Audio-CMN (CC BY-SA 4.0, credits in
 `public/licenses.txt`): `scripts/audio/human.py` cuts them and writes them over the computer voice, `human.tsv` says which file is used.
+About 300 more words are from Wikimedia Commons; `commons.tsv` lists file, author and license, and has to stay on the recordings site.
 After publishing changed recordings, raise `TAKE` in `src/lib/voice.ts` and publish the app, so nobody keeps hearing the old ones.
 
 A file is named after its text (`src/lib/audioId.ts`), so a changed text needs a new recording:

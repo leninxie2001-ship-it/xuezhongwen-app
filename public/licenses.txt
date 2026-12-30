@@ -55,6 +55,14 @@ available under the same license: Creative Commons Attribution-ShareAlike 4.0 In
 https://creativecommons.org/licenses/by-sa/4.0/
 
 
+301 more Chinese words: native speakers on Wikimedia Commons (https://commons.wikimedia.org), files "LL-Q9192 (cmn)-..." and "Zh-...":
+CanonNi and Cookai1205 (CC0); Fake estate, Luilui6666, Jouketou, Shangkuanlc and Aa087159 (CC BY-SA 4.0,
+https://creativecommons.org/licenses/by-sa/4.0/); Yue Tan (CC BY-SA 3.0 US, https://creativecommons.org/licenses/by-sa/3.0/us/);
+Wei Gao and Vion Nicolas (CC BY 2.0 FR, https://creativecommons.org/licenses/by/2.0/fr/). Silence was cut and the volume evened.
+The changed CC BY-SA recordings are available under the same licenses. Every file with its author, license and page:
+https://xuezhongwen-audio.web.app/commons.tsv
+
+
 Computer voices (AI): the Spanish and English recordings are made with Supertonic 3 by Supertone Inc. (OpenRAIL-M,
 https://huggingface.co/Supertone/supertonic-3), the Chinese sentences with Qwen3-TTS by the Qwen team and the Chinese words
 without a native speaker with CosyVoice 3 by FunAudioLLM (both Apache License 2.0). No real person said these texts.

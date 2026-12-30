@@ -60,6 +60,9 @@ export const sharedUnits = (a: string, b: string) => (a[0] === b[0] ? unpack(a).
 export const unitCount = (packed: string) => unpack(packed).length;
 export const wordCount = (units: typeof UNITS) => units.reduce((n, u) => n + u.words.length, 0);
 
+/** How many words are in the finished lessons of a packed string. */
+export const wordsOf = (packed: string) => wordCount(unpack(packed));
+
 export const clash = (a: Word, b: Word) => a.h === b.h || a.p === b.p || sameMeaning(a, b);
 
 export function questions(units: typeof UNITS, seed: number, count = ROUNDS): Question[] {

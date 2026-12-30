@@ -6,6 +6,7 @@ import { FIRST_LOOK } from './look';
 import { packUnits, ROUNDS, sharedUnits, unitCount, wordCount } from './duel';
 import { onIdTokenChanged } from 'firebase/auth';
 import { clearWins, connect, createRoom, dropMyRooms, forgetUser, guarded, joinRoom, loadWins, Me, openAuth, pkConfigured, raiseWins, roomError, Seat, sendLook, serverNow, setReady, signIn } from './room';
+import { canMatch, findRival, pkScore } from './match';
 import { leaveLastParty, PARTY_NAME_KEY } from './party';
 import { mask, useBlocked } from './safety';
 import { monday, useStore } from './store';
@@ -22,7 +23,8 @@ type Saved = { uid: string; name: string; code: string };
 type Week = { k: string; xp: number }; // k = the Monday it started
 type User = Me & { code: string; online: boolean; busy: boolean; week?: Week };
 /** to: the friend I invited, while I wait for the answer. */
-export type PkSeat = Seat & { to?: { uid: string; name: string } };
+/** rival: found by matching, so not somebody I know. */
+export type PkSeat = Seat & { to?: { uid: string; name: string }; rival?: boolean };
 
 const KEY = 'xuezhongwen-pk-me';
 export const INVITE_MS = 30_000;
@@ -48,6 +50,12 @@ type Ctx = {
   setInParty: (on: boolean) => void;
   accept: (i: Invite) => Promise<void>;
   decline: (i: Invite) => void;
+  /** My score for matching. */
+  score: number;
+  matching: boolean;
+  /** Looks for an opponent of about the same score, friend or not. False when there is no finished lesson yet. */
+  startMatch: () => boolean;
+  stopMatch: () => void;
   leave: (room: string) => void;
 };
 const C = createContext<Ctx | null>(null);
@@ -62,15 +70,17 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   const [invites, setInvites] = useState<Invite[]>([]);
   const [seat, setSeat] = useState<PkSeat | null>(null);
   const [inParty, setInParty] = useState(false);
+  const [matching, setMatching] = useState(false);
   const [notice, setNotice] = useState('');
   const [busy, setBusy] = useState(false);
   const [, redraw] = useState(0);
   const units = useMemo(() => packUnits(s.learn, (id) => s.best[id] != null), [s.best, s.learn]);
   const week: Week = { k: s.week.k, xp: Math.min(WEEK_MAX, s.week.xp) };
-  const away = !!seat || inParty;
+  const away = !!seat || inParty || matching;
+  const score = pkScore(units, s.games.rec);
   const look = s.look || FIRST_LOOK;
-  const live = useRef({ units, away, t, week, look });
-  live.current = { units, away, t, week, look };
+  const live = useRef({ units, away, t, week, look, score, blocked });
+  live.current = { units, away, t, week, look, score, blocked };
   const uid = me?.uid;
 
   const myself = async (name: string): Promise<Me> => ({ name, units: live.current.units, wins: await loadWins(), look: live.current.look });
@@ -88,7 +98,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
       if (id === now) return;
       const changed = now !== undefined;
       now = id;
-      if (changed) { setMe(null); setSeat(null); setIds([]); setUsers({}); setInvites([]); }
+      if (changed) { setMe(null); setSeat(null); setMatching(false); setIds([]); setUsers({}); setInvites([]); }
       if (!user || !id) return;
       try {
         const saved: Saved | null = JSON.parse((await AsyncStorage.getItem(KEY)) ?? 'null');
@@ -261,6 +271,31 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     return () => { over = true; clearTimeout(id); off(); dropInvite(to.uid, uid); };
   }, [seat, uid]);
 
+  const startMatch = () => {
+    if (!me || busy || seat) return false;
+    if (!canMatch(units)) { setNotice(t.mtFirst); return false; }
+    setNotice('');
+    setMatching(true);
+    return true;
+  };
+  useEffect(() => {
+    if (!matching || !me) return;
+    let stop = () => {}, over = false;
+    myself(me.name).then((who) => {
+      if (over) return;
+      stop = findRival(who, me.uid, live.current.score, (id) => live.current.blocked.has(id), (r) => {
+        if (typeof r === 'object') setSeat({ ...r, rival: true });
+        else if (r === 'nobody') setNotice(live.current.t.mtNobody);
+        else failed(Object.assign(new Error(r), { room: r }));
+        setMatching(false);
+      });
+    });
+    // Nobody should be matched with a phone that was put away. A short look at another app is fine.
+    let id: ReturnType<typeof setTimeout> | undefined;
+    const sub = AppState.addEventListener('change', (st) => { clearTimeout(id); if (st === 'background') id = setTimeout(() => setMatching(false), 15_000); });
+    return () => { over = true; stop(); clearTimeout(id); sub.remove(); };
+  }, [matching, uid]);
+
   // Two friends inviting each other at the same moment: one of the phones simply accepts.
   const crossed = seat?.to && uid && uid > seat.to.uid ? fresh.find((i) => i.room && i.from === seat.to!.uid) : undefined;
   useEffect(() => { if (crossed && !busy) accept(crossed); }, [crossed?.room, busy]);
@@ -293,7 +328,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     let ok = false;
     try {
       const mine = me;
-      setMe(null); setSeat(null); // stops publishing my profile
+      setMe(null); setSeat(null); setMatching(false); // stops publishing my profile
       if (mine) {
         const { db } = connect();
         await guarded((async () => {
@@ -314,7 +349,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
 
   const goAway = async () => {
     const mine = me;
-    setMe(null); setSeat(null);
+    setMe(null); setSeat(null); setMatching(false);
     if (mine) {
       const online = ref(connect().db, `users/${mine.uid}/online`);
       await guarded(onDisconnect(online).cancel().then(() => set(online, false))).catch(() => {});
@@ -347,6 +382,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     <C.Provider value={{
       me, friends, seat, notice, busy, invite: away ? null : fresh[0] ?? null,
       clearNotice: () => setNotice(''), saveName, addFriend, removeFriend, deleteOnline, goAway, moveTo, sendInvite, inviteToParty, setInParty, accept,
+      score, matching, startMatch, stopMatch: () => setMatching(false),
       decline: (i) => { if (me) dropInvite(me.uid, i.from); },
       leave: (room) => setSeat((x) => (x?.code === room ? null : x)),
     }}>{children}</C.Provider>

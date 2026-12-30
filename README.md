@@ -249,7 +249,12 @@ neckwear are earned by learning. What each piece asks for is in `GOALS` in `src/
 `src/components/Avatar.tsx`. Earned pieces are saved with the progress (`got`) and stay, also when a streak ends.
 Some pieces are for winning games: PKs, question races, and draw and guess (also several in a row). The wins are in `games` of the
 progress. Only an unshared first place counts, and draw and guess needs three players, because with two it is always a tie.
-Friends receive the bear as six characters in `users/{uid}/look`, and other players in the same field of their room. Until the current
+Each exam passed (the level test, or the target score in the mock exam) gives a title such as "Spanish B2", which friends see beside
+the name (`src/components/TitleTag.tsx`), and the levels unlock a flower and a frame each, from grass to a garden (`src/lib/flowers.ts`).
+Frames for opening the app during a festival have their dates in `FESTS` in `src/lib/look.ts`. An admin can give a title without an exam:
+`grants/{uid}/es4 = true` in the database (course and level).
+
+Friends receive the bear as six to eight characters in `users/{uid}/look`, and other players in the same field of their room. Until the current
 `server/database.rules.json` is published, the server refuses only that field: everything else works and others see a letter.
 
 ### Reporting, blocking and deleting data

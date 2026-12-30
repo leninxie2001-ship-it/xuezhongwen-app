@@ -71,7 +71,7 @@ const st = StyleSheet.create({
   hero: { backgroundColor: C.red, borderRadius: 24, padding: 20, gap: 12, marginBottom: 16 },
   vs: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 16 },
   vsT: { color: C.gold, fontSize: 30, fontWeight: '900' },
-  face: { borderRadius: 50, borderWidth: 4, borderColor: '#fff' },
+  face: { borderRadius: 50, borderWidth: 4, borderColor: '#fff', backgroundColor: '#fff' },
   who: { width: 100, height: 100, alignItems: 'center', justifyContent: 'center', backgroundColor: C.redd },
   q: { color: '#fff', fontSize: 48, fontWeight: '900' },
   lead: { color: '#fff', fontSize: 16, lineHeight: 23, textAlign: 'center' },

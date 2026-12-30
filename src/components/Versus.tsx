@@ -4,6 +4,7 @@ import { readSign } from '../lib/safety';
 import { useStore } from '../lib/store';
 import { C } from '../lib/theme';
 import { Face } from './Avatar';
+import { TitleTag } from './TitleTag';
 
 /** sign: as it is in the room, see readSign. */
 export type Fighter = { id: string; name: string; look?: string; sign?: string };
@@ -64,6 +65,7 @@ export function Versus({ players, left, topic, onQuit, quit }: { players: Fighte
             <Animated.View key={p.id} style={[st.one, few && { width: 160 }, { opacity: enter, transform: [{ translateY: enter.interpolate({ inputRange: [0, 1], outputRange: [80 + i * 60, 0] }) }] }]}>
               <Face look={p.look} name={p.name} id={p.id} size={few ? 84 : 56} />
               <Text style={[st.name, { fontSize: few ? 18 : 14, textAlign: 'center' }]} numberOfLines={1}>{p.name}</Text>
+              {few && <View style={{ alignItems: 'center' }}><TitleTag look={p.look} /></View>}
               {few && words(p, 'center')}
             </Animated.View>
           ))}
@@ -72,12 +74,13 @@ export function Versus({ players, left, topic, onQuit, quit }: { players: Fighte
     );
   }
 
-  const size = width < 360 ? 92 : 116;
+  const size = width < 360 ? 100 : 132;
   const side = (p: Fighter, end: boolean) => (
     <Animated.View style={[st.side, end && { flexDirection: 'row-reverse' }, from(end ? 1 : -1)]}>
       <Face look={p.look} name={p.name} id={p.id} size={size} />
       <View style={{ flex: 1, alignItems: end ? 'flex-end' : 'flex-start' }}>
         <Text style={st.name} numberOfLines={1}>{p.name}</Text>
+        <TitleTag look={p.look} />
         {words(p, end ? 'right' : 'left')}
       </View>
     </Animated.View>

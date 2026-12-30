@@ -1124,3 +1124,4 @@
 母语|母语 [水平]|native level|nivel nativo
 打雷|打雷 [下雨]|thunder and rain|truenos y lluvia
 清扫|清扫 [街道]|to sweep the streets|barrer las calles
+排名|排名 [上升]|to go up in the ranking|subir en la clasificación

@@ -26348,6 +26348,1703 @@ export const TEACH: Record<string, Stage[]> = {
      ]
     }
    ]
+  },
+  {
+   "units": 7,
+   "title": [
+    "日期和问候"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "说日期：Hoy es lunes, 3 de mayo"
+     ],
+     "text": [
+      "日期的顺序是“星期、日、月”：lunes, 3 de mayo（5 月 3 日，星期一）。日和月中间用 de。数字用普通数字（tres、cuatro），只有“1 号”可以说 primero 或 uno。星期和月份不大写。“在星期一”用 el：el lunes trabajo；“每个星期一”用 los：los lunes trabajo。"
+     ],
+     "ex": [
+      {
+       "s": "Hoy es viernes, 12 de junio.",
+       "m": [
+        "今天是 6 月 12 日，星期五。"
+       ]
+      },
+      {
+       "s": "Mi cumpleaños es en agosto.",
+       "m": [
+        "我的生日在八月。"
+       ]
+      },
+      {
+       "s": "Los domingos no trabajo.",
+       "m": [
+        "我每个星期天都不上班。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Hoy es 20 ____ marzo.",
+       "opts": [
+        "de",
+        "en",
+        "a"
+       ],
+       "m": [
+        "今天是 3 月 20 日。"
+       ]
+      },
+      {
+       "s": "____ sábado voy al cine.",
+       "opts": [
+        "El",
+        "En",
+        "De"
+       ],
+       "m": [
+        "星期六我去看电影。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Mi hermana llega el martes.",
+      "m": [
+       "我妹妹星期二到。"
+      ],
+      "also": [
+       "El martes llega mi hermana."
+      ]
+     }
+    },
+    {
+     "title": [
+      "哪国人：español、española"
+     ],
+     "text": [
+      "国籍也跟着人变阴阳性。以 -o 结尾的变 -a：chino → china，mexicano → mexicana。以辅音结尾的加 -a：español → española，japonés → japonesa（重音符号去掉）。以 -e、-í 结尾的不变：estadounidense、marroquí。国籍不大写。"
+     ],
+     "ex": [
+      {
+       "s": "Mi profesora es española.",
+       "m": [
+        "我的老师是西班牙人。"
+       ]
+      },
+      {
+       "s": "Pedro es mexicano y su mujer es francesa.",
+       "m": [
+        "佩德罗是墨西哥人，他妻子是法国人。"
+       ]
+      },
+      {
+       "s": "Somos chinos.",
+       "m": [
+        "我们是中国人。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Ana es ____.",
+       "opts": [
+        "colombiana",
+        "colombiano",
+        "colombianos"
+       ],
+       "m": [
+        "安娜是哥伦比亚人。"
+       ]
+      },
+      {
+       "s": "Mis amigas son ____.",
+       "opts": [
+        "inglesas",
+        "ingleses",
+        "inglés"
+       ],
+       "m": [
+        "我的（女）朋友们是英国人。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Mi amiga no es italiana.",
+      "m": [
+       "我的朋友不是意大利人。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "你、您、你们：tú、usted、vosotros"
+     ],
+     "text": [
+      "对朋友、家人用 tú，对不熟的人、长辈用 usted。usted 的动词和“他、她”一样：¿Cómo está usted?。很多个人时，西班牙用 vosotros（¿De dónde sois?），拉丁美洲用 ustedes（¿De dónde son?）。"
+     ],
+     "ex": [
+      {
+       "s": "¿Cómo está usted?",
+       "m": [
+        "您好吗？"
+       ]
+      },
+      {
+       "s": "¿De dónde sois vosotros?",
+       "m": [
+        "你们是哪里人？"
+       ]
+      },
+      {
+       "s": "¿Ustedes son de México?",
+       "m": [
+        "你们（诸位）是墨西哥人吗？"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¿Cómo ____ usted, señor López?",
+       "opts": [
+        "está",
+        "estás",
+        "estoy"
+       ],
+       "m": [
+        "洛佩斯先生，您好吗？"
+       ]
+      },
+      {
+       "s": "¿Vosotros ____ españoles?",
+       "opts": [
+        "sois",
+        "son",
+        "somos"
+       ],
+       "m": [
+        "你们是西班牙人吗？"
+       ]
+      }
+     ],
+     "order": {
+      "s": "¿De dónde es usted?",
+      "m": [
+       "您是哪里人？"
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "Encantado（很高兴认识你）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "Buenos días. Soy Carlos. ¿Cómo se llama usted?",
+       "m": [
+        "早上好。我是卡洛斯。您叫什么名字？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Buenos días. Me llamo Li Ming. Encantado.",
+       "m": [
+        "早上好。我叫李明。很高兴认识您。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Encantado. ¿Es usted japonés?",
+       "m": [
+        "很高兴认识您。您是日本人吗？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "No, soy chino. ¿Y usted?",
+       "m": [
+        "不是，我是中国人。您呢？"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Yo soy argentino. ¡Hasta luego!",
+       "m": [
+        "我是阿根廷人。回头见！"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "他们什么时候见面？"
+       ],
+       "opts": [
+        [
+         "早上",
+         "下午",
+         "晚上"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "卡洛斯是哪国人？"
+       ],
+       "opts": [
+        [
+         "阿根廷人",
+         "日本人",
+         "西班牙人"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "¿Cuándo es tu cumpleaños?（你的生日是哪天？）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "Ana, ¿cuándo es tu cumpleaños?",
+       "m": [
+        "安娜，你的生日是哪天？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Es el sábado, el 15 de octubre.",
+       "m": [
+        "是星期六，10 月 15 日。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¡Este sábado! ¿Cuántos años tienes?",
+       "m": [
+        "就是这个星期六！你多大了？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Veinte. ¿Vienes a mi casa?",
+       "m": [
+        "二十岁。你来我家吗？"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Vale, gracias. ¡Hasta el sábado!",
+       "m": [
+        "好的，谢谢。星期六见！"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "安娜的生日在几月？"
+       ],
+       "opts": [
+        [
+         "十月",
+         "八月",
+         "十二月"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "安娜多大？"
+       ],
+       "opts": [
+        [
+         "二十岁",
+         "十五岁",
+         "三十岁"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 8,
+   "title": [
+    "介绍一个人"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "我的、你的、我们的"
+     ],
+     "text": [
+      "mi、tu、su 只分单数和复数：mi amigo，mis amigos。nuestro（我们的）和 vuestro（你们的）还分阴阳性：nuestro hijo，nuestra hija，nuestros hijos。注意跟着后面的东西变，不是跟着人变。su 可以是“他的、她的、您的、他们的”。"
+     ],
+     "ex": [
+      {
+       "s": "Nuestra casa es pequeña.",
+       "m": [
+        "我们的家很小。"
+       ]
+      },
+      {
+       "s": "Mis padres viven en Lima.",
+       "m": [
+        "我父母住在利马。"
+       ]
+      },
+      {
+       "s": "¿Cómo se llama su hija?",
+       "m": [
+        "您的女儿叫什么？"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ abuelos son de Madrid.",
+       "opts": [
+        "Mis",
+        "Mi",
+        "Me"
+       ],
+       "m": [
+        "我的祖父母是马德里人。"
+       ]
+      },
+      {
+       "s": "____ profesora es muy simpática.",
+       "opts": [
+        "Nuestra",
+        "Nuestro",
+        "Nuestros"
+       ],
+       "m": [
+        "我们的老师很亲切。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Nuestros hijos son pequeños.",
+      "m": [
+       "我们的孩子还小。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "长什么样、什么性格：es、tiene、lleva"
+     ],
+     "text": [
+      "长相和性格用 ser：es alto（他高）、es simpática（她亲切）。头发、眼睛、胡子用 tener：tiene bigote（他有小胡子）。眼镜和衣服用 llevar：lleva gafas（他戴眼镜）。心情用 estar：está preocupado（他很担心）。"
+     ],
+     "ex": [
+      {
+       "s": "Mi primo es rubio y bajito.",
+       "m": [
+        "我表弟金发，个子矮。"
+       ]
+      },
+      {
+       "s": "El camarero tiene bigote.",
+       "m": [
+        "服务员有小胡子。"
+       ]
+      },
+      {
+       "s": "Mi abuela lleva gafas.",
+       "m": [
+        "我奶奶戴眼镜。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Mi padre ____ gafas.",
+       "opts": [
+        "lleva",
+        "es",
+        "está"
+       ],
+       "m": [
+        "我爸爸戴眼镜。"
+       ]
+      },
+      {
+       "s": "Tu hermana ____ muy simpática.",
+       "opts": [
+        "es",
+        "está",
+        "tiene"
+       ],
+       "m": [
+        "你妹妹很亲切。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Mi prima es morena y simpática.",
+      "m": [
+       "我表姐皮肤黑黑的，很亲切。"
+      ],
+      "also": [
+       "Mi prima es simpática y morena."
+      ]
+     }
+    },
+    {
+     "title": [
+      "一天的事：me acuesto、te acuestas"
+     ],
+     "text": [
+      "自己做的事前面加 me、te、se、nos、os、se。有些动词中间的元音会变：acostarse → me acuesto，despertarse → me despierto，vestirse → me visto；但是“我们”不变：nos acostamos。empezar a + 动词 = 开始做：empiezo a trabajar。"
+     ],
+     "ex": [
+      {
+       "s": "Me despierto a las siete.",
+       "m": [
+        "我七点醒。"
+       ]
+      },
+      {
+       "s": "Mi hijo se acuesta a las nueve.",
+       "m": [
+        "我儿子九点睡觉。"
+       ]
+      },
+      {
+       "s": "Empiezo a trabajar a las ocho.",
+       "m": [
+        "我八点开始上班。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¿A qué hora ____ acuestas?",
+       "opts": [
+        "te",
+        "se",
+        "me"
+       ],
+       "m": [
+        "你几点睡觉？"
+       ]
+      },
+      {
+       "s": "Los domingos ____ despierto tarde.",
+       "opts": [
+        "me",
+        "te",
+        "se"
+       ],
+       "m": [
+        "星期天我醒得晚。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Me acuesto a las once.",
+      "m": [
+       "我十一点睡觉。"
+      ],
+      "also": [
+       "A las once me acuesto."
+      ]
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "Mi primo（我的表哥）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "¿Quién es ese chico rubio?",
+       "m": [
+        "那个金发的男孩是谁？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Es mi primo Luis. Es muy simpático.",
+       "m": [
+        "是我表哥路易斯。他很亲切。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¿Está casado?",
+       "m": [
+        "他结婚了吗？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "No, está soltero. Es bombero.",
+       "m": [
+        "没有，他单身。他是消防员。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¿Y la señora que lleva gafas?",
+       "m": [
+        "那位戴眼镜的女士呢？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Es su madre.",
+       "m": [
+        "是他妈妈。"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "路易斯做什么工作？"
+       ],
+       "opts": [
+        [
+         "消防员",
+         "服务员",
+         "老师"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "戴眼镜的是谁？"
+       ],
+       "opts": [
+        [
+         "路易斯的妈妈",
+         "路易斯的妻子",
+         "路易斯的姐姐"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "Un día en el colegio（学校的一天）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "¿A qué hora empiezas las clases?",
+       "m": [
+        "你几点开始上课？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "A las nueve. Me despierto a las siete y desayuno en casa.",
+       "m": [
+        "九点。我七点醒，在家吃早饭。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¿Dónde almuerzas?",
+       "m": [
+        "你在哪里吃午饭？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "En el colegio, con mis amigos.",
+       "m": [
+        "在学校，和朋友们一起。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¿Y por la noche?",
+       "m": [
+        "晚上呢？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Hago los deberes y me acuesto a las diez.",
+       "m": [
+        "做作业，十点睡觉。"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "他在哪里吃午饭？"
+       ],
+       "opts": [
+        [
+         "在学校",
+         "在家",
+         "在餐厅"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "他几点睡觉？"
+       ],
+       "opts": [
+        [
+         "十点",
+         "九点",
+         "七点"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 8,
+   "title": [
+    "吃穿和城市"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "点菜：de primero、de segundo、para beber"
+     ],
+     "text": [
+      "西班牙的午饭常有两道菜：de primero（第一道）、de segundo（第二道）。para beber = 喝的。客气地说“我想要”可以用 quería 或 quiero … por favor。结账说 La cuenta, por favor。"
+     ],
+     "ex": [
+      {
+       "s": "De primero, una ensalada.",
+       "m": [
+        "第一道菜要沙拉。"
+       ]
+      },
+      {
+       "s": "De segundo, quiero pollo con patatas.",
+       "m": [
+        "第二道菜我要鸡肉配土豆。"
+       ]
+      },
+      {
+       "s": "Para beber, agua mineral.",
+       "m": [
+        "喝的要矿泉水。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ beber, un café con leche.",
+       "opts": [
+        "Para",
+        "Por",
+        "De"
+       ],
+       "m": [
+        "喝的要一杯牛奶咖啡。"
+       ]
+      },
+      {
+       "s": "De ____, quiero la paella.",
+       "opts": [
+        "segundo",
+        "dos",
+        "medio"
+       ],
+       "m": [
+        "第二道菜我要海鲜饭。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "De primero quiero una ensalada.",
+      "m": [
+       "第一道菜我要沙拉。"
+      ],
+      "also": [
+       "Quiero una ensalada de primero."
+      ]
+     }
+    },
+    {
+     "title": [
+      "颜色跟着东西变"
+     ],
+     "text": [
+      "以 -o 结尾的颜色有四种形式：rojo、roja、rojos、rojas。verde、azul 只分单复数：verdes、azules。rosa、naranja、violeta 常常不变。azul claro（浅蓝）、azul oscuro（深蓝）也不变。颜色放在东西后面。"
+     ],
+     "ex": [
+      {
+       "s": "Llevo una falda roja.",
+       "m": [
+        "我穿着红裙子。"
+       ]
+      },
+      {
+       "s": "Quiero unos vaqueros azules.",
+       "m": [
+        "我想要一条蓝色牛仔裤。"
+       ]
+      },
+      {
+       "s": "La camiseta es azul claro.",
+       "m": [
+        "T 恤是浅蓝色的。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Busco una camisa ____.",
+       "opts": [
+        "blanca",
+        "blanco",
+        "blancos"
+       ],
+       "m": [
+        "我在找一件白衬衫。"
+       ]
+      },
+      {
+       "s": "Tus calcetines son ____.",
+       "opts": [
+        "verdes",
+        "verde",
+        "verda"
+       ],
+       "m": [
+        "你的袜子是绿色的。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Quiero un vestido negro.",
+      "m": [
+       "我想要一条黑色连衣裙。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "把它买了：lo、la、los、las"
+     ],
+     "text": [
+      "说过的东西不用再说一遍，用 lo（阳性）、la（阴性）、los、las 代替，放在变位的动词前面：¿Compras el vestido? — Sí, lo compro.（你买这条裙子吗？——买。）"
+     ],
+     "ex": [
+      {
+       "s": "Este jersey es barato. Lo compro.",
+       "m": [
+        "这件毛衣便宜，我买了。"
+       ]
+      },
+      {
+       "s": "¿Las botas? No las llevo hoy.",
+       "m": [
+        "靴子？我今天没穿。"
+       ]
+      },
+      {
+       "s": "La nevera es vieja, pero la quiero.",
+       "m": [
+        "冰箱旧了，但是我想要。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¿El bolso? ____ tengo en casa.",
+       "opts": [
+        "Lo",
+        "La",
+        "Los"
+       ],
+       "m": [
+        "包？我放在家里了。"
+       ]
+      },
+      {
+       "s": "Me gustan estos pantalones. ____ compro.",
+       "opts": [
+        "Los",
+        "Las",
+        "Lo"
+       ],
+       "m": [
+        "我喜欢这条裤子，我买了。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Esta falda no la compro.",
+      "m": [
+       "这条裙子我不买。"
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "En la cafetería（在咖啡馆）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "Buenas tardes. ¿Qué quieren?",
+       "m": [
+        "下午好，你们要点什么？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Un bocadillo de jamón, por favor.",
+       "m": [
+        "请来一个火腿三明治。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¿Y para beber?",
+       "m": [
+        "喝的呢？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Agua mineral. ¿Hay tarta?",
+       "m": [
+        "矿泉水。有蛋糕吗？"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "No, hay fruta.",
+       "m": [
+        "没有，有水果。"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Pues una manzana. Tengo mucha hambre.",
+       "m": [
+        "那来一个苹果吧。我很饿。"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "B 吃什么三明治？"
+       ],
+       "opts": [
+        [
+         "火腿的",
+         "奶酪的",
+         "鸡肉的"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "喝什么？"
+       ],
+       "opts": [
+        [
+         "矿泉水",
+         "葡萄酒",
+         "牛奶咖啡"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "De compras（买衣服）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "Hola, busco un jersey.",
+       "m": [
+        "你好，我在找一件毛衣。"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "¿De qué color?",
+       "m": [
+        "什么颜色的？"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Azul oscuro. ¿Cuánto cuesta este?",
+       "m": [
+        "深蓝色。这件多少钱？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Treinta euros. ¿Qué talla usa usted?",
+       "m": [
+        "三十欧元。您穿什么尺码？"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "La cuarenta.",
+       "m": [
+        "四十码。"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Aquí está.",
+       "m": [
+        "给您。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Muy bien, lo compro.",
+       "m": [
+        "很好，我买了。"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "A 想买什么？"
+       ],
+       "opts": [
+        [
+         "毛衣",
+         "裙子",
+         "靴子"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "多少钱？"
+       ],
+       "opts": [
+        [
+         "三十欧元",
+         "四十欧元",
+         "十三欧元"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 8,
+   "title": [
+    "旅行和爱好"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "在哪边：delante de、al lado de"
+     ],
+     "text": [
+      "说位置用 estar + 位置词 + de：delante de（前面）、encima de（上面）、enfrente de（对面）、al lado de（旁边）。de + el 要合成 del：al lado del hotel。a + el 合成 al：voy al cine。"
+     ],
+     "ex": [
+      {
+       "s": "La panadería está al lado del banco.",
+       "m": [
+        "面包店在银行旁边。"
+       ]
+      },
+      {
+       "s": "Mi casa está enfrente de la iglesia.",
+       "m": [
+        "我家在教堂对面。"
+       ]
+      },
+      {
+       "s": "Vamos al concierto.",
+       "m": [
+        "我们去音乐会。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "La parada está delante ____ hotel.",
+       "opts": [
+        "del",
+        "de",
+        "al"
+       ],
+       "m": [
+        "车站在酒店前面。"
+       ]
+      },
+      {
+       "s": "El libro está ____ de la mesa.",
+       "opts": [
+        "encima",
+        "enfrente",
+        "fuera"
+       ],
+       "m": [
+        "书在桌子上面。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "El hotel está al lado de la catedral.",
+      "m": [
+       "酒店在大教堂旁边。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "必须和应该：tengo que、hay que"
+     ],
+     "text": [
+      "tener que + 动词原形 = 某人必须做：tengo que trabajar（我得工作）。hay que + 动词原形 = 大家都要做，不说是谁：hay que esperar（得等）。"
+     ],
+     "ex": [
+      {
+       "s": "Tengo que comprar los billetes.",
+       "m": [
+        "我得买票。"
+       ]
+      },
+      {
+       "s": "En la piscina hay que ducharse.",
+       "m": [
+        "在游泳池要先淋浴。"
+       ]
+      },
+      {
+       "s": "No tienes que venir hoy.",
+       "m": [
+        "你今天不用来。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ que llamar al hotel.",
+       "opts": [
+        "Tengo",
+        "Hay",
+        "Estoy"
+       ],
+       "m": [
+        "我得给酒店打电话。"
+       ]
+      },
+      {
+       "s": "Para aprender, ____ que estudiar.",
+       "opts": [
+        "hay",
+        "está",
+        "es"
+       ],
+       "m": [
+        "要学会，就得学习。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Mañana tengo que trabajar.",
+      "m": [
+       "明天我得工作。"
+      ],
+      "also": [
+       "Tengo que trabajar mañana."
+      ]
+     }
+    },
+    {
+     "title": [
+      "正在做：estoy comiendo"
+     ],
+     "text": [
+      "estar + 动词的 -ando / -iendo 形式 = 正在做。-ar 动词变 -ando：hablar → hablando；-er、-ir 动词变 -iendo：comer → comiendo，vivir → viviendo。有一个特别的：leer → leyendo。"
+     ],
+     "ex": [
+      {
+       "s": "Estoy escuchando música.",
+       "m": [
+        "我在听音乐。"
+       ]
+      },
+      {
+       "s": "Los niños están jugando en la piscina.",
+       "m": [
+        "孩子们在游泳池里玩。"
+       ]
+      },
+      {
+       "s": "¿Qué estás haciendo?",
+       "m": [
+        "你在做什么？"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Mi padre está ____ la cena.",
+       "opts": [
+        "haciendo",
+        "hace",
+        "hacer"
+       ],
+       "m": [
+        "我爸爸在做晚饭。"
+       ]
+      },
+      {
+       "s": "____ lloviendo.",
+       "opts": [
+        "Está",
+        "Es",
+        "Hace"
+       ],
+       "m": [
+        "正在下雨。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Mi hermano está leyendo un libro.",
+      "m": [
+       "我弟弟在看书。"
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "En el hotel（在酒店）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "Buenas noches. Quiero una habitación doble, por favor.",
+       "m": [
+        "晚上好，我要一间双人房。"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "¿Para cuántas noches?",
+       "m": [
+        "住几晚？"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Para tres noches. ¿Hay piscina?",
+       "m": [
+        "三晚。有游泳池吗？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Sí, está al lado del restaurante.",
+       "m": [
+        "有，在餐厅旁边。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¿Y dónde está el restaurante?",
+       "m": [
+        "餐厅在哪里？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Todo recto y a la derecha.",
+       "m": [
+        "直走，然后右转。"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "他要什么房间？"
+       ],
+       "opts": [
+        [
+         "双人房",
+         "单人房",
+         "有露台的房间"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "游泳池在哪里？"
+       ],
+       "opts": [
+        [
+         "餐厅旁边",
+         "教堂对面",
+         "酒店外面"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "¿Qué estás haciendo?（你在做什么？）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "Hola, Luis. ¿Qué estás haciendo?",
+       "m": [
+        "喂，路易斯，你在做什么？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Estoy tocando la guitarra. ¿Y tú?",
+       "m": [
+        "我在弹吉他。你呢？"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Estoy en casa. ¿Quieres ir al concierto?",
+       "m": [
+        "我在家。你想去音乐会吗？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "¿Cuándo es?",
+       "m": [
+        "什么时候？"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "El sábado que viene, a las nueve.",
+       "m": [
+        "下个星期六，九点。"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "No puedo. Tengo que ir a una fiesta de cumpleaños.",
+       "m": [
+        "我去不了，我得去参加生日聚会。"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "路易斯在做什么？"
+       ],
+       "opts": [
+        [
+         "弹吉他",
+         "听音乐会",
+         "写作业"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "他为什么不能去？"
+       ],
+       "opts": [
+        [
+         "要去生日聚会",
+         "要工作",
+         "生病了"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 7,
+   "title": [
+    "感觉和问问题"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "感觉：tengo frío、me duele"
+     ],
+     "text": [
+      "很多感觉用 tener + 名词：tengo frío（我冷）、tengo sueño（我困）、tengo miedo（我怕）。“很”用 mucho / mucha：tengo mucho frío，tengo mucha prisa。“疼”是 doler，用法像 gustar：me duele la espalda（我背疼）、me duelen los ojos（我眼睛疼）。"
+     ],
+     "ex": [
+      {
+       "s": "Tengo mucho sueño.",
+       "m": [
+        "我很困。"
+       ]
+      },
+      {
+       "s": "Me duele la cabeza.",
+       "m": [
+        "我头疼。"
+       ]
+      },
+      {
+       "s": "¿Te duelen los pies?",
+       "m": [
+        "你脚疼吗？"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ mucho calor.",
+       "opts": [
+        "Tengo",
+        "Soy",
+        "Estoy"
+       ],
+       "m": [
+        "我很热。"
+       ]
+      },
+      {
+       "s": "Me ____ la espalda.",
+       "opts": [
+        "duele",
+        "duelen",
+        "duelo"
+       ],
+       "m": [
+        "我背疼。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "No tengo miedo.",
+      "m": [
+       "我不害怕。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "听不懂怎么办"
+     ],
+     "text": [
+      "听不懂时可以说：No entiendo.（我不懂。）Más despacio, por favor.（请慢一点。）¿Puedes repetir?（你能再说一遍吗？）问一个词怎么说：¿Cómo se dice “书” en español?。问意思：¿Qué significa “sello”?。"
+     ],
+     "ex": [
+      {
+       "s": "¿Cómo se escribe tu nombre?",
+       "m": [
+        "你的名字怎么写？"
+       ]
+      },
+      {
+       "s": "Más despacio, por favor.",
+       "m": [
+        "请慢一点。"
+       ]
+      },
+      {
+       "s": "¿Puede repetir, por favor?",
+       "m": [
+        "您能再说一遍吗？"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¿Cómo se ____ en español?",
+       "opts": [
+        "dice",
+        "digo",
+        "decir"
+       ],
+       "m": [
+        "用西班牙语怎么说？"
+       ]
+      },
+      {
+       "s": "¿Qué ____ esta palabra?",
+       "opts": [
+        "significa",
+        "escribe",
+        "repite"
+       ],
+       "m": [
+        "这个词是什么意思？"
+       ]
+      }
+     ],
+     "order": {
+      "s": "No entiendo esta palabra.",
+      "m": [
+       "我不懂这个词。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "以前和以后：antes de、después de"
+     ],
+     "text": [
+      "antes de（……以前）和 después de（……以后）后面可以接名词，也可以直接接动词原形：antes de la clase（课前）、antes de comer（吃饭以前）。todos los días（每天）和 a veces（有时候）常放在句子开头或末尾。"
+     ],
+     "ex": [
+      {
+       "s": "Después de cenar, veo la televisión.",
+       "m": [
+        "晚饭后我看电视。"
+       ]
+      },
+      {
+       "s": "Me ducho antes de salir.",
+       "m": [
+        "我出门前洗澡。"
+       ]
+      },
+      {
+       "s": "A veces voy a pie.",
+       "m": [
+        "我有时候走路去。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Me lavo antes ____ comer.",
+       "opts": [
+        "de",
+        "a",
+        "que"
+       ],
+       "m": [
+        "我吃饭前洗手洗脸。"
+       ]
+      },
+      {
+       "s": "Después de ____, leo un poco.",
+       "opts": [
+        "cenar",
+        "ceno",
+        "cena"
+       ],
+       "m": [
+        "吃完晚饭我看一会儿书。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Estudio después de cenar.",
+      "m": [
+       "我晚饭后学习。"
+      ],
+      "also": [
+       "Después de cenar estudio."
+      ]
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "¿Estás bien?（你还好吗？）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "Ana, ¿estás bien?",
+       "m": [
+        "安娜，你还好吗？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "No, estoy mal. Me duele la cabeza y tengo frío.",
+       "m": [
+        "不好，我不舒服。我头疼，觉得冷。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¿Quieres un té?",
+       "m": [
+        "你想喝茶吗？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Sí, muchas gracias.",
+       "m": [
+        "想，非常感谢。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Tienes que ir al médico.",
+       "m": [
+        "你得去看医生。"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Tienes razón. Voy esta tarde.",
+       "m": [
+        "你说得对。我今天下午去。"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "安娜怎么了？"
+       ],
+       "opts": [
+        [
+         "头疼，觉得冷",
+         "背疼，很热",
+         "又饿又渴"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "她什么时候去看医生？"
+       ],
+       "opts": [
+        [
+         "今天下午",
+         "明天上午",
+         "今晚"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "Más despacio, por favor（请慢一点）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "Perdón, ¿a qué hora sale el tren?",
+       "m": [
+        "请问，火车几点开？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "A las cinco y media, en punto.",
+       "m": [
+        "五点半，准时。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "No entiendo. Más despacio, por favor.",
+       "m": [
+        "我没听懂。请慢一点。"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "A las cinco y media.",
+       "m": [
+        "五点半。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Gracias. ¿Y qué significa “en punto”?",
+       "m": [
+        "谢谢。“en punto”是什么意思？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Significa que no llega tarde.",
+       "m": [
+        "意思是不会晚。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¡Ah, qué bien! Muchas gracias.",
+       "m": [
+        "啊，太好了！非常感谢。"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "火车几点开？"
+       ],
+       "opts": [
+        [
+         "五点半",
+         "五点",
+         "六点半"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "A 请 B 怎么样？"
+       ],
+       "opts": [
+        [
+         "说慢一点",
+         "写下来",
+         "说英语"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
   }
  ]
 };

@@ -36,7 +36,9 @@ const MIN_UNIT = 4; // a shorter rest joins the lesson before it
 for (const c of COURSES) for (const [lvS, raw] of Object.entries(LEVEL_RAW[c])) {
   const lv = Number(lvS);
   const lines = raw.split('\n');
-  const named = lines[0][0] === '#';
+  let named = false; // lessons after a '#' line are as long as they are written, the ones before are cut every 10 words
+  const cut = lines.findIndex((l) => l[0] === '#');
+  const plain = cut < 0 ? lines.length : cut;
   let n = 0;
   let unit: Unit | undefined;
   const start = (zh: string, en: string, es: string) => {
@@ -47,11 +49,12 @@ for (const c of COURSES) for (const [lvS, raw] of Object.entries(LEVEL_RAW[c])) 
   };
   lines.forEach((l, i) => {
     if (l[0] === '#') {
+      named = true;
       const [zh, en = zh, es = zh] = l.slice(1).split('|');
       start(zh, en, es);
       return;
     }
-    if (!unit || (!named && unit.words.length === PER_UNIT && lines.length - i >= MIN_UNIT)) unit = start(`第${n + 1}课`, `Lesson ${n + 1}`, `Lección ${n + 1}`);
+    if (!unit || (!named && unit.words.length === PER_UNIT && plain - i >= MIN_UNIT)) unit = start(`第${n + 1}课`, `Lesson ${n + 1}`, `Lección ${n + 1}`);
     const base = { c, u: UNITS.length - 1, lv, en: '', es: '', zh: '', xen: '', xes: '', xzh: '' };
     if (c === 'zh') {
       const [h, p, en, es, ex, xen, xes] = l.split('|');

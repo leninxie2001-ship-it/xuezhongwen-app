@@ -229,3 +229,432 @@ llamar|/ʎaˈmaɾ/|打电话；叫|Te llamo esta noche.|我今晚给你打电话
 esperar|/espeˈɾaɾ/|等；希望|Espero el autobús.|我在等公交车。
 ayudar|/aʝuˈðaɾ/|帮助|¿Me puedes ayudar?|你能帮我吗？
 creer|/kɾeˈeɾ/|认为；相信|Creo que es una buena idea.|我觉得这是个好主意。
+#数字 11 到 20
+once|/ˈonθe/|十一|Mi hija tiene once años.|我女儿十一岁。
+doce|/ˈdoθe/|十二|Un año tiene doce meses.|一年有十二个月。
+trece|/ˈtɾeθe/|十三|Hoy es trece de mayo.|今天是五月十三号。
+catorce|/kaˈtoɾθe/|十四|Hay catorce niños en la clase.|班里有十四个孩子。
+quince|/ˈkinθe/|十五|El tren sale en quince minutos.|火车十五分钟后开。
+dieciséis|/djeθiˈseis/|十六|Tiene dieciséis años.|他十六岁。
+diecisiete|/djeθiˈsjete/|十七|El autobús diecisiete va al centro.|十七路公交车去市中心。
+dieciocho|/djeˈθjotʃo/|十八|Mi hermano tiene dieciocho años.|我哥哥十八岁。
+diecinueve|/djeθiˈnweβe/|十九|La página diecinueve, por favor.|请翻到第十九页。
+veinte|/ˈbeɪnte/|二十|Cuesta veinte euros.|这个二十欧元。
+#更大的数字
+treinta|/ˈtɾeɪnta/|三十|Junio tiene treinta días.|六月有三十天。
+cuarenta|/kwaˈɾenta/|四十|Mi padre trabaja cuarenta horas a la semana.|我爸爸每周工作四十个小时。
+cincuenta|/θinˈkwenta/|五十|Tengo cincuenta euros.|我有五十欧元。
+sesenta|/seˈsenta/|六十|Una hora tiene sesenta minutos.|一小时有六十分钟。
+setenta|/seˈtenta/|七十|Mi abuelo tiene setenta años.|我爷爷七十岁。
+ochenta|/oˈtʃenta/|八十|La habitación cuesta ochenta euros.|这个房间八十欧元。
+noventa|/noˈβenta/|九十|Mi abuela tiene noventa años.|我奶奶九十岁。
+doscientos|/dosˈθjentos/|二百|El libro tiene doscientas páginas.|这本书有二百页。
+quinientos|/kiˈnjentos/|五百|En el pueblo viven quinientas personas.|村里住着五百人。
+el millón|/miˈʎon/|百万|La ciudad tiene un millón de habitantes.|这座城市有一百万居民。
+#星期
+el lunes|/ˈlunes/|星期一|El lunes tengo clase de español.|星期一我有西班牙语课。
+el martes|/ˈmaɾtes/|星期二|El martes no trabajo.|星期二我不上班。
+el miércoles|/ˈmjeɾkoles/|星期三|Nos vemos el miércoles.|我们星期三见。
+el jueves|/ˈxweβes/|星期四|El jueves voy al médico.|星期四我去看医生。
+el viernes|/ˈbjeɾnes/|星期五|El viernes ceno con mis amigos.|星期五我和朋友们吃晚饭。
+el sábado|/ˈsaβaðo/|星期六|El sábado vamos al cine.|星期六我们去看电影。
+pasado mañana|/paˈsaðo maˈɲana/|后天|Pasado mañana es mi cumpleaños.|后天是我的生日。
+anoche|/aˈnotʃe/|昨晚|Anoche dormí muy bien.|昨晚我睡得很好。
+la vez|/beθ/|次；回|Es la primera vez que vengo.|这是我第一次来。
+#月份
+enero|/eˈneɾo/|一月|En enero hace mucho frío.|一月很冷。
+febrero|/feˈβɾeɾo/|二月|Febrero tiene veintiocho días.|二月有二十八天。
+marzo|/ˈmaɾθo/|三月|El curso empieza en marzo.|课程三月开始。
+abril|/aˈβɾil/|四月|En abril llueve mucho.|四月常下雨。
+mayo|/ˈmaʝo/|五月|El primero de mayo no trabajamos.|五月一号我们不上班。
+junio|/ˈxunjo/|六月|En junio hay muchos exámenes.|六月有很多考试。
+julio|/ˈxuljo/|七月|En julio vamos a la playa.|七月我们去海滩。
+agosto|/aˈɣosto/|八月|En agosto hace mucho calor.|八月很热。
+septiembre|/sepːˈtjembɾe/|九月|Las clases empiezan en septiembre.|九月开学。
+octubre|/okˈtuβɾe/|十月|Mi cumpleaños es en octubre.|我的生日在十月。
+noviembre|/noˈβjembɾe/|十一月|En noviembre viajo a México.|十一月我去墨西哥旅行。
+diciembre|/diˈθjembɾe/|十二月|En diciembre celebramos la Navidad.|十二月我们过圣诞节。
+#顺序
+primero|/pɾiˈmeɾo/|第一；首先|Primero desayuno y luego me ducho.|我先吃早饭，然后洗澡。
+segundo|/seˈɣundo/|第二|Vivo en el segundo piso.|我住在三楼（西班牙从地面层以上数第二层）。
+tercero|/teɾˈθeɾo/|第三|Es la tercera calle a la derecha.|是右边第三条街。
+cuarto|/ˈkwaɾto/|第四；四分之一|Son las dos y cuarto.|现在两点一刻。
+quinto|/ˈkinto/|第五|Mi oficina está en la quinta planta.|我的办公室在五层。
+medio|/ˈmeðjo/|半|Quiero medio kilo de carne.|我要半公斤肉。
+menos|/ˈmenos/|较少；减|Son las tres menos diez.|现在差十分三点。
+próximo|/ˈpɾoksimo/|下一个|El próximo tren sale a las seis.|下一班火车六点开。
+pasado|/paˈsaðo/|上一个；过去的|El año pasado estuve en Perú.|去年我去了秘鲁。
+cada|/ˈkaða/|每个|Voy al gimnasio cada día.|我每天去健身房。
+#国家的人
+español|/espaˈɲol/|西班牙的；西班牙人|Mi profesor es español.|我的老师是西班牙人。
+mexicano|/mexiˈkano/|墨西哥的；墨西哥人|Me gusta la comida mexicana.|我喜欢墨西哥菜。
+argentino|/aɾxenˈtino/|阿根廷的；阿根廷人|Mi amigo es argentino.|我的朋友是阿根廷人。
+colombiano|/kolomˈbjano/|哥伦比亚的；哥伦比亚人|El café colombiano es muy bueno.|哥伦比亚咖啡很好。
+inglés|/iŋˈɡles/|英国的；英国人|Mi vecino es inglés.|我的邻居是英国人。
+francés|/fɾanˈθes/|法国的；法国人|Me gusta el pan francés.|我喜欢法国面包。
+alemán|/aleˈman/|德国的；德国人|Tiene un coche alemán.|他有一辆德国车。
+italiano|/itaˈljano/|意大利的；意大利人|Hay un restaurante italiano aquí cerca.|这附近有一家意大利餐厅。
+japonés|/xapoˈnes/|日本的；日本人|Mi compañero es japonés.|我的同学是日本人。
+estadounidense|/estaðowniˈðense/|美国的；美国人|Su novia es estadounidense.|他的女朋友是美国人。
+extranjero|/ekstɾaŋˈxeɾo/|外国的；外国人|En mi clase hay muchos estudiantes extranjeros.|我班上有很多外国学生。
+#问候和礼貌
+buenos días|/ˈbwenos ˈðias/|早上好|Buenos días, ¿qué tal?|早上好，你好吗？
+buenas tardes|/ˈbwenas ˈtaɾðes/|下午好|Buenas tardes, señora López.|下午好，洛佩斯女士。
+buenas noches|/ˈbwenas ˈnotʃes/|晚上好；晚安|Buenas noches, hasta mañana.|晚安，明天见。
+hasta luego|/asta luˈeɣo/|回头见|Me voy, ¡hasta luego!|我走了，回头见！
+hasta mañana|/asta maˈɲana/|明天见|Adiós, hasta mañana.|再见，明天见。
+de nada|/de ˈnaða/|不客气|—Gracias. —De nada.|——谢谢。——不客气。
+lo siento|/lo ˈsjento/|对不起；很遗憾|Lo siento, no hablo alemán.|对不起，我不会说德语。
+encantado|/enkanˈtaðo/|很高兴认识你|Hola, soy Carlos. Encantado.|你好，我是卡洛斯。很高兴认识你。
+de acuerdo|/de aˈkweɾðo/|好的；同意|De acuerdo, nos vemos a las ocho.|好的，我们八点见。
+vale|/ˈbale/|好；行（西班牙）|Vale, te llamo mañana.|行，我明天给你打电话。
+#更多的“我们”
+nosotras|/noˈsotɾas/|我们（女）|Nosotras somos hermanas.|我们是姐妹。
+vosotros|/boˈsotɾos/|你们（西班牙）|¿Vosotros sois estudiantes?|你们是学生吗？
+ellas|/ˈeʎas/|她们|Ellas trabajan en un hospital.|她们在医院工作。
+ustedes|/usˈteðes/|您们；你们（拉美）|¿Ustedes son de Chile?|您们是智利人吗？
+nuestro|/ˈnwestɾo/|我们的|Nuestra casa es pequeña.|我们的家很小。
+vuestro|/ˈbwestɾo/|你们的（西班牙）|¿Este es vuestro coche?|这是你们的车吗？
+me|/me/|我（宾格）|¿Me das tu número?|你能把号码给我吗？
+te|/te/|你（宾格）|Te quiero mucho.|我很爱你。
+se|/se/|自己；他自己|Ana se levanta a las siete.|安娜七点起床。
+nada|/ˈnaða/|什么也没有|No hay nada en la mesa.|桌子上什么都没有。
+nadie|/ˈnaðje/|没有人|No hay nadie en casa.|家里没有人。
+alguien|/ˈalɣjen/|某人|¿Hay alguien en la puerta?|门口有人吗？
+#个人信息
+la señora|/seˈɲoɾa/|女士；太太|La señora García vive aquí.|加西亚太太住在这里。
+la señorita|/seɲoˈɾita/|小姐|La señorita Ruiz es mi profesora.|鲁伊斯小姐是我的老师。
+la persona|/peɾˈsona/|人|Es una persona muy buena.|他是一个很好的人。
+el código postal|/ˈkoðiɣo posˈtal/|邮政编码|¿Cuál es tu código postal?|你的邮政编码是多少？
+la avenida|/aβeˈniða/|大街|Vivo en la avenida de América.|我住在美洲大街。
+el nacimiento|/naθiˈmjento/|出生|Escribe tu fecha de nacimiento.|请写上你的出生日期。
+el correo electrónico|/koˈreo elekˈtɾoniko/|电子邮件|¿Cuál es tu correo electrónico?|你的邮箱地址是什么？
+la eñe|/ˈeɲe/|字母 ñ|España se escribe con eñe.|España 这个词里有字母 ñ。
+deletrear|/deletɾeˈaɾ/|拼读字母|¿Puedes deletrear tu apellido?|你能拼一下你的姓吗？
+#婚姻和家庭
+soltero|/solˈteɾo/|单身的|Mi hermano está soltero.|我哥哥单身。
+casado|/kaˈsaðo/|已婚的|Estoy casada y tengo dos hijos.|我结婚了，有两个孩子。
+divorciado|/diβoɾˈθjaðo/|离婚的|Sus padres están divorciados.|他的父母离婚了。
+viudo|/ˈbjuðo/|丧偶的|Mi abuelo es viudo.|我爷爷丧偶了。
+los padres|/ˈpaðɾes/|父母|Mis padres viven en Sevilla.|我父母住在塞维利亚。
+los abuelos|/aˈβwelos/|祖父母|Los domingos comemos con los abuelos.|星期天我们和爷爷奶奶一起吃饭。
+el primo|/ˈpɾimo/|表兄弟；堂兄弟|Mi primo vive en Madrid.|我表哥住在马德里。
+la prima|/ˈpɾima/|表姐妹；堂姐妹|Mi prima tiene diez años.|我表妹十岁。
+la sobrina|/soˈβɾina/|侄女；外甥女|Mi sobrina se llama Lucía.|我侄女叫露西亚。
+la chica|/ˈtʃika/|女孩|Esa chica es mi amiga.|那个女孩是我的朋友。
+la amiga|/aˈmiɣa/|女性朋友|Mi amiga habla tres idiomas.|我的朋友会说三种语言。
+#身体和脸
+la nariz|/naˈɾiθ/|鼻子|Tiene la nariz pequeña.|他的鼻子很小。
+el bigote|/biˈɣote/|小胡子|Mi padre tiene bigote.|我爸爸留着小胡子。
+las gafas|/ˈɡafas/|眼镜|Leo con gafas.|我看书要戴眼镜。
+gordo|/ˈɡoɾðo/|胖的|Mi gato está muy gordo.|我的猫很胖。
+feo|/ˈfeo/|丑的|Ese edificio es muy feo.|那栋楼很丑。
+rubio|/ˈruβjo/|金发的|Mi hermana es rubia.|我妹妹是金发。
+moreno|/moˈɾeno/|深色头发的；肤色深的|Carlos es alto y moreno.|卡洛斯个子高，头发是深色的。
+bajito|/baˈxito/|个子矮小的|Mi abuela es bajita.|我奶奶个子矮小。
+la espalda|/esˈpalða/|背|Me duele la espalda.|我背疼。
+doler|/doˈleɾ/|疼|Me duele la cabeza.|我头疼。
+#性格
+simpático|/simˈpatiko/|讨人喜欢的；友善的|Tu amigo es muy simpático.|你的朋友很友善。
+antipático|/antiˈpatiko/|讨人厌的；冷淡的|El camarero es antipático.|那个服务员很冷淡。
+sociable|/soˈθjaβle/|爱交际的|Laura es muy sociable y tiene muchos amigos.|劳拉很爱交际，有很多朋友。
+tener años|/teˈneɾ ˈaɲos/|……岁|Ella tiene veinte años.|她二十岁。
+enfermo|/emˈfeɾmo/|生病的|Hoy estoy enfermo.|我今天病了。
+enfadado|/emfaˈðaðo/|生气的|¿Estás enfadado conmigo?|你生我的气吗？
+ocupado|/okuˈpaðo/|忙的|Hoy estoy muy ocupado.|我今天很忙。
+preocupado|/pɾeokuˈpaðo/|担心的|Mi madre está preocupada.|我妈妈很担心。
+listo|/ˈlisto/|聪明的；准备好的|¿Estás listo?|你准备好了吗？
+mejor|/meˈxoɾ/|更好的|Mi español es mejor ahora.|我的西班牙语现在更好了。
+peor|/peˈoɾ/|更差的|Hoy el tiempo es peor que ayer.|今天天气比昨天更差。
+#职业
+el camarero|/kamaˈɾeɾo/|服务员|El camarero trae la cuenta.|服务员把账单拿来。
+la enfermera|/emfeɾˈmeɾa/|女护士|Mi madre es enfermera.|我妈妈是护士。
+el taxista|/takˈsista/|出租车司机|El taxista conoce la ciudad.|出租车司机熟悉这座城市。
+el conductor|/kondukˈtoɾ/|司机|El conductor del autobús es amable.|公交车司机很和气。
+el vendedor|/bendeˈðoɾ/|售货员|El vendedor es muy simpático.|售货员很友善。
+el bombero|/bomˈbeɾo/|消防员|Mi tío es bombero.|我叔叔是消防员。
+el actor|/akˈtoɾ/|男演员|Es un actor famoso.|他是有名的演员。
+la profesora|/pɾofeˈsoɾa/|女老师|La profesora es de Colombia.|老师是哥伦比亚人。
+la médica|/ˈmeðika/|女医生|La médica habla inglés.|这位医生会说英语。
+el policía|/poliˈθia/|警察|El policía está en la calle.|警察在街上。
+el ama de casa|/ˈama ðe ˈkasa/|家庭主妇|Mi abuela es ama de casa.|我奶奶是家庭主妇。
+#一天的事
+desayunar|/desaʝuˈnaɾ/|吃早饭|Desayuno a las ocho.|我八点吃早饭。
+almorzar|/almoɾˈθaɾ/|吃午饭|Almorzamos en la oficina.|我们在办公室吃午饭。
+merendar|/meɾenˈdaɾ/|吃下午点心|Los niños meriendan a las cinco.|孩子们五点吃点心。
+lavarse|/laˈβaɾse/|洗（手、脸）|Me lavo las manos antes de comer.|我吃饭前洗手。
+bañarse|/baˈɲaɾse/|洗澡；泡澡|El niño se baña por la noche.|孩子晚上洗澡。
+acostarse|/akosˈtaɾse/|上床睡觉|Me acuesto a las once.|我十一点睡觉。
+despertarse|/despeɾˈtaɾse/|醒来|Me despierto temprano.|我醒得早。
+vestirse|/besˈtiɾse/|穿衣服|Me visto y salgo de casa.|我穿好衣服出门。
+volver|/bolˈβeɾ/|回来；回去|Vuelvo a casa a las seis.|我六点回家。
+empezar a|/empeˈθaɾ a/|开始做|Empiezo a trabajar a las nueve.|我九点开始工作。
+sentarse|/senˈtaɾse/|坐下|¿Puedo sentarme aquí?|我可以坐这里吗？
+#课堂上
+el ejercicio|/exeɾˈθiθjo/|练习|Hacemos el ejercicio dos.|我们做练习二。
+los deberes|/deˈβeɾes/|家庭作业|Hago los deberes por la tarde.|我下午做作业。
+repetir|/repeˈtiɾ/|重复|¿Puede repetir, por favor?|请您再说一遍，好吗？
+la goma|/ˈɡoma/|橡皮|¿Me das la goma?|你能把橡皮给我吗？
+la fotocopia|/fotoˈkopja/|复印件|Necesito una fotocopia del pasaporte.|我需要一份护照复印件。
+la estantería|/estanteˈɾia/|书架|Los libros están en la estantería.|书在书架上。
+las matemáticas|/mateˈmatikas/|数学|Me gustan las matemáticas.|我喜欢数学。
+el alfabeto|/alfaˈβeto/|字母表|Aprendemos el alfabeto español.|我们学习西班牙语字母表。
+el verbo|/ˈbeɾβo/|动词|Hoy estudiamos los verbos.|今天我们学动词。
+la frase|/ˈfɾase/|句子|Escribe una frase con esta palabra.|用这个词写一个句子。
+el colegio|/koˈlexjo/|（中小）学校|Los niños van al colegio en autobús.|孩子们坐公交车上学。
+correcto o falso|/koˈrekto o ˈfalso/|对还是错|Lee y marca: ¿correcto o falso?|读一读，选对还是错。
+#常见的食物
+el bocadillo|/bokaˈðiʎo/|（长面包）三明治|Quiero un bocadillo de queso.|我要一个奶酪三明治。
+el sándwich|/ˈsandwitʃ/|三明治|Como un sándwich en el parque.|我在公园吃三明治。
+la hamburguesa|/ambuɾˈɣesa/|汉堡|Los niños quieren hamburguesas.|孩子们想吃汉堡。
+la ensalada|/ensaˈlaða/|沙拉|De primero, una ensalada.|第一道菜要沙拉。
+la paella|/paˈeʎa/|西班牙海鲜饭|La paella tiene arroz.|海鲜饭里有米饭。
+la tortilla|/toɾˈtiʎa/|土豆煎蛋饼|La tortilla española lleva patatas.|西班牙煎蛋饼里有土豆。
+el queso|/ˈkeso/|奶酪|Me gusta mucho el queso.|我很喜欢奶酪。
+el jamón|/xaˈmon/|火腿|Un bocadillo de jamón, por favor.|请来一个火腿三明治。
+la patata|/paˈtata/|土豆|Compro patatas y tomates.|我买土豆和西红柿。
+el pollo|/ˈpoʎo/|鸡肉|Hoy comemos pollo con arroz.|今天我们吃鸡肉米饭。
+la pasta|/ˈpasta/|意大利面|La pasta está muy rica.|意大利面很好吃。
+el cereal|/θeɾeˈal/|麦片；谷物|Desayuno cereales con leche.|我早饭吃牛奶麦片。
+la merienda|/meˈɾjenda/|下午点心|La merienda es a las cinco.|五点吃下午点心。
+#喝的和点菜
+el vino tinto|/ˈbino ˈtinto/|红葡萄酒|Una copa de vino tinto, por favor.|请来一杯红葡萄酒。
+el agua mineral|/ˈaɣwa mineˈɾal/|矿泉水|Quiero un agua mineral sin gas.|我要一瓶不带气的矿泉水。
+el café con leche|/kaˈfe kon ˈletʃe/|牛奶咖啡|Un café con leche, por favor.|请来一杯牛奶咖啡。
+la cafetería|/kafeteˈɾia/|咖啡馆|Desayuno en la cafetería.|我在咖啡馆吃早饭。
+el primer plato|/pɾiˈmeɾ ˈplato/|第一道菜|El primer plato es sopa.|第一道菜是汤。
+el segundo plato|/seˈɣundo ˈplato/|主菜；第二道菜|De segundo plato, pescado.|主菜要鱼。
+la tapa|/ˈtapa/|小吃（西班牙）|En este bar las tapas son muy buenas.|这家酒吧的小吃很好。
+la copa|/ˈkopa/|高脚杯；一杯（酒）|Bebemos una copa de vino.|我们喝一杯葡萄酒。
+la servilleta|/seɾβiˈʎeta/|餐巾|¿Me da una servilleta?|能给我一张餐巾吗？
+tener hambre|/teˈneɾ ˈambɾe/|饿|Tengo hambre, ¿comemos?|我饿了，我们吃饭吧？
+tener sed|/teˈneɾ ˈsed/|渴|Tengo sed, quiero agua.|我渴了，想喝水。
+#家里的东西
+el sillón|/siˈʎon/|单人沙发|Mi abuelo duerme en el sillón.|我爷爷在沙发上睡觉。
+la ducha|/ˈdutʃa/|淋浴|La habitación tiene ducha.|房间里有淋浴。
+el lavabo|/laˈβaβo/|洗手池；洗手间|¿Dónde está el lavabo?|洗手间在哪里？
+la terraza|/teˈraθa/|露台|Desayunamos en la terraza.|我们在露台吃早饭。
+la televisión|/teleβiˈsjon/|电视|Veo la televisión por la noche.|我晚上看电视。
+la nevera|/neˈβeɾa/|冰箱|La leche está en la nevera.|牛奶在冰箱里。
+la lámpara|/ˈlampaɾa/|灯|La lámpara está encima de la mesa.|灯在桌子上。
+el cuarto de baño|/ˈkwaɾto ðe ˈβaɲo/|卫生间|El cuarto de baño es pequeño.|卫生间很小。
+el salón comedor|/saˈlon komeˈðoɾ/|客餐厅|Comemos en el salón comedor.|我们在客餐厅吃饭。
+la planta baja|/ˈplanta ˈβaxa/|底层；一楼|Vivo en la planta baja.|我住在一楼。
+#随身物品
+la cartera|/kaɾˈteɾa/|钱包|No encuentro mi cartera.|我找不到钱包。
+el bolso|/ˈbolso/|（女式）包|El bolso de Ana es rojo.|安娜的包是红色的。
+la tarjeta de crédito|/taɾˈxeta ðe ˈkɾeðito/|信用卡|¿Puedo pagar con tarjeta de crédito?|可以刷信用卡吗？
+el euro|/ˈeʊɾo/|欧元|Son cinco euros.|一共五欧元。
+el céntimo|/ˈθentimo/|（欧元）分|Cuesta dos euros con cincuenta céntimos.|这个两欧元五十分。
+el sello|/ˈseʎo/|邮票|Necesito un sello para la carta.|我需要一张寄信的邮票。
+el quiosco|/ˈkjosko/|报刊亭|Compro el periódico en el quiosco.|我在报刊亭买报纸。
+el kilo|/ˈkilo/|公斤|Un kilo de manzanas, por favor.|请来一公斤苹果。
+la botella de agua|/boˈteʎa ðe ˈaɣwa/|一瓶水|Llevo una botella de agua en el bolso.|我包里带着一瓶水。
+¿cuánto cuesta?|/ˈkwanto ˈkwesta/|多少钱？|Perdón, ¿cuánto cuesta?|请问，多少钱？
+#衣服
+los pantalones|/pantaˈlones/|裤子|Estos pantalones son muy largos.|这条裤子太长了。
+los vaqueros|/baˈkeɾos/|牛仔裤|Llevo vaqueros y una camiseta.|我穿着牛仔裤和T恤。
+la falda|/ˈfalða/|裙子|La falda verde es bonita.|那条绿裙子很漂亮。
+el vestido|/besˈtiðo/|连衣裙|María lleva un vestido rojo.|玛丽亚穿着红色连衣裙。
+el jersey|/xeɾˈseɪ/|毛衣|Hace frío, ponte el jersey.|天冷，穿上毛衣吧。
+la camiseta|/kamiˈseta/|T恤|Quiero una camiseta blanca.|我要一件白色T恤。
+el sombrero|/somˈbɾeɾo/|帽子|Mi abuelo siempre lleva sombrero.|我爷爷总是戴帽子。
+las botas|/ˈbotas/|靴子|En invierno llevo botas.|冬天我穿靴子。
+los calcetines|/kalθeˈtines/|袜子|Compro calcetines negros.|我买黑袜子。
+ponerse|/poˈneɾse/|穿上；戴上|Me pongo el abrigo.|我穿上大衣。
+quitarse|/kiˈtaɾse/|脱下|En casa me quito los zapatos.|在家我脱鞋。
+la talla|/ˈtaʎa/|（衣服）尺码|¿Qué talla tienes?|你穿多大码？
+#颜色
+rosa|/ˈrosa/|粉色的|Quiero una camisa rosa.|我要一件粉色衬衫。
+naranja|/naˈɾaŋxa/|橙色的|El gato naranja es mío.|那只橘色的猫是我的。
+violeta|/bjoˈleta/|紫罗兰色的|Las flores son violetas.|花是紫罗兰色的。
+azul claro|/aˈθul ˈklaɾo/|浅蓝色|El coche es azul claro.|车是浅蓝色的。
+azul oscuro|/aˈθul osˈkuɾo/|深蓝色|Quiero un pantalón azul oscuro.|我要一条深蓝色的裤子。
+plateado|/plateˈaðo/|银色的|Tengo un reloj plateado.|我有一块银色的手表。
+de color|/de koˈloɾ/|……颜色的|¿De qué color es tu casa?|你家是什么颜色的？
+#动物和自然
+la flor|/floɾ/|花|Compro flores para mi madre.|我给妈妈买花。
+el pez|/peθ/|（活的）鱼|Tengo un pez rojo.|我有一条红色的鱼。
+la vaca|/ˈbaka/|奶牛|Las vacas comen hierba.|奶牛吃草。
+la nieve|/ˈnjeβe/|雪|En la montaña hay nieve.|山上有雪。
+nevar|/neˈβaɾ/|下雪|En enero nieva mucho.|一月常下雪。
+hace calor|/ˈaθe kaˈloɾ/|（天气）热|En verano hace calor.|夏天很热。
+hace frío|/ˈaθe ˈfɾio/|（天气）冷|En invierno hace frío.|冬天很冷。
+hace sol|/ˈaθe ˈsol/|出太阳|Hoy hace sol.|今天出太阳。
+hace viento|/ˈaθe ˈβjento/|刮风|Hace viento, cierra la ventana.|刮风了，关上窗户吧。
+hace buen tiempo|/ˈaθe ˈβwen ˈtjempo/|天气好|Hace buen tiempo para pasear.|天气好，适合散步。
+el arcoíris|/aɾkoˈiɾis/|彩虹|¡Mira, un arcoíris!|看，彩虹！
+#城市
+la parada|/paˈɾaða/|（公交）站|La parada de autobús está aquí.|公交站在这里。
+la iglesia|/iˈɣlesja/|教堂|La iglesia está en la plaza.|教堂在广场上。
+la catedral|/kateˈðɾal/|大教堂|Visitamos la catedral de Sevilla.|我们参观塞维利亚大教堂。
+el monumento|/monuˈmento/|纪念性建筑；古迹|Es un monumento muy famoso.|这是很有名的古迹。
+el aparcamiento|/apaɾkaˈmjento/|停车场|El hotel tiene aparcamiento.|这家酒店有停车场。
+la esquina|/esˈkina/|街角|El bar está en la esquina.|酒吧在街角。
+céntrico|/ˈθentɾiko/|市中心的|Vivo en una calle céntrica.|我住在市中心的一条街上。
+el restaurante chino|/restaʊˈɾante ˈtʃino/|中餐馆|Cenamos en un restaurante chino.|我们在中餐馆吃晚饭。
+la panadería|/panaðeˈɾia/|面包店|Compro el pan en la panadería.|我在面包店买面包。
+la estación de metro|/estaˈθjon de ˈmetɾo/|地铁站|La estación de metro está cerca.|地铁站很近。
+#位置
+delante|/deˈlante/|在前面|El coche está delante de la casa.|车在房子前面。
+encima|/enˈθima/|在上面|El libro está encima de la mesa.|书在桌子上面。
+enfrente|/emˈfɾente/|在对面|La farmacia está enfrente del banco.|药店在银行对面。
+arriba|/aˈriβa/|在上面；往上|Los dormitorios están arriba.|卧室在楼上。
+abajo|/aˈβaxo/|在下面；往下|La cocina está abajo.|厨房在楼下。
+al lado de|/al ˈlaðo ˈðe/|在……旁边|El cine está al lado del hotel.|电影院在酒店旁边。
+ahí|/aˈi/|那里（离你近）|Tu bolso está ahí.|你的包在那里。
+fuera|/ˈfweɾa/|在外面|Los niños juegan fuera.|孩子们在外面玩。
+todo recto|/ˈtoðo ˈrekto/|一直往前|Sigue todo recto.|一直往前走。
+a la derecha|/a la ðeˈɾetʃa/|在右边|El baño está a la derecha.|洗手间在右边。
+a la izquierda|/a la iθˈkjeɾða/|在左边|Gira a la izquierda.|向左拐。
+#旅行
+las vacaciones|/bakaˈθjones/|假期|En agosto tengo vacaciones.|八月我有假期。
+el turismo|/tuˈɾismo/|旅游业；旅游|Hacemos turismo por España.|我们在西班牙旅游。
+la habitación doble|/aβitaˈθjon ˈdoβle/|双人间|Quiero una habitación doble.|我要一间双人间。
+la habitación individual|/aβitaˈθjon indiβiˈðwal/|单人间|La habitación individual cuesta menos.|单人间更便宜。
+ida y vuelta|/ˈiða i ˈβwelta/|往返|Un billete de ida y vuelta, por favor.|请给我一张往返票。
+ir de compras|/ˈiɾ ðe ˈkompɾas/|去购物|El sábado voy de compras.|星期六我去购物。
+ir a pie|/ˈiɾ a ˈpje/|走路去|Voy a la escuela a pie.|我走路去学校。
+en coche|/en ˈkotʃe/|开车；坐车|Vamos al campo en coche.|我们开车去乡下。
+el camping|/ˈkampiŋ/|露营地|En verano vamos de camping.|夏天我们去露营。
+el viaje|/ˈbjaxe/|旅行|¡Buen viaje!|旅途愉快！
+#玩和爱好
+el concierto|/konˈθjeɾto/|音乐会；演唱会|Esta noche hay un concierto.|今晚有音乐会。
+la discoteca|/diskoˈteka/|迪斯科舞厅|El sábado vamos a la discoteca.|星期六我们去迪斯科舞厅。
+el circo|/ˈθiɾko/|马戏团|A los niños les gusta el circo.|孩子们喜欢马戏团。
+el juego|/ˈxweɣo/|游戏|Es un juego muy divertido.|这是个很有趣的游戏。
+esquiar|/esˈkjaɾ/|滑雪|En invierno esquío en la montaña.|冬天我在山上滑雪。
+el vídeo|/ˈbiðeo/|视频；录像|Veo vídeos en el móvil.|我在手机上看视频。
+la guitarra|/ɡiˈtara/|吉他|Mi hermano toca la guitarra.|我哥哥弹吉他。
+la piscina|/pisˈθina/|游泳池|El hotel tiene piscina.|这家酒店有游泳池。
+hacer deporte|/aˈθeɾ ðeˈpoɾte/|做运动|Hago deporte los sábados.|我每周六做运动。
+#网上
+la web|/web/|网站；网页|La dirección está en la web.|地址在网站上。
+la arroba|/aˈroβa/|@ 符号|Mi correo es ana, arroba, correo, punto, es.|我的邮箱是 ana@correo.es。
+el punto|/ˈpunto/|点；句号|Escribe un punto al final de la frase.|在句子末尾写上句号。
+el guion|/ɡjon/|连字符|El número se escribe con guion.|这个号码中间有连字符。
+la llamada|/ʎaˈmaða/|（电话）通话|Tengo dos llamadas de mi madre.|我有两个妈妈打来的电话。
+mandar|/manˈdaɾ/|发送；寄|Te mando un mensaje.|我给你发信息。
+el diccionario en línea|/dikθjoˈnaɾjo en ˈlinea/|在线词典|Uso un diccionario en línea.|我用在线词典。
+la aplicación del móvil|/aplikaˈθjon del ˈmoβil/|手机应用|Aprendo español con una aplicación del móvil.|我用手机应用学西班牙语。
+#节日和信仰
+la Navidad|/naβiˈðad/|圣诞节|¡Feliz Navidad!|圣诞快乐！
+el Año Nuevo|/ˈaɲo ˈnweβo/|新年|Celebramos el Año Nuevo en familia.|我们全家一起过新年。
+feliz cumpleaños|/feˈliθ kumpleˈaɲos/|生日快乐|¡Feliz cumpleaños, Marta!|玛尔塔，生日快乐！
+la tarta|/ˈtaɾta/|蛋糕|La tarta de chocolate está muy buena.|巧克力蛋糕很好吃。
+cristiano|/kɾisˈtjano/|基督教的；基督徒|Mi familia es cristiana.|我家信基督教。
+musulmán|/musulˈman/|穆斯林（的）|Mi compañero es musulmán.|我的同事是穆斯林。
+budista|/buˈðista/|佛教的；佛教徒|Hay un templo budista en la montaña.|山上有一座佛寺。
+la reina|/ˈreɪna/|女王；王后|La reina vive en Madrid.|王后住在马德里。
+#连接的小词
+del|/del/|的；从（de + el）|Soy el hermano del profesor.|我是老师的弟弟。
+al|/al/|到；向（a + el）|Voy al banco.|我去银行。
+cuando|/ˈkwando/|当……时候|Cuando llueve, tomo un taxi.|下雨时，我坐出租车。
+donde|/ˈdonde/|……的地方|La calle donde vivo es tranquila.|我住的那条街很安静。
+un poco|/ˈum ˈpoko/|一点儿|Hablo un poco de español.|我会说一点西班牙语。
+ni|/ni/|也不|No como carne ni pescado.|我不吃肉也不吃鱼。
+alguno|/alˈɣuno/|某个；一些|¿Tienes alguna pregunta?|你有什么问题吗？
+ninguno|/niŋˈɡuno/|没有一个|No tengo ningún hermano.|我没有兄弟。
+menos mal|/ˈmenos ˈmal/|幸好|Menos mal que tienes la llave.|幸好你有钥匙。
+aquel|/aˈkel/|那个（远处）|Aquella casa es de mi tío.|远处那栋房子是我叔叔的。
+que viene|/ke ˈβjene/|下一个（时间）|La semana que viene tengo un examen.|下周我有考试。
+#更多常用动词
+mirar|/miˈɾaɾ/|看|Miro la lluvia por la ventana.|我透过窗户看雨。
+oír|/oˈiɾ/|听见|No te oigo bien.|我听不清你说话。
+poner la mesa|/poˈneɾ la ˈmesa/|摆餐桌|Pongo la mesa para cenar.|我摆桌子准备吃晚饭。
+traer|/tɾaˈeɾ/|带来|¿Me trae agua, por favor?|请给我拿点水，好吗？
+encontrar|/enkonˈtɾaɾ/|找到|No encuentro mis llaves.|我找不到钥匙。
+pensar|/penˈsaɾ/|想；思考|Pienso mucho en mi familia.|我常想念家人。
+sentir|/senˈtiɾ/|感觉；感到抱歉|Siento frío en las manos.|我手很冷。
+seguir|/seˈɣiɾ/|继续；跟着|Sigue por esta calle.|沿着这条街走。
+coger|/koˈxeɾ/|拿；乘坐（西班牙）|Cojo el metro todos los días.|我每天坐地铁。
+necesitar ayuda|/neθesiˈtaɾ aˈʝuða/|需要帮助|¿Necesitas ayuda?|你需要帮助吗？
+desear|/deseˈaɾ/|想要；希望|¿Qué desea, señor?|先生，您要点什么？
+#更多动词
+odiar|/oˈðjaɾ/|讨厌；恨|Odio levantarme temprano.|我讨厌早起。
+encantar|/enkanˈtaɾ/|非常喜欢|Me encanta esta canción.|我非常喜欢这首歌。
+enseñar|/enseˈɲaɾ/|教；给……看|Mi madre enseña español.|我妈妈教西班牙语。
+recordar|/rekoɾˈðaɾ/|记得|No recuerdo su nombre.|我不记得他的名字。
+regalar|/reɣaˈlaɾ/|送（礼物）|Mi novio me regala flores.|我男朋友送我花。
+fumar|/fuˈmaɾ/|抽烟|Mi padre no fuma.|我爸爸不抽烟。
+pintar|/pinˈtaɾ/|画；刷漆|La niña pinta una casa.|小女孩在画房子。
+lavar|/laˈβaɾ/|洗|Lavo el coche los domingos.|我星期天洗车。
+casarse|/kaˈsaɾse/|结婚|Mi hermana se casa en mayo.|我姐姐五月结婚。
+tener que|/teˈneɾ ˈke/|必须|Tengo que estudiar hoy.|我今天得学习。
+ir a|/ˈiɾ a/|将要|Mañana voy a comprar un libro.|明天我要买一本书。
+#身体的感觉
+tener frío|/teˈneɾ ˈfɾio/|觉得冷|Tengo frío, cierra la ventana.|我冷，关上窗户吧。
+tener calor|/teˈneɾ kaˈloɾ/|觉得热|Tengo calor, abre la ventana.|我热，打开窗户吧。
+tener sueño|/teˈneɾ ˈsweɲo/|困|Tengo sueño, voy a la cama.|我困了，去睡觉。
+tener prisa|/teˈneɾ ˈpɾisa/|赶时间|Tengo prisa, hablamos luego.|我赶时间，回头再聊。
+tener miedo|/teˈneɾ ˈmjeðo/|害怕|El niño tiene miedo del perro.|孩子怕狗。
+tener razón|/teˈneɾ raˈθon/|有道理|Tienes razón, es muy tarde.|你说得对，很晚了。
+estar bien|/esˈtaɾ ˈβjen/|身体好；不错|¿Estás bien?|你还好吗？
+estar mal|/esˈtaɾ ˈmal/|不舒服；不好|Hoy estoy mal, no voy a clase.|我今天不舒服，不去上课。
+estar de vacaciones|/esˈtaɾ ðe βakaˈθjones/|在度假|Mis padres están de vacaciones.|我父母在度假。
+#听不懂的时候
+no sé|/ˈno ˈse/|我不知道|No sé dónde está.|我不知道在哪里。
+no entiendo|/ˈno enˈtjendo/|我不明白|Perdón, no entiendo.|对不起，我不明白。
+más despacio|/ˈmas ðesˈpaθjo/|慢一点|¿Puede hablar más despacio?|您能说慢一点吗？
+otra vez|/ˈotɾa ˈβeθ/|再一次|Otra vez, por favor.|请再来一次。
+¿cómo se dice?|/ˈkomo se ˈðiθe/|怎么说？|¿Cómo se dice esto en español?|这个用西班牙语怎么说？
+¿qué significa?|/ˈke siɡniˈfika/|是什么意思？|¿Qué significa esta palabra?|这个词是什么意思？
+¿cómo se escribe?|/ˈkomo se esˈkɾiβe/|怎么写？|¿Cómo se escribe tu nombre?|你的名字怎么写？
+en español|/en espaˈɲol/|用西班牙语|Escribe la frase en español.|用西班牙语写这个句子。
+por ejemplo|/poɾ eˈxemplo/|例如|Me gusta la fruta, por ejemplo, las manzanas.|我喜欢水果，例如苹果。
+#问别人
+¿qué tal?|/ˈke ˈtal/|怎么样？|Hola, Marta, ¿qué tal?|玛尔塔，你好，最近怎么样？
+¿de dónde?|/de ˈðonde/|从哪里？|¿De dónde eres?|你是哪里人？
+¿cuántos?|/ˈkwantos/|多少？几个？|¿Cuántos hermanos tienes?|你有几个兄弟姐妹？
+¿a qué hora?|/a ˈke ˈoɾa/|几点？|¿A qué hora abre el banco?|银行几点开门？
+¿qué hora es?|/ˈke ˈoɾa ˈes/|几点了？|Perdón, ¿qué hora es?|请问，几点了？
+¿adónde?|/aˈðonde/|去哪里？|¿Adónde vas?|你去哪里？
+¿de quién?|/de ˈkjen/|谁的？|¿De quién es este libro?|这本书是谁的？
+¿con quién?|/kon ˈkjen/|和谁？|¿Con quién vives?|你和谁一起住？
+¿para qué?|/paɾa ˈke/|为了什么？|¿Para qué estudias español?|你学西班牙语是为了什么？
+#什么时候
+por la mañana|/poɾ la maˈɲana/|早上；上午|Por la mañana tengo clase.|我上午有课。
+por la tarde|/poɾ la ˈtaɾðe/|下午|Por la tarde estudio en casa.|下午我在家学习。
+por la noche|/poɾ la ˈnotʃe/|晚上|Por la noche leo un poco.|晚上我看一会儿书。
+todos los días|/ˈtoðos los ˈðias/|每天|Todos los días bebo café.|我每天喝咖啡。
+a veces|/a ˈβeθes/|有时候|A veces como en casa de mis padres.|我有时候在父母家吃饭。
+más tarde|/ˈmas ˈtaɾðe/|晚一点|Te llamo más tarde.|我晚一点给你打电话。
+antes de|/ˈantes ˈðe/|在……以前|Leo un poco antes de dormir.|我睡觉以前看一会儿书。
+después de|/desˈpwes ˈðe/|在……以后|Después de clase voy al parque.|下课以后我去公园。
+en punto|/em ˈpunto/|（几点）整|Son las ocho en punto.|现在八点整。
+esta noche|/ˈesta ˈnotʃe/|今晚|Esta noche ceno con Ana.|今晚我和安娜吃晚饭。
+#聊天常说的话
+muchas gracias|/ˈmutʃas ˈɣɾaθjas/|非常感谢|Muchas gracias, señora.|非常感谢您，女士。
+mucho gusto|/ˈmutʃo ˈɣusto/|很高兴认识您|Mucho gusto, señor Pérez.|佩雷斯先生，很高兴认识您。
+por supuesto|/poɾ suˈpwesto/|当然|—¿Puedo entrar? —Por supuesto.|——我可以进来吗？——当然可以。
+claro que sí|/ˈklaɾo ke ˈsi/|当然可以|—¿Vienes? —Claro que sí.|——你来吗？——当然来。
+está bien|/esˈta ˈβjen/|好；没问题|Está bien, vamos en metro.|好，我们坐地铁去。
+no importa|/ˈno imˈpoɾta/|没关系|No importa, tenemos tiempo.|没关系，我们有时间。
+¡qué bien!|/ˈke ˈβjen/|太好了！|¡Qué bien! Mañana no hay clase.|太好了！明天没有课。
+¡qué rico!|/ˈke ˈriko/|真好吃！|¡Qué rico! Me encanta esta sopa.|真好吃！我太喜欢这个汤了。
+¡buen provecho!|/ˈbwem pɾoˈβetʃo/|慢用！祝胃口好！|Aquí está la paella. ¡Buen provecho!|海鲜饭来了。请慢用！
+¡socorro!|/soˈkoro/|救命！|¡Socorro! ¡Llamen a la policía!|救命！快报警！
+#小词
+sexto|/ˈseksto/|第六|Vivo en el sexto piso.|我住在六楼。
+séptimo|/ˈsepːtimo/|第七|Es el séptimo día.|这是第七天。
+octavo|/okˈtaβo/|第八|La oficina está en el octavo piso.|办公室在八楼。
+noveno|/noˈβeno/|第九|Hoy es el noveno día del viaje.|今天是旅行的第九天。
+décimo|/ˈdeθimo/|第十|Vive en el décimo piso.|他住在十楼。
+regular|/reɣuˈlaɾ/|一般；不好不坏|—¿Qué tal? —Regular.|——你好吗？——一般。
+lindo|/ˈlindo/|漂亮的（拉美）|¡Qué perro tan lindo!|多可爱的狗！
+acá|/aˈka/|这里（拉美）|Ven acá, por favor.|请过来这里。
+el comprador|/kompɾaˈðoɾ/|买家|El comprador paga en el banco.|买家在银行付款。
+#更多国家的人
+cubano|/kuˈβano/|古巴的；古巴人|Me gusta la música cubana.|我喜欢古巴音乐。
+marroquí|/maroˈki/|摩洛哥的；摩洛哥人|Mi vecino es marroquí.|我的邻居是摩洛哥人。
+peruano|/peɾuˈano/|秘鲁的；秘鲁人|La comida peruana es famosa.|秘鲁菜很有名。
+chileno|/tʃiˈleno/|智利的；智利人|Este vino es chileno.|这是智利葡萄酒。
+ecuatoriano|/ekwatoˈɾjano/|厄瓜多尔的；厄瓜多尔人|Mi profesora es ecuatoriana.|我的老师是厄瓜多尔人。
+venezolano|/beneθoˈlano/|委内瑞拉的；委内瑞拉人|Pedro es venezolano.|佩德罗是委内瑞拉人。
+suizo|/ˈswiθo/|瑞士的；瑞士人|Compro chocolate suizo.|我买瑞士巧克力。
+turco|/ˈtuɾko/|土耳其的；土耳其人|Hay un restaurante turco aquí.|这里有一家土耳其餐厅。
+griego|/ɡɾiˈeɣo/|希腊的；希腊人|La ensalada griega lleva queso.|希腊沙拉里有奶酪。
+portugués|/poɾtuˈɣes/|葡萄牙的；葡萄牙人；葡萄牙语|Mi abuelo es portugués.|我爷爷是葡萄牙人。
+canadiense|/kanaˈðjense/|加拿大的；加拿大人|Mi amiga es canadiense.|我的朋友是加拿大人。
+holandés|/olanˈdes/|荷兰的；荷兰人|Este queso es holandés.|这是荷兰奶酪。
+polaco|/poˈlako/|波兰的；波兰人|Mi compañero es polaco.|我的同事是波兰人。

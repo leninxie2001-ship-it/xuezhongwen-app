@@ -548,3 +548,1268 @@ la fórmula|/ˈfoɾmula/|公式|Recuerda esta fórmula matemática.|请记住这
 la conducta|/konˈdukta/|品行|Este alumno tiene buena conducta.|这个学生品行端正。
 el borde|/ˈboɾðe/|边缘|Estaba al borde del acantilado.|他站在悬崖边缘。
 destruir|/destɾuˈiɾ/|毁灭|La guerra destruyó esta ciudad.|战争毁灭了这座城市。
+#身体内外
+la pestaña|/pesˈtaɲa/|睫毛|Tiene las pestañas muy largas.|她的睫毛很长。
+la cana|/ˈkana/|白发|Ya me han salido canas.|我已经长白头发了。
+el riñón|/riˈɲon/|肾|Le trasplantaron un riñón.|他做了肾移植。
+el esqueleto|/eskeˈleto/|骨骼；骷髅|El esqueleto humano tiene 206 huesos.|人体骨骼有206块骨头。
+la columna|/koˈlumna/|脊柱；柱子|Tiene un problema en la columna.|他的脊柱有问题。
+la articulación|/aɾtikulaˈθjon/|关节|Le duelen las articulaciones cuando hace frío.|天冷时他关节疼。
+el tendón|/tenˈdon/|肌腱|Se rompió el tendón del pie.|他脚部肌腱断裂了。
+la saliva|/saˈliβa/|唾液|El médico analizó una muestra de saliva.|医生化验了唾液样本。
+ciego|/ˈθjeɣo/|盲的|Es ciego desde que nació.|他天生失明。
+sordo|/ˈsoɾðo/|聋的|Mi abuelo está un poco sordo.|我爷爷有点耳背。
+mudo|/ˈmuðo/|哑的；无声的|Me quedé mudo de la sorpresa.|我惊讶得说不出话。
+la ceguera|/θeˈɣeɾa/|失明|La enfermedad puede causar ceguera.|这种病可能导致失明。
+#动作
+rascarse|/rasˈkaɾse/|挠|No te rasques la herida.|别挠伤口。
+arañar|/aɾaˈɲaɾ/|抓伤|El gato me arañó la mano.|猫抓伤了我的手。
+acariciar|/akaɾiˈθjaɾ/|抚摸|Acarició la cabeza del perro.|他抚摸着狗的头。
+la patada|/paˈtaða/|踢一脚|Le dio una patada al balón.|他踢了球一脚。
+el puñetazo|/puɲeˈtaθo/|一拳|Dio un puñetazo en la mesa.|他一拳打在桌上。
+estornudar|/estoɾnuˈðaɾ/|打喷嚏|Estornudo mucho en primavera.|我春天常打喷嚏。
+bostezar|/bosteˈθaɾ/|打哈欠|Bostezó durante toda la clase.|他整节课都在打哈欠。
+sudar|/suˈðaɾ/|出汗|Sudo mucho cuando corro.|我跑步时出很多汗。
+escupir|/eskuˈpiɾ/|吐（口水）|Está prohibido escupir en la calle.|禁止在街上吐痰。
+sujetar|/suxeˈtaɾ/|抓住；固定|Sujeta la escalera, por favor.|请扶住梯子。
+quieto|/ˈkjeto/|静止不动的|¡Estate quieto un momento!|你安静待一会儿！
+empujar|/empuˈxaɾ/|推|Empuja la puerta, no tires.|推门，别拉。
+tropezar|/tɾopeˈθaɾ/|绊倒|Tropecé con una piedra.|我被石头绊了一下。
+#生老病死
+el parto|/ˈpaɾto/|分娩|El parto duró doce horas.|分娩持续了十二小时。
+el aborto|/aˈβoɾto/|流产；堕胎|La ley del aborto generó polémica.|堕胎法引起了争议。
+la cesárea|/θeˈsaɾea/|剖宫产|El niño nació por cesárea.|孩子是剖宫产出生的。
+la maternidad|/mateɾniˈðad/|母性；产科|La maternidad le cambió la vida.|做母亲改变了她的生活。
+la paternidad|/pateɾniˈðad/|父亲身份|Pidió el permiso de paternidad.|他申请了陪产假。
+fallecer|/faʎeˈθeɾ/|去世|Falleció a los noventa años.|他九十岁去世。
+la niñez|/niˈɲeθ/|童年|Pasó su niñez en Galicia.|他在加利西亚度过童年。
+la madurez|/maðuˈɾeθ/|成熟；中年|Actuó con mucha madurez.|他处事很成熟。
+madurar|/maðuˈɾaɾ/|成熟|Los tomates maduran al sol.|西红柿在阳光下成熟。
+envejecer|/embexeˈθeɾ/|变老|Todos envejecemos.|我们都会变老。
+el huérfano|/ˈweɾfano/|孤儿|Se quedó huérfano a los diez años.|他十岁成了孤儿。
+el testamento|/testaˈmento/|遗嘱|Hizo testamento antes de morir.|他去世前立了遗嘱。
+la herencia|/eˈɾenθja/|遗产|Discuten por la herencia.|他们为遗产争吵。
+#好的品格
+la constancia|/konsˈtanθja/|恒心|Con constancia se consigue todo.|有恒心就能成功。
+la generosidad|/xeneɾosiˈðad/|慷慨|Agradezco su generosidad.|感谢您的慷慨。
+la sensibilidad|/sensiβiliˈðad/|敏感；感受力|Tiene gran sensibilidad para la música.|他对音乐很有感受力。
+la seriedad|/seɾjeˈðad/|严肃；认真|Trabaja con seriedad.|他工作认真。
+la sinceridad|/sinθeɾiˈðad/|真诚|Te agradezco la sinceridad.|谢谢你的坦诚。
+la ternura|/teɾˈnuɾa/|温柔|La miró con ternura.|他温柔地看着她。
+la valentía|/balenˈtia/|勇气|Demostró su valentía en el incendio.|他在火灾中表现出勇气。
+la solidaridad|/soliðaɾiˈðad/|团结互助|La solidaridad de los vecinos fue increíble.|邻居们的互助令人感动。
+discreto|/disˈkɾeto/|谨慎的；低调的|Sé discreto, no lo cuentes.|谨慎点，别说出去。
+apasionado|/apasjoˈnaðo/|充满激情的|Es un lector apasionado.|他是个酷爱读书的人。
+competente|/kompeˈtente/|能干的|Necesitamos un médico competente.|我们需要能干的医生。
+comprensivo|/kompɾenˈsiβo/|善解人意的|Mi jefa es muy comprensiva.|我的上司很体谅人。
+#不太好的品格
+la cobardía|/koβaɾˈðia/|懦弱|No decirlo fue una cobardía.|没说出来是懦弱。
+el egoísmo|/eɣoˈismo/|自私|Su egoísmo le dejó sin amigos.|他的自私使他失去了朋友。
+la timidez|/timiˈðeθ/|害羞|Tiene que vencer su timidez.|他得克服害羞。
+la arrogancia|/aroˈɣanθja/|傲慢|Su arrogancia molesta a todos.|他的傲慢惹人厌。
+la hipocresía|/ipokɾeˈsia/|虚伪|Odio la hipocresía.|我讨厌虚伪。
+la agresividad|/aɣɾesiβiˈðad/|攻击性|El perro mostró agresividad.|那条狗表现出攻击性。
+tacaño|/taˈkaɲo/|吝啬的|Es tan tacaño que nunca invita.|他很小气，从不请客。
+ambicioso|/ambiˈθjoso/|有野心的；有抱负的|Es un plan muy ambicioso.|这是个宏大的计划。
+brusco|/ˈbɾusko/|粗暴的；突然的|Fue un cambio brusco.|这是个突然的变化。
+cabezota|/kaβeˈθota/|顽固的|No seas cabezota y escúchame.|别那么固执，听我说。
+agresivo|/aɣɾeˈsiβo/|好斗的|Se pone agresivo cuando bebe.|他一喝酒就变得好斗。
+el complejo|/komˈplexo/|自卑情结；综合体|Tiene complejo por su altura.|他因身高而自卑。
+la manía|/maˈnia/|怪癖|Tiene la manía de contar las escaleras.|他有数楼梯的怪癖。
+#正面的感情
+la admiración|/admiɾaˈθjon/|钦佩|Siento admiración por mi maestra.|我钦佩我的老师。
+el alivio|/aˈliβjo/|如释重负|¡Qué alivio saber que estás bien!|知道你没事我就放心了！
+el orgullo|/oɾˈɣuʎo/|自豪；骄傲|Habla de su hijo con orgullo.|他自豪地谈起儿子。
+fascinado|/fasθiˈnaðo/|着迷的|Quedé fascinado con la ciudad.|这座城市让我着迷。
+ilusionado|/ilusjoˈnaðo/|满怀期待的|Está ilusionada con su nuevo trabajo.|她对新工作满怀期待。
+amar|/aˈmaɾ/|爱|Ama a sus hijos más que a nada.|他爱孩子胜过一切。
+adorar|/aðoˈɾaɾ/|热爱；崇拜|Adoro el chocolate negro.|我超爱黑巧克力。
+la compasión|/kompaˈsjon/|同情|Sintió compasión por el animal.|他对那只动物产生了同情。
+la tolerancia|/toleˈɾanθja/|宽容|La tolerancia es la base de la convivencia.|宽容是共处的基础。
+el afecto|/aˈfekto/|感情；喜爱|Se tratan con mucho afecto.|他们彼此很亲热。
+animado|/aniˈmaðo/|兴致高的；热闹的|La fiesta estuvo muy animada.|聚会很热闹。
+#负面的感情
+la angustia|/aŋˈɡustja/|焦虑；痛苦|Vivimos horas de angustia.|我们度过了焦虑的几个小时。
+el enfado|/emˈfaðo/|生气|Se le pasó el enfado enseguida.|他的气很快就消了。
+el estrés|/esˈtɾes/|压力|El estrés afecta a la salud.|压力影响健康。
+el odio|/ˈoðjo/|仇恨|El odio no sirve de nada.|仇恨没有任何用处。
+el temor|/teˈmoɾ/|恐惧|Vive con el temor de perder el trabajo.|他生活在失业的恐惧中。
+agobiado|/aɣoˈβjaðo/|喘不过气的|Estoy agobiado con tantos exámenes.|考试太多，我喘不过气来。
+avergonzado|/aβeɾɣonˈθaðo/|羞愧的|Estaba avergonzado de su error.|他为自己的错误羞愧。
+indignado|/indiɡˈnaðo/|愤慨的|Los clientes están indignados.|顾客们很愤慨。
+resignado|/resiɡˈnaðo/|认命的|Aceptó la noticia, resignado.|他认命地接受了这个消息。
+la envidia|/emˈbiðja/|嫉妒；羡慕|¡Qué envidia me das!|我真羡慕你！
+el asco|/ˈasko/|恶心|Las cucarachas me dan asco.|蟑螂让我恶心。
+el pánico|/ˈpaniko/|恐慌|Tiene pánico a volar.|他极怕坐飞机。
+la ansiedad|/ansjeˈðad/|焦虑|La ansiedad no me deja dormir.|焦虑让我睡不着。
+detestar|/detesˈtaɾ/|厌恶|Detesto las mentiras.|我厌恶谎言。
+#举止
+distraído|/distɾaˈiðo/|心不在焉的|Es muy distraído y siempre pierde algo.|他很粗心，总丢东西。
+consciente|/konsˈθjente/|意识到的；有意识的|No es consciente del peligro.|他没意识到危险。
+inconsciente|/inkonsˈθjente/|昏迷的；不自觉的|Quedó inconsciente tras el golpe.|他被撞后昏迷了。
+los modales|/moˈðales/|礼貌举止|Hay que enseñarles buenos modales.|要教他们好的举止。
+comportarse|/kompoɾˈtaɾse/|举止；表现|Se comportó como un caballero.|他表现得像个绅士。
+el respeto|/resˈpeto/|尊重|Trata a todos con respeto.|他尊重每个人。
+el apoyo|/aˈpoʝo/|支持|Gracias por vuestro apoyo.|感谢你们的支持。
+injusto|/iŋˈxusto/|不公平的|Es injusto que paguemos todo nosotros.|全由我们付钱不公平。
+la imprudencia|/impɾuˈðenθja/|鲁莽|El accidente fue por una imprudencia.|事故是鲁莽造成的。
+tutear|/tuteˈaɾ/|以“你”相称|¿Nos tuteamos?|我们用“你”称呼吧？
+con educación|/kon eðukaˈθjon/|有礼貌地|Contestó con educación.|他礼貌地回答了。
+#亲戚
+el cuñado|/kuˈɲaðo/|姐夫；妹夫；大舅子；小叔子|Mi cuñado cocina muy bien.|我姐夫做饭很好吃。
+el yerno|/ˈʝeɾno/|女婿|Su yerno es ingeniero.|他女婿是工程师。
+la nuera|/ˈnweɾa/|儿媳|Se lleva bien con su nuera.|她和儿媳相处得好。
+la suegra|/ˈsweɣɾa/|婆婆；岳母|Mi suegra viene el domingo.|我婆婆星期天来。
+el bisabuelo|/bisaˈβwelo/|曾祖父|Mi bisabuelo nació en 1900.|我曾祖父生于1900年。
+el mellizo|/meˈʎiθo/|异卵双胞胎（之一）|Son mellizos, pero no se parecen.|他们是双胞胎，但长得不像。
+adoptivo|/aðopːˈtiβo/|收养的|Conoció a sus padres adoptivos.|他见到了养父母。
+el familiar|/famiˈljaɾ/|亲属|Invitó a todos sus familiares.|他邀请了所有亲属。
+cercano|/θeɾˈkano/|近的；亲近的|Es un pariente cercano.|他是近亲。
+reñir|/reˈɲiɾ/|责骂；吵架|Mi madre me riñó por llegar tarde.|妈妈因为我晚回来骂了我。
+pelearse|/peleˈaɾse/|打架；吵架|Los hermanos se pelean por todo.|兄弟俩什么都争。
+#爱情和友谊
+íntimo|/ˈintimo/|亲密的|Es mi amigo íntimo.|他是我的密友。
+el amante|/aˈmante/|情人；爱好者|Es una amante de los animales.|她热爱动物。
+el prometido|/pɾomeˈtiðo/|未婚夫|Vino con su prometido.|她和未婚夫一起来的。
+la casualidad|/kaswaliˈðad/|巧合|Nos vimos por casualidad.|我们碰巧遇见了。
+seducir|/seðuˈθiɾ/|引诱；吸引|La idea me seduce.|这个主意很吸引我。
+el lío|/ˈlio/|麻烦；混乱|Me he metido en un lío.|我惹上麻烦了。
+la luna llena|/ˈluna ˈʎena/|满月|Hoy hay luna llena.|今天是满月。
+el bautizo|/baʊˈtiθo/|洗礼|El bautizo es el domingo.|洗礼在星期天。
+la celebración|/θeleβɾaˈθjon/|庆祝活动|La celebración duró tres días.|庆祝活动持续了三天。
+el brindis|/ˈbɾindis/|祝酒|Hizo un brindis por los novios.|他为新人祝酒。
+conmemorar|/konmemoˈɾaɾ/|纪念|El acto conmemora el fin de la guerra.|这个活动纪念战争结束。
+el cóctel|/ˈkoktel/|鸡尾酒；酒会|Nos invitaron a un cóctel.|我们被邀请参加酒会。
+#饮食和身体
+el conservante|/konseɾˈβante/|防腐剂|Este zumo no lleva conservantes.|这种果汁不含防腐剂。
+el colorante|/koloˈɾante/|色素|Los caramelos tienen colorantes.|糖果里有色素。
+el calcio|/ˈkalθjo/|钙|La leche tiene mucho calcio.|牛奶含钙丰富。
+podrido|/poˈðɾiðo/|腐烂的|Las manzanas están podridas.|苹果烂了。
+ayunar|/aʝuˈnaɾ/|禁食|Ayuna durante el Ramadán.|他斋月期间禁食。
+devorar|/deβoˈɾaɾ/|狼吞虎咽|Devoró la pizza en cinco minutos.|他五分钟就吃光了披萨。
+la digestión|/dixesˈtjon/|消化|Paseo para hacer la digestión.|我散步帮助消化。
+digerir|/dixeˈɾiɾ/|消化|La carne tarda en digerirse.|肉类消化得慢。
+nutritivo|/nutɾiˈtiβo/|有营养的|Las legumbres son muy nutritivas.|豆类很有营养。
+delicioso|/deliˈθjoso/|美味的|La cena estaba deliciosa.|晚饭美味极了。
+insípido|/inˈsipiðo/|无味的|La carne quedó insípida.|肉没什么味道。
+agrio|/ˈaɣɾio/|酸的|La leche se ha puesto agria.|牛奶变酸了。
+agridulce|/aɣɾiˈðulθe/|酸甜的|Pedimos cerdo agridulce.|我们点了糖醋肉。
+asqueroso|/askeˈɾoso/|恶心的|El baño estaba asqueroso.|卫生间脏得恶心。
+#酒水和甜点
+el licor|/liˈkoɾ/|利口酒|Después de comer tomó un licor.|饭后他喝了一杯利口酒。
+potable|/poˈtaβle/|可饮用的|El agua del grifo es potable.|自来水可以饮用。
+el corcho|/ˈkoɾtʃo/|软木塞|Guarda el corcho de la botella.|留着酒瓶塞。
+el tapón|/taˈpon/|盖子；塞子|¿Dónde está el tapón de la botella?|瓶盖在哪里？
+emborracharse|/emboraˈtʃaɾse/|喝醉|Se emborrachó en la boda.|他在婚礼上喝醉了。
+chupar|/tʃuˈpaɾ/|吸；舔|El bebé se chupa el dedo.|宝宝吮手指。
+la frambuesa|/fɾamˈbwesa/|树莓|Prefiero el yogur de frambuesa.|我更喜欢树莓酸奶。
+la mora|/ˈmoɾa/|黑莓；桑葚|Cogimos moras en el camino.|我们在路边摘黑莓。
+la levadura|/leβaˈðuɾa/|酵母|El pan necesita levadura.|做面包需要酵母。
+la bollería|/boʎeˈɾia/|甜面包点心|Desayuna bollería todos los días.|他每天早饭吃甜面包。
+la macedonia|/maθeˈðonja/|水果沙拉|De postre, macedonia.|甜点要水果沙拉。
+el sorbete|/soɾˈβete/|冰糕|El sorbete de limón es refrescante.|柠檬冰糕很清爽。
+el molde|/ˈmolðe/|模具|Echa la masa en el molde.|把面糊倒进模具。
+#鱼和配料
+el bacalao|/bakaˈlao/|鳕鱼（腌）|El bacalao se come mucho en Portugal.|葡萄牙人常吃鳕鱼。
+el lenguado|/leŋˈɡwaðo/|龙利鱼|Pidió lenguado a la plancha.|他点了煎龙利鱼。
+la langosta|/laŋˈɡosta/|龙虾|La langosta es carísima.|龙虾贵极了。
+el mejillón|/mexiˈʎon/|贻贝|Abre los mejillones al vapor.|把贻贝蒸开。
+la almeja|/alˈmexa/|蛤蜊|Me encantan las almejas con vino.|我特别喜欢酒煮蛤蜊。
+las legumbres|/leˈɣumbɾes/|豆类|Come legumbres dos veces por semana.|每周吃两次豆类。
+la avellana|/aβeˈʎana/|榛子|El chocolate lleva avellanas.|巧克力里有榛子。
+la albahaca|/alβaˈaka/|罗勒|Pon albahaca en la pizza.|在披萨上放罗勒。
+el romero|/roˈmeɾo/|迷迭香|El cordero lleva romero.|羊肉里放了迷迭香。
+el orégano|/oˈɾeɣano/|牛至|Falta un poco de orégano.|还缺点牛至。
+el muslo|/ˈmuslo/|大腿；鸡腿|Prefiero el muslo a la pechuga.|比起鸡胸我更喜欢鸡腿。
+el pavo|/ˈpaβo/|火鸡|Cenamos pavo en Navidad.|圣诞节我们吃火鸡。
+#厨艺
+exprimir|/ekspɾiˈmiɾ/|榨（汁）|Exprime dos naranjas.|榨两个橙子。
+trocear|/tɾoθeˈaɾ/|切块|Trocea la carne antes de freírla.|肉炸之前先切块。
+empanar|/empaˈnaɾ/|裹面包糠|Hay que empanar los filetes.|肉排要裹面包糠。
+dorar|/doˈɾaɾ/|煎至金黄|Dora la cebolla en aceite.|用油把洋葱煎黄。
+la brasa|/ˈbɾasa/|炭火|Me gusta la carne a la brasa.|我喜欢炭烤肉。
+el cuenco|/ˈkwenko/|碗|Sirve el arroz en un cuenco.|把米饭盛在碗里。
+la cazuela|/kaˈθwela/|砂锅|Cocina las lentejas en una cazuela.|用砂锅煮小扁豆。
+el cacharro|/kaˈtʃaro/|锅碗瓢盆；旧物|¿Quién friega los cacharros?|谁来洗锅碗？
+el autoservicio|/aʊtoseɾˈβiθjo/|自助式|Comimos en un autoservicio.|我们在自助餐厅吃饭。
+el bufé|/buˈfe/|自助餐|El hotel ofrece bufé libre.|酒店提供自助餐。
+la batidora|/batiˈðoɾa/|搅拌机|Hago la salsa con la batidora.|我用搅拌机做酱。
+averiarse|/aβeˈɾjaɾse/|出故障|El coche se averió en la autopista.|车在高速上抛锚了。
+#大学
+bilingüe|/biliŋˈɡue/|双语的|Mis hijos van a un colegio bilingüe.|我的孩子上双语学校。
+el rector|/rekˈtoɾ/|大学校长|El rector dio un discurso.|大学校长发表了讲话。
+el catedrático|/kateˈðɾatiko/|教授|Es catedrático de Historia.|他是历史教授。
+el profesorado|/pɾofesoˈɾaðo/|全体教师|El profesorado está en huelga.|全体教师在罢工。
+el seminario|/semiˈnaɾjo/|研讨课|Asistí a un seminario de cine.|我参加了电影研讨课。
+optativo|/opːtaˈtiβo/|选修的|Es una asignatura optativa.|这是选修课。
+intensivo|/intenˈsiβo/|强化的|Hice un curso intensivo de verano.|我上了暑期强化班。
+presencial|/pɾesenˈθjal/|面授的；现场的|Las clases son presenciales.|课程是面授的。
+la licenciatura|/liθenθjaˈtuɾa/|本科学位|Tiene una licenciatura en Derecho.|他有法学学士学位。
+licenciarse|/liθenˈθjaɾse/|获得学士学位|Se licenció en Medicina.|他医学系毕业。
+notable|/noˈtaβle/|良好（成绩）；显著的|Saqué un notable en química.|我化学得了良。
+examinarse|/eksamiˈnaɾse/|参加考试|Mañana me examino de inglés.|明天我考英语。
+la evaluación|/eβaluaˈθjon/|评估|La evaluación es continua.|评估是持续进行的。
+#学习能力
+el aprendizaje|/apɾendiˈθaxe/|学习（过程）|El aprendizaje de un idioma es largo.|学语言是个漫长的过程。
+educativo|/eðukaˈtiβo/|教育的|Es un juego educativo.|这是益智教育游戏。
+deducir|/deðuˈθiɾ/|推断|De sus palabras deduzco que no viene.|从他的话我推断他不来。
+plantear|/planteˈaɾ/|提出|Planteó una pregunta interesante.|他提出了一个有趣的问题。
+la síntesis|/ˈsintesis/|综合；概括|Haz una síntesis del texto.|对文章做个概括。
+la tabla|/ˈtaβla/|表格；木板|Completa la tabla con los datos.|用数据填表。
+la diapositiva|/djaposiˈtiβa/|幻灯片|Preparé diez diapositivas.|我准备了十张幻灯片。
+la grapadora|/ɡɾapaˈðoɾa/|订书机|¿Me pasas la grapadora?|把订书机递给我好吗？
+la cartulina|/kaɾtuˈlina/|卡纸|Recortamos figuras de cartulina.|我们剪卡纸图形。
+proyectar|/pɾoʝekˈtaɾ/|放映；规划|Proyectaron la película al aire libre.|他们在露天放电影。
+el razonamiento|/raθonaˈmjento/|推理|Tu razonamiento es correcto.|你的推理是对的。
+el conferenciante|/komfeɾenˈθjante/|演讲者|El conferenciante llegó tarde.|演讲者迟到了。
+conceder|/konθeˈðeɾ/|给予；授予|Le concedieron una beca.|他获得了奖学金。
+#工作条件
+ejercer|/exeɾˈθeɾ/|从事（职业）|Ejerce la medicina desde 2005.|他从2005年行医。
+indefinido|/indefiˈniðo/|无限期的；不定的|Firmé un contrato indefinido.|我签了无固定期限合同。
+temporal|/tempoˈɾal/|临时的；时间的|Es un trabajo temporal.|这是临时工作。
+cualificado|/kwalifiˈkaðo/|有资质的|Buscan personal cualificado.|他们招有资质的人员。
+especializado|/espeθjaliˈθaðo/|专业的|Es una tienda especializada en té.|这是一家茶叶专卖店。
+creativo|/kɾeaˈtiβo/|有创造力的|Es una persona muy creativa.|他很有创造力。
+el despido|/desˈpiðo/|解雇|El despido fue ilegal.|这次解雇是违法的。
+el desempleo|/desemˈpleo/|失业|El desempleo ha bajado.|失业率下降了。
+la indemnización|/indemniθaˈθjon/|赔偿金|Cobró una indemnización por despido.|他拿到了解雇赔偿。
+el aumento de sueldo|/aʊˈmento ðe ˈswelðo/|加薪|Pedí un aumento de sueldo.|我要求加薪。
+la jubilación|/xuβilaˈθjon/|退休（金）|Cobra una jubilación pequeña.|他领着微薄的退休金。
+la comisión|/komiˈsjon/|佣金；委员会|El vendedor cobra comisión.|销售员拿提成。
+la paga extra|/ˈpaɣa ˈekstɾa/|额外工资（奖金）|En diciembre recibimos la paga extra.|十二月我们拿额外工资。
+el convenio|/komˈbenjo/|协议|Firmaron un convenio con la universidad.|他们与大学签了协议。
+#公司管理
+la gestión|/xesˈtjon/|管理|La gestión de la empresa es mala.|公司的管理很差。
+la plantilla|/planˈtiʎa/|全体员工；模板|La plantilla tiene cien personas.|员工有一百人。
+la sección|/sekˈθjon/|部门；版块|Trabajo en la sección de deportes.|我在体育部工作。
+el subdirector|/subðiɾekˈtoɾ/|副经理|El subdirector preside la reunión.|副经理主持会议。
+el directivo|/diɾekˈtiβo/|高管|Los directivos se reúnen hoy.|高管们今天开会。
+la selección de personal|/selekˈθjon de peɾsoˈnal/|招聘选拔|Hacen una selección de personal.|他们在招聘选人。
+distribuir|/distɾiˈβwiɾ/|分配；分发|Distribuye las tareas entre todos.|把任务分给大家。
+la flexibilidad|/fleksiβiliˈðad/|灵活性|Busco flexibilidad de horario.|我想要灵活的工作时间。
+el representante|/repɾesenˈtante/|代表|El representante habló en nombre de todos.|代表替大家发言。
+reivindicar|/reɪβindiˈkaɾ/|要求（权利）|Reivindican mejores condiciones.|他们要求更好的条件。
+la prestación|/pɾestaˈθjon/|补助金|Recibe una prestación por desempleo.|他领失业补助。
+el lanzamiento|/lanθaˈmjento/|发布；发射|El lanzamiento del producto es en mayo.|产品五月发布。
+#玩乐
+entretenerse|/entɾeteˈneɾse/|消遣；耽搁|Me entretengo con los crucigramas.|我玩填字游戏消遣。
+la juerga|/ˈxweɾɣa/|狂欢|Estuvieron de juerga toda la noche.|他们狂欢了一整夜。
+el estreno|/esˈtɾeno/|首映；首演|Fuimos al estreno de la película.|我们去了电影首映式。
+estrenar|/estɾeˈnaɾ/|首次使用；首演|Hoy estreno zapatos.|今天我穿新鞋。
+inaugurar|/inaʊɣuˈɾaɾ/|揭幕；开幕|Inauguraron el nuevo museo.|新博物馆开幕了。
+la butaca|/buˈtaka/|（剧院）座位|Mi butaca está en la fila cinco.|我的座位在第五排。
+la sesión|/seˈsjon/|场次；会议|Vamos a la sesión de las diez.|我们看十点那场。
+el guardarropa|/ɡwaɾðaˈropa/|衣帽间|Dejé el abrigo en el guardarropa.|我把大衣留在衣帽间。
+el festival|/festiˈβal/|节；艺术节|El festival de cine es en septiembre.|电影节在九月。
+la representación|/repɾesentaˈθjon/|演出；代表|La representación fue un éxito.|演出很成功。
+el azar|/aˈθaɾ/|偶然；运气|Es un juego de azar.|这是靠运气的游戏。
+la partida|/paɾˈtiða/|（一）局；出发|Echamos una partida de cartas.|我们打一局牌。
+barajar|/baɾaˈxaɾ/|洗牌；考虑（方案）|Baraja las cartas.|洗牌吧。
+el escondite|/eskonˈdite/|捉迷藏；藏身处|Los niños juegan al escondite.|孩子们玩捉迷藏。
+apostar|/aposˈtaɾ/|打赌|Apuesto a que no viene.|我打赌他不来。
+#比赛
+el campeonato|/kampeoˈnato/|锦标赛|Ganaron el campeonato.|他们赢得了锦标赛。
+la liga|/ˈliɣa/|联赛|La liga empieza en agosto.|联赛八月开始。
+el estadio|/esˈtaðjo/|体育场|El estadio estaba lleno.|体育场坐满了人。
+el empate|/emˈpate/|平局|El partido acabó en empate.|比赛以平局结束。
+el triunfo|/tɾiˈumfo/|胜利|Celebraron el triunfo en la calle.|他们在街上庆祝胜利。
+el entrenamiento|/entɾenaˈmjento/|训练|El entrenamiento es a las seis.|训练在六点。
+la lesión|/leˈsjon/|（运动）损伤|Se perdió la final por una lesión.|他因伤错过决赛。
+acertar|/aθeɾˈtaɾ/|猜中；答对|Acerté todas las respuestas.|我全答对了。
+fallar|/faˈʎaɾ/|失败；出故障|Falló el penalti.|他罚丢了点球。
+el trofeo|/tɾoˈfeo/|奖杯|Levantó el trofeo.|他举起了奖杯。
+el aplauso|/aˈplaʊso/|掌声|El público respondió con aplausos.|观众报以掌声。
+triunfar|/tɾiumˈfaɾ/|获胜；成功|Triunfó como actriz en México.|她在墨西哥当演员获得成功。
+fracasar|/fɾakaˈsaɾ/|失败|El proyecto fracasó por falta de dinero.|项目因缺钱失败。
+la derrota|/deˈrota/|失败；败仗|Fue una derrota muy dura.|那是一场惨败。
+#通信和媒体
+audiovisual|/aʊðjoβiˈswal/|视听的|Estudia comunicación audiovisual.|他学视听传播。
+la anécdota|/aˈnekðota/|趣事|Nos contó una anécdota de su viaje.|他给我们讲了旅行趣事。
+la crítica|/ˈkɾitika/|批评；评论|La película recibió buenas críticas.|这部电影获得好评。
+confidencial|/komfiðenˈθjal/|机密的|Es información confidencial.|这是机密信息。
+la tarifa|/taˈɾifa/|价目；费率|Esta compañía tiene buenas tarifas.|这家公司收费合理。
+la crónica|/ˈkɾonika/|编年史；报道|Escribe crónicas de fútbol.|他写足球报道。
+la censura|/θenˈsuɾa/|审查制度|La censura prohibió el libro.|审查制度查禁了这本书。
+suscribirse|/suskɾiˈβiɾse/|订阅|Me suscribí al canal.|我订阅了这个频道。
+la emisión|/emiˈsjon/|播出；排放|La emisión del programa es los lunes.|节目星期一播出。
+el oyente|/oˈʝente/|听众|Un oyente llamó a la radio.|一位听众打电话到电台。
+el reportero|/repoɾˈteɾo/|记者|El reportero viajó a la zona.|记者去了现场。
+el proveedor|/pɾoβeeˈðoɾ/|供应商|Cambiamos de proveedor de internet.|我们换了网络供应商。
+la videoconferencia|/biðeokomfeˈɾenθja/|视频会议|Hacemos una videoconferencia semanal.|我们每周开一次视频会议。
+#电脑
+el altavoz|/altaˈβoθ/|音箱；扬声器|Pon el altavoz del móvil.|打开手机扬声器。
+arrastrar|/arasˈtɾaɾ/|拖动|Arrastra el archivo a la carpeta.|把文件拖到文件夹里。
+bloquear|/blokeˈaɾ/|锁定；堵住|Bloquea la pantalla cuando salgas.|离开时锁屏。
+configurar|/komfiɣuˈɾaɾ/|设置|Tengo que configurar el móvil nuevo.|我得设置新手机。
+el escritorio|/eskɾiˈtoɾjo/|桌面；书桌|Guarda el archivo en el escritorio.|把文件存到桌面上。
+el servidor|/seɾβiˈðoɾ/|服务器|El servidor no responde.|服务器没有响应。
+el módem|/ˈmoðem/|调制解调器|Reinicia el módem.|重启调制解调器。
+el procesador|/pɾoθesaˈðoɾ/|处理器|Este portátil tiene un procesador rápido.|这台笔记本处理器很快。
+teclear|/tekleˈaɾ/|打字；输入|Teclea tu nombre aquí.|在这里输入你的名字。
+el error informático|/eˈroɾ imfoɾˈmatiko/|电脑故障|Un error informático paró los trenes.|电脑故障使火车停运。
+#住房买卖
+la inmobiliaria|/inmoβiˈljaɾja/|房产中介|Vi el piso en una inmobiliaria.|我在中介看到这套房。
+el dúplex|/ˈdupleks/|复式住宅|Compraron un dúplex.|他们买了一套复式。
+la buhardilla|/buaɾˈðiʎa/|阁楼|Estudio en la buhardilla.|我在阁楼学习。
+acogedor|/akoxeˈðoɾ/|温馨舒适的|Es un salón muy acogedor.|客厅很温馨。
+espacioso|/espaˈθjoso/|宽敞的|La cocina es espaciosa.|厨房很宽敞。
+el administrador|/administɾaˈðoɾ/|管理员|Llama al administrador del edificio.|给大楼管理员打电话。
+reformar|/refoɾˈmaɾ/|改建；装修|Vamos a reformar el baño.|我们要改造浴室。
+la fregona|/fɾeˈɣona/|拖把|Pasa la fregona por la cocina.|用拖把拖一下厨房。
+el trapo|/ˈtɾapo/|抹布|Limpia la mesa con un trapo.|用抹布擦桌子。
+el suavizante|/swaβiˈθante/|柔顺剂|Echa suavizante en la lavadora.|往洗衣机里加柔顺剂。
+la suciedad|/suθjeˈðad/|污垢|Hay mucha suciedad en el suelo.|地上很脏。
+el adorno|/aˈðoɾno/|装饰品|Colgamos adornos en el árbol.|我们在树上挂装饰。
+tenue|/ˈtenwe/|微弱的|Había una luz tenue.|灯光微弱。
+la cabaña|/kaˈβaɲa/|小木屋|Alquilamos una cabaña en el bosque.|我们租了林中小屋。
+#治安
+el inspector|/inspekˈtoɾ/|探长；检查员|El inspector interrogó al testigo.|探长询问了证人。
+sospechoso|/sospeˈtʃoso/|可疑的；嫌疑人|Vieron a un hombre sospechoso.|他们看见一个可疑男子。
+la vigilancia|/bixiˈlanθja/|监视|Hay cámaras de vigilancia.|有监控摄像头。
+la violación|/bjolaˈθjon/|强奸；违反|Es una violación de los derechos humanos.|这是侵犯人权。
+el atraco|/aˈtɾako/|抢劫|Hubo un atraco en el banco.|银行发生了抢劫。
+el asesinato|/asesiˈnato/|谋杀|Investigan el asesinato.|他们在调查谋杀案。
+el secuestro|/seˈkwestɾo/|绑架|El secuestro duró una semana.|绑架持续了一周。
+denunciar|/denunˈθjaɾ/|举报；报案|Denunció el robo en la comisaría.|他到警局报了盗窃案。
+interrogar|/interoˈɣaɾ/|审问|La policía lo interrogó.|警方审问了他。
+confesar|/komfeˈsaɾ/|坦白|Confesó su crimen.|他供认了罪行。
+la banda|/ˈbanda/|团伙；乐队|Detuvieron a una banda de ladrones.|警方逮捕了一伙小偷。
+la coartada|/koaɾˈtaða/|不在场证明|Tiene una coartada perfecta.|他有完美的不在场证明。
+#社会融合
+la adaptación|/aðapːtaˈθjon/|适应；改编|La adaptación al colegio fue fácil.|他适应学校很容易。
+la integración|/inteɣɾaˈθjon/|融合|Favorecen la integración de los inmigrantes.|他们促进移民融合。
+la marginación|/maɾxinaˈθjon/|边缘化|Luchan contra la marginación.|他们反对边缘化。
+la inmigración|/inmiɣɾaˈθjon/|移民（入境）|La inmigración ha cambiado el barrio.|移民改变了这个社区。
+cooperar|/koopeˈɾaɾ/|合作|Los países deben cooperar.|各国应当合作。
+la cooperación|/koopeɾaˈθjon/|合作|Trabaja en cooperación internacional.|他从事国际合作工作。
+el subsidio|/suβˈsiðjo/|补贴|Vive de un subsidio.|他靠补贴生活。
+la convivencia|/kombiˈβenθja/|共处|La convivencia no siempre es fácil.|共处并不总是容易。
+étnico|/ˈetniko/|民族的|Hay gran diversidad étnica.|民族非常多样。
+estatal|/estaˈtal/|国家的；国立的|Es una empresa estatal.|这是国有企业。
+integrar|/inteˈɣɾaɾ/|使融入；组成|Quieren integrar a todos los alumnos.|他们想让所有学生融入。
+el monitor|/moniˈtoɾ/|教练；显示器|El monitor de esquí es muy joven.|滑雪教练很年轻。
+#寄送和银行
+el repartidor|/repaɾtiˈðoɾ/|送货员|El repartidor trajo la pizza.|送餐员把披萨送来了。
+el envío|/emˈbio/|寄送；邮件|El envío es gratuito.|免运费。
+la entrega|/enˈtɾeɣa/|交付；颁发|La entrega se hace en dos días.|两天内送达。
+el ahorro|/aˈoro/|储蓄；节约|Vive de sus ahorros.|他靠积蓄生活。
+el ingreso|/iŋˈɡɾeso/|收入；存入；入院|Sus ingresos son muy bajos.|他的收入很低。
+el pago|/ˈpaɣo/|付款|El pago se hace por adelantado.|需要预先付款。
+el inversor|/imbeɾˈsoɾ/|投资者|Buscan inversores para el proyecto.|他们在为项目找投资者。
+la inversión|/imbeɾˈsjon/|投资|Fue una buena inversión.|这是一笔好投资。
+domiciliar|/domiθiˈljaɾ/|设置自动扣款|He domiciliado el recibo de la luz.|我把电费设成了自动扣款。
+la financiación|/finanθjaˈθjon/|融资；分期付款|Ofrecen financiación a doce meses.|他们提供十二个月分期付款。
+al contado|/al konˈtaðo/|一次付清|Pagué el coche al contado.|我一次付清了车款。
+el anticipo|/antiˈθipo/|预付款|Pidió un anticipo de su sueldo.|他申请预支工资。
+#买东西
+el establecimiento|/estaβleθiˈmjento/|店铺；机构|El establecimiento cierra a las nueve.|本店九点关门。
+la clientela|/klienˈtela/|顾客群|Tiene una clientela fiel.|他有忠实的顾客群。
+la alarma|/aˈlaɾma/|警报；闹钟|Sonó la alarma de la tienda.|商店的警报响了。
+echar un vistazo|/eˈtʃaɾ ˈum bisˈtaθo/|看一眼|Solo quiero echar un vistazo.|我只想随便看看。
+los complementos|/kompleˈmentos/|配饰|Vende bolsos y otros complementos.|她卖包和其他配饰。
+la percha|/ˈpeɾtʃa/|衣架|Cuelga la chaqueta en la percha.|把外套挂在衣架上。
+el camisón|/kamiˈson/|女式睡裙|Duerme con un camisón de seda.|她穿丝绸睡裙睡觉。
+el albornoz|/alβoɾˈnoθ/|浴袍|Salió del baño en albornoz.|他穿着浴袍走出浴室。
+estampado|/estamˈpaðo/|印花的|Lleva una falda estampada.|她穿着印花裙。
+arrugado|/aruˈɣaðo/|皱的|Tienes la camisa arrugada.|你的衬衫皱了。
+encoger|/enkoˈxeɾ/|缩水|El jersey encogió al lavarlo.|毛衣洗后缩水了。
+apretado|/apɾeˈtaðo/|紧的|Estos zapatos me quedan apretados.|这双鞋我穿太紧。
+el envase|/emˈbase/|包装；容器|Recicla los envases de plástico.|回收塑料包装。
+#疾病
+el diagnóstico|/djaɡˈnostiko/|诊断|El diagnóstico fue correcto.|诊断是对的。
+la diabetes|/djaˈβetes/|糖尿病|La diabetes exige controlar la dieta.|糖尿病需要控制饮食。
+la bronquitis|/bɾonˈkitis/|支气管炎|Tuvo bronquitis en invierno.|他冬天得了支气管炎。
+la depresión|/depɾeˈsjon/|抑郁症|Sufre una depresión.|他患有抑郁症。
+la tensión|/tenˈsjon/|血压；紧张|Tengo la tensión alta.|我血压高。
+el colesterol|/kolesteˈɾol/|胆固醇|Le subió el colesterol.|他的胆固醇升高了。
+leve|/ˈleβe/|轻微的|Solo tiene una herida leve.|他只有轻伤。
+contagioso|/kontaˈxjoso/|传染的|La gripe es muy contagiosa.|流感传染性很强。
+contagiar|/kontaˈxjaɾ/|传染|Me contagió el catarro.|他把感冒传染给了我。
+el catarro|/kaˈtaro/|感冒|Llevo una semana con catarro.|我感冒一周了。
+el infarto|/imˈfaɾto/|心肌梗死|Murió de un infarto.|他死于心肌梗死。
+el desmayo|/desˈmaʝo/|昏厥|Sufrió un desmayo por el calor.|他因炎热昏倒了。
+hereditario|/eɾeðiˈtaɾjo/|遗传的|Es una enfermedad hereditaria.|这是遗传病。
+#症状和伤
+el cansancio|/kanˈsanθjo/|疲劳|Se nota el cansancio en su cara.|从他脸上看得出疲劳。
+la debilidad|/deβiliˈðad/|虚弱；弱点|El dulce es mi debilidad.|甜食是我的弱点。
+las náuseas|/ˈnauseas/|恶心|El olor me da náuseas.|这气味让我恶心。
+el escalofrío|/eskaloˈfɾio/|寒战|Tengo fiebre y escalofríos.|我发烧，打寒战。
+la molestia|/moˈlestja/|不适；麻烦|Perdone la molestia.|不好意思打扰了。
+el esguince|/esˈɣinθe/|扭伤|Me hice un esguince de tobillo.|我扭伤了脚踝。
+la escayola|/eskaˈʝola/|石膏|Lleva una escayola en el brazo.|他手臂打着石膏。
+vendar|/benˈdaɾ/|包扎|Le vendaron la mano.|他们给他包扎了手。
+la gasa|/ˈɡasa/|纱布|Cubre la herida con una gasa.|用纱布盖住伤口。
+la parálisis|/paˈɾalisis/|瘫痪|El accidente le causó una parálisis.|事故使他瘫痪。
+la reacción alérgica|/reakˈθjon aˈleɾxika/|过敏反应|Tuvo una reacción alérgica.|他出现了过敏反应。
+el empaste|/emˈpaste/|补牙|Me hicieron dos empastes.|我补了两颗牙。
+#医院
+el especialista|/espeθjaˈlista/|专科医生；专家|Me mandaron al especialista.|他们让我去看专科医生。
+el ambulatorio|/ambulaˈtoɾjo/|门诊部|Tengo cita en el ambulatorio.|我在门诊部有预约。
+la radiografía|/raðjoɣɾaˈfia/|X光片|Me hicieron una radiografía del pie.|他们给我的脚拍了X光。
+el escáner|/esˈkaneɾ/|扫描仪|Le hicieron un escáner cerebral.|他做了脑部扫描。
+la ecografía|/ekoɣɾaˈfia/|超声检查|En la ecografía se ve al bebé.|超声检查能看到宝宝。
+el chequeo|/tʃeˈkeo/|体检|Me hago un chequeo cada año.|我每年体检。
+la consulta|/konˈsulta/|诊室；咨询|La consulta abre a las nueve.|诊所九点开门。
+el pediatra|/peˈðjatɾa/|儿科医生|Llevé al niño al pediatra.|我带孩子看了儿科医生。
+el botiquín|/botiˈkin/|急救箱|Hay un botiquín en el coche.|车里有急救箱。
+la camilla|/kaˈmiʎa/|担架|Lo sacaron en camilla.|他被担架抬出来。
+hospitalizar|/ospitaliˈθaɾ/|使住院|Lo hospitalizaron por neumonía.|他因肺炎住院。
+el quirófano|/kiˈɾofano/|手术室|Lleva dos horas en el quirófano.|他在手术室已两小时。
+la transfusión|/tɾansfuˈsjon/|输血|Necesita una transfusión de sangre.|他需要输血。
+#治疗
+la pomada|/poˈmaða/|药膏|Ponte esta pomada en la rodilla.|在膝盖上涂这个药膏。
+el analgésico|/analˈxesiko/|止痛药|Me tomé un analgésico.|我吃了止痛药。
+el prospecto|/pɾosˈpekto/|药品说明书|Lee el prospecto antes de tomarlo.|服用前请看说明书。
+la dosis|/ˈdosis/|剂量|No superes la dosis recomendada.|不要超过推荐剂量。
+recetar|/reθeˈtaɾ/|开（药）|Me recetó unas gotas para los ojos.|他给我开了眼药水。
+vacunarse|/bakuˈnaɾse/|接种疫苗|Me vacuné contra la gripe.|我接种了流感疫苗。
+medicinal|/meðiθiˈnal/|药用的|Es una planta medicinal.|这是药用植物。
+perjudicial|/peɾxuðiˈθjal/|有害的|Fumar es perjudicial para la salud.|吸烟有害健康。
+el calmante|/kalˈmante/|镇静剂；止痛药|El médico le dio un calmante.|医生给了他镇静剂。
+genérico|/xeˈneɾiko/|通用的；仿制的|El medicamento genérico es más barato.|仿制药更便宜。
+curativo|/kuɾaˈtiβo/|有疗效的|Estas aguas tienen poder curativo.|这些泉水有疗效。
+#美容
+la melena|/meˈlena/|长发；鬃毛|Tiene una melena rubia preciosa.|她有一头漂亮的金色长发。
+el colorete|/koloˈɾete/|腮红|Se puso un poco de colorete.|她抹了点腮红。
+el rímel|/ˈrimel/|睫毛膏|Se le corrió el rímel al llorar.|她一哭睫毛膏花了。
+la laca|/ˈlaka/|发胶|Usa laca para el peinado.|她用发胶固定发型。
+la belleza|/beˈʎeθa/|美；美丽|Me impresionó la belleza del lugar.|那地方的美打动了我。
+el balneario|/balneˈaɾjo/|温泉疗养地|Pasamos el fin de semana en un balneario.|我们在温泉疗养地过周末。
+la sauna|/ˈsaʊna/|桑拿|Después de nadar voy a la sauna.|游完泳我去蒸桑拿。
+el grano|/ˈɡɾano/|痘痘；颗粒|Me ha salido un grano en la nariz.|我鼻子上长了个痘。
+la mancha|/ˈmantʃa/|污渍；斑点|Hay una mancha de café en la camisa.|衬衫上有咖啡渍。
+el cosmético|/kosˈmetiko/|化妆品|Vende cosméticos naturales.|她卖天然化妆品。
+relajante|/relaˈxante/|令人放松的|Es un baño relajante.|这是放松的泡澡。
+el pintalabios|/pintaˈlaβjos/|口红|Lleva un pintalabios rojo.|她涂着红色口红。
+la cera|/ˈθeɾa/|蜡|La vela es de cera natural.|蜡烛是天然蜡做的。
+#旅途
+el placer|/plaˈθeɾ/|愉快；乐趣|Es un placer conocerle.|很高兴认识您。
+recorrer|/rekoˈreɾ/|走遍|Recorrimos toda la costa.|我们走遍了整个海岸。
+el recorrido|/rekoˈriðo/|路线；行程|El recorrido dura tres horas.|全程三小时。
+alojarse|/aloˈxaɾse/|住宿|Nos alojamos en un hotel del centro.|我们住在市中心一家酒店。
+acampar|/akamˈpaɾ/|露营|Está prohibido acampar aquí.|这里禁止露营。
+la colchoneta|/koltʃoˈneta/|充气垫|Dormí en una colchoneta.|我睡在充气垫上。
+la consigna|/konˈsiɡna/|行李寄存处；口号|Dejamos las maletas en la consigna.|我们把行李放在寄存处。
+la colina|/koˈlina/|小山丘|La casa está en una colina.|房子在小山丘上。
+el descenso|/desˈθenso/|下降|El descenso fue más difícil que la subida.|下山比上山更难。
+la pala|/ˈpala/|铲子|El niño juega con la pala y el cubo.|孩子玩铲子和桶。
+rural|/ruˈɾal/|乡村的|Nos quedamos en una casa rural.|我们住在乡村民宿。
+extraviar|/ekstɾaˈβjaɾ/|遗失|La compañía extravió mi equipaje.|航空公司弄丢了我的行李。
+#车和路
+la autovía|/aʊtoˈβia/|（免费）高速路|La autovía está cortada.|高速路封闭了。
+el bache|/ˈbatʃe/|坑洼；低谷|La carretera está llena de baches.|公路上满是坑洼。
+la tripulación|/tɾipulaˈθjon/|机组人员；船员|La tripulación saluda a los pasajeros.|机组人员问候乘客。
+embarcar|/embaɾˈkaɾ/|登机；登船|Embarcamos por la puerta seis.|我们在六号门登机。
+el pinchazo|/pinˈtʃaθo/|爆胎；刺痛|Tuvimos un pinchazo en la autopista.|我们在高速上爆胎了。
+el freno|/ˈfɾeno/|刹车|Los frenos no funcionan.|刹车失灵。
+el taller|/taˈʎeɾ/|修理厂；工作坊|Llevé el coche al taller.|我把车送去修理厂。
+el repuesto|/reˈpwesto/|备件|No hay repuestos para este modelo.|这个型号没有备件。
+la reparación|/repaɾaˈθjon/|修理|La reparación costó cien euros.|修理费一百欧元。
+el chaleco|/tʃaˈleko/|马甲；背心|Hay que llevar un chaleco reflectante.|必须带反光背心。
+el volante|/boˈlante/|方向盘|Sujeta el volante con las dos manos.|双手握住方向盘。
+el tramo|/ˈtɾamo/|路段|Este tramo está en obras.|这段路在施工。
+#税和贸易
+la ganancia|/ɡaˈnanθja/|利润|Las ganancias han subido un diez por ciento.|利润增长了百分之十。
+la renta|/ˈrenta/|收入；租金|Vive de las rentas de sus pisos.|他靠房租生活。
+la declaración|/deklaɾaˈθjon/|申报；声明|Tengo que hacer la declaración de la renta.|我得申报所得税。
+fiscal|/fisˈkal/|税务的；检察官|Es un paraíso fiscal.|那是避税天堂。
+el comerciante|/komeɾˈθjante/|商人|Los comerciantes abren los domingos.|商家们星期天营业。
+la propaganda|/pɾopaˈɣanda/|宣传|El buzón está lleno de propaganda.|信箱里塞满了广告。
+la pancarta|/panˈkaɾta/|横幅|Llevaban pancartas contra la guerra.|他们举着反战横幅。
+la pegatina|/peɣaˈtina/|贴纸|El coche tiene una pegatina.|车上贴着贴纸。
+la explotación|/eksplotaˈθjon/|开采；剥削|Denuncian la explotación infantil.|他们谴责剥削儿童。
+la elaboración|/elaβoɾaˈθjon/|制作|La elaboración del queso es lenta.|奶酪制作过程很慢。
+el técnico|/ˈtekniko/|技术员；技术的|El técnico viene mañana.|技术员明天来。
+nuclear|/nukleˈaɾ/|核的|Cerraron la central nuclear.|他们关闭了核电站。
+la participación|/paɾtiθipaˈθjon/|参与|La participación fue muy alta.|参与度很高。
+#农业
+el tractor|/tɾakˈtoɾ/|拖拉机|El tractor trabaja en el campo.|拖拉机在田里作业。
+la finca|/ˈfinka/|庄园|Compraron una finca con olivos.|他们买了一座有橄榄树的庄园。
+el huerto|/ˈweɾto/|小菜园|Cultiva tomates en su huerto.|他在菜园里种西红柿。
+la cosecha|/koˈsetʃa/|收成|La cosecha de uva ha sido buena.|葡萄收成很好。
+sembrar|/semˈbɾaɾ/|播种|Siembran trigo en otoño.|他们秋天种小麦。
+el corral|/koˈral/|畜栏|Las gallinas están en el corral.|母鸡在鸡圈里。
+el ganadero|/ɡanaˈðeɾo/|牧场主|El ganadero vende leche.|牧场主卖牛奶。
+agrícola|/aˈɣɾikola/|农业的|Es una zona agrícola.|这是农业区。
+forestal|/foɾesˈtal/|森林的|Hubo un incendio forestal.|发生了森林火灾。
+trasplantar|/tɾasplanˈtaɾ/|移植|Trasplanta la flor a una maceta.|把花移栽到花盆里。
+la maceta|/maˈθeta/|花盆|Tengo cinco macetas en el balcón.|我阳台上有五盆花。
+talar|/taˈlaɾ/|砍伐|Talaron cien árboles.|他们砍了一百棵树。
+brotar|/bɾoˈtaɾ/|发芽；涌出|Las flores brotan en primavera.|花在春天发芽。
+#科学研究
+la investigación|/imbestiɣaˈθjon/|研究；调查|La investigación duró cinco años.|研究持续了五年。
+tecnológico|/teknoˈloxiko/|技术的|Es un avance tecnológico.|这是技术进步。
+la hipótesis|/iˈpotesis/|假设|La hipótesis no es correcta.|这个假设不对。
+basarse en|/baˈsaɾse ˈen/|基于|La película se basa en hechos reales.|这部电影根据真实事件改编。
+la molécula|/moˈlekula/|分子|El agua es una molécula.|水是一种分子。
+la neurona|/neʊˈɾona/|神经元|El cerebro tiene millones de neuronas.|大脑有数以百万计的神经元。
+genético|/xeˈnetiko/|基因的|Hicieron una prueba genética.|他们做了基因检测。
+el átomo|/ˈatomo/|原子|Todo está hecho de átomos.|一切都由原子构成。
+el nitrógeno|/niˈtɾoxeno/|氮|El aire contiene nitrógeno.|空气中含有氮。
+el microscopio|/mikɾosˈkopjo/|显微镜|Observa la célula con el microscopio.|用显微镜观察细胞。
+el astrónomo|/asˈtɾonomo/|天文学家|El astrónomo descubrió un planeta.|天文学家发现了一颗行星。
+la precisión|/pɾeθiˈsjon/|精确|Hay que medir con precisión.|要精确测量。
+el telescopio|/telesˈkopjo/|望远镜|Vimos Saturno con el telescopio.|我们用望远镜看到了土星。
+#数学
+el cálculo|/ˈkalkulo/|计算|El cálculo es correcto.|计算是对的。
+la estadística|/estaˈðistika/|统计|Las estadísticas muestran una mejora.|统计数据显示有所改善。
+impar|/imˈpaɾ/|奇数的|El siete es un número impar.|七是奇数。
+la cifra|/ˈθifɾa/|数字；数额|La cifra de parados ha bajado.|失业人数下降了。
+el ángulo|/ˈaŋɡulo/|角；角度|Un triángulo tiene tres ángulos.|三角形有三个角。
+el porcentaje|/poɾθenˈtaxe/|百分比|El porcentaje de aprobados es alto.|通过率很高。
+duplicar|/dupliˈkaɾ/|使翻倍|La empresa duplicó sus ventas.|公司销售额翻了一番。
+el millar|/miˈʎaɾ/|千|Vinieron millares de personas.|来了成千上万的人。
+la geometría|/xeomeˈtɾia/|几何|La geometría estudia las formas.|几何研究形状。
+el eje|/ˈexe/|轴|La Tierra gira sobre su eje.|地球绕轴自转。
+proporcional|/pɾopoɾθjoˈnal/|成比例的|El precio es proporcional al peso.|价格与重量成比例。
+aproximado|/apɾoksiˈmaðo/|大约的|Dime un precio aproximado.|告诉我大概的价格。
+la dimensión|/dimenˈsjon/|维度；尺寸|¿Qué dimensiones tiene la caja?|箱子的尺寸是多少？
+#政治制度
+el diputado|/dipuˈtaðo/|议员|Los diputados debaten la ley.|议员们在辩论法案。
+el diplomático|/diploˈmatiko/|外交官|Su padre es diplomático.|他父亲是外交官。
+el dictador|/diktaˈðoɾ/|独裁者|El dictador murió en 1975.|独裁者于1975年去世。
+el candidato|/kandiˈðato/|候选人|Hay tres candidatos.|有三位候选人。
+el votante|/boˈtante/|选民|Los votantes hacen cola.|选民们在排队。
+el referéndum|/refeˈɾendum/|公投|Convocaron un referéndum.|他们举行了公投。
+la urna|/ˈuɾna/|投票箱|Mete el voto en la urna.|把选票投进票箱。
+electoral|/elektoˈɾal/|选举的|Empieza la campaña electoral.|竞选活动开始了。
+convocar|/komboˈkaɾ/|召集；宣布举行|Han convocado una huelga.|他们号召罢工。
+progresista|/pɾoɣɾeˈsista/|进步派的|Es un periódico progresista.|这是进步派报纸。
+el comunismo|/komuˈnismo/|共产主义|Estudia la historia del comunismo.|他研究共产主义历史。
+el fascismo|/fasˈθismo/|法西斯主义|Luchó contra el fascismo.|他为反法西斯而战。
+autonómico|/aʊtoˈnomiko/|自治区的|Hay elecciones autonómicas.|有自治区选举。
+central|/θenˈtɾal/|中央的|El gobierno central aprobó la ayuda.|中央政府批准了援助。
+#法律和犯罪
+el juicio|/ˈxwiθjo/|审判；判断力|El juicio empieza el lunes.|审判星期一开始。
+la sentencia|/senˈtenθja/|判决|El juez dictó sentencia.|法官作出了判决。
+el jurado|/xuˈɾaðo/|陪审团；评委会|El jurado le dio el premio.|评委会把奖颁给了他。
+la mafia|/ˈmafja/|黑手党|La mafia controla el puerto.|黑手党控制着港口。
+la falsificación|/falsifikaˈθjon/|伪造|Lo detuvieron por falsificación.|他因伪造被捕。
+el defensor|/defenˈsoɾ/|辩护人；捍卫者|Es un defensor de los animales.|他是动物保护者。
+asesinar|/asesiˈnaɾ/|谋杀|Asesinaron al presidente.|总统被暗杀了。
+la agresión|/aɣɾeˈsjon/|攻击；袭击|Denunció una agresión.|他举报了一起袭击。
+la droga|/ˈdɾoɣa/|毒品|El consumo de drogas es ilegal.|吸毒是违法的。
+la prostitución|/pɾostituˈθjon/|卖淫|Luchan contra la prostitución forzada.|他们打击强迫卖淫。
+la autodefensa|/aʊtoðeˈfensa/|自卫|Fue un acto de autodefensa.|那是自卫行为。
+las esposas|/esˈposas/|手铐|El policía le puso las esposas.|警察给他戴上了手铐。
+#战争
+el fusil|/fuˈsil/|步枪|El soldado limpia su fusil.|士兵在擦步枪。
+el aliado|/aˈljaðo/|盟友|Los aliados ganaron la guerra.|同盟国赢得了战争。
+el submarino|/submaˈɾino/|潜水艇|El submarino bajó cien metros.|潜艇下潜了一百米。
+el tanque|/ˈtanke/|坦克；罐|Los tanques entraron en la ciudad.|坦克开进了城市。
+la trinchera|/tɾinˈtʃeɾa/|战壕|Los soldados dormían en las trincheras.|士兵们睡在战壕里。
+la bandera blanca|/banˈdeɾa ˈβlanka/|白旗|Sacaron la bandera blanca.|他们举起了白旗。
+el refugiado|/refuˈxjaðo/|难民|Acogieron a mil refugiados.|他们接收了一千名难民。
+desarmar|/desaɾˈmaɾ/|解除武装；拆卸|Desarmaron a los rebeldes.|叛军被解除了武装。
+el rebelde|/reˈβelðe/|叛乱者；叛逆的|Los rebeldes tomaron el pueblo.|叛军占领了村镇。
+la tregua|/ˈtɾeɣwa/|停战|Acordaron una tregua de tres días.|他们商定停战三天。
+#艺术
+la creación|/kɾeaˈθjon/|创作；创造|Es una creación muy original.|这是很有原创性的作品。
+la creatividad|/kɾeatiβiˈðad/|创造力|La creatividad se puede entrenar.|创造力可以训练。
+la armonía|/aɾmoˈnia/|和谐|Viven en armonía.|他们和睦相处。
+el romanticismo|/romantiˈθismo/|浪漫主义|El romanticismo nació en Alemania.|浪漫主义起源于德国。
+el crítico|/ˈkɾitiko/|评论家；批评的|El crítico alabó la obra.|评论家称赞了这部作品。
+gótico|/ˈɡotiko/|哥特式的|Es una catedral gótica.|这是哥特式大教堂。
+literario|/liteˈɾaɾjo/|文学的|Ganó un premio literario.|他获得了文学奖。
+componer|/kompoˈneɾ/|作曲；组成|Compuso su primera canción a los diez años.|他十岁写了第一首歌。
+el bronce|/ˈbɾonθe/|青铜|La estatua es de bronce.|雕像是青铜的。
+el mármol|/ˈmaɾmol/|大理石|El suelo es de mármol.|地面是大理石的。
+el óleo|/ˈoleo/|油画|Es un óleo del siglo XIX.|这是十九世纪的油画。
+la acuarela|/akwaˈɾela/|水彩画|Pinta acuarelas del mar.|他画海景水彩。
+monumental|/monumenˈtal/|宏伟的|Visitamos el centro monumental.|我们参观了古迹区。
+#音乐
+la trompeta|/tɾomˈpeta/|小号|Toca la trompeta en una banda.|他在乐队里吹小号。
+el clarinete|/klaɾiˈnete/|单簧管|Aprende a tocar el clarinete.|他在学单簧管。
+la sinfonía|/simfoˈnia/|交响曲|La orquesta tocó una sinfonía de Mozart.|乐团演奏了莫扎特的交响曲。
+el himno|/ˈimno/|国歌；赞歌|Sonó el himno nacional.|响起了国歌。
+el compás|/komˈpas/|节拍；圆规|Bailan al compás de la música.|他们随着音乐的节拍跳舞。
+la coreografía|/koɾeoɣɾaˈfia/|编舞|La coreografía es muy difícil.|编舞很难。
+barroco|/baˈroko/|巴洛克的|Me gusta la música barroca.|我喜欢巴洛克音乐。
+el estribillo|/estɾiˈβiʎo/|副歌|Todos cantan el estribillo.|大家一起唱副歌。
+afinar|/afiˈnaɾ/|调音|Afina la guitarra antes de tocar.|弹之前先给吉他调音。
+el ensayo|/enˈsaʝo/|排练；散文|El ensayo dura dos horas.|排练两个小时。
+la batuta|/baˈtuta/|指挥棒|El director levantó la batuta.|指挥举起了指挥棒。
+desafinar|/desafiˈnaɾ/|走调|Canta con ganas, pero desafina.|他唱得起劲，但走调。
+#文学
+el narrador|/naraˈðoɾ/|叙述者|El narrador es un niño.|叙述者是个孩子。
+el verso|/ˈbeɾso/|诗句|Recitó unos versos de Lorca.|他朗诵了洛尔迦的几句诗。
+la narración|/naraˈθjon/|叙述|La narración es muy viva.|叙述很生动。
+el monólogo|/moˈnoloɣo/|独白|El actor hizo un monólogo.|演员表演了一段独白。
+el relato|/reˈlato/|短篇故事|Escribe relatos de viajes.|他写旅行故事。
+elegante|/eleˈɣante/|优雅的|Va siempre muy elegante.|他总是穿得很优雅。
+ágil|/ˈaxil/|敏捷的|Los gatos son muy ágiles.|猫很敏捷。
+rimar|/riˈmaɾ/|押韵|«Mesa» rima con «princesa».|mesa 和 princesa 押韵。
+recitar|/reθiˈtaɾ/|朗诵|Recitó el poema sin leerlo.|他不看稿朗诵了这首诗。
+editar|/eðiˈtaɾ/|编辑；出版|Editan una revista de poesía.|他们出版一本诗刊。
+el lenguaje figurado|/leŋˈɡwaxe fiɣuˈɾaðo/|比喻性语言|El poeta usa un lenguaje figurado.|诗人使用比喻性语言。
+el best seller|/ˈbest seˈʎeɾ/|畅销书|Su novela fue un best seller.|他的小说是畅销书。
+#电影
+el productor|/pɾoðukˈtoɾ/|制片人|El productor buscó dinero para la película.|制片人为电影筹资。
+el guionista|/ɡjoˈnista/|编剧|El guionista escribió el final tres veces.|编剧写了三遍结尾。
+el largometraje|/laɾɣomeˈtɾaxe/|长片|Es su primer largometraje.|这是他的第一部长片。
+el decorado|/dekoˈɾaðo/|布景|El decorado es muy realista.|布景很逼真。
+el vestuario|/besˈtwaɾjo/|服装；更衣室|Ganó el premio al mejor vestuario.|获得了最佳服装奖。
+la secuencia|/seˈkwenθja/|片段；序列|La primera secuencia es muda.|第一段是无声的。
+la actuación|/aktwaˈθjon/|表演|Su actuación emocionó al público.|他的表演打动了观众。
+representar|/repɾesenˈtaɾ/|代表；上演|Representa a su país.|他代表自己的国家。
+enfocar|/emfoˈkaɾ/|聚焦|La cámara no enfoca bien.|相机对焦不准。
+enmarcar|/enmaɾˈkaɾ/|装框|Quiero enmarcar esta foto.|我想把这张照片装框。
+el cortometraje|/koɾtomeˈtɾaxe/|短片|Presentó un cortometraje en el festival.|他在电影节展映了短片。
+el reparto|/reˈpaɾto/|演员表；分配|La película tiene un gran reparto.|这部电影演员阵容强大。
+el plató|/plaˈto/|摄影棚|Los actores están en el plató.|演员们在摄影棚里。
+#宗教和思想
+la monja|/ˈmoŋxa/|修女|Las monjas hacen dulces.|修女们做甜点。
+el monje|/ˈmoŋxe/|修道士；僧人|Los monjes viven en la montaña.|僧人们住在山上。
+el cura|/ˈkuɾa/|神父|El cura del pueblo es joven.|村里的神父很年轻。
+el cristianismo|/kɾistjaˈnismo/|基督教|El cristianismo nació en Oriente Próximo.|基督教起源于近东。
+el islam|/ˈislam/|伊斯兰教|El islam tiene millones de creyentes.|伊斯兰教有数以亿计的信徒。
+el budismo|/buˈðismo/|佛教|El budismo nació en la India.|佛教起源于印度。
+el espíritu|/esˈpiɾitu/|精神；灵魂|Tiene un espíritu joven.|他有一颗年轻的心。
+la procesión|/pɾoθeˈsjon/|宗教游行|La procesión sale a medianoche.|宗教游行午夜开始。
+el pecado|/peˈkaðo/|罪孽|La envidia es un pecado.|嫉妒是一种罪。
+la secta|/ˈsekta/|教派；邪教|Dejó la secta hace años.|他多年前离开了那个教派。
+el sacrificio|/sakɾiˈfiθjo/|牺牲|Hizo muchos sacrificios por sus hijos.|他为孩子做了很多牺牲。
+el filósofo|/fiˈlosofo/|哲学家|Sócrates fue un gran filósofo.|苏格拉底是伟大的哲学家。
+bendecir|/bendeˈθiɾ/|祝福|El cura bendijo la casa.|神父为房子祈福。
+filosófico|/filoˈsofiko/|哲学的|Tuvimos una charla filosófica.|我们进行了一场哲学谈话。
+#星空
+el signo|/ˈsiɡno/|星座；符号|¿De qué signo eres?|你是什么星座？
+la constelación|/konstelaˈθjon/|星座（天文）|Reconoce todas las constelaciones.|他认得所有星座。
+la galaxia|/ɡaˈlaksja/|星系|Hay millones de galaxias.|有数百万个星系。
+el eclipse|/eˈklipse/|日食；月食|Mañana hay un eclipse de sol.|明天有日食。
+el cometa|/koˈmeta/|彗星|El cometa pasa cada 76 años.|这颗彗星每76年经过一次。
+la nave espacial|/ˈnaβe espaˈθjal/|宇宙飞船|La nave espacial llegó a Marte.|飞船抵达了火星。
+la astrología|/astɾoloˈxia/|占星术|No cree en la astrología.|他不信占星术。
+la estrella fugaz|/esˈtɾeʎa fuˈɣaθ/|流星|Vimos una estrella fugaz.|我们看到了一颗流星。
+terrestre|/teˈrestɾe/|陆地的；地球的|El elefante es el mayor animal terrestre.|大象是最大的陆地动物。
+el alunizaje|/aluniˈθaxe/|登月|Vieron el alunizaje por televisión.|他们在电视上看了登月。
+#地理
+el golfo|/ˈɡolfo/|海湾|El barco cruza el golfo de México.|船穿过墨西哥湾。
+la laguna|/laˈɣuna/|潟湖；小湖|En la laguna hay flamencos.|小湖里有火烈鸟。
+desértico|/deˈseɾtiko/|沙漠的|El paisaje es desértico.|这里是沙漠景观。
+rocoso|/roˈkoso/|多岩石的|La playa es rocosa.|海滩多岩石。
+la marea|/maˈɾea/|潮汐|Sube la marea.|涨潮了。
+el trópico|/ˈtɾopiko/|热带；回归线|En el trópico hace calor todo el año.|热带全年炎热。
+tropical|/tɾopiˈkal/|热带的|Hay una tormenta tropical.|有热带风暴。
+la emigración|/emiɣɾaˈθjon/|移居国外|La emigración vació los pueblos.|移民外流使村庄空了。
+poblado de|/poˈβlaðo ˈðe/|居住着……的；长满|Es un valle poblado de pinos.|这是长满松树的山谷。
+situado|/siˈtwaðo/|位于|El hotel está situado frente al mar.|酒店位于海边。
+la superficie|/supeɾˈfiθje/|表面；面积|La superficie del lago está helada.|湖面结冰了。
+la hectárea|/ekˈtaɾea/|公顷|La finca tiene diez hectáreas.|庄园有十公顷。
+el litoral|/litoˈɾal/|沿海地区|El litoral está muy construido.|沿海地区建得很密。
+la natalidad|/nataliˈðad/|出生率|La natalidad sigue bajando.|出生率持续下降。
+la mortalidad|/moɾtaliˈðad/|死亡率|La mortalidad infantil ha bajado.|婴儿死亡率下降了。
+#城镇
+la urbanización|/uɾβaniθaˈθjon/|住宅区；城市化|Vive en una urbanización con piscina.|他住在带泳池的小区。
+el vecindario|/beθinˈdaɾjo/|街坊|Todo el vecindario la conoce.|整个街坊都认识她。
+la periferia|/peɾiˈfeɾja/|城市外围|Las fábricas están en la periferia.|工厂在城市外围。
+la farola|/faˈɾola/|路灯|La farola no funciona.|路灯不亮。
+la papelera|/papeˈleɾa/|废纸篓|Tira el papel a la papelera.|把纸扔进废纸篓。
+el campamento|/kampaˈmento/|营地；夏令营|Los niños van a un campamento de verano.|孩子们去夏令营。
+aislado|/aɪsˈlaðo/|孤立的|Es un pueblo muy aislado.|这是个很偏僻的村子。
+la obra pública|/ˈoβɾa ˈpuβlika/|公共工程|Invierten en obra pública.|他们投资公共工程。
+el parquímetro|/paɾˈkimetɾo/|停车计时器|Pon una moneda en el parquímetro.|往停车计时器里投硬币。
+la alcantarilla|/alkantaˈɾiʎa/|下水道|La alcantarilla está atascada.|下水道堵了。
+el solar|/soˈlaɾ/|空地；太阳的|Construyen casas en el solar.|他们在空地上建房子。
+#天气
+el chaparrón|/tʃapaˈron/|阵雨|Nos pilló un chaparrón.|我们遇上了一阵大雨。
+la borrasca|/boˈraska/|低气压；风暴|Llega una borrasca del norte.|北方来了一股低压。
+lluvioso|/ʎuˈβjoso/|多雨的|Es una región lluviosa.|这是多雨地区。
+invernal|/imbeɾˈnal/|冬季的|Hace un frío invernal.|冷得像冬天。
+variable|/baˈɾjaβle/|多变的|El tiempo es variable en abril.|四月天气多变。
+helar|/eˈlaɾ/|结冰|Anoche heló en la montaña.|昨晚山里结冰了。
+helado de frío|/eˈlaðo ðe ˈfɾio/|冻僵的|Estoy helado de frío.|我冻僵了。
+la nevada|/neˈβaða/|降雪|La nevada cortó la carretera.|大雪封了路。
+el anticiclón|/antiθiˈklon/|高气压|El anticiclón trae buen tiempo.|高气压带来好天气。
+la brisa|/ˈbɾisa/|微风|Sopla una brisa agradable.|吹着舒服的微风。
+el diluvio|/diˈluβjo/|大洪水；暴雨|Esto no es lluvia, es un diluvio.|这不是下雨，是倾盆暴雨。
+abrigarse|/aβɾiˈɣaɾse/|穿暖和|Abrígate, que hace frío.|穿暖和点，天冷。
+#动植物
+volador|/bolaˈðoɾ/|会飞的|El murciélago es un mamífero volador.|蝙蝠是会飞的哺乳动物。
+marino|/maˈɾino/|海洋的|Estudia los animales marinos.|他研究海洋动物。
+el murciélago|/muɾˈθjelaɣo/|蝙蝠|Los murciélagos salen de noche.|蝙蝠夜里出来。
+manso|/ˈmanso/|温顺的|Es un toro manso.|这是一头温顺的公牛。
+bravo|/ˈbɾaβo/|凶猛的；好样的|¡Cuidado, perro bravo!|小心，恶犬！
+la caza|/ˈkaθa/|打猎|La caza está prohibida aquí.|这里禁止打猎。
+la extinción|/ekstinˈθjon/|灭绝|El oso está en peligro de extinción.|熊濒临灭绝。
+el alga|/ˈalɣa/|海藻|La playa está llena de algas.|海滩上满是海藻。
+el arbusto|/aɾˈβusto/|灌木|El gato se escondió tras un arbusto.|猫躲在灌木后面。
+el pétalo|/ˈpetalo/|花瓣|La flor tiene cinco pétalos.|这朵花有五片花瓣。
+el polen|/ˈpolen/|花粉|Tengo alergia al polen.|我对花粉过敏。
+venenoso|/beneˈnoso/|有毒的|Esa seta es venenosa.|那种蘑菇有毒。
+la corona|/koˈɾona/|王冠；花冠|El rey lleva una corona de oro.|国王戴着金冠。
+el jarrón|/xaˈron/|花瓶（装饰）|Rompió un jarrón chino.|他打碎了一个中国花瓶。
+#环境
+el ecosistema|/ekosisˈtema/|生态系统|El lago es un ecosistema frágil.|湖是脆弱的生态系统。
+medioambiental|/meðjoambjenˈtal/|环境的|Es un problema medioambiental.|这是环境问题。
+el invernadero|/imbeɾnaˈðeɾo/|温室|Cultivan tomates en invernaderos.|他们在温室种西红柿。
+sostenible|/sosteˈniβle/|可持续的|Buscamos un turismo sostenible.|我们追求可持续旅游。
+renovable|/renoˈβaβle/|可再生的|El viento es una energía renovable.|风是可再生能源。
+el residuo|/reˈsiðwo/|废物|Los residuos contaminan el agua.|废物污染水源。
+inundar|/inunˈdaɾ/|淹没|El río inundó las calles.|河水淹没了街道。
+extinguir|/ekstiŋˈɡiɾ/|扑灭；使灭绝|Los bomberos extinguieron el fuego.|消防员扑灭了火。
+preservar|/pɾeseɾˈβaɾ/|保护|Hay que preservar la selva.|必须保护雨林。
+transgénico|/tɾansˈxeniko/|转基因的|No compra alimentos transgénicos.|他不买转基因食品。
+el maremoto|/maɾeˈmoto/|海啸|El maremoto destruyó el puerto.|海啸摧毁了港口。
+radiactivo|/raðjakˈtiβo/|放射性的|Los residuos radiactivos son peligrosos.|放射性废物很危险。
+la sostenibilidad|/sosteniβiliˈðad/|可持续性|La empresa apuesta por la sostenibilidad.|公司重视可持续性。
+#存在与变化
+la ausencia|/aʊˈsenθja/|缺席；缺乏|Nadie notó su ausencia.|没人注意到他缺席。
+ausente|/aʊˈsente/|缺席的|Hoy hay tres alumnos ausentes.|今天有三个学生缺席。
+oculto|/oˈkulto/|隐藏的|El tesoro sigue oculto.|宝藏仍然藏着。
+ocurrir|/okuˈriɾ/|发生|¿Qué ha ocurrido?|发生了什么事？
+suceder|/suθeˈðeɾ/|发生；接替|Sucedió algo extraño.|发生了一件怪事。
+el acontecimiento|/akonteθiˈmjento/|事件；大事|Fue el acontecimiento del año.|那是年度大事。
+la coincidencia|/koɪnθiˈðenθja/|巧合|¡Qué coincidencia!|真巧！
+desaparecido|/desapaɾeˈθiðo/|失踪的|Buscan a un niño desaparecido.|他们在找一个失踪的孩子。
+modificar|/moðifiˈkaɾ/|修改|Modificaron el horario.|他们改了时间表。
+la modificación|/moðifikaˈθjon/|修改|Hicieron una modificación en el contrato.|他们对合同作了修改。
+la transformación|/tɾansfoɾmaˈθjon/|转变|La transformación del barrio es total.|这个街区彻底变样了。
+la evolución|/eβoluˈθjon/|进化；发展|Darwin explicó la evolución.|达尔文解释了进化。
+inestable|/inesˈtaβle/|不稳定的|La situación es inestable.|局势不稳定。
+resistir|/resisˈtiɾ/|抵抗；承受|El puente resistió el terremoto.|桥经受住了地震。
+#真与假
+la certeza|/θeɾˈteθa/|确信|No tengo la certeza de que venga.|我不确定他会来。
+la evidencia|/eβiˈðenθja/|证据；明显|No hay evidencia contra él.|没有对他不利的证据。
+la incertidumbre|/inθeɾtiˈðumbɾe/|不确定|Vivimos tiempos de incertidumbre.|我们生活在不确定的时代。
+dudoso|/duˈðoso/|可疑的|El origen de la noticia es dudoso.|这条消息来源可疑。
+asegurar|/aseɣuˈɾaɾ/|保证；投保|Te aseguro que es verdad.|我向你保证这是真的。
+afirmar|/afiɾˈmaɾ/|肯定；声称|Afirma que no lo sabía.|他声称自己不知道。
+la fantasía|/fantaˈsia/|幻想|Vive en un mundo de fantasía.|他生活在幻想世界里。
+ficticio|/fikˈtiθjo/|虚构的|Los personajes son ficticios.|人物是虚构的。
+irreal|/ireˈal/|不真实的|El paisaje parecía irreal.|风景美得不真实。
+aparentemente|/apaˈɾenteˈmente/|表面上|Aparentemente todo está bien.|表面上一切都好。
+aparentar|/apaɾenˈtaɾ/|显得；假装|Aparenta menos edad.|他看上去更年轻。
+el hallazgo|/aˈʎaθɣo/|发现（物）|Fue un hallazgo casual.|那是偶然的发现。
+#本质和特点
+esencial|/esenˈθjal/|必不可少的|El agua es esencial para la vida.|水对生命必不可少。
+fundamental|/fundamenˈtal/|根本的|La educación es fundamental.|教育是根本。
+característico|/kaɾakteˈɾistiko/|特有的|Es un olor característico.|这是特有的气味。
+caracterizarse por|/kaɾakteɾiˈθaɾse ˈpoɾ/|以……为特点|Se caracteriza por su humor.|他以幽默著称。
+consistir en|/konsisˈtiɾ ˈen/|在于；由……组成|El juego consiste en adivinar palabras.|游戏内容是猜词。
+la originalidad|/oɾixinaliˈðad/|独创性|Valoran la originalidad.|他们看重独创性。
+determinado|/deteɾmiˈnaðo/|特定的；坚决的|Solo abre a determinadas horas.|只在特定时间开门。
+concretar|/konkɾeˈtaɾ/|具体确定|Hay que concretar la fecha.|要把日期定下来。
+generalizar|/xeneɾaliˈθaɾ/|一概而论|No hay que generalizar.|不要一概而论。
+definir|/defiˈniɾ/|下定义|Define esta palabra.|给这个词下定义。
+particularmente|/paɾtikuˈlaɾˈmente/|特别地|No me gusta particularmente.|我不是特别喜欢。
+el rasgo|/ˈrasɣo/|特征|Tiene rasgos asiáticos.|他有亚洲人的特征。
+#说话的词
+en primer lugar|/em pɾiˈmeɾ luˈɣaɾ/|首先|En primer lugar, quiero dar las gracias.|首先我想表示感谢。
+en segundo lugar|/en seˈɣundo luˈɣaɾ/|其次|En segundo lugar, hablaremos del precio.|其次我们谈价格。
+en definitiva|/en definiˈtiβa/|总之|En definitiva, no hay solución fácil.|总之没有简单的办法。
+en resumen|/en reˈsumen/|概括地说|En resumen, el plan es bueno.|概括地说，计划不错。
+por otro lado|/poɾ ˈotɾo ˈlaðo/|另一方面|Por otro lado, es más seguro.|另一方面，这更安全。
+con respecto a|/kon resˈpekto a/|关于|Con respecto a tu pregunta, no sé.|关于你的问题，我不知道。
+en cuanto a|/en kwanto a/|至于|En cuanto al dinero, no te preocupes.|至于钱，你别担心。
+es más|/ˈes ˈmas/|而且；更有甚者|No me gusta; es más, lo odio.|我不喜欢，甚至讨厌。
+o sea|/o ˈsea/|也就是说|Es vegetariano, o sea, no come carne.|他吃素，也就是说不吃肉。
+por cierto|/poɾ ˈθjeɾto/|顺便说一下|Por cierto, ¿has visto a Luis?|对了，你见到路易斯了吗？
+mejor dicho|/meˈxoɾ ˈðitʃo/|更确切地说|Es caro, mejor dicho, carísimo.|很贵，确切地说是贵极了。
+a propósito|/a pɾoˈposito/|故意地；顺便问|Lo rompió a propósito.|他是故意弄坏的。
+#让步和对比
+a pesar de que|/a peˈsaɾ ðe ˈke/|尽管|Vino a pesar de que estaba enfermo.|尽管生病他还是来了。
+no obstante|/ˈno oβsˈtante/|然而|Es difícil; no obstante, lo intentaré.|很难，不过我会试试。
+por el contrario|/poɾ el konˈtɾaɾjo/|相反|No es tímido; por el contrario, habla mucho.|他不害羞，相反话很多。
+mientras que|/mjentɾas ˈke/|而（对比）|Yo leo, mientras que él ve la tele.|我看书，而他看电视。
+al contrario|/al konˈtɾaɾjo/|恰恰相反|—¿Te molesto? —Al contrario.|——打扰你了吗？——恰恰相反。
+en lugar de|/en luˈɣaɾ ˈðe/|代替；而不是|Bebe agua en lugar de vino.|他喝水而不是酒。
+aun cuando|/ˈaʊn ˈkwando/|即使|Sonríe aun cuando está triste.|他难过时也微笑。
+por mucho que|/poɾ ˈmutʃo ˈke/|不管多么|Por mucho que corra, no llegará.|不管他怎么跑都赶不上。
+de todos modos|/de ˈtoðos ˈmoðos/|不管怎样|De todos modos, gracias.|不管怎样，谢谢。
+a cambio de|/a ˈkambjo ˈðe/|作为交换|Me ayudó a cambio de nada.|他无偿帮助了我。
+con tal de que|/kon ˈtal ðe ˈke/|只要|Te lo dejo con tal de que lo cuides.|只要你爱惜我就借给你。
+a menos que|/a ˈmenos ˈke/|除非|No iré a menos que me invites.|除非你请我，否则我不去。
+#原因和结果
+por consiguiente|/poɾ konsiˈɣjente/|因此|No pagó; por consiguiente, perdió la plaza.|他没付钱，因此失去了名额。
+de modo que|/de ˈmoðo ˈke/|因此；以便|Habló bajo, de modo que nadie lo oyó.|他声音很小，因此没人听见。
+de ahí que|/de aˈi ˈke/|因此（接虚拟式）|Está cansado, de ahí que no venga.|他累了，所以没来。
+puesto que|/ˈpwesto ˈke/|既然；由于|Puesto que llueve, nos quedamos.|既然下雨，我们就留下。
+dado que|/ˈdaðo ˈke/|鉴于|Dado que no hay dinero, no viajamos.|鉴于没钱，我们不去旅行。
+a causa de|/a ˈkaʊsa ˈðe/|因为|Se canceló a causa del mal tiempo.|因天气不好取消了。
+ocasionar|/okasjoˈnaɾ/|引起|El incendio ocasionó muchos daños.|火灾造成了很多损失。
+con el fin de|/kon el ˈfin ˈde/|为了|Ahorra con el fin de viajar.|他为了旅行攒钱。
+la influencia|/imfluˈenθja/|影响|Tiene mucha influencia en su hermano.|他对弟弟影响很大。
+influir|/imfluˈiɾ/|影响|El clima influye en el carácter.|气候影响性格。
+originar|/oɾixiˈnaɾ/|引发；起源|El rumor originó una pelea.|谣言引发了争吵。
+el fruto del trabajo|/ˈfɾuto ðel tɾaˈβaxo/|劳动成果|Este premio es fruto del trabajo.|这个奖是努力的成果。
+#时间
+simultáneo|/simulˈtaneo/|同时的|Hay traducción simultánea.|有同声传译。
+la víspera|/ˈbispeɾa/|前夕|Llegó la víspera de la boda.|他在婚礼前一天到。
+anteriormente|/anteˈɾjoɾˈmente/|以前|Anteriormente trabajaba en un banco.|他以前在银行工作。
+posteriormente|/posteˈɾjoɾˈmente/|之后|Posteriormente se mudó a Lima.|后来他搬到了利马。
+el inicio|/iˈniθjo/|开始|El inicio del curso es en septiembre.|九月开学。
+inicial|/iniˈθjal/|最初的|El plan inicial era otro.|最初的计划不是这样。
+finalizar|/finaliˈθaɾ/|结束|El plazo finaliza hoy.|期限今天截止。
+interminable|/inteɾmiˈnaβle/|没完没了的|La reunión fue interminable.|会议没完没了。
+continuamente|/konˈtinwaˈmente/|不断地|Me interrumpe continuamente.|他不断打断我。
+el anochecer|/anotʃeˈθeɾ/|黄昏|Volvimos al anochecer.|我们黄昏时回来。
+anochecer|/anotʃeˈθeɾ/|天黑|En invierno anochece pronto.|冬天天黑得早。
+antiguamente|/anˈtiɣwaˈmente/|从前|Antiguamente aquí había un cine.|从前这里有家电影院。
+recientemente|/reˈθjenteˈmente/|最近|Se han casado recientemente.|他们最近结婚了。
+#频率和期间
+la rutina|/ruˈtina/|日常惯例|Quiero romper con la rutina.|我想打破常规。
+el hábito|/ˈaβito/|习惯|Leer es un buen hábito.|阅读是好习惯。
+el vicio|/ˈbiθjo/|恶习|Su único vicio es el café.|他唯一的嗜好是咖啡。
+insistir|/insisˈtiɾ/|坚持；反复强调|Insistió en pagar la cuenta.|他坚持要付账。
+breve|/ˈbɾeβe/|简短的|Fue una visita breve.|这是短暂的拜访。
+semanal|/semaˈnal/|每周的|Es una revista semanal.|这是周刊。
+mensual|/menˈswal/|每月的|Tengo un pase mensual.|我有月票。
+anual|/aˈnwal/|每年的|La reunión anual es en mayo.|年会在五月。
+diariamente|/ˈdjaɾjaˈmente/|每天|Entrena diariamente.|他每天训练。
+habitualmente|/aβiˈtwalˈmente/|通常|Habitualmente desayuno poco.|我通常早饭吃得少。
+la publicación|/puβlikaˈθjon/|出版；发布|La publicación del libro se retrasó.|书的出版推迟了。
+la convocatoria|/kombokaˈtoɾja/|召集；招考|Se abre la convocatoria de becas.|奖学金开始申请。
+repetitivo|/repetiˈtiβo/|重复的|Es un trabajo repetitivo.|这是重复性的工作。
+#运动和空间
+hallarse|/aˈʎaɾse/|位于；处于|El museo se halla en el centro.|博物馆位于市中心。
+huir|/wiɾ/|逃离|Huyeron de la guerra.|他们逃离了战争。
+la caída|/kaˈiða/|跌落；下降|La caída fue muy grave.|他摔得很重。
+el temblor|/temˈbloɾ/|颤抖；震动|Notamos un pequeño temblor.|我们感到轻微的震动。
+sedentario|/seðenˈtaɾjo/|久坐的；定居的|Lleva una vida sedentaria.|他过着久坐的生活。
+apartar|/apaɾˈtaɾ/|移开|Aparta la silla, por favor.|请把椅子挪开。
+juntar|/xunˈtaɾ/|合在一起|Juntamos dos mesas.|我们把两张桌子拼在一起。
+la orientación|/oɾjentaˈθjon/|方向；指导|No tengo sentido de la orientación.|我没有方向感。
+posterior|/posteˈɾjoɾ/|后面的；随后的|La puerta posterior está cerrada.|后门关着。
+anterior|/anteˈɾjoɾ/|前面的；先前的|El día anterior llovió.|前一天下了雨。
+delantero|/delanˈteɾo/|前面的；前锋|Las ruedas delanteras están gastadas.|前轮磨损了。
+al revés|/al reˈβes/|反过来|Llevas el jersey al revés.|你毛衣穿反了。
+boca abajo|/ˈboka aˈβaxo/|脸朝下；倒扣|Duerme boca abajo.|他趴着睡。
+boca arriba|/ˈboka aˈriβa/|脸朝上|Túmbese boca arriba.|请仰面躺下。
+#大小和形状
+gigante|/xiˈɣante/|巨大的|Hicieron una paella gigante.|他们做了一锅巨大的海鲜饭。
+enano|/eˈnano/|矮小的；侏儒|Tengo un conejo enano.|我有一只侏儒兔。
+la rapidez|/rapiˈðeθ/|迅速|Contestó con rapidez.|他迅速回答了。
+la lentitud|/lentiˈtud/|缓慢|La lentitud del tren es famosa.|这趟火车以慢出名。
+el espesor|/espeˈsoɾ/|厚度|El hielo tiene diez centímetros de espesor.|冰厚十厘米。
+irregular|/ireɣuˈlaɾ/|不规则的|«Ir» es un verbo irregular.|ir 是不规则动词。
+el arco|/ˈaɾko/|弓；拱门|Pasamos por debajo del arco.|我们从拱门下走过。
+la cruz|/kɾuθ/|十字；十字架|Marca la casilla con una cruz.|在方框里打叉。
+curvo|/ˈkuɾβo/|弯曲的|La línea es curva.|这条线是弯的。
+desigual|/desiˈɣwal/|不平等的；不均匀的|El reparto fue desigual.|分配不均。
+ovalado|/oβaˈlaðo/|椭圆的|El espejo es ovalado.|镜子是椭圆的。
+puntiagudo|/puntjaˈɣuðo/|尖的|El cuchillo es puntiagudo.|这把刀很尖。
+#材料和触感
+la resistencia|/resisˈtenθja/|抵抗；耐力|Corre para ganar resistencia.|他跑步来增强耐力。
+resistente|/resisˈtente/|结实的|Es una tela resistente.|这是结实的布料。
+rígido|/ˈrixiðo/|僵硬的；严格的|El horario es muy rígido.|时间表很死板。
+elástico|/eˈlastiko/|有弹性的|Lleva una falda elástica.|她穿着弹力裙。
+espeso|/esˈpeso/|浓稠的；茂密的|La sopa está muy espesa.|汤很稠。
+áspero|/ˈaspeɾo/|粗糙的|Tiene las manos ásperas.|他的手很粗糙。
+el cobre|/ˈkoβɾe/|铜|El cable es de cobre.|电线是铜的。
+la cerámica|/θeˈɾamika/|陶瓷|Compré un plato de cerámica.|我买了一个陶瓷盘。
+el poliéster|/poˈljesteɾ/|涤纶|La camisa es de poliéster.|衬衫是涤纶的。
+la pana|/ˈpana/|灯芯绒|Lleva unos pantalones de pana.|他穿着灯芯绒裤子。
+la pluma|/ˈpluma/|羽毛；钢笔|El abrigo es de plumas.|这件大衣是羽绒的。
+el barniz|/baɾˈniθ/|清漆|La mesa necesita barniz.|桌子需要上漆。
+la goma elástica|/ˈɡoma eˈlastika/|橡皮筋|Átalo con una goma elástica.|用橡皮筋绑起来。
+#水和光
+el chorro|/ˈtʃoro/|一股（水）|Echa un chorro de aceite.|倒一股油。
+empapado|/empaˈpaðo/|湿透的|Llegué a casa empapado.|我到家时全身湿透。
+hidratar|/iðɾaˈtaɾ/|保湿；补水|Esta crema hidrata la piel.|这种乳霜能给皮肤保湿。
+humedecer|/umeðeˈθeɾ/|弄湿|Humedece el trapo antes de limpiar.|擦之前把抹布弄湿。
+la claridad|/klaɾiˈðad/|清晰；光亮|Se expresa con claridad.|他表达清晰。
+el aroma|/aˈɾoma/|香味|Me gusta el aroma del café.|我喜欢咖啡的香味。
+dorado|/doˈɾaðo/|金色的|Lleva un vestido dorado.|她穿着金色的裙子。
+teñir|/teˈɲiɾ/|染|Se tiñó el pelo de rojo.|她把头发染成红色。
+manchar|/manˈtʃaɾ/|弄脏|Me manché la camisa de vino.|我衬衫沾上了酒。
+silbar|/silˈβaɾ/|吹口哨|Silba mientras trabaja.|他边工作边吹口哨。
+la sirena|/siˈɾena/|警笛；美人鱼|Se oye la sirena de la ambulancia.|能听到救护车的警笛。
+deslumbrar|/deslumˈbɾaɾ/|使目眩|Las luces me deslumbran.|灯光晃得我睁不开眼。
+#评价和能力
+magnífico|/maɡˈnifiko/|出色的|Tuvimos una vista magnífica.|我们看到了壮丽的景色。
+terrible|/teˈriβle/|可怕的|Fue un error terrible.|那是可怕的错误。
+horroroso|/oroˈɾoso/|糟糕透顶的|El tráfico está horroroso.|交通糟糕透了。
+la tontería|/tonteˈɾia/|蠢话；傻事|No digas tonterías.|别说傻话。
+aceptable|/aθepːˈtaβle/|可以接受的|El precio es aceptable.|价格可以接受。
+apropiado|/apɾoˈpjaðo/|合适的|No es el momento apropiado.|现在不是合适的时候。
+la perfección|/peɾfekˈθjon/|完美|Habla japonés a la perfección.|他日语说得很完美。
+la importancia|/impoɾˈtanθja/|重要性|No le des tanta importancia.|别把它看得太重。
+la facilidad|/faθiliˈðad/|容易；天赋|Tiene facilidad para los idiomas.|他有语言天赋。
+facilitar|/faθiliˈtaɾ/|使便利；提供|La aplicación facilita el trabajo.|这个应用方便了工作。
+la complejidad|/komplexiˈðad/|复杂性|Me sorprendió la complejidad del tema.|这个话题的复杂性让我吃惊。
+funcional|/funθjoˈnal/|实用的|Son muebles modernos y funcionales.|这些是现代实用的家具。
+emplear|/empleˈaɾ/|使用；雇用|Emplea a veinte personas.|他雇了二十个人。
+#谈话的动作
+añadir|/aɲaˈðiɾ/|补充；添加|¿Quieres añadir algo?|你想补充什么吗？
+destacar|/destaˈkaɾ/|突出；强调|Destaca por su inteligencia.|他以聪明出众。
+concluir|/konkluˈiɾ/|结束；得出结论|El estudio concluye que es seguro.|研究得出结论说是安全的。
+la sugerencia|/suxeˈɾenθja/|建议|Aceptamos sugerencias.|我们接受建议。
+la observación|/oβseɾβaˈθjon/|观察；意见|Hizo una observación interesante.|他提出了有趣的意见。
+la aclaración|/aklaɾaˈθjon/|澄清|Quiero hacer una aclaración.|我想澄清一下。
+la amenaza|/ameˈnaθa/|威胁|Recibió una amenaza por correo.|他收到了一封威胁邮件。
+el agradecimiento|/aɣɾaðeθiˈmjento/|感谢|Le envié una carta de agradecimiento.|我给他寄了感谢信。
+la introducción|/intɾoðukˈθjon/|引言；引入|La introducción es muy larga.|引言太长了。
+la negación|/neɣaˈθjon/|否定|En español se usa la doble negación.|西班牙语使用双重否定。
+interrogativo|/interoɣaˈtiβo/|疑问的|Es una frase interrogativa.|这是疑问句。
+matizar|/matiˈθaɾ/|细致说明|Me gustaría matizar mi respuesta.|我想更准确地说明我的回答。
+reprochar|/repɾoˈtʃaɾ/|责备|Me reprochó mi silencio.|他责备我不说话。
+#常用动词
+aprovecharse de|/apɾoβeˈtʃaɾse ˈðe/|占便宜；利用|Se aprovecha de los demás.|他占别人便宜。
+arriesgarse|/ariesˈɣaɾse/|冒险|No quiero arriesgarme.|我不想冒险。
+comprometerse|/kompɾomeˈteɾse/|承诺；订婚|Se comprometió a terminar hoy.|他承诺今天完成。
+conformarse|/komfoɾˈmaɾse/|满足于；将就|No me conformo con un aprobado.|我不满足于及格。
+convertirse en|/kombeɾˈtiɾse ˈen/|变成|El pueblo se convirtió en ciudad.|村庄变成了城市。
+empeñarse en|/empeˈɲaɾse ˈen/|执意要|Se empeña en hacerlo solo.|他执意要自己做。
+enfrentarse a|/emfɾenˈtaɾse a/|面对|Nos enfrentamos a un problema serio.|我们面对一个严重的问题。
+equivaler|/ekiβaˈleɾ/|等于|Un kilo equivale a mil gramos.|一公斤等于一千克。
+jugarse la vida|/xuˈɣaɾse la ˈβiða/|冒生命危险|Los bomberos se juegan la vida.|消防员冒着生命危险。
+#更多动词
+averiguar|/aβeɾiˈɣwaɾ/|查明|Averigua a qué hora sale.|查一下几点出发。
+comprobar|/kompɾoˈβaɾ/|核实|Comprueba que la puerta está cerrada.|检查门是不是关了。
+desarrollarse|/desaroˈʎaɾse/|发展；展开|La historia se desarrolla en París.|故事发生在巴黎。
+desmontar|/desmonˈtaɾ/|拆开|Desmontamos el armario.|我们把衣柜拆了。
+desviar|/desˈβjaɾ/|使偏离；转接|Desviaron el tráfico.|他们让车流绕行。
+distraer|/distɾaˈeɾ/|使分心|El ruido me distrae.|噪音让我分心。
+estropear|/estɾopeˈaɾ/|弄坏|La lluvia estropeó la fiesta.|雨毁了聚会。
+impedir|/impeˈðiɾ/|阻止|La nieve nos impidió salir.|雪让我们出不了门。
+suplicar|/supliˈkaɾ/|哀求|Me suplicó que no lo contara.|他求我别说出去。
+recuperarse|/rekupeˈɾaɾse/|康复|Se recupera de una operación.|他手术后正在恢复。
+sobresaltar|/soβɾesalˈtaɾ/|使惊吓|El timbre me sobresaltó.|门铃声吓了我一跳。
+#更多动词二
+suspirar|/suspiˈɾaɾ/|叹气|Suspiró y cerró el libro.|他叹了口气，合上了书。
+murmurar|/muɾmuˈɾaɾ/|低声说|Murmuró algo que no entendí.|他嘟囔了一句我没听懂的话。
+asomarse|/asoˈmaɾse/|探出身|Se asomó a la ventana.|他从窗口探出身。
+encoger los hombros|/enkoˈxeɾ los ˈombɾos/|耸肩|Encogió los hombros y no dijo nada.|他耸耸肩，什么也没说。
+asentir|/asenˈtiɾ/|点头同意|Asintió con la cabeza.|他点头同意。
+sospechar|/sospeˈtʃaɾ/|怀疑|Sospecho que miente.|我怀疑他在撒谎。
+presumir|/pɾesuˈmiɾ/|炫耀|Presume de coche nuevo.|他炫耀新车。
+avergonzarse|/aβeɾɣonˈθaɾse/|羞愧|Me avergüenzo de lo que dije.|我为自己说的话羞愧。
+desmayarse|/desmaˈʝaɾse/|晕倒|Se desmayó de hambre.|他饿晕了。
+#名词：抽象
+el agotamiento|/aɣotaˈmjento/|精疲力竭|Sufre agotamiento por el trabajo.|他工作累得精疲力竭。
+el esmero|/esˈmeɾo/|细心|Decoró la mesa con esmero.|他精心布置了桌子。
+la fama|/ˈfama/|名声|Tiene fama de ser puntual.|他以守时出名。
+la firmeza|/fiɾˈmeθa/|坚定|Contestó con firmeza.|他坚定地回答。
+la jornada|/xoɾˈnaða/|一天；工作日|La jornada empieza a las ocho.|工作日八点开始。
+la lucha|/ˈlutʃa/|斗争|La lucha contra el hambre continúa.|反饥饿的斗争在继续。
+la mejora|/meˈxoɾa/|改善|Hay una mejora en las ventas.|销售有所改善。
+la rebeldía|/reβelˈðia/|叛逆|La rebeldía es propia de la edad.|叛逆是这个年龄的特点。
+el rumbo|/ˈrumbo/|方向；航向|El barco cambió de rumbo.|船改变了航向。
+el sabotaje|/saβoˈtaxe/|破坏|Fue un acto de sabotaje.|那是一次破坏行为。
+la sencillez|/senθiˈʎeθ/|简朴|Me gusta la sencillez de su casa.|我喜欢他家的简朴。
+#更多形容词
+apto|/ˈapːto/|适合的|La película es apta para todos los públicos.|这部电影适合所有观众。
+desesperado|/desespeˈɾaðo/|绝望的|Está desesperada por encontrar trabajo.|她急着找工作。
+desconfiado|/deskomˈfjaðo/|多疑的|Es muy desconfiado con los extraños.|他对陌生人很戒备。
+entretenido|/entɾeteˈniðo/|有趣的|Es un libro muy entretenido.|这本书很有趣。
+espantoso|/espanˈtoso/|可怕的|Oímos un ruido espantoso.|我们听到可怕的声响。
+estresante|/estɾeˈsante/|让人有压力的|Es un trabajo estresante.|这是压力大的工作。
+habitual|/aβiˈtwal/|惯常的|Nos vemos en el sitio habitual.|我们在老地方见。
+insoportable|/insopoɾˈtaβle/|难以忍受的|Hace un calor insoportable.|热得受不了。
+lamentable|/lamenˈtaβle/|可悲的|Fue un error lamentable.|那是令人遗憾的错误。
+lógico|/ˈloxiko/|合乎逻辑的|Es lógico que esté cansado.|他累了是合理的。
+llamativo|/ʎamaˈtiβo/|醒目的|Lleva colores muy llamativos.|他穿的颜色很醒目。
+#惯用语
+tomar el pelo|/toˈmaɾ el ˈpelo/|开玩笑；捉弄|¿Me estás tomando el pelo?|你在逗我吗？
+meter la pata|/meˈteɾ la ˈpata/|说错话；做错事|He metido la pata otra vez.|我又搞砸了。
+estar en las nubes|/esˈtaɾ en las ˈnuβes/|走神|Siempre está en las nubes.|他总是心不在焉。
+ser pan comido|/ˈser ˈpan koˈmiðo/|小菜一碟|El examen fue pan comido.|考试小菜一碟。
+ponerse las pilas|/poˈneɾse las ˈpilas/|打起精神|Tienes que ponerte las pilas.|你得打起精神来。
+no pegar ojo|/ˈno peˈɣaɾ ˈoxo/|整夜没合眼|No pegué ojo en toda la noche.|我一夜没合眼。
+estar hecho polvo|/esˈtaɾ ˈetʃo ˈpolβo/|累垮了|Después de la mudanza estoy hecho polvo.|搬完家我累垮了。
+dar en el clavo|/ˈdaɾ en el ˈklaβo/|说到点子上|Has dado en el clavo.|你说到点子上了。
+tener mala leche|/teˈneɾ ˈmala ˈletʃe/|脾气坏|Mi vecino tiene mala leche.|我邻居脾气坏。
+ser uña y carne|/ˈser ˈuɲa i ˈkaɾne/|形影不离|Ana y Eva son uña y carne.|安娜和伊娃形影不离。
+de tal palo, tal astilla|/de ˈtal ˈpalo ˈtal asˈtiʎa/|有其父必有其子|Canta como su padre: de tal palo, tal astilla.|他唱得像他爸爸：有其父必有其子。
+costar trabajo|/kosˈtaɾ tɾaˈβaxo/|费劲|Me cuesta trabajo levantarme.|我起床很费劲。
+#成语式短语
+de golpe|/de ˈɣolpe/|一下子|La puerta se cerró de golpe.|门砰地一下关上了。
+a escondidas|/a eskonˈdiðas/|偷偷地|Come dulces a escondidas.|他偷偷吃甜食。
+a toda prisa|/a ˈtoða ˈpɾisa/|急忙|Salió a toda prisa.|他急忙出去了。
+a ciegas|/a ˈθjeɣas/|盲目地|No firmes nada a ciegas.|不要盲目签字。
+de memoria|/de meˈmoɾja/|凭记忆|Se sabe la canción de memoria.|这首歌他背得出来。
+en balde|/em ˈbalðe/|徒劳|Esperé en balde.|我白等了。
+a gusto|/a ˈɣusto/|舒服自在|Me siento a gusto aquí.|我在这里很自在。
+a solas|/a ˈsolas/|单独|Quiero hablar contigo a solas.|我想单独和你谈。
+en marcha|/en ˈmaɾtʃa/|在运行；启动|El proyecto está en marcha.|项目在进行中。
+a lo largo de|/a lo ˈlaɾɣo ˈðe/|沿着；在……期间|Pasean a lo largo del río.|他们沿河散步。
+a mediados de|/a meˈðjaðos ˈðe/|在……中旬|Vuelve a mediados de mayo.|他五月中旬回来。
+a finales de|/a fiˈnales ˈðe/|在……末|Se casan a finales de año.|他们年底结婚。
+en torno a|/en ˈtoɾno a/|围绕|El debate giró en torno a la ley.|辩论围绕这项法律。
+#社交中的反应
+¡no me digas!|/ˈno me ˈðiɣas/|不会吧！|¿Que se casan? ¡No me digas!|他们要结婚？不会吧！
+¡menos mal!|/ˈmenos ˈmal/|幸好！|Ya ha llegado. ¡Menos mal!|他到了。幸好！
+¡ni hablar!|/ˈni aˈβlaɾ/|没门！|¿Prestarte el coche? ¡Ni hablar!|借你车？没门！
+¡qué va!|/ˈke ˈβa/|哪有！|—¿Estás cansado? —¡Qué va!|——你累吗？——哪有！
+¡venga ya!|/ˈbeŋɡa ˈʝa/|得了吧！|¿Mil euros? ¡Venga ya!|一千欧元？得了吧！
+da la casualidad|/ˈda la kaswaliˈðad/|恰巧|Da la casualidad de que lo conozco.|恰巧我认识他。
+no me extraña|/ˈno me eksˈtɾaɲa/|我不奇怪|No me extraña que esté enfadada.|她生气我不奇怪。
+más vale|/ˈmas ˈβale/|最好|Más vale que salgamos ya.|我们最好现在就走。
+ni siquiera|/ˈni siˈkjeɾa/|甚至不|Ni siquiera me saludó.|他甚至没跟我打招呼。
+en absoluto|/en aβsoˈluto/|一点也不|No me molesta en absoluto.|一点也不打扰我。
+tal vez|/ˈtal ˈβeθ/|也许|Tal vez tengas razón.|也许你是对的。
+al fin y al cabo|/al ˈfin i al ˈkaβo/|毕竟|Al fin y al cabo, es tu vida.|毕竟这是你的生活。
+#情绪和性格补充
+disgustado|/disɣusˈtaðo/|不高兴的|Está disgustado con su jefe.|他对老板不满。
+apenado|/apeˈnaðo/|难过的|Estaba apenada por la noticia.|她为这消息难过。
+histérico|/isˈteɾiko/|歇斯底里的|Se puso histérico.|他变得歇斯底里。
+el temperamento|/tempeɾaˈmento/|气质；脾气|Tiene un temperamento fuerte.|他脾气很大。
+susceptible|/susθepːˈtiβle/|敏感的；易受影响的|Es muy susceptible a las críticas.|他对批评很敏感。
+la inferioridad|/imfeɾjoɾiˈðad/|劣势；低等|Sufre complejo de inferioridad.|他有自卑情结。
+la superioridad|/supeɾjoɾiˈðad/|优势；优越|Su superioridad es evidente.|他的优势很明显。
+acomplejado|/akompleˈxaðo/|自卑的|Está acomplejado por su altura.|他因身高而自卑。
+hambriento|/ambɾiˈento/|饥饿的|Los niños llegaron hambrientos.|孩子们饿着回来。
+el perfil|/peɾˈfil/|侧面；简介|Actualizó su perfil en internet.|他更新了网上的简介。
+el tacto|/ˈtakto/|触觉；分寸|Lo dijo con mucho tacto.|他说得很有分寸。
+la menstruación|/menstɾuaˈθjon/|月经|La menstruación se le retrasó.|她月经推迟了。
+los ánimos|/ˈanimos/|情绪；鼓励|Los ánimos están tranquilos.|大家情绪平静。
+#家人和相处
+el tatarabuelo|/tataɾaˈβwelo/|高祖父|Mi tatarabuelo vino de Italia.|我的高祖父来自意大利。
+los trillizos|/tɾiˈʎiθos/|三胞胎|Tuvo trillizos.|她生了三胞胎。
+el ligue|/ˈliɣe/|（短暂的）恋爱对象|Fue solo un ligue de verano.|那只是一段夏日恋情。
+amoroso|/amoˈɾoso/|爱情的；亲切的|Cuenta sus problemas amorosos.|他讲自己的感情问题。
+amistoso|/amisˈtoso/|友好的|Jugaron un partido amistoso.|他们踢了一场友谊赛。
+afectuosamente|/afekˈtwosaˈmente/|亲切地|Me saludó afectuosamente.|他亲切地问候我。
+cordialmente|/koɾˈðjalˈmente/|热诚地|Están ustedes cordialmente invitados.|诚邀各位光临。
+sinceramente|/sinˈθeɾaˈmente/|真诚地|Te lo digo sinceramente.|我是真心跟你说的。
+discriminatorio|/diskɾiminaˈtoɾjo/|歧视性的|Es una norma discriminatoria.|这是歧视性的规定。
+nupcial|/nupˈθjal/|婚礼的|Reservaron la suite nupcial.|他们订了蜜月套房。
+la gargantilla|/ɡaɾɣanˈtiʎa/|短项链|Lleva una gargantilla de plata.|她戴着银项链。
+las lentillas|/lenˈtiʎas/|隐形眼镜|Se quitó las lentillas.|他摘了隐形眼镜。
+el colgante|/kolˈɣante/|吊坠|El colgante es de oro.|吊坠是金的。
+#吃的喝的
+la lubina|/luˈβina/|鲈鱼|Pedí lubina al horno.|我点了烤鲈鱼。
+el langostino|/laŋɡosˈtino/|大虾|Los langostinos están frescos.|大虾很新鲜。
+el tomillo|/toˈmiʎo/|百里香|Pon tomillo en la carne.|在肉里放百里香。
+el merengue|/meˈɾeŋɡe/|蛋白霜；梅伦格舞|La tarta lleva merengue.|蛋糕上有蛋白霜。
+la ensaimada|/ensaɪˈmaða/|马略卡卷面包|Trajo ensaimadas de Mallorca.|他从马略卡带回了卷面包。
+magro|/ˈmaɣɾo/|（肉）瘦的|Compra carne magra.|他买瘦肉。
+el barril|/baˈril/|桶|Compraron un barril de cerveza.|他们买了一桶啤酒。
+el abrebotellas|/aβɾeβoˈteʎas/|开瓶器|¿Dónde está el abrebotellas?|开瓶器在哪儿？
+pudrirse|/puˈðɾiɾse/|腐烂|La fruta se pudrió.|水果烂了。
+indigesto|/indiˈxesto/|难消化的|La cena fue indigesta.|晚饭难以消化。
+rebozar|/reβoˈθaɾ/|裹面糊（炸）|Reboza el pescado en harina.|给鱼裹上面粉。
+la ensaladera|/ensalaˈðeɾa/|沙拉盆|Mezcla todo en la ensaladera.|在沙拉盆里拌匀。
+la sopera|/soˈpeɾa/|汤盆|Puso la sopera en la mesa.|他把汤盆放在桌上。
+la hamburguesería|/ambuɾɣeseˈɾia/|汉堡店|Quedamos en la hamburguesería.|我们约在汉堡店见。
+#学校补充
+el alumnado|/alumˈnaðo/|全体学生|El alumnado apoyó la huelga.|全体学生支持罢课。
+el delegado|/deleˈɣaðo/|代表；班长|Es la delegada de clase.|她是班长。
+laico|/ˈlaɪko/|世俗的|Es un colegio laico.|这是世俗学校。
+didáctico|/diˈðaktiko/|教学的|Es un juego didáctico.|这是教学游戏。
+trimestral|/tɾimesˈtɾal/|每季度的|Hacen un examen trimestral.|他们每季度考一次试。
+la iniciación|/iniθjaˈθjon/|入门|Se apuntó a un curso de iniciación.|他报了入门班。
+el perfeccionamiento|/peɾfekθjonaˈmjento/|提高；进修|Hizo un curso de perfeccionamiento.|他上了进修班。
+la autoevaluación|/aʊtoeβaluaˈθjon/|自我评估|El libro trae una autoevaluación.|书里有自测。
+el cartucho|/kaɾˈtutʃo/|墨盒|Hay que cambiar el cartucho.|得换墨盒了。
+la grapa|/ˈɡɾapa/|订书钉|Quita la grapa del papel.|把纸上的订书钉取下来。
+el clip|/klip/|回形针|Une las hojas con un clip.|用回形针夹住纸。
+el celo|/ˈθelo/|透明胶；热忱|Pégalo con celo.|用透明胶粘上。
+fluorescente|/fluoɾesˈθente/|荧光的|Subraya con rotulador fluorescente.|用荧光笔划线。
+conflictivo|/komflikˈtiβo/|有矛盾的；难管的|Es un alumno conflictivo.|他是个难管的学生。
+#工作补充
+interino|/inteˈɾino/|临时的；代理的|Es profesora interina.|她是代课老师。
+el delantal|/delanˈtal/|围裙|Ponte el delantal para cocinar.|做饭时穿上围裙。
+la ocupación|/okupaˈθjon/|职业；占用|¿Cuál es su ocupación?|您的职业是什么？
+la recomendación|/rekomendaˈθjon/|推荐|Me pidió una carta de recomendación.|他请我写推荐信。
+el comité|/komiˈte/|委员会|El comité se reúne hoy.|委员会今天开会。
+cotizar|/kotiˈθaɾ/|缴纳（社保）|Cotizó treinta años.|他缴了三十年社保。
+el retirado|/retiˈɾaðo/|退休者|Los retirados pasean por el parque.|退休的人在公园散步。
+la profesionalidad|/pɾofesjonaliˈðad/|专业精神|Destaca por su profesionalidad.|他以专业精神出众。
+manual|/maˈnwal/|手工的；手册|El trabajo manual le gusta.|他喜欢手工活。
+intelectual|/intelekˈtwal/|智力的；知识分子|Es un trabajo intelectual.|这是脑力劳动。
+ajeno|/aˈxeno/|别人的；无关的|No te metas en asuntos ajenos.|别管别人的事。
+el agente|/aˈxente/|代理人；警员|Un agente le pidió el carné.|一名警员要他出示证件。
+el comisario|/komiˈsaɾjo/|警长；策展人|El comisario dirige el caso.|警长负责此案。
+la portería|/poɾteˈɾia/|门房；球门|El balón entró en la portería.|球进了球门。
+#玩
+las canicas|/kaˈnikas/|弹珠|Los niños juegan a las canicas.|孩子们玩弹珠。
+la comba|/ˈkomba/|跳绳|Saltan a la comba en el patio.|她们在院子里跳绳。
+el columpio|/koˈlumpjo/|秋千|La niña se sube al columpio.|小女孩坐上秋千。
+el tobogán|/toβoˈɣan/|滑梯|Se tiró por el tobogán.|他从滑梯滑下来。
+el rompecabezas|/rompekaˈβeθas/|拼图；难题|Terminó el rompecabezas.|他拼完了拼图。
+la quiniela|/kiˈnjela/|足球彩票|Ganó la quiniela.|他中了足球彩票。
+el ingenio|/iŋˈxenjo/|才智|Resolvió el problema con ingenio.|他机智地解决了问题。
+el coleccionista|/kolekθjoˈnista/|收藏家|Es coleccionista de sellos.|他是集邮者。
+el acomodador|/akomoðaˈðoɾ/|引座员|El acomodador nos llevó al asiento.|引座员带我们入座。
+la olimpiada|/olimˈpjaða/|奥运会|Compitió en dos olimpiadas.|他参加过两届奥运会。
+olímpico|/oˈlimpiko/|奥林匹克的|Es campeona olímpica.|她是奥运冠军。
+acuático|/aˈkwatiko/|水上的|Practica deportes acuáticos.|他从事水上运动。
+temático|/teˈmatiko/|主题的|Fuimos a un parque temático.|我们去了主题公园。
+el fan|/fan/|粉丝|Es fan de los Beatles.|他是披头士的粉丝。
+#信息和媒体
+el telegrama|/teleˈɣɾama/|电报|Recibió un telegrama en 1950.|他1950年收到一封电报。
+la correspondencia|/koresponˈdenθja/|信件往来|Contesta la correspondencia.|他回复信件。
+certificar|/θeɾtifiˈkaɾ/|证明；挂号（信）|El médico certificó la baja.|医生开了病假证明。
+telefonear|/telefoneˈaɾ/|打电话|Telefoneó a su hermano.|他给哥哥打了电话。
+interurbano|/inteɾuɾˈβano/|长途的；城际的|Tomó un autobús interurbano.|他坐了城际公交车。
+el redactor|/reðakˈtoɾ/|编辑|Es redactor de un periódico.|他是报社编辑。
+el telespectador|/telespektaˈðoɾ/|电视观众|El programa tiene muchos telespectadores.|这节目有很多电视观众。
+televisivo|/teleβiˈsiβo/|电视的|Presenta un concurso televisivo.|他主持电视竞赛节目。
+periodístico|/peɾjoˈðistiko/|新闻的|Escribe artículos periodísticos.|他写新闻文章。
+meteorológico|/meteoɾoˈloxiko/|气象的|Consulta el parte meteorológico.|他查看天气预报。
+zapear|/θapeˈaɾ/|不停换台|Deja de zapear.|别老换台。
+extraoficial|/ekstɾaofiˈθjal/|非官方的|Es información extraoficial.|这是非官方信息。
+oralmente|/oˈɾalˈmente/|口头地|Lo acordaron oralmente.|他们口头约定了。
+formular|/foɾmuˈlaɾ/|提出；表述|Formuló una pregunta difícil.|他提了一个难题。
+#家务和修理
+la fontanería|/fontaneˈɾia/|管道维修|La fontanería es antigua.|管道很旧。
+la carpintería|/kaɾpinteˈɾia/|木工|Aprendió carpintería con su padre.|他跟父亲学木工。
+la albañilería|/alβaɲileˈɾia/|泥瓦工|Hizo trabajos de albañilería.|他做过泥瓦工。
+la constructora|/konstɾukˈtoɾa/|建筑公司|La constructora terminó el bloque.|建筑公司盖好了楼。
+el recogedor|/rekoxeˈðoɾ/|簸箕|Coge la escoba y el recogedor.|拿扫帚和簸箕。
+la freidora|/fɾeɪˈðoɾa/|炸锅|Las patatas se hacen en la freidora.|土豆用炸锅做。
+el exprimidor|/ekspɾimiˈðoɾ/|榨汁机|Compré un exprimidor de naranjas.|我买了榨橙汁机。
+el alfiler|/alfiˈleɾ/|大头针|Se pinchó con un alfiler.|他被大头针扎了。
+el tinte|/ˈtinte/|染发剂|El tinte le dura un mes.|她染的头发能维持一个月。
+el edredón|/eðɾeˈðon/|羽绒被|Duerme con edredón en invierno.|他冬天盖羽绒被。
+el arreglo|/aˈreɣlo/|修理；安排|El arreglo costó cien euros.|修理花了一百欧元。
+el calzado|/kalˈθaðo/|鞋类|Usa calzado cómodo.|穿舒适的鞋。
+#看病补充
+el sanatorio|/sanaˈtoɾjo/|疗养院|Pasó un mes en el sanatorio.|他在疗养院住了一个月。
+el consultorio|/konsulˈtoɾjo/|诊所|El consultorio abre a las nueve.|诊所九点开门。
+el traumatólogo|/tɾaʊmaˈtoloɣo/|骨科医生|El traumatólogo me vio la rodilla.|骨科医生看了我的膝盖。
+el anestesista|/anesteˈsista/|麻醉师|El anestesista habló con ella.|麻醉师和她谈了话。
+dental|/denˈtal/|牙齿的|Uso hilo dental.|我用牙线。
+la contractura|/kontɾakˈtuɾa/|肌肉挛缩|Tengo una contractura en el cuello.|我脖子肌肉僵硬。
+el tirón|/tiˈɾon/|拉伤；猛拉|Sufrió un tirón en la pierna.|他腿部拉伤。
+el esparadrapo|/espaɾaˈðɾapo/|医用胶布|Sujeta la gasa con esparadrapo.|用胶布固定纱布。
+el supositorio|/suposiˈtoɾjo/|栓剂|El médico le recetó supositorios.|医生给他开了栓剂。
+el antiinflamatorio|/antjimflamaˈtoɾjo/|消炎药|Toma un antiinflamatorio después de comer.|饭后吃一片消炎药。
+la faringitis|/faɾiŋˈxitis/|咽炎|Tiene faringitis y no puede hablar.|他得了咽炎，说不了话。
+mental|/menˈtal/|精神的；心理的|Cuida tu salud mental.|照顾好你的心理健康。
+superficial|/supeɾfiˈθjal/|表面的；肤浅的|La herida es superficial.|伤口很浅。
+decaído|/dekaˈiðo/|无精打采的|Lo noto decaído.|我觉得他没精神。
+#美容和海边
+la gomina|/ɡoˈmina/|发胶|Se peina con gomina.|他用发胶梳头。
+el cortaúñas|/koɾtaˈuɲas/|指甲钳|¿Me dejas el cortaúñas?|能借我指甲钳吗？
+la lima|/ˈlima/|锉刀；青柠|Usa una lima para las uñas.|她用指甲锉。
+la estética|/esˈtetika/|美学；美容|Trabaja en un centro de estética.|她在美容中心工作。
+el rastrillo|/rasˈtɾiʎo/|耙子|El niño lleva pala y rastrillo.|孩子带着铲子和耙子。
+el flotador|/flotaˈðoɾ/|游泳圈|El niño nada con flotador.|孩子戴着游泳圈游泳。
+el anorak|/anoˈɾak/|防寒夹克|Ponte el anorak para esquiar.|滑雪时穿上防寒服。
+el alpinismo|/alpiˈnismo/|登山运动|El alpinismo exige preparación.|登山需要准备。
+el bungaló|/buŋɡaˈlo/|度假小屋|Alquilamos un bungaló.|我们租了度假小屋。
+el parador|/paɾaˈðoɾ/|（西班牙）国营酒店|Dormimos en un parador.|我们住在国营古堡酒店。
+el ferry|/ˈferi/|渡轮|Cruzamos en ferry a Marruecos.|我们坐渡轮去摩洛哥。
+el claxon|/ˈklakson/|汽车喇叭|Tocó el claxon.|他按了喇叭。
+el compartimento|/kompaɾtiˈmento/|隔间；车厢|El compartimento iba lleno.|车厢坐满了。
+pilotar|/piloˈtaɾ/|驾驶（飞机等）|Aprendió a pilotar aviones.|他学会了开飞机。
+#科学和政治
+el álgebra|/ˈalxeβɾa/|代数|El álgebra se me da bien.|我擅长代数。
+el decimal|/deθiˈmal/|小数|Redondea a dos decimales.|四舍五入到两位小数。
+biológico|/bjoˈloxiko/|生物的|Es un proceso biológico.|这是生物过程。
+la dureza|/duˈɾeθa/|硬度；严厉|El diamante destaca por su dureza.|钻石以硬度著称。
+la fragilidad|/fɾaxiliˈðad/|脆弱|La fragilidad del cristal es evidente.|玻璃显然很脆弱。
+el senador|/senaˈðoɾ/|参议员|El senador votó en contra.|参议员投了反对票。
+el electorado|/elektoˈɾaðo/|选民|El electorado es joven.|选民很年轻。
+la papeleta|/papeˈleta/|选票|Metió la papeleta en la urna.|他把选票投进票箱。
+la abstención|/aβstenˈθjon/|弃权|La abstención fue alta.|弃权率很高。
+abstenerse|/aβsteˈneɾse/|弃权；戒除|Muchos se abstuvieron de votar.|很多人弃权。
+democrático|/demoˈkɾatiko/|民主的|Es un país democrático.|这是民主国家。
+nacionalista|/naθjonaˈlista/|民族主义的|Es un partido nacionalista.|这是民族主义政党。
+legislativo|/lexislaˈtiβo/|立法的|El poder legislativo aprobó la norma.|立法机构通过了规定。
+el socialismo|/soθjaˈlismo/|社会主义|Escribió sobre el socialismo.|他写过关于社会主义的书。
+#艺术补充
+el cubismo|/kuˈβismo/|立体主义|Picasso representa el cubismo.|毕加索代表立体主义。
+románico|/roˈmaniko/|罗马式的|Visitamos una iglesia románica.|我们参观了罗马式教堂。
+modernista|/moðeɾˈnista/|现代主义的|Barcelona tiene edificios modernistas.|巴塞罗那有现代主义建筑。
+pictórico|/pikˈtoɾiko/|绘画的|Conoce su obra pictórica.|他了解他的绘画作品。
+arquitectónico|/aɾkitekˈtoniko/|建筑的|Es una joya arquitectónica.|这是建筑瑰宝。
+el saxofón|/saksoˈfon/|萨克斯|Toca el saxofón en un bar.|他在酒吧吹萨克斯。
+el violonchelo|/bjolonˈtʃelo/|大提琴|El violonchelo tiene un sonido grave.|大提琴声音低沉。
+el contrabajo|/kontɾaˈβaxo/|低音提琴|El contrabajo es enorme.|低音提琴很大。
+cinematográfico|/θinematoˈɣɾafiko/|电影的|Admira la industria cinematográfica.|他欣赏电影业。
+la interpretación|/inteɾpɾetaˈθjon/|表演；解释|Su interpretación fue brillante.|他的表演很精彩。
+la pureza|/puˈɾeθa/|纯净|Midieron la pureza del agua.|他们测量了水的纯度。
+el carrete|/kaˈrete/|胶卷|Mi cámara vieja usa carrete.|我的旧相机用胶卷。
+#信仰
+el rabino|/raˈβino/|拉比|El rabino leyó un texto.|拉比读了一段经文。
+el imán|/iˈman/|伊玛目；磁铁|Puso un imán en la nevera.|他在冰箱上贴了磁铁。
+el párroco|/ˈparoko/|本堂神父|El párroco conoce a todos.|神父认识所有人。
+el catolicismo|/katoliˈθismo/|天主教|El catolicismo llegó a América en 1492.|天主教1492年传到美洲。
+el hinduismo|/inˈdwismo/|印度教|El hinduismo nació en la India.|印度教诞生于印度。
+el ateísmo|/ateˈismo/|无神论|Defiende el ateísmo.|他支持无神论。
+agnóstico|/aɡˈnostiko/|不可知论的|Se considera agnóstico.|他自认是不可知论者。
+pecar|/peˈkaɾ/|犯罪（宗教）|Pecó de ingenuo.|他错在太天真。
+la penitencia|/peniˈtenθja/|忏悔；赎罪|El cura le puso una penitencia.|神父让他做补赎。
+practicante|/pɾaktiˈkante/|信守教规的|Es católico practicante.|他是虔诚守教规的天主教徒。
+razonar|/raθoˈnaɾ/|推理；讲道理|Intenta razonar con él.|试着和他讲道理。
+ideológico|/iðeoˈloxiko/|意识形态的|Tienen diferencias ideológicas.|他们有意识形态分歧。
+#地理和环境
+la superpoblación|/supeɾpoβlaˈθjon/|人口过剩|La superpoblación preocupa a la ciudad.|人口过剩令城市担忧。
+la disminución|/disminuˈθjon/|减少|Hay una disminución de la natalidad.|出生率下降。
+continental|/kontinenˈtal/|大陆的|Tiene un clima continental.|这里是大陆性气候。
+provincial|/pɾoβinˈθjal/|省的|Vive en la capital provincial.|他住在省会。
+territorial|/teritoˈɾjal/|领土的|Hay un conflicto territorial.|有领土争端。
+el caudal|/kaʊˈðal/|流量|El caudal del río bajó.|河的流量下降了。
+volcánico|/bolˈkaniko/|火山的|La isla es volcánica.|这个岛是火山岛。
+mediterráneo|/meðiteˈraneo/|地中海的|La dieta mediterránea es sana.|地中海饮食很健康。
+veraniego|/beɾaˈnjeɣo/|夏天的|Lleva ropa veraniega.|他穿着夏装。
+otoñal|/otoˈɲal/|秋天的|Es un paisaje otoñal.|这是秋天的景色。
+primaveral|/pɾimaβeˈɾal/|春天的|Hace un día primaveral.|今天春意盎然。
+la biosfera|/bjosˈfeɾa/|生物圈|Protegen la reserva de la biosfera.|他们保护生物圈保护区。
+la desertización|/deseɾtiθaˈθjon/|荒漠化|La desertización avanza.|荒漠化在加剧。
+energético|/eneɾˈxetiko/|能源的；能量的|Hay una crisis energética.|有能源危机。
+#动植物补充
+la savia|/ˈsaβja/|树液|La savia sale del tronco.|树液从树干流出。
+carnívoro|/kaɾˈniβoɾo/|食肉的|El león es carnívoro.|狮子是食肉动物。
+exótico|/ekˈsotiko/|异国的|Vende frutas exóticas.|他卖异国水果。
+dócil|/ˈdoθil/|温顺的|Es un perro muy dócil.|这是条很温顺的狗。
+la rana|/ˈrana/|青蛙|Una rana saltó al agua.|一只青蛙跳进水里。
+el ramillete|/ramiˈʎete/|小花束|La novia lleva un ramillete.|新娘拿着小花束。
+la guirnalda|/ɡiɾˈnalða/|花环；彩带|Colgaron guirnaldas en la sala.|他们在大厅挂了彩带。
+autóctono|/aʊˈtoktono/|本地的|Es una planta autóctona.|这是本地植物。
+incendiar|/inθenˈdjaɾ/|放火烧|Incendiaron el bosque.|他们放火烧了森林。
+el basurero|/basuˈɾeɾo/|垃圾工；垃圾场|El basurero pasa por la noche.|垃圾工晚上来。
+peludo|/peˈluðo/|毛茸茸的|El gato es muy peludo.|这只猫毛茸茸的。
+el máximo|/ˈmaksimo/|最大值|El máximo es de diez personas.|最多十个人。
+#时间和频率补充
+constantemente|/konsˈtanteˈmente/|不断地|Mira constantemente el móvil.|他不停地看手机。
+frecuentemente|/fɾeˈkwenteˈmente/|经常|Viaja frecuentemente a Lima.|他经常去利马。
+semanalmente|/semaˈnalˈmente/|每周|Se reúnen semanalmente.|他们每周开会。
+mensualmente|/menˈswalˈmente/|每月|Pago el alquiler mensualmente.|我每月付房租。
+quincenal|/kinθeˈnal/|两周一次的|Es una revista quincenal.|这是双周刊。
+rutinario|/rutiˈnaɾjo/|例行的|Fue un control rutinario.|那是例行检查。
+inicialmente|/iniˈθjalˈmente/|最初|Inicialmente eran cinco socios.|最初有五个合伙人。
+previamente|/ˈpɾeβjaˈmente/|事先|Hay que reservar previamente.|需要提前预订。
+nuevamente|/ˈnweβaˈmente/|再次|Nuevamente llegó tarde.|他又迟到了。
+entretanto|/entɾeˈtanto/|与此同时|Yo cocino; entretanto, pon la mesa.|我做饭，你同时摆桌子。
+indefinidamente|/indefiˈniðaˈmente/|无限期地|Aplazaron el viaje indefinidamente.|他们无限期推迟旅行。
+la inauguración|/inaʊɣuɾaˈθjon/|开幕|La inauguración es el viernes.|星期五开幕。
+la fundación|/fundaˈθjon/|基金会；创立|La fundación da becas.|基金会提供奖学金。
+#程度和方式
+totalmente|/toˈtalˈmente/|完全|Estoy totalmente de acuerdo.|我完全同意。
+completamente|/komˈpletaˈmente/|彻底地|El vaso está completamente vacío.|杯子完全空了。
+principalmente|/pɾinθiˈpalˈmente/|主要|Vive principalmente del turismo.|它主要靠旅游业。
+increíblemente|/inkɾeˈiβleˈmente/|难以置信地|Es increíblemente fácil.|简单得难以置信。
+perfectamente|/peɾˈfektaˈmente/|完美地|Habla perfectamente tres idiomas.|他三门语言说得很好。
+atentamente|/aˈtentaˈmente/|专心地；（信末）此致|Escuchó atentamente al profesor.|他专心听老师讲。
+claramente|/ˈklaɾaˈmente/|清楚地|Explicó claramente el problema.|他清楚地解释了问题。
+únicamente|/ˈunikaˈmente/|仅仅|Aceptan únicamente efectivo.|只收现金。
+generalmente|/xeneˈɾalˈmente/|通常|Generalmente cenamos a las nueve.|我们通常九点吃晚饭。
+concretamente|/konˈkɾetaˈmente/|具体地|¿Qué quieres, concretamente?|你具体想要什么？
+difícilmente|/diˈfiθilˈmente/|难以|Difícilmente llegaremos a tiempo.|我们很难准时到。
+correctamente|/koˈrektaˈmente/|正确地|Contestó correctamente a todo.|他全答对了。
+personalmente|/peɾsoˈnalˈmente/|亲自；就个人而言|Personalmente, prefiero el tren.|就我个人而言，更喜欢火车。
+#抽象名词补充
+la equivocación|/ekiβokaˈθjon/|错误|Fue una equivocación mía.|那是我的错。
+la corrección|/korekˈθjon/|改正；得体|La corrección del texto es lenta.|文章修改很慢。
+el aburrimiento|/aβuriˈmjento/|无聊|Se durmió de aburrimiento.|他无聊得睡着了。
+el funcionamiento|/funθjonaˈmjento/|运转|Explica el funcionamiento del aparato.|他解释设备如何运作。
+la normalidad|/noɾmaliˈðad/|正常|La ciudad volvió a la normalidad.|城市恢复了正常。
+la simplicidad|/simpliθiˈðad/|简单|Me gusta la simplicidad del diseño.|我喜欢设计的简洁。
+la valoración|/baloɾaˈθjon/|评价|La valoración fue positiva.|评价是正面的。
+la indecisión|/indeθiˈsjon/|犹豫|Su indecisión nos costó cara.|他的犹豫让我们付出代价。
+la procedencia|/pɾoθeˈðenθja/|来源|Se desconoce la procedencia del cuadro.|这幅画来源不明。
+la desaparición|/desapaɾiˈθjon/|失踪；消失|Denunció la desaparición de su hija.|她报案说女儿失踪。
+el olvido|/olˈβiðo/|遗忘|El artista cayó en el olvido.|这位艺术家被遗忘了。
+la localización|/lokaliθaˈθjon/|位置|La localización del hotel es ideal.|酒店位置很理想。
+la validez|/baliˈðeθ/|有效性|El billete tiene un mes de validez.|车票有效期一个月。
+anormal|/anoɾˈmal/|不正常的|Hace un frío anormal para mayo.|五月这么冷不正常。
+#动词和形容词补充
+coincidir|/koɪnθiˈðiɾ/|巧合；一致|Coincidimos en el tren.|我们在火车上碰巧遇到。
+proceder|/pɾoθeˈðeɾ/|来自；进行|El vino procede de Chile.|这酒来自智利。
+distanciar|/distanˈθjaɾ/|使疏远|La discusión los distanció.|争吵使他们疏远。
+recrear|/rekɾeˈaɾ/|再现|La película recrea la época.|电影再现了那个时代。
+ensuciar|/ensuˈθjaɾ/|弄脏|No ensucies el suelo.|别弄脏地板。
+progresar|/pɾoɣɾeˈsaɾ/|进步|Progresó mucho en un año.|他一年进步很大。
+validar|/baliˈðaɾ/|验证；使生效|Hay que validar el billete.|必须给车票打卡。
+tenso|/ˈtenso/|紧张的|El ambiente era tenso.|气氛紧张。
+fluido|/fluˈiðo/|流利的；流体|Habla un inglés fluido.|他英语流利。
+juvenil|/xuβeˈnil/|青少年的|Lee literatura juvenil.|他读青少年文学。
+inmortal|/inmoɾˈtal/|不朽的|Es una obra inmortal.|这是不朽的作品。
+pensativo|/pensaˈtiβo/|沉思的|Se quedó pensativo.|他陷入沉思。
+perfeccionista|/peɾfekθjoˈnista/|完美主义的|Es demasiado perfeccionista.|他太完美主义了。
+hipotético|/ipoˈtetiko/|假设的|Es un caso hipotético.|这是假设的情况。

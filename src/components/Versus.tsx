@@ -44,12 +44,12 @@ export function Versus({ players, left, topic, onQuit, quit }: { players: Fighte
   const from = (dir: number) => ({ transform: [{ translateX: enter.interpolate({ inputRange: [0, 1], outputRange: [dir * width, 0] }) }] });
   const mark = (
     <Animated.View style={[st.mark, { opacity: clash.interpolate({ inputRange: [0, 0.3, 1], outputRange: [0, 1, 1], extrapolate: 'clamp' }), transform: [{ scale: Animated.multiply(clash.interpolate({ inputRange: [0, 1], outputRange: [2.6, 1] }), beat) }] }]}>
-      <Text testID="versus" style={st.markT} accessibilityLiveRegion="polite">{count || (players.length === 2 ? 'VS' : '!')}</Text>
+      <Text testID="versus" style={st.markT} accessibilityLiveRegion="polite">{count || (players.length === 2 ? 'VS' : 'PK')}</Text>
     </Animated.View>
   );
-  const words = (p: Fighter, end?: boolean) => {
+  const words = (p: Fighter, align: 'left' | 'center' | 'right') => {
     const sign = readSign(p.sign, t.signs);
-    return !!sign && <Text style={[st.sign, end && { textAlign: 'right' }]} numberOfLines={3}>“{sign}”</Text>;
+    return !!sign && <Text style={[st.sign, { textAlign: align }]} numberOfLines={3}>“{sign}”</Text>;
   };
   const close = <Pressable style={st.close} onPress={onQuit} hitSlop={12} accessibilityRole="button" accessibilityLabel={quit}><Text style={st.x}>×</Text></Pressable>;
 
@@ -64,7 +64,7 @@ export function Versus({ players, left, topic, onQuit, quit }: { players: Fighte
             <Animated.View key={p.id} style={[st.one, few && { width: 160 }, { opacity: enter, transform: [{ translateY: enter.interpolate({ inputRange: [0, 1], outputRange: [80 + i * 60, 0] }) }] }]}>
               <Face look={p.look} name={p.name} id={p.id} size={few ? 84 : 56} />
               <Text style={[st.name, { fontSize: few ? 18 : 14, textAlign: 'center' }]} numberOfLines={1}>{p.name}</Text>
-              {few && words(p)}
+              {few && words(p, 'center')}
             </Animated.View>
           ))}
         </ScrollView>
@@ -78,7 +78,7 @@ export function Versus({ players, left, topic, onQuit, quit }: { players: Fighte
       <Face look={p.look} name={p.name} id={p.id} size={size} />
       <View style={{ flex: 1, alignItems: end ? 'flex-end' : 'flex-start' }}>
         <Text style={st.name} numberOfLines={1}>{p.name}</Text>
-        {words(p, end)}
+        {words(p, end ? 'right' : 'left')}
       </View>
     </Animated.View>
   );

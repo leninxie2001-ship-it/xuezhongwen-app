@@ -1,4 +1,4 @@
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, type TextInputInstance, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -8,7 +8,6 @@ import { AccountError, PASSWORD_MIN, Past, useAccount } from '../lib/account';
 import { cleanName, NAME_MAX } from '../lib/duel';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
-import { MyBear } from '../components/MyBear';
 
 // Google refuses to sign in inside the browsers of other apps, where links from chats open.
 const inApp = Platform.OS === 'web' && typeof navigator !== 'undefined' && /MicroMessenger|WhatsApp|FBAN|FBAV|Instagram|Line\/|; wv\)/.test(navigator.userAgent);
@@ -17,9 +16,12 @@ export default function Account() {
   const { t } = useStore();
   const { login, ready, busy, saved, age, admin, called: known, rename, signUp, logIn, google, forgot, verify, logOut, past, forget } = useAccount();
   const top = useSafeAreaInsets().top;
-  const [fresh, setFresh] = useState(true); // creating an account, or signing in to one
+  const start = useLocalSearchParams<{ from?: string }>().from === 'start'; // "I already have an account" on the start screen
+  const leave = () => (router.canGoBack() ? router.back() : router.replace('/'));
+  const [fresh, setFresh] = useState(!start); // creating an account, or signing in to one
   const [asking, setAsking] = useState(false); // the age, before Google can create an account
   useEffect(() => { if (past.length) setFresh(false); }, [past.length > 0]);
+  useEffect(() => { if (start && login && !fresh) leave(); }, [login?.uid]); // signed in: straight to the lessons
   const secret = useRef<TextInputInstance>(null);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -65,9 +67,8 @@ export default function Account() {
   return (
     <KeyboardAvoidingView style={S.screen} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
       <ScrollView contentContainerStyle={[S.pad, { paddingTop: top + 8 }]} keyboardShouldPersistTaps="handled">
-        <Pressable style={st.link} accessibilityRole="button" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}><Text style={{ color: C.red, fontWeight: '800', fontSize: 16 }}>‹ {t.back}</Text></Pressable>
+        <Pressable style={st.link} accessibilityRole="button" onPress={leave}><Text style={{ color: C.red, fontWeight: '800', fontSize: 16 }}>‹ {t.goBack}</Text></Pressable>
         <Text style={S.h2}>{t.acT}</Text>
-        <MyBear />
 
         {login ? (<>
           <View style={S.panel}>

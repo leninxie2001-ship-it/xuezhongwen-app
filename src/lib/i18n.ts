@@ -8,6 +8,10 @@ const ES: ByCourse = { zh: 'chino', en: 'inglés', es: 'español' };
 const ZH: ByCourse = { zh: '中文', en: '英语', es: '西语' };
 
 const en = {
+  goBack: 'Back',
+  days: (n: number) => `${n}`, stT: (n: number) => (n === 1 ? '1 day of study' : `${n} days of study in a row`), stS: 'Finish at least one lesson a day and the number goes up by 1. Miss a day and it starts again.', stOk: 'Got it',
+  wcS: 'One lesson a day, with a bear by your side.', wcGo: 'Start', wcIn: 'I already have an account',
+  meT: 'My page', meGuest: 'Guest', meWords: 'Words learned', meDone: 'Lessons done', meToday: (n: number) => `Today ${n} / 300 XP`, meCourses: 'My progress', meLessons: (d: number, n: number) => `${d} of ${n} lessons`, meGames: 'Games won', meSet: 'Settings', meLang: 'Language', meCourse: 'Change course',
   learn: 'Learn', review: 'Review', speak: 'Speak', friends: 'Friends', alarm: 'Alarm',
   pathT: (level: string) => `${level} path`, pathS: (w: number, u: number, d: number) => `${w} words in ${u} lessons · ${d} done. Score 80% to unlock the next lesson.`,
   today: 'Today', goalDone: 'Done for today. Streak safe!', goalTodo: 'Finish one lesson to keep your streak.',
@@ -127,6 +131,10 @@ const en = {
 export type Strings = typeof en;
 
 const es: Strings = {
+  goBack: 'Atrás',
+  days: (n) => `${n}`, stT: (n) => (n === 1 ? '1 día de estudio' : `${n} días seguidos de estudio`), stS: 'Termina al menos una lección al día y el número sube 1. Si un día no estudias, empieza de nuevo.', stOk: 'Entendido',
+  wcS: 'Una lección al día, con un oso a tu lado.', wcGo: 'Empezar', wcIn: 'Ya tengo una cuenta',
+  meT: 'Mi página', meGuest: 'Invitado', meWords: 'Palabras aprendidas', meDone: 'Lecciones hechas', meToday: (n) => `Hoy ${n} / 300 XP`, meCourses: 'Mi progreso', meLessons: (d, n) => `${d} de ${n} lecciones`, meGames: 'Juegos ganados', meSet: 'Ajustes', meLang: 'Idioma', meCourse: 'Cambiar de curso',
   learn: 'Aprender', review: 'Repasar', speak: 'Hablar', friends: 'Amigos', alarm: 'Alarma',
   pathT: (level) => `Ruta ${level}`, pathS: (w, u, d) => `${w} palabras en ${u} lecciones · ${d} hechas. Saca 80% para abrir la siguiente.`,
   today: 'Hoy', goalDone: 'Listo por hoy. ¡Racha a salvo!', goalTodo: 'Termina una lección para mantener tu racha.',
@@ -246,6 +254,10 @@ const es: Strings = {
 
 // The English and Spanish courses are for Chinese speakers, so their interface is in Chinese.
 const zh: Strings = {
+  goBack: '返回',
+  days: (n) => `${n} 天`, stT: (n) => `连续学习 ${n} 天`, stS: '每天至少学完一课，天数就加 1。有一天没学，就重新开始算。', stOk: '知道了',
+  wcS: '每天一课，小熊陪你学。', wcGo: '开始', wcIn: '我有账号，直接登录',
+  meT: '个人主页', meGuest: '游客', meWords: '学过的词', meDone: '学完的课', meToday: (n) => `今天 ${n} / 300 XP`, meCourses: '学习进度', meLessons: (d, n) => `${d} / ${n} 课`, meGames: '赢过的游戏', meSet: '设置', meLang: '界面语言', meCourse: '换一门课',
   learn: '学习', review: '复习', speak: '口语', friends: '好友', alarm: '闹钟',
   pathT: (level) => level, pathS: (w, u, d) => `${u} 课共 ${w} 个词，已完成 ${d} 课。得分到 80% 就能解锁下一课。`,
   today: '今天', goalDone: '今天的任务完成了，连续天数保住了！', goalTodo: '学完一课，保持连续天数。',

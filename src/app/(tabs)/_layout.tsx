@@ -1,26 +1,24 @@
 import { router } from 'expo-router';
 import { BottomTabBar, type BottomTabBarProps, Tabs } from 'expo-router/js-tabs';
-import { useState } from 'react';
-import { ColorValue, Modal, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
+import { useEffect, useState } from 'react';
+import { ColorValue, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar } from '../../components/Avatar';
 import { Bear } from '../../components/Bear';
+import { CourseSheet, TITLE } from '../../components/CourseSheet';
+import { LangSwitch } from '../../components/LangSwitch';
+import { StreakSheet } from '../../components/StreakSheet';
+import { Welcome } from '../../components/Welcome';
 import { useAccount } from '../../lib/account';
-import { LOOK_TEXT, readLook } from '../../lib/look';
-import { pkConfigured } from '../../lib/room';
-import { Course, COURSES } from '../../lib/data';
-import { useStore } from '../../lib/store';
+import { readLook } from '../../lib/look';
+import { hasProgress, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 import { useWide } from '../../lib/wide';
 
-const TITLE: Record<Course, string> = { zh: '学中文', en: '学英语', es: '学西语' };
-const FULL: Record<Course, [string, string]> = { // each course in the language of the people it is for
-  zh: ['中文 · Chinese · Chino', 'HSK 1–9'], en: ['英语 · English', '剑桥 A1–C1 · 雅思 IELTS'], es: ['西班牙语 · Español', 'DELE A1–C1'],
-};
-
 function Header() {
   const [open, setOpen] = useState(false);
-  const { s, lang, t, set, streakNow } = useStore();
+  const [streak, setStreak] = useState(false);
+  const { s, t, set, streakNow } = useStore();
   const top = useSafeAreaInsets().top;
   const chip = { backgroundColor: 'rgba(0,0,0,.18)', borderRadius: 99, paddingVertical: 5, paddingHorizontal: 11 } as const;
   return (
@@ -29,46 +27,29 @@ function Header() {
         <Bear size={30} />
         <Text style={{ color: '#fff', fontSize: 22, fontWeight: '900', flexShrink: 1 }} numberOfLines={1}>{TITLE[s.learn]} ▾</Text>
       </Pressable>
-      <View style={chip}><Text style={{ color: '#fff', fontWeight: '800' }}>印 {streakNow()}</Text></View>
+      <Pressable style={chip} hitSlop={{ top: 10, bottom: 10 }} onPress={() => setStreak(true)} accessibilityRole="button" accessibilityLabel={t.stT(streakNow())} testID="streak">
+        <Text style={{ color: '#fff', fontWeight: '800', userSelect: 'none' }}>🔥 {t.days(streakNow())}</Text>
+      </Pressable>
       <View style={chip}><Text style={{ color: '#fff', fontWeight: '800' }}>{s.xp} XP</Text></View>
       {s.learn === 'zh' && <Pressable onPress={() => set((x) => ({ ...x, lang: x.lang === 'en' ? 'es' : 'en' }))}
         style={{ borderWidth: 2, borderColor: 'rgba(255,255,255,.7)', borderRadius: 10, paddingVertical: 4, paddingHorizontal: 10 }}>
         <Text style={{ color: '#fff', fontWeight: '800' }}>{s.lang === 'en' ? 'ES' : 'EN'}</Text>
       </Pressable>}
-      <Pressable onPress={() => router.push(pkConfigured ? '/account' : '/look')} accessibilityRole="button" accessibilityLabel={pkConfigured ? t.acT : LOOK_TEXT[lang].mine} hitSlop={8}
+      <Pressable onPress={() => router.push('/me')} accessibilityRole="button" accessibilityLabel={t.meT} hitSlop={8}
         style={{ borderRadius: 20, borderWidth: 2, borderColor: '#fff' }}>
         <Avatar look={readLook(s.look)} size={32} />
       </Pressable>
+      <StreakSheet open={streak} onClose={() => setStreak(false)} />
       <CourseSheet open={open} onClose={() => setOpen(false)} />
     </View>
-  );
-}
-
-function CourseSheet({ open, onClose }: { open: boolean; onClose: () => void }) {
-  const { s, t, set } = useStore();
-  const { wide } = useWide();
-  return (
-      <Modal visible={open} transparent animationType="fade" onRequestClose={onClose}>
-        <Pressable style={[{ flex: 1, backgroundColor: 'rgba(43,23,10,.5)' }, wide && StyleSheet.absoluteFill]} onPress={onClose} accessibilityLabel={t.back} />
-        <View style={[{ backgroundColor: C.bg, padding: 20, paddingBottom: 32, gap: 10 }, wide && { margin: 'auto', width: 480, padding: 28, borderRadius: 24 }]}>
-          <Text style={S.h2}>{t.course}</Text>
-          <Text style={[S.sub, { marginBottom: 4 }]}>{t.courseS}</Text>
-          {COURSES.map((c) => (
-            <Pressable key={c} accessibilityRole="button" accessibilityState={{ selected: c === s.learn }} onPress={() => { set((x) => ({ ...x, learn: c })); onClose(); }}
-              style={[S.panel, { marginBottom: 0 }, c === s.learn && { borderColor: C.red, backgroundColor: C.soft }]}>
-              <Text style={{ fontWeight: '800', fontSize: 18, color: C.ink }}>{FULL[c][0]}</Text>
-              <Text style={{ color: C.mute }}>{FULL[c][1]}</Text>
-            </Pressable>
-          ))}
-        </View>
-      </Modal>
   );
 }
 
 /** The menu on a computer. It also holds what the phone shows in the brown header. */
 function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps) {
   const [open, setOpen] = useState(false);
-  const { s, lang, t, set, streakNow } = useStore();
+  const [streak, setStreak] = useState(false);
+  const { s, t, streakNow } = useStore();
   const { called } = useAccount();
   return (
     <View style={sd.side}>
@@ -92,22 +73,15 @@ function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps)
       </View>
       <View style={{ flex: 1 }} />
       <View style={sd.stats}>
-        <View style={{ flex: 1 }}><Text style={sd.statN}>{streakNow()}</Text><Text style={sd.statL}>{t.streak}</Text></View>
+        <Pressable style={{ flex: 1 }} onPress={() => setStreak(true)} accessibilityRole="button" accessibilityLabel={t.stT(streakNow())}><Text style={sd.statN}>🔥 {streakNow()}</Text><Text style={sd.statL}>{t.streak}</Text></Pressable>
         <View style={{ flex: 1 }}><Text style={sd.statN}>{s.xp}</Text><Text style={sd.statL}>XP</Text></View>
       </View>
-      <Pressable onPress={() => router.push(pkConfigured ? '/account' : '/look')} accessibilityRole="button" accessibilityLabel={called ? `${t.acT}: ${called}` : pkConfigured ? t.acT : LOOK_TEXT[lang].mine} style={sd.item}>
+      <Pressable onPress={() => router.push('/me')} accessibilityRole="button" accessibilityLabel={called ? `${t.meT}: ${called}` : t.meT} style={sd.item}>
         <View style={{ marginHorizontal: -7 }}><Avatar look={readLook(s.look)} size={36} /></View>
-        <Text style={sd.itemT} numberOfLines={1}>{called || (pkConfigured ? t.acT : LOOK_TEXT[lang].mine)}</Text>
+        <Text style={sd.itemT} numberOfLines={1}>{called || t.meT}</Text>
       </Pressable>
-      {s.learn === 'zh' && (
-        <View style={sd.langs}>
-          {(['es', 'en'] as const).map((l) => (
-            <Pressable key={l} accessibilityRole="button" accessibilityState={{ selected: s.lang === l }} onPress={() => set((x) => ({ ...x, lang: l }))} style={[sd.lang, s.lang === l && { backgroundColor: C.bg }]}>
-              <Text style={{ fontWeight: '700', color: s.lang === l ? C.ink : C.mute }}>{l === 'es' ? 'Español' : 'English'}</Text>
-            </Pressable>
-          ))}
-        </View>
-      )}
+      {s.learn === 'zh' && <View style={{ marginTop: 10 }}><LangSwitch /></View>}
+      <StreakSheet open={streak} onClose={() => setStreak(false)} />
       <CourseSheet open={open} onClose={() => setOpen(false)} />
     </View>
   );
@@ -124,8 +98,6 @@ const sd = StyleSheet.create({
   stats: { flexDirection: 'row', gap: 12, paddingHorizontal: 14, marginBottom: 14 },
   statN: { fontSize: 22, fontWeight: '800', color: C.ink },
   statL: { fontSize: 13, color: C.mute },
-  langs: { flexDirection: 'row', backgroundColor: C.soft, borderRadius: 12, padding: 4, marginTop: 10 },
-  lang: { flex: 1, minHeight: 36, borderRadius: 9, alignItems: 'center', justifyContent: 'center' },
 });
 
 // The browser version is for friends to try the app: recording and alarms need the installed app.
@@ -135,9 +107,14 @@ const appOnly = Platform.OS === 'web' ? { href: null } : {};
 const icon = (ch: string) => ({ color }: { color: ColorValue }) => <Text style={{ fontSize: 20, color }}>{ch}</Text>;
 
 export default function TabsLayout() {
-  const { t } = useStore();
+  const { s, t, ready, set } = useStore();
+  const { login } = useAccount();
   const { wide } = useWide();
   const bottom = useSafeAreaInsets().bottom;
+  useEffect(() => { if (login && !s.begun) set((x) => ({ ...x, begun: true })); }, [login, s.begun]);
+  // The start screen is for someone new on this phone. Links to a lesson or a game room do not pass through here.
+  if (!ready) return <View style={S.screen} />;
+  if (!s.begun && !login && !hasProgress(s)) return <Welcome />;
   return (
     <Tabs tabBar={(p) => (wide ? <Side {...p} /> : <BottomTabBar {...p} />)}
       screenOptions={{ headerShown: !wide, tabBarPosition: wide ? 'left' : 'bottom', header: () => <Header />, tabBarActiveTintColor: C.red, tabBarInactiveTintColor: C.mute, tabBarLabelStyle: { fontWeight: '600' },

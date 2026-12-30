@@ -31,7 +31,7 @@ export default function LookScreen() {
   return (
     <View style={S.screen}>
       <View style={[st.head, { paddingTop: top + 8 }]}>
-        <Pressable style={st.link} accessibilityRole="button" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}><Text style={{ color: C.red, fontWeight: '800', fontSize: 16 }}>‹ {t.back}</Text></Pressable>
+        <Pressable style={st.link} accessibilityRole="button" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}><Text style={{ color: C.red, fontWeight: '800', fontSize: 16 }}>‹ {t.goBack}</Text></Pressable>
         <View style={{ alignItems: 'center' }}><Avatar look={trying ? withPiece(trying) : look} size={148} /></View>
         <View style={st.info} accessibilityLiveRegion="polite">
           {goal ? (<>

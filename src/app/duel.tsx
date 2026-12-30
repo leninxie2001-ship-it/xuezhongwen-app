@@ -36,7 +36,7 @@ export default function DuelScreen() {
 /** Looking for an opponent. Leaving the screen stops it. */
 function Searching() {
   const { s, t } = useStore();
-  const { stopMatch, score } = useFriends();
+  const { stopMatch, score, whyNot } = useFriends();
   const [sec, setSec] = useState(0);
   useEffect(() => { const from = Date.now(), id = setInterval(() => setSec(Math.floor((Date.now() - from) / 1000)), 500); return () => clearInterval(id); }, []);
   useEffect(() => {
@@ -48,7 +48,8 @@ function Searching() {
       <Face look={s.look || FIRST_LOOK} name={t.you} id="me" size={120} />
       <Text style={[S.h2, { textAlign: 'center', marginTop: 16 }]} accessibilityLiveRegion="polite">{t.mtLook}</Text>
       <Text style={[S.sub, { textAlign: 'center' }]}>{t.mtScore(score)} · {sec} s</Text>
-      <Text style={[S.sub, { textAlign: 'center' }]}>{t.mtLookS}</Text>
+      <Text style={[S.sub, { textAlign: 'center' }]}>{whyNot ? t.mtWhy[whyNot] : t.mtLookS}</Text>
+      <Text style={[S.sub, { textAlign: 'center' }]}>{t.mtBoth}</Text>
       <Pressable style={[S.btn, S.ghost, { marginTop: 16, alignSelf: 'stretch' }]} accessibilityRole="button" onPress={stopMatch}><Text style={S.ghostT}>{t.pkCancel}</Text></Pressable>
     </View>
   );

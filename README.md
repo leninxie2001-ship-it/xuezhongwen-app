@@ -151,7 +151,9 @@ anonymously, so without an account (next section) reinstalling the app means a n
 Friends > Find an opponent needs no friend (`src/lib/match.ts`). Everyone who is looking opens a room and lists it in `match/{uid}`; the
 one who came later joins the other. The score (`pkScore`) is made of the finished words of the open course and the share of PKs won
 since matching exists. It must be within 100 points at first, 250 after 8 seconds, and after 18 seconds anyone with a finished
-lesson in common will do. After 90 seconds without anybody it stops. Accounts of children cannot use it, also when a parent agreed: the
+lesson in common will do. After 90 seconds without anybody it stops. Leaving a matched game in the middle is a loss and costs 30 points
+(`leftGame`), given back by a game played to the end; two within half an hour mean a pause of 3 minutes, more of them 10. A lost
+connection is not leaving: the game goes on, and a closed page returns to it when the app opens again before the last question. Accounts of children cannot use it, also when a parent agreed: the
 consent form does not mention strangers. Publish `server/database.rules.json` before the app.
 
 1. In the [Firebase console](https://console.firebase.google.com), create a project and add a **Web app** to it.

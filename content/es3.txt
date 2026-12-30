@@ -1205,10 +1205,6 @@ seguro que|/seˈɣuɾo ˈke/|肯定|Seguro que lo consigues.|你肯定能做到�
 #引用别人的话
 según dicen|/seˈɣun ˈdiθen/|据说|Según dicen, van a cerrar la tienda.|据说这家店要关了。
 avisar|/aβiˈsaɾ/|通知|Avísame cuando llegues.|到了告诉我。
-gritar de alegría|/ɡɾiˈtaɾ ðe aleˈɣɾia/|高兴地大喊|Los niños gritaron de alegría.|孩子们高兴得大叫。
-negarse a|/neˈɣaɾse ˈa/|拒绝（做）|Se negó a contestar.|他拒绝回答。
-la conversación telefónica|/kombeɾsaˈθjon teleˈfonika/|电话交谈|Oí su conversación telefónica.|我听到了他的电话。
-recomendar un libro|/rekomenˈdaɾ ˈun ˈliβɾo/|推荐书|¿Me recomiendas un libro?|你能给我推荐一本书吗？
 sugerir|/suxeˈɾiɾ/|建议|Sugiero ir en tren.|我建议坐火车去。
 pedir permiso|/peˈðiɾ peɾˈmiso/|请求允许|Pide permiso antes de entrar.|进来之前先征得同意。
 el consejo|/konˈsexo/|建议；忠告|Te voy a dar un consejo.|我给你一个建议。
@@ -1218,7 +1214,6 @@ hablar en serio|/aˈβlaɾ en ˈseɾjo/|认真说|¿Hablas en serio?|你是认�
 #数量
 la minoría|/minoˈɾia/|少数|Solo una minoría votó en contra.|只有少数人投了反对票。
 el tercio|/ˈteɾθjo/|三分之一|Un tercio de los alumnos trabaja.|三分之一的学生在工作。
-la pareja de|/paˈɾexa ˈðe/|一对；两三个|Compré una pareja de canarios.|我买了一对金丝雀。
 la cucharada|/kutʃaˈɾaða/|一勺|Añade una cucharada de azúcar.|加一勺糖。
 el montón de|/monˈton ˈde/|一大堆|Tengo un montón de trabajo.|我有一大堆工作。
 sobrar|/soˈβɾaɾ/|剩下；多余|Ha sobrado mucha comida.|剩了很多饭菜。
@@ -1237,19 +1232,15 @@ diagonal|/djaɣoˈnal/|对角的|Cruza la plaza en diagonal.|斜穿过广场。
 el aluminio|/aluˈminjo/|铝|La ventana es de aluminio.|窗户是铝制的。
 el nailon|/ˈnaɪlon/|尼龙|Esta chaqueta es de nailon.|这件外套是尼龙的。
 el cristal|/kɾisˈtal/|玻璃；水晶|El cristal de la ventana está roto.|窗玻璃碎了。
-la forma cuadrada|/ˈfoɾma kwaˈðɾaða/|正方形形状|La mesa tiene forma cuadrada.|桌子是方形的。
 la anchura|/anˈtʃuɾa/|宽度|La anchura de la puerta es de un metro.|门宽一米。
 encajar|/enkaˈxaɾ/|契合；放得下|Esta pieza no encaja aquí.|这块不适合放在这里。
 caber|/kaˈβeɾ/|装得下|No cabe nada más en la maleta.|箱子里什么也装不下了。
-el espacio libre|/esˈpaθjo ˈliβɾe/|空位|No hay espacio libre en el coche.|车里没有空位了。
 #感官
 el silencio|/siˈlenθjo/|安静；沉默|¡Silencio, por favor!|请安静！
 el sonido|/soˈniðo/|声音|El sonido del mar me relaja.|海的声音让我放松。
 el grito|/ˈɡɾito/|喊叫|Oímos un grito en la calle.|我们听到街上一声喊叫。
 callado|/kaˈʎaðo/|安静的；沉默的|Hoy estás muy callado.|你今天很沉默。
 callarse|/kaˈʎaɾse/|住口；不说话|Cállate un momento.|安静一会儿。
-el gusto amargo|/ˈɡusto aˈmaɾɣo/|苦味|Tiene un gusto amargo.|它有苦味。
-el tacto suave|/ˈtakto ˈswaβe/|柔软的手感|Esta tela tiene un tacto suave.|这块布手感柔软。
 en voz alta|/em ˈboθ ˈalta/|大声地|Lee el texto en voz alta.|大声朗读课文。
 en voz baja|/em ˈboθ ˈβaxa/|小声地|Hablad en voz baja.|你们小声说话。
 el eco|/ˈeko/|回声|En la montaña se oye el eco.|山里能听到回声。
@@ -1279,7 +1270,6 @@ dar una vuelta|/ˈdaɾ ˈuna ˈβwelta/|逛一圈|Vamos a dar una vuelta por el 
 llegar a ser|/ʎeˈɣaɾ a ˈser/|成为|Llegó a ser un gran médico.|他成了一名名医。
 la llegada|/ʎeˈɣaða/|到达|La llegada del tren está prevista a las seis.|火车预计六点到达。
 el traslado|/tɾasˈlaðo/|搬迁；调动|Pidió el traslado a otra ciudad.|他申请调到别的城市。
-el paseo por la playa|/paˈseo poɾ la ˈplaʝa/|海滩散步|Dimos un paseo por la playa.|我们在海滩散了步。
 adelantar|/aðelanˈtaɾ/|超（车）；提前|Un camión nos adelantó.|一辆卡车超过了我们。
 perderse|/peɾˈðeɾse/|迷路|Nos perdimos en el bosque.|我们在森林里迷路了。
 #状态的改变
@@ -1291,7 +1281,6 @@ llenar|/ʎeˈnaɾ/|装满|Llena la botella de agua.|把瓶子装满水。
 vaciar|/baˈθjaɾ/|倒空|Vacía los bolsillos antes de lavar.|洗之前掏空口袋。
 enfriar|/emfɾiˈaɾ/|冷却|Deja enfriar la tarta.|让蛋糕凉一凉。
 descongelar|/deskoŋxeˈlaɾ/|解冻|Descongela la carne antes de cocinar.|做之前先把肉解冻。
-crecer rápido|/kɾeˈθeɾ ˈrapiðo/|长得快|Los niños crecen rápido.|孩子们长得快。
 adaptarse|/aðapːˈtaɾse/|适应|Se adaptó pronto a la nueva escuela.|他很快适应了新学校。
 acostumbrarse|/akostumˈbɾaɾse/|习惯|Me he acostumbrado al frío.|我已经习惯了寒冷。
 soler|/soˈleɾ/|通常（做）|Suelo cenar a las diez.|我通常十点吃晚饭。
@@ -1303,7 +1292,6 @@ encargarse de|/enkaɾˈɣaɾse ˈðe/|负责|Yo me encargo de la comida.|我负�
 ocuparse de|/okuˈpaɾse ˈðe/|照管|Se ocupa de su madre enferma.|他照顾生病的母亲。
 comenzar|/komenˈθaɾ/|开始|La película comienza a las diez.|电影十点开始。
 ponerse a|/poˈneɾse ˈa/|开始（做）|Se puso a llorar.|他哭了起来。
-seguir trabajando|/seˈɣiɾ tɾaβaˈxando/|继续工作|Sigue trabajando a los setenta.|他七十岁还在工作。
 llevar tiempo|/ʎeˈβaɾ ˈtjempo/|花时间；已有一段时间|Aprender un idioma lleva tiempo.|学语言需要时间。
 hacer cola|/aˈθeɾ ˈkola/|排队|Hicimos cola una hora.|我们排了一小时队。
 echar una mano|/eˈtʃaɾ ˈuna ˈmano/|帮把手|¿Me echas una mano con la mesa?|帮我抬一下桌子好吗？
@@ -1315,16 +1303,13 @@ tener sentido|/teˈneɾ senˈtiðo/|有意义；有道理|Lo que dices no tiene 
 resultar|/resulˈtaɾ/|结果是；显得|Me resulta difícil creerlo.|我觉得很难相信。
 dar igual|/ˈdaɾ iˈɣwal/|无所谓|Me da igual ir hoy o mañana.|今天去还是明天去我都无所谓。
 tener en cuenta|/teˈneɾ en ˈkwenta/|考虑到|Ten en cuenta el precio.|要考虑价格。
-la decisión propia|/deθiˈsjom ˈpɾopja/|自己的决定|Fue una decisión propia.|那是自己的决定。
 dudar de|/duˈðaɾ ˈðe/|怀疑|Dudo de sus palabras.|我怀疑他的话。
 la suposición|/suposiˈθjon/|猜测|Es solo una suposición.|这只是猜测。
 cambiar de idea|/kamˈbjaɾ ðe iˈðea/|改变主意|He cambiado de idea.|我改主意了。
 la curiosidad|/kuɾjosiˈðad/|好奇心|Los niños tienen mucha curiosidad.|孩子们好奇心很强。
-la explicación clara|/eksplikaˈθjon ˈklaɾa/|清楚的解释|Quiero una explicación clara.|我要一个清楚的解释。
 entender mal|/entenˈdeɾ ˈmal/|误解|Me has entendido mal.|你误会我了。
 #日常小物
 la caja de cartón|/ˈkaxa ðe kaɾˈton/|纸箱|Mete los libros en una caja de cartón.|把书装进纸箱。
-el martillo pequeño|/maɾˈtiʎo peˈkeɲo/|小锤子|Usa el martillo pequeño.|用那把小锤子。
 el clavo|/ˈklaβo/|钉子|Cuelga el cuadro de un clavo.|把画挂在钉子上。
 el tornillo|/toɾˈniʎo/|螺丝|Falta un tornillo en la silla.|椅子少了一颗螺丝。
 el destornillador|/destoɾniʎaˈðoɾ/|螺丝刀|Pásame el destornillador.|把螺丝刀递给我。
@@ -1335,7 +1320,6 @@ la etiqueta|/etiˈketa/|标签|Mira el precio en la etiqueta.|看标签上的价
 el llavero|/ʎaˈβeɾo/|钥匙扣|Me regaló un llavero de Sevilla.|他送我一个塞维利亚的钥匙扣。
 el cenicero|/θeniˈθeɾo/|烟灰缸|No hay ceniceros en la mesa.|桌上没有烟灰缸。
 #邻里和社交
-el conocido mío|/konoˈθiðo ˈmio/|我认识的人|Es un conocido mío del trabajo.|他是我工作上认识的人。
 la amabilidad|/amaβiliˈðad/|友善|Gracias por su amabilidad.|谢谢您的好意。
 la confianza en sí mismo|/komˈfjanθa en ˈsi ˈmismo/|自信|Le falta confianza en sí mismo.|他缺乏自信。
 la discusión|/diskuˈsjon/|争吵；讨论|Tuvieron una discusión por dinero.|他们为钱争吵。
@@ -1363,14 +1347,12 @@ el investigador|/imbestiɣaˈðoɾ/|研究员|Es investigadora en la universidad
 el autónomo|/aʊˈtonomo/|自由职业者；个体户|Soy autónomo desde hace años.|我做自由职业好几年了。
 #更多形容词
 sorprendente|/soɾpɾenˈdente/|令人惊讶的|El resultado es sorprendente.|结果令人惊讶。
-cotidiano y normal|/kotiˈðjano i noɾˈmal/|日常的|Es algo cotidiano y normal.|这是很平常的事。
 cansado de|/kanˈsaðo ˈðe/|厌倦了|Estoy cansado de esperar.|我等烦了。
 dispuesto a|/disˈpwesto ˈa/|愿意（做）|Estoy dispuesto a ayudarte.|我愿意帮你。
 orgulloso de|/oɾɣuˈʎoso ˈðe/|为……自豪|Estamos orgullosos de ti.|我们为你自豪。
 harto|/ˈaɾto/|受够了的|Estoy harta de este ruido.|我受够这噪音了。
 acostumbrado|/akostumˈbɾaðo/|习惯了的|Está acostumbrado a madrugar.|他习惯早起。
 solidario|/soliˈðaɾjo/|热心助人的；团结的|Es un barrio muy solidario.|这是个很团结的社区。
-justo y razonable|/ˈxusto i raθoˈnaβle/|公平合理的|Es un precio justo y razonable.|这是公平合理的价格。
 desordenado|/desoɾðeˈnaðo/|凌乱的|Tu cuarto está muy desordenado.|你的房间很乱。
 vacante|/baˈkante/|空缺的|Hay una plaza vacante.|有一个空缺名额。
 disponible|/dispoˈniβle/|可用的；有空的|¿Está disponible esta mesa?|这张桌子有人吗？
@@ -1381,13 +1363,9 @@ abrochar|/aβɾoˈtʃaɾ/|扣上；系上|Abrocha el botón de la chaqueta.|把�
 apuntar|/apunˈtaɾ/|记下；指向|Apunta mi dirección.|记下我的地址。
 apuntarse|/apunˈtaɾse/|报名|Me apunto a la excursión.|我报名参加郊游。
 merecer|/meɾeˈθeɾ/|值得；应得|Mereces unas vacaciones.|你应该休个假。
-soportar el calor|/sopoɾˈtaɾ el kaˈloɾ/|忍受炎热|No soporto el calor de agosto.|我受不了八月的炎热。
-odiar a muerte|/oˈðjaɾ a ˈmweɾte/|恨死|Se odian a muerte.|他们恨死对方了。
 pertenecer|/peɾteneˈθeɾ/|属于|Esta casa pertenece a mi tío.|这房子属于我叔叔。
 rogar|/roˈɣaɾ/|恳求|Le rogué que se quedara.|我恳求他留下。
-adelantar trabajo|/aðelanˈtaɾ tɾaˈβaxo/|提前做工作|Aprovecho para adelantar trabajo.|我趁机提前做些工作。
 apetecer|/apeteˈθeɾ/|想要；有胃口|¿Te apetece un helado?|你想吃冰淇淋吗？
-importar mucho|/impoɾˈtaɾ ˈmutʃo/|很重要|Me importa mucho tu opinión.|你的意见对我很重要。
 #更多动词二
 asustarse|/asusˈtaɾse/|吓一跳|Me asusté con el trueno.|雷声吓了我一跳。
 arrepentirse|/arepenˈtiɾse/|后悔|Se arrepiente de haberlo dicho.|他后悔说了那句话。
@@ -1410,20 +1388,16 @@ tener suerte|/teˈneɾ ˈsweɾte/|运气好|Has tenido suerte con el tiempo.|你
 dar la enhorabuena|/ˈdaɾ la enoɾaˈβwena/|道贺|Le dieron la enhorabuena por el premio.|大家祝贺他获奖。
 esperar que|/espeˈɾaɾ ˈke/|希望|Espero que te guste.|希望你喜欢。
 tener ilusión|/teˈneɾ iluˈsjon/|充满期待|Tengo mucha ilusión por el viaje.|我很期待这次旅行。
-el deseo de cumpleaños|/deˈseo ðe kumpleˈaɲos/|生日愿望|Pide un deseo de cumpleaños.|许个生日愿望吧。
 hacer ilusión|/aˈθeɾ iluˈsjon/|令人期待高兴|Me hace ilusión verte.|能见到你我很高兴。
 #钱的事
-ahorrar dinero|/aoˈraɾ ðiˈneɾo/|攒钱|Ahorro dinero para una moto.|我攒钱买摩托车。
 pedir prestado|/peˈðiɾ pɾesˈtaðo/|借（入）|Le pedí prestado un libro.|我向他借了一本书。
 la deuda|/ˈdeʊða/|债务|Tiene muchas deudas con el banco.|他欠银行很多债。
-el alquiler mensual|/alkiˈleɾ menˈswal/|月租|El alquiler mensual es de 600 euros.|月租六百欧元。
 la cuenta corriente|/ˈkwenta koriˈente/|活期账户|Quiero abrir una cuenta corriente.|我想开一个活期账户。
 la transferencia|/tɾansfeˈɾenθja/|转账|Pagué por transferencia.|我用转账付的款。
 ingresar dinero|/iŋɡɾeˈsaɾ ðiˈneɾo/|存钱|Ingresé dinero en mi cuenta.|我往账户里存了钱。
 la nómina|/ˈnomina/|工资单；工资|La nómina llega a fin de mes.|工资月底发。
 la hucha|/ˈutʃa/|存钱罐|El niño rompió la hucha.|孩子打碎了存钱罐。
 costar un ojo de la cara|/kosˈtaɾ ˈun ˈoxo ðe la ˈkaɾa/|贵得要命|Este bolso cuesta un ojo de la cara.|这个包贵得要命。
-la garantía de dos años|/ɡaɾanˈtia ðe ˈðos ˈaɲos/|两年保修|El móvil tiene una garantía de dos años.|手机保修两年。
 #公共场所的提示
 la salida de emergencia|/saˈliða ðe emeɾˈxenθja/|紧急出口|La salida de emergencia está al fondo.|紧急出口在尽头。
 prohibido el paso|/pɾoiˈβiðo el ˈpaso/|禁止通行|El cartel dice: prohibido el paso.|牌子上写着：禁止通行。

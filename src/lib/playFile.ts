@@ -16,7 +16,8 @@ export function stopFile() {
 }
 
 async function local(base: string, name: string) {
-  const file = new File(Paths.cache, 'voice', ...name.split('/'));
+  const [path, take] = name.split('?v=');
+  const file = new File(Paths.cache, `voice-${take}`, ...path.split('/'));
   if (file.exists && file.size) return file.uri;
   new Directory(file.parentDirectory).create({ intermediates: true, idempotent: true });
   // Under another name until it is complete.

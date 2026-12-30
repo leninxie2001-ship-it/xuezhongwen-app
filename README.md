@@ -104,6 +104,10 @@ played. When a recording does not load, the voice of the phone reads the text (`
 folders `zh`, `en` and `es` with **all** files in `server/audio/files`, then in `server/audio/`:
 `firebase deploy --only hosting --project xuezhongwen-app`. Files that are missing there disappear from the site.
 
+About 7,050 single Chinese characters and short words are native speakers from Audio-CMN (CC BY-SA 4.0, credits in
+`public/licenses.txt`): `scripts/audio/human.py` cuts them and writes them over the computer voice, `human.tsv` says which file is used.
+After publishing changed recordings, raise `TAKE` in `src/lib/voice.ts` and publish the app, so nobody keeps hearing the old ones.
+
 A file is named after its text (`src/lib/audioId.ts`), so a changed text needs a new recording:
 `node scripts/audio/list.mjs lines.jsonl` lists all texts, and `scripts/audio/record.py` records the missing ones, listens to
 them with Whisper and tries again where it understood something else. It is for Spanish and English; Chinese has a script of its own,

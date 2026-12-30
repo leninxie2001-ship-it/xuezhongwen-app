@@ -95,7 +95,7 @@ const sd = StyleSheet.create({
   statL: { fontSize: 13, color: C.mute },
 });
 
-// Four places at the bottom. Speaking opens from Learn and the alarm from my page; both need the installed app, so browsers do not show them.
+// Five places at the bottom. Speaking opens from Learn and the alarm from my page; both need the installed app, so browsers do not show them.
 const EXTRA = ['speak', 'alarm'];
 
 const icon = (ch: string) => ({ color }: { color: ColorValue }) => <Text style={{ fontSize: 20, color }}>{ch}</Text>;
@@ -115,9 +115,10 @@ export default function TabsLayout() {
         ...(Platform.OS === 'web' && { tabBarStyle: { height: 60 + bottom } }) }}>
       <Tabs.Screen name="index" options={{ title: t.learn, tabBarIcon: icon('学') }} />
       <Tabs.Screen name="review" options={{ title: t.review, tabBarIcon: icon('复') }} />
-      <Tabs.Screen name="speak" options={{ href: null, title: t.speak }} />
+      <Tabs.Screen name="games" options={{ title: t.games, tabBarIcon: icon('玩') }} />
       <Tabs.Screen name="friends" options={{ title: t.friends, tabBarIcon: icon('友') }} />
       <Tabs.Screen name="me" options={{ title: t.meTab, tabBarIcon: icon('我'), headerShown: false }} />
+      <Tabs.Screen name="speak" options={{ href: null, title: t.speak }} />
       <Tabs.Screen name="alarm" options={{ href: null, title: t.alarm }} />
     </Tabs>
   );

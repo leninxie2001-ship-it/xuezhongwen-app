@@ -4,7 +4,6 @@ import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text
 import { SocialGate } from '../../components/AgeGate';
 import { Avatar, Face } from '../../components/Avatar';
 import { AddFriendPanel, NamePanel, PrivacyPanel } from '../../components/FriendPanels';
-import { useAccount } from '../../lib/account';
 import { canPlay, Friend, useFriends } from '../../lib/friends';
 import { GOALS, isLook, LOOK_TEXT, PART_KEYS, pieceId, readLook } from '../../lib/look';
 import { pkConfigured } from '../../lib/room';
@@ -25,8 +24,7 @@ function Friends() {
   const { s, lang, t } = useStore();
   const lk = LOOK_TEXT[lang];
   const { wide, rail } = useWide();
-  const { kid } = useAccount();
-  const { me, friends, notice, busy, clearNotice, removeFriend, sendInvite, startMatch } = useFriends();
+  const { me, friends, notice, busy, clearNotice, removeFriend, sendInvite } = useFriends();
   const [open, setOpen] = useState(''); // friend whose details are unfolded
   useFocusEffect(useCallback(() => clearNotice, []));
 
@@ -107,17 +105,6 @@ function Friends() {
         {pkConfigured && (me ? <AddFriendPanel /> : <NamePanel />)}
 
         </View><View style={rail && { flex: 2 }}>
-        <View style={[S.panel, { borderColor: C.red }]}>
-          <Text style={{ fontWeight: '800', fontSize: 18, color: C.ink }}>{t.pkT}</Text>
-          <Text style={[S.sub, { marginTop: 4 }]}>{kid ? t.pkS : t.mtS}</Text>
-          {!kid && <Pressable style={[S.btn, { marginBottom: 10 }]} accessibilityRole="button" onPress={() => { if (!me || startMatch()) router.push('/duel'); }}><Text style={S.btnT}>{t.mtGo}</Text></Pressable>}
-          <Pressable style={[S.btn, !kid && S.ghost]} accessibilityRole="button" onPress={() => router.push('/duel')}><Text style={kid ? S.btnT : S.ghostT}>{t.mtFriend}</Text></Pressable>
-        </View>
-        <View style={[S.panel, { borderColor: C.red }]}>
-          <Text style={{ fontWeight: '800', fontSize: 18, color: C.ink }}>{t.gmT}</Text>
-          <Text style={[S.sub, { marginTop: 4 }]}>{t.gmS} {t.gmQuiz} · {t.gmSpy} · {t.gmDraw}</Text>
-          <Pressable style={S.btn} accessibilityRole="button" onPress={() => router.push('/party')}><Text style={S.btnT}>{t.gmGo}</Text></Pressable>
-        </View>
         <View style={S.panel}>
           <Text style={[st.name, { marginBottom: 6 }]}>{t.rules}</Text>
           {[t.r1, t.r2, t.r3, t.r4].map((r) => <Text key={r} style={{ color: C.ink, lineHeight: 24 }}>• {r}</Text>)}

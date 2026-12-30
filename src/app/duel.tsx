@@ -1,4 +1,4 @@
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackHandler, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -60,6 +60,7 @@ function Lobby() {
   const { s, t } = useStore();
   const { me, friends, notice, busy, removeFriend, sendInvite, startMatch, score } = useFriends();
   const { kid } = useAccount();
+  const friendOnly = useLocalSearchParams<{ with?: string }>().with === 'friend'; // chose to play with a friend
   const [open, setOpen] = useState(''); // friend whose row is unfolded
   const [, redraw] = useState(0);
   const pause = Math.ceil(pauseLeft(s.games.rec, Date.now()) / 1000);
@@ -74,7 +75,7 @@ function Lobby() {
         {!pkConfigured && <View style={[S.note, { marginTop: 0, marginBottom: 14 }]}><Text style={S.noteT}>{t.pkNoServer}</Text></View>}
         {!!notice && <View style={[S.note, { marginTop: 0, marginBottom: 14 }]} accessibilityLiveRegion="polite"><Text style={[S.noteT, { color: C.ink }]}>{notice}</Text></View>}
 
-        {me && !kid && (
+        {me && !kid && !friendOnly && (
           <View style={[S.panel, { borderColor: C.red }]}>
             <Text style={st.label}>{t.mtGo}</Text>
             <Text style={[S.sub, { marginBottom: 6 }]}>{t.mtHow}</Text>

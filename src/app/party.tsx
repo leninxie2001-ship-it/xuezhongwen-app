@@ -20,7 +20,7 @@ import { mask, safeParty, useBlocked } from '../lib/safety';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
-const back = () => (router.canGoBack() ? router.back() : router.replace('/friends'));
+const back = () => (router.canGoBack() ? router.back() : router.replace('/games'));
 
 const Close = ({ onPress, label }: { onPress: () => void; label: string }) => (
   <Pressable onPress={onPress} hitSlop={12} accessibilityRole="button" accessibilityLabel={label} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>

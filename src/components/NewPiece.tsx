@@ -8,7 +8,7 @@ import { C, S } from '../lib/theme';
 import { useWide } from '../lib/wide';
 import { Avatar } from './Avatar';
 
-const TABS = ['/', '/review', '/speak', '/friends', '/me', '/alarm'];
+const TABS = ['/', '/review', '/speak', '/games', '/friends', '/me', '/alarm'];
 
 /** "You earned something for your bear": waits for the tabs, so that no lesson or game is interrupted. */
 export function NewPiece() {

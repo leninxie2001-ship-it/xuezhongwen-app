@@ -52,12 +52,16 @@ Things such as 苹果 have a still picture from Fluent Emoji, shown at the same 
 ### English and Spanish courses
 
 `content/en1.txt` … `en6.txt` (A1, A2 Key, B1 Preliminary, B2 First, C1 Advanced, IELTS; about 2,600 words) and
-`content/es1.txt` … `es5.txt` (DELE A1 to C1; about 2,400 words), one word per line:
+`content/es1.txt` … `es5.txt` (DELE A1 to C1; 601, 886, 1,450, 1,722 and 1,749 words, 6,408 in all), one word per line:
 `word|sounds|chinese|example|example Chinese`. A line `#zh` starts a named lesson. Spanish nouns carry their article.
+Lessons after the first `#` line are as long as they are written; words before it are cut into lessons of 10. New lessons go at the end
+of a file, because progress is saved by lesson number.
 
 These are not the official exam word lists. A1 and IELTS were written for this app; the other levels reuse the words and
 example sentences of the Chinese course. Their level is an estimate: English from the CEFR level of the word (cefrpy) and
-its frequency (wordfreq), Spanish only from frequency and the HSK level. Phonetics come from eSpeak NG (British English,
+its frequency (wordfreq), Spanish only from frequency and the HSK level.
+The named lessons of `es2` to `es5`, and `es1` from "数字 11 到 20" on, were written later: their topics and levels follow the word
+lists of the *Plan Curricular* of the Instituto Cervantes (which gives no number of words); sentences and translations are our own. Phonetics come from eSpeak NG (British English,
 Spanish from Spain), with corrections. Spanish examples lean towards Latin American usage, which DELE accepts.
 
 ## Mock exams
@@ -106,7 +110,7 @@ come in portions of 20 a day.
 
 ## Recordings
 
-Everything the app reads aloud (about 33,600 words and texts) is recorded. Spanish and English: [Supertonic 3](https://github.com/supertone-inc/supertonic)
+Everything the app reads aloud (about 33,600 words and texts) is recorded, except the newer Spanish words and the A1 stages from "日期和问候" on. Spanish and English: [Supertonic 3](https://github.com/supertone-inc/supertonic)
 (`scripts/audio/supertonic.py`; its OpenRAIL-M license wants the app to say that the voice is made by a computer, which My account does).
 Chinese sentences: [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS). Chinese words without a native recording: [CosyVoice 3](https://github.com/FunAudioLLM/CosyVoice), told the pinyin (both Apache 2.0). A woman reads, and a man speaks in conversations and exams. The files are not in this repository. They are on a
 hosting site of their own, https://xuezhongwen-audio.web.app, so publishing the app leaves them alone; phones keep the ones they have

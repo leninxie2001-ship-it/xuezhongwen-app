@@ -251,3 +251,218 @@ A A las ocho. Si llueve, vemos la película en mi casa.|八点。如果下雨，
 B ¡Perfecto! Hasta mañana.|太好了！明天见。
 ? B 今天为什么不能去？|要工作;下雨;生病了
 ? 如果下雨怎么办？|在家看电影;不看了;改天再看
+== 7|日期和问候
+G 说日期：Hoy es lunes, 3 de mayo
+! 日期的顺序是“星期、日、月”：lunes, 3 de mayo（5 月 3 日，星期一）。日和月中间用 de。数字用普通数字（tres、cuatro），只有“1 号”可以说 primero 或 uno。星期和月份不大写。“在星期一”用 el：el lunes trabajo；“每个星期一”用 los：los lunes trabajo。
+e Hoy es viernes, 12 de junio.|今天是 6 月 12 日，星期五。
+e Mi cumpleaños es en agosto.|我的生日在八月。
+e Los domingos no trabajo.|我每个星期天都不上班。
+f Hoy es 20 ____ marzo.|de;en;a|今天是 3 月 20 日。
+f ____ sábado voy al cine.|El;En;De|星期六我去看电影。
+o Mi hermana llega el martes. / El martes llega mi hermana.|我妹妹星期二到。
+G 哪国人：español、española
+! 国籍也跟着人变阴阳性。以 -o 结尾的变 -a：chino → china，mexicano → mexicana。以辅音结尾的加 -a：español → española，japonés → japonesa（重音符号去掉）。以 -e、-í 结尾的不变：estadounidense、marroquí。国籍不大写。
+e Mi profesora es española.|我的老师是西班牙人。
+e Pedro es mexicano y su mujer es francesa.|佩德罗是墨西哥人，他妻子是法国人。
+e Somos chinos.|我们是中国人。
+f Ana es ____.|colombiana;colombiano;colombianos|安娜是哥伦比亚人。
+f Mis amigas son ____.|inglesas;ingleses;inglés|我的（女）朋友们是英国人。
+o Mi amiga no es italiana.|我的朋友不是意大利人。
+G 你、您、你们：tú、usted、vosotros
+! 对朋友、家人用 tú，对不熟的人、长辈用 usted。usted 的动词和“他、她”一样：¿Cómo está usted?。很多个人时，西班牙用 vosotros（¿De dónde sois?），拉丁美洲用 ustedes（¿De dónde son?）。
+e ¿Cómo está usted?|您好吗？
+e ¿De dónde sois vosotros?|你们是哪里人？
+e ¿Ustedes son de México?|你们（诸位）是墨西哥人吗？
+f ¿Cómo ____ usted, señor López?|está;estás;estoy|洛佩斯先生，您好吗？
+f ¿Vosotros ____ españoles?|sois;son;somos|你们是西班牙人吗？
+o ¿De dónde es usted?|您是哪里人？
+D Encantado（很高兴认识你）
+A Buenos días. Soy Carlos. ¿Cómo se llama usted?|早上好。我是卡洛斯。您叫什么名字？
+B Buenos días. Me llamo Li Ming. Encantado.|早上好。我叫李明。很高兴认识您。
+A Encantado. ¿Es usted japonés?|很高兴认识您。您是日本人吗？
+B No, soy chino. ¿Y usted?|不是，我是中国人。您呢？
+A Yo soy argentino. ¡Hasta luego!|我是阿根廷人。回头见！
+? 他们什么时候见面？|早上;下午;晚上
+? 卡洛斯是哪国人？|阿根廷人;日本人;西班牙人
+D ¿Cuándo es tu cumpleaños?（你的生日是哪天？）
+A Ana, ¿cuándo es tu cumpleaños?|安娜，你的生日是哪天？
+B Es el sábado, el 15 de octubre.|是星期六，10 月 15 日。
+A ¡Este sábado! ¿Cuántos años tienes?|就是这个星期六！你多大了？
+B Veinte. ¿Vienes a mi casa?|二十岁。你来我家吗？
+A Vale, gracias. ¡Hasta el sábado!|好的，谢谢。星期六见！
+? 安娜的生日在几月？|十月;八月;十二月
+? 安娜多大？|二十岁;十五岁;三十岁
+== 8|介绍一个人
+G 我的、你的、我们的
+! mi、tu、su 只分单数和复数：mi amigo，mis amigos。nuestro（我们的）和 vuestro（你们的）还分阴阳性：nuestro hijo，nuestra hija，nuestros hijos。注意跟着后面的东西变，不是跟着人变。su 可以是“他的、她的、您的、他们的”。
+e Nuestra casa es pequeña.|我们的家很小。
+e Mis padres viven en Lima.|我父母住在利马。
+e ¿Cómo se llama su hija?|您的女儿叫什么？
+f ____ abuelos son de Madrid.|Mis;Mi;Me|我的祖父母是马德里人。
+f ____ profesora es muy simpática.|Nuestra;Nuestro;Nuestros|我们的老师很亲切。
+o Nuestros hijos son pequeños.|我们的孩子还小。
+G 长什么样、什么性格：es、tiene、lleva
+! 长相和性格用 ser：es alto（他高）、es simpática（她亲切）。头发、眼睛、胡子用 tener：tiene bigote（他有小胡子）。眼镜和衣服用 llevar：lleva gafas（他戴眼镜）。心情用 estar：está preocupado（他很担心）。
+e Mi primo es rubio y bajito.|我表弟金发，个子矮。
+e El camarero tiene bigote.|服务员有小胡子。
+e Mi abuela lleva gafas.|我奶奶戴眼镜。
+f Mi padre ____ gafas.|lleva;es;está|我爸爸戴眼镜。
+f Tu hermana ____ muy simpática.|es;está;tiene|你妹妹很亲切。
+o Mi prima es morena y simpática. / Mi prima es simpática y morena.|我表姐皮肤黑黑的，很亲切。
+G 一天的事：me acuesto、te acuestas
+! 自己做的事前面加 me、te、se、nos、os、se。有些动词中间的元音会变：acostarse → me acuesto，despertarse → me despierto，vestirse → me visto；但是“我们”不变：nos acostamos。empezar a + 动词 = 开始做：empiezo a trabajar。
+e Me despierto a las siete.|我七点醒。
+e Mi hijo se acuesta a las nueve.|我儿子九点睡觉。
+e Empiezo a trabajar a las ocho.|我八点开始上班。
+f ¿A qué hora ____ acuestas?|te;se;me|你几点睡觉？
+f Los domingos ____ despierto tarde.|me;te;se|星期天我醒得晚。
+o Me acuesto a las once. / A las once me acuesto.|我十一点睡觉。
+D Mi primo（我的表哥）
+A ¿Quién es ese chico rubio?|那个金发的男孩是谁？
+B Es mi primo Luis. Es muy simpático.|是我表哥路易斯。他很亲切。
+A ¿Está casado?|他结婚了吗？
+B No, está soltero. Es bombero.|没有，他单身。他是消防员。
+A ¿Y la señora que lleva gafas?|那位戴眼镜的女士呢？
+B Es su madre.|是他妈妈。
+? 路易斯做什么工作？|消防员;服务员;老师
+? 戴眼镜的是谁？|路易斯的妈妈;路易斯的妻子;路易斯的姐姐
+D Un día en el colegio（学校的一天）
+A ¿A qué hora empiezas las clases?|你几点开始上课？
+B A las nueve. Me despierto a las siete y desayuno en casa.|九点。我七点醒，在家吃早饭。
+A ¿Dónde almuerzas?|你在哪里吃午饭？
+B En el colegio, con mis amigos.|在学校，和朋友们一起。
+A ¿Y por la noche?|晚上呢？
+B Hago los deberes y me acuesto a las diez.|做作业，十点睡觉。
+? 他在哪里吃午饭？|在学校;在家;在餐厅
+? 他几点睡觉？|十点;九点;七点
+== 8|吃穿和城市
+G 点菜：de primero、de segundo、para beber
+! 西班牙的午饭常有两道菜：de primero（第一道）、de segundo（第二道）。para beber = 喝的。客气地说“我想要”可以用 quería 或 quiero … por favor。结账说 La cuenta, por favor。
+e De primero, una ensalada.|第一道菜要沙拉。
+e De segundo, quiero pollo con patatas.|第二道菜我要鸡肉配土豆。
+e Para beber, agua mineral.|喝的要矿泉水。
+f ____ beber, un café con leche.|Para;Por;De|喝的要一杯牛奶咖啡。
+f De ____, quiero la paella.|segundo;dos;medio|第二道菜我要海鲜饭。
+o De primero quiero una ensalada. / Quiero una ensalada de primero.|第一道菜我要沙拉。
+G 颜色跟着东西变
+! 以 -o 结尾的颜色有四种形式：rojo、roja、rojos、rojas。verde、azul 只分单复数：verdes、azules。rosa、naranja、violeta 常常不变。azul claro（浅蓝）、azul oscuro（深蓝）也不变。颜色放在东西后面。
+e Llevo una falda roja.|我穿着红裙子。
+e Quiero unos vaqueros azules.|我想要一条蓝色牛仔裤。
+e La camiseta es azul claro.|T 恤是浅蓝色的。
+f Busco una camisa ____.|blanca;blanco;blancos|我在找一件白衬衫。
+f Tus calcetines son ____.|verdes;verde;verda|你的袜子是绿色的。
+o Quiero un vestido negro.|我想要一条黑色连衣裙。
+G 把它买了：lo、la、los、las
+! 说过的东西不用再说一遍，用 lo（阳性）、la（阴性）、los、las 代替，放在变位的动词前面：¿Compras el vestido? — Sí, lo compro.（你买这条裙子吗？——买。）
+e Este jersey es barato. Lo compro.|这件毛衣便宜，我买了。
+e ¿Las botas? No las llevo hoy.|靴子？我今天没穿。
+e La nevera es vieja, pero la quiero.|冰箱旧了，但是我想要。
+f ¿El bolso? ____ tengo en casa.|Lo;La;Los|包？我放在家里了。
+f Me gustan estos pantalones. ____ compro.|Los;Las;Lo|我喜欢这条裤子，我买了。
+o Esta falda no la compro.|这条裙子我不买。
+D En la cafetería（在咖啡馆）
+A Buenas tardes. ¿Qué quieren?|下午好，你们要点什么？
+B Un bocadillo de jamón, por favor.|请来一个火腿三明治。
+A ¿Y para beber?|喝的呢？
+B Agua mineral. ¿Hay tarta?|矿泉水。有蛋糕吗？
+A No, hay fruta.|没有，有水果。
+B Pues una manzana. Tengo mucha hambre.|那来一个苹果吧。我很饿。
+? B 吃什么三明治？|火腿的;奶酪的;鸡肉的
+? 喝什么？|矿泉水;葡萄酒;牛奶咖啡
+D De compras（买衣服）
+A Hola, busco un jersey.|你好，我在找一件毛衣。
+B ¿De qué color?|什么颜色的？
+A Azul oscuro. ¿Cuánto cuesta este?|深蓝色。这件多少钱？
+B Treinta euros. ¿Qué talla usa usted?|三十欧元。您穿什么尺码？
+A La cuarenta.|四十码。
+B Aquí está.|给您。
+A Muy bien, lo compro.|很好，我买了。
+? A 想买什么？|毛衣;裙子;靴子
+? 多少钱？|三十欧元;四十欧元;十三欧元
+== 8|旅行和爱好
+G 在哪边：delante de、al lado de
+! 说位置用 estar + 位置词 + de：delante de（前面）、encima de（上面）、enfrente de（对面）、al lado de（旁边）。de + el 要合成 del：al lado del hotel。a + el 合成 al：voy al cine。
+e La panadería está al lado del banco.|面包店在银行旁边。
+e Mi casa está enfrente de la iglesia.|我家在教堂对面。
+e Vamos al concierto.|我们去音乐会。
+f La parada está delante ____ hotel.|del;de;al|车站在酒店前面。
+f El libro está ____ de la mesa.|encima;enfrente;fuera|书在桌子上面。
+o El hotel está al lado de la catedral.|酒店在大教堂旁边。
+G 必须和应该：tengo que、hay que
+! tener que + 动词原形 = 某人必须做：tengo que trabajar（我得工作）。hay que + 动词原形 = 大家都要做，不说是谁：hay que esperar（得等）。
+e Tengo que comprar los billetes.|我得买票。
+e En la piscina hay que ducharse.|在游泳池要先淋浴。
+e No tienes que venir hoy.|你今天不用来。
+f ____ que llamar al hotel.|Tengo;Hay;Estoy|我得给酒店打电话。
+f Para aprender, ____ que estudiar.|hay;está;es|要学会，就得学习。
+o Mañana tengo que trabajar. / Tengo que trabajar mañana.|明天我得工作。
+G 正在做：estoy comiendo
+! estar + 动词的 -ando / -iendo 形式 = 正在做。-ar 动词变 -ando：hablar → hablando；-er、-ir 动词变 -iendo：comer → comiendo，vivir → viviendo。有一个特别的：leer → leyendo。
+e Estoy escuchando música.|我在听音乐。
+e Los niños están jugando en la piscina.|孩子们在游泳池里玩。
+e ¿Qué estás haciendo?|你在做什么？
+f Mi padre está ____ la cena.|haciendo;hace;hacer|我爸爸在做晚饭。
+f ____ lloviendo.|Está;Es;Hace|正在下雨。
+o Mi hermano está leyendo un libro.|我弟弟在看书。
+D En el hotel（在酒店）
+A Buenas noches. Quiero una habitación doble, por favor.|晚上好，我要一间双人房。
+B ¿Para cuántas noches?|住几晚？
+A Para tres noches. ¿Hay piscina?|三晚。有游泳池吗？
+B Sí, está al lado del restaurante.|有，在餐厅旁边。
+A ¿Y dónde está el restaurante?|餐厅在哪里？
+B Todo recto y a la derecha.|直走，然后右转。
+? 他要什么房间？|双人房;单人房;有露台的房间
+? 游泳池在哪里？|餐厅旁边;教堂对面;酒店外面
+D ¿Qué estás haciendo?（你在做什么？）
+A Hola, Luis. ¿Qué estás haciendo?|喂，路易斯，你在做什么？
+B Estoy tocando la guitarra. ¿Y tú?|我在弹吉他。你呢？
+A Estoy en casa. ¿Quieres ir al concierto?|我在家。你想去音乐会吗？
+B ¿Cuándo es?|什么时候？
+A El sábado que viene, a las nueve.|下个星期六，九点。
+B No puedo. Tengo que ir a una fiesta de cumpleaños.|我去不了，我得去参加生日聚会。
+? 路易斯在做什么？|弹吉他;听音乐会;写作业
+? 他为什么不能去？|要去生日聚会;要工作;生病了
+== 7|感觉和问问题
+G 感觉：tengo frío、me duele
+! 很多感觉用 tener + 名词：tengo frío（我冷）、tengo sueño（我困）、tengo miedo（我怕）。“很”用 mucho / mucha：tengo mucho frío，tengo mucha prisa。“疼”是 doler，用法像 gustar：me duele la espalda（我背疼）、me duelen los ojos（我眼睛疼）。
+e Tengo mucho sueño.|我很困。
+e Me duele la cabeza.|我头疼。
+e ¿Te duelen los pies?|你脚疼吗？
+f ____ mucho calor.|Tengo;Soy;Estoy|我很热。
+f Me ____ la espalda.|duele;duelen;duelo|我背疼。
+o No tengo miedo.|我不害怕。
+G 听不懂怎么办
+! 听不懂时可以说：No entiendo.（我不懂。）Más despacio, por favor.（请慢一点。）¿Puedes repetir?（你能再说一遍吗？）问一个词怎么说：¿Cómo se dice “书” en español?。问意思：¿Qué significa “sello”?。
+e ¿Cómo se escribe tu nombre?|你的名字怎么写？
+e Más despacio, por favor.|请慢一点。
+e ¿Puede repetir, por favor?|您能再说一遍吗？
+f ¿Cómo se ____ en español?|dice;digo;decir|用西班牙语怎么说？
+f ¿Qué ____ esta palabra?|significa;escribe;repite|这个词是什么意思？
+o No entiendo esta palabra.|我不懂这个词。
+G 以前和以后：antes de、después de
+! antes de（……以前）和 después de（……以后）后面可以接名词，也可以直接接动词原形：antes de la clase（课前）、antes de comer（吃饭以前）。todos los días（每天）和 a veces（有时候）常放在句子开头或末尾。
+e Después de cenar, veo la televisión.|晚饭后我看电视。
+e Me ducho antes de salir.|我出门前洗澡。
+e A veces voy a pie.|我有时候走路去。
+f Me lavo antes ____ comer.|de;a;que|我吃饭前洗手洗脸。
+f Después de ____, leo un poco.|cenar;ceno;cena|吃完晚饭我看一会儿书。
+o Estudio después de cenar. / Después de cenar estudio.|我晚饭后学习。
+D ¿Estás bien?（你还好吗？）
+A Ana, ¿estás bien?|安娜，你还好吗？
+B No, estoy mal. Me duele la cabeza y tengo frío.|不好，我不舒服。我头疼，觉得冷。
+A ¿Quieres un té?|你想喝茶吗？
+B Sí, muchas gracias.|想，非常感谢。
+A Tienes que ir al médico.|你得去看医生。
+B Tienes razón. Voy esta tarde.|你说得对。我今天下午去。
+? 安娜怎么了？|头疼，觉得冷;背疼，很热;又饿又渴
+? 她什么时候去看医生？|今天下午;明天上午;今晚
+D Más despacio, por favor（请慢一点）
+A Perdón, ¿a qué hora sale el tren?|请问，火车几点开？
+B A las cinco y media, en punto.|五点半，准时。
+A No entiendo. Más despacio, por favor.|我没听懂。请慢一点。
+B A las cinco y media.|五点半。
+A Gracias. ¿Y qué significa “en punto”?|谢谢。“en punto”是什么意思？
+B Significa que no llega tarde.|意思是不会晚。
+A ¡Ah, qué bien! Muchas gracias.|啊，太好了！非常感谢。
+? 火车几点开？|五点半;五点;六点半
+? A 请 B 怎么样？|说慢一点;写下来;说英语

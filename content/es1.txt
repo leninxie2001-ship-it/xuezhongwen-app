@@ -388,7 +388,7 @@ acostarse|/akosˈtaɾse/|上床睡觉|Me acuesto a las once.|我十一点睡觉�
 despertarse|/despeɾˈtaɾse/|醒来|Me despierto temprano.|我醒得早。
 vestirse|/besˈtiɾse/|穿衣服|Me visto y salgo de casa.|我穿好衣服出门。
 volver|/bolˈβeɾ/|回来；回去|Vuelvo a casa a las seis.|我六点回家。
-empezar a|/empeˈθaɾ ˈa/|开始做|Empiezo a trabajar a las nueve.|我九点开始工作。
+empezar a|/empeˈθaɾ a/|开始做|Empiezo a trabajar a las nueve.|我九点开始工作。
 sentarse|/senˈtaɾse/|坐下|¿Puedo sentarme aquí?|我可以坐这里吗？
 #课堂上
 el ejercicio|/exeɾˈθiθjo/|练习|Hacemos el ejercicio dos.|我们做练习二。
@@ -581,7 +581,7 @@ pintar|/pinˈtaɾ/|画；刷漆|La niña pinta una casa.|小女孩在画房子�
 lavar|/laˈβaɾ/|洗|Lavo el coche los domingos.|我星期天洗车。
 casarse|/kaˈsaɾse/|结婚|Mi hermana se casa en mayo.|我姐姐五月结婚。
 tener que|/teˈneɾ ˈke/|必须|Tengo que estudiar hoy.|我今天得学习。
-ir a|/ˈiɾ ˈa/|将要|Mañana voy a comprar un libro.|明天我要买一本书。
+ir a|/ˈiɾ a/|将要|Mañana voy a comprar un libro.|明天我要买一本书。
 #身体的感觉
 tener frío|/teˈneɾ ˈfɾio/|觉得冷|Tengo frío, cierra la ventana.|我冷，关上窗户吧。
 tener calor|/teˈneɾ kaˈloɾ/|觉得热|Tengo calor, abre la ventana.|我热，打开窗户吧。
@@ -634,3 +634,27 @@ no importa|/ˈno imˈpoɾta/|没关系|No importa, tenemos tiempo.|没关系，�
 ¡qué rico!|/ˈke ˈriko/|真好吃！|¡Qué rico! Me encanta esta sopa.|真好吃！我太喜欢这个汤了。
 ¡buen provecho!|/ˈbwem pɾoˈβetʃo/|慢用！祝胃口好！|Aquí está la paella. ¡Buen provecho!|海鲜饭来了。请慢用！
 ¡socorro!|/soˈkoro/|救命！|¡Socorro! ¡Llamen a la policía!|救命！快报警！
+#小词
+sexto|/ˈseksto/|第六|Vivo en el sexto piso.|我住在六楼。
+séptimo|/ˈsepːtimo/|第七|Es el séptimo día.|这是第七天。
+octavo|/okˈtaβo/|第八|La oficina está en el octavo piso.|办公室在八楼。
+noveno|/noˈβeno/|第九|Hoy es el noveno día del viaje.|今天是旅行的第九天。
+décimo|/ˈdeθimo/|第十|Vive en el décimo piso.|他住在十楼。
+regular|/reɣuˈlaɾ/|一般；不好不坏|—¿Qué tal? —Regular.|——你好吗？——一般。
+lindo|/ˈlindo/|漂亮的（拉美）|¡Qué perro tan lindo!|多可爱的狗！
+acá|/aˈka/|这里（拉美）|Ven acá, por favor.|请过来这里。
+el comprador|/kompɾaˈðoɾ/|买家|El comprador paga en el banco.|买家在银行付款。
+#更多国家的人
+cubano|/kuˈβano/|古巴的；古巴人|Me gusta la música cubana.|我喜欢古巴音乐。
+marroquí|/maroˈki/|摩洛哥的；摩洛哥人|Mi vecino es marroquí.|我的邻居是摩洛哥人。
+peruano|/peɾuˈano/|秘鲁的；秘鲁人|La comida peruana es famosa.|秘鲁菜很有名。
+chileno|/tʃiˈleno/|智利的；智利人|Este vino es chileno.|这是智利葡萄酒。
+ecuatoriano|/ekwatoˈɾjano/|厄瓜多尔的；厄瓜多尔人|Mi profesora es ecuatoriana.|我的老师是厄瓜多尔人。
+venezolano|/beneθoˈlano/|委内瑞拉的；委内瑞拉人|Pedro es venezolano.|佩德罗是委内瑞拉人。
+suizo|/ˈswiθo/|瑞士的；瑞士人|Compro chocolate suizo.|我买瑞士巧克力。
+turco|/ˈtuɾko/|土耳其的；土耳其人|Hay un restaurante turco aquí.|这里有一家土耳其餐厅。
+griego|/ɡɾiˈeɣo/|希腊的；希腊人|La ensalada griega lleva queso.|希腊沙拉里有奶酪。
+portugués|/poɾtuˈɣes/|葡萄牙的；葡萄牙人；葡萄牙语|Mi abuelo es portugués.|我爷爷是葡萄牙人。
+canadiense|/kanaˈðjense/|加拿大的；加拿大人|Mi amiga es canadiense.|我的朋友是加拿大人。
+holandés|/olanˈdes/|荷兰的；荷兰人|Este queso es holandés.|这是荷兰奶酪。
+polaco|/poˈlako/|波兰的；波兰人|Mi compañero es polaco.|我的同事是波兰人。

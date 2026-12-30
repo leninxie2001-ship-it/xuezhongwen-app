@@ -845,7 +845,7 @@ acordarse|/akoɾˈðaɾse/|记得；想起|No me acuerdo de su nombre.|我想不
 preocuparse|/pɾeokuˈpaɾse/|担心|No te preocupes, todo va bien.|别担心，一切都好。
 acabar|/akaˈβaɾ/|结束；完成|La clase acaba a las dos.|课两点结束。
 acabar de|/akaˈβaɾ ˈðe/|刚刚（做完）|Acabo de llegar a casa.|我刚到家。
-volver a|/bolˈβeɾ ˈa/|再次（做）|Quiero volver a ver esa película.|我想再看一遍那部电影。
+volver a|/bolˈβeɾ a/|再次（做）|Quiero volver a ver esa película.|我想再看一遍那部电影。
 dejar de|/deˈxaɾ ˈðe/|停止（做）|Mi padre dejó de fumar.|我爸爸戒烟了。
 funcionar bien|/funθjoˈnaɾ ˈβjen/|运转正常|Mi móvil no funciona bien.|我的手机有点问题。
 #再多一些动词
@@ -875,3 +875,53 @@ imposible|/impoˈsiβle/|不可能的|Es imposible aparcar aquí.|在这里停�
 complicado|/kompliˈkaðo/|复杂的|El problema es complicado.|这个问题很复杂。
 abierto|/aˈβjeɾto/|开着的|El museo está abierto hasta las ocho.|博物馆开到八点。
 cerrado|/θeˈraðo/|关着的|La tienda está cerrada los domingos.|商店星期天关门。
+#衣服和首饰
+el maletín|/maleˈtin/|公文包|Lleva los papeles en un maletín.|他把文件放在公文包里。
+el gorro|/ˈɡoro/|（毛线）帽子|Ponte el gorro, hace frío.|戴上帽子，天冷。
+el sujetador|/suxetaˈðoɾ/|胸罩|Compró un sujetador blanco.|她买了一件白色胸罩。
+los calzoncillos|/kalθonˈθiʎos/|男内裤|Necesito calzoncillos nuevos.|我需要新内裤。
+las bragas|/ˈbɾaɣas/|女内裤|Las bragas están en el cajón.|内裤在抽屉里。
+el biquini|/biˈkini/|比基尼|Lleva un biquini rojo en la playa.|她在海滩穿红色比基尼。
+el estuche|/esˈtutʃe/|盒子；笔袋|Guarda las gafas en el estuche.|把眼镜放在盒子里。
+cepillarse|/θepiˈʎaɾse/|刷（牙、头发）|Me cepillo los dientes dos veces al día.|我每天刷两次牙。
+el carnicero|/kaɾniˈθeɾo/|肉店老板|El carnicero corta la carne.|肉店老板在切肉。
+#音乐和游戏
+el jazz|/dʒas/|爵士乐|Los jueves hay jazz en el bar.|酒吧星期四有爵士乐。
+el tango|/ˈtaŋɡo/|探戈|Aprendieron a bailar tango en Argentina.|他们在阿根廷学跳探戈。
+el pop|/pop/|流行音乐|Escucho pop español.|我听西班牙流行音乐。
+el ballet|/baˈʎet/|芭蕾|Mi hija estudia ballet.|我女儿学芭蕾。
+el zoo|/ˈθoo/|动物园|Ayer fuimos al zoo.|昨天我们去了动物园。
+el hobby|/ˈobβi/|爱好|Su hobby es la fotografía.|他的爱好是摄影。
+el parchís|/paɾˈtʃis/|飞行棋|Jugamos al parchís con los abuelos.|我们和爷爷奶奶玩飞行棋。
+la gira|/ˈxiɾa/|巡回演出|El grupo está de gira.|乐队正在巡演。
+el payaso|/paˈʝaso/|小丑|El payaso hace reír a los niños.|小丑逗孩子们笑。
+#喝的和花
+el ron|/ron/|朗姆酒|El ron de Cuba es famoso.|古巴的朗姆酒很有名。
+la ginebra|/xiˈneβɾa/|金酒|No bebo ginebra.|我不喝金酒。
+el champán|/tʃamˈpan/|香槟|Abrimos el champán a las doce.|我们十二点开了香槟。
+la caña|/ˈkaɲa/|小杯生啤|Dos cañas, por favor.|请来两杯生啤。
+la barra|/ˈbara/|吧台；长条面包|Tomamos un café en la barra.|我们在吧台喝咖啡。
+el frutero|/fɾuˈteɾo/|水果盘；水果商|Hay naranjas en el frutero.|水果盘里有橙子。
+la margarita|/maɾɣaˈɾita/|雏菊|Le regaló unas margaritas.|他送了她几朵雏菊。
+el clavel|/klaˈβel/|康乃馨|Compré claveles rojos.|我买了红色康乃馨。
+el tulipán|/tuliˈpan/|郁金香|Los tulipanes son de Holanda.|这些郁金香来自荷兰。
+#工作和学习
+la fotocopiadora|/fotokopjaˈðoɾa/|复印机|La fotocopiadora no funciona.|复印机坏了。
+la multinacional|/multinaθjoˈnal/|跨国公司|Trabaja en una multinacional.|他在跨国公司工作。
+el infinitivo|/imfiniˈtiβo/|动词原形|«Comer» es un infinitivo.|“Comer”是动词原形。
+el gerundio|/xeˈɾundjo/|副动词|Escribe el gerundio de «leer».|写出“leer”的副动词。
+el adjetivo|/aðxeˈtiβo/|形容词|«Alto» es un adjetivo.|“Alto”是形容词。
+la vocal|/boˈkal/|元音|El español tiene cinco vocales.|西班牙语有五个元音。
+la consonante|/konsoˈnante/|辅音|La «b» es una consonante.|“b”是辅音。
+probable|/pɾoˈβaβle/|很可能的|Es probable que llueva.|很可能会下雨。
+interesar|/inteɾeˈsaɾ/|使感兴趣|Me interesa la historia.|我对历史感兴趣。
+#生活和街上
+despedirse|/despeˈðiɾse/|告别|Se despidió de sus amigos.|他和朋友们告别了。
+quejarse|/keˈxaɾse/|抱怨|Siempre se queja del ruido.|他总是抱怨噪音。
+encontrarse con|/enkonˈtɾaɾse ˈkon/|遇见|Me encontré con Luis en el metro.|我在地铁里遇见了路易斯。
+secar|/seˈkaɾ/|弄干|Seca los platos, por favor.|请把盘子擦干。
+llenarse|/ʎeˈnaɾse/|充满；吃饱|El bar se llenó de gente.|酒吧里挤满了人。
+devolver dinero|/deβolˈβeɾ ðiˈneɾo/|退钱|En esta tienda no devuelven dinero.|这家店不退钱。
+la acampada|/akamˈpaða/|露营|Fuimos de acampada en agosto.|我们八月去露营。
+el chubasquero|/tʃuβasˈkeɾo/|雨衣|Lleva un chubasquero amarillo.|他穿着黄色雨衣。
+el mapa del metro|/ˈmapa ðel ˈmetɾo/|地铁图|Busco un mapa del metro.|我在找一张地铁图。

@@ -199,6 +199,27 @@ export function leaveRoom({ code, uid }: Seat, room: Room | null) {
   return (alone ? remove(ref(db, `rooms/${code}`)) : update(ref(db, `rooms/${code}/players/${uid}`), { here: false, left: true })).catch(() => {});
 }
 
+// The matched game that is running, so that it can go on after the page was closed or loaded again.
+const OPEN_KEY = 'xuezhongwen-pk-open';
+export type OpenGame = Seat & { n: number };
+export const keepOpen = (g: OpenGame) => { AsyncStorage.setItem(OPEN_KEY, JSON.stringify(g)).catch(() => {}); };
+export const dropOpen = () => { AsyncStorage.removeItem(OPEN_KEY).catch(() => {}); };
+export const loadOpen = async (): Promise<OpenGame | null> => { try { return JSON.parse((await AsyncStorage.getItem(OPEN_KEY)) ?? 'null'); } catch { return null; } };
+/** `on` = still running, `left` = it went on without me, `fair` = the other one had gone, `elsewhere` = open in another window. */
+export const stateOf = (g: OpenGame) => guarded((async (): Promise<'on' | 'left' | 'fair' | 'elsewhere'> => {
+  const { db } = connect();
+  for (let tries = 0; ; tries++) {
+    const r = (await get(ref(db, `rooms/${g.code}`))).val() as Room | null;
+    const mine = r?.players?.[g.uid];
+    if (!r || !mine || mine.left || r.game?.n !== g.n || r.game.i >= ROUNDS) return 'left';
+    const opp = oppOf(r, g.uid);
+    if (!opp || r.players[opp]?.left) return 'fair';
+    if (!mine.here) return 'on';
+    if (tries === 3) return 'elsewhere';
+    await new Promise((f) => setTimeout(f, 1000)); // the server may not have noticed yet that the old page is gone
+  }
+})());
+
 export const oppOf = (r: Room, uid: string) => (r.host === uid ? r.guest : r.host);
 export const ptsOf = (r: Room, n: number, uid: string | undefined): (number | undefined)[] =>
   Array.from({ length: ROUNDS }, (_, i) => (uid ? r.pts?.[n]?.[uid]?.[i] : undefined) ?? undefined);

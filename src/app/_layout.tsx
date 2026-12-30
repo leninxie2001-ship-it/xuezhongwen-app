@@ -7,6 +7,7 @@ import { InviteBanner } from '../components/InviteBanner';
 import { NewPiece } from '../components/NewPiece';
 import { AccountProvider } from '../lib/account';
 import { FriendsProvider } from '../lib/friends';
+import { finishMove, moving } from '../lib/move';
 import { StoreProvider } from '../lib/store';
 import { C } from '../lib/theme';
 import { useWide } from '../lib/wide';
@@ -29,6 +30,7 @@ function Column({ name, children }: { name: string; children: React.ReactNode })
 }
 
 export default function Root() {
+  useEffect(() => { if (moving) finishMove(); }, []);
   useEffect(() => {
     if (Platform.OS === 'web') return; // browsers have no alarm notifications
     // Opening the alarm notification goes straight to the quiz that stops it.
@@ -40,6 +42,7 @@ export default function Root() {
     return () => sub.remove();
   }, []);
 
+  if (moving) return null; // the page opens again in a moment
   return (
     <StoreProvider>
       <FriendsProvider>

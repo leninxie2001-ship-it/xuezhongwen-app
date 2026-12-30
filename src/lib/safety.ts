@@ -7,9 +7,9 @@ import { connect, guarded, signIn } from './room';
 // Names, clues and guesses are written by players, so the app filters them and lets people report and block.
 
 /** Privacy policy and rules, from public/privacy.html. Change this if the page lives somewhere else. */
-export const PRIVACY_URL = 'https://xuezhongwen-app.web.app/privacy.html';
+export const PRIVACY_URL = 'https://aprendoso.web.app/privacy.html';
+export const CONSENT_URL = 'https://aprendoso.web.app/consent.html'; // the form a parent signs
 export const LICENSES_URL = PRIVACY_URL.replace('privacy.html', 'licenses.txt');
-export const CONSENT_URL = 'https://xuezhongwen-app.web.app/consent.html'; // the form a parent signs
 
 const HIDDEN = '•••';
 // Whole words in English and Spanish, so that ordinary words that contain them are left alone.

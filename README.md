@@ -145,6 +145,15 @@ phone and computer use the same Expo account, so it does not work for sharing wi
 In a browser window 900 px or wider the app uses a computer layout (`src/lib/wide.ts`): menu at the side, lessons in two
 columns, and lessons, games and forms in a centred column. Phones and the installed app keep the phone layout.
 
+### The address
+
+The browser version is at https://aprendoso.web.app. The old address, https://xuezhongwen-app.web.app, only has
+`server/moved/index.html`: it opens the same page at the new address and hands over what the browser had saved (progress, friend
+code, sign-in), which `src/lib/move.ts` takes in once. Never publish the app to the old address again, and keep that page online:
+whoever has not come back yet still has their progress there. `server/firebase.json` publishes both. The Google sign-in window
+and the links in account emails still use xuezhongwen-app.firebaseapp.com. A new address has to be added to the authorised
+domains of Firebase Authentication, or Google sign-in is refused there.
+
 ## Friends and live PK
 
 The Friends tab ranks you and your friends by XP earned since Monday. Each phone publishes its own weekly XP in its
@@ -160,7 +169,9 @@ anonymously, so without an account (next section) reinstalling the app means a n
 Friends > Find an opponent needs no friend (`src/lib/match.ts`). Everyone who is looking opens a room and lists it in `match/{uid}`; the
 one who came later joins the other. The score (`pkScore`) is made of the finished words of the open course and the share of PKs won
 since matching exists. It must be within 100 points at first, 250 after 8 seconds, and after 18 seconds anyone with a finished
-lesson in common will do. After 90 seconds without anybody it stops. Accounts of children cannot use it, also when a parent agreed: the
+lesson in common will do. After 90 seconds without anybody it stops. Leaving a matched game in the middle is a loss and costs 30 points
+(`leftGame`), given back by a game played to the end; two within half an hour mean a pause of 3 minutes, more of them 10. A lost
+connection is not leaving: the game goes on, and a closed page returns to it when the app opens again before the last question. Accounts of children cannot use it, also when a parent agreed: the
 consent form does not mention strangers. Publish `server/database.rules.json` before the app.
 
 1. In the [Firebase console](https://console.firebase.google.com), create a project and add a **Web app** to it.

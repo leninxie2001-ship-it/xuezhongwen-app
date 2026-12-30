@@ -66,15 +66,18 @@ export const title = (a: string[], lang: Lang) => (a.length > 1 && lang !== 'zh'
 /** A sentence as it is written: Chinese without the spaces between words. */
 export const show = (c: Course, s: string) => (c === 'zh' ? s.replace(/ /g, '') : s);
 
-const MARKS: Record<string, string> = { '。': '.', '，': ',', '？': '?', '！': '!', '、': ',', '：': ':', '…': '…' };
-const NAMES: Record<string, string> = { 大卫: 'Dàwèi', 安娜: 'Ānnà', 李明: 'Lǐ Míng' };
+const MARKS: Record<string, string> = { '。': '.', '，': ',', '？': '?', '！': '!', '、': ',', '：': ':', '…': '…', '……': '…', '；': ';' };
+const NAMES: Record<string, string> = { 大卫: 'Dàwèi', 安娜: 'Ānnà', 李明: 'Lǐ Míng', 小王: 'Xiǎo Wáng', 小李: 'Xiǎo Lǐ' };
 /** Words the lessons use that the syllabus does not list by themselves. */
-const EXTRA: Record<string, string> = { 没: 'méi', 话: 'huà', 北京: 'Běijīng', 上海: 'Shànghǎi', 王: 'Wáng' };
+const EXTRA: Record<string, string> = { 没: 'méi', 话: 'huà', 北京: 'Běijīng', 英语: 'Yīngyǔ', 小猫: 'xiǎomāo', 小狗: 'xiǎogǒu', 您好: 'nín hǎo',
+  瓶: 'píng', 杯: 'bēi', 盒: 'hé', 人们: 'rénmen', 年轻人: 'niánqīngrén', 来说: 'láishuō', 长大: 'zhǎngdà', 还给: 'huángěi', 分之: 'fēn zhī', 百分之: 'bǎi fēn zhī',
+  来不了: 'lái bùliǎo', 去不了: 'qù bùliǎo', 吃不了: 'chī bùliǎo', 拿不了: 'ná bùliǎo', 受得了: 'shòu déliǎo', 走过: 'zǒuguò', 回到: 'huídào', 想家: 'xiǎng jiā', 钱包: 'qiánbāo',
+  抽烟: 'chōuyān', 班长: 'bānzhǎng', 上海: 'Shànghǎi', 王: 'Wáng' };
 const fourthTone = (w: string) => /^[^aeiouüāáǎēéěīíǐōóǒūúǔǖǘǚ]*[aeiouü]*[àèìòùǜ]/.test(BY[w]?.p ?? '');
 /** 一 before a measure word: yí or yì. */
 export const oneBefore = (next: string) => (next === '个' || fourthTone(next) ? 'yí' : 'yì');
 /** Words that make a 一 before them change its tone. */
-const UNITS_OF = [...'个件本口百千块些次条位间名只家包万天年张双层封页辆节所段头句碗盘遍声场顿趟棵台幅盒杯群朵颗匹架支根批副串滴枝扇番份种把边'];
+const UNITS_OF = [...'个件本口百千块些次条位间名只家包万天年张双层封页辆节所段头句碗盘遍声场顿趟棵台幅盒杯群朵颗匹架支根批副串滴枝扇番份种把边瓶座首', '方面'];
 const TWICE = '看听说走问写想试找等坐尝谈聊读用玩';
 /** 不 and 一 change their tone before other words. Not in dates and numbers like 一号, 十一 and 第一次. */
 function spoken(w: string, next = '', prev = '') {
@@ -82,6 +85,8 @@ function spoken(w: string, next = '', prev = '') {
   if (w === '一' && prev && prev === next) return 'yi'; // 看一看
   // 看看: the second time without a tone.
   if (prev && (w === prev) && TWICE.includes(w)) return (BY[w]?.p ?? '').normalize('NFD').replace(/[\u0300\u0301\u0304\u030c]/g, '').normalize('NFC');
+  // 只 is zhī after a number or 这, and zhǐ (only) elsewhere.
+  if (w === '只' && prev && !'一两二三四五六七八九十几这那每半哪'.includes(prev)) return 'zhǐ';
   if (w === '不' && fourth) return 'bú';
   if (w === '一' && prev !== '第' && prev !== '十' && UNITS_OF.includes(next)) return oneBefore(next);
   return undefined;
@@ -91,13 +96,15 @@ export const wordPinyin = (w: string, next?: string, prev?: string) => spoken(w,
 export const isName = (w: string) => !!NAMES[w];
 /** Pinyin from the word list. */
 export function pinyin(s: string) {
-  let out = '', cap = true;
+  let out = '', cap = true, open = false; // open: right after an opening quotation mark, so no space
   const words = s.split(' ');
   for (const [i, w] of words.entries()) {
+    if (w === '“' || w === '《') { out += (out ? ' ' : '') + (w === '“' ? '“' : '«'); open = true; if (w === '“') cap = true; continue; }
+    if (w === '”' || w === '》') { out += w === '”' ? '”' : '»'; continue; }
     if (MARKS[w]) { out += MARKS[w]; if ('。？！'.includes(w)) cap = true; continue; }
     const p = wordPinyin(w, words[i + 1], words[i - 1]) || w;
-    out += (out ? ' ' : '') + (cap ? p[0].toUpperCase() + p.slice(1) : p);
-    cap = false;
+    out += (out && !open ? ' ' : '') + (cap ? p[0].toUpperCase() + p.slice(1) : p);
+    cap = open = false;
   }
   return out;
 }

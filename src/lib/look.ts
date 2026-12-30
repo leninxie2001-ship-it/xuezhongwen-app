@@ -223,7 +223,7 @@ const zh: Texts = {
     lessons: `学完 ${n} 课`, words: `在课里学 ${n} 个词`, streak: `连续学习 ${n} 天`, xp: `得到 ${n} XP`,
     stages: `通过 ${n} 次阶段测试`, levels: '通过一次等级测试', kept: `复习时有 ${n} 个词连续答对 3 次`, mock: `模拟考试得 ${n}%`,
     pk: `PK 赢 ${n} 场`, quiz: `抢答赢 ${n} 场`, draw: `你画我猜赢 ${n} 场（3 人以上）`, run: `你画我猜连续赢 ${n} 场（3 人以上）`,
-    tier: `通过 ${TIER[n - 1].replace('IELTS', '雅思')}${n < TIER.length ? ' 或更高的考试' : ' 的考试'}`, title: kind === 'title' ? `${hasTest(of) ? `通过 ${titleText(of, 'zh')} 等级测试，或模拟考试达到目标分` : `${titleText(of, 'zh')} 模拟考试达到目标分`}` : '', fest: kind === 'fest' ? `${FESTS[of as Look['frame']]![0].slice(0, 4)} 年${festDays(of, 'zh-CN').join('到')}打开 app` : '',
+    tier: kind === 'tier' ? `通过 ${TIER[n - 1].replace('IELTS', '雅思')}${n < TIER.length ? ' 或更高的考试' : ' 的考试'}` : '', title: kind === 'title' ? `${hasTest(of) ? `通过 ${titleText(of, 'zh')} 等级测试，或模拟考试达到目标分` : `${titleText(of, 'zh')} 模拟考试达到目标分`}` : '', fest: kind === 'fest' ? `${FESTS[of as Look['frame']]![0].slice(0, 4)} 年${festDays(of, 'zh-CN').join('到')}打开 app` : '',
   })[kind],
   now, got: (n, all) => `已得到 ${n} / ${all}`, fresh: (n) => `你的熊得到了 ${n} 件新装扮！`, see: '去试试',
 };

@@ -1,0 +1,96 @@
+import { onDisconnect, onValue, ref, remove, runTransaction, serverTimestamp, set, update } from 'firebase/database';
+import { contentPrint, ROUNDS, sharedUnits, unitCount, wordCount, wordsOf } from './duel';
+import type { PkRecord } from './look';
+import { connect, createRoom, guarded, joinRoom, Me, RoomError, roomError, Seat, serverNow, setReady } from './room';
+
+// PK against someone who is not a friend. Everyone who is looking for an opponent opens a room and lists it:
+//   match/{uid} = { room, units, score, print, at }
+// The one who came later closes the own room and joins the other. Rules: server/database.rules.json.
+
+export const MATCH_MS = 90_000;
+/** How far apart two scores may be, by how long the other one has been waiting. */
+const reach = (ms: number) => (ms < 8_000 ? 100 : ms < 18_000 ? 250 : Infinity);
+
+/** Skill for finding an even match: finished words of the open course (0 to about 1000) and share of PKs won (0 to 400, 200 without any). */
+export const pkScore = (units: string, r: PkRecord = { n: 0, w: 0 }) =>
+  Math.round(100 * Math.log2(1 + wordsOf(units) / 10) + (400 * (r.w + 2)) / (r.n + 4));
+/** With too few finished words there is nothing to ask. */
+export const canMatch = (units: string) => unitCount(units) > 0 && wordsOf(units) >= ROUNDS;
+
+type Entry = { room: string; units: string; score: number; print: number; at: number };
+
+/** Looks for an opponent until it finds one, gives up after MATCH_MS or is stopped. `onEnd` is called once, and never after stopping. */
+export function findRival(who: Me, uid: string, score: number, isBlocked: (uid: string) => boolean, onEnd: (r: Seat | 'nobody' | RoomError) => void) {
+  const { db } = connect();
+  const mine = ref(db, `match/${uid}`);
+  const tried = new Set<string>();
+  let own: Seat | null = null, list: Record<string, Entry> = {};
+  let over = false, working = true, offGuest = () => {};
+
+  const finish = () => { over = true; clearTimeout(late); clearInterval(tick); offList(); offGuest(); };
+  const end = (r: Seat | 'nobody' | RoomError) => { if (!over) { finish(); onEnd(r); } };
+  const roomRef = (code: string) => ref(db, `rooms/${code}`);
+
+  /** Takes my room off the list. False when someone has just come in: then that is my opponent. */
+  const close = async (room: Seat) => {
+    await remove(mine).catch(() => {});
+    const r = await guarded(runTransaction(roomRef(room.code), (x) => (x === null ? null : x.guest ? undefined : null), { applyLocally: false }));
+    return r.committed;
+  };
+  const turnAway = (room: Seat) => update(ref(db, `rooms/${room.code}/players/${uid}`), { here: false, left: true }).catch(() => {});
+  const clear = async (room: Seat) => { if (!(await close(room).catch(() => true))) await turnAway(room); };
+
+  const open = async () => {
+    let taken = false; // someone came in
+    const room = await createRoom(who);
+    if (over) { clear(room); return; }
+    await setReady(room, 1); // the game starts as soon as someone comes in
+    await guarded(Promise.all([onDisconnect(mine).remove(), onDisconnect(roomRef(room.code)).remove()]));
+    offGuest = onValue(ref(db, `rooms/${room.code}/guest`), async (v) => {
+      if (!v.exists() || over || taken) return;
+      taken = true;
+      offGuest(); own = null; working = true;
+      await Promise.all([remove(mine), onDisconnect(mine).cancel(), onDisconnect(roomRef(room.code)).cancel()]).catch(() => {});
+      if (over || isBlocked(v.val())) { await turnAway(room); if (!over) await again(); return; }
+      end(room);
+    }, () => {});
+    await guarded(set(mine, { room: room.code, units: who.units, score, print: contentPrint(), at: serverTimestamp() }));
+    if (taken) { remove(mine).catch(() => {}); return; }
+    if (over) { clear(room); return; }
+    own = room;
+    working = false;
+    step();
+  };
+  const again = () => open().catch((e) => end(roomError(e)));
+
+  const step = async () => {
+    const me = list[uid], room = own;
+    if (over || working || !room || me?.room !== room.code) return;
+    const now = serverNow();
+    const first = Object.entries(list).filter(([id, e]) => id !== uid && !tried.has(e.room) && !isBlocked(id) && e.print === me.print
+      && now - e.at < MATCH_MS + 10_000 && (e.at < me.at || (e.at === me.at && id < uid))
+      && Math.abs(e.score - score) <= reach(now - e.at) && wordCount(sharedUnits(e.units, who.units)) >= ROUNDS)
+      .map(([, e]) => e).sort((a, b) => Math.abs(a.score - score) - Math.abs(b.score - score) || a.at - b.at)[0];
+    if (!first) return;
+    working = true;
+    tried.add(first.room);
+    try {
+      if (!(await close(room))) return; // the guest listener goes on
+    } catch (e) { end(roomError(e)); return; }
+    offGuest(); own = null;
+    await onDisconnect(roomRef(room.code)).cancel().catch(() => {});
+    if (over) return;
+    try {
+      const seat = await joinRoom(first.room, who);
+      if (over) { update(ref(db, `rooms/${seat.code}/players/${uid}`), { here: false, left: true }).catch(() => {}); return; }
+      await setReady(seat, 1);
+      end(seat);
+    } catch { if (!over) await again(); } // someone else was faster
+  };
+
+  const offList = onValue(ref(db, 'match'), (v) => { list = v.val() ?? {}; step(); }, () => end('offline'));
+  const tick = setInterval(step, 2000); // the longer the wait, the wider the choice
+  const late = setTimeout(() => { const room = own; end('nobody'); if (room) clear(room); }, MATCH_MS);
+  again();
+  return () => { if (over) return; const room = own; finish(); if (room) clear(room); };
+}

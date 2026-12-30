@@ -8,9 +8,11 @@ import { SocialGate } from '../components/AgeGate';
 import { NextPiece } from '../components/NewPiece';
 import { AddFriendPanel, NamePanel } from '../components/FriendPanels';
 import { LIMIT, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
+import { useAccount } from '../lib/account';
 import { canPlay, PkSeat, useFriends } from '../lib/friends';
 import { FIRST_LOOK } from '../lib/look';
 import { addWin, leaveRoom, oppOf, pkConfigured, ptsOf, Room, setReady, startGame, sum, watchRoom } from '../lib/room';
+import { block, mask, report } from '../lib/safety';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
@@ -21,20 +23,42 @@ const Close = ({ onPress, label }: { onPress: () => void; label: string }) => (
 );
 
 export default function DuelScreen() {
-  const { seat, leave } = useFriends();
+  const { seat, leave, matching, stopMatch, clearNotice } = useFriends();
+  useEffect(() => () => { stopMatch(); clearNotice(); }, []);
   return (
     <SafeAreaView style={S.screen}>
-      {seat ? <RoomView key={seat.code} seat={seat} onExit={() => leave(seat.code)} /> : <SocialGate close><Lobby /></SocialGate>}
+      {seat ? <RoomView key={seat.code} seat={seat} onExit={() => leave(seat.code)} /> : <SocialGate close>{matching ? <Searching /> : <Lobby />}</SocialGate>}
     </SafeAreaView>
+  );
+}
+
+/** Looking for an opponent. Leaving the screen stops it. */
+function Searching() {
+  const { s, t } = useStore();
+  const { stopMatch, score } = useFriends();
+  const [sec, setSec] = useState(0);
+  useEffect(() => { const from = Date.now(), id = setInterval(() => setSec(Math.floor((Date.now() - from) / 1000)), 500); return () => clearInterval(id); }, []);
+  useEffect(() => {
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => { stopMatch(); return true; });
+    return () => sub.remove();
+  }, []);
+  return (
+    <View style={[S.pad, { flex: 1, justifyContent: 'center', alignItems: 'center' }]}>
+      <Face look={s.look || FIRST_LOOK} name={t.you} id="me" size={120} />
+      <Text style={[S.h2, { textAlign: 'center', marginTop: 16 }]} accessibilityLiveRegion="polite">{t.mtLook}</Text>
+      <Text style={[S.sub, { textAlign: 'center' }]}>{t.mtScore(score)} · {sec} s</Text>
+      <Text style={[S.sub, { textAlign: 'center' }]}>{t.mtLookS}</Text>
+      <Pressable style={[S.btn, S.ghost, { marginTop: 16, alignSelf: 'stretch' }]} accessibilityRole="button" onPress={stopMatch}><Text style={S.ghostT}>{t.pkCancel}</Text></Pressable>
+    </View>
   );
 }
 
 /** Friends, who is online, and the invite button. */
 function Lobby() {
   const { t } = useStore();
-  const { me, friends, notice, busy, clearNotice, removeFriend, sendInvite } = useFriends();
+  const { me, friends, notice, busy, removeFriend, sendInvite, startMatch, score } = useFriends();
+  const { kid } = useAccount();
   const [open, setOpen] = useState(''); // friend whose row is unfolded
-  useEffect(() => clearNotice, []);
 
   return (
     <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
@@ -45,6 +69,13 @@ function Lobby() {
         {!pkConfigured && <View style={[S.note, { marginTop: 0, marginBottom: 14 }]}><Text style={S.noteT}>{t.pkNoServer}</Text></View>}
         {!!notice && <View style={[S.note, { marginTop: 0, marginBottom: 14 }]} accessibilityLiveRegion="polite"><Text style={[S.noteT, { color: C.ink }]}>{notice}</Text></View>}
 
+        {me && !kid && (
+          <View style={[S.panel, { borderColor: C.red }]}>
+            <Text style={st.label}>{t.mtGo}</Text>
+            <Text style={S.sub}>{t.mtHow} {t.mtScore(score)}.</Text>
+            <Pressable style={[S.btn, busy && st.off]} disabled={busy} accessibilityRole="button" onPress={startMatch}><Text style={S.btnT}>{t.mtStart}</Text></Pressable>
+          </View>
+        )}
         {me && (
           <View style={S.panel}>
             <Text style={st.label}>{t.friends}</Text>
@@ -88,7 +119,8 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   const gain = useRef({ n: 0, xp: 0 });
 
   useEffect(() => {
-    const stop = watchRoom(seat, (r) => {
+    const stop = watchRoom(seat, (raw) => {
+      const r = raw?.players ? { ...raw, players: Object.fromEntries(Object.entries(raw.players).map(([u, p]) => [u, { ...p, name: mask(p.name ?? '') }])) } : raw;
       if (r?.players?.[seat.uid]) { last.current = r; setRoom(r); }
       else if (last.current) onExit(); // the room is gone
     }, setOnline);
@@ -117,6 +149,18 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   const finished = !!game && (over ? doneN >= game.n || !!opp?.left : !!opp?.left);
   const won = finished && ((!!opp?.left && !over) || diff > 0); // leaving in the middle gives the game away
   useEffect(() => { if (won && room && game) addWin(seat, room, game.n).then((pk) => set((x) => ({ ...x, games: { ...x.games, pk: Math.max(pk, x.games.pk) } }))); }, [won, game?.n]);
+
+  // For matching: a game counts from its start, so leaving in the middle is a loss.
+  const counted = useRef({ n: 0, done: false });
+  const tied = finished && !won && diff === 0;
+  const rec = (n: number, w: number) => set((x) => ({ ...x, games: { ...x.games, rec: { n: (x.games.rec?.n ?? 0) + n, w: (x.games.rec?.w ?? 0) + w } } }));
+  useEffect(() => {
+    if (!game) return;
+    if (counted.current.n !== game.n) { counted.current = { n: game.n, done: false }; rec(1, 0); }
+    if (finished && !counted.current.done) { counted.current.done = true; if (won || tied) rec(0, won ? 1 : 0.5); }
+  }, [game?.n, finished]);
+  const [told, setTold] = useState(false);
+  const tellOn = () => { if (oppId && opp) { report(oppId, opp.name); block(oppId); setTold(true); onExit(); } };
 
   if (!room) return <View style={S.pad}><Close onPress={onExit} label={t.pkQuit} /><Text style={S.sub}>{t.pkConnecting}</Text></View>;
 
@@ -173,6 +217,7 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
           {readyBtn(t.pkAgain)}
         </>)}
         <Pressable style={[S.btn, S.ghost, { marginTop: 10 }]} accessibilityRole="button" onPress={onExit}><Text style={S.ghostT}>{t.pkQuit}</Text></Pressable>
+        {seat.rival && opp && <Pressable style={st.report} disabled={told} accessibilityRole="button" onPress={tellOn}><Text style={{ color: C.mute, fontWeight: '700' }}>{t.sfOne}</Text></Pressable>}
       </ScrollView>
     );
   }
@@ -181,7 +226,7 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   return (
     <View style={[S.pad, { flex: 1, justifyContent: 'center', alignItems: 'center' }]}>
       <Text style={st.mark}>战</Text>
-      <Text style={[S.h2, { textAlign: 'center' }]}>{opp ? t.pkSoon : t.pkWaitAccept(seat.to?.name ?? '')}</Text>
+      <Text style={[S.h2, { textAlign: 'center' }]}>{opp ? t.pkSoon : seat.rival ? t.pkConnecting : t.pkWaitAccept(seat.to?.name ?? '')}</Text>
       {!online && <Text style={S.sub}>{t.pkOffline}</Text>}
       {(!opp || opp.left || !enough) && (<>
         {opp && <Text style={[S.sub, { textAlign: 'center' }]}>{opp.left ? t.pkLeft(opp.name) : t.pkNoCommon}</Text>}
@@ -200,5 +245,6 @@ const st = StyleSheet.create({
   total: { fontSize: 38, fontWeight: '900', color: C.ink },
   dots: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 4, marginTop: 10 },
   dot: { width: 9, height: 9, borderRadius: 5 },
+  report: { minHeight: 44, alignItems: 'center', justifyContent: 'center', marginTop: 8 },
   item: { flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 60 },
 });

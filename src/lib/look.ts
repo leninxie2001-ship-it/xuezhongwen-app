@@ -29,7 +29,9 @@ export const FIRST_LOOK = packLook(readLook());
 
 /** Games won, and `run`: draw and guess games won in a row. */
 export type Won = 'pk' | 'quiz' | 'draw' | 'run';
-export type Games = Record<Won, number> & { seen: Partial<Record<'quiz' | 'draw', string>> }; // seen = the last game counted
+/** PKs played, and those won; a tie is half a win. Counted since matching exists, so older wins are only in `pk`. */
+export type PkRecord = { n: number; w: number };
+export type Games = Record<Won, number> & { seen: Partial<Record<'quiz' | 'draw', string>>; rec?: PkRecord }; // seen = the last game counted
 export const NO_GAMES: Games = { pk: 0, quiz: 0, draw: 0, run: 0, seen: {} };
 type Kind = 'lessons' | 'words' | 'streak' | 'stages' | 'levels' | 'kept' | 'mock' | 'xp' | Won;
 export type Goal = { kind: Kind; need: number };
@@ -73,7 +75,7 @@ export function played(g: Games, kind: 'quiz' | 'draw', id: string, won: boolean
   if (kind === 'draw') n.run = won ? g.run + 1 : 0;
   return n;
 }
-export const mergeGames = (a: Games, b: Games): Games => ({ pk: Math.max(a.pk, b.pk), quiz: Math.max(a.quiz, b.quiz), draw: Math.max(a.draw, b.draw), run: Math.max(a.run, b.run), seen: { ...a.seen, ...b.seen } });
+export const mergeGames = (a: Games, b: Games): Games => ({ pk: Math.max(a.pk, b.pk), quiz: Math.max(a.quiz, b.quiz), draw: Math.max(a.draw, b.draw), run: Math.max(a.run, b.run), seen: { ...a.seen, ...b.seen }, rec: (b.rec?.n ?? 0) > (a.rec?.n ?? 0) ? b.rec : a.rec ?? { n: 0, w: 0 } });
 /** The nearest piece of these kinds that is still to be earned. */
 export const nextPiece = (kinds: Won[], games: Games, got: string[]) => Object.keys(GOALS)
   .filter((id) => !got.includes(id) && (kinds as string[]).includes(GOALS[id].kind)).map((id) => ({ id, goal: GOALS[id], have: games[GOALS[id].kind as Won] }))

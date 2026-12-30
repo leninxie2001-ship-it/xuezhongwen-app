@@ -1,11 +1,12 @@
 import { router } from 'expo-router';
 import { BottomTabBar, type BottomTabBarProps, Tabs } from 'expo-router/js-tabs';
 import { useEffect, useState } from 'react';
-import { ColorValue, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar } from '../../components/Avatar';
 import { Bear } from '../../components/Bear';
 import { CourseSheet, TITLE } from '../../components/CourseSheet';
+import { Icon, type IconName } from '../../components/Icon';
 import { LangSwitch } from '../../components/LangSwitch';
 import { StreakSheet } from '../../components/StreakSheet';
 import { Welcome } from '../../components/Welcome';
@@ -98,7 +99,7 @@ const sd = StyleSheet.create({
 // Five places at the bottom. Speaking opens from Learn and the alarm from my page; both need the installed app, so browsers do not show them.
 const EXTRA = ['speak', 'alarm'];
 
-const icon = (ch: string) => ({ color }: { color: ColorValue }) => <Text style={{ fontSize: 20, color }}>{ch}</Text>;
+const icon = (name: IconName) => ({ focused }: { focused: boolean }) => <Icon name={name} size={28} pale={!focused} />;
 
 export default function TabsLayout() {
   const { s, t, ready, set } = useStore();
@@ -113,11 +114,11 @@ export default function TabsLayout() {
     <Tabs tabBar={(p) => (wide ? <Side {...p} /> : <BottomTabBar {...p} />)}
       screenOptions={{ headerShown: !wide, tabBarPosition: wide ? 'left' : 'bottom', header: () => <Header />, tabBarActiveTintColor: C.red, tabBarInactiveTintColor: C.mute, tabBarLabelStyle: { fontWeight: '600' },
         ...(Platform.OS === 'web' && { tabBarStyle: { height: 60 + bottom } }) }}>
-      <Tabs.Screen name="index" options={{ title: t.learn, tabBarIcon: icon('学') }} />
-      <Tabs.Screen name="review" options={{ title: t.review, tabBarIcon: icon('复') }} />
-      <Tabs.Screen name="games" options={{ title: t.games, tabBarIcon: icon('玩') }} />
-      <Tabs.Screen name="friends" options={{ title: t.friends, tabBarIcon: icon('友') }} />
-      <Tabs.Screen name="me" options={{ title: t.meTab, tabBarIcon: icon('我'), headerShown: false }} />
+      <Tabs.Screen name="index" options={{ title: t.learn, tabBarIcon: icon('learn') }} />
+      <Tabs.Screen name="review" options={{ title: t.review, tabBarIcon: icon('review') }} />
+      <Tabs.Screen name="games" options={{ title: t.games, tabBarIcon: icon('games') }} />
+      <Tabs.Screen name="friends" options={{ title: t.friends, tabBarIcon: icon('friends') }} />
+      <Tabs.Screen name="me" options={{ title: t.meTab, tabBarIcon: ({ focused }) => <View style={!focused && { opacity: 0.55 }}><Avatar look={readLook(s.look)} size={28} /></View>, headerShown: false }} />
       <Tabs.Screen name="speak" options={{ href: null, title: t.speak }} />
       <Tabs.Screen name="alarm" options={{ href: null, title: t.alarm }} />
     </Tabs>

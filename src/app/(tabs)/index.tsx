@@ -1,5 +1,6 @@
 import { router } from 'expo-router';
 import { FlatList, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Icon } from '../../components/Icon';
 import { MockEntry } from '../../components/MockEntry';
 import { StoryEntry } from '../../components/StoryEntry';
 import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
@@ -71,7 +72,7 @@ export default function Learn() {
   const actions = (<>
       {left > 0 && (
         <Pressable style={st.rev} accessibilityRole="button" onPress={() => router.navigate('/review')}>
-          <Text style={st.revHz}>复</Text>
+          <Icon name="review" size={40} />
           <View style={{ flex: 1 }}>
             <Text style={st.nt}>{t.homeRev}</Text>
             <Text style={st.nd}>{t.homeRevS(due.words.length, due.asks.length)}</Text>
@@ -82,7 +83,7 @@ export default function Learn() {
       {next && (
         <View style={st.next}>
           <View style={st.nextTop}>
-            <Text style={[st.nextHz, (c !== 'zh' || !nextU) && { fontSize: 32 }]}>{!nextU ? GLYPH[next.step!] : c === 'zh' ? nextU.words[0].h.slice(0, 1) : levelName(c, lv)}</Text>
+            {!nextU ? <Icon name={STEP_ICON[next.step!]} size={60} /> : <Text style={[st.nextHz, c !== 'zh' && { fontSize: 32 }]}>{c === 'zh' ? nextU.words[0].h.slice(0, 1) : levelName(c, lv)}</Text>}
             <View style={{ flex: 1 }}>
               <Text style={st.nextT}>{nextU ? unitTitle(nextU, lang) : stepName(next)}</Text>
               <Text style={st.nd}>{nextU ? `${nextU.words.length} ${t.words}` : next.step === 'l' ? levelTitle(c, lv) : next.step === 'r' ? t.stories : title(stages[next.k].title, lang)}</Text>
@@ -108,7 +109,7 @@ export default function Learn() {
       <StoryEntry c={c} lv={lv} />
       {Platform.OS !== 'web' && (
         <Pressable style={[st.rev, { borderColor: C.line }]} accessibilityRole="button" onPress={() => router.navigate('/speak')}>
-          <Text style={st.revHz}>说</Text>
+          <Icon name="speak" size={40} />
           <View style={{ flex: 1 }}><Text style={st.nt}>{t.spT}</Text><Text style={st.nd}>{t.spS0}</Text></View>
           <Text style={{ fontWeight: '800', fontSize: 17, color: C.red }}>›</Text>
         </Pressable>
@@ -119,7 +120,7 @@ export default function Learn() {
       <Text style={S.h2}>{t.pathT(levelTitle(c, lv))}</Text>
       <Text style={S.sub}>{t.pathS(wordsIn, idx.length, doneIn)}</Text>
   </>);
-  const sealOf = (n: Node) => { const u = n.unit != null ? UNITS[n.unit] : undefined; return !u ? GLYPH[n.step!] : c === 'zh' && u.lv === 1 ? u.words[0].h.slice(0, 1) : u.n + 1; };
+  const sealOf = (n: Node) => { const u = UNITS[n.unit!]; return c === 'zh' && u.lv === 1 ? u.words[0].h.slice(0, 1) : u.n + 1; };
 
   if (wide) {
     // On a computer: two lessons side by side, and what to do now in a column that stays in view.
@@ -146,8 +147,8 @@ export default function Learn() {
                   const u = n.unit != null ? UNITS[n.unit] : undefined, done = s.best[n.id] != null, now = n === next;
                   return (
                     <Pressable key={n.id} disabled={!n.open} onPress={() => go(n)} accessibilityRole="button" style={[wd.cell, now && { borderColor: C.red }, !n.open && wd.shut]}>
-                      <View style={[wd.seal, done && { backgroundColor: C.jadebg }, now && { backgroundColor: C.red }]}>
-                        <Text style={[wd.sealT, { color: now ? '#fff' : done ? C.jade : n.open ? C.red : C.mute }]}>{sealOf(n)}</Text>
+                      <View style={[wd.seal, done && { backgroundColor: C.jadebg }, now && { backgroundColor: n.step ? C.soft : C.red }]}>
+                        {n.step ? <Icon name={STEP_ICON[n.step]} size={38} pale={!n.open} /> : <Text style={[wd.sealT, { color: now ? '#fff' : done ? C.jade : n.open ? C.red : C.mute }]}>{sealOf(n)}</Text>}
                       </View>
                       <View style={{ flex: 1 }}>
                         <Text style={st.nt} numberOfLines={2}>{u ? unitTitle(u, lang) : stepName(n)}</Text>
@@ -185,8 +186,8 @@ export default function Learn() {
         const off = Math.round((Math.sin(i * 1.1) + 1) * 14);
         return (
           <Pressable disabled={!open} onPress={() => go(n)} accessibilityRole="button" style={[st.node, { marginLeft: `${off}%` }]}>
-            <View style={[st.seal, open && !done && st.open, done && st.done, n === next && { transform: [{ scale: 1.06 }] }]}>
-              <Text style={[st.sealT, open && !done && { color: '#fff' }, done && { color: C.red }]}>{sealOf(n)}</Text>
+            <View style={[st.seal, open && !done && st.open, n.step && open && { backgroundColor: C.soft }, done && st.done, n === next && { transform: [{ scale: 1.06 }] }]}>
+              {n.step ? <Icon name={STEP_ICON[n.step]} size={42} pale={!open} /> : <Text style={[st.sealT, open && !done && { color: '#fff' }, done && { color: C.red }]}>{sealOf(n)}</Text>}
             </View>
             <View style={{ flexShrink: 1 }}>
               <Text style={st.nt}>{u ? unitTitle(u, lang) : stepName(n)}</Text>
@@ -200,7 +201,7 @@ export default function Learn() {
   );
 }
 
-const GLYPH = { g: '文', d: '话', r: '读', t: '考', l: '级' };
+const STEP_ICON = { g: 'grammar', d: 'talks', r: 'story', t: 'test', l: 'level' } as const;
 
 // Windows draws a thick scroll bar, here between the two columns. Browser-only styles, unknown to React Native's types.
 const THIN = { scrollbarWidth: 'thin', scrollbarColor: `${C.line} transparent` } as object;
@@ -224,7 +225,6 @@ const st = StyleSheet.create({
   lvRow: { flexDirection: 'row', alignItems: 'center', gap: 6, marginBottom: 14 },
   lvL: { fontWeight: '800', color: C.mute, marginRight: 4 },
   rev: { flexDirection: 'row', gap: 14, alignItems: 'center', borderWidth: 2, borderBottomWidth: 4, borderColor: C.red, borderRadius: 16, padding: 14, marginBottom: 14, minHeight: 64 },
-  revHz: { fontSize: 32, fontWeight: '900', color: C.red },
   next: { backgroundColor: C.soft, borderRadius: 20, padding: 16, gap: 14, marginBottom: 20 },
   nextTop: { flexDirection: 'row', alignItems: 'center', gap: 16 },
   nextHz: { fontSize: 60, fontWeight: '900', color: C.red },

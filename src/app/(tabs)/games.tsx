@@ -2,6 +2,7 @@ import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Avatar } from '../../components/Avatar';
+import { Icon, type IconName } from '../../components/Icon';
 import { useAccount } from '../../lib/account';
 import { useFriends } from '../../lib/friends';
 import { readLook } from '../../lib/look';
@@ -44,17 +45,17 @@ export default function Games() {
           </Pressable>
         </View>
       )}
-      <Choice id="with-friend" mark="友" title={t.gaFriend} text={t.pkS} more={friends.length ? t.frOnline(friends.filter((f) => f.online).length, friends.length) : ''}
+      <Choice id="with-friend" icon="friends" title={t.gaFriend} text={t.pkS} more={friends.length ? t.frOnline(friends.filter((f) => f.online).length, friends.length) : ''}
         onPress={() => router.push({ pathname: '/duel', params: { with: 'friend' } })} />
-      <Choice id="room" mark="房" title={t.gaRoom} text={t.gaRoomS} more={`${t.gmQuiz} · ${t.gmSpy} · ${t.gmDraw}`} onPress={() => router.push('/party')} />
+      <Choice id="room" icon="room" title={t.gaRoom} text={t.gaRoomS} more={`${t.gmQuiz} · ${t.gmSpy} · ${t.gmDraw}`} onPress={() => router.push('/party')} />
     </ScrollView>
   );
 }
 
-function Choice({ id, mark, title, text, more, onPress }: { id: string; mark: string; title: string; text: string; more: string; onPress: () => void }) {
+function Choice({ id, icon, title, text, more, onPress }: { id: string; icon: IconName; title: string; text: string; more: string; onPress: () => void }) {
   return (
     <Pressable testID={id} style={st.choice} accessibilityRole="button" onPress={onPress}>
-      <View style={st.mark} aria-hidden><Text style={{ fontSize: 28, fontWeight: '900', color: C.red }}>{mark}</Text></View>
+      <View style={st.mark} aria-hidden><Icon name={icon} size={38} /></View>
       <View style={{ flex: 1 }}>
         <Text style={{ fontWeight: '800', fontSize: 19, color: C.ink }}>{title}</Text>
         <Text style={{ color: C.mute, lineHeight: 20 }}>{text}</Text>

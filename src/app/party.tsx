@@ -5,6 +5,7 @@ import { BackHandler, FlatList, KeyboardAvoidingView, Platform, Pressable, Scrol
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Face } from '../components/Avatar';
 import { SocialGate } from '../components/AgeGate';
+import { Icon } from '../components/Icon';
 import { PartyDraw } from '../components/PartyDraw';
 import { PartyQuiz } from '../components/PartyQuiz';
 import { PartySpy } from '../components/PartySpy';
@@ -263,16 +264,16 @@ function Choose({ party, seat }: { party: Party; seat: PartySeat }) {
   };
 
   const games = [
-    { k: 'quiz', zh: '抢', name: t.gmQuiz, about: t.gmQuizS },
-    { k: 'spy', zh: '卧', name: t.gmSpy, about: t.gmSpyS(c) },
-    { k: 'draw', zh: '画', name: t.gmDraw, about: t.gmDrawS(c) },
+    { k: 'quiz', name: t.gmQuiz, about: t.gmQuizS },
+    { k: 'spy', name: t.gmSpy, about: t.gmSpyS(c) },
+    { k: 'draw', name: t.gmDraw, about: t.gmDrawS(c) },
   ] as const;
   return (
     <View style={S.panel}>
       <View style={{ flexDirection: 'row', gap: 8, marginBottom: 12 }}>
-        {games.map(({ k, zh, name }) => (
+        {games.map(({ k, name }) => (
           <Pressable key={k} onPress={() => setKind(k)} accessibilityRole="button" accessibilityState={{ selected: kind === k }} style={[st.game, kind === k && { borderColor: C.red, backgroundColor: C.soft }]}>
-            <Text style={{ fontSize: 34, fontWeight: '900', color: kind === k ? C.red : C.mute }}>{zh}</Text>
+            <View style={{ marginBottom: 6 }}><Icon name={k} size={42} /></View>
             <Text style={[st.bold, { textAlign: 'center' }]}>{name}</Text>
           </Pressable>
         ))}

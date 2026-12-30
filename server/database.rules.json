@@ -123,6 +123,7 @@
             "name": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 24" },
             "units": { ".validate": "newData.isString() && newData.val().matches(/^[0-9a-f]+$/) && newData.val().length <= 300" },
             "look": { ".validate": "newData.isString() && newData.val().matches(/^[0-9a-z]{6}$/)" },
+            "sign": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 60 && (newData.val().matches(/^#[0-9]$/) || (!root.child('kids').child(auth.uid).exists() && !newData.val().matches(/[0-9]{6}/) && !newData.val().contains('@') && !newData.val().contains('://') && !newData.val().toLowerCase().contains('www.')))" },
             "here": { ".validate": "newData.isBoolean()" },
             "$other": { ".validate": false }
           }
@@ -268,6 +269,7 @@
             "units": { ".validate": "newData.isString() && newData.val().matches(/^[0-9a-f]+$/) && newData.val().length <= 300" },
             "wins": { ".validate": "newData.isNumber() && newData.val() >= 0" },
             "look": { ".validate": "newData.isString() && newData.val().matches(/^[0-9a-z]{6}$/)" },
+            "sign": { ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 60 && (newData.val().matches(/^#[0-9]$/) || (!root.child('kids').child(auth.uid).exists() && !newData.val().matches(/[0-9]{6}/) && !newData.val().contains('@') && !newData.val().contains('://') && !newData.val().toLowerCase().contains('www.')))" },
             "here": { ".validate": "newData.isBoolean()" },
             "left": { ".validate": "newData.isBoolean()" },
             "$other": { ".validate": false }

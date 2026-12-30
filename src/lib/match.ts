@@ -1,15 +1,58 @@
 import { onDisconnect, onValue, ref, remove, runTransaction, serverTimestamp, set, update } from 'firebase/database';
-import { contentPrint, ROUNDS, sharedUnits, unitCount, wordCount, wordsOf } from './duel';
+import { Course, COURSES, levelTitle, Unit, UNITS } from './data';
+import { contentPrint, ROUNDS, sharedUnits, unitCount, unpack, wordCount, wordsOf } from './duel';
+import type { Strings } from './i18n';
 import type { PkRecord } from './look';
 import { connect, createRoom, guarded, joinRoom, Me, RoomError, roomError, Seat, serverNow, setReady } from './room';
+import { stagesOf } from './teach';
 
 // PK against someone who is not a friend. Everyone who is looking for an opponent opens a room and lists it:
 //   match/{uid} = { room, units, score, print, at }
-// The one who came later closes the own room and joins the other. Rules: server/database.rules.json.
+// Stages are read from `units`. The one who came later closes the own room and joins the other. Rules: server/database.rules.json.
 
 export const MATCH_MS = 90_000;
-/** How far apart two scores may be, by how long the other one has been waiting. */
-const reach = (ms: number) => (ms < 8_000 ? 100 : ms < 18_000 ? 250 : Infinity);
+/** Same stage first, then the stage next to it, then anyone; `gap` in stages, `diff` in points, `ms` = how long the other one has been waiting. */
+const fits = (ms: number, gap: number, diff: number) => (ms < 8_000 ? gap === 0 && diff <= 100 : ms < 20_000 ? gap === 0 : ms < 40_000 ? gap <= 1 : true);
+
+// ---- stages of a course ----
+
+const CHUNK = 6; // lessons in a stage of a level that is not divided into stages
+type Part = { lv: number; k: number | null; units: Unit[] }; // k = number of the stage in the level, from 0
+const parts: Partial<Record<Course, Part[]>> = {};
+/** All stages of a course in order, through all levels. */
+function partsOf(c: Course): Part[] {
+  if (parts[c]) return parts[c];
+  const out: Part[] = [], all = UNITS.filter((u) => u.c === c);
+  for (const lv of new Set(all.map((u) => u.lv))) {
+    const stages = stagesOf(c, lv);
+    let rest = all.filter((u) => u.lv === lv);
+    for (let k = 0; rest.length; k++) {
+      const last = stages.length ? k >= stages.length - 1 : rest.length < 2 * CHUNK;
+      const n = last ? rest.length : stages[k]?.units ?? CHUNK;
+      out.push({ lv, k: stages.length ? k : null, units: rest.slice(0, n) });
+      rest = rest.slice(n);
+    }
+  }
+  return (parts[c] = out);
+}
+const courseOf = (units: string) => COURSES[Number(units[0])] ?? 'zh';
+/** The stage a learner has reached: the last one with a finished lesson. -1 = none yet. */
+export function stageAt(units: string) {
+  const done = new Set(unpack(units));
+  return partsOf(courseOf(units)).findLastIndex((p) => p.units.some((u) => done.has(u)));
+}
+export function stageName(units: string, t: Strings, at = stageAt(units)) {
+  const c = courseOf(units), p = partsOf(c)[at];
+  return p ? levelTitle(c, p.lv) + (p.k === null ? '' : ` · ${t.stageN(p.k + 1)}`) : '';
+}
+const ENOUGH = 30; // words to choose the questions from, so that a rematch is not the same again
+/** Lessons for a matched game: those both have finished in the stage they share, and earlier ones only while there are too few words. */
+export function rivalUnits(a: string, b: string): { units: Unit[]; at: number } {
+  const both = new Set(sharedUnits(a, b)), all = partsOf(courseOf(a)), at = Math.min(stageAt(a), stageAt(b));
+  let units: Unit[] = [];
+  for (let i = at; i >= 0 && wordCount(units) < ENOUGH; i--) units = [...all[i].units.filter((u) => both.has(u)), ...units];
+  return { units, at };
+}
 
 // Leaving a matched game in the middle is a loss and costs points; each game played to the end gives them back.
 export const QUIT_COST = 30;
@@ -42,6 +85,8 @@ export function findRival(who: Me, uid: string, score: number, isBlocked: (uid: 
   const { db } = connect();
   const mine = ref(db, `match/${uid}`);
   const tried = new Set<string>();
+  const here = stageAt(who.units);
+  const gap = (e: Entry) => Math.abs(stageAt(e.units) - here);
   let own: Seat | null = null, list: Record<string, Entry> = {};
   let over = false, working = true, offGuest = () => {};
 
@@ -97,8 +142,8 @@ export function findRival(who: Me, uid: string, score: number, isBlocked: (uid: 
       : near.some((e) => e.print !== me.print) ? 'version' : others.length > near.length ? 'course' : '');
     const first = Object.entries(list).filter(([id, e]) => id !== uid && !tried.has(e.room) && !isBlocked(id) && e.print === me.print
       && now - e.at < MATCH_MS + 10_000 && (e.at < me.at || (e.at === me.at && id < uid))
-      && Math.abs(e.score - score) <= reach(now - e.at) && wordCount(sharedUnits(e.units, who.units)) >= ROUNDS)
-      .map(([, e]) => e).sort((a, b) => Math.abs(a.score - score) - Math.abs(b.score - score) || a.at - b.at)[0];
+      && fits(now - e.at, gap(e), Math.abs(e.score - score)) && wordCount(sharedUnits(e.units, who.units)) >= ROUNDS)
+      .map(([, e]) => e).sort((a, b) => gap(a) - gap(b) || Math.abs(a.score - score) - Math.abs(b.score - score) || a.at - b.at)[0];
     if (!first) return;
     working = true;
     tried.add(first.room);

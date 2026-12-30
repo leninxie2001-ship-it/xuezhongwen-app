@@ -7,13 +7,13 @@ import { DuelRound } from '../components/DuelRound';
 import { SocialGate } from '../components/AgeGate';
 import { NextPiece } from '../components/NewPiece';
 import { AddFriendPanel, NamePanel } from '../components/FriendPanels';
-import { LIMIT, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
+import { LIMIT, packUnits, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
 import { useAccount } from '../lib/account';
 import { canPlay, PkSeat, useFriends } from '../lib/friends';
 import { FIRST_LOOK, PkRecord } from '../lib/look';
-import { leftGame, pauseLeft, playedOut, QUIT_COST } from '../lib/match';
+import { leftGame, pauseLeft, playedOut, QUIT_COST, rivalUnits, stageName } from '../lib/match';
 import { addWin, dropOpen, keepOpen, leaveRoom, oppOf, pkConfigured, ptsOf, Room, setReady, startGame, sum, watchRoom } from '../lib/room';
-import { block, mask, report } from '../lib/safety';
+import { block, mask, readSign, report } from '../lib/safety';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
@@ -38,6 +38,7 @@ function Searching() {
   const { s, t } = useStore();
   const { stopMatch, score, whyNot } = useFriends();
   const [sec, setSec] = useState(0);
+  const stage = useMemo(() => stageName(packUnits(s.learn, (id) => s.best[id] != null), t), [s.best, s.learn, t]);
   useEffect(() => { const from = Date.now(), id = setInterval(() => setSec(Math.floor((Date.now() - from) / 1000)), 500); return () => clearInterval(id); }, []);
   useEffect(() => {
     const sub = BackHandler.addEventListener('hardwareBackPress', () => { stopMatch(); return true; });
@@ -47,6 +48,7 @@ function Searching() {
     <View style={[S.pad, { flex: 1, justifyContent: 'center', alignItems: 'center' }]}>
       <Face look={s.look || FIRST_LOOK} name={t.you} id="me" size={120} />
       <Text style={[S.h2, { textAlign: 'center', marginTop: 16 }]} accessibilityLiveRegion="polite">{t.mtLook}</Text>
+      <Text style={[S.sub, { textAlign: 'center' }]}>{t.mtStage(stage)}</Text>
       <Text style={[S.sub, { textAlign: 'center' }]}>{t.mtScore(score)} · {sec} s</Text>
       <Text style={[S.sub, { textAlign: 'center' }]}>{whyNot ? t.mtWhy[whyNot] : t.mtLookS}</Text>
       <Text style={[S.sub, { textAlign: 'center' }]}>{t.mtBoth}</Text>
@@ -147,7 +149,8 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   const iAmReady = room?.ready?.[seat.uid] === nextN;
   const oppReady = !!oppId && room?.ready?.[oppId] === nextN;
   const mineU = room?.players[seat.uid]?.units, oppU = opp?.units;
-  const units = useMemo(() => (mineU && oppU ? sharedUnits(mineU, oppU) : []), [mineU, oppU]);
+  // A friend is asked about everything both have finished, a matched opponent about the stage both are in.
+  const { units, at } = useMemo(() => (!mineU || !oppU ? { units: [], at: -1 } : seat.rival ? rivalUnits(mineU, oppU) : { units: sharedUnits(mineU, oppU), at: -1 }), [mineU, oppU, seat.rival]);
   const enough = wordCount(units) >= ROUNDS;
   const qs = useMemo(() => (game && enough ? questions(units, game.seed) : []), [units, enough, game?.seed]);
   const canStart = enough && iAmReady && oppReady && !opp?.left && (!game || over);
@@ -172,7 +175,7 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   running.current = !!seat.rival && !!game && !over && !opp?.left;
   useEffect(() => () => { if (running.current && !gone.current) { dropOpen(); rec(leftGame); } }, []);
   const [told, setTold] = useState(false);
-  const tellOn = () => { if (oppId && opp) { report(oppId, opp.name); block(oppId); setTold(true); onExit(); } };
+  const tellOn = () => { if (oppId && opp) { report(oppId, opp.name, readSign(opp.sign, t.signs) && opp.sign); block(oppId); setTold(true); onExit(); } };
 
   if (!room) return <View style={S.pad}><Close onPress={onExit} label={t.pkQuit} /><Text style={S.sub}>{t.pkConnecting}</Text></View>;
 
@@ -188,7 +191,7 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
 
   if (game && doneN < game.n && !opp?.left) return (<>
     {quitBox}
-    <DuelRound key={game.n} room={room} game={game} qs={qs} seat={seat} online={online}
+    <DuelRound key={game.n} room={room} game={game} qs={qs} seat={seat} online={online} topic={mineU && at >= 0 ? stageName(mineU, t, at) : undefined}
       onAnswer={(h, right) => {
         if (gain.current.n !== game.n) gain.current = { n: game.n, xp: 0 };
         if (right) gain.current.xp += addXP(5); else missed(h);

@@ -5,6 +5,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar } from '../../components/Avatar';
 import { CourseSheet, FULL } from '../../components/CourseSheet';
 import { LangSwitch } from '../../components/LangSwitch';
+import { SignPanel } from '../../components/SignPanel';
 import { useAccount } from '../../lib/account';
 import { Course, COURSES, levelsOf, levelTitle, UNITS } from '../../lib/data';
 import { GOALS, LOOK_TEXT, readLook, tally } from '../../lib/look';
@@ -50,6 +51,7 @@ export default function Me() {
         {pkConfigured && !login && (
           <Pressable style={[S.tip, { minHeight: 48, marginTop: 0, justifyContent: 'center' }]} accessibilityRole="button" onPress={() => router.push('/account')}><Text style={S.tipT}>{t.acKeep} ›</Text></Pressable>
         )}
+        {pkConfigured && <SignPanel />}
         <View style={st.grid}>
           {([[`🔥 ${streakNow()}`, t.streak], [String(s.xp), 'XP'], [String(n.words), t.meWords], [String(n.lessons), t.meDone]]).map(([v, l]) => (
             <View key={l} style={st.stat}><Text style={st.num}>{v}</Text><Text style={st.small}>{l}</Text></View>

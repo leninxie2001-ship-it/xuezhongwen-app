@@ -8,9 +8,12 @@ import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 import { Face } from './Avatar';
 import { QuestionCard } from './QuestionCard';
+import { Versus } from './Versus';
 
 type Props = {
   room: Room; game: Game; qs: Question[]; seat: Seat; online: boolean;
+  /** Where the questions come from, for the introduction. */
+  topic?: string;
   onAnswer: (key: string, right: boolean) => void;
   /** The last answer has been shown. */
   onDone: () => void;
@@ -18,7 +21,7 @@ type Props = {
 };
 
 /** One live game. Everything shown follows from the room and the server clock, so both phones stay in step. */
-export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQuit }: Props) {
+export function DuelRound({ room, game, qs, seat, online, topic, onAnswer, onDone, onQuit }: Props) {
   const { s, t, lang } = useStore();
   const [now, setNow] = useState(serverNow);
   const [picks, setPicks] = useState<Record<number, number>>({}); // question -> option, -1 = time ran out
@@ -63,6 +66,13 @@ export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQu
   const status = !online ? t.pkOffline : opp && !opp.here ? t.pkOppOffline(opp.name)
     : answered && shown === game.i && theirs[game.i] == null ? t.pkWaitOpp(opp?.name ?? '') : '';
 
+  if (shown < 0) return (
+    <Versus topic={topic} left={start - now} onQuit={onQuit} quit={t.pkQuit} players={[
+      { id: seat.uid, name: room.players[seat.uid]?.name ?? t.you, look: s.look || FIRST_LOOK, sign: s.sign },
+      { id: oppId ?? '', name: opp?.name ?? '', look: opp?.look, sign: opp?.sign },
+    ]} />
+  );
+
   return (
     <ScrollView contentContainerStyle={S.pad}>
       <View style={st.head}>
@@ -77,12 +87,7 @@ export function DuelRound({ room, game, qs, seat, online, onAnswer, onDone, onQu
         <View style={st.score}>{opp && <Face look={opp.look} name={opp.name} id={oppId ?? ''} size={44} />}<Text style={st.who} numberOfLines={1}>{opp?.name}</Text><Text testID="theirs" style={st.pts}>{sum(theirs)}</Text></View>
       </View>
 
-      {!q ? (
-        <View style={[st.prompt, { minHeight: 300 }]}>
-          <Text style={st.lbl}>{t.pkSoon}</Text>
-          <Text style={[st.big, { color: C.red }]}>{Math.max(1, Math.ceil((start - now) / 1000))}</Text>
-        </View>
-      ) : <QuestionCard q={q} pick={pick} reveal={reveal} disabled={reveal} onPick={answer} />}
+      {q && <QuestionCard q={q} pick={pick} reveal={reveal} disabled={reveal} onPick={answer} />}
 
       <View style={st.fb} accessibilityLiveRegion="polite">
         {q && reveal && pick != null && <Text style={[st.fbT, { color: right ? C.jade : C.bad }]}>{right ? `${t.right} +${mine[shown] ?? 0}` : pick < 0 ? t.pkTime : t.wrong}</Text>}
@@ -102,9 +107,6 @@ const st = StyleSheet.create({
   who: { color: C.mute, fontWeight: '700' },
   pts: { fontSize: 28, fontWeight: '900', color: C.ink, fontVariant: ['tabular-nums'] },
   vs: { fontSize: 18, fontWeight: '900', color: C.mute },
-  prompt: { alignItems: 'center', marginVertical: 8, minHeight: 150, justifyContent: 'center' },
-  lbl: { color: C.mute, fontWeight: '600', marginBottom: 6 },
-  big: { fontSize: 72, fontWeight: '900', color: C.ink },
   fb: { minHeight: 80, marginTop: 14, alignItems: 'center' },
   fbT: { fontSize: 19, fontWeight: '800', marginBottom: 2 },
 });

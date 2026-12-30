@@ -8,7 +8,7 @@ import { contentPrint, LIMIT, ROUNDS } from './duel';
 
 // Live PK rooms in Firebase Realtime Database. Rules: server/database.rules.json.
 
-export type Me = { name: string; units: string; wins: number; look?: string }; // look: see lib/look.ts
+export type Me = { name: string; units: string; wins: number; look?: string; sign?: string }; // look: see lib/look.ts, sign: a few words about me, see lib/safety.ts
 /** units: finished lessons, see packUnits. wins: PKs won so far, on this phone. */
 export type RoomPlayer = Me & { here: boolean; left?: boolean };
 /** n = game number in this room, i = question number, at = server time when question i was called. */
@@ -32,8 +32,10 @@ const cfg = {
 const EMULATOR = process.env.EXPO_PUBLIC_FIREBASE_EMULATOR; // host name, for local testing only
 export const pkConfigured = !!(cfg.apiKey && cfg.databaseURL);
 
-/** Time between calling a question and starting its clock: a countdown first, later the previous answer. */
-export const lead = (i: number) => (i === 0 ? 3000 : 2000);
+/** Before the first question: both players are introduced, then 3, 2, 1. */
+export const INTRO = 5500;
+/** Time between calling a question and starting its clock: the introduction first, later the previous answer. */
+export const lead = (i: number) => (i === 0 ? INTRO : 2000);
 const GRACE = 1000; // lets an answer from the last second arrive
 const STALE = 3 * 3600_000;
 
@@ -114,7 +116,9 @@ export async function dropMyRooms() {
 /** On its own, so that a server whose rules do not know bears yet only refuses the bear. */
 export const sendLook = (path: string, look?: string) => { if (look) set(ref(connect().db, `${path}/look`), look).catch(() => {}); };
 
-export const createRoom = ({ look, ...me }: Me) => guarded((async (): Promise<Seat> => {
+export const sendSign = (path: string, sign?: string) => { if (sign) set(ref(connect().db, `${path}/sign`), sign).catch(() => {}); };
+
+export const createRoom = ({ look, sign, ...me }: Me) => guarded((async (): Promise<Seat> => {
   const { db, uid } = await signIn();
   for (let tries = 0; tries < 8; tries++) {
     const code = String(Math.floor(Math.random() * 1e6)).padStart(6, '0');
@@ -123,6 +127,7 @@ export const createRoom = ({ look, ...me }: Me) => guarded((async (): Promise<Se
     try {
       await set(ref(db, `rooms/${code}`), { print: contentPrint(), created: serverTimestamp(), host: uid, players: { [uid]: { ...me, here: true } } });
       sendLook(`rooms/${code}/players/${uid}`, look);
+      sendSign(`rooms/${code}/players/${uid}`, sign);
       await remember(code);
       return { code, uid };
     } catch { /* someone took this code first: try another */ }
@@ -130,7 +135,7 @@ export const createRoom = ({ look, ...me }: Me) => guarded((async (): Promise<Se
   return fail('offline');
 })());
 
-export const joinRoom = (code: string, { look, ...me }: Me) => guarded((async (): Promise<Seat> => {
+export const joinRoom = (code: string, { look, sign, ...me }: Me) => guarded((async (): Promise<Seat> => {
   const { db, uid } = await signIn();
   const room = (await get(ref(db, `rooms/${code}`))).val() as Room | null;
   if (!room || room.created < serverNow() - STALE || Object.values(room.players ?? {}).some((p) => p.left)) return fail('missing');
@@ -138,6 +143,7 @@ export const joinRoom = (code: string, { look, ...me }: Me) => guarded((async ()
   try { await set(ref(db, `rooms/${code}/guest`), uid); } catch { return fail('full'); }
   await set(ref(db, `rooms/${code}/players/${uid}`), { ...me, here: true });
   sendLook(`rooms/${code}/players/${uid}`, look);
+  sendSign(`rooms/${code}/players/${uid}`, sign);
   await remember(code);
   return { code, uid };
 })());

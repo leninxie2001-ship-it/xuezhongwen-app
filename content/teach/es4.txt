@@ -1,0 +1,390 @@
+== 10|如果我是你
+G 虚拟式过去时：hablara、comiera、fuera
+! 从“他们”的简单过去时来：hablaron → hablara，comieron → comiera，tuvieron → tuviera，fueron → fuera，dijeron → dijera。变位：hablara、hablaras、hablara、habláramos、hablaran。主句是过去时或条件式，从句又需要虚拟式时，就用它：Quería que vinieras。
+e Quería que me ayudaras.|我当时想让你帮我。
+e Me gustaría que fuéramos juntos.|我希望我们一起去。
+e No creía que fuera tan difícil.|我当时不觉得会这么难。
+f Mis padres querían que yo ____ medicina.|estudiara;estudie;estudiaba|我父母想让我学医。
+f Me pidió que no se lo ____ a nadie.|dijera;diga a;decía|他请我不要告诉任何人。
+o Nos gustaría que vinieras a cenar.|我们希望你来吃晚饭。
+G 如果我有钱：si tuviera, compraría
+! 说和现在事实相反，或者不太可能发生的事：si + 虚拟式过去时，另一半用条件式：Si tuviera dinero, viajaría más。常说的一句：Si yo fuera tú, …（我要是你，……）。注意 si 后面不能用条件式。
+e Si viviera en la costa, nadaría cada día.|我要是住在海边，就每天游泳。
+e Si yo fuera tú, aceptaría la oferta.|我要是你，就接受这个工作。
+e ¿Qué harías si te tocara la lotería?|如果你中了彩票，你会做什么？
+f Si ____ más tiempo, aprendería chino.|tuviera;tendría;tengo|我要是有更多时间，就学中文。
+f Si supiera la respuesta, te la ____.|diría;digo a;dijera ya|我要是知道答案，就告诉你了。
+o Si no lloviera, iríamos a la playa. / Iríamos a la playa si no lloviera.|要是不下雨，我们就去海滩了。
+D ¿Y si te tocara la lotería?（要是中了彩票）
+A Si te tocara un millón de euros, ¿qué harías?|如果你中了一百万欧元，你会做什么？
+B Dejaría el trabajo y me compraría una casa con piscina.|我会辞掉工作，买一座带游泳池的房子。
+A Yo no dejaría de trabajar. Me aburriría.|我不会辞职，会无聊的。
+B Eso lo dices ahora. Si no tuvieras que madrugar nunca más, no volverías ni loco.|你现在这么说。要是再也不用早起，打死你也不会回去上班。
+A Puede ser. Oye, ¿has comprado el billete?|也许吧。对了，你买彩票了吗？
+B ¿Yo? No juego nunca. Me gusta más soñar gratis.|我？我从来不买。我更喜欢免费做梦。
+? A 中了奖会怎么样？|继续工作;买房子;去旅行
+? B 为什么没有中奖？|从来不买彩票;号码不对;忘了买
+== 10|好像
+G 好像……一样：como si
+! como si 后面永远用虚拟式过去时，意思是“好像……一样”，其实不是：Habla como si lo supiera todo（他说得好像什么都知道）。说更早的事用 hubiera + 过去分词：como si no hubiera pasado nada（好像什么都没发生过）。
+e Me trata como si fuera un niño.|他把我当小孩一样对待。
+e Come como si no hubiera comido en una semana.|他吃得好像一个星期没吃饭似的。
+e Hacía frío, como si estuviéramos en invierno.|很冷，好像是冬天一样。
+f Gasta dinero como si ____ rico.|fuera;es;sería|他花钱花得好像很有钱。
+f Me miró como si no me ____.|conociera;conoce;conozca|他看着我，好像不认识我一样。
+o Se comporta como si no pasara nada.|他表现得好像什么事都没有。
+G 就算、无论：aunque、por mucho que
+! aunque + 陈述式说的是新的事实（虽然），aunque + 虚拟式说的是假设，或者对方已经知道、不重要的事（就算）。por mucho que、por más que + 动词 = 不管怎么……：Por mucho que grites, no te oye。por muy + 形容词 + que = 再……也……。
+e Aunque sea tu amigo, no tiene razón.|就算他是你的朋友，他也没道理。
+e Por mucho que lo intento, no lo consigo.|我怎么试都不成功。
+e Por muy caro que sea, lo quiero.|再贵我也要。
+f Por muy cansado que ____, siempre sonríe.|esté;está de;estar|再累他也总是微笑。
+f Por ____ que insistas, no voy a ir.|más;muy;tan|不管你怎么坚持，我都不去。
+o Aunque me lo jurara, no lo creería. / No lo creería aunque me lo jurara.|就算他发誓，我也不会信。
+T El hombre que fingía（假装的人）
+- Durante treinta años, don Ernesto salió de casa cada mañana con traje y maletín.|三十年来，埃内斯托先生每天早上都穿着西装、提着公文包出门。
+- Los vecinos lo saludaban como si fuera un hombre importante.|邻居们跟他打招呼，好像他是个重要人物。
+- Una mañana de lluvia lo seguí, y descubrí que el maletín estaba lleno de pan.|一个下雨的早上我跟着他，发现公文包里装满了面包。
+- Se sentó en la plaza y empezó a dar de comer a los pájaros, tranquilo, como si no lloviera.|他坐在广场上开始喂鸟，非常平静，好像没有下雨一样。
+- “Perdí el empleo hace años”, me confesó. “Por mucho que busqué, no encontré otro. Pero si me quedara en casa, me volvería viejo.”|“我很多年前就失业了，”他向我坦白，“怎么找也没找到别的工作。可是如果我待在家里，就会变老的。”
+- Ahora somos dos con maletín. El mío lleva las semillas.|现在提公文包的有两个人了。我的包里装的是种子。
+? 公文包里装着什么？|面包;文件;衣服
+? 他为什么每天出门？|不想待在家里变老;要去上班;要躲开邻居
+== 10|已经发生的事
+G 高兴你来了：me alegro de que hayas venido
+! 对已经发生的事表示感情或怀疑，用 haya + 过去分词：haya、hayas、haya、hayamos、hayan。No creo que haya llegado = 我觉得他还没到。主句是过去时，就用 hubiera + 过去分词：Me alegré de que hubieras venido。
+e Siento que no hayas podido venir.|很遗憾你没能来。
+e No creo que lo haya hecho a propósito.|我不觉得他是故意的。
+e Me extraña que no hayan llamado.|他们没打电话来，我觉得奇怪。
+f Espero que ____ un buen viaje.|hayas tenido;has tenido;habías tenido|希望你旅途愉快。
+f Dudo que ya ____ terminado.|hayan;han;hubieran a|我怀疑他们还没做完。
+o Es posible que se haya perdido.|他可能迷路了。
+G 要是当时……：si hubiera sabido
+! 说和过去事实相反的事：si + hubiera + 过去分词，另一半用 habría（或 hubiera）+ 过去分词：Si lo hubiera sabido, no habría venido（要是早知道，我就不来了）。结果在现在时用条件式：Si hubiera estudiado, ahora tendría trabajo。
+e Si hubieras llamado, te habría esperado.|你要是打了电话，我就等你了。
+e Si no hubiéramos corrido, habríamos perdido el tren.|我们要是没跑，就赶不上火车了。
+e Si hubiera dormido más, ahora no estaría así.|我要是多睡一会儿，现在就不会这样。
+f Si lo hubiera ____, te lo habría dicho.|sabido;saber;sabiendo|我要是知道，早就告诉你了。
+f Si no ____ llovido, habríamos salido.|hubiera;habría;había sido|要不是下雨，我们就出门了。
+o Si me lo hubieras pedido, te habría ayudado. / Te habría ayudado si me lo hubieras pedido.|你要是跟我说了，我就帮你了。
+D El último autobús（末班车）
+A Si hubiéramos salido diez minutos antes, no habríamos perdido el autobús.|要是我们早出门十分钟，就不会错过公共汽车了。
+B Y si tú no hubieras vuelto a por el paraguas, estaríamos ya en casa.|你要是没回去拿伞，我们现在已经到家了。
+A Dudo que hubiéramos llegado, con esa caravana.|我看也到不了，堵成那样。
+B Bueno, caminemos. No está tan lejos.|好吧，走路吧，也不是很远。
+A Mira, ¡es el autobús! Está parado, y todos los pasajeros están bajo la lluvia.|你看，是那辆车！停在那儿，乘客都在淋雨。
+B Se habrá averiado. Me alegro de que hayas vuelto a por el paraguas.|大概是坏了。幸亏你回去拿了伞。
+? A 回去拿了什么？|伞;钥匙;手机
+? 公共汽车怎么了？|好像坏了;已经到站了;没有来
+== 10|新闻里的说法
+G 被……：fue construido por
+! 被动句是 ser + 过去分词，分词跟着主语变，“被谁”用 por：La novela fue escrita por una mujer。多用在新闻、历史和正式的文章里。口语里更常用 se（Se construyó en 1900），或者把东西放到前面：La novela la escribió una mujer。
+e El puente fue construido en 1890.|这座桥建于 1890 年。
+e Los ladrones fueron detenidos por la policía.|小偷被警察抓住了。
+e La ley será aprobada mañana.|这项法律明天通过。
+f El cuadro fue ____ por un museo.|comprado;comprada;comprando|这幅画被一家博物馆买走了。
+f Las víctimas fueron trasladadas ____ una ambulancia.|por;de;para|受害者由救护车送走。
+o La exposición fue inaugurada por el alcalde.|展览由市长主持开幕。
+G 做过、正在、已经好：fue cerrado、está cerrado
+! ser + 过去分词说动作（La puerta fue cerrada a las diez：十点关了门），estar + 过去分词说结果（La puerta está cerrada：门是关着的）。不说是谁做的，用 se + 动词最自然：Se ha cancelado el concierto、Se esperan lluvias。
+e Se ha descubierto un nuevo planeta.|发现了一颗新的行星。
+e El museo está cerrado por obras.|博物馆因施工关闭。
+e Se han vendido todas las entradas.|票都卖完了。
+f La carretera ____ cortada desde ayer.|está;es;ha|这条路从昨天起就封了。
+f ____ ha suspendido el partido por la lluvia.|Se;Lo;Le|比赛因下雨取消了。
+o Se esperan fuertes lluvias en el norte. / En el norte se esperan fuertes lluvias.|预计北部有大雨。
+T Noticia: un héroe de cuatro patas（新闻：四条腿的英雄）
+- Una familia de cinco personas fue rescatada ayer de su casa durante un incendio.|昨天一家五口在火灾中从家里被救出。
+- El fuego se inició en la cocina hacia las tres de la madrugada, según los bomberos.|据消防员说，火是凌晨三点左右从厨房烧起来的。
+- La alarma estaba estropeada, pero la familia fue despertada por los ladridos de Coco, el perro de los vecinos.|警报器坏了，可是一家人被邻居家的狗可可的叫声吵醒了。
+- El animal había sido denunciado tres veces por hacer ruido durante la noche.|这只狗因为夜里吵闹曾经被投诉过三次。
+- Las denuncias han sido retiradas y a Coco se le ha entregado una medalla.|投诉已经撤回，可可还得到了一枚奖牌。
+- “A partir de ahora puede ladrar cuando quiera”, ha declarado el padre de la familia.|“从现在起，它想什么时候叫都行，”这家的父亲说。
+? 是什么叫醒了这家人？|狗叫声;警报器;消防员
+? 以前投诉狗的原因是什么？|夜里吵闹;咬人;弄脏花园
+== 10|别人说的话
+G 过去的转述：dijo que había、que haría、que fuera
+! 主句是 dijo、preguntó 时，时间要往前移：现在时 → 未完成时，过去时 → había + 分词，将来时 → 条件式，命令和虚拟式现在时 → 虚拟式过去时。时间词也变：mañana → al día siguiente，ayer → el día anterior，hoy → aquel día，aquí → allí。
+e “Ven mañana.” → Me dijo que fuera al día siguiente.|他让我第二天去。
+e Aseguró que no había visto nada.|他保证说什么也没看见。
+e Me preguntó si querría trabajar allí.|他问我愿不愿意在那里工作。
+f “Llámame.” → Me pidió que lo ____.|llamara;llame a;llamaría|他让我给他打电话。
+f “Lo haré mañana.” → Dijo que lo haría ____.|al día siguiente;ayer;el día anterior|他说第二天做。
+o El médico me recomendó que dejara de fumar.|医生建议我戒烟。
+G 不只是 decir：negar、advertir、prometer
+! 转述时选准动词，句子更清楚：afirmar（肯定地说）、negar（否认）、advertir（警告）、prometer（答应）、reconocer（承认）、añadir（补充）、sugerir（建议）、quejarse de（抱怨）。negar que 后面多用虚拟式；sugerir que 后面用虚拟式。
+e Negó que conociera a la víctima.|他否认认识受害者。
+e Nos advirtió de que el camino era peligroso.|他警告我们那条路很危险。
+e Prometió que no volvería a pasar.|他答应不会再发生。
+f El ministro ____ que había cometido un error.|reconoció;negó de;sugirió a|部长承认犯了错误。
+f Mi amigo sugirió que ____ en metro.|fuéramos;íbamos;iremos|我朋友建议我们坐地铁去。
+o Se quejó de que nadie lo escuchaba.|他抱怨没人听他说话。
+D Lo que dijo el testigo（证人说的话）
+A Inspectora, el testigo dice que no vio nada.|警官，证人说他什么也没看见。
+B ¿Ah, sí? Ayer me aseguró que había oído un ruido a medianoche.|是吗？昨天他向我保证说半夜听到了声音。
+A Hoy lo niega. Dice que a esa hora estaba durmiendo.|今天他否认了，说那时候在睡觉。
+B Le pedí que me contara su sueño. ¿Sabe qué me respondió?|我让他讲讲他做的梦。您知道他怎么回答吗？
+A Ni idea.|不知道。
+B Que soñó con un hombre alto que salía por la ventana con una caja. ¡Demasiados detalles para un sueño!|他说梦见一个高个子男人抱着箱子从窗户出去。做梦哪有这么多细节！
+? 证人今天说他当时在做什么？|睡觉;看电视;出门
+? 警官为什么怀疑他？|他的“梦”细节太多;他很高;他的箱子不见了
+== 10|条件
+G 只要、除非：siempre que、con tal de que、a menos que
+! 除了 si，还有很多说条件的词，后面都用虚拟式：siempre que / siempre y cuando / con tal de que（只要）、a menos que / a no ser que（除非）、en caso de que（万一）。注意 siempre que + 陈述式是“每次”：Siempre que viene, trae flores。
+e Te lo presto siempre que me lo devuelvas mañana.|只要你明天还，我就借给你。
+e Iremos a pie, a menos que llueva.|我们走路去，除非下雨。
+e En caso de que no esté, deja un mensaje.|万一他不在，就留个口信。
+f Haré cualquier cosa con tal de que ____ feliz.|seas;eres;serás|只要你幸福，我做什么都行。
+f No abras la puerta ____ sea yo.|a menos que;siempre que;con tal de que|除非是我，不然别开门。
+o Puedes quedarte siempre que no hagas ruido. / Siempre que no hagas ruido, puedes quedarte.|只要你不吵，就可以留下。
+G como 的几种用法
+! como + 陈述式放在句首 = 因为：Como llueve, me quedo。como + 虚拟式 = 你要是……（警告）：Como llegues tarde, me voy。como + 动词 = 像、按照：Hazlo como te dije、como quieras（随便你）。cómo 有重音符号 = 怎么。
+e Como no me contestes, me enfadaré.|你要是不回答，我可生气了。
+e Hazlo como quieras.|你想怎么做就怎么做。
+e Como era tarde, cogimos un taxi.|因为太晚了，我们坐了出租车。
+f Como no ____ la habitación, no sales hoy.|ordenes;ordenas;ordenarás|你要是不收拾房间，今天就别出门。
+f Lo he hecho ____ me dijiste.|como;cómo;que como|我是按你说的做的。
+o Como vuelvas a mentir, no te creeré nunca más.|你要是再撒谎，我就永远不相信你了。
+D Las llaves del coche（车钥匙）
+A Mamá, ¿me dejas el coche esta noche?|妈妈，今晚能把车借给我吗？
+B Te lo dejo siempre y cuando vuelvas antes de las doce.|只要你十二点以前回来，就借给你。
+A De acuerdo, a menos que haya mucho tráfico.|好的，除非堵车。
+B ¿A medianoche? Como llegues a las doce y un minuto, vas en bicicleta un mes.|半夜堵车？你要是十二点零一分到，就骑一个月自行车。
+A Vale, vale. ¿Algo más?|好好好。还有别的吗？
+B Sí: en caso de que quede poca gasolina, llenas el depósito. Con tu dinero.|有：万一油不多了，你把油加满。花你自己的钱。
+? 妈妈的条件是什么？|十二点以前回来;不开快车;带弟弟去
+? 晚回来会怎么样？|骑一个月自行车;不能吃饭;要付钱
+== 10|结果和目的
+G 结果：tan … que、de modo que、de ahí que
+! 正式的“所以”：por consiguiente、por lo tanto、de modo que / de manera que + 陈述式。de ahí que（因此才……）后面用虚拟式：Estudió mucho, de ahí que aprobara。de modo que + 虚拟式是“好让……”，说的是目的。
+e Perdió el pasaporte, de modo que no pudo viajar.|他丢了护照，所以没能去旅行。
+e No había reservado; de ahí que no tuviera habitación.|他没有预订，所以才没有房间。
+e Había tanta gente que no pudimos entrar.|人太多了，我们没能进去。
+f Es muy tímido, ____ no hable en público.|de ahí que;así que;por lo tanto|他很害羞，因此才不在大家面前说话。
+f Habla de manera que todos te ____.|entiendan;entienden;entenderán|说得让大家都听懂。
+o El problema era tan grave que llamaron al director.|问题太严重，他们给经理打了电话。
+G 目的：con el fin de、a fin de que、para que
+! 比 para 正式：con el fin de、con el objetivo de、a fin de + 动词原形。不是同一个人做：a fin de que、con el fin de que + 虚拟式。在 venir、ir、salir 后面常用 a：Ha venido a hablar contigo；a que + 虚拟式：Vengo a que me ayudes。
+e Se reunieron con el fin de buscar una solución.|他们开会是为了找到解决办法。
+e Vengo a que me arreglen el móvil.|我来请你们修手机。
+e Bajó la voz para que no lo oyeran.|他压低声音，不让他们听见。
+f Trabaja de noche con el fin ____ pagar sus estudios.|de;que;para|他晚上工作，为的是付学费。
+f Lo escondió para que nadie lo ____.|encontrara;encontró;encontraría|他把它藏了起来，不让人找到。
+o Han cerrado la calle a fin de evitar accidentes.|他们封了路，以免发生事故。
+T El pueblo que se vendió por un euro（卖一欧元的村子）
+- En Valdeluna quedaban solo doce habitantes, de los cuales el más joven tenía sesenta y ocho años.|月亮谷只剩下十二个居民，其中最年轻的六十八岁。
+- Las casas estaban tan abandonadas que por las ventanas crecían árboles.|房子荒废得连窗户里都长出了树。
+- Con el fin de salvar el pueblo, la alcaldesa puso un anuncio: “Se venden casas por un euro”.|为了救这个村子，女村长登了一条广告：“房子一欧元出售。”
+- Había una condición: el comprador tenía que vivir allí todo el año, de modo que nadie pudiera usarlas solo en vacaciones.|有一个条件：买房的人必须全年住在那里，这样谁也不能只把它当度假房。
+- En dos años llegaron nueve familias, un panadero y una programadora que trabaja para una empresa de Berlín.|两年里来了九家人、一位面包师，还有一位为柏林公司工作的程序员。
+- La escuela, cerrada desde 1987, ha vuelto a abrir. Tiene siete alumnos y doce abuelos.|1987 年关闭的学校重新开了，有七个学生和十二位爷爷奶奶。
+? 买房子有什么条件？|全年住在那里;有孩子;会种地
+? 现在村里的学校怎么样？|重新开了;卖掉了;还关着
+== 10|说得更清楚
+G 他的……：cuyo、cuya
+! cuyo 是“……的……”，连接人或东西和属于它的名词，跟着后面的名词变：un escritor cuyos libros leo（我读过他的书的一位作家）、una casa cuya puerta es azul（门是蓝色的房子）。多用在书面语里，口语里常换一种说法。
+e Tengo una amiga cuyo padre es piloto.|我有一个朋友，她爸爸是飞行员。
+e Es una ciudad cuya historia me fascina.|这是一座历史让我着迷的城市。
+e Busco al señor cuyas maletas están aquí.|我在找行李在这里的那位先生。
+f Vive en un pueblo ____ nombre no recuerdo.|cuyo;que su;cuya|他住在一个我想不起名字的镇子里。
+f Es un autor ____ novelas se leen en todo el mundo.|cuyas;cuyos;las cuales|这位作家的小说全世界都有人读。
+o Conozco a un chico cuya madre es jueza.|我认识一个男孩，他妈妈是法官。
+G 多说一句：el cual、quien、lo cual
+! 补充说明时前后有逗号：Mi tío, que vive en Lima, viene hoy。书面语里可以用 el cual / la cual，尤其在长的前置词后面：la mesa debajo de la cual…。lo cual / lo que 指前面整件事：No contestó, lo cual me preocupó。
+e Llegó tarde, lo cual no me sorprendió.|他迟到了，我并不惊讶。
+e Mi abuela, quien nunca fue a la escuela, sabía muchas historias.|我奶奶从没上过学，却知道很多故事。
+e Hay un parque, a través del cual se llega al río.|有一个公园，穿过它就到河边。
+f Aprobaron todos, ____ alegró mucho al profesor.|lo cual;el cual;cual|大家都通过了，这让老师很高兴。
+f Hay una ventana desde ____ se ve el mar.|la cual;el cual;cual|有一扇窗户，从那里看得见大海。
+o Perdió el trabajo lo que cambió su vida.|他失业了，这改变了他的生活。
+T La biblioteca del tren（火车上的图书馆）
+- En el vagón número tres del tren de las siete viaja una biblioteca cuyo dueño nadie conoce.|七点那班火车的三号车厢里有一个图书馆，谁也不认识它的主人。
+- Todo empezó con una novela que alguien dejó en un asiento, dentro de la cual había una nota: “Léeme y déjame aquí”.|一切从有人留在座位上的一本小说开始，书里夹着一张纸条：“读完我，把我留在这里。”
+- Una enfermera la leyó y, a la semana siguiente, dejó otro libro al lado, lo cual animó a los demás.|一位护士读了它，第二个星期在旁边又放了一本书，这鼓励了其他人。
+- Hoy hay más de cien libros, y los viajeros, que antes solo miraban el móvil, se recomiendan lecturas.|现在有一百多本书，以前只看手机的乘客们互相推荐书。
+- El conductor asegura que algunos se pasan de estación para terminar un capítulo.|司机说，有人为了看完一章坐过了站。
+- El mes pasado apareció una nota nueva: “Gracias. Ya puedo jubilarme”. Entonces todos miramos al revisor.|上个月出现了一张新纸条：“谢谢，我可以退休了。”这时我们大家都看向了检票员。
+? 第一本书里夹着什么？|一张纸条;一张车票;一张照片
+? 图书馆的主人大概是谁？|检票员;护士;司机
+== 10|同时和方式
+G 现在分词：怎么做、什么时候做
+! 现在分词（-ando / -iendo）说方式或同时：Entró cantando（唱着歌进来）、Aprendí viendo películas（通过看电影学会的）。也可以说条件：Estudiando así, aprobarás。不能用来修饰名词：不说 una caja conteniendo libros，要说 una caja que contiene libros。
+e Se gana la vida pintando casas.|他靠刷房子谋生。
+e Aprendió español escuchando canciones.|他听歌学会了西班牙语。
+e Salió corriendo.|他跑着出去了。
+f Me desperté ____ en ti.|pensando;pensar;pensado|我醒来的时候在想你。
+f Buscamos a una persona ____ alemán.|que hable;hablando;hablado|我们在找一个会说德语的人。
+o Pasamos la tarde jugando a las cartas.|我们打牌打了一下午。
+G 一……就：al + 动词原形、nada más
+! al + 动词原形 = ……的时候：Al salir, cerré la puerta。nada más + 动词原形 = 一……就：Nada más llegar, se acostó。con solo + 动词原形 = 只要……就。用 apenas + 变位动词也是“刚刚一”：Apenas llegó, empezó a llover。
+e Al entrar, noté un olor extraño.|进门的时候，我闻到一种奇怪的味道。
+e Nada más verla, supe que era ella.|一看见她，我就知道是她。
+e Apenas salimos, se puso a nevar.|我们刚出门就下起了雪。
+f ____ abrir la carta, se puso pálido.|Al;En;Cuando|打开信的时候，他脸色变白了。
+f Nada más ____ el examen, me fui a casa.|terminar;terminé;terminando|一考完我就回家了。
+o Al verme, se echó a reír. / Se echó a reír al verme.|看见我，他笑了起来。
+D El truco del violín（小提琴的秘诀）
+A Tocas de maravilla. ¿Cómo aprendiste?|你拉得太好了。你是怎么学会的？
+B Practicando en el metro. Al principio la gente se alejaba al oírme.|在地铁里练习。一开始大家一听见就走开。
+A ¿Y no te daba vergüenza?|你不觉得不好意思吗？
+B Muchísima. Pero un día, nada más empezar a tocar, una niña se puso a bailar.|特别不好意思。可是有一天，我刚开始拉，一个小女孩就跳起舞来。
+A ¡Qué bonito!|真美好！
+B Sí. Hasta que su padre me dio cinco euros diciendo: “Por favor, pare, que perdemos el tren”.|是啊。直到她爸爸给了我五欧元，说：“请停一下吧，我们要赶不上车了。”
+? B 在哪里练习？|地铁里;学校;家里
+? 女孩的爸爸为什么给钱？|想让他停下来;很喜欢他的音乐;想学小提琴
+== 10|猜测和感叹
+G 猜过去的事：habrá salido、estaría、habría salido
+! 猜刚才发生的事用 habrá + 过去分词：Habrá perdido el tren（他大概没赶上火车）。猜过去那时候的情况用条件式：Serían las tres（那时大概三点）、Estaría cansado。猜更早的事用 habría + 过去分词。deber de + 动词原形也表示猜测，deber 是应该。
+e No contestan: habrán salido.|没人接电话，大概出门了。
+e Tendría entonces unos veinte años.|他那时候大概二十岁。
+e Debe de ser muy caro.|这一定很贵。
+f No encuentro el paraguas. Lo ____ en el autobús.|habré dejado;haya dejado;dejara|伞找不到了，我大概忘在公共汽车上了。
+f ____ las cinco cuando volvió.|Serían;Serán de;Sean|他回来的时候大概五点。
+o A estas horas ya habrán llegado a Roma. / Ya habrán llegado a Roma a estas horas.|这个时候他们大概已经到罗马了。
+G 多么……：lo … que、qué … tan
+! 强调程度用 lo + 形容词 / 副词 + que，形容词跟着人变：No sabes lo guapas que están（你不知道她们有多漂亮）、Mira lo bien que canta。感叹句：¡Qué día tan bonito!、¡Cuánta gente!、¡Cómo llueve!，都有重音符号。
+e No te imaginas lo difícil que fue.|你想象不到那有多难。
+e ¡Qué ciudad más ruidosa!|多吵的城市啊！
+e Me sorprende lo rápido que aprendes.|你学得这么快，我很惊讶。
+f No sabes lo ____ que estoy.|cansada;cansado el;cansancio|你不知道我有多累。（女）
+f ¡____ gente hay en la playa!|Cuánta;Cuánto;Qué de la|海滩上人真多啊！
+o Es increíble lo bien que habla.|他说得那么好，真不可思议。
+D ¿Dónde estará Rubén?（鲁文会在哪里？）
+A Son las diez y Rubén no ha llegado. ¿Dónde estará?|十点了，鲁文还没到。他会在哪儿呢？
+B Se habrá dormido. Ya sabes lo tarde que se acuesta.|大概睡过头了。你知道他睡得多晚。
+A Ayer se fue a las doce, y serían las dos cuando me mandó un mensaje.|他昨天十二点走的，给我发信息的时候大概两点了。
+B ¿Y qué decía?|写了什么？
+A “¡Qué nervioso estoy! Mañana no me esperéis en la puerta.” No lo entendí.|“我好紧张！明天别在门口等我。”我没看懂。
+B ¡Claro! Debe de haber entrado ya. Mira en la primera fila... ¡Lleva una hora ahí sentado!|明白了！他一定已经进去了。你看第一排……他坐在那儿一个小时了！
+? A 一开始以为鲁文怎么了？|不知道他在哪里;他生病了;他不想来
+? 鲁文其实在哪里？|已经坐在第一排;还在睡觉;在门口
+== 10|文章里的连接词
+G 正式的原因：puesto que、dado que、debido a
+! 文章里“因为”可以用 puesto que、dado que、ya que + 陈述式；debido a、a causa de + 名词。强调原因：por eso mismo、de ahí。否认一个原因用 no porque + 虚拟式：No lo hago porque me guste, sino porque es necesario。
+e Dado que no hay dinero, el proyecto se cancela.|由于没有资金，项目取消。
+e El vuelo se retrasó a causa de la niebla.|航班因雾延误。
+e No vine porque me obligaran, sino porque quise.|我来不是因为有人逼我，而是因为我愿意。
+f ____ la huelga, no hay trenes.|Debido a;Dado que;Puesto que|由于罢工，没有火车。
+f No lo digo porque ____ enfadada, sino porque es verdad.|esté;estoy;estaría|我这么说不是因为生气，而是因为这是事实。
+o Puesto que todos están de acuerdo, podemos empezar. / Podemos empezar puesto que todos están de acuerdo.|既然大家都同意，我们就可以开始了。
+G 正式的转折和补充：no obstante、es más、en cuanto a
+! 转折：no obstante、sin embargo（然而）、por el contrario（相反）、mientras que（而）。补充：es más（甚至可以说）、asimismo（同样）。换话题：en cuanto a、con respecto a（至于）。改口：mejor dicho（更准确地说）、o sea（也就是说）。
+e Es un buen plan; no obstante, es muy caro.|计划很好，然而太贵了。
+e En cuanto al precio, podemos hablar.|至于价格，我们可以谈。
+e No me gusta; es más, me parece horrible.|我不喜欢，甚至觉得很难看。
+f Yo trabajo mucho, ____ él no hace nada.|mientras que;en cuanto a;es más|我工作很多，而他什么也不做。
+f En cuanto ____ horario, no hay cambios.|al;el;del|至于时间，没有变化。
+o Vive en Francia o mejor dicho en la frontera.|他住在法国，更准确地说是在边境。
+T ¿Trabajar menos para producir más?（少工作，多产出？）
+- Cada vez son más las empresas que prueban la semana laboral de cuatro días.|试行每周工作四天的公司越来越多。
+- Sus defensores afirman que los empleados descansan mejor y, por consiguiente, cometen menos errores.|支持的人说，员工休息得更好，因此错误更少。
+- Es más, algunos estudios indican que la producción no solo no baja, sino que aumenta.|不仅如此，一些研究显示，产量不但不下降，反而上升。
+- No obstante, el modelo no es aplicable a todos los sectores, puesto que un hospital, por ejemplo, no puede cerrar los viernes.|然而，这种做法并不适合所有行业，因为医院之类的地方星期五不能关门。
+- En cuanto a los trabajadores, la mayoría está encantada, mientras que otros se quejan de que tienen que hacer lo mismo en menos tiempo.|至于员工，大多数人非常满意，而另一些人抱怨要用更少的时间做同样多的事。
+- En definitiva, tal vez la pregunta no sea cuántas horas trabajamos, sino cómo las aprovechamos.|归根到底，问题也许不是我们工作多少小时，而是怎么利用这些时间。
+? 为什么不是所有行业都适合？|有的地方不能关门一天;员工不愿意;产量会下降
+? 有些员工抱怨什么？|时间少了，工作一样多;工资低了;休息太多
+== 10|人的变化
+G 动词短语：llegar a、acabar por、dejar + 分词
+! llegar a + 动词原形 = 到了……的地步：Llegué a pensar que era broma。acabar por + 动词原形 / acabar + 现在分词 = 最后还是：Acabó aceptando。dejar + 过去分词 = 做好放着：Dejó escrita una nota。tener + 过去分词 = 已经……好：Tengo leídas diez páginas。
+e Acabarás acostumbrándote.|你最后会习惯的。
+e Llegó a ser presidente.|他当上了总统。
+e Dejé pagada la cuenta.|我把账先付好了。
+f Después de discutir, acabaron ____ una solución.|encontrando;encontrar;encontrado|争论以后，他们最后找到了办法。
+f Con los años llegó ____ tener tres tiendas.|a;de;por|过了几年，他竟然有了三家店。
+o Dejó dicho que volvería a las cuatro.|他留了话说四点回来。
+G 小、大和感情：-ito、-ón、-azo
+! -ito / -ita 表示小或者亲切：casita、perrito、un momentito。-ón / -ona 表示大或者程度强：problemón、dormilón。-azo 表示大、很棒或者一击：cochazo、portazo。有些已经是固定的词：bolsillo（口袋）、ventanilla（窗口）。以 -e、-n、-r 结尾的词常加 -cito：cochecito。
+e ¿Me esperas un momentito?|你等我一小会儿好吗？
+e ¡Menudo problemón tenemos!|我们遇到大麻烦了！
+e Dio un portazo y se fue.|他砰的一声关上门走了。
+f Vivían en una ____ junto al río.|casita;casito;casazo|他们住在河边的一座小房子里。
+f Mi hermano duerme hasta las doce: es un ____.|dormilón;dormidito a;dormitorio|我哥哥睡到十二点，是个瞌睡虫。
+o Se compró un cochazo carísimo.|他买了一辆贵得要命的豪车。
+T La abuela youtuber（当网红的奶奶）
+- Todo empezó por aburrimiento, un domingo de invierno.|一切开始于一个冬天的星期天，因为无聊。
+- Mi abuela, que no sabía ni encender el ordenador, me pidió que la grabara haciendo croquetas.|我奶奶连电脑都不会开，却让我拍她做炸丸子。
+- “Un poquito de sal, un chorrito de leche y mucha paciencia”, decía a la cámara.|“一点点盐，一点点牛奶，还要很多耐心，”她对着镜头说。
+- Acabamos subiendo el vídeo para que lo viera la familia. Una semana después tenía dos millones de visitas.|我们最后把视频传到网上给家里人看。一个星期后，有两百万人看过。
+- Llegaron a llamarla de la televisión, pero ella no quiso ir: ese día tenía partida de cartas.|连电视台都给她打了电话，可是她不去，因为那天要打牌。
+- Ahora tiene noventa y un años y contesta ella misma los comentarios. Firma siempre igual: “Un besazo, y ponte el abrigo”.|现在她九十一岁，亲自回复留言，最后总是写：“大大地亲你一下，记得穿外套。”
+? 第一个视频是给谁看的？|家里人;电视台;朋友们
+? 她为什么不去电视台？|那天要打牌;太远;身体不好
+== 10|意思的细节
+G 陈述式还是虚拟式，意思不同
+! 有些动词两种都可以，意思不一样。decir que + 陈述式 = 说；+ 虚拟式 = 让。sentir que + 陈述式 = 觉得；+ 虚拟式 = 遗憾。insistir en que + 陈述式 = 坚持说；+ 虚拟式 = 坚持要。entender que + 虚拟式 = 理解、可以接受。
+e Siento que me estás mintiendo.|我觉得你在骗我。
+e Siento que te vayas.|你要走，我很难过。
+e Insiste en que vayamos con él.|他坚持要我们跟他去。
+f Dice que ____ la puerta, que hace frío.|cierres;cierras;cerrarás|他让你关门，天冷。
+f Entiendo que ____ enfadado; yo también lo estaría.|estés;estar;estuvo|我理解你生气，换了我也会。
+o Insistió en que pagáramos nosotros.|他坚持要我们付钱。
+G 不管怎么样：sea como sea、pase lo que pase
+! 重复虚拟式动词表示“不管……”：pase lo que pase（不管发生什么）、digan lo que digan（不管别人说什么）、sea quien sea（不管是谁）、vayas donde vayas（不管你去哪里）。quieras o no（不管你愿不愿意）也是同一类。过去用 fuera como fuera。
+e Pase lo que pase, estaré contigo.|不管发生什么，我都和你在一起。
+e Digan lo que digan, yo lo haré.|不管别人怎么说，我都要做。
+e Quieras o no, tendrás que decírselo.|不管你愿不愿意，都得告诉他。
+f ____ quien sea, no abras.|Sea;Es;Será|不管是谁，都别开门。
+f Vayas donde ____, llámame.|vayas;vas;irás|不管你去哪里，给我打电话。
+o Cueste lo que cueste, terminaré la carrera. / Terminaré la carrera cueste lo que cueste.|无论如何我都要读完大学。
+D La decisión de Marcos（马科斯的决定）
+A Mis padres insisten en que estudie Derecho, como ellos.|我父母坚持要我像他们一样学法律。
+B ¿Y tú qué quieres?|你自己想学什么？
+A Quiero ser carpintero. Siento que con la madera soy yo mismo.|我想当木匠。我觉得和木头在一起才是我自己。
+B Entiendo que tengan miedo, pero, hagas lo que hagas, tienes que vivirlo tú.|我理解他们担心，可是不管你做什么，过日子的是你自己。
+A Eso mismo dijo mi abuelo. Y me regaló sus herramientas.|我爷爷也这么说，还把他的工具送给了我。
+B Pues ya sabes: digan lo que digan, empieza por hacerles una mesa preciosa.|那就好办了：不管他们说什么，先给他们做一张漂亮的桌子。
+? 父母想让马科斯做什么？|学法律;当木匠;开商店
+? 谁支持马科斯？|爷爷;父母;老师
+== 9|语气和强调
+G 强调：sí que、es … quien、lo que
+! 强调一件事：Sí que me gusta（我确实喜欢）。“是……的”用 ser + quien / donde / cuando / como：Fue Ana quien llamó、Es aquí donde vivo。用 lo que … es：Lo que necesito es dormir。反对别人的话用 si：¡Si yo no he dicho nada!（我可什么都没说！）
+e Fue en Cádiz donde la conocí.|我是在加的斯认识她的。
+e Lo que pasa es que no tengo tiempo.|问题是我没有时间。
+e Esta vez sí que tienes razón.|这次你确实说得对。
+f Fue mi hermano ____ rompió el jarrón.|quien;donde;lo que|是我弟弟打碎了花瓶。
+f Es así ____ se hace.|como;quien;que donde|就是这样做的。
+o Lo que más me molesta es el ruido. / El ruido es lo que más me molesta.|最让我烦的是噪音。
+G 口语的反应：¡Qué va!、¡Menos mal!、¡Ni hablar!
+! 聊天时的短反应很有用：¡Qué va!（哪里啊，才不是）、¡Menos mal!（幸亏）、¡Ni hablar!（想都别想）、¡No me digas!（不会吧）、¡Anda ya!（得了吧）、¡Ya ves!（可不是嘛）。menos mal que 后面用陈述式。
+e ¿Estás cansado? – ¡Qué va!|你累吗？一点儿也不！
+e ¡Menos mal que has llegado!|幸亏你来了！
+e ¿Prestarle dinero otra vez? ¡Ni hablar!|再借钱给他？想都别想！
+f ¡____ que llevas paraguas! Está lloviendo.|Menos mal;Qué va;Ni hablar|幸亏你带了伞！下雨了。
+f Me caso en junio. – ¡No me ____!|digas;dices;dirás|我六月结婚。不会吧！
+o Menos mal que nadie se hizo daño.|幸亏没有人受伤。
+D La cena sorpresa（惊喜晚餐）
+A ¿Fuiste tú quien le contó a Laura lo de la cena sorpresa?|是你把惊喜晚餐的事告诉劳拉的？
+B ¡Qué va! ¡Si yo no he hablado con ella en toda la semana!|才不是！我一个星期都没跟她说过话！
+A Pues lo sabe. Me ha preguntado qué ropa debe ponerse.|可她知道了，还问我该穿什么。
+B ¡No me digas! Entonces fue Tomás. No sabe guardar un secreto.|不会吧！那就是托马斯，他保守不了秘密。
+A Lo que me preocupa es que ya no será una sorpresa.|我担心的是，这就不算惊喜了。
+B Menos mal que la cena era para ti, y no para ella. ¡Feliz cumpleaños!|幸亏晚餐是给你准备的，不是给她。生日快乐！
+? B 认为是谁说出去的？|托马斯;劳拉;A
+? 惊喜晚餐其实是给谁的？|A;劳拉;托马斯
+== 9|回头看
+G 复习：过去、假设和愿望放在一起
+! 虚拟式看前面的动词：现在或将来 → haga / haya hecho，过去或条件式 → hiciera / hubiera hecho。比较：Espero que venga（希望他来）、Esperaba que viniera（当时希望他来）、Ojalá viniera（要是他能来就好了，不太可能）、Ojalá hubiera venido（要是他当时来了就好了）。
+e Ojalá pudiera quedarme más.|我要是能多待些日子就好了。
+e Ojalá lo hubiera sabido antes.|我要是早知道就好了。
+e Me habría gustado que lo vieras.|我真希望你看到了。
+f Ojalá ____ aquí ayer; te habría encantado.|hubieras estado;estés;estarás|你昨天在这里就好了，你会特别喜欢。
+f Esperaba que ____ más gente a la fiesta.|viniera;venga a;vendrá|我本来希望来参加聚会的人多一些。
+o Ojalá no hubiéramos vendido la casa.|我们要是没卖掉那座房子就好了。
+G 固定搭配：llevar a cabo、tener en cuenta、meter la pata
+! 很多意思要整块记：llevar a cabo（实行）、tener en cuenta（考虑到）、echar de menos（想念）、hacer falta（需要）、meter la pata（说错话、办错事）、tomar el pelo（开玩笑、骗着玩）、costar trabajo（费力）、valer la pena（值得）。动词按平时的规则变位。
+e Has metido la pata.|你办错事了。
+e Hay que tener en cuenta el clima.|要考虑到气候。
+e ¿Me estás tomando el pelo?|你在逗我吗？
+f Vale la ____ intentarlo.|pena;pata;falta|值得试一试。
+f Me ____ trabajo levantarme en invierno.|cuesta;toma;lleva|冬天我起床很费力。
+o Echo de menos las comidas de mi abuela.|我想念奶奶做的饭。
+T La última clase（最后一课）
+- El último día de clase, la profesora Pilar entró sin libros, como si se hubiera olvidado de algo.|最后一天上课，皮拉尔老师没带书就进来了，好像忘了什么。
+- “Hoy no habrá gramática”, dijo. “Quiero que cada uno cuente cuándo metió la pata en español.”|“今天不讲语法，”她说，“我想让每个人讲讲自己用西班牙语闹过什么笑话。”
+- Yo conté que había dicho en una cena que estaba “embarazada”, cuando lo que quería decir era que me daba vergüenza.|我说，有一次吃晚饭时我说自己“怀孕了”，其实是想说不好意思。
+- Un compañero reconoció que en la peluquería había pedido que le cortaran “el caballo” en vez del cabello.|一位同学承认，他在理发店请人家剪“马”，把“头发”说错了。
+- Nos reímos tanto que vino el director a ver qué pasaba.|我们笑得太厉害，校长都过来看出了什么事。
+- “¿Lo veis?”, dijo Pilar al despedirse. “Si no os hubierais equivocado, hoy no tendríais nada que contar.”|“看到了吧？”皮拉尔告别时说，“你们要是没有说错过，今天就没有故事可讲了。”
+? 最后一课做了什么？|讲说错话的故事;考试;学语法
+? 老师想说明什么？|犯错也有价值;语法不重要;不应该犯错

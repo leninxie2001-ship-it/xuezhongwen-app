@@ -66,8 +66,9 @@ for (const [course, c] of Object.entries(COURSES)) for (let n = 1; n <= 9; n++) 
   for (const s of stages) for (const y of s.grammar) if (y.text.length !== (zh ? 2 : 1) || !y.order || !y.fill.length || !y.ex.length) throw new Error(`${f}: incomplete: ${y.title}`);
   for (const s of stages) for (const d of s.talks) if (!d.qs.length || !d.lines.length || (d.lines.some((x) => x.who === 'N') && d.lines.some((x) => x.who !== 'N'))) throw new Error(`${f}: incomplete: ${d.title}`);
   // The stages have to cover the lessons of the level exactly, or lessons drop out of the path.
-  const list = levels[course][n], named = list.filter((x) => x[0] === '#').length, rest = list.length % 10;
-  const units = named || Math.floor(list.length / 10) + (rest >= 4 ? 1 : 0), sum = stages.reduce((a, s) => a + s.units, 0);
+  // Words before the first '#' line are cut into tens, each '#' line is one lesson.
+  const list = levels[course][n], cut = list.findIndex((x) => x[0] === '#'), plain = cut < 0 ? list.length : cut;
+  const units = list.filter((x) => x[0] === '#').length + (plain ? Math.max(1, Math.floor(plain / 10) + (plain % 10 >= 4 ? 1 : 0)) : 0), sum = stages.reduce((a, s) => a + s.units, 0);
   if (sum !== units) throw new Error(`${f}: the stages have ${sum} lessons, the level has ${units}`);
   teach[`${course}-${n}`] = stages;
   console.log(`teach ${course} ${n}:`, stages.length, 'stages');

@@ -7,6 +7,7 @@ import { Quiz } from '../../components/Quiz';
 import { WordPic } from '../../components/WordPic';
 import { hasPicture } from '../../lib/actions';
 import { UNITS } from '../../lib/data';
+import { pairItems, pairMeaning, pairParts, pairPinyin, pairsOf, pairText } from '../../lib/pairs';
 import { exMeaning, fit, lessonTypes, makeItems, meaning, say, unitTitle } from '../../lib/quiz';
 import { useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
@@ -22,7 +23,7 @@ export default function Lesson() {
   const [res, setRes] = useState({ ok: 0, gain: 0, pct: 0, newUnlock: false });
   const missedSet = useMemo(() => new Set<string>(), [run]);
   const stats = useMemo(() => ({ ok: 0, gain: 0 }), [run]);
-  const items = useMemo(() => makeItems(u.words, lessonTypes(u.c), lang), [run, unit]);
+  const items = useMemo(() => [...makeItems(u.words, lessonTypes(u.c), lang), ...pairItems(u.words)], [run, unit]);
   const w = u.words[i];
 
   useEffect(() => { if (phase === 'cards') say(w.h, u.c); }, [i, phase]);
@@ -32,11 +33,12 @@ export default function Lesson() {
       <Stack.Screen options={{ gestureEnabled: false }} />
       <Quiz key={run} items={items} onQuit={() => router.back()}
         onAnswer={(it, good) => {
-          if (good) { if (!missedSet.has(it.w.key)) stats.ok++; stats.gain += addXP(10); known(it.w.key); return false; }
-          missedSet.add(it.w.key); missed(it.w.key); return true;
+          const id = `${it.type === 'pair' ? 'pair ' : ''}${it.w.key}`; // a word can have two questions
+          if (good) { if (!missedSet.has(id)) stats.ok++; stats.gain += addXP(10); known(it.w.key); return false; }
+          missedSet.add(id); missed(it.w.key); return true;
         }}
         onDone={() => {
-          const pct = Math.round((stats.ok / u.words.length) * 100);
+          const pct = Math.round((stats.ok / items.length) * 100);
           const f = finishLesson(unit, pct);
           setRes({ ok: stats.ok, gain: stats.gain + f.gain, pct, newUnlock: f.newUnlock });
           setPhase('result');
@@ -90,6 +92,23 @@ export default function Lesson() {
             <Text style={{ fontSize: 20, color: C.ink }}>{w.ex}  🔊</Text>
             <Text style={{ color: C.mute, marginTop: 2 }}>{exMeaning(w, lang)}</Text>
           </Pressable>
+          {pairsOf(w).length > 0 && (
+            <View style={st.pairs}>
+              <Text style={st.pairT}>{t.pairs}</Text>
+              {pairsOf(w).map((p) => {
+                const [a, partner, b] = pairParts(u.c, p);
+                return (
+                  <Pressable key={p.s} style={st.pair} accessibilityRole="button" onPress={() => say(pairText(u.c, p), u.c)}>
+                    <View style={{ flexShrink: 1 }}>
+                      <Text style={{ fontSize: 18, color: C.ink }}>{a}<Text style={{ fontWeight: '800', color: C.red }}>{partner}</Text>{b}  🔊</Text>
+                      {u.c === 'zh' && <Text style={{ fontSize: 14, color: C.red }}>{pairPinyin(p)}</Text>}
+                    </View>
+                    <Text style={st.pairM}>{pairMeaning(p, lang)}</Text>
+                  </Pressable>
+                );
+              })}
+            </View>
+          )}
         </View>
       </ScrollView>
       <View style={S.foot}>
@@ -111,6 +130,10 @@ const st = StyleSheet.create({
   mean: { fontSize: 20, fontWeight: '800', color: C.ink, marginTop: 6, marginBottom: 14, textAlign: 'center' },
   spk: { borderWidth: 2, borderColor: C.line, borderRadius: 12, paddingVertical: 8, paddingHorizontal: 14 },
   ex: { backgroundColor: C.soft, borderRadius: 14, padding: 12, marginTop: 16, alignSelf: 'stretch' },
+  pairs: { alignSelf: 'stretch', marginTop: 14 },
+  pairT: { color: C.mute, fontWeight: '700', marginBottom: 2 },
+  pair: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12, minHeight: 44, paddingVertical: 6, borderTopWidth: 1, borderColor: C.line },
+  pairM: { color: C.mute, fontSize: 15, flexShrink: 1, textAlign: 'right' },
   stamp: { width: 110, height: 110, borderWidth: 6, borderColor: C.red, borderRadius: 22, alignItems: 'center', justifyContent: 'center', transform: [{ rotate: '-8deg' }], marginVertical: 12 },
   stampT: { fontSize: 60, fontWeight: '900', color: C.red },
   stats: { flexDirection: 'row', gap: 10, marginVertical: 12, alignSelf: 'stretch' },

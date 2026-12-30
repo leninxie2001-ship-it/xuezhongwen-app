@@ -1,0 +1,23 @@
+喝|喝 [水]|drink water|beber agua|面包;饺子;苹果
+喝|喝 [茶]|drink tea|beber té|米饭;鸡蛋;包子
+喝|喝 [牛奶]|drink milk|beber leche|面包;水果;饺子
+水|[喝] 水|drink water|beber agua|吃;穿;坐
+水|[热] 水|hot water|agua caliente|贵;忙;高兴
+茶|[喝] 茶|drink tea|beber té|吃;穿;读
+茶|[热] 茶|hot tea|té caliente|贵;漂亮;高兴
+牛奶|[喝] 牛奶|drink milk|beber leche|吃;穿;坐
+牛奶|[买] 牛奶|buy milk|comprar leche|穿;坐;听
+水果|[吃] 水果|eat fruit|comer fruta|喝;穿;读
+水果|[买] 水果|buy fruit|comprar fruta|喝;坐;听
+苹果|[吃] 苹果|eat an apple|comer una manzana|喝;穿;听
+苹果|一 [个] 苹果|one apple|una manzana|本;件;只
+鸡蛋|[吃] 鸡蛋|eat eggs|comer huevos|喝;穿;坐
+鸡蛋|两 [个] 鸡蛋|two eggs|dos huevos|本;件;只
+面包|[吃] 面包|eat bread|comer pan|喝;穿;读
+面包|[买] 面包|buy bread|comprar pan|喝;坐;听
+饺子|[吃] 饺子|eat dumplings|comer jiaozi|喝;穿;读
+饺子|[做] 饺子|make dumplings|hacer jiaozi|喝;坐;听
+包子|[吃] 包子|eat steamed buns|comer bollos al vapor|喝;穿;听
+包子|[买] 包子|buy steamed buns|comprar bollos al vapor|喝;坐;读
+杯子|一 [个] 杯子|one cup|una taza|本;件;只
+杯子|[大] 杯子|a big cup|una taza grande|高兴;好吃;冷

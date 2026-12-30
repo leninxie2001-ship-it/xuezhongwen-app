@@ -9,13 +9,13 @@ import { join, resolve } from 'node:path';
 
 const tmp = mkdtempSync(join(tmpdir(), 'audio-'));
 execFileSync(process.execPath, ['node_modules/typescript/lib/tsc.js', '--ignoreConfig', '--outDir', tmp, '--rootDir', 'src/lib', '--module', 'commonjs', '--target', 'es2022', '--ignoreDeprecations', '6.0',
-  '--noCheck', '--skipLibCheck', '--jsx', 'react-jsx', 'src/lib/story.ts', 'src/lib/mock.ts', 'src/lib/audioId.ts'], { stdio: 'inherit' });
+  '--noCheck', '--skipLibCheck', '--jsx', 'react-jsx', 'src/lib/story.ts', 'src/lib/pairs.ts', 'src/lib/mock.ts', 'src/lib/audioId.ts'], { stdio: 'inherit' });
 // The app's own modules are used, without the parts that need a phone.
 const load = Module._load;
 Module._load = (name, ...rest) => (/^(expo|react|@react|firebase)/.test(name) ? {} : load(name, ...rest));
 const lib = (n) => createRequire(join(tmp, 'x.js'))(`./${n}.js`);
 const { ALL, COURSES, levelsOf } = lib('data'), { stagesOf, show, pinyin } = lib('teach'), { storiesOf, tokens, lookUp } = lib('story');
-const { examOf, isListening, mockLines } = lib('mock'), { audioId } = lib('audioId');
+const { examOf, isListening, mockLines } = lib('mock'), { audioId } = lib('audioId'), { pairsOf, pairText, pairPinyin } = lib('pairs');
 
 const out = new Map(), clash = [];
 function add(c, v, s, more = {}) {
@@ -27,6 +27,7 @@ function add(c, v, s, more = {}) {
 for (const w of ALL) {
   add(w.c, 'f', w.h, w.c === 'zh' ? { p: w.p } : {});
   add(w.c, 'f', w.ex, w.c === 'zh' ? { w: [w.h, w.p] } : {});
+  for (const p of pairsOf(w)) add(w.c, 'f', pairText(w.c, p), w.c === 'zh' ? { p: pairPinyin(p) } : {});
 }
 for (const c of COURSES) for (const lv of levelsOf(c)) {
   const line = (v, l) => add(c, v, show(c, l.s), c === 'zh' ? { p: pinyin(l.s) } : {});

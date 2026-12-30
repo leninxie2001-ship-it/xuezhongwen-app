@@ -28,6 +28,15 @@ regenerate `src/lib/content.ts`.
 Progress is saved by lesson id. `src/lib/legacy.ts` keeps the lessons of the old HSK 2.0 course so that
 `src/lib/migrate.ts` can carry old progress over. If words move between lessons again, that needs a new migration.
 
+### Words that go together
+
+`content/pairs/hskN.txt`, `enN.txt` and `esN.txt` say what a word is often used with: 喝 + 水, transfer + money, una camisa + roja.
+One phrase per line, the partner in `[ ]`: `word|phrase|english|spanish|wrong;wrong;wrong` in the Chinese course (spaces between
+the words, only words up to that level) and `word|phrase|chinese|wrong;wrong;wrong` in the others. The card of the word shows its
+phrases, and a lesson ends with up to three questions about them. Run `node scripts/build-content.mjs` after editing. So far
+only a sample: 吃喝 (HSK 1), the first B2 lesson, pink (A2) and the colours of DELE A1. New phrases need recordings; until then
+the phone's voice reads them.
+
 ### Pictures of words
 
 In 20 moving pictures the bear acts out verbs of HSK 1. A lesson card shows the picture with the word; a quiz shows it only after the

@@ -2473,7 +2473,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "出来 ， 出去",
+      "出来，出去",
       "来 or 去: towards me or away",
       "来 o 去: hacia mí o hacia allá"
      ],
@@ -2609,7 +2609,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "今天 比 昨天 冷",
+      "今天比昨天冷",
       "比: comparing two things",
       "比: comparar dos cosas"
      ],
@@ -2947,7 +2947,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "每 天 都 …",
+      "每天都 …",
       "每 … 都 …: every",
       "每 … 都 …: cada, todos los"
      ],
@@ -3015,7 +3015,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "看 完 ， 听 懂",
+      "看完，听懂",
       "What came out of the action",
       "El resultado de la acción"
      ],
@@ -3083,7 +3083,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "离 这儿 很 近",
+      "离这儿很近",
       "离: how far away",
       "离: a qué distancia"
      ],
@@ -3355,7 +3355,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "他 跑 得 很 快",
+      "他跑得很快",
       "得: how well you do it",
       "得: cómo lo haces"
      ],
@@ -3491,7 +3491,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "我 最 喜欢 …",
+      "我最喜欢 …",
       "最: the most",
       "最: el que más"
      ],
@@ -3559,7 +3559,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "看 看 ， 走 一 走",
+      "看看，走一走",
       "Saying the verb twice",
       "Decir el verbo dos veces"
      ],
@@ -3829,7 +3829,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "茶 还是 咖啡 ？",
+      "茶还是咖啡？",
       "还是: A or B?",
       "还是: ¿A o B?"
      ],
@@ -3967,7 +3967,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "门 开 着",
+      "门开着",
       "着: how things are",
       "着: cómo están las cosas"
      ],
@@ -4035,7 +4035,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "跟 朋友 一起",
+      "跟朋友一起",
       "跟 … 一起: together with",
       "跟 … 一起: junto con"
      ],
@@ -4307,7 +4307,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "我 去 过 中国",
+      "我去过中国",
       "过: have you ever …?",
       "过: ¿alguna vez…?"
      ],
@@ -4443,7 +4443,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "没有 你 这么 高",
+      "没有你这么高",
       "没有: not as … as",
       "没有: no tan … como"
      ],
@@ -4511,7 +4511,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "学 了 三 年",
+      "学了三年",
       "How long it took",
       "Cuánto tiempo duró"
      ],
@@ -5385,7 +5385,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "或者 ， 还是",
+      "或者，还是",
       "或者: “or” in a statement",
       "或者: «o» en una afirmación"
      ],
@@ -5455,7 +5455,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "应该 ， 必须 ， 需要",
+      "应该，必须，需要",
       "Should, must, need to",
       "Deber, tener que, necesitar"
      ],
@@ -5725,7 +5725,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "吃饭以前 ， 下课以后",
+      "吃饭以前，下课以后",
       "Before and after",
       "Antes y después"
      ],
@@ -5929,7 +5929,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "看得懂 ， 看不懂",
+      "看得懂，看不懂",
       "得 and 不: can or can't manage",
       "得 y 不: se puede o no se puede"
      ],
@@ -6741,7 +6741,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "好极了 ， 忙得很",
+      "好极了，忙得很",
       "极了, 得很: extremely",
       "极了, 得很: muchísimo"
      ],
@@ -6809,7 +6809,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "记住 ， 遇到",
+      "记住，遇到",
       "住, 到: more results",
       "住, 到: más resultados"
      ],
@@ -6877,7 +6877,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "几乎 ， 差 不 多",
+      "几乎，差不多",
       "几乎: almost",
       "几乎: casi"
      ],
@@ -7607,7 +7607,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "不是 … 吗 ？",
+      "不是 … 吗？",
       "不是 … 吗: isn't it so?",
       "不是 … 吗: ¿no es verdad que …?"
      ],
@@ -7811,7 +7811,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "向 ， 对",
+      "向，对",
       "向, 对: to whom, towards what",
       "向, 对: a quién, hacia dónde"
      ],
@@ -8287,7 +8287,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "冷死了 ， 静下来",
+      "冷死了，静下来",
       "下来, 下去: settling down, going on",
       "下来, 下去: calmarse, continuar"
      ],
@@ -9099,7 +9099,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "… 的话 ， 就 …",
+      "… 的话，就 …",
       "的话: if, in speech",
       "的话: si, al hablar"
      ],
@@ -9167,7 +9167,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "两三天 ， 大概十个人",
+      "两三天，大概十个人",
       "About how many",
       "Más o menos cuántos"
      ],
@@ -9507,7 +9507,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "却 ， 不过",
+      "却，不过",
       "却, 不过: but, however",
       "却, 不过: pero, sin embargo"
      ],
@@ -9575,7 +9575,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "敢 ， 不敢",
+      "敢，不敢",
       "敢: to dare",
       "敢: atreverse"
      ],
@@ -9645,7 +9645,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "由 小王 介绍",
+      "由小王介绍",
       "由: done by whom",
       "由: a cargo de quién"
      ],
@@ -9880,7 +9880,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "… ， 甚至 …",
+      "… ，甚至 …",
       "甚至: even, going further",
       "甚至: incluso, hasta"
      ],
@@ -9948,7 +9948,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "也许 ， 肯定 ， 大概",
+      "也许，肯定，大概",
       "How sure are you?",
       "¿Qué tan seguro estás?"
      ],
@@ -10263,7 +10263,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "… ， 因此 …",
+      "… ，因此 …",
       "因此: therefore",
       "因此: por eso"
      ],
@@ -10574,7 +10574,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "难道 … 吗 ？",
+      "难道 … 吗？",
       "难道: do you really mean …?",
       "难道: ¿acaso …?"
      ],
@@ -10751,7 +10751,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "从来 不 ， 从来 没",
+      "从来不，从来没",
       "从来: never",
       "从来: nunca"
      ],
@@ -10819,7 +10819,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "… ， 于是 …",
+      "… ，于是 …",
       "于是: and so",
       "于是: y entonces"
      ],
@@ -10887,7 +10887,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "够 高 的",
+      "够高的",
       "够 … 的: quite, enough",
       "够 … 的: bastante, ya es"
      ],
@@ -11132,7 +11132,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "… ， 否则 …",
+      "… ，否则 …",
       "否则: or else",
       "否则: si no"
      ],
@@ -11200,7 +11200,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "竟然 ， 差点儿",
+      "竟然，差点儿",
       "竟然, 差点儿: against all expectation",
       "竟然, 差点儿: contra lo esperado"
      ],
@@ -11443,7 +11443,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "使 ， 让 ， 令 人",
+      "使，让，令人",
       "使, 让: to make someone feel",
       "使, 让: hacer que alguien"
      ],
@@ -11511,7 +11511,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "将 ， 千万",
+      "将，千万",
       "将 for 把, 千万: whatever you do",
       "将 por 把, 千万: por nada del mundo"
      ],
@@ -11754,7 +11754,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "大约 ， 左右 ， 几 十",
+      "大约，左右，几十",
       "About how many (2)",
       "Más o menos cuántos (2)"
      ],
@@ -11822,7 +11822,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "热 死 了 ， 困 得 厉害",
+      "热死了，困得厉害",
       "死了, 厉害: terribly",
       "死了, 厉害: terriblemente"
      ],
@@ -11999,7 +11999,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "尤其 ， 特别 是",
+      "尤其，特别是",
       "尤其: above all",
       "尤其: sobre todo"
      ],
@@ -12135,7 +12135,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "故意 ， 正好",
+      "故意，正好",
       "故意, 正好: on purpose, just right",
       "故意, 正好: a propósito, justo"
      ],
@@ -12448,7 +12448,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "受到 批评",
+      "受到批评",
       "受到, 获得: getting something",
       "受到, 获得: recibir algo"
      ],
@@ -12623,7 +12623,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "吃 不 了 ， 受 不 了",
+      "吃不了，受不了",
       "不了, 得了: can't, can",
       "不了, 得了: no poder, poder"
      ],
@@ -12691,7 +12691,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "往往 ， 偶尔",
+      "往往，偶尔",
       "往往, 偶尔: often, now and then",
       "往往, 偶尔: a menudo, de vez en cuando"
      ],
@@ -12934,7 +12934,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "来得及 ， 来不及",
+      "来得及，来不及",
       "来得及: enough time",
       "来得及: dar tiempo"
      ],
@@ -13002,7 +13002,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "把 桌子 擦 一 擦",
+      "把桌子擦一擦",
       "把 (2): once, for a while",
       "把 (2): una vez, un rato"
      ],
@@ -13070,7 +13070,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "让 雨 淋 了",
+      "让雨淋了",
       "叫, 让 for 被",
       "叫, 让 en vez de 被"
      ],
@@ -13383,7 +13383,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "不 能 不 …",
+      "不能不 …",
       "不能不: can't help but",
       "不能不: no poder dejar de"
      ],
@@ -13628,7 +13628,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "三 分 之 一 ， 百分之 二十",
+      "三分之一，百分之二十",
       "Fractions and per cent",
       "Fracciones y porcentajes"
      ],
@@ -13698,7 +13698,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "表扬 他 工作 认真",
+      "表扬他工作认真",
       "Praise, criticise, choose as",
       "Elogiar, criticar, elegir como"
      ],
@@ -13941,7 +13941,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "… ， 好 …",
+      "… ，好 …",
       "好 + verb: so that one can",
       "好 + verbo: para poder"
      ],
@@ -14009,7 +14009,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "到底 ， 究竟",
+      "到底，究竟",
       "到底, 究竟: tell me at last",
       "到底, 究竟: ¿de una vez?"
      ],
@@ -14252,7 +14252,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "… ， 此外 …",
+      "… ，此外 …",
       "此外, 另外: besides",
       "此外, 另外: además"
      ],
@@ -14322,7 +14322,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "好 是 好 ， 就是 …",
+      "好是好，就是 …",
       "X 是 X, 就是 …: yes, but …",
       "X 是 X, 就是 …: sí, pero …"
      ],
@@ -14499,7 +14499,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "高兴 得 跳 起来",
+      "高兴得跳起来",
       "得 + a whole phrase",
       "得 + una frase entera"
      ],
@@ -14635,7 +14635,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "把 门 一 关",
+      "把门一关",
       "一 + verb: one quick action",
       "一 + verbo: una acción rápida"
      ],
@@ -14878,7 +14878,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "根本 不 …",
+      "根本不 …",
       "根本: not at all",
       "根本: en absoluto"
      ],
@@ -14948,7 +14948,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "如此 ， 以及 ， 便",
+      "如此，以及，便",
       "如此, 以及, 便: words of written Chinese",
       "如此, 以及, 便: palabras del chino escrito"
      ],
@@ -15259,7 +15259,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "的确 ， 显然",
+      "的确，显然",
       "的确, 显然: indeed, obviously",
       "的确, 显然: en efecto, evidentemente"
      ],
@@ -15434,7 +15434,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "立刻 ， 早已 ， 即将",
+      "立刻，早已，即将",
       "立刻, 早已, 即将: when exactly",
       "立刻, 早已, 即将: cuándo exactamente"
      ],
@@ -15502,7 +15502,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "简直 ， 反正",
+      "简直，反正",
       "简直, 反正: really; anyway",
       "简直, 反正: realmente; de todos modos"
      ],
@@ -15570,7 +15570,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "… ， 不然 …",
+      "… ，不然 …",
       "不然, 要不然: or else",
       "不然, 要不然: si no"
      ],
@@ -15813,7 +15813,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "凭 … ， 据 …",
+      "凭 … ，据 …",
       "凭, 据: relying on, according to",
       "凭, 据: basándose en, según"
      ],
@@ -15881,7 +15881,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "尽量 ， 亲自",
+      "尽量，亲自",
       "尽量, 亲自: how you go about it",
       "尽量, 亲自: cómo lo haces"
      ],
@@ -16192,7 +16192,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "从 … 来 看",
+      "从 … 来看",
       "从 … 来看: judging by",
       "从 … 来看: a juzgar por"
      ],
@@ -16503,7 +16503,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "老是 ， 时常 ， 通常",
+      "老是，时常，通常",
       "老是, 时常, 通常: how often",
       "老是, 时常, 通常: con qué frecuencia"
      ],
@@ -16678,7 +16678,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "不但 不 … ， 反而 …",
+      "不但不 … ，反而 …",
       "反而: on the contrary",
       "反而: al contrario"
      ],
@@ -17057,7 +17057,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "… ， 从而 …",
+      "… ，从而 …",
       "从而: and in this way",
       "从而: y de este modo"
      ],
@@ -17125,7 +17125,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "亮 起来 ， 暗 下来",
+      "亮起来，暗下来",
       "起来, 下来, 下去 after adjectives",
       "起来, 下来, 下去 tras adjetivos"
      ],
@@ -17300,7 +17300,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "仿佛 ， 似乎",
+      "仿佛，似乎",
       "仿佛, 似乎: it seems",
       "仿佛, 似乎: parece"
      ],
@@ -17368,7 +17368,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "说 走 就 走",
+      "说走就走",
       "说 A 就 A: just like that",
       "说 A 就 A: sin más"
      ],
@@ -17436,7 +17436,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "不 见 不 散",
+      "不见不散",
       "不 A 不 B: no A, no B",
       "不 A 不 B: si no A, no B"
      ],
@@ -17611,7 +17611,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "说 来 说 去",
+      "说来说去",
       "V 来 V 去: over and over",
       "V 来 V 去: una y otra vez"
      ],
@@ -17747,7 +17747,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "白 去 了",
+      "白去了",
       "白: for nothing",
       "白: en vano, gratis"
      ],
@@ -17922,7 +17922,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "… ， 可见 …",
+      "… ，可见 …",
       "可见: which shows that",
       "可见: lo que muestra que"
      ],
@@ -17990,7 +17990,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "… ， 因而 …",
+      "… ，因而 …",
       "因而: and therefore",
       "因而: y por ello"
      ],
@@ -18058,7 +18058,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "格外 ， 过于 ， 相当",
+      "格外，过于，相当",
       "格外, 过于, 相当: how much",
       "格外, 过于, 相当: hasta qué punto"
      ],
@@ -18233,7 +18233,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "高兴 得 不得了",
+      "高兴得不得了",
       "不得了: like anything",
       "不得了: una barbaridad"
      ],
@@ -18301,7 +18301,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "舍不得 ， 用不着",
+      "舍不得，用不着",
       "舍不得, 用不着: set verb phrases",
       "舍不得, 用不着: expresiones fijas"
      ],
@@ -18369,7 +18369,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "连忙 ， 急忙 ， 尽快",
+      "连忙，急忙，尽快",
       "连忙, 急忙, 尽快: in a hurry",
       "连忙, 急忙, 尽快: con prisa"
      ],
@@ -18544,7 +18544,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "… ， 为的是 …",
+      "… ，为的是 …",
       "为的是: the aim being",
       "为的是: con el fin de"
      ],
@@ -18612,7 +18612,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "昨天 晚上 在 家 跟 朋友 …",
+      "昨天晚上在家跟朋友 …",
       "The order of time, place, manner",
       "El orden de tiempo, lugar y modo"
      ],
@@ -18682,7 +18682,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "我 大 他 三 岁",
+      "我大他三岁",
       "A + adjective + B + how much",
       "A + adjetivo + B + cuánto"
      ],
@@ -18925,7 +18925,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "… ， 总之 …",
+      "… ，总之 …",
       "总之: in short",
       "总之: en resumen"
      ],
@@ -18995,7 +18995,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "说着 说着 就 哭 了",
+      "说着说着就哭了",
       "V着V着: while doing it",
       "V着V着: mientras lo hacía"
      ],
@@ -19170,7 +19170,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "不是 … ， 还是 … 吗",
+      "不是 … ，还是 … 吗",
       "Several ways to say “even so”",
       "Varias formas de decir «aun así»"
      ],
@@ -19238,7 +19238,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "没 完 没 了",
+      "没完没了",
       "没 A 没 B, A 着 A 着: four-character patterns",
       "没 A 没 B: expresiones de cuatro caracteres"
      ],
@@ -19306,7 +19306,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "再 说 也 没 用",
+      "再说也没用",
       "再 … 也 …: no matter how much",
       "再 … 也 …: por más que"
      ],
@@ -19726,7 +19726,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "绿化 、 可能 性",
+      "绿化、可能性",
       "化, 性, 式, 型: building words",
       "化, 性, 式, 型: formar palabras"
      ],
@@ -19794,7 +19794,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "偷偷 ， 特意",
+      "偷偷，特意",
       "偷偷, 特意, 特地: how and why",
       "偷偷, 特意, 特地: cómo y para qué"
      ],
@@ -20698,7 +20698,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "再三 ， 一再",
+      "再三，一再",
       "再三, 一再: again and again",
       "再三, 一再: repetidas veces"
      ],
@@ -20768,7 +20768,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "不时 ， 一时",
+      "不时，一时",
       "不时, 一时: now and then; for a moment",
       "不时, 一时: de vez en cuando; por un momento"
      ],
@@ -20943,7 +20943,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "… 啦 ， … 嘛",
+      "… 啦， … 嘛",
       "啦 and 嘛 at the end",
       "啦 y 嘛 al final"
      ],
@@ -21254,7 +21254,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "算了 ， 得了",
+      "算了，得了",
       "算了, 得了: let it be",
       "算了, 得了: déjalo"
      ],
@@ -21497,7 +21497,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "左 想 右 想 ， 问 这 问 那",
+      "左想右想，问这问那",
       "左A右B, A这A那: this way and that",
       "左A右B, A这A那: de un lado a otro"
      ],
@@ -21740,7 +21740,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "糟糕 透 了",
+      "糟糕透了",
       "透了: thoroughly",
       "透了: del todo"
      ],
@@ -21915,7 +21915,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "这 件 事 把 他 急 坏 了",
+      "这件事把他急坏了",
       "把 with a thing as subject",
       "把 con una cosa como sujeto"
      ],
@@ -21983,7 +21983,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "放 着 … 不 …",
+      "放着 … 不 …",
       "放着 X 不 Y: with X at hand",
       "放着 X 不 Y: teniendo X"
      ],
@@ -22158,7 +22158,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "… 也好 ， … 也好",
+      "… 也好， … 也好",
       "也好 … 也好: whether … or …",
       "也好 … 也好: ya sea … o …"
      ],
@@ -22226,7 +22226,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "生 于 一 九 九 八 年",
+      "生于一九九八年",
       "于: in, at, from, than",
       "于: en, de, que"
      ],
@@ -22401,7 +22401,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "… ， 以便 …",
+      "… ，以便 …",
       "以便: so that",
       "以便: para que"
      ],
@@ -22469,7 +22469,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "我 所 知道 的",
+      "我所知道的",
       "所 + verb: that which",
       "所 + verbo: lo que"
      ],
@@ -22644,7 +22644,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "超 、 反 、 无 、 多 、 准",
+      "超、反、无、多、准",
       "超, 反, 无, 多, 准: word beginnings",
       "超, 反, 无, 多, 准: prefijos"
      ],
@@ -22712,7 +22712,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "一 番",
+      "一番",
       "番, 串, 滴, 枝, 卷: more measure words",
       "番, 串, 滴, 枝, 卷: más clasificadores"
      ],
@@ -22887,7 +22887,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "较为 ， 异常 ， 大都",
+      "较为，异常，大都",
       "较为, 异常, 大都: written adverbs",
       "较为, 异常, 大都: adverbios escritos"
      ],
@@ -22955,7 +22955,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "一向 ， 依旧 ， 仍旧",
+      "一向，依旧，仍旧",
       "一向, 依旧, 仍旧: always, still",
       "一向, 依旧, 仍旧: siempre, todavía"
      ],
@@ -23200,7 +23200,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "朋友 归 朋友",
+      "朋友归朋友",
       "X 归 X: X is one thing",
       "X 归 X: una cosa es X"
      ],
@@ -23375,7 +23375,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "… ， 不料 …",
+      "… ，不料 …",
       "不料: unexpectedly",
       "不料: inesperadamente"
      ],
@@ -23443,7 +23443,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "不禁 ， 赶忙",
+      "不禁，赶忙",
       "不禁, 赶忙: can't help; hurriedly",
       "不禁, 赶忙: sin poder evitarlo; deprisa"
      ],
@@ -23618,7 +23618,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "好 不 容易 才 …",
+      "好不容易才 …",
       "好容易 = 好不容易",
       "好容易 = 好不容易"
      ],
@@ -23686,7 +23686,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "错 了 就 错 了 ， 看 你 的 了",
+      "错了就错了，看你的了",
       "错了就错了, 看你的: ready-made phrases",
       "错了就错了, 看你的: frases hechas"
      ],
@@ -23861,7 +23861,7 @@ export const TEACH: Record<string, Stage[]> = {
    "grammar": [
     {
      "title": [
-      "虽 … ， 却 …",
+      "虽 … ，却 …",
       "虽 … 却 …: in writing",
       "虽 … 却 …: en la escritura"
      ],
@@ -23929,7 +23929,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "早 不 来 ， 晚 不 来",
+      "早不来，晚不来",
       "早不X，晚不X: of all moments",
       "早不X，晚不X: justo ahora"
      ],
@@ -24172,7 +24172,7 @@ export const TEACH: Record<string, Stage[]> = {
     },
     {
      "title": [
-      "这 也 不 行 ， 那 也 不 行",
+      "这也不行，那也不行",
       "这也不X，那也不Y: nothing is right",
       "这也不X，那也不Y: nada vale"
      ],

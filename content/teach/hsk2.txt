@@ -8,7 +8,7 @@ e 我 很 忙 ， 所以 不 能 和 你 一起 去 。|I'm busy, so I can't go 
 f ____ 天气 太 热 ， 所以 我们 在 家 看 电视 。|因为;但是;可能|We are watching TV at home because it's too hot.|Vemos la tele en casa porque hace demasiado calor.
 f 因为 今天 是 星期天 ， ____ 商店 里 人 很 多 。|所以;但是;因为|The shop is crowded because it's Sunday.|Hay mucha gente en la tienda porque es domingo.
 o 因为 下 雪 ， 所以 路上 车 很 少 。|There are few cars on the road because it is snowing.|Hay pocos coches en la calle porque está nevando.
-G 出来 ， 出去|来 or 去: towards me or away|来 o 去: hacia mí o hacia allá
+G 出来，出去|来 or 去: towards me or away|来 o 去: hacia mí o hacia allá
 ! After a verb of movement, 来 means towards the speaker and 去 away from the speaker: 上来 = come up here, 上去 = go up there. You can put them after another verb too: 走出来 = walk out (towards me).
 ¡ Después de un verbo de movimiento, 来 es hacia la persona que habla y 去 es alejándose de ella: 上来 = subir aquí, 上去 = subir allá. También van detrás de otro verbo: 走出来 = salir caminando (hacia mí).
 e 外面 很 冷 ， 你 快 进来 吧 ！|It's cold outside, come in quickly!|Afuera hace frío, ¡entra rápido!
@@ -26,7 +26,7 @@ e 已经 十 点 了 ， 你 怎么 还 不 睡觉 ？|It's already ten, why are
 f 我 ____ 吃 饭 了 。|已经;最;可能 不|I have already eaten.|Ya comí.
 f 他 女儿 已经 五 岁 ____ 。|了;的;吗 了|His daughter is already five.|Su hija ya tiene cinco años.
 o 他们 已经 回去 了 。|They have already gone back.|Ya regresaron.
-G 今天 比 昨天 冷|比: comparing two things|比: comparar dos cosas
+G 今天比昨天冷|比: comparing two things|比: comparar dos cosas
 ! A 比 (bǐ) B + adjective: A is more … than B. Don't put 很 before the adjective. To say how much, add 一点儿 (a little) or 多了 (a lot) after it.
 ¡ A 比 (bǐ) B + adjetivo: A es más … que B. No pongas 很 antes del adjetivo. Para decir cuánto, añade detrás 一点儿 (un poco) o 多了 (mucho).
 e 今天 比 昨天 冷 。|Today is colder than yesterday.|Hoy hace más frío que ayer.
@@ -63,7 +63,7 @@ e 已经 很 晚 了 ， 别 看 手机 了 。|It's very late, stop looking at 
 f 上课 了 ， ____ 说话 ！|别;不;没有|Class has started, don't talk!|Ya empezó la clase, ¡no hables!
 f 别 买 ____ ， 家 里 已经 有 很 多 。|了;的;吗|Stop buying them, we already have a lot at home.|No compres más, ya hay muchos en casa.
 o 别 坐 出租车 去 车站 。|Don't take a taxi to the station.|No vayas en taxi a la estación.
-G 每 天 都 …|每 … 都 …: every|每 … 都 …: cada, todos los
+G 每天都 …|每 … 都 …: every|每 … 都 …: cada, todos los
 ! After 每 (měi) you need a measure word, except with 天 and 年: 每天, 每年, but 每个人, 每件衣服. The verb usually has 都 before it.
 ¡ Después de 每 (měi) hace falta un clasificador, menos con 天 y 年: 每天, 每年, pero 每个人, 每件衣服. Antes del verbo suele ir 都.
 e 我 每 天 都 坐 公交车 上班 。|I take the bus to work every day.|Todos los días voy al trabajo en autobús.
@@ -72,7 +72,7 @@ e 她 每 个 星期 都 运动 三 次 。|She exercises three times every week
 f 我 每 天 ____ 学习 汉语 。|都;就 是;别|I study Chinese every day.|Estudio chino todos los días.
 f 每 ____ 学生 都 有 一 本 书 。|个;天;些|Every student has a book.|Cada estudiante tiene un libro.
 o 他 每 年 都 出国 。|He goes abroad every year.|Se va al extranjero todos los años.
-G 看 完 ， 听 懂|What came out of the action|El resultado de la acción
+G 看完，听懂|What came out of the action|El resultado de la acción
 ! A second word right after the verb tells the result: 完 (finished), 懂 (understood), 错 (wrong), 好 (properly, ready), 会 (learned). To say it did not work out, use 没 before the verb: 没听懂.
 ¡ Una segunda palabra justo detrás del verbo dice el resultado: 完 (terminado), 懂 (entendido), 错 (mal), 好 (listo, bien), 会 (aprendido). Para decir que no salió, pon 没 antes del verbo: 没听懂.
 e 这 本 书 我 已经 看 完 了 。|I have already finished this book.|Ya terminé de leer este libro.
@@ -81,7 +81,7 @@ e 对不起 ， 我 写 错 了 你 的 名字 。|Sorry, I wrote your name wron
 f 我 吃 ____ 饭 就 去 找 你 。|完;懂;错|I'll come to see you as soon as I've finished eating.|Voy a verte en cuanto termine de comer.
 f 我 没 看 ____ 这个 字 的 意思 。|懂;完;错 了|I didn't understand the meaning of this character.|No entendí el significado de este carácter.
 o 你 准备 好 了 吗 ？|Are you ready?|¿Estás listo?
-G 离 这儿 很 近|离: how far away|离: a qué distancia
+G 离这儿很近|离: how far away|离: a qué distancia
 ! A 离 (lí) B + 远 or 近: A is far from or near B. Use no other word for “from” here: 从 is only for where a movement starts.
 ¡ A 离 (lí) B + 远 o 近: A está lejos o cerca de B. Aquí no se usa 从, que solo indica dónde empieza un movimiento.
 e 我 家 离 公司 很 近 。|My home is very near the office.|Mi casa está muy cerca de la empresa.
@@ -109,7 +109,7 @@ B 没关系 。 你 看 ， 前面 有 医院 ， 大学 就 在 医院 后面 �
 ? What went wrong?|¿Qué pasó?|A took the wrong bus;A lost a ticket;A is late for work|A se equivocó de autobús;A perdió el billete;A llega tarde al trabajo
 ? Where is the university?|¿Dónde está la universidad?|Behind the hospital;In front of the station;Next to the hotel|Detrás del hospital;Delante de la estación;Al lado del hotel
 == 4|朋友和爱好|Friends and hobbies|Amigos y aficiones
-G 他 跑 得 很 快|得: how well you do it|得: cómo lo haces
+G 他跑得很快|得: how well you do it|得: cómo lo haces
 ! Verb + 得 (de) + 很 + adjective says how someone does something. With an object, say the verb twice or put the object first: 他说汉语说得很好 or 他汉语说得很好.
 ¡ Verbo + 得 (de) + 很 + adjetivo dice cómo hace alguien algo. Si hay objeto, repite el verbo o pon el objeto delante: 他说汉语说得很好 o 他汉语说得很好.
 e 你 汉语 说 得 很 好 。|You speak Chinese very well.|Hablas chino muy bien.
@@ -127,7 +127,7 @@ e 这 本 书 是 在 网上 买 的 。|This book was bought online.|Este libro
 f 你 ____ 什么 时候 来 中国 的 ？|是;在;会|When did you come to China?|¿Cuándo llegaste a China?
 f 我们 是 坐 火车 来 ____ 。|的;过去;吗|We came by train.|Vinimos en tren.
 o 他 是 从 北京 来 的 。|He came from Beijing.|Él vino de Pekín.
-G 我 最 喜欢 …|最: the most|最: el que más
+G 我最喜欢 …|最: the most|最: el que más
 ! 最 (zuì) goes before an adjective or a verb like 喜欢 and 想: 最好 = the best, 最喜欢 = like most. There is no 比 in these sentences.
 ¡ 最 (zuì) va antes de un adjetivo o de verbos como 喜欢 y 想: 最好 = el mejor, 最喜欢 = gustar más. En estas frases no hay 比.
 e 我 最 喜欢 喝 绿茶 。|I like green tea best.|Lo que más me gusta es el té verde.
@@ -136,7 +136,7 @@ e 你 最 想 去 哪儿 旅游 ？|Where would you most like to travel?|¿Adón
 f 三 个 孩子 里 ， 他 ____ 高 。|最;比;得|He is the tallest of the three children.|De los tres niños, él es el más alto.
 f 你 ____ 什么 颜色 ？|最 喜欢;喜欢 最;最 是|Which colour do you like best?|¿Qué color te gusta más?
 o 他 最 喜欢 的 运动 是 踢 足球 。|His favourite sport is football.|Su deporte favorito es el fútbol.
-G 看 看 ， 走 一 走|Saying the verb twice|Decir el verbo dos veces
+G 看看，走一走|Saying the verb twice|Decir el verbo dos veces
 ! Say a verb twice to mean “a little” or “have a go”: 看看 = have a look. With one-syllable verbs you can put 一 between: 看一看. Two-syllable verbs repeat whole: 休息休息, 介绍介绍.
 ¡ Repite el verbo para decir «un poco» o «a ver»: 看看 = echar un vistazo. Con verbos de una sílaba puedes poner 一 en medio: 看一看. Los de dos sílabas se repiten enteros: 休息休息, 介绍介绍.
 e 你 看 看 这个 题 ， 我 不 会 做 。|Have a look at this question, I can't do it.|Mira esta pregunta, no sé hacerla.
@@ -164,7 +164,7 @@ A 网上 买 的 明天 不 能 到 ， 我们 快 走 吧 ！|It wouldn't arriv
 ? What will they give Anna?|¿Qué le van a regalar a Ana?|A red schoolbag;A coffee cup;A book|Una mochila roja;Una taza de café;Un libro
 ? Why don't they buy it online?|¿Por qué no lo compran por internet?|It would come too late;It is too expensive;They don't have red|Llegaría demasiado tarde;Es demasiado caro;No hay en rojo
 == 4|过日子|Daily life|La vida diaria
-G 茶 还是 咖啡 ？|还是: A or B?|还是: ¿A o B?
+G 茶还是咖啡？|还是: A or B?|还是: ¿A o B?
 ! Use 还是 (háishi) for “or” in a question where the other person chooses. No 吗 at the end. You can end with 呢.
 ¡ Usa 还是 (háishi) para «o» en preguntas en las que la otra persona elige. Al final no lleva 吗, pero puede llevar 呢.
 e 你 喝 茶 还是 喝 咖啡 ？|Will you have tea or coffee?|¿Tomas té o café?
@@ -182,7 +182,7 @@ e 虽然 学 汉语 很 累 ， 但是 我 很 喜欢 。|Although learning Chin
 f ____ 他 八 岁 ， 但是 已经 会 做饭 了 。|虽然;因为;所以|Although he is eight, he can already cook.|Aunque tiene ocho años, ya sabe cocinar.
 f 虽然 这 件 衣服 很 贵 ， ____ 我 想 买 。|但是;所以;还是 不|Although this is expensive, I want to buy it.|Aunque esta prenda es cara, quiero comprarla.
 o 虽然 今天 很 冷 ， 但是 天 很 晴 。|Although it's cold today, the sky is clear.|Aunque hoy hace frío, el cielo está despejado.
-G 门 开 着|着: how things are|着: cómo están las cosas
+G 门开着|着: how things are|着: cómo están las cosas
 ! Verb + 着 (zhe) describes a state that goes on: the door is open, she is wearing red. Place + verb + 着 + thing says what is there: 桌子上放着书.
 ¡ Verbo + 着 (zhe) describe un estado que sigue: la puerta está abierta, ella lleva ropa roja. Lugar + verbo + 着 + cosa dice qué hay allí.
 e 房间 的 门 开 着 ， 里面 没有 人 。|The door of the room is open and there is nobody inside.|La puerta de la habitación está abierta y no hay nadie adentro.
@@ -191,7 +191,7 @@ e 门口 站 着 两 个 小孩儿 。|Two small children are standing at the do
 f 本子 上 写 ____ 他 的 姓名 。|着;得;过来|His name is written on the notebook.|En el cuaderno está escrito su nombre.
 f 那个 穿 ____ 白色 衣服 的 女孩儿 是 谁 ？|着;完;去|Who is that girl in white?|¿Quién es esa chica de blanco?
 o 爸爸 手 里 拿 着 一 本 书 。|Dad is holding a book in his hand.|Papá tiene un libro en la mano.
-G 跟 朋友 一起|跟 … 一起: together with|跟 … 一起: junto con
+G 跟朋友一起|跟 … 一起: together with|跟 … 一起: junto con
 ! 跟 (gēn) + person + 一起 (yìqǐ) + verb: do something together with someone. It goes before the verb, not at the end. 和 works the same way. 自己 (zìjǐ) means “by oneself”.
 ¡ 跟 (gēn) + persona + 一起 (yìqǐ) + verbo: hacer algo junto con alguien. Va antes del verbo, no al final. 和 funciona igual. 自己 (zìjǐ) significa «uno mismo, solo».
 e 我 经常 跟 同学 一起 踢 足球 。|I often play football with my classmates.|A menudo juego al fútbol con mis compañeros.
@@ -219,7 +219,7 @@ B 虽然 工作 很 忙 ， 但是 每 个 星期 六 都 跟 朋友 一起 踢 
 ? What is the child holding?|¿Qué tiene el niño en la mano?|A ball;An apple;A book|Una pelota;Una manzana;Un libro
 ? When does B play now?|¿Cuándo juega B ahora?|Every Saturday;Every day;Never|Todos los sábados;Todos los días;Nunca
 == 4|去过的地方|Places I have been|Lugares donde he estado
-G 我 去 过 中国|过: have you ever …?|过: ¿alguna vez…?
+G 我去过中国|过: have you ever …?|过: ¿alguna vez…?
 ! Verb + 过 (guo) says that you have had the experience at least once. The negative is 没 + verb + 过. 了 says that something happened; 过 says that you know what it is like.
 ¡ Verbo + 过 (guo) dice que has tenido la experiencia al menos una vez. La negación es 没 + verbo + 过. 了 dice que algo pasó; 过, que ya sabes cómo es.
 e 我 去 过 两 次 中国 。|I have been to China twice.|He ido a China dos veces.
@@ -237,7 +237,7 @@ e 快要 过年 了 ， 商场 里 人 真 多 。|It's nearly New Year and the 
 f 电影 ____ 开始 了 ， 快 进去 吧 ！|快要;已经 过;经常|The film is about to start, go in quickly!|La película está por empezar, ¡entra rápido!
 f 我们 快要 考试 ____ 。|了;过;着|We are about to have an exam.|Ya casi tenemos el examen.
 o 我 的 生日 快要 到 了 。|My birthday is nearly here.|Ya casi es mi cumpleaños.
-G 没有 你 这么 高|没有: not as … as|没有: no tan … como
+G 没有你这么高|没有: not as … as|没有: no tan … como
 ! To say that A is less … than B, use A 没有 B (那么 or 这么) + adjective. It is the usual negative of 比. 有 in a question asks if A reaches B: 你有他那么高吗?
 ¡ Para decir que A es menos … que B, usa A 没有 B (那么 o 这么) + adjetivo. Es la negación normal de 比. En una pregunta, 有 pregunta si A llega a B: 你有他那么高吗?
 e 我 没有 你 这么 高 。|I'm not as tall as you.|No soy tan alto como tú.
@@ -246,7 +246,7 @@ e 坐 公交车 没有 坐 地铁 那么 快 。|The bus isn't as fast as the un
 f 这 条 裤子 ____ 那 条 贵 。|没有;不 是;别|These trousers are not as expensive as those.|Estos pantalones no son tan caros como esos.
 f 我 画 得 没有 她 ____ 好 。|那么;最;真|I don't draw as well as she does.|No dibujo tan bien como ella.
 o 我 弟弟 没有 我 高 。|My younger brother is not as tall as me.|Mi hermano menor no es tan alto como yo.
-G 学 了 三 年|How long it took|Cuánto tiempo duró
+G 学了三年|How long it took|Cuánto tiempo duró
 ! How long something lasts goes after the verb: 等了十分钟 = waited ten minutes. When it happens goes before the verb. With an object: 学了三年汉语. 一会儿 is “a short while”.
 ¡ Cuánto dura algo va después del verbo: 等了十分钟 = esperó diez minutos. Cuándo pasa va antes del verbo. Con objeto: 学了三年汉语. 一会儿 es «un rato».
 e 我 学 了 三 年 汉语 。|I studied Chinese for three years.|Estudié chino tres años.

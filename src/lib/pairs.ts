@@ -13,7 +13,7 @@ export const pairsOf = (w: Word): Pair[] => (Object.hasOwn(PAIRS, w.key) ? PAIRS
 /** The phrase in three parts: before the partner, the partner, after it. */
 export const pairParts = (c: Course, p: Pair) => p.s.split(/[[\]]/).map((x) => show(c, x));
 export const pairText = (c: Course, p: Pair) => pairParts(c, p).join('');
-export const pairPinyin = (p: Pair) => p.s.replace(/[[\]]/g, '').split(' ').map((w, i, all) => p.r?.[w] ?? (w === '一' && all[i + 1] && all[i - 1] !== '第' ? oneBefore(all[i + 1]) : wordPinyin(w, all[i + 1]))).join(' ');
+export const pairPinyin = (p: Pair) => p.s.replace(/[[\]]/g, '').split(' ').map((w, i, all) => p.r?.[w] ?? (w === '一' && all[i + 1] && all[i - 1] !== '第' ? oneBefore(all[i + 1]) : wordPinyin(w, all[i + 1], all[i - 1]))).join(' ');
 export const pairMeaning = (p: Pair, lang: Lang) => tx(p.m, lang);
 
 const slot = (p: Pair) => (p.s[0] === '[' ? 'start' : p.s.endsWith(']') ? 'end' : 'middle');

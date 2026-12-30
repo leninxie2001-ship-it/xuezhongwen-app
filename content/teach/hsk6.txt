@@ -27,7 +27,7 @@ B 听 起来 真 “ 可靠 ” 。 我 还是 跟 老师 学 吧 。|That sound
 ? What is B's condition?|¿Qué condición pone B?|That someone teaches him;That it's cheap;That it's near|Que alguien le enseñe;Que sea barato;Que esté cerca
 ? What happened to A last year?|¿Qué le pasó a A el año pasado?|A hurt leg;A lost ticket;A cold|Se lastimó la pierna;Perdió el billete;Se resfrió
 == 9|城市的变化|A changing city|Una ciudad que cambia
-G 绿化 、 可能 性|化, 性, 式, 型: building words|化, 性, 式, 型: formar palabras
+G 绿化、可能性|化, 性, 式, 型: building words|化, 性, 式, 型: formar palabras
 ! Endings that make new words: 化 = to make or become (现代化 modernise, 绿化 make green), 性 = -ness, -ity (可能性 possibility, 必要性), 式 = in the style of (中式), 型 = type (大型, 小型).
 ¡ Terminaciones que forman palabras: 化 = hacer o volverse (现代化 modernizar, 绿化 poner verde), 性 = -dad, -cia (可能性 posibilidad, 必要性), 式 = al estilo de (中式), 型 = tipo (大型, 小型).
 e 大家 都 明白 环保 的 必要 性 。|Everyone understands the need to protect the environment.|Todos entienden la necesidad de cuidar el medio ambiente.
@@ -36,7 +36,7 @@ e 附近 新 开 了 一 家 大 型 超市 。|A large supermarket has opened n
 f 他 成功 的 可能 ____ 很 大 。|性;化;型|He has a good chance of succeeding.|Tiene muchas posibilidades de éxito.
 f 这里 的 生活 越 来 越 现代 ____ 。|化;性;型|Life here is becoming more and more modern.|La vida aquí es cada vez más moderna.
 o 这 种 小 型 汽车 很 受 欢迎 。|Small cars like this are very popular.|Este tipo de coche pequeño es muy popular.
-G 偷偷 ， 特意|偷偷, 特意, 特地: how and why|偷偷, 特意, 特地: cómo y para qué
+G 偷偷，特意|偷偷, 特意, 特地: how and why|偷偷, 特意, 特地: cómo y para qué
 ! 偷偷 (tōutōu) = secretly, without anyone noticing. 特意 (tèyì) and 特地 (tèdì) = specially, on purpose for somebody or something. They stand before the verb.
 ¡ 偷偷 (tōutōu) = a escondidas. 特意 (tèyì) y 特地 (tèdì) = expresamente, a propósito para alguien o algo. Van antes del verbo.
 e 她 偷偷 地 哭 了 。|She cried in secret.|Lloró a escondidas.
@@ -139,7 +139,7 @@ B 叫 小王 。 什么 ？ 你 认识 ？ 他 就 在 你们 医院 工作 ？|
 ? What does the daughter want to do now?|¿Qué quiere la hija ahora?|Concentrate on work;Get married;Learn to cook|Centrarse en el trabajo;Casarse;Aprender a cocinar
 ? What is the surprise at the end?|¿Cuál es la sorpresa final?|She knows him;He is ill;He is not a doctor|Lo conoce;Está enfermo;No es médico
 == 9|提醒|A reminder|Un aviso
-G 再三 ， 一再|再三, 一再: again and again|再三, 一再: repetidas veces
+G 再三，一再|再三, 一再: again and again|再三, 一再: repetidas veces
 ! 一再 (yízài) and 再三 (zàisān) = repeatedly. 一再 also fits bad things: 一再迟到. 再三 suits asking, thinking and thanking, and can follow the verb: 考虑再三.
 ¡ 一再 (yízài) y 再三 (zàisān) = repetidamente. 一再 vale también para lo malo: 一再迟到. 再三 va con pedir, pensar y agradecer, y puede ir tras el verbo: 考虑再三.
 e 医生 再三 提醒 他 不要 抽烟 。|The doctor reminded him again and again not to smoke.|El médico le recordó una y otra vez que no fumara.
@@ -148,7 +148,7 @@ e 考虑 再三 ， 我 决定 留下 。|After much thought I decided to stay.|
 f 妈妈 ____ 告诉 我 路 上 要 小心 。|再三;未必;倒是 不|Mum told me again and again to take care on the way.|Mamá me repitió mil veces que tuviera cuidado en el camino.
 f 比赛 的 时间 ____ 推迟 。|一再;凡是;人家|The match was put off again and again.|El partido se aplazó una y otra vez.
 o 他 再三 向 我 表示 感谢 。 / 他 向 我 再三 表示 感谢 。|He thanked me again and again.|Me dio las gracias una y otra vez.
-G 不时 ， 一时|不时, 一时: now and then; for a moment|不时, 一时: de vez en cuando; por un momento
+G 不时，一时|不时, 一时: now and then; for a moment|不时, 一时: de vez en cuando; por un momento
 ! 不时 (bùshí) = from time to time: 他不时看手表. 一时 (yìshí) = for the moment, on the spur of the moment, often with 不 or 没: 一时想不起来 = can't remember just now.
 ¡ 不时 (bùshí) = de vez en cuando: 他不时看手表. 一时 (yìshí) = por el momento, en un impulso, a menudo con 不 o 没: 一时想不起来 = ahora mismo no me acuerdo.
 e 他 不时 地 看 手表 。|He looks at his watch from time to time.|Mira el reloj de vez en cuando.
@@ -167,7 +167,7 @@ T 忘不了的密码|The password|La contraseña
 ? What did Grandpa keep forgetting?|¿Qué olvidaba siempre el abuelo?|The password;His phone;Grandma's birthday|La contraseña;El teléfono;El cumpleaños de la abuela
 ? What is the new number?|¿Cuál es el nuevo número?|The day they first met;His age;His address|El día en que se conocieron;Su edad;Su dirección
 == 9|出名以后|Becoming famous|La fama
-G … 啦 ， … 嘛|啦 and 嘛 at the end|啦 y 嘛 al final
+G … 啦， … 嘛|啦 and 嘛 at the end|啦 y 嘛 al final
 ! 啦 (la) = 了 + 啊, lively and warm: 下雪啦！ 嘛 (ma) says that something is obvious: 他还是孩子嘛 = he's a child, isn't he. 嘛 is not a question; 吗 is.
 ¡ 啦 (la) = 了 + 啊, vivo y cercano: 下雪啦！ 嘛 (ma) dice que algo es evidente: 他还是孩子嘛 = es que es un niño. 嘛 no pregunta; 吗 sí.
 e 下雪 啦 ！ 快 来 看 ！|It's snowing! Come and look!|¡Está nevando! ¡Ven a ver!
@@ -204,7 +204,7 @@ e 他 明明 知道 ， 却 说 不 知道 。|He knows perfectly well, yet says
 f 你 ____ 很 累 ， 为什么 不 休息 ？|明明;至于;不时|You're plainly tired, why don't you rest?|Se nota que estás cansado, ¿por qué no descansas?
 f 他 明明 答应 了 ， 现在 ____ 不 来 了 。|却;就;才|He did promise, and now he isn't coming.|Lo prometió claramente y ahora no viene.
 o 我 明明 听见 有人 叫 我 。|I plainly heard someone call me.|Oí claramente que alguien me llamaba.
-G 算了 ， 得了|算了, 得了: let it be|算了, 得了: déjalo
+G 算了，得了|算了, 得了: let it be|算了, 得了: déjalo
 ! 算了 (suànle) = forget it, let's leave it; alone or at the end: 不去算了. 得了 (déle) = that's enough, or that settles it: 得了，别说了. Both are for speech.
 ¡ 算了 (suànle) = olvídalo, dejémoslo; solo o al final: 不去算了. 得了 (déle) = ya basta, o listo: 得了，别说了. Los dos son del habla.
 e 算了 ， 别 跟 他 争论 了 。|Forget it, don't argue with him any more.|Déjalo, no discutas más con él.
@@ -232,7 +232,7 @@ e 他 一直 练习 ， 到 满意 为止 。|He keeps practising until he's sat
 f 到 现在 ____ ， 我 还 没 收到 回信 。|为止;以来 的;起来|Up to now I haven't received a reply.|Hasta ahora no he recibido respuesta.
 f 我 要 问 ____ 明白 为止 。|到;从;在|I'll ask until I understand.|Preguntaré hasta entenderlo.
 o 到 昨天 为止 已经 有 三 百 人 报名 。|Up to yesterday three hundred people had signed up.|Hasta ayer se habían inscrito trescientas personas.
-G 左 想 右 想 ， 问 这 问 那|左A右B, A这A那: this way and that|左A右B, A这A那: de un lado a otro
+G 左想右想，问这问那|左A右B, A这A那: this way and that|左A右B, A这A那: de un lado a otro
 ! 左 + verb + 右 + verb: over and over, in every way: 左想右想 = rack one's brains. Verb + 这 + verb + 那: all sorts of things: 问这问那 = ask about this and that, often slightly annoyed.
 ¡ 左 + verbo + 右 + verbo: una y otra vez, de todas las formas: 左想右想 = darle mil vueltas. Verbo + 这 + verbo + 那: todo tipo de cosas: 问这问那 = preguntar esto y lo otro, a menudo con algo de fastidio.
 e 我 左 想 右 想 ， 也 想 不 出 办法 。|I racked my brains, but couldn't think of a way.|Le di mil vueltas, pero no se me ocurrió nada.
@@ -260,7 +260,7 @@ e 今天 恰好 是 我 的 生日 。|Today happens to be my birthday.|Justo ho
 f 我 正 想 给 你 打电话 ， ____ 你 就 来 了 。|恰好;明明;至于|I was just going to call you, and here you are.|Justo iba a llamarte y llegaste tú.
 f 一共 一 百 块 ， 我 带 的 钱 ____ 够 。|恰好;未必 的;一再|It's a hundred altogether, and I have exactly enough money.|Son cien en total, y llevo justo lo suficiente.
 o 飞机 上 他 恰好 坐 在 我 旁边 。|On the plane he happened to sit next to me.|En el avión, él estaba sentado justo a mi lado.
-G 糟糕 透 了|透了: thoroughly|透了: del todo
+G 糟糕透了|透了: thoroughly|透了: del todo
 ! Adjective or verb + 透了 (tòu le) = completely, to the core, mostly for bad things: 坏透了, 湿透了, 伤心透了. It takes no 得 and no 很.
 ¡ Adjetivo o verbo + 透了 (tòu le) = por completo, casi siempre para lo malo: 坏透了, 湿透了, 伤心透了. No lleva 得 ni 很.
 e 今天 的 天气 糟糕 透 了 。|The weather is thoroughly awful today.|Hoy hace un tiempo pésimo.
@@ -279,7 +279,7 @@ B 真 的 ？ 看来 ， 错过 火车 也 不 一定 是 坏 事 ！|Really? So
 ? What do the two have in common?|¿Qué tienen en común los dos?|They missed the same train;They work together;They won a contest|Perdieron el mismo tren;Trabajan juntos;Ganaron un concurso
 ? What is A looking for?|¿Qué busca A?|A photographer;A hotel;A magazine|Un fotógrafo;Un hotel;Una revista
 == 9|健康第一|Health first|La salud, lo primero
-G 这 件 事 把 他 急 坏 了|把 with a thing as subject|把 con una cosa como sujeto
+G 这件事把他急坏了|把 with a thing as subject|把 con una cosa como sujeto
 ! The subject of a 把 sentence can be a thing or event that puts someone in a state: 这个消息把她高兴坏了 = the news made her overjoyed. After 把 comes the person who feels it.
 ¡ El sujeto de una frase con 把 puede ser una cosa o un hecho que pone a alguien en un estado: 这个消息把她高兴坏了 = la noticia la puso contentísima. Tras 把 va la persona que lo siente.
 e 这 件 事 把 他 急 坏 了 。|This matter made him terribly worried.|Este asunto lo tenía angustiadísimo.
@@ -288,7 +288,7 @@ e 孩子 的 话 把 大家 都 逗 笑 了 。|What the child said made everyon
 f 这个 好 消息 ____ 她 高兴 坏 了 。|把;被;对|The good news made her overjoyed.|La buena noticia la puso contentísima.
 f 一 天 的 工作 把 我 ____ 坏 了 。|累;很 累;累 得|The day's work wore me out.|El trabajo del día me dejó agotado.
 o 你 的 电话 把 我 吵 醒 了 。|Your call woke me up.|Tu llamada me despertó.
-G 放 着 … 不 …|放着 X 不 Y: with X at hand|放着 X 不 Y: teniendo X
+G 放着 … 不 …|放着 X 不 Y: with X at hand|放着 X 不 Y: teniendo X
 ! 放着 + something good + 不 + verb: someone doesn't use what is right there, and the speaker finds it strange: 放着好好的床不睡，睡沙发. A second half usually says what they do instead.
 ¡ 放着 + algo bueno + 不 + verbo: alguien no usa lo que tiene a mano, y a quien habla le parece raro: 放着好好的床不睡，睡沙发. La segunda parte suele decir qué hace en su lugar.
 e 你 怎么 放 着 床 不 睡 ， 睡 沙发 ？|Why do you sleep on the sofa when there's a bed?|¿Por qué duermes en el sofá teniendo cama?
@@ -307,7 +307,7 @@ T 半夜的外卖|Midnight delivery|Comida a domicilio a medianoche
 ? What did Xiao Li usually eat?|¿Qué solía comer Xiao Li?|Delivered food;His mum's dishes;Only fruit|Comida a domicilio;Lo que cocinaba su madre;Solo fruta
 ? What did he ask his mum?|¿Qué le preguntó a su madre?|How to heat her food;For money;Where the hospital is|Cómo calentar su comida;Si le daba dinero;Dónde está el hospital
 == 9|父母与孩子|Parents and children|Padres e hijos
-G … 也好 ， … 也好|也好 … 也好: whether … or …|也好 … 也好: ya sea … o …
+G … 也好， … 也好|也好 … 也好: whether … or …|也好 … 也好: ya sea … o …
 ! A 也好，B 也好 + 都: the result is the same in every case: 你来也好，不来也好，我都要去. A single 也好 at the end = that's not bad either: 这样也好.
 ¡ A 也好，B 也好 + 都: el resultado es el mismo en todos los casos: 你来也好，不来也好，我都要去. Un solo 也好 al final = tampoco está mal: 这样也好.
 e 你 同意 也好 ， 反对 也好 ， 我 都 要 去 。|Whether you agree or not, I'm going.|Estés de acuerdo o no, yo voy.
@@ -316,7 +316,7 @@ e 早 点 知道 也好 。|It's just as well to know early.|Mejor saberlo pront
 f 刮 风 ____ ， 下雨 也好 ， 他 每 天 都 去 。|也好;也 是;不错|Wind or rain, he goes every day.|Haga viento o llueva, va todos los días.
 f 成功 也好 ， 失败 也好 ， 我们 ____ 支持 你 。|都;才;却|Whether you succeed or fail, we support you.|Tengas éxito o fracases, te apoyamos.
 o 休息 几 天 也好 。|It would be no bad thing to rest for a few days.|No estaría mal descansar unos días.
-G 生 于 一 九 九 八 年|于: in, at, from, than|于: en, de, que
+G 生于一九九八年|于: in, at, from, than|于: en, de, que
 ! 于 (yú) is the written word for several prepositions, and stands after the verb: 生于1998年 = born in, 来自于 = come from, 大于 = greater than, 有利于 = good for. Before the verb it is like 在: 于上午八点出发.
 ¡ 于 (yú) es la palabra escrita para varias preposiciones y va tras el verbo: 生于1998年 = nacido en, 来自于 = venir de, 大于 = mayor que, 有利于 = bueno para. Antes del verbo equivale a 在: 于上午八点出发.
 e 他 生 于 一 个 普通 的 家庭 。|He was born into an ordinary family.|Nació en una familia normal.
@@ -335,7 +335,7 @@ B 他 说 ： “ 路 是 你 自己 的 ， 走 累 了 就 回 家 。 ” 好
 ? What does the daughter want to do?|¿Qué quiere hacer la hija?|Bake cakes;Study law;Paint|Hacer pasteles;Estudiar Derecho;Pintar
 ? What had B's father done?|¿Qué había hecho el padre de B?|Supported B's choice;Forbidden painting;Opened a shop|Apoyar su decisión;Prohibirle pintar;Abrir una tienda
 == 9|科技与我们|Technology and us|La tecnología y nosotros
-G … ， 以便 …|以便: so that|以便: para que
+G … ，以便 …|以便: so that|以便: para que
 ! 以便 (yǐbiàn) opens the second half and names what becomes easier or possible: 请留下电话，以便联系 = leave your number so that we can reach you. It is formal. The opposite is 以免 = so as not to.
 ¡ 以便 (yǐbiàn) abre la segunda parte y nombra lo que se facilita: 请留下电话，以便联系 = deje su teléfono para que podamos contactarlo. Es formal. Lo contrario es 以免 = para no.
 e 请 留下 您 的 电话 ， 以便 我们 联系 您 。|Please leave your number so that we can contact you.|Deje su teléfono para que podamos contactarlo.
@@ -344,7 +344,7 @@ e 我们 提前 出发 ， 以便 准时 到达 。|We're leaving early so as to
 f 请 提前 通知 ， ____ 我们 安排 时间 。|以便;以免;至于|Please let us know in advance so that we can arrange a time.|Avísenos con antelación para que podamos organizarnos.
 f 早 点 休息 ， ____ 影响 明天 的 工作 。|以免;以便;也好|Go to bed early so as not to affect tomorrow's work.|Descansa pronto para que no afecte al trabajo de mañana.
 o 请 保存 好 文件 以便 以后 查看 。|Please save the file so that you can look at it later.|Guarda bien el archivo para poder consultarlo después.
-G 我 所 知道 的|所 + verb: that which|所 + verbo: lo que
+G 我所知道的|所 + verb: that which|所 + verbo: lo que
 ! 所 (suǒ) before a verb, followed by 的, makes “what somebody does”: 我所知道的 = what I know. It is formal and can often be left out. With 为 or 被 it gives a passive: 为大家所喜爱 = loved by everyone.
 ¡ 所 (suǒ) delante de un verbo seguido de 的 forma «lo que alguien hace»: 我所知道的 = lo que sé. Es formal y a menudo se puede quitar. Con 为 o 被 da una pasiva: 为大家所喜爱 = querido por todos.
 e 我 所 知道 的 就是 这些 。|This is all that I know.|Esto es todo lo que sé.
@@ -363,7 +363,7 @@ T 会说话的眼镜|The talking glasses|Las gafas que hablan
 ? What do the glasses do?|¿Qué hacen las gafas?|They describe what is in front;They play music;They heal eyes|Describen lo que hay delante;Ponen música;Curan los ojos
 ? What did Xiao Wang learn about his mum?|¿Qué supo de su madre?|Her hair had turned white;She was ill;She wore glasses|Que tenía el pelo blanco;Que estaba enferma;Que llevaba gafas
 == 9|环境|The environment|El medio ambiente
-G 超 、 反 、 无 、 多 、 准|超, 反, 无, 多, 准: word beginnings|超, 反, 无, 多, 准: prefijos
+G 超、反、无、多、准|超, 反, 无, 多, 准: word beginnings|超, 反, 无, 多, 准: prefijos
 ! Beginnings that make new words: 超 = super-, over- (超大, 超重), 反 = anti-, 无 = without, -less (无人, 无条件), 多 = multi- (多功能), 准 = nearly, future (准妈妈 = mother-to-be).
 ¡ Comienzos que forman palabras: 超 = súper-, exceso (超大, 超重), 反 = anti-, 无 = sin (无人, 无条件), 多 = multi- (多功能), 准 = casi, futuro (准妈妈 = futura madre).
 e 您 的 行李 超 重 了 。|Your luggage is overweight.|Su equipaje tiene exceso de peso.
@@ -372,7 +372,7 @@ e 她 现在 是 准 妈妈 了 。|She's a mother-to-be now.|Ya es una futura m
 f 这 是 一 辆 ____ 人 驾驶 的 汽车 。|无;反;超|This is a driverless car.|Es un coche sin conductor.
 f 这 台 机器 是 ____ 功能 的 。|多;反;准|This is a multifunctional machine.|Es una máquina multifunción.
 o 他们 住 在 超 大 的 房子 里 。|They live in an enormous house.|Viven en una casa enorme.
-G 一 番|番, 串, 滴, 枝, 卷: more measure words|番, 串, 滴, 枝, 卷: más clasificadores
+G 一番|番, 串, 滴, 枝, 卷: more measure words|番, 串, 滴, 枝, 卷: más clasificadores
 ! 一番 (yì fān) counts an effort or a long talk: 讨论了一番. 滴 (dī) = drop, 串 (chuàn) = string or bunch, 枝 (zhī) = long and thin (flowers), 扇 (shàn) = doors and windows, 卷 (juǎn) = roll.
 ¡ 一番 (yì fān) cuenta un esfuerzo o una charla larga: 讨论了一番. 滴 (dī) = gota, 串 (chuàn) = racimo, llavero, 枝 (zhī) = cosas largas y finas (flores), 扇 (shàn) = puertas y ventanas, 卷 (juǎn) = rollo.
 e 他们 认真 地 讨论 了 一 番 。|They had a thorough discussion.|Lo discutieron a fondo.
@@ -391,7 +391,7 @@ T 最后一滴水|The last drop|La última gota
 ? Where does the water come from now?|¿De dónde sale ahora el agua?|From the fog;From a river;From another village|De la niebla;De un río;De otro pueblo
 ? What can the girl do now?|¿Qué puede hacer ahora la niña?|Go to school;Swim;Move to the city|Ir a la escuela;Nadar;Mudarse a la ciudad
 == 9|传统与现代|Old and new|Tradición y modernidad
-G 较为 ， 异常 ， 大都|较为, 异常, 大都: written adverbs|较为, 异常, 大都: adverbios escritos
+G 较为，异常，大都|较为, 异常, 大都: written adverbs|较为, 异常, 大都: adverbios escritos
 ! In written Chinese: 较为 (jiàowéi) = rather, comparatively, before two-syllable adjectives; 异常 (yìcháng) = unusually, extremely; 大都 (dàdū) = mostly; 净 (jìng) in speech = nothing but: 净说好话.
 ¡ En chino escrito: 较为 (jiàowéi) = relativamente, ante adjetivos de dos sílabas; 异常 (yìcháng) = extraordinariamente; 大都 (dàdū) = en su mayoría; 净 (jìng), al hablar = nada más que: 净说好话.
 e 这里 的 交通 较为 方便 。|Transport here is comparatively convenient.|Aquí el transporte es relativamente cómodo.
@@ -400,7 +400,7 @@ e 村 里 的 年轻人 大都 去 城市 工作 了 。|Most of the young peopl
 f 这些 照片 ____ 是 十 年 前 拍 的 。|大都;较为;异常|Most of these photos were taken ten years ago.|La mayoría de estas fotos se hicieron hace diez años.
 f 听 到 这个 消息 ， 他 ____ 激动 。|异常;大都;净 是|He was extremely excited at the news.|Al oír la noticia se emocionó muchísimo.
 o 这 是 一 种 较为 简单 的 方法 。|This is a comparatively simple method.|Es un método relativamente sencillo.
-G 一向 ， 依旧 ， 仍旧|一向, 依旧, 仍旧: always, still|一向, 依旧, 仍旧: siempre, todavía
+G 一向，依旧，仍旧|一向, 依旧, 仍旧: always, still|一向, 依旧, 仍旧: siempre, todavía
 ! 一向 (yíxiàng) = always, as a habit or character: 他一向很准时. 依旧 (yījiù) and 仍旧 (réngjiù) = still as before, for written language: 她依旧那么美.
 ¡ 一向 (yíxiàng) = siempre, por costumbre o carácter: 他一向很准时. 依旧 (yījiù) y 仍旧 (réngjiù) = todavía, como antes, en lengua escrita: 她依旧那么美.
 e 他 一向 很 准时 。|He's always on time.|Siempre es puntual.
@@ -428,7 +428,7 @@ e 就算 没 人 帮 我 ， 我 也 能 完成 。|Even if nobody helps me, I c
 f ____ 你 不 说 ， 我 也 知道 。|就算;凡是;要么|Even if you don't tell me, I know.|Aunque no me lo digas, lo sé.
 f 就算 再 给 我 一 天 ， 我 ____ 做 不 完 。|也;才;就|Even with another day I couldn't finish it.|Ni con un día más lo terminaría.
 o 就算 失败 我 也 不 后悔 。|Even if I fail, I won't regret it.|Aunque fracase, no me arrepentiré.
-G 朋友 归 朋友|X 归 X: X is one thing|X 归 X: una cosa es X
+G 朋友归朋友|X 归 X: X is one thing|X 归 X: una cosa es X
 ! X 归 (guī) X, + a contrast: one thing is X, but …: 朋友归朋友，工作归工作 = friendship is one thing, work another. 说归说，做归做 = saying is one thing, doing another.
 ¡ X 归 (guī) X, + un contraste: una cosa es X, pero …: 朋友归朋友，工作归工作 = una cosa es la amistad y otra el trabajo. 说归说，做归做 = del dicho al hecho.
 e 朋友 归 朋友 ， 工作 归 工作 。|Friendship is one thing, work is another.|Una cosa es la amistad y otra el trabajo.
@@ -447,7 +447,7 @@ B 你 认真 的 ？ 那 我 得 先 给 你 看 看 我们 的 新 计划 。|A
 ? Why doesn't B want a loan?|¿Por qué B no quiere un préstamo?|To protect the friendship;The sum is too small;The firm is doing well|Para cuidar la amistad;Es poco dinero;La empresa va bien
 ? What does A offer in the end?|¿Qué ofrece A al final?|To invest;To work for free;To close the firm|Invertir;Trabajar gratis;Cerrar la empresa
 == 9|没想到|Who would have thought?|¿Quién lo diría?
-G … ， 不料 …|不料: unexpectedly|不料: inesperadamente
+G … ，不料 …|不料: unexpectedly|不料: inesperadamente
 ! 不料 (búliào) opens the second half and brings something nobody had reckoned with: 我们正要出门，不料下起雨来. 却, 竟 or 突然 may follow. It is more formal than 没想到.
 ¡ 不料 (búliào) abre la segunda parte y trae algo con lo que nadie contaba: 我们正要出门，不料下起雨来. Puede seguir 却, 竟 o 突然. Es más formal que 没想到.
 e 我们 正 要 出门 ， 不料 下 起 雨 来 了 。|We were about to go out when it unexpectedly started to rain.|Íbamos a salir cuando, sin esperarlo, empezó a llover.
@@ -456,7 +456,7 @@ e 大家 都 以为 他 会 赢 ， 不料 他 输 了 。|Everyone thought he w
 f 他 本来 要 坐 那 班 飞机 ， ____ 路 上 堵车 了 。|不料;以便;就算|He was going to take that flight, but unexpectedly there was a traffic jam.|Iba a tomar ese vuelo, pero inesperadamente hubo un atasco.
 f 天气 预报 说 是 晴 天 ， 不料 ____ 。|下雪 了;天气 晴;没 错 啊|The forecast said sun, but unexpectedly it snowed.|El pronóstico decía sol, pero inesperadamente nevó.
 o 我 去 找 他 不料 他 已经 搬 走 了 。|I went to see him, but he had already moved away.|Fui a verlo, pero resultó que ya se había mudado.
-G 不禁 ， 赶忙|不禁, 赶忙: can't help; hurriedly|不禁, 赶忙: sin poder evitarlo; deprisa
+G 不禁，赶忙|不禁, 赶忙: can't help; hurriedly|不禁, 赶忙: sin poder evitarlo; deprisa
 ! 不禁 (bùjīn) = can't help doing, for feelings that come by themselves: 不禁笑了. 赶忙 (gǎnmáng) = hurriedly, like 连忙, for something that has already happened. Both stand before the verb.
 ¡ 不禁 (bùjīn) = no poder evitar, para lo que surge solo: 不禁笑了. 赶忙 (gǎnmáng) = deprisa, como 连忙, para algo que ya pasó. Los dos van antes del verbo.
 e 看见 他 的 样子 ， 我 不禁 笑 了 起来 。|When I saw the look of him, I couldn't help laughing.|Al verlo así no pude evitar reírme.
@@ -475,7 +475,7 @@ T 一把旧吉他|An old guitar|Una vieja guitarra
 ? Why did the price go up?|¿Por qué subió el precio?|The old man played it;It was repaired;It belonged to a star|El anciano la tocó;La repararon;Era de un famoso
 ? What was the first price?|¿Cuál fue el primer precio?|Ten yuan;Three thousand yuan;A hundred yuan|Diez yuanes;Tres mil yuanes;Cien yuanes
 == 9|过去了就过去了|What's done is done|Lo pasado, pasado
-G 好 不 容易 才 …|好容易 = 好不容易|好容易 = 好不容易
+G 好不容易才 …|好容易 = 好不容易|好容易 = 好不容易
 ! 好容易 (hǎoróngyì) and 好不容易 mean the same: with great difficulty, only just. 才 usually follows: 好不容易才找到 = found it only after a lot of trouble.
 ¡ 好容易 (hǎoróngyì) y 好不容易 significan lo mismo: con mucho trabajo, a duras penas. Suele seguir 才: 好不容易才找到 = me costó mucho encontrarlo.
 e 我 好 不 容易 才 买 到 两 张 票 。|I had a lot of trouble getting two tickets.|Me costó mucho conseguir dos entradas.
@@ -484,7 +484,7 @@ e 孩子 好 不 容易 睡着 了 ， 你 小 声 点 。|The child has fallen 
 f 我们 好 不 容易 ____ 爬 到 山顶 。|才;就;却|We got to the top only with great difficulty.|Nos costó mucho llegar a la cima.
 f 我 ____ 才 把 他 劝 回来 。|好容易;很 容易;不 容易 的|I had a hard time talking him into coming back.|Me costó mucho convencerlo de que volviera.
 o 他 好容易 才 考 上 大学 。|He got into university only with great difficulty.|Le costó mucho entrar en la universidad.
-G 错 了 就 错 了 ， 看 你 的 了|错了就错了, 看你的: ready-made phrases|错了就错了, 看你的: frases hechas
+G 错了就错了，看你的了|错了就错了, 看你的: ready-made phrases|错了就错了, 看你的: frases hechas
 ! Verb + 了就 + the same verb + 了: what's done is done: 丢了就丢了. 看你的了 = it's up to you now, show us. 看把你高兴得 … = look how happy you are!
 ¡ Verbo + 了就 + el mismo verbo + 了: lo hecho, hecho está: 丢了就丢了. 看你的了 = ahora te toca a ti. 看把你高兴得 … = ¡mira qué contento estás!
 e 丢 了 就 丢 了 ， 别 难过 了 。|If it's lost, it's lost. Don't be sad.|Si se perdió, se perdió. No estés triste.
@@ -503,7 +503,7 @@ B 对 嘛 ！ 英语 是 你 最 好 的 科目 ， 明天 就 看 你 的 了 �
 ? What went wrong?|¿Qué salió mal?|The last question;The English exam;The lunch|La última pregunta;El examen de inglés;La comida
 ? What is tomorrow?|¿Qué hay mañana?|The English exam;A holiday;A party|El examen de inglés;Un día libre;Una fiesta
 == 8|人与动物|People and animals|Personas y animales
-G 虽 … ， 却 …|虽 … 却 …: in writing|虽 … 却 …: en la escritura
+G 虽 … ，却 …|虽 … 却 …: in writing|虽 … 却 …: en la escritura
 ! 虽 (suī) is the short written form of 虽然. It stands after the subject, never before it, and 却, 但 or 也 follows: 房间虽小，却很温暖.
 ¡ 虽 (suī) es la forma corta y escrita de 虽然. Va después del sujeto, nunca antes, y le sigue 却, 但 o 也: 房间虽小，却很温暖.
 e 房间 虽 小 ， 却 很 温暖 。|The room is small but warm.|La habitación es pequeña, pero acogedora.
@@ -512,7 +512,7 @@ e 问题 虽 多 ， 但 都 能 解决 。|There are many problems, but all can
 f 路 虽 远 ， 他 ____ 每 天 都 来 。|却;就;才|It's far, and yet he comes every day.|Está lejos y, sin embargo, viene todos los días.
 f 东西 ____ 旧 ， 却 很 好 用 。|虽;就;凡是|The thing is old but works well.|Es viejo, pero funciona muy bien.
 o 他 个子 虽 小 力气 却 很 大 。|He's small but very strong.|Es pequeño, pero muy fuerte.
-G 早 不 来 ， 晚 不 来|早不X，晚不X: of all moments|早不X，晚不X: justo ahora
+G 早不来，晚不来|早不X，晚不X: of all moments|早不X，晚不X: justo ahora
 ! 早不 + verb + 晚不 + the same verb, then 偏偏 or 就: it happens at the worst moment: 早不下，晚不下，现在下雨. 好你个 + name! = you rascal! said half angry, half amused.
 ¡ 早不 + verbo + 晚不 + el mismo verbo, y luego 偏偏 o 就: ocurre en el peor momento: 早不下，晚不下，现在下雨. 好你个 + nombre! = ¡serás granuja!, medio enfadado, medio en broma.
 e 早 不 来 ， 晚 不 来 ， 我 刚 要 走 你 就 来 了 。|Of all moments, you come just when I'm leaving.|Tenías que venir justo cuando me voy.
@@ -540,7 +540,7 @@ e 大家 你 一 句 ， 我 一 句 ， 讨论 得 很 热闹 。|Everyone put 
 f 她 一时 哭 ， ____ 笑 ， 不 知道 怎么 了 。|一时;一再;一向|She cries one moment and laughs the next. I don't know what's wrong.|Tan pronto llora como ríe, no sé qué le pasa.
 f 衣服 东 一 件 ， ____ 一 件 ， 到处 都 是 。|西;南;左|There are clothes lying around everywhere.|Hay ropa tirada por todas partes.
 o 他 一时 说 去 一时 说 不 去 。|One moment he says he's going, the next he isn't.|Tan pronto dice que va como que no va.
-G 这 也 不 行 ， 那 也 不 行|这也不X，那也不Y: nothing is right|这也不X，那也不Y: nada vale
+G 这也不行，那也不行|这也不X，那也不Y: nothing is right|这也不X，那也不Y: nada vale
 ! 这也不 … 那也不 …: a complaint that nothing is allowed or good enough: 这也不吃，那也不吃. 不X不…，一X… = until you do it, you don't know, and once you do, you're surprised: 不看不知道，一看吓一跳.
 ¡ 这也不 … 那也不 …: queja de que nada se permite o nada vale: 这也不吃，那也不吃. 不X不…，一X… = hasta que lo haces no lo sabes, y cuando lo haces te sorprende: 不看不知道，一看吓一跳.
 e 这 也 不 行 ， 那 也 不 行 ， 你 到底 想 怎么样 ？|This won't do, that won't do. What do you want?|Esto no vale, aquello tampoco. ¿Qué es lo que quieres?

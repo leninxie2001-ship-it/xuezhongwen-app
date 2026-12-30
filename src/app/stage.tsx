@@ -23,7 +23,7 @@ export default function StageScreen() {
   const sum = useRef({ ok: 0, all: 0, gain: 0 });
   const parts = step === 'g' ? stage?.grammar.length : step === 'd' ? stage?.talks.length : 1;
   const asks = useMemo<Ask[]>(() => (!stage ? [] : step === 'g' ? grammarAsks(c, stage.grammar[part], lang, t) : step === 'd' ? talkAsks(stage.talks[part], lang, t)
-    : step === 't' ? stageTest(c, lv, k, lang, t) : levelTest(c, lv, lang, t)), [run, part]);
+    : step === 't' ? stageTest(c, lv, k, lang, t) : levelTest(c, lv, lang, t)), [run, part, lang]);
   const quit = () => router.back();
   if (!stage) return null;
 

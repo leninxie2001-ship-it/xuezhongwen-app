@@ -69,18 +69,23 @@ exam; its texts are often shorter here, and the A1 English exam is only modelled
 after editing. The emoji in the files (and in the stories) are shown as drawings from Microsoft's Fluent Emoji (MIT), or our own from
 `content/pics/` where the file has `:name:`: `scripts/build-pics.mjs` writes them to `src/lib/pics.ts`. Listening texts are read aloud as described under Recordings. Learners rate their own texts and spoken answers next to an example.
 
-## Stages: grammar, conversations and tests
+## Stages: grammar, conversations, texts and tests
 
-A level can have stages: some word lessons, then grammar, two conversations and a test. 80% opens the next step, and a test of
-the whole level comes last. HSK 1 and DELE A1 have them; the other levels are still words only. The texts are in
-`content/teach/hsk1.txt` and `content/teach/es1.txt` and go into `src/lib/teachData.ts` with the same build script:
+A level can have stages: some word lessons, then grammar, one or two conversations or texts and a test. 80% opens the next step,
+and a test of the whole level comes last. HSK 1 to 6 and DELE A1 have them; the other levels are still words only. The grammar
+points of HSK 2 to 6 come from the official syllabus (November 2025); sentences and texts are our own. They are in
+`content/teach/hskN.txt` and `content/teach/es1.txt` and go into `src/lib/teachData.ts` with the same build script:
 
 - `== lessons|title` starts a stage and says how many word lessons it covers. The Chinese course has every text as
   `chinese|english|spanish`, the Spanish and English courses as `sentence|chinese`.
 - `G title` starts a grammar point: `!` explanation (`¡` for the Spanish one), `e` example, `f` sentence with `____` and three
   choices, the first one right, `o` sentence to put in order (other right orders after ` / `).
 - `D title` starts a conversation: `A` and `B` lines, `?` a question with three answers, the first one right.
+- `T title` starts a text to read: `-` lines and `?` questions.
 - Chinese sentences have a space between words. That gives the pinyin (from the word list) and the tiles to put in order.
+
+`node scripts/check-teach.mjs N` checks the Chinese file of level N: words that are in no list or belong to a higher level (these
+need a reading in `EXTRA` in `src/lib/teach.ts` or another word), words taught later in the level, spaces and answers.
 
 "Find my level" asks a few words of each level and suggests where to start. Nothing is locked between levels.
 

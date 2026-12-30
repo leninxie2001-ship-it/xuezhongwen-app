@@ -97,7 +97,7 @@ function spoken(w: string, next = '', prev = '') {
   if (w === '地' && ('上里'.includes(next || '-') || prev === '空')) return 'dì';
   if (w === '得' && (next === '了' || next === '到') && !!prev && SUBJECT.includes(prev)) return 'dé';
   if (w === '得' && SUBJECT.includes(prev)) return 'děi';
-  if (w === '种' && !'一两二三四五六七八九十几这那每各哪多半'.includes(prev || '-')) return 'zhòng';
+  if (w === '种' && (prev ? !'一两二三四五六七八九十几这那每各哪多半'.includes(prev) : '树花菜'.includes(next || '-'))) return 'zhòng';
   if (w === '过' && ('河得'.includes(next || '-') || (!!MARKS[prev] && next !== '了'))) return 'guò';
   if (w === '着' && prev === '不') return 'zháo';
   if (w === '长' && next === '得') return 'zhǎng';

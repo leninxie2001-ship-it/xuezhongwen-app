@@ -1,5 +1,5 @@
 == 10|家里的猴子|The monkey next door|El mono del vecino
-G 高兴 得 跳 起来|得 + a whole phrase|得 + una frase entera
+G 高兴得跳起来|得 + a whole phrase|得 + una frase entera
 ! After 得 there can be a verb phrase or even a sentence that shows how far it goes: 高兴得跳起来 = so happy that one jumps, 笑得肚子疼 = laugh until one's stomach hurts. No 很 before the adjective.
 ¡ Después de 得 puede ir un verbo con su complemento o incluso una frase que muestra hasta qué punto: 高兴得跳起来 = tan contento que salta, 笑得肚子疼 = reír hasta que duele la barriga. Sin 很 delante del adjetivo.
 e 听 到 这个 消息 ， 她 高兴 得 跳 了 起来 。|When she heard the news she was so happy that she jumped.|Al oír la noticia se puso tan contenta que saltó.
@@ -17,7 +17,7 @@ e 我 猜 他 不 会 同意 ， 果然 他 拒绝 了 。|I guessed he wouldn't
 f 天气 预报 说 今天 有 雪 ， 早上 起来 一 看 ， ____ 下 了 。|果然;竟然 没;如何|The forecast said snow, and when I looked this morning, sure enough it had snowed.|El pronóstico decía nieve y, al mirar por la mañana, efectivamente había nevado.
 f 老师 说 这 道 题 会 考 ， 考试 的 时候 ____ 有 。|果然;根本;所|The teacher said this question would come up, and sure enough it did.|El profesor dijo que saldría esta pregunta y, en efecto, salió.
 o 他 果然 没有 骗 我 。|He really hadn't lied to me, just as I thought.|Tal como pensaba, no me había mentido.
-G 把 门 一 关|一 + verb: one quick action|一 + verbo: una acción rápida
+G 把门一关|一 + verb: one quick action|一 + verbo: una acción rápida
 ! 一 right before a verb shows a short, sudden action, and something follows at once: 他把门一关就走了 = he shut the door and was gone. You often meet it with 把 and with 看, 听, 想.
 ¡ 一 justo antes de un verbo muestra una acción corta y repentina, y enseguida pasa algo: 他把门一关就走了 = cerró la puerta y se fue. Es frecuente con 把 y con 看, 听, 想.
 e 他 把 包 一 放 就 出去 了 。|He dropped his bag and went out.|Dejó la bolsa y salió.
@@ -45,7 +45,7 @@ e 这里 曾经 发生 过 一 件 大 事 。|Something important once happened
 f 爷爷 ____ 当 过 老师 。|曾经;正在;如何|Grandpa was once a teacher.|El abuelo fue profesor en otro tiempo.
 f 我 曾经 学 ____ 三 年 法律 。|过;着;起来|I once studied law for three years.|Una vez estudié Derecho tres años.
 o 她 曾经 参加 过 国际 比赛 。|She once took part in an international competition.|Una vez participó en una competición internacional.
-G 根本 不 …|根本: not at all|根本: en absoluto
+G 根本不 …|根本: not at all|根本: en absoluto
 ! 根本 (gēnběn) before 不 or 没 makes the negative total: 我根本不认识他 = I don't know him at all. 完全 can also go with positive sentences; 根本 as an adverb is almost always negative.
 ¡ 根本 (gēnběn) delante de 不 o 没 hace total la negación: 我根本不认识他 = no lo conozco en absoluto. 完全 también va en frases afirmativas; 根本, como adverbio, casi siempre es negativo.
 e 我 根本 不 认识 他 。|I don't know him at all.|No lo conozco en absoluto.
@@ -54,7 +54,7 @@ e 这个 问题 根本 不 存在 。|This problem doesn't exist at all.|Este pr
 f 你 ____ 不 明白 我 的 意思 。|根本;曾经;似乎 也|You don't understand what I mean at all.|No entiendes en absoluto lo que quiero decir.
 f 我 说 了 半 天 ， 他 根本 ____ 听 。|没;有;得|I talked for ages, but he wasn't listening at all.|Hablé un buen rato, pero no me escuchó para nada.
 o 他 根本 不 知道 这 件 事 。 / 这 件 事 他 根本 不 知道 。|He doesn't know about this at all.|No sabe nada de esto.
-G 如此 ， 以及 ， 便|如此, 以及, 便: words of written Chinese|如此, 以及, 便: palabras del chino escrito
+G 如此，以及，便|如此, 以及, 便: words of written Chinese|如此, 以及, 便: palabras del chino escrito
 ! In books and news you meet other words for things you know: 如此 = 这么, 以及 = 和 (the last item is often less important), 便 = 就, 如何 = 怎么, 同 = 和, 与 = 和.
 ¡ En libros y noticias verás otras palabras para lo que ya conoces: 如此 = 这么, 以及 = 和 (lo último suele ser menos importante), 便 = 就, 如何 = 怎么, 同 y 与 = 和.
 e 没 想到 事情 会 如此 简单 。|I didn't expect it to be so simple.|No esperaba que fuera tan sencillo.
@@ -91,7 +91,7 @@ e 十 年 没 见 ， 她 居然 还 记得 我 的 名字 。|After ten years s
 f 这么 重要 的 事 ， 你 ____ 忘 了 ！|居然;果然;一旦|How could you forget something so important!|¡Cómo pudiste olvidar algo tan importante!
 f 他 只 学 了 三 个 月 ， 居然 说 得 ____ 。|这么 好;不 好;很 差|He studied only three months, and yet he speaks so well.|Solo estudió tres meses y habla así de bien.
 o 他们 居然 赢 了 冠军 队 。|They actually beat the champions.|¡Le ganaron al equipo campeón!
-G 的确 ， 显然|的确, 显然: indeed, obviously|的确, 显然: en efecto, evidentemente
+G 的确，显然|的确, 显然: indeed, obviously|的确, 显然: en efecto, evidentemente
 ! 的确 (díquè) agrees that something is true: 他的确很努力. 显然 (xiǎnrán) says that anyone can see it: 他显然没准备好. 相当 (xiāngdāng) = rather, quite. All go before the verb or adjective.
 ¡ 的确 (díquè) confirma que algo es cierto: 他的确很努力. 显然 (xiǎnrán) dice que salta a la vista: 他显然没准备好. 相当 (xiāngdāng) = bastante. Todos van antes del verbo o adjetivo.
 e 你 说 得 对 ， 这 件 事 的确 很 难 。|You're right, this is indeed hard.|Tienes razón, esto es realmente difícil.
@@ -110,7 +110,7 @@ B 好 主意 ！ 听众 一 天 比 一 天 多 ， 我 就 不 怕 了 。|Good
 ? What is B afraid of?|¿De qué tiene miedo B?|Speaking in front of many people;Forgetting the text;Losing the contest|De hablar ante mucha gente;De olvidar el texto;De perder el concurso
 ? What is A's plan?|¿Cuál es el plan de A?|More listeners step by step;Cancelling the contest;Writing a new speech|Aumentar el público poco a poco;Cancelar el concurso;Escribir otro discurso
 == 10|时间的压力|Against the clock|Contra el reloj
-G 立刻 ， 早已 ， 即将|立刻, 早已, 即将: when exactly|立刻, 早已, 即将: cuándo exactamente
+G 立刻，早已，即将|立刻, 早已, 即将: when exactly|立刻, 早已, 即将: cuándo exactamente
 ! 立刻 (lìkè) = at once, a stronger 马上. 早已 (zǎoyǐ) = long since: 他早已离开. 即将 (jíjiāng) = soon, in formal language: 火车即将到站. 渐渐 (jiànjiàn) = gradually. All stand before the verb.
 ¡ 立刻 (lìkè) = en el acto, un 马上 más fuerte. 早已 (zǎoyǐ) = hace ya mucho: 他早已离开. 即将 (jíjiāng) = en breve, en lengua formal: 火车即将到站. 渐渐 (jiànjiàn) = poco a poco. Todos van antes del verbo.
 e 接 到 电话 ， 他 立刻 出发 了 。|He set out as soon as he got the call.|En cuanto recibió la llamada, salió.
@@ -119,7 +119,7 @@ e 比赛 即将 开始 ， 请 大家 坐 好 。|The match is about to begin, p
 f 孩子 一 看见 妈妈 ， ____ 跑 了 过去 。|立刻;即将;早晚|As soon as the child saw its mother, it ran to her.|En cuanto el niño vio a su madre, corrió hacia ella.
 f 那 件 事 我 ____ 忘 了 。|早已;即将;尽快|I forgot about that long ago.|Hace ya mucho que lo olvidé.
 o 飞机 即将 起飞 。|The plane is about to take off.|El avión está a punto de despegar.
-G 简直 ， 反正|简直, 反正: really; anyway|简直, 反正: realmente; de todos modos
+G 简直，反正|简直, 反正: really; anyway|简直, 反正: realmente; de todos modos
 ! 简直 (jiǎnzhí) exaggerates: 简直像画一样 = it's really like a painting. 反正 (fǎnzhèng) = anyway, whatever happens the result is the same; it often stands before the subject: 反正我不去.
 ¡ 简直 (jiǎnzhí) exagera: 简直像画一样 = es realmente como un cuadro. 反正 (fǎnzhèng) = de todos modos, pase lo que pase el resultado es igual; suele ir antes del sujeto: 反正我不去.
 e 这里 的 风景 简直 像 画 一样 。|The scenery here is really like a painting.|El paisaje es realmente como un cuadro.
@@ -128,7 +128,7 @@ e 你 别 急 ， 反正 还 有 时间 。|Don't hurry, there's time anyway.|No
 f 你 去 不 去 都 行 ， ____ 我 要 去 。|反正;简直;果然|Go or don't go, I'm going anyway.|Ve o no vayas, yo voy de todos modos.
 f 她 唱 得 太 好 了 ， ____ 跟 明星 一样 ！|简直;反正;早已|She sings so well, simply like a star!|Canta tan bien que parece realmente una estrella.
 o 他 说 的 简直 不 是 人 话 。|What he says simply isn't decent.|Lo que dice es sencillamente una barbaridad.
-G … ， 不然 …|不然, 要不然: or else|不然, 要不然: si no
+G … ，不然 …|不然, 要不然: or else|不然, 要不然: si no
 ! 不然 (bùrán), 要不然 and 要不 are the spoken forms of 否则: 快走吧，不然就晚了. They can also offer another way: 要不我们明天去吧 = or shall we go tomorrow?
 ¡ 不然 (bùrán), 要不然 y 要不 son las formas habladas de 否则: 快走吧，不然就晚了. También ofrecen otra opción: 要不我们明天去吧 = ¿o vamos mañana?
 e 快 走 吧 ， 不然 就 来不及 了 。|Let's hurry, or we'll be too late.|Vámonos ya, si no, no llegamos.
@@ -156,7 +156,7 @@ e 毕业 以来 ， 我们 一直 没 见 过 面 。|We haven't met since we fi
 f ____ 认识 他 以后 ， 我 开心 多 了 。|自从;当作;凭|Ever since I met him I've been much happier.|Desde que lo conocí estoy mucho más contento.
 f 三 年 ____ ， 他 每 天 坚持 跑步 。|以来;以内 的;自从|For three years now he has been running every day.|Desde hace tres años corre todos los días.
 o 自从 生病 以后 他 就 不 喝 酒 了 。|Since his illness he no longer drinks.|Desde que enfermó ya no bebe.
-G 凭 … ， 据 …|凭, 据: relying on, according to|凭, 据: basándose en, según
+G 凭 … ，据 …|凭, 据: relying on, according to|凭, 据: basándose en, según
 ! 凭 (píng) = relying on, by means of: 凭票入场 = entry by ticket, 凭经验 = from experience. 据 (jù) = according to a source: 据说, 据他介绍. 按照 is for rules and plans.
 ¡ 凭 (píng) = basándose en, por medio de: 凭票入场 = entrada con billete, 凭经验 = por experiencia. 据 (jù) = según una fuente: 据说, 据他介绍. 按照 es para normas y planes.
 e 请 凭 身份证 登记 。|Please register with your ID card.|Regístrese con el documento de identidad.
@@ -165,7 +165,7 @@ e 据 报道 ， 今年 的 游客 比 去年 多 。|According to reports, ther
 f 老人 可以 ____ 证件 免费 坐 车 。|凭;据;以来|Old people can travel free with their card.|Los mayores viajan gratis con su documento.
 f ____ 他 介绍 ， 这 座 桥 有 八 百 年 的 历史 。|据;凭;朝|According to him, this bridge is eight hundred years old.|Según él, este puente tiene ochocientos años.
 o 你 凭 什么 说 是 我 做 的 ？|What makes you say that I did it?|¿En qué te basas para decir que fui yo?
-G 尽量 ， 亲自|尽量, 亲自: how you go about it|尽量, 亲自: cómo lo haces
+G 尽量，亲自|尽量, 亲自: how you go about it|尽量, 亲自: cómo lo haces
 ! 尽量 (jǐnliàng) = as far as possible: 尽量早点来. 亲自 (qīnzì) = in person, although somebody else could do it: 经理亲自来了. 主动 (zhǔdòng) = without being asked. They stand before the verb.
 ¡ 尽量 (jǐnliàng) = en lo posible: 尽量早点来. 亲自 (qīnzì) = en persona, aunque podría hacerlo otro: 经理亲自来了. 主动 (zhǔdòng) = por iniciativa propia. Van antes del verbo.
 e 我 会 尽量 早 一点儿 到 。|I'll try to arrive as early as possible.|Intentaré llegar lo antes posible.
@@ -202,7 +202,7 @@ e 她 好像 什么 都 不 知道 似的 。|She acts as if she knew nothing.|A
 f 他 吃 得 真 快 ， 好像 三 天 没 吃 饭 ____ 。|似的;毕竟;一般 来说|He eats so fast, as if he hadn't eaten for three days.|Come tan rápido como si llevara tres días sin comer.
 f 雨 大 得 ____ 有 人 从 天 上 倒 水 似的 。|像;是;比|It's raining as if someone were pouring water from the sky.|Llueve como si alguien echara agua desde el cielo.
 o 她 的 脸 红 得 像 苹果 似的 。|Her face is as red as an apple.|Tiene la cara roja como una manzana.
-G 从 … 来 看|从 … 来看: judging by|从 … 来看: a juzgar por
+G 从 … 来看|从 … 来看: judging by|从 … 来看: a juzgar por
 ! 从 + noun + 来看 (lái kàn) says from which side you look at something: 从结果来看 = judging by the result. 对 … 来说 names the person it matters to; 从 … 来看 names the evidence.
 ¡ 从 + sustantivo + 来看 (lái kàn) dice desde qué lado miras algo: 从结果来看 = a juzgar por el resultado. 对 … 来说 nombra a la persona a quien afecta; 从 … 来看, el indicio.
 e 从 结果 来 看 ， 这个 办法 不错 。|Judging by the result, this method is good.|A juzgar por el resultado, este método es bueno.
@@ -239,7 +239,7 @@ e 他 把 这 本 小说 翻译 成 了 西班牙语 。|He translated this nove
 f 大家 都 ____ 他 当作 老师 。|把;被;对|Everyone treats him as a teacher.|Todos lo tratan como a un profesor.
 f 不要 把 帮助 看作 ____ 的 事 。|应该;被 应该;应该 过|Don't take help for granted.|No des la ayuda por supuesta.
 o 我 一直 把 她 当作 姐姐 。|I've always thought of her as an elder sister.|Siempre la he considerado una hermana mayor.
-G 老是 ， 时常 ， 通常|老是, 时常, 通常: how often|老是, 时常, 通常: con qué frecuencia
+G 老是，时常，通常|老是, 时常, 通常: how often|老是, 时常, 通常: con qué frecuencia
 ! 老是 (lǎoshì) = always, and the speaker is annoyed: 他老是迟到. 时常 (shícháng) = often. 通常 (tōngcháng) = usually, by rule; it can open the sentence.
 ¡ 老是 (lǎoshì) = siempre, y a quien habla le molesta: 他老是迟到. 时常 (shícháng) = a menudo. 通常 (tōngcháng) = normalmente, por regla; puede abrir la frase.
 e 你 怎么 老是 忘 带 钥匙 ？|Why do you always forget your key?|¿Por qué siempre olvidas la llave?
@@ -258,7 +258,7 @@ T 种树的人|The man who planted trees|El hombre que plantaba árboles
 ? What did the villagers think at first?|¿Qué pensaba al principio la gente?|That he was a fool;That he was rich;That he was a hero|Que era tonto;Que era rico;Que era un héroe
 ? What is there now?|¿Qué hay ahora?|A forest;A village;A desert|Un bosque;Un pueblo;Un desierto
 == 10|意外|The unexpected|Lo inesperado
-G 不但 不 … ， 反而 …|反而: on the contrary|反而: al contrario
+G 不但不 … ，反而 …|反而: on the contrary|反而: al contrario
 ! 反而 (fǎn'ér) says that the opposite of what you would expect happened: 吃了药，病反而更重了. In the full form 不但不 or 不但没有 comes first. It is not a simple “but”: use it only for a result against expectation.
 ¡ 反而 (fǎn'ér) dice que pasó lo contrario de lo esperado: 吃了药，病反而更重了. En la forma completa va antes 不但不 o 不但没有. No es un simple «pero»: solo sirve para un resultado contrario a lo esperado.
 e 吃 了 药 ， 他 不但 没有 好 ， 反而 更 严重 了 。|After taking the medicine he didn't get better but worse.|Tomó la medicina y no solo no mejoró, sino que empeoró.
@@ -304,7 +304,7 @@ e 哪怕 花 再 多 钱 ， 他 也 要 救 这 只 狗 。|He wants to save th
 f ____ 大家 都 反对 ， 我 也 要 试 一 试 。|哪怕;既然;从而|Even if everyone is against it, I want to try.|Aunque todos se opongan, quiero intentarlo.
 f 哪怕 工作 到 半夜 ， 他 ____ 要 把 事情 做 完 。|也;就;才|Even if he has to work until midnight, he'll finish the job.|Aunque tenga que trabajar hasta medianoche, terminará el trabajo.
 o 哪怕 下 大 雨 他 也 去 跑步 。|He goes running even in heavy rain.|Sale a correr aunque llueva a cántaros.
-G … ， 从而 …|从而: and in this way|从而: y de este modo
+G … ，从而 …|从而: and in this way|从而: y de este modo
 ! 从而 (cóng'ér) belongs to written language. The first half gives an action or condition, the second the result it leads to. The subject stays the same and is not repeated.
 ¡ 从而 (cóng'ér) es de la lengua escrita. La primera parte da una acción o condición, y la segunda, el resultado al que lleva. El sujeto es el mismo y no se repite.
 e 我们 要 改进 方法 ， 从而 提高 效率 。|We need to improve our methods and so raise efficiency.|Hay que mejorar los métodos y aumentar así la eficacia.
@@ -313,7 +313,7 @@ e 公司 降低 了 成本 ， 从而 增加 了 利润 。|The company lowered 
 f 多 读书 能 增加 知识 ， ____ 丰富 我们 的 生活 。|从而;哪怕;反而|Reading a lot adds to our knowledge and so makes our lives richer.|Leer mucho aumenta los conocimientos y enriquece así nuestra vida.
 f 他 改变 了 学习 方法 ， 从而 ____ 。|取得 了 进步;没有 进步 吗;他 他 进步|He changed the way he studied and so made progress.|Cambió su método de estudio y así progresó.
 o 我们 应该 总结 经验 从而 避免 错误 。|We should learn from experience and so avoid mistakes.|Debemos sacar conclusiones y evitar así los errores.
-G 亮 起来 ， 暗 下来|起来, 下来, 下去 after adjectives|起来, 下来, 下去 tras adjetivos
+G 亮起来，暗下来|起来, 下来, 下去 after adjectives|起来, 下来, 下去 tras adjetivos
 ! 起来 marks a rising change (亮起来, 热闹起来, 胖起来), 下来 a falling one (暗下来, 安静下来, 瘦下来). 下去 means that a state goes on, often a bad one: 再冷下去. 过来 = back to normal: 醒过来.
 ¡ 起来 marca un cambio hacia arriba (亮起来, 热闹起来, 胖起来) y 下来, hacia abajo (暗下来, 安静下来, 瘦下来). 下去 dice que un estado sigue, a menudo malo: 再冷下去. 过来 = volver a lo normal: 醒过来.
 e 天 渐渐 亮 起来 了 。|It is slowly getting light.|Poco a poco se hace de día.
@@ -332,7 +332,7 @@ T 不放弃的老人|Never too old|Nunca es tarde
 ? Why did she leave school as a child?|¿Por qué dejó la escuela de niña?|The family was poor;She was ill;The school closed|Su familia era pobre;Estaba enferma;Cerraron la escuela
 ? What happened when she was seventy?|¿Qué pasó cuando tenía setenta años?|She was admitted to university;She retired;She wrote a book|La admitieron en la universidad;Se jubiló;Escribió un libro
 == 10|自然|Nature|La naturaleza
-G 仿佛 ， 似乎|仿佛, 似乎: it seems|仿佛, 似乎: parece
+G 仿佛，似乎|仿佛, 似乎: it seems|仿佛, 似乎: parece
 ! 似乎 (sìhū) = it seems, a careful opinion: 他似乎不高兴. 仿佛 (fǎngfú) = as if, a comparison in literary style: 仿佛回到了过去. Both are written language; in speech 好像 does both jobs.
 ¡ 似乎 (sìhū) = parece, una opinión prudente: 他似乎不高兴. 仿佛 (fǎngfú) = como si, una comparación literaria: 仿佛回到了过去. Los dos son de la lengua escrita; al hablar, 好像 sirve para ambos.
 e 他 似乎 有 什么 烦恼 。|He seems to have something on his mind.|Parece que algo le preocupa.
@@ -341,7 +341,7 @@ e 事情 似乎 没有 那么 简单 。|Things don't seem to be that simple.|La
 f 雪 后 的 城市 ____ 变成 了 另外 一 个 世界 。|仿佛;哪怕;从而|After the snow it was as if the city had become another world.|Tras la nieve, la ciudad parecía haberse convertido en otro mundo.
 f 他 看 了 我 一 眼 ， ____ 想 说 什么 。|似乎;根本;简直 是|He looked at me and seemed to want to say something.|Me miró y parecía querer decir algo.
 o 时间 仿佛 停止 了 。|It was as if time had stopped.|Era como si el tiempo se hubiera detenido.
-G 说 走 就 走|说 A 就 A: just like that|说 A 就 A: sin más
+G 说走就走|说 A 就 A: just like that|说 A 就 A: sin más
 ! 说 + verb + 就 + the same verb: somebody does it at once, without thinking twice, or it happens suddenly: 说走就走, 说下就下 (of rain).
 ¡ 说 + verbo + 就 + el mismo verbo: alguien lo hace en el acto, sin pensarlo dos veces, o sucede de repente: 说走就走, 说下就下 (la lluvia).
 e 他 说 走 就 走 ， 连 行李 都 没 带 。|He left just like that, without even taking his luggage.|Se fue sin más, ni siquiera llevó equipaje.
@@ -350,7 +350,7 @@ e 你 不 能 说 不 干 就 不 干 啊 ！|You can't just stop working like t
 f 她 的 脾气 不 好 ， 说 生气 ____ 生气 。|就;才;也|She has a bad temper and gets angry just like that.|Tiene mal genio, se enfada sin más.
 f 我们 来 一 次 ____ 的 旅行 吧 ！|说 走 就 走;走 说 就 走;就 说 走 走|Let's go on a trip just like that!|¡Hagamos un viaje sin pensarlo!
 o 这 孩子 说 哭 就 哭 。|This child starts crying just like that.|Este niño se echa a llorar sin más.
-G 不 见 不 散|不 A 不 B: no A, no B|不 A 不 B: si no A, no B
+G 不见不散|不 A 不 B: no A, no B|不 A 不 B: si no A, no B
 ! Two short negatives can form a condition: 不见不散 = we won't leave until we've met. 没有 A 就没有 B is the longer form: 没有水就没有生命 = without water there is no life. 再 … 也 … = however ….
 ¡ Dos negaciones cortas pueden formar una condición: 不见不散 = no nos vamos hasta vernos. 没有 A 就没有 B es la forma larga: 没有水就没有生命 = sin agua no hay vida. 再 … 也 … = por muy ….
 e 明天 八 点 ， 学校 门口 ， 不见不散 ！|Tomorrow at eight at the school gate, be sure to come!|Mañana a las ocho en la puerta de la escuela, ¡no faltes!
@@ -369,7 +369,7 @@ T 说走就走的旅行|A trip on the spur of the moment|Un viaje sin planear
 ? Why did the writer sleep badly?|¿Por qué dormía mal?|Pressure at work;Noise from the sea;An illness|Por la presión del trabajo;Por el ruido del mar;Por una enfermedad
 ? What did they agree on?|¿En qué quedaron?|Meeting there again next summer;Moving to the sea;Changing jobs|En volver a verse allí el próximo verano;En mudarse al mar;En cambiar de trabajo
 == 10|讨论|Discussions|Debates
-G 说 来 说 去|V 来 V 去: over and over|V 来 V 去: una y otra vez
+G 说来说去|V 来 V 去: over and over|V 来 V 去: una y otra vez
 ! Verb + 来 + the same verb + 去: again and again, back and forth: 走来走去 = walk up and down. It often leads to a result with 还是 or 都是: 想来想去，还是不去了.
 ¡ Verbo + 来 + el mismo verbo + 去: una y otra vez, de un lado a otro: 走来走去 = ir de acá para allá. A menudo lleva a un resultado con 还是 o 都是: 想来想去，还是不去了.
 e 他 在 房间 里 走 来 走 去 。|He is walking up and down the room.|Anda de un lado a otro por la habitación.
@@ -387,7 +387,7 @@ e 急 什么 ， 时间 还 早 呢 。|What's the hurry? It's still early.|¿Qu
 f ____ 贵 不 贵 的 ， 你 喜欢 就 好 。|什么;怎么;多么|Never mind whether it's expensive, as long as you like it.|Qué importa si es caro, si a ti te gusta.
 f 笑 ____ ！ 有 什么 好笑 的 ？|什么;怎么;哪里|What are you laughing at! What's so funny?|¡De qué te ríes! ¿Qué tiene de gracioso?
 o 什么 好看 不 好看 的 能 穿 就 行 。|Never mind whether it looks nice, as long as one can wear it.|Qué importa si es bonito, con que se pueda poner basta.
-G 白 去 了|白: for nothing|白: en vano, gratis
+G 白去了|白: for nothing|白: en vano, gratis
 ! 白 (bái) before a verb: in vain, 白去了一趟 = went for nothing; or free of charge, 白吃 = eat for free. 不X白不X = you'd be silly not to: 不吃白不吃.
 ¡ 白 (bái) delante de un verbo: en vano, 白去了一趟 = fue para nada; o gratis, 白吃 = comer gratis. 不X白不X = sería tonto no hacerlo: 不吃白不吃.
 e 商店 没 开门 ， 我 白 去 了 一 趟 。|The shop was closed, I went for nothing.|La tienda estaba cerrada, fui para nada.
@@ -406,7 +406,7 @@ B 你 说 得 有 道理 。 今天 晚上 我们 就 算 。|You have a point. 
 ? Why does B want to buy?|¿Por qué B quiere comprar?|Renting feels like wasted money;The flat is beautiful;Her husband insists|Alquilar le parece tirar el dinero;La casa es preciosa;Su marido insiste
 ? What does A advise?|¿Qué aconseja A?|Doing the sums first;Buying at once;Moving away|Hacer cuentas primero;Comprar ya;Irse a otra ciudad
 == 10|文化|Culture|Cultura
-G … ， 可见 …|可见: which shows that|可见: lo que muestra que
+G … ，可见 …|可见: which shows that|可见: lo que muestra que
 ! 可见 (kějiàn) opens the second half and draws a conclusion from a fact: 他一次就通过了，可见准备得很好 = he passed first time, which shows that he was well prepared. 由此可见 = from this one can see.
 ¡ 可见 (kějiàn) abre la segunda parte y saca una conclusión de un hecho: 他一次就通过了，可见准备得很好 = aprobó a la primera, lo que muestra que se preparó bien. 由此可见 = de esto se deduce.
 e 他 一 次 就 通过 了 考试 ， 可见 准备 得 很 充分 。|He passed the exam first time, which shows that he was well prepared.|Aprobó a la primera, lo que muestra que se preparó bien.
@@ -415,7 +415,7 @@ e 他 连 妈妈 的 电话 都 没 接 ， 可见 他 有 多 忙 。|He didn't
 f 地 上 是 湿 的 ， ____ 昨天 晚上 下雨 了 。|可见;哪怕;假如|The ground is wet, which shows that it rained last night.|El suelo está mojado, así que anoche llovió.
 f 十 个 人 里 有 九 个 选 了 他 ， 可见 大家 都 ____ 他 。|信任;怀疑;不 认识|Nine out of ten chose him, which shows that everyone trusts him.|Nueve de cada diez lo eligieron, lo que muestra que todos confían en él.
 o 他 一直 在 出汗 可见 他 很 紧张 。|He keeps sweating, which shows how nervous he is.|No para de sudar, se ve que está nervioso.
-G … ， 因而 …|因而: and therefore|因而: y por ello
+G … ，因而 …|因而: and therefore|因而: y por ello
 ! 因而 (yīn'ér) = 因此: cause first, then result, in written language. It can't be used at the start of a new paragraph the way 因此 can. 由于 can open the first half.
 ¡ 因而 (yīn'ér) = 因此: primero la causa y luego el resultado, en lengua escrita. No puede abrir un párrafo nuevo como 因此. 由于 puede abrir la primera parte.
 e 这里 四季 温暖 ， 因而 吸引 了 很 多 游客 。|It is warm here all year round, and therefore many tourists come.|Aquí hace buen tiempo todo el año y por ello vienen muchos turistas.
@@ -424,7 +424,7 @@ e 由于 缺乏 经验 ， 因而 出现 了 不少 错误 。|For lack of exper
 f 这 座 城市 历史 悠久 ， ____ 游客 很 多 。|因而;可见 他;反而|This city has a long history and therefore many visitors.|Esta ciudad tiene una larga historia y por ello muchos visitantes.
 f 他 缺乏 信心 ， 因而 ____ 了 机会 。|失去;得到;获得|He lacked confidence and so lost the chance.|Le faltó confianza y por ello perdió la oportunidad.
 o 她 性格 很 好 因而 朋友 很 多 。|She is good-natured and therefore many friends.|Tiene buen carácter y por eso tiene muchos amigos.
-G 格外 ， 过于 ， 相当|格外, 过于, 相当: how much|格外, 过于, 相当: hasta qué punto
+G 格外，过于，相当|格外, 过于, 相当: how much|格外, 过于, 相当: hasta qué punto
 ! 格外 (géwài) = more than usual: 今天格外漂亮. 过于 (guòyú) = too much, formal: 过于紧张. 相当 (xiāngdāng) = quite. 极其 (jíqí) = extremely. They stand before the adjective, with no 很.
 ¡ 格外 (géwài) = más que de costumbre: 今天格外漂亮. 过于 (guòyú) = demasiado, formal: 过于紧张. 相当 (xiāngdāng) = bastante. 极其 (jíqí) = sumamente. Van antes del adjetivo, sin 很.
 e 下 过 雨 ， 空气 格外 新鲜 。|After the rain the air is particularly fresh.|Después de la lluvia el aire está especialmente fresco.
@@ -443,7 +443,7 @@ T 十二生肖|The twelve animals|Los doce animales
 ? How did the rat win?|¿Cómo ganó la rata?|It rode on the ox;It swam fastest;It took a boat|Fue sobre el buey;Nadó más rápido;Tomó una barca
 ? How often does an animal's year come round?|¿Cada cuánto vuelve el año de un animal?|Every twelve years;Every year;Every ten years|Cada doce años;Cada año;Cada diez años
 == 10|分别|Saying goodbye|Despedidas
-G 高兴 得 不得了|不得了: like anything|不得了: una barbaridad
+G 高兴得不得了|不得了: like anything|不得了: una barbaridad
 ! Adjective + 得 + 不得了 (bùdéliǎo) = extremely: 高兴得不得了, 热得不得了. It also works with verbs of feeling: 想得不得了. Alone, 不得了了！ means that something terrible has happened.
 ¡ Adjetivo + 得 + 不得了 (bùdéliǎo) = muchísimo: 高兴得不得了, 热得不得了. También va con verbos de sentimiento: 想得不得了. Solo, 不得了了！ dice que ha pasado algo terrible.
 e 收到 礼物 ， 孩子 高兴 得 不得了 。|The child was overjoyed with the present.|El niño se puso contentísimo con el regalo.
@@ -452,7 +452,7 @@ e 他 后悔 得 不得了 。|He regrets it terribly.|Se arrepiente muchísimo.
 f 听说 你 要 来 ， 妈妈 开心 得 ____ 。|不得了;不得不;不行 吗|Mum is overjoyed to hear that you're coming.|Mamá está contentísima de que vengas.
 f 考试 那天 我 紧张 ____ 不得了 。|得;的;地|On the day of the exam I was terribly nervous.|El día del examen estaba nerviosísimo.
 o 这 条 街 晚上 热闹 得 不得了 。|This street is terribly lively at night.|Esta calle es animadísima por la noche.
-G 舍不得 ， 用不着|舍不得, 用不着: set verb phrases|舍不得, 用不着: expresiones fijas
+G 舍不得，用不着|舍不得, 用不着: set verb phrases|舍不得, 用不着: expresiones fijas
 ! 舍不得 (shěbude) = can't bear to part with or to use: 舍不得走. The opposite is 舍得. 用不着 (yòngbuzháo) = there's no need: 用不着生气. 怪不得 (guàibude) = no wonder.
 ¡ 舍不得 (shěbude) = dar pena dejar o usar algo: 舍不得走. Lo contrario es 舍得. 用不着 (yòngbuzháo) = no hace falta: 用不着生气. 怪不得 (guàibude) = con razón.
 e 快 毕业 了 ， 我 舍不得 离开 同学 们 。|We'll finish school soon, and I can't bear to leave my classmates.|Pronto nos graduamos y me da pena separarme de mis compañeros.
@@ -461,7 +461,7 @@ e 路 很 近 ， 用不着 打车 。|It's very near, there's no need for a tax
 f 这 是 小 事 ， ____ 告诉 老板 。|用不着;舍不得;不得了|It's a small matter, there's no need to tell the boss.|Es poca cosa, no hace falta decírselo al jefe.
 f 奶奶 ____ 扔 这些 旧 东西 。|舍不得;用不着 了;不得了|Grandma can't bear to throw away these old things.|A la abuela le da pena tirar estas cosas viejas.
 o 你 用不着 为 我 担心 。|You don't need to worry about me.|No hace falta que te preocupes por mí.
-G 连忙 ， 急忙 ， 尽快|连忙, 急忙, 尽快: in a hurry|连忙, 急忙, 尽快: con prisa
+G 连忙，急忙，尽快|连忙, 急忙, 尽快: in a hurry|连忙, 急忙, 尽快: con prisa
 ! 连忙 (liánmáng) and 急忙 (jímáng) tell how somebody reacted at once; they are only for the past or a story. For a request or plan use 赶快 or 尽快 (jǐnkuài) = as soon as possible.
 ¡ 连忙 (liánmáng) y 急忙 (jímáng) cuentan cómo alguien reaccionó enseguida; solo sirven para el pasado o un relato. Para una petición o un plan se usa 赶快 o 尽快 (jǐnkuài) = lo antes posible.
 e 看见 老人 上 车 ， 他 连忙 站 起来 。|When he saw the old man get on, he stood up at once.|Al ver subir al anciano, se levantó enseguida.
@@ -480,7 +480,7 @@ T 站台上的父亲|Father on the platform|El padre en el andén
 ? Why did Father run off?|¿Por qué salió corriendo el padre?|To buy tangerines;To buy a ticket;To answer the phone|Para comprar mandarinas;Para comprar un billete;Para contestar al teléfono
 ? What did the writer understand?|¿Qué comprendió quien escribe?|How hard the farewell was for Father;That Father was angry;That the train was late|Lo que le costaba al padre la despedida;Que su padre estaba enfadado;Que el tren iba con retraso
 == 10|现代生活|Modern life|La vida moderna
-G … ， 为的是 …|为的是: the aim being|为的是: con el fin de
+G … ，为的是 …|为的是: the aim being|为的是: con el fin de
 ! 为的是 (wèi de shì) comes in the second half and names the aim: 他拼命工作，为的是孩子 = he works so hard for his child's sake. 为了 usually comes first; 为的是 always second.
 ¡ 为的是 (wèi de shì) va en la segunda parte y nombra el fin: 他拼命工作，为的是孩子 = trabaja tanto por su hijo. 为了 suele ir primero; 为的是, siempre segundo.
 e 他 每 天 早起 ， 为的是 多 学 一点儿 。|He gets up early every day in order to learn a bit more.|Madruga todos los días para aprender un poco más.
@@ -489,7 +489,7 @@ e 她 搬 到 这里 ， 为的是 离 父母 近 一些 。|She moved here to b
 f 他 努力 存 钱 ， ____ 买 一 套 房子 。|为的是;因而 是;可见|He saves hard in order to buy a flat.|Ahorra mucho para comprar una casa.
 f 我 告诉 你 这些 ， 为的是 ____ 。|帮助 你;不 告诉 你;你 帮助 过|I'm telling you this to help you.|Te cuento esto para ayudarte.
 o 我 提前 出发 为的是 不 迟到 。|I'm leaving early so as not to be late.|Salgo antes para no llegar tarde.
-G 昨天 晚上 在 家 跟 朋友 …|The order of time, place, manner|El orden de tiempo, lugar y modo
+G 昨天晚上在家跟朋友 …|The order of time, place, manner|El orden de tiempo, lugar y modo
 ! Several adverbials stand before the verb in a fixed order: time, place, with whom, manner, then the verb: 他昨天在公园跟朋友高兴地聊天. Time can also open the sentence.
 ¡ Varios complementos van antes del verbo en un orden fijo: tiempo, lugar, con quién, modo y luego el verbo: 他昨天在公园跟朋友高兴地聊天. El tiempo también puede abrir la frase.
 e 我 昨天 在 图书馆 认真 地 看 了 三 个 小时 书 。|Yesterday I read carefully in the library for three hours.|Ayer leí con atención tres horas en la biblioteca.
@@ -498,7 +498,7 @@ e 她 刚才 在 办公室 轻轻 地 对 我 说 了 一 句 话 。|Just now, 
 f 我们 ____ 一起 吃 饭 。|明天 在 饭馆;在 饭馆 明天;一起 明天 在 饭馆|Tomorrow we are eating together in a restaurant.|Mañana comemos juntos en un restaurante.
 f 他 高兴 ____ 告诉 我 这个 消息 。|地;得;的|He told me the news happily.|Me contó contento la noticia.
 o 我 晚上 在 家 跟 妈妈 一起 做饭 。 / 晚上 我 在 家 跟 妈妈 一起 做饭 。|In the evening I cook at home with my mum.|Por la noche cocino en casa con mi mamá.
-G 我 大 他 三 岁|A + adjective + B + how much|A + adjetivo + B + cuánto
+G 我大他三岁|A + adjective + B + how much|A + adjetivo + B + cuánto
 ! In short comparisons 比 can disappear: 我大他三岁 = 我比他大三岁. It only works with a few one-syllable adjectives (大, 小, 高, 早, 晚) and needs the difference at the end.
 ¡ En comparaciones cortas 比 puede desaparecer: 我大他三岁 = 我比他大三岁. Solo vale con algunos adjetivos de una sílaba (大, 小, 高, 早, 晚) y necesita la diferencia al final.
 e 我 大 他 三 岁 。|I'm three years older than him.|Le llevo tres años.
@@ -526,7 +526,7 @@ e 万一 他 不 来 ， 我们 怎么办 ？|What shall we do if he doesn't com
 f 早 点 出发 吧 ， ____ 堵车 呢 ？|万一;为的是;虽然|Let's leave early, what if there's a traffic jam?|Salgamos temprano, ¿y si hay atasco?
 f 万一 丢 了 护照 ， ____ 联系 使馆 。|就;却;才|Should you lose your passport, contact the embassy.|Si por casualidad pierdes el pasaporte, contacta con la embajada.
 o 万一 失败 了 也 没关系 。|Should it fail, it doesn't matter either.|Si por lo que sea sale mal, tampoco pasa nada.
-G … ， 总之 …|总之: in short|总之: en resumen
+G … ，总之 …|总之: in short|总之: en resumen
 ! 总之 (zǒngzhī) sums up what came before: 有人喜欢，有人不喜欢，总之看法不一样. It can also mean “anyway”: 总之，你一定要来. It opens the last part and is followed by a pause or not.
 ¡ 总之 (zǒngzhī) resume lo anterior: 有人喜欢，有人不喜欢，总之看法不一样. También significa «en fin»: 总之，你一定要来. Abre la última parte, con pausa o sin ella.
 e 他 会 唱 歌 、 会 画 画 、 会 做饭 ， 总之 什么 都 会 。|He sings, paints, cooks: in short, he can do everything.|Canta, pinta, cocina: en resumen, sabe hacer de todo.
@@ -535,7 +535,7 @@ e 有 人 坐 车 ， 有 人 走路 ， 总之 大家 都 到 了 。|Some came
 f 吃 得 好 、 睡 得 好 、 多 运动 ， ____ 要 照顾 好 自己 。|总之;万一;哪怕|Eat well, sleep well, exercise: in short, take care of yourself.|Come bien, duerme bien, haz ejercicio: en resumen, cuídate.
 f 我 不 知道 为什么 ， ____ 我 不 喜欢 他 。|总之;因而;从而|I don't know why, but anyway I don't like him.|No sé por qué, pero en fin, no me cae bien.
 o 总之 这 次 活动 很 成功 。 / 这 次 活动 总之 很 成功 。|In short, the event was a success.|En resumen, la actividad fue un éxito.
-G 说着 说着 就 哭 了|V着V着: while doing it|V着V着: mientras lo hacía
+G 说着说着就哭了|V着V着: while doing it|V着V着: mientras lo hacía
 ! Verb + 着 twice: while someone was doing one thing, another happened without their noticing: 看着看着睡着了 = fell asleep while reading. 就 often follows.
 ¡ Verbo + 着 dos veces: mientras alguien hacía una cosa, ocurrió otra sin darse cuenta: 看着看着睡着了 = se durmió leyendo. A menudo le sigue 就.
 e 他 看 着 看 着 书 就 睡着 了 。|He fell asleep while reading.|Se quedó dormido leyendo.
@@ -554,7 +554,7 @@ T 妈妈的箱子|Mum's suitcase|La maleta de mamá
 ? What did Mum keep saying?|¿Qué repetía mamá?|What if …?;Hurry up!;Save money!|¿Y si…?;¡Date prisa!;¡Ahorra!
 ? What happened on the second day?|¿Qué pasó el segundo día?|The writer had a fever;The suitcase was lost;It rained|Tuvo fiebre;Se perdió la maleta;Llovió
 == 9|回头看|Looking back|Mirar atrás
-G 不是 … ， 还是 … 吗|Several ways to say “even so”|Varias formas de decir «aun así»
+G 不是 … ，还是 … 吗|Several ways to say “even so”|Varias formas de decir «aun así»
 ! 就算 and 哪怕 imagine a case, 尽管 states a fact. With a question: 他不是也失败过吗？ = didn't he fail too? Such questions tell the listener that the answer is clear.
 ¡ 就算 y 哪怕 imaginan un caso, 尽管 afirma un hecho. Con una pregunta: 他不是也失败过吗？ = ¿acaso no fracasó él también? Estas preguntas dan la respuesta por evidente.
 e 别 难过 ， 他 不 是 也 失败 过 吗 ？|Don't be sad, didn't he fail too?|No te pongas triste, ¿acaso no fracasó él también?
@@ -563,7 +563,7 @@ e 尽管 失败 了 ， 他 还是 很 感谢 大家 。|Although he failed, he 
 f 你 ____ 说 过 不 后悔 吗 ？|不 是;是 不;没 是|Didn't you say you had no regrets?|¿No dijiste que no te arrepentías?
 f 哪怕 走 得 慢 ， 我们 ____ 一直 在 前进 。|也;就;却 才|Even if we go slowly, we are still moving forward.|Aunque vayamos despacio, seguimos avanzando.
 o 这 不 是 你 一直 想要 的 吗 ？|Isn't this what you've always wanted?|¿No es esto lo que siempre has querido?
-G 没 完 没 了|没 A 没 B, A 着 A 着: four-character patterns|没 A 没 B: expresiones de cuatro caracteres
+G 没完没了|没 A 没 B, A 着 A 着: four-character patterns|没 A 没 B: expresiones de cuatro caracteres
 ! Some patterns make four-character phrases: 没完没了 = without end, 没日没夜 = day and night, 大大小小 = big and small. They work like an adjective or adverb and often take 地 or 的.
 ¡ Algunos moldes forman frases de cuatro caracteres: 没完没了 = sin fin, 没日没夜 = día y noche, 大大小小 = grandes y pequeños. Funcionan como adjetivo o adverbio y a menudo llevan 地 o 的.
 e 他 没完没了 地 说 自己 的 事 。|He talks about himself without end.|Habla de sí mismo sin parar.
@@ -572,7 +572,7 @@ e 桌子 上 放 着 大大小小 的 盒子 。|There are boxes of all sizes on
 f 雨 ____ 地 下 了 一 个 星期 。|没完没了;大大小小;不见不散|It rained without end for a week.|Llovió sin parar una semana.
 f 为了 完成 项目 ， 他 ____ 地 干 了 一 个 月 。|没日没夜;大大小小;不见不散|To finish the project he worked day and night for a month.|Para terminar el proyecto trabajó día y noche un mes.
 o 他 没完没了 地 给 我 打电话 。|He phones me without end.|Me llama sin parar.
-G 再 说 也 没 用|再 … 也 …: no matter how much|再 … 也 …: por más que
+G 再说也没用|再 … 也 …: no matter how much|再 … 也 …: por más que
 ! 再 + adjective or verb + 也 …: however much, the result stays the same: 再贵也要买 = I'll buy it however expensive it is, 再说也没用 = it's no use saying more.
 ¡ 再 + adjetivo o verbo + 也 …: por más que, el resultado no cambia: 再贵也要买 = lo compro por caro que sea, 再说也没用 = de nada sirve decir más.
 e 事情 已经 决定 了 ， 再 说 也 没 用 。|It's been decided, there's no use talking any more.|Ya está decidido, de nada sirve decir más.

@@ -72,7 +72,7 @@ e 他 想 先 工作 两 年 ， 然后 出国 学习 。|He wants to work for t
 f 你 ____ 想 一 想 ， 然后 告诉 我 。|先;才;更|Think about it first, then tell me.|Piénsalo primero y luego dime.
 f 先 买 票 ， ____ 上 车 。|再;还是;又|First buy a ticket, then get on.|Primero compra el billete y luego sube.
 o 我们 先 去 医院 ， 然后 回 家 。|We are going to the hospital first and then home.|Primero vamos al hospital y luego volvemos a casa.
-G 或者 ， 还是|或者: “or” in a statement|或者: «o» en una afirmación
+G 或者，还是|或者: “or” in a statement|或者: «o» en una afirmación
 ! Both mean “or”. Use 还是 (háishi) in a question with a choice and 或者 (huòzhě) in a statement: 明天去还是后天去？ 明天或者后天都可以。
 ¡ Los dos significan «o». Usa 还是 (háishi) en una pregunta con opciones y 或者 (huòzhě) en una afirmación: 明天去还是后天去？ 明天或者后天都可以。
 e 我 想 明天 或者 后天 去 。|I'd like to go tomorrow or the day after.|Quiero ir mañana o pasado mañana.
@@ -81,7 +81,7 @@ e 你 可以 打电话 ， 或者 给 他 写 信 。|You can phone him or write
 f 坐 火车 ____ 坐 飞机 都 可以 。|或者;还是;然后|Going by train or by plane are both fine.|Se puede ir en tren o en avión.
 f 你 选择 这个 ____ 那个 ？|还是;或者;而且|Do you choose this one or that one?|¿Eliges este o ese?
 o 我 想 买 红色 的 或者 黑色 的 。 / 我 想 买 黑色 的 或者 红色 的 。|I want to buy a red one or a black one.|Quiero comprar uno rojo o uno negro.
-G 应该 ， 必须 ， 需要|Should, must, need to|Deber, tener que, necesitar
+G 应该，必须，需要|Should, must, need to|Deber, tener que, necesitar
 ! 应该 (yīnggāi) = should, good advice. 必须 (bìxū) = must, there is no choice. 需要 (xūyào) = need. The opposite of 必须 is 不用 (don't have to), not 不必须.
 ¡ 应该 (yīnggāi) = debería, un buen consejo. 必须 (bìxū) = tener que, no hay elección. 需要 (xūyào) = necesitar. Lo contrario de 必须 es 不用 (no hace falta), no 不必须.
 e 你 应该 相信 自己 。|You should believe in yourself.|Deberías creer en ti mismo.
@@ -109,7 +109,7 @@ T 一封信|A letter|Una carta
 ? How long has the writer been in China?|¿Cuánto tiempo lleva en China quien escribe?|Three months;Half a year;Three years|Tres meses;Medio año;Tres años
 ? What will the writer do first in the holidays?|¿Qué hará primero en las vacaciones?|See the snow;Go home;Look for a job|Ver la nieve;Volver a casa;Buscar trabajo
 == 5|在路上|On the way|En camino
-G 吃饭以前 ， 下课以后|Before and after|Antes y después
+G 吃饭以前，下课以后|Before and after|Antes y después
 ! 以前 (yǐqián, before) and 以后 (yǐhòu, after) come after the action or time, the other way round from English: 睡觉以前 = before going to sleep. Alone they mean “in the past” and “from now on”.
 ¡ 以前 (yǐqián, antes) y 以后 (yǐhòu, después) van detrás de la acción o la hora, al revés que en español: 睡觉以前 = antes de dormir. Solos significan «antes, en el pasado» y «de ahora en adelante».
 e 睡觉 以前 别 看 手机 。|Don't look at your phone before going to sleep.|No mires el teléfono antes de dormir.
@@ -136,7 +136,7 @@ e 雨 越 下 越 大 。|It is raining harder and harder.|Llueve cada vez más 
 f 他 汉语 说 得 ____ 好 了 。|越 来 越;很 越;越 去 越|He speaks Chinese better and better.|Habla chino cada vez mejor.
 f 这 本 书 我 越 看 ____ 喜欢 。|越;更;就|The more I read this book, the more I like it.|Cuanto más leo este libro, más me gusta.
 o 来 这儿 的 游客 越 来 越 多 。|More and more tourists come here.|Cada vez vienen más turistas aquí.
-G 看得懂 ， 看不懂|得 and 不: can or can't manage|得 y 不: se puede o no se puede
+G 看得懂，看不懂|得 and 不: can or can't manage|得 y 不: se puede o no se puede
 ! Put 得 (can) or 不 (can't) between a verb and its result: 听得懂 = can understand, 听不懂 = can't understand. It is about managing to do it, not about being allowed to.
 ¡ Pon 得 (se puede) o 不 (no se puede) entre el verbo y su resultado: 听得懂 = se entiende, 听不懂 = no se entiende. Trata de si lo logras, no de si te dan permiso.
 e 你 说 得 太 快 ， 我 听 不 懂 。|You speak too fast, I can't understand.|Hablas muy rápido, no te entiendo.
@@ -228,7 +228,7 @@ e 我 一边 学习 ， 一边 工作 。|I study and work at the same time.|Est
 f 她 ____ 唱 歌 ， 一边 跳舞 。|一边;一直;一样|She sings while she dances.|Canta mientras baila.
 f 老师 一边 说 ， ____ 在 黑板 上 写 。|一边;然后 再;几乎|The teacher talks and writes on the board at the same time.|El profesor habla y escribe en la pizarra a la vez.
 o 我们 一边 喝 茶 一边 说话 。|We talk while having tea.|Hablamos mientras tomamos té.
-G 好极了 ， 忙得很|极了, 得很: extremely|极了, 得很: muchísimo
+G 好极了，忙得很|极了, 得很: extremely|极了, 得很: muchísimo
 ! You can put the degree after the adjective: 好极了 (hǎo jíle) = wonderful, 忙得很 = very busy, 累坏了 = worn out. Don't use 很 or 太 before the adjective as well.
 ¡ El grado puede ir después del adjetivo: 好极了 (hǎo jíle) = estupendo, 忙得很 = ocupadísimo, 累坏了 = agotado. Entonces no pongas 很 ni 太 delante.
 e 这个 节目 好 极 了 ！|This programme is wonderful!|¡Este programa es buenísimo!
@@ -237,7 +237,7 @@ e 今天 走 了 太 多 路 ， 累 坏 了 。|I walked too much today, I'm wo
 f 他们 的 表演 有意思 ____ 。|极 了;极;很 极|Their performance was extremely interesting.|Su actuación fue interesantísima.
 f 夏天 这里 热 ____ 。|得 很;很 得;地 很|It's very hot here in summer.|Aquí en verano hace muchísimo calor.
 o 校园 里 的 花 漂亮 极 了 。|The flowers on the campus are extremely beautiful.|Las flores del campus son preciosas.
-G 记住 ， 遇到|住, 到: more results|住, 到: más resultados
+G 记住，遇到|住, 到: more results|住, 到: más resultados
 ! 住 (zhù) after a verb means that it stays: 记住 = keep in mind. 到 (dào) means that you got there or got it: 买到 = managed to buy, 遇到 = run into. Both can take 得 or 不: 记不住 = can't remember.
 ¡ 住 (zhù) detrás de un verbo dice que algo queda fijo: 记住 = memorizar. 到 (dào) dice que lo lograste: 买到 = conseguir comprar, 遇到 = encontrarse con. Los dos admiten 得 o 不: 记不住 = no poder memorizar.
 e 这些 词 你 都 记 住 了 吗 ？|Have you memorised all these words?|¿Ya memorizaste todas estas palabras?
@@ -246,7 +246,7 @@ e 老师 的 名字 太 长 ， 我 记 不 住 。|The teacher's name is too lo
 f 你 说 慢 一点儿 ， 我 记 ____ 住 。|不;没有;别|Speak more slowly, I can't remember it all.|Habla más despacio, no puedo recordarlo todo.
 f 我 在 路 上 看 ____ 了 高中 同学 。|到;住;完|I saw a classmate from high school in the street.|Vi en la calle a un compañero del bachillerato.
 o 他 找 到 了 一 个 好 工作 。|He found a good job.|Encontró un buen trabajo.
-G 几乎 ， 差 不 多|几乎: almost|几乎: casi
+G 几乎，差不多|几乎: almost|几乎: casi
 ! 几乎 (jīhū) = almost; it often stands before 都 or 每, or before a negative: 几乎没有人 = hardly anybody. 特别 (tèbié) = especially, and 刚 (gāng) = only just.
 ¡ 几乎 (jīhū) = casi; suele ir antes de 都 o 每, o de una negación: 几乎没有人 = casi nadie. 特别 (tèbié) = especialmente y 刚 (gāng) = acabar de.
 e 我们 班 几乎 都 是 女生 。|Our class is almost all girls.|En nuestra clase casi todas son chicas.
@@ -327,7 +327,7 @@ T 学校运动会|Sports day|El día del deporte
 ? How did the writer feel before the race?|¿Cómo se sentía antes de la carrera?|Worried and scared;Happy;Angry|Preocupado y asustado;Contento;Enfadado
 ? How did the race end for the writer?|¿Cómo terminó la carrera?|He came last;He came first;He gave up|Llegó el último;Llegó el primero;La dejó
 == 5|认识的人|People we know|La gente que conocemos
-G 不是 … 吗 ？|不是 … 吗: isn't it so?|不是 … 吗: ¿no es verdad que …?
+G 不是 … 吗？|不是 … 吗: isn't it so?|不是 … 吗: ¿no es verdad que …?
 ! 不是 … 吗？ is not a real question. The speaker is sure and reminds you or is surprised: 你不是病了吗？ = I thought you were ill!
 ¡ 不是 … 吗？ no es una pregunta de verdad. Quien habla está seguro y te lo recuerda o se sorprende: 你不是病了吗？ = ¿pero no estabas enfermo?
 e 你 不 是 不 喜欢 吃 糖 吗 ？|Didn't you say you don't like sweets?|¿Pero no decías que no te gustan los dulces?
@@ -354,7 +354,7 @@ e 这 是 我 画 的 一 张 小 画 。|This is a little picture that I drew.|
 f 我 想 买 ____ 。|一 件 红色 的 大衣;红色 一 件 的 大衣;大衣 红色 的 一 件 的|I want to buy a red coat.|Quiero comprar un abrigo rojo.
 f 昨天 来 ____ 那 位 客人 是 画家 。|的;了 着;得|The guest who came yesterday is a painter.|El invitado que vino ayer es pintor.
 o 他 是 我 认识 的 一 位 司机 。|He is a driver I know.|Es un conductor que conozco.
-G 向 ， 对|向, 对: to whom, towards what|向, 对: a quién, hacia dónde
+G 向，对|向, 对: to whom, towards what|向, 对: a quién, hacia dónde
 ! 向 (xiàng) = towards a direction, or to a person you learn from or ask: 向右走, 向他学习. 对 (duì) = to or about a person or thing: 对我很好 = good to me. Both go before the verb.
 ¡ 向 (xiàng) = hacia un lugar, o a una persona de la que aprendes o a la que pides algo: 向右走, 向他学习. 对 (duì) = con o acerca de una persona o cosa: 对我很好 = bueno conmigo. Los dos van antes del verbo.
 e 邻居 阿姨 对 我 很 热情 。|The lady next door is very friendly to me.|La vecina es muy amable conmigo.
@@ -409,7 +409,7 @@ e 电影 开始 十 分钟 了 。|The film started ten minutes ago.|La películ
 f 我 来 中国 ____ 了 。|一 年;去年;一 月 一 号|I've been in China for a year.|Hace un año que llegué a China.
 f 他 感冒 三 天 ____ 。|了;的;得|He has had a cold for three days.|Lleva tres días resfriado.
 o 叔叔 出国 五 年 了 。|My uncle went abroad five years ago.|Mi tío se fue al extranjero hace cinco años.
-G 冷死了 ， 静下来|下来, 下去: settling down, going on|下来, 下去: calmarse, continuar
+G 冷死了，静下来|下来, 下去: settling down, going on|下来, 下去: calmarse, continuar
 ! After a verb or adjective, 下来 (xiàlái) can mean that something settles or is kept: 安静下来 = quieten down, 记下来 = write down. 下去 (xiàqù) means that it goes on: 说下去 = go on talking.
 ¡ Detrás de un verbo o adjetivo, 下来 (xiàlái) puede decir que algo se calma o queda guardado: 安静下来 = quedarse en silencio, 记下来 = apuntar. 下去 (xiàqù) dice que continúa: 说下去 = seguir hablando.
 e 晚上 小区 里 安静 下来 了 。|In the evening the estate became quiet.|Por la noche el barrio quedó en silencio.
@@ -501,7 +501,7 @@ e 只有 周末 我 才 有 时间 运动 。|I only have time for exercise at w
 f 只有 买 了 票 ， ____ 能 进去 。|才;就 要;也|You can only go in if you've bought a ticket.|Solo puedes entrar si compraste la entrada.
 f ____ 带 护照 ， 才 能 上 飞机 。|只有;只是;除了|You can only board with your passport.|Solo puedes subir al avión con el pasaporte.
 o 只有 你 去 他 才 会 去 。|He will only go if you go.|Él solo irá si tú vas.
-G … 的话 ， 就 …|的话: if, in speech|的话: si, al hablar
+G … 的话，就 …|的话: if, in speech|的话: si, al hablar
 ! 的话 (dehuà) at the end of the first half means “if”. It can go with 如果 or stand alone: 有事的话，就给我打电话.
 ¡ 的话 (dehuà) al final de la primera parte significa «si». Puede ir con 如果 o solo: 有事的话，就给我打电话.
 e 你 忙 的话 ， 就 不用 来 了 。|If you're busy, you don't have to come.|Si estás ocupado, no hace falta que vengas.
@@ -510,7 +510,7 @@ e 便宜 的话 ， 我 就 买 两 双 。|If they're cheap, I'll buy two pairs
 f 明天 天气 好 ____ ， 我们 就 去 爬 山 。|的话;的 时候 就;以为|If the weather is good tomorrow, we'll go hiking.|Si mañana hace buen tiempo, iremos a la montaña.
 f 你 喜欢 的话 ， ____ 送 给 你 吧 。|就;才;又|If you like it, I'll give it to you.|Si te gusta, te lo regalo.
 o 有 问题 的话 就 来 找 我 。|If there's a problem, come and see me.|Si hay algún problema, ven a verme.
-G 两三天 ， 大概十个人|About how many|Más o menos cuántos
+G 两三天，大概十个人|About how many|Más o menos cuántos
 ! Two numbers in a row mean “two or three”: 两三天, 七八个人. 大概 (dàgài) = about, before the number. 差不多 (chàbuduō) = almost, about the same. 多 after the number = a bit more: 二十多个.
 ¡ Dos números seguidos significan «dos o tres»: 两三天, 七八个人. 大概 (dàgài) = más o menos, antes del número. 差不多 (chàbuduō) = casi, casi igual. 多 después del número = y pico: 二十多个.
 e 我 两 三 天 以后 回来 。|I'll be back in two or three days.|Vuelvo en dos o tres días.

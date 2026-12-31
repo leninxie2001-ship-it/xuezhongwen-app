@@ -1,7 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update } from 'firebase/database';
 import { clash, contentPrint, rng, sharedUnits, shuffled } from './duel';
-import { connect, guarded, RoomError, sendLook, serverNow, signIn } from './room';
+import { connect, guarded, INTRO, RoomError, sendLook, sendSign, serverNow, signIn } from './room';
 import { bare } from './quiz';
 import { mask } from './safety';
 import { BY, Course, COURSES, Word } from './data';
@@ -26,7 +26,7 @@ export const TRY_MAX = 30;
 const STALE = 3 * 3600_000;
 
 /** units: finished lessons, see packUnits. */
-export type PartyPlayer = { name: string; units: string; here: boolean; look?: string };
+export type PartyPlayer = { name: string; units: string; here: boolean; look?: string; sign?: string };
 type Base = { n: string; at: number }; // n = id of this game, at = server time of the last step
 /** i = question number, show = its result is on screen. i === count means the podium. */
 export type QuizGame = Base & { kind: 'quiz'; seed: number; units: string; count: number; sec: number; i: number; show: boolean };
@@ -59,7 +59,7 @@ const old = (p: Party) => p.created < serverNow() - STALE;
 
 // ---- the room ----
 
-export const createParty = ({ look, ...me }: Omit<PartyPlayer, 'here'>) => guarded((async (): Promise<PartySeat> => {
+export const createParty = ({ look, sign, ...me }: Omit<PartyPlayer, 'here'>) => guarded((async (): Promise<PartySeat> => {
   const { uid } = await signIn();
   for (let tries = 0; tries < 8; tries++) {
     const pin = String(Math.floor(1e5 + Math.random() * 9e5));
@@ -68,13 +68,14 @@ export const createParty = ({ look, ...me }: Omit<PartyPlayer, 'here'>) => guard
     try {
       await set(at(pin), { print: contentPrint(), created: serverTimestamp(), host: uid, players: { [uid]: { ...me, here: true } } });
       sendLook(`parties/${pin}/players/${uid}`, look);
+      sendSign(`parties/${pin}/players/${uid}`, sign);
       return keep({ pin, uid });
     } catch { /* someone took this number first: try another */ }
   }
   return fail('offline');
 })());
 
-export const joinParty = (pin: string, { look, ...me }: Omit<PartyPlayer, 'here'>) => guarded((async (): Promise<PartySeat> => {
+export const joinParty = (pin: string, { look, sign, ...me }: Omit<PartyPlayer, 'here'>) => guarded((async (): Promise<PartySeat> => {
   const { uid } = await signIn();
   const p = (await get(at(pin))).val() as Party | null;
   if (!p?.players || old(p)) return fail('missing');
@@ -82,6 +83,7 @@ export const joinParty = (pin: string, { look, ...me }: Omit<PartyPlayer, 'here'
   if (!p.players[uid] && Object.keys(p.players).length >= MAX_PLAYERS) return fail('full');
   await set(at(pin, `/players/${uid}`), { ...me, here: true });
   sendLook(`parties/${pin}/players/${uid}`, look);
+  sendSign(`parties/${pin}/players/${uid}`, sign);
   return keep({ pin, uid });
 })());
 
@@ -130,7 +132,7 @@ const newId = () => `g${Math.floor(Math.random() * 1e9).toString(36)}`;
 
 // ---- quiz ----
 
-export const QUIZ_LEAD = 3000; // countdown before the first question
+export const QUIZ_LEAD = INTRO; // the players, then the countdown
 export const quizStart = (g: QuizGame) => g.at + (g.i === 0 ? QUIZ_LEAD : 800);
 export const quizPoints = (right: boolean, msLeft: number, sec: number) =>
   right ? 500 + Math.round(500 * Math.min(1, Math.max(0, msLeft / (sec * 1000)))) : 0;

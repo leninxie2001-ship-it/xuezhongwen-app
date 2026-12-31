@@ -30,6 +30,7 @@ export type State = {
   day: { d: string; xp: number; lessons: number };
   week: { k: string; xp: number };
   look: string; // my bear, see lib/look.ts; empty until it is changed
+  sign: string; // a few words about me for other players: own text, or #n for a ready sentence
   got: string[]; // pieces earned for it; they stay, also when a streak ends
   games: Games; // games won against others
   fresh: string[]; // earned and not looked at yet, on this phone
@@ -45,7 +46,7 @@ const device = deviceLang();
 
 const DEF: State = {
   lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'en' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, cards: {}, wrong: {},
-  day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 }, look: '', games: NO_GAMES, got: [], fresh: [],
+  day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 }, look: '', sign: '', games: NO_GAMES, got: [], fresh: [],
   alarm: { time: '07:00', on: false, need: 3 }, begun: false,
 };
 
@@ -67,7 +68,7 @@ export const blankState = (phone: State): State => roll({ ...DEF, lang: phone.la
 /** The part of the state that an account keeps online. */
 export const packState = ({ lang, alarm, fresh, begun, ...s }: State) => JSON.stringify(s);
 /** Changes when there is something new to save. */
-export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards, s.look, s.got, s.games]);
+export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards, s.look, s.got, s.games, s.sign]);
 export const unpackState = (v: string, phone: State): State => roll({ ...migrate(JSON.parse(v)), lang: phone.lang, alarm: phone.alarm, fresh: phone.fresh, begun: phone.begun });
 /** Joins the progress of this phone and of the account, when both have something new. Nothing learned is lost. */
 export function mergeState(cloud: State, phone: State): State {
@@ -77,7 +78,7 @@ export function mergeState(cloud: State, phone: State): State {
   const top = <T extends { xp: number }>(a: T, b: T) => (b.xp > a.xp ? b : a); // both are rolled to today and this week
   return {
     ...cloud, best, cards: mergeCards(cloud.cards, phone.cards), xp: Math.max(cloud.xp, phone.xp),
-    look: cloud.look || phone.look, games: mergeGames(cloud.games, phone.games), got: [...new Set([...cloud.got, ...phone.got])],
+    look: cloud.look || phone.look, sign: cloud.sign || phone.sign, games: mergeGames(cloud.games, phone.games), got: [...new Set([...cloud.got, ...phone.got])],
     streak: later.streak, last: later.last, day: top(cloud.day, roll(phone).day), week: top(cloud.week, roll(phone).week),
   };
 }

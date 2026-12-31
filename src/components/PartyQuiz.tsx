@@ -8,6 +8,7 @@ import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 import { Podium, RankLine } from './PartyRank';
 import { QuestionCard } from './QuestionCard';
+import { Versus } from './Versus';
 
 const GRACE = 1000; // lets an answer from the last second arrive
 
@@ -55,6 +56,11 @@ export function PartyQuiz({ party, game, seat, status, onQuit }: { party: Party;
 
   if (over) return <Podium kind="quiz" id={`${seat.pin}-${game.n}`} joined={!!me?.total} rows={rows} me={me} host={host} hostName={hostName} onQuit={onQuit} onBack={() => setGame(seat.pin, null)} status={status} />;
 
+  if (waiting && game.i === 0) {
+    const order = [...here].sort((a, b) => Number(b === seat.uid) - Number(a === seat.uid) || a.localeCompare(b));
+    return <Versus left={start - now} onQuit={onQuit} quit={t.gmQuit} players={order.map((id) => ({ id, ...party.players[id] }))} />;
+  }
+
   const right = pick != null && pick >= 0 && q.opts[pick].h === q.w.h;
   const top = rows.slice(0, 5);
   return (
@@ -65,26 +71,19 @@ export function PartyQuiz({ party, game, seat, status, onQuit }: { party: Party;
           <View style={[S.bar, { flex: 1 }]}><View style={[S.barFill, { width: `${(left / limit) * 100}%` }, left <= 3000 && { backgroundColor: C.red }]} /></View>
           <Text style={st.count}>{game.i + 1}/{game.count}</Text>
         </View>
-        {waiting && game.i === 0 ? (
-          <View style={st.soon}>
-            <Text style={{ color: C.mute, fontWeight: '600' }}>{t.pkSoon}</Text>
-            <Text style={st.big}>{Math.min(3, Math.max(1, Math.ceil((start - now) / 1000)))}</Text>
+        <QuestionCard q={q} pick={pick} reveal={game.show} disabled={waiting || answered || game.show} onPick={answer} />
+        <View style={st.fb} accessibilityLiveRegion="polite">
+          {game.show ? (<>
+            {pick != null && <Text style={[st.fbT, { color: right ? C.jade : C.bad }]}>{right ? `${t.right} +${me?.last ?? 0}` : pick < 0 ? t.pkTime : t.wrong}</Text>}
+            <Text style={{ color: C.ink, fontSize: 16, textAlign: 'center' }}>{q.w.h}  {q.w.p} · {meaning(q.w, lang)}</Text>
+          </>) : answered && <Text testID="answered" style={{ color: C.mute }}>{t.gmAnswered(done, here.length)}</Text>}
+        </View>
+        {game.show && (
+          <View style={S.panel}>
+            {top.map((r) => <RankLine key={r.uid} r={r} mine={r.uid === seat.uid} />)}
+            {me && !top.includes(me) && <RankLine r={me} mine />}
           </View>
-        ) : (<>
-          <QuestionCard q={q} pick={pick} reveal={game.show} disabled={waiting || answered || game.show} onPick={answer} />
-          <View style={st.fb} accessibilityLiveRegion="polite">
-            {game.show ? (<>
-              {pick != null && <Text style={[st.fbT, { color: right ? C.jade : C.bad }]}>{right ? `${t.right} +${me?.last ?? 0}` : pick < 0 ? t.pkTime : t.wrong}</Text>}
-              <Text style={{ color: C.ink, fontSize: 16, textAlign: 'center' }}>{q.w.h}  {q.w.p} · {meaning(q.w, lang)}</Text>
-            </>) : answered && <Text testID="answered" style={{ color: C.mute }}>{t.gmAnswered(done, here.length)}</Text>}
-          </View>
-          {game.show && (
-            <View style={S.panel}>
-              {top.map((r) => <RankLine key={r.uid} r={r} mine={r.uid === seat.uid} />)}
-              {me && !top.includes(me) && <RankLine r={me} mine />}
-            </View>
-          )}
-        </>)}
+        )}
         {!!status && <Text style={st.status}>{status}</Text>}
       </ScrollView>
       {game.show && (
@@ -104,8 +103,6 @@ const st = StyleSheet.create({
   head: { flexDirection: 'row', alignItems: 'center', gap: 12, marginBottom: 12 },
   x: { fontSize: 30, color: C.mute, width: 32 },
   count: { fontWeight: '800', color: C.ink },
-  soon: { minHeight: 320, alignItems: 'center', justifyContent: 'center' },
-  big: { fontSize: 84, fontWeight: '900', color: C.red },
   fb: { minHeight: 56, marginTop: 12, alignItems: 'center' },
   fbT: { fontSize: 19, fontWeight: '800', marginBottom: 2 },
   status: { color: C.mute, textAlign: 'center', paddingVertical: 8 },

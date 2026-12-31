@@ -62,7 +62,7 @@ function Entry({ left, notice, setNotice, onSeat }: { left: boolean; notice: str
   const enter = async (pinNow: string | null, nameNow = clean) => {
     setBusy(true); setNotice('');
     try {
-      const who = { name: mask(nameNow), units: packUnits(s.learn, (id) => s.best[id] != null), look: s.look || FIRST_LOOK };
+      const who = { name: mask(nameNow), units: packUnits(s.learn, (id) => s.best[id] != null), look: s.look || FIRST_LOOK, sign: s.sign };
       const seat = pinNow ? await joinParty(pinNow, who) : await createParty(who);
       AsyncStorage.setItem(PARTY_NAME_KEY, nameNow).catch(() => {});
       onSeat(seat);

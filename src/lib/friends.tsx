@@ -84,12 +84,13 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   const away = !!seat || inParty || matching;
   const score = pkScore(units, s.games.rec);
   const look = s.look || FIRST_LOOK;
+  const sign = s.sign;
   const path = usePathname();
-  const live = useRef({ units, away, t, week, look, score, blocked, path });
-  live.current = { units, away, t, week, look, score, blocked, path };
+  const live = useRef({ units, away, t, week, look, sign, score, blocked, path });
+  live.current = { units, away, t, week, look, sign, score, blocked, path };
   const uid = me?.uid;
 
-  const myself = async (name: string): Promise<Me> => ({ name, units: live.current.units, wins: await loadWins(), look: live.current.look });
+  const myself = async (name: string): Promise<Me> => ({ name, units: live.current.units, wins: await loadWins(), look: live.current.look, sign: live.current.sign });
   const failed = (e: unknown) => {
     const { t: x } = live.current;
     setNotice({ offline: x.pkNoNet, missing: x.pkGoneInvite, full: x.pkGoneInvite, version: x.pkVersion }[roomError(e)]);
@@ -160,7 +161,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
       if (!connected) return;
       const front = AppState.currentState !== 'background';
       try {
-        const { look: bear, ...who } = await myself(me.name);
+        const { look: bear, sign: _, ...who } = await myself(me.name); // the words about me only go into games
         await update(mine, { ...who, code: me.code, online: front, busy: live.current.away, ...(live.current.week.k && { week: live.current.week }) });
         sendLook(`users/${me.uid}`, bear);
         await onDisconnect(ref(db, `users/${me.uid}/online`)).set(false);
@@ -406,7 +407,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
       const profile = ref(db, `users/${id}`);
       if (!(await get(profile)).exists()) {
         const mine: Saved = { uid: id, name: old.name, code: await codeOf(id) };
-        const { look: _, ...who } = await myself(old.name); // the bear follows with the next publish
+        const { look: _, sign: __, ...who } = await myself(old.name); // the bear follows with the next publish
         await set(profile, { ...who, code: mine.code, online: true, busy: false });
         await AsyncStorage.setItem(KEY, JSON.stringify(mine));
         setMe(mine);

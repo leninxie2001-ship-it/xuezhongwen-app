@@ -20,7 +20,7 @@ export function SafetyBar({ party, raw, seat }: { party: Party; raw: Party; seat
     .flatMap((rounds) => Object.values(rounds as Record<number, Record<string, string | true>>)).map((by) => by[u]).filter((x) => typeof x === 'string').join(' | ');
   const send = async (u: string) => {
     setOpen(false); setWho('');
-    const text = `${wrote(u)}${raw.game?.kind === 'draw' && raw.game.turn === u ? ' [drawing]' : ''}`;
+    const text = `${wrote(u)}${raw.game?.kind === 'draw' && raw.game.turn === u ? ' [drawing]' : ''}${raw.players[u]?.sign ? ` [sign] ${raw.players[u].sign}` : ''}`;
     const sent = report(u, raw.players[u]?.name ?? '', text);
     block(u);
     if (party.host === seat.uid) removePlayer(seat.pin, u);

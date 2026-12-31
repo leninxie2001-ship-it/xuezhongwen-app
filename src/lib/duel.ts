@@ -38,7 +38,7 @@ export function shuffled<T>(a: T[], rand: () => number): T[] {
 
 const inCourse = (c: Course) => UNITS.filter((u) => u.c === c);
 const bit = (packed: string, i: number) => parseInt(packed[1 + (i >> 2)] ?? '0', 16) & (1 << (i & 3));
-const unpack = (packed: string) => inCourse(COURSES[Number(packed[0])] ?? 'zh').filter((_, i) => bit(packed, i));
+export const unpack = (packed: string) => inCourse(COURSES[Number(packed[0])] ?? 'zh').filter((_, i) => bit(packed, i));
 
 /**
  * The lessons a player has finished in the open course: the course's number, then one bit per lesson in hex. Small
@@ -78,11 +78,13 @@ export function questions(units: typeof UNITS, seed: number, count = ROUNDS): Qu
   });
 }
 
+/** Goes up when the way of choosing questions or the timing changes, so that old and new versions do not play each other. */
+const RULES = 2;
 /** Fingerprint of the word lists: different lists would give the players different questions. */
 let print = 0;
 export function contentPrint() {
   if (print) return print;
-  let h = 0x811c9dc5;
+  let h = 0x811c9dc5 ^ RULES;
   for (const w of ALL) for (const c of `${w.u}|${w.h}|${w.p}|${w.en}|${w.es}|${w.zh}|${w.c === 'zh' ? '' : w.ex}\n`) h = Math.imul(h ^ c.codePointAt(0)!, 0x01000193);
   for (const w of COURSES.flatMap((c) => DRAW[c])) for (const c of `${w}\n`) h = Math.imul(h ^ c.codePointAt(0)!, 0x01000193);
   return (print = h >>> 0);

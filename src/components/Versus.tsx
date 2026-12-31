@@ -63,7 +63,7 @@ export function Versus({ players, left, topic, onQuit, quit }: { players: Fighte
         <ScrollView contentContainerStyle={st.crowd}>
           {players.map((p, i) => (
             <Animated.View key={p.id} style={[st.one, few && { width: 160 }, { opacity: enter, transform: [{ translateY: enter.interpolate({ inputRange: [0, 1], outputRange: [80 + i * 60, 0] }) }] }]}>
-              <Face look={p.look} name={p.name} id={p.id} size={few ? 84 : 56} />
+              <View style={[st.disc, { marginBottom: 6 }]}><Face look={p.look} name={p.name} id={p.id} size={few ? 84 : 56} /></View>
               <Text style={[st.name, { fontSize: few ? 18 : 14, textAlign: 'center' }]} numberOfLines={1}>{p.name}</Text>
               {few && <View style={{ alignItems: 'center' }}><TitleTag look={p.look} /></View>}
               {few && words(p, 'center')}
@@ -77,10 +77,10 @@ export function Versus({ players, left, topic, onQuit, quit }: { players: Fighte
   const size = width < 360 ? 100 : 132;
   const side = (p: Fighter, end: boolean) => (
     <Animated.View style={[st.side, end && { flexDirection: 'row-reverse' }, from(end ? 1 : -1)]}>
-      <Face look={p.look} name={p.name} id={p.id} size={size} />
+      <View style={st.disc}><Face look={p.look} name={p.name} id={p.id} size={size} /></View>
       <View style={{ flex: 1, alignItems: end ? 'flex-end' : 'flex-start' }}>
         <Text style={st.name} numberOfLines={1}>{p.name}</Text>
-        <TitleTag look={p.look} />
+        <View><TitleTag look={p.look} /></View>
         {words(p, end ? 'right' : 'left')}
       </View>
     </Animated.View>
@@ -102,6 +102,7 @@ const st = StyleSheet.create({
   half: { position: 'absolute', top: '50%', left: '-20%', width: '140%', height: '90%', backgroundColor: BLUE, borderTopWidth: 8, borderTopColor: C.gold },
   place: { flex: 1, justifyContent: 'center', paddingHorizontal: 20, width: '100%', maxWidth: 640, alignSelf: 'center' },
   side: { flexDirection: 'row', alignItems: 'center', gap: 16 },
+  disc: { backgroundColor: '#fff', borderRadius: 99, padding: 3 },
   name: { color: '#fff', fontSize: 26, fontWeight: '900' },
   sign: { color: '#fff', fontSize: 16, lineHeight: 22, marginTop: 6 },
   center: { alignItems: 'center', justifyContent: 'center', pointerEvents: 'none' },

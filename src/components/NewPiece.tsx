@@ -1,12 +1,15 @@
 import { router, usePathname } from 'expo-router';
+import { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFriends } from '../lib/friends';
+import { INVITE_TEXT } from '../lib/invite';
 import { LOOK_TEXT, nextPiece, readLook, Won } from '../lib/look';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 import { useWide } from '../lib/wide';
 import { Avatar } from './Avatar';
+import { dressed, useGift } from './Gift';
 
 const TABS = ['/', '/review', '/speak', '/games', '/friends', '/me', '/alarm'];
 
@@ -17,7 +20,21 @@ export function NewPiece() {
   const { wide } = useWide();
   const path = usePathname();
   const bottom = useSafeAreaInsets().bottom;
-  if (!ready || !s.fresh.length || invite || !TABS.includes(path)) return null;
+  const due = useGift();
+  const [later, setLater] = useState(false);
+  if (!ready || invite || !TABS.includes(path)) return null;
+  if (due && !later) {
+    const y = INVITE_TEXT[lang];
+    return (
+      <View testID="gift" style={[st.box, { bottom: bottom + 72 }, wide && { bottom: 24, left: 'auto', right: 24, width: 400 }]} accessibilityRole="alert" accessibilityLiveRegion="polite">
+        <Avatar look={dressed(s.look)} size={60} />
+        <Text style={{ flex: 1, fontWeight: '800', color: C.ink }}>{y.due}</Text>
+        <Pressable style={[S.btn, { minHeight: 44 }]} accessibilityRole="button" onPress={() => router.push('/invite')}><Text style={[S.btnT, { fontSize: 15 }]}>{y.get}</Text></Pressable>
+        <Pressable hitSlop={10} accessibilityRole="button" accessibilityLabel={t.sfClose} onPress={() => setLater(true)}><Text style={{ fontSize: 24, color: C.mute }}>×</Text></Pressable>
+      </View>
+    );
+  }
+  if (!s.fresh.length) return null;
   const x = LOOK_TEXT[lang];
   // The bear shows the newest piece on it.
   const [part, v] = s.fresh[s.fresh.length - 1].split(':');

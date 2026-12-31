@@ -47,7 +47,7 @@ export default function Games() {
       )}
       <Choice id="with-friend" icon="friends" title={t.gaFriend} text={t.pkS} more={friends.length ? t.frOnline(friends.filter((f) => f.online).length, friends.length) : ''}
         onPress={() => router.push({ pathname: '/duel', params: { with: 'friend' } })} />
-      <Choice id="room" icon="room" title={t.gaRoom} text={t.gaRoomS} more={`${t.gmQuiz} · ${t.gmSpy} · ${t.gmDraw}`} onPress={() => router.push('/party')} />
+      <Choice id="room" icon="room" title={t.gaRoom} text={t.gaRoomS} more={[t.gmQuiz, t.gmAct, t.gmSpy, t.gmDraw].join(' · ')} onPress={() => router.push('/party')} />
     </ScrollView>
   );
 }

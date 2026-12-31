@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { questions } from '../lib/duel';
-import { Party, PartySeat, QuizGame, quizPoints, quizStart, quizUnits, ranking, sendQuizPoints, setGame } from '../lib/party';
+import { actQuestions, Party, PartySeat, QuizGame, quizPoints, quizStart, quizUnits, ranking, SEATS, sendQuizPoints, setGame } from '../lib/party';
 import { meaning } from '../lib/quiz';
 import { serverNow } from '../lib/room';
 import { useStore } from '../lib/store';
@@ -12,13 +12,13 @@ import { Versus } from './Versus';
 
 const GRACE = 1000; // lets an answer from the last second arrive
 
-/** The same question on every phone, a ranking after each one and a podium at the end. The host moves it on. */
+/** Quiz race and guess the action: the same question on every phone, a ranking after each one and a podium at the end. The host moves it on. */
 export function PartyQuiz({ party, game, seat, status, onQuit }: { party: Party; game: QuizGame; seat: PartySeat; status: string; onQuit: () => void }) {
   const { t, lang, addXP, missed } = useStore();
   const [now, setNow] = useState(serverNow);
   const [picks, setPicks] = useState<Record<number, number>>({}); // question -> option, -1 = time ran out
   const host = party.host === seat.uid;
-  const qs = useMemo(() => questions(quizUnits(game), game.seed, game.count), [game.n]);
+  const qs = useMemo(() => (game.kind === 'act' ? actQuestions : questions)(quizUnits(game), game.seed, game.count), [game.n]);
   const rows = ranking(party, game);
   const me = rows.find((r) => r.uid === seat.uid);
 
@@ -62,7 +62,7 @@ export function PartyQuiz({ party, game, seat, status, onQuit }: { party: Party;
   }
 
   const right = pick != null && pick >= 0 && q.opts[pick].h === q.w.h;
-  const top = rows.slice(0, 5);
+  const top = rows.slice(0, SEATS[game.kind][1]);
   return (
     <View style={{ flex: 1 }}>
       <ScrollView contentContainerStyle={[S.pad, { paddingBottom: 8 }]}>

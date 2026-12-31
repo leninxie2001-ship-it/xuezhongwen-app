@@ -27,6 +27,12 @@
           "xp": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 2100 && newData.val() % 1 === 0" },
           "$other": { ".validate": false }
         },
+        "prev": {
+          ".validate": "newData.hasChildren(['k', 'xp'])",
+          "k": { ".validate": "newData.isString() && newData.val().matches(/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/)" },
+          "xp": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 2100 && newData.val() % 1 === 0" },
+          "$other": { ".validate": false }
+        },
         "$other": { ".validate": false }
       }
     },

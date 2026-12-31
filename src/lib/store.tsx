@@ -5,6 +5,7 @@ import { ALL, BY, Course, COURSES, UNITS, Word } from './data';
 import { Lang, STRINGS, Strings } from './i18n';
 import { moveProgress } from './migrate';
 import { earned, gain, Games, mergeGames, NO_GAMES } from './look';
+import { mergeShield, NO_SHIELD, savable, Shield } from './keep';
 import { isMistakeKey } from './mistakes';
 import { Cards, forgotten, mergeCards, plan, remembered } from './srs';
 import { unitOpen } from './teach';
@@ -18,6 +19,7 @@ export const dkey = (d: Date) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${
 export const today = () => dkey(new Date());
 export const yday = () => { const d = new Date(); d.setDate(d.getDate() - 1); return dkey(d); };
 export const monday = () => { const d = new Date(); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return dkey(d); };
+const lastMonday = () => { const d = new Date(`${monday()}T12:00`); d.setDate(d.getDate() - 7); return dkey(d); };
 
 export type State = {
   lang: 'en' | 'es'; // interface language of the Chinese course; the other courses are in Chinese
@@ -29,6 +31,9 @@ export type State = {
   wrong: Record<string, number>; // mistakes by word key, from app versions before `cards`; always empty here, but those versions need it
   day: { d: string; xp: number; lessons: number };
   week: { k: string; xp: number };
+  prev: { k: string; xp: number }; // the week before
+  shield: Shield; // cards that save the streak, won in PK
+  duo: string[]; // weeks in which the goal for two friends was reached
   look: string; // my bear, see lib/look.ts; empty until it is changed
   sign: string; // a few words about me for other players: own text, or #n for a ready sentence
   got: string[]; // pieces earned for it; they stay, also when a streak ends
@@ -46,7 +51,7 @@ const device = deviceLang();
 
 const DEF: State = {
   lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'en' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, cards: {}, wrong: {},
-  day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 }, look: '', sign: '', games: NO_GAMES, got: [], fresh: [],
+  day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 }, prev: { k: '', xp: 0 }, shield: NO_SHIELD, duo: [], look: '', sign: '', games: NO_GAMES, got: [], fresh: [],
   alarm: { time: '07:00', on: false, need: 3 }, begun: false,
 };
 
@@ -68,7 +73,7 @@ export const blankState = (phone: State): State => roll({ ...DEF, lang: phone.la
 /** The part of the state that an account keeps online. */
 export const packState = ({ lang, alarm, fresh, begun, ...s }: State) => JSON.stringify(s);
 /** Changes when there is something new to save. */
-export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards, s.look, s.got, s.games, s.sign]);
+export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards, s.look, s.got, s.games, s.sign, s.shield, s.duo]);
 export const unpackState = (v: string, phone: State): State => roll({ ...migrate(JSON.parse(v)), lang: phone.lang, alarm: phone.alarm, fresh: phone.fresh, begun: phone.begun });
 /** Joins the progress of this phone and of the account, when both have something new. Nothing learned is lost. */
 export function mergeState(cloud: State, phone: State): State {
@@ -79,7 +84,8 @@ export function mergeState(cloud: State, phone: State): State {
   return {
     ...cloud, best, cards: mergeCards(cloud.cards, phone.cards), xp: Math.max(cloud.xp, phone.xp),
     look: cloud.look || phone.look, sign: cloud.sign || phone.sign, games: mergeGames(cloud.games, phone.games), got: [...new Set([...cloud.got, ...phone.got])],
-    streak: later.streak, last: later.last, day: top(cloud.day, roll(phone).day), week: top(cloud.week, roll(phone).week),
+    streak: later.streak, last: later.last, day: top(cloud.day, roll(phone).day), week: top(cloud.week, roll(phone).week), prev: top(cloud.prev, roll(phone).prev),
+    shield: mergeShield(cloud.shield, phone.shield, [cloud.last, phone.last]), duo: [...new Set([...cloud.duo, ...phone.duo])],
   };
 }
 
@@ -90,7 +96,7 @@ export const hasProgress = (s: State) => s.xp > 0 || Object.keys(s.best).length 
 function roll(s: State): State {
   let n = s;
   if (n.day.d !== today()) n = { ...n, day: { d: today(), xp: 0, lessons: 0 } };
-  if (n.week.k !== monday()) n = { ...n, week: { k: monday(), xp: 0 } };
+  if (n.week.k !== monday()) n = { ...n, prev: n.week.k === lastMonday() ? n.week : { k: '', xp: 0 }, week: { k: monday(), xp: 0 } };
   return n;
 }
 function withXP(s: State, amount: number): [State, number] {
@@ -137,7 +143,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     if (!ready) return;
     const add = earned(s).filter((id) => !s.got.includes(id));
     if (add.length) set((x) => gain(x, add));
-  }, [ready, s.best, s.xp, s.streak, s.cards, s.got, s.games]);
+  }, [ready, s.best, s.xp, s.streak, s.cards, s.got, s.games, s.duo]);
 
   const addXP = useCallback((n: number) => { const [ns, g] = withXP(ref.current, n); set(() => ns); return g; }, [set]);
   const missed = useCallback((k: string) => {
@@ -154,7 +160,10 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     let gain = 0;
     if (x.day.lessons === 0) [x, gain] = withXP(x, 20);
     x = { ...x, day: { ...x.day, lessons: x.day.lessons + 1 } };
-    if (x.last !== today()) x = { ...x, streak: x.last === yday() ? x.streak + 1 : 1, last: today() };
+    if (x.last !== today()) {
+      const days = savable(x); // missed, but there are cards for them
+      x = { ...x, streak: x.last === yday() || days.length ? x.streak + 1 : 1, last: today(), shield: days.length ? { ...x.shield, used: [...x.shield.used, ...days] } : x.shield };
+    }
     set(() => x);
     return gain;
   }, [set]);
@@ -171,7 +180,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   const lang: Lang = s.learn === 'zh' ? s.lang : 'zh';
   const value = useMemo<Ctx>(() => ({
     s, lang, t: STRINGS[lang], ready, set, addXP, missed, known, finish, finishLesson,
-    streakNow: () => (s.last === today() || s.last === yday() ? s.streak : 0),
+    streakNow: () => (s.last === today() || s.last === yday() || savable(s).length ? s.streak : 0),
     bestOf: (i) => s.best[UNITS[i].id],
     // The first lesson of every level is open, so learners can start at their own level. Finished lessons stay
     // open even when the one before is not done, which happens when progress came from the old word list.

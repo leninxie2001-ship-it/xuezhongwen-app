@@ -4,6 +4,7 @@ import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-n
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar } from '../../components/Avatar';
 import { CourseSheet, FULL } from '../../components/CourseSheet';
+import { Almost, ShieldPanel } from '../../components/Keep';
 import { LangSwitch } from '../../components/LangSwitch';
 import { SignPanel } from '../../components/SignPanel';
 import { TitleTag } from '../../components/TitleTag';
@@ -23,7 +24,7 @@ export default function Me() {
   const top = useSafeAreaInsets().top;
   const [courses, setCourses] = useState(false);
   const x = LOOK_TEXT[lang];
-  const n = useMemo(() => tally(s), [s.best, s.xp, s.streak, s.cards, s.games, s.got]);
+  const n = useMemo(() => tally(s), [s.best, s.xp, s.streak, s.cards, s.games, s.got, s.duo]);
   const [have, all] = progress(s.got);
   const dayXP = s.day.d === today() ? s.day.xp : 0;
 
@@ -63,6 +64,9 @@ export default function Me() {
           <Text style={[st.small, { marginBottom: 6 }]}>{t.meToday(dayXP)}</Text>
           <View style={S.bar}><View style={[S.barFill, { width: `${Math.min(100, dayXP / 3)}%` }]} /></View>
         </View>
+
+        <Almost />
+        <ShieldPanel />
 
         <Text style={st.head}>{t.meCourses}</Text>
         {rows.map(({ c, lv, all, done }) => (

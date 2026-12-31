@@ -67,6 +67,10 @@ const DRAW = {
     {shape('M8.5 4H23.5V11Q23.5 19 16 19Q8.5 19 8.5 11Z', p.gold, p.l)}{line('M16 19V24', p.l, 3)}
     <Rect x={9.5} y={24} width={13} height={4.5} rx={1.5} fill={p.wood} stroke={p.l} strokeWidth={2} /><Path d="M16 6.6L17.3 9.3L20.2 9.7L18.1 11.7L18.6 14.6L16 13.2L13.4 14.6L13.9 11.7L11.8 9.7L14.7 9.3Z" fill={p.w} />
   </>),
+  shield: (p: Paint) => (<>
+    {shape('M16 2.5L27.5 6.5V15Q27.5 25 16 29.5Q4.5 25 4.5 15V6.5Z', p.blue, p.l)}
+    <Path d="M16 8Q17 12 20.5 14.5Q22.5 17 21.5 20Q20 24 16 24Q12 24 10.5 20Q9.7 17 12 14.5Q12.8 16 14 16Q13.5 11 16 8Z" fill={p.gold} /><Path d="M16 17.5Q18.8 20 16 22.6Q13.2 20 16 17.5Z" fill={p.w} />
+  </>),
   // The games of a room.
   quiz: (p: Paint) => shape('M18.5 2.5L6 18H14.5L12.5 29.5L26 13H17Z', p.gold, p.l),
   spy: (p: Paint) => (<>

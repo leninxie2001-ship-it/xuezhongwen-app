@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import { FlatList, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Icon } from '../../components/Icon';
+import { Almost, ShieldWaits } from '../../components/Keep';
 import { MockEntry } from '../../components/MockEntry';
 import { StoryEntry } from '../../components/StoryEntry';
 import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
@@ -70,6 +71,7 @@ export default function Learn() {
   );
   const due = useDue(), left = due.words.length + due.asks.length;
   const actions = (<>
+      <ShieldWaits />
       {left > 0 && (
         <Pressable style={st.rev} accessibilityRole="button" onPress={() => router.navigate('/review')}>
           <Icon name="review" size={40} />
@@ -95,6 +97,7 @@ export default function Learn() {
           </Pressable>
         </View>
       )}
+      <Almost one />
       {pkConfigured && ready && !login && (
         <Pressable style={[S.tip, { minHeight: 44, marginTop: 0 }]} accessibilityRole="button" onPress={() => router.push('/account')}>
           <Text style={S.tipT}>{t.acKeep} ›</Text>

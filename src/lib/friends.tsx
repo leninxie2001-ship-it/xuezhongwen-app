@@ -3,6 +3,7 @@ import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update }
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { router, usePathname } from 'expo-router';
 import { AppState } from 'react-native';
+import { DUO_GIFT, duoWeeks } from './keep';
 import { FIRST_LOOK, gain, GOALS } from './look';
 import { packUnits, ROUNDS, sharedUnits, unitCount, wordCount } from './duel';
 import { onIdTokenChanged } from 'firebase/auth';
@@ -24,7 +25,7 @@ export type Friend = Me & { uid: string; online: boolean; busy: boolean; common:
 export type Invite = { from: string; name: string; wins: number; look?: string; room?: string; party?: string; at: number };
 type Saved = { uid: string; name: string; code: string };
 type Week = { k: string; xp: number }; // k = the Monday it started
-type User = Me & { code: string; online: boolean; busy: boolean; week?: Week };
+type User = Me & { code: string; online: boolean; busy: boolean; week?: Week; prev?: Week }; // prev = the week before
 /** to: the friend I invited, while I wait for the answer. */
 /** rival: found by matching, so not somebody I know. */
 export type PkSeat = Seat & { to?: { uid: string; name: string }; rival?: boolean; /** The computer: only practice, nothing counts for wins and score. */ bot?: boolean; /** The game that was running when the page closed. */ back?: number };
@@ -194,6 +195,20 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     const id = setTimeout(() => { set(ref(connect().db, `users/${uid}/week`), live.current.week).catch(() => {}); }, WEEK_WAIT);
     return () => clearTimeout(id);
   }, [uid, ready, week.k, week.xp]);
+
+  // The week before, for a friend who sees our common goal only after it ended. Older rules refuse it, and nothing else.
+  const prev: Week = { k: s.prev.k, xp: Math.min(WEEK_MAX, s.prev.xp) };
+  useEffect(() => {
+    if (uid && ready && prev.k) set(ref(connect().db, `users/${uid}/prev`), prev).catch(() => {});
+  }, [uid, ready, prev.k, prev.xp, me]);
+  // The goal for two: reached with any friend, once a week. Both phones see the same numbers, so both get the reward.
+  const duo = useMemo(() => ids.flatMap((id) => duoWeeks([s.week, s.prev], [users[id]?.week, users[id]?.prev])), [ids, users, s.week, s.prev]);
+  useEffect(() => {
+    if (ready && duo.some((k) => !s.duo.includes(k))) setState((x) => {
+      const add = [...new Set(duo)].filter((k) => !x.duo.includes(k));
+      return add.length ? { ...x, duo: [...x.duo, ...add], xp: x.xp + DUO_GIFT * add.length } : x;
+    });
+  }, [ready, duo, s.duo]);
 
   useEffect(() => {
     if (!uid) return;

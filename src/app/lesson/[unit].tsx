@@ -2,6 +2,7 @@ import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { Almost, ShieldSaved } from '../../components/Keep';
 import { Bear } from '../../components/Bear';
 import { Quiz } from '../../components/Quiz';
 import { WordPic } from '../../components/WordPic';
@@ -64,6 +65,8 @@ export default function Lesson() {
             ))}
           </View>
           <View style={[pass ? S.tip : S.note, { alignSelf: 'stretch' }]}><Text style={pass ? S.tipT : S.noteT}>{res.newUnlock ? t.unlock : pass ? t.goalDone : t.need80}</Text></View>
+          <ShieldSaved />
+          <Almost one />
           <View style={[S.row, { alignSelf: 'stretch' }]}>
             <Pressable style={[S.btn, S.ghost, { flex: 1 }]} onPress={() => { setRun(run + 1); setPhase('quiz'); }}><Text style={S.ghostT}>{t.retry}</Text></Pressable>
             <Pressable style={[S.btn, { flex: 1 }]} onPress={() => router.back()}><Text style={S.btnT}>{t.home}</Text></Pressable>

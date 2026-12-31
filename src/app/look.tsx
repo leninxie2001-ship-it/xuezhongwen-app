@@ -19,7 +19,7 @@ export default function LookScreen() {
   useEffect(() => { if (s.fresh.length) set((y) => ({ ...y, fresh: [] })); }, [s.fresh]);
 
   const look = readLook(s.look);
-  const n = useMemo(() => tally(s), [s.best, s.xp, s.streak, s.cards, s.games, s.got]);
+  const n = useMemo(() => tally(s), [s.best, s.xp, s.streak, s.cards, s.games, s.got, s.duo]);
   const [have, all] = progress(s.got);
   const withPiece = (v: string) => ({ ...look, [part]: v }) as Look;
   const shown = trying ? withPiece(trying) : look;

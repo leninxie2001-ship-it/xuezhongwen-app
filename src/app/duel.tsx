@@ -5,11 +5,13 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Face } from '../components/Avatar';
 import { DuelRound } from '../components/DuelRound';
 import { SocialGate } from '../components/AgeGate';
+import { ShieldPanel } from '../components/Keep';
 import { NextPiece } from '../components/NewPiece';
 import { AddFriendPanel, NamePanel } from '../components/FriendPanels';
 import { LIMIT, packUnits, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
 import { useAccount } from '../lib/account';
 import { canPlay, PkSeat, useFriends } from '../lib/friends';
+import { cardsLeft, pkBegan, pkEnded } from '../lib/keep';
 import { FIRST_LOOK, PkRecord } from '../lib/look';
 import { leftGame, pauseLeft, playedOut, QUIT_COST, rivalUnits, stageName } from '../lib/match';
 import { addWin, dropOpen, keepOpen, leaveRoom, oppOf, pkConfigured, ptsOf, Room, setReady, startGame, sum, watchRoom } from '../lib/room';
@@ -166,10 +168,11 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   const counted = useRef({ n: seat.back ?? 0, done: false });
   const tied = finished && !won && diff === 0;
   const rec = (f: (r?: PkRecord) => PkRecord) => set((x) => ({ ...x, games: { ...x.games, rec: f(x.games.rec) } }));
+  const cards = useRef(0); // before this game ended
   useEffect(() => {
     if (!game || seat.bot) return;
-    if (counted.current.n !== game.n) { counted.current = { n: game.n, done: false }; rec((r) => ({ ...r, n: (r?.n ?? 0) + 1, w: r?.w ?? 0 })); if (seat.rival) keepOpen({ code: seat.code, uid: seat.uid, n: game.n }); }
-    if (finished && !counted.current.done) { counted.current.done = true; dropOpen(); rec((r) => playedOut(r, won ? 1 : tied ? 0.5 : 0)); }
+    if (counted.current.n !== game.n) { counted.current = { n: game.n, done: false }; rec((r) => ({ ...r, n: (r?.n ?? 0) + 1, w: r?.w ?? 0 })); set((x) => ({ ...x, shield: pkBegan(x.shield) })); if (seat.rival) keepOpen({ code: seat.code, uid: seat.uid, n: game.n }); }
+    if (finished && !counted.current.done) { counted.current.done = true; dropOpen(); rec((r) => playedOut(r, won ? 1 : tied ? 0.5 : 0)); set((x) => { cards.current = cardsLeft(x.shield); return { ...x, shield: pkEnded(x.shield, won) }; }); }
   }, [game?.n, finished]);
   // Whoever leaves a matched game before the last question, also with the back button, pays for it.
   const running = useRef(false);
@@ -227,6 +230,7 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
           ))}
         </View>
         {!seat.bot && <NextPiece kinds={['pk']} />}
+        {!seat.bot && <ShieldPanel fresh={counted.current.done && cardsLeft(s.shield) > cards.current} />}
         {gain.current.n === game.n && gain.current.xp > 0 && <View style={S.tip}><Text style={S.tipT}>+{gain.current.xp} XP</Text></View>}
         {opp?.left ? <View style={S.note}><Text style={S.noteT}>{t.pkLeft(opp.name)}</Text></View> : (<>
           {oppReady && !iAmReady && <View style={S.note}><Text style={S.noteT}>{t.pkOppAgain(opp?.name ?? '')}</Text></View>}

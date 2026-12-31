@@ -5,6 +5,7 @@ import { SocialGate } from '../../components/AgeGate';
 import { Avatar, Face } from '../../components/Avatar';
 import { TitleTag } from '../../components/TitleTag';
 import { AddFriendPanel, NamePanel, PrivacyPanel } from '../../components/FriendPanels';
+import { DuoQuest } from '../../components/Keep';
 import { canPlay, Friend, useFriends } from '../../lib/friends';
 import { GOALS, isLook, LOOK_TEXT, PART_KEYS, pieceId, readLook } from '../../lib/look';
 import { pkConfigured } from '../../lib/room';
@@ -95,7 +96,8 @@ function Friends() {
           ))}
         </View>
 
-        {friends.length > 0 && (
+        {pkConfigured && <DuoQuest friends={friends} />}
+        {friends.length > 1 && (
           <View style={S.panel}>
             <Text style={st.name}>{t.team} · {Math.min(total, goal)}/{goal} XP</Text>
             <Text style={[S.sub, { marginBottom: 8 }]}>{t.teamS}</Text>

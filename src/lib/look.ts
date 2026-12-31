@@ -12,8 +12,8 @@ export const PARTS = {
   fur: ['own', 'honey', 'sakura', 'mint', 'sky', 'grape', 'rainbow'],
   hat: ['none', 'bow', 'beanie', 'straw', 'grad', 'tiger', 'crown', 'beret', 'phones', 'helmet', 'laurel', 'palette', 'sprout', 'daisy', 'bluet', 'peony', 'inky', 'golden', 'wreath'],
   eyes: ['none', 'round', 'lens', 'sun', 'race', 'star', 'paint'],
-  neck: ['none', 'tie', 'scarf', 'knot', 'bronze', 'silver', 'gold', 'rainbow'],
-  bg: ['sky', 'honey', 'rose', 'mint', 'lilac', 'cream', 'night'],
+  neck: ['none', 'tie', 'scarf', 'knot', 'bronze', 'silver', 'gold', 'rainbow', 'bell', 'heart'],
+  bg: ['sky', 'honey', 'rose', 'mint', 'lilac', 'cream', 'night', 'meadow', 'sunset'],
   frame: ['none', 'grass', 'white', 'blue', 'red', 'black', 'gold', 'garden', 'spring27'],
   /** Course and level of an exam that was passed. */
   title: ['none', 'zh1', 'zh2', 'zh3', 'zh4', 'zh5', 'zh6', 'zh7', 'en1', 'en2', 'en3', 'en4', 'en5', 'en6', 'es1', 'es2', 'es3', 'es4', 'es5'],
@@ -40,7 +40,7 @@ export type Won = 'pk' | 'quiz' | 'draw' | 'run';
 export type PkRecord = { n: number; w: number; /** Matched games left in the middle and not made up for yet. */ q?: number; /** When the last ones were left. */ out?: number[] };
 export type Games = Record<Won, number> & { seen: Partial<Record<'quiz' | 'draw', string>>; rec?: PkRecord }; // seen = the last game counted
 export const NO_GAMES: Games = { pk: 0, quiz: 0, draw: 0, run: 0, seen: {} };
-type Kind = 'lessons' | 'words' | 'streak' | 'stages' | 'levels' | 'kept' | 'mock' | 'xp' | 'tier' | 'title' | 'fest' | Won;
+type Kind = 'lessons' | 'words' | 'streak' | 'stages' | 'levels' | 'kept' | 'mock' | 'xp' | 'tier' | 'title' | 'fest' | 'duo' | Won;
 /** tier: `need` = the highest level passed in any course. title and fest: `of` = the piece itself. */
 export type Goal = { kind: Kind; need: number; of?: string };
 /** Frames for opening the app on these days, the first and the last included. They stay after that. */
@@ -60,6 +60,7 @@ export const GOALS: Record<string, Goal> = {
   'eyes:race': { kind: 'quiz', need: 5 }, 'eyes:star': { kind: 'quiz', need: 10 }, 'hat:phones': { kind: 'quiz', need: 50 }, 'hat:laurel': { kind: 'quiz', need: 100 },
   'hat:beret': { kind: 'draw', need: 5 }, 'eyes:paint': { kind: 'draw', need: 10 }, 'neck:rainbow': { kind: 'draw', need: 50 }, 'hat:palette': { kind: 'draw', need: 100 },
   'bg:night': { kind: 'run', need: 3 }, 'fur:rainbow': { kind: 'run', need: 5 },
+  'neck:bell': { kind: 'duo', need: 1 }, 'bg:meadow': { kind: 'duo', need: 3 }, 'neck:heart': { kind: 'duo', need: 6 }, 'bg:sunset': { kind: 'duo', need: 10 },
   // Every level passed gives its title, a flower and a frame.
   ...Object.fromEntries(TITLES.map((v): [string, Goal] => [`title:${v}`, { kind: 'title', need: 1, of: v }])),
   ...Object.fromEntries((['sprout', 'daisy', 'bluet', 'peony', 'inky', 'golden', 'wreath'] as Look['hat'][]).map((v, i): [string, Goal] => [`hat:${v}`, { kind: 'tier', need: i + 1 }])),
@@ -68,7 +69,7 @@ export const GOALS: Record<string, Goal> = {
 };
 export const pieceId = (p: Part, v: string) => `${p}:${v}`;
 
-type Learned = { best: Record<string, number>; xp: number; streak: number; cards: Record<string, number>; games: Games; got: string[] };
+type Learned = { best: Record<string, number>; xp: number; streak: number; cards: Record<string, number>; games: Games; got: string[]; duo: string[] };
 const KEPT = 4; // step of a word that was right three times in a row, see lib/srs.ts
 const MOCK_PASS = 60; // the target of every mock exam, in %, see lib/mock.ts
 /** Titles of the levels passed: with the level test, or with the target score in the mock exam. */
@@ -78,11 +79,11 @@ const titlesOf = (best: Learned['best']) => TITLES.filter((v) => {
 });
 const pad = (n: number) => String(n).padStart(2, '0');
 const day = () => { const d = new Date(); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; };
-export function tally({ best, xp, streak, cards, games, got }: Learned): Record<Kind, number> {
+export function tally({ best, xp, streak, cards, games, got, duo }: Learned): Record<Kind, number> {
   const done = UNITS.filter((u) => best[u.id] != null);
   const passed = (end: string) => Object.keys(best).filter((id) => id.endsWith(end) && best[id] >= PASS).length;
   return {
-    pk: games.pk, quiz: games.quiz, draw: games.draw, run: games.run,
+    pk: games.pk, quiz: games.quiz, draw: games.draw, run: games.run, duo: duo.length,
     lessons: done.length, words: done.reduce((n, u) => n + u.words.length, 0), streak, xp,
     stages: passed('-t'), levels: passed('-test'),
     kept: Object.keys(cards).filter((k) => cards[k] % 10 >= KEPT).length,
@@ -168,7 +169,7 @@ const en: Texts = {
     'eyes:none': 'None', 'eyes:round': 'Round glasses', 'eyes:lens': 'Magnifying glass', 'eyes:sun': 'Sunglasses',
     'neck:none': 'None', 'neck:tie': 'Bow tie', 'neck:scarf': 'Scarf', 'neck:knot': 'Chinese knot',
     'bg:sky': 'Sky', 'bg:honey': 'Honey', 'bg:rose': 'Rose', 'bg:mint': 'Mint', 'bg:lilac': 'Lilac', 'bg:cream': 'Cream',
-    'fur:rainbow': 'Rainbow', 'hat:beret': "Painter's beret", 'hat:phones': 'Headphones', 'hat:helmet': "General's helmet", 'hat:laurel': 'Laurel wreath', 'hat:palette': 'Palette hat', 'eyes:race': 'Racing glasses', 'eyes:star': 'Star glasses', 'eyes:paint': 'Face paint', 'neck:bronze': 'Bronze medal', 'neck:silver': 'Silver medal', 'neck:gold': 'Gold medal', 'neck:rainbow': 'Rainbow scarf', 'bg:night': 'Starry night',
+    'fur:rainbow': 'Rainbow', 'hat:beret': "Painter's beret", 'hat:phones': 'Headphones', 'hat:helmet': "General's helmet", 'hat:laurel': 'Laurel wreath', 'hat:palette': 'Palette hat', 'eyes:race': 'Racing glasses', 'eyes:star': 'Star glasses', 'eyes:paint': 'Face paint', 'neck:bronze': 'Bronze medal', 'neck:silver': 'Silver medal', 'neck:gold': 'Gold medal', 'neck:rainbow': 'Rainbow scarf', 'bg:night': 'Starry night', 'neck:bell': 'Friendship bell', 'neck:heart': 'Heart pendant', 'bg:meadow': 'Meadow', 'bg:sunset': 'Sunrise',
     'hat:sprout': 'Sprout', 'hat:daisy': 'White daisy', 'hat:bluet': 'Forget-me-nots', 'hat:peony': 'Red peony', 'hat:inky': 'Black peony', 'hat:golden': 'Golden peony', 'hat:wreath': 'Flower wreath',
     'frame:none': 'None', 'frame:grass': 'Fresh grass', 'frame:white': 'White daisies', 'frame:blue': 'Blue flowers', 'frame:red': 'Red peonies', 'frame:black': 'Black peonies', 'frame:gold': 'Golden blossom', 'frame:garden': 'Hundred flowers', 'frame:spring27': 'Spring Festival 2027',
     ...titleNames('en', 'None'),
@@ -176,7 +177,7 @@ const en: Texts = {
   goal: ({ kind, need: n, of = '' }) => ({
     lessons: n === 1 ? 'Finish 1 lesson' : `Finish ${n} lessons`, words: `Learn ${n} words in lessons`, streak: `Study ${n} days in a row`, xp: `Earn ${n} XP`,
     stages: n === 1 ? 'Pass 1 stage test' : `Pass ${n} stage tests`, levels: 'Pass a level test', kept: `Get ${n} words right 3 times in a row in Review`, mock: `Score ${n}% in a mock exam`,
-    pk: `Win ${n} PKs`, quiz: `Win ${n} quiz races`, draw: `Win ${n} games of draw and guess with 3 or more players`, run: `Win ${n} games of draw and guess in a row, with 3 or more players`,
+    pk: `Win ${n} PKs`, quiz: `Win ${n} quiz races`, draw: `Win ${n} games of draw and guess with 3 or more players`, run: `Win ${n} games of draw and guess in a row, with 3 or more players`, duo: n === 1 ? 'Finish 1 weekly quest with a friend' : `Finish ${n} weekly quests with a friend`,
     tier: `Pass an exam: ${TIER[n - 1]} or higher`, title: kind === 'title' ? `Pass the ${titleText(of, 'en')} ${hasTest(of) ? 'level test, or reach the target in its mock exam' : 'mock exam with the target score'}` : '', fest: kind === 'fest' ? `Open the app between ${festDays(of, 'en-GB').join(' and ')} ${FESTS[of as Look['frame']]![0].slice(0, 4)}` : '',
   })[kind],
   now, got: (n, all) => `${n} of ${all} earned`, fresh: (n) => (n === 1 ? 'You earned something for your bear!' : `You earned ${n} things for your bear!`), see: 'Try it on',
@@ -191,7 +192,7 @@ const es: Texts = {
     'eyes:none': 'Nada', 'eyes:round': 'Gafas redondas', 'eyes:lens': 'Lupa', 'eyes:sun': 'Gafas de sol',
     'neck:none': 'Nada', 'neck:tie': 'Pajarita', 'neck:scarf': 'Bufanda', 'neck:knot': 'Nudo chino',
     'bg:sky': 'Cielo', 'bg:honey': 'Miel', 'bg:rose': 'Rosa', 'bg:mint': 'Menta', 'bg:lilac': 'Lila', 'bg:cream': 'Crema',
-    'fur:rainbow': 'Arcoíris', 'hat:beret': 'Boina de pintor', 'hat:phones': 'Auriculares', 'hat:helmet': 'Casco de general', 'hat:laurel': 'Corona de laurel', 'hat:palette': 'Sombrero paleta', 'eyes:race': 'Gafas de carreras', 'eyes:star': 'Gafas de estrella', 'eyes:paint': 'Cara pintada', 'neck:bronze': 'Medalla de bronce', 'neck:silver': 'Medalla de plata', 'neck:gold': 'Medalla de oro', 'neck:rainbow': 'Bufanda arcoíris', 'bg:night': 'Noche estrellada',
+    'fur:rainbow': 'Arcoíris', 'hat:beret': 'Boina de pintor', 'hat:phones': 'Auriculares', 'hat:helmet': 'Casco de general', 'hat:laurel': 'Corona de laurel', 'hat:palette': 'Sombrero paleta', 'eyes:race': 'Gafas de carreras', 'eyes:star': 'Gafas de estrella', 'eyes:paint': 'Cara pintada', 'neck:bronze': 'Medalla de bronce', 'neck:silver': 'Medalla de plata', 'neck:gold': 'Medalla de oro', 'neck:rainbow': 'Bufanda arcoíris', 'bg:night': 'Noche estrellada', 'neck:bell': 'Campanita de amigos', 'neck:heart': 'Collar de corazón', 'bg:meadow': 'Pradera', 'bg:sunset': 'Amanecer',
     'hat:sprout': 'Brote', 'hat:daisy': 'Margarita blanca', 'hat:bluet': 'Nomeolvides', 'hat:peony': 'Peonía roja', 'hat:inky': 'Peonía negra', 'hat:golden': 'Peonía dorada', 'hat:wreath': 'Corona de flores',
     'frame:none': 'Nada', 'frame:grass': 'Hierba fresca', 'frame:white': 'Margaritas blancas', 'frame:blue': 'Flores azules', 'frame:red': 'Peonías rojas', 'frame:black': 'Peonías negras', 'frame:gold': 'Flores doradas', 'frame:garden': 'Cien flores', 'frame:spring27': 'Año Nuevo chino 2027',
     ...titleNames('es', 'Nada'),
@@ -199,7 +200,7 @@ const es: Texts = {
   goal: ({ kind, need: n, of = '' }) => ({
     lessons: n === 1 ? 'Termina 1 lección' : `Termina ${n} lecciones`, words: `Aprende ${n} palabras en las lecciones`, streak: `Estudia ${n} días seguidos`, xp: `Gana ${n} XP`,
     stages: n === 1 ? 'Aprueba 1 prueba de etapa' : `Aprueba ${n} pruebas de etapa`, levels: 'Aprueba una prueba de nivel', kept: `Acierta ${n} palabras 3 veces seguidas en Repasar`, mock: `Saca un ${n}% en un examen de práctica`,
-    pk: `Gana ${n} PK`, quiz: `Gana ${n} carreras de preguntas`, draw: `Gana ${n} partidas de dibuja y adivina entre 3 o más`, run: `Gana ${n} partidas seguidas de dibuja y adivina entre 3 o más`,
+    pk: `Gana ${n} PK`, quiz: `Gana ${n} carreras de preguntas`, draw: `Gana ${n} partidas de dibuja y adivina entre 3 o más`, run: `Gana ${n} partidas seguidas de dibuja y adivina entre 3 o más`, duo: n === 1 ? 'Completa 1 misión semanal con un amigo' : `Completa ${n} misiones semanales con un amigo`,
     tier: `Aprueba un examen: ${TIER[n - 1]} o superior`, title: kind === 'title' ? `${hasTest(of) ? `Aprueba la prueba de nivel ${titleText(of, 'es')}, o llega a la meta en su examen de práctica` : `Llega a la meta en el examen de práctica ${titleText(of, 'es')}`}` : '', fest: kind === 'fest' ? `Abre la app entre el ${festDays(of, 'es').join(' y el ')} de ${FESTS[of as Look['frame']]![0].slice(0, 4)}` : '',
   })[kind],
   now, got: (n, all) => `${n} de ${all} conseguidos`, fresh: (n) => (n === 1 ? '¡Ganaste algo para tu oso!' : `¡Ganaste ${n} cosas para tu oso!`), see: 'Probar',
@@ -214,7 +215,7 @@ const zh: Texts = {
     'eyes:none': '不戴', 'eyes:round': '圆眼镜', 'eyes:lens': '放大镜', 'eyes:sun': '墨镜',
     'neck:none': '不戴', 'neck:tie': '领结', 'neck:scarf': '围巾', 'neck:knot': '中国结',
     'bg:sky': '天空', 'bg:honey': '蜂蜜', 'bg:rose': '玫瑰', 'bg:mint': '薄荷', 'bg:lilac': '丁香', 'bg:cream': '奶油',
-    'fur:rainbow': '彩虹', 'hat:beret': '画家帽', 'hat:phones': '耳机', 'hat:helmet': '将军盔', 'hat:laurel': '桂冠', 'hat:palette': '调色盘帽', 'eyes:race': '竞速眼镜', 'eyes:star': '星星眼镜', 'eyes:paint': '彩绘脸', 'neck:bronze': '铜牌', 'neck:silver': '银牌', 'neck:gold': '金牌', 'neck:rainbow': '彩虹围巾', 'bg:night': '星空',
+    'fur:rainbow': '彩虹', 'hat:beret': '画家帽', 'hat:phones': '耳机', 'hat:helmet': '将军盔', 'hat:laurel': '桂冠', 'hat:palette': '调色盘帽', 'eyes:race': '竞速眼镜', 'eyes:star': '星星眼镜', 'eyes:paint': '彩绘脸', 'neck:bronze': '铜牌', 'neck:silver': '银牌', 'neck:gold': '金牌', 'neck:rainbow': '彩虹围巾', 'bg:night': '星空', 'neck:bell': '友谊铃铛', 'neck:heart': '爱心项链', 'bg:meadow': '草地', 'bg:sunset': '日出',
     'hat:sprout': '小芽', 'hat:daisy': '白雏菊', 'hat:bluet': '勿忘我', 'hat:peony': '红牡丹', 'hat:inky': '黑牡丹', 'hat:golden': '金牡丹', 'hat:wreath': '花环',
     'frame:none': '不用', 'frame:grass': '青草', 'frame:white': '白花', 'frame:blue': '蓝花', 'frame:red': '红花', 'frame:black': '黑花', 'frame:gold': '金花', 'frame:garden': '百花', 'frame:spring27': '2027 春节',
     ...titleNames('zh', '不用'),
@@ -222,7 +223,7 @@ const zh: Texts = {
   goal: ({ kind, need: n, of = '' }) => ({
     lessons: `学完 ${n} 课`, words: `在课里学 ${n} 个词`, streak: `连续学习 ${n} 天`, xp: `得到 ${n} XP`,
     stages: `通过 ${n} 次阶段测试`, levels: '通过一次等级测试', kept: `复习时有 ${n} 个词连续答对 3 次`, mock: `模拟考试得 ${n}%`,
-    pk: `PK 赢 ${n} 场`, quiz: `抢答赢 ${n} 场`, draw: `你画我猜赢 ${n} 场（3 人以上）`, run: `你画我猜连续赢 ${n} 场（3 人以上）`,
+    pk: `PK 赢 ${n} 场`, quiz: `抢答赢 ${n} 场`, draw: `你画我猜赢 ${n} 场（3 人以上）`, run: `你画我猜连续赢 ${n} 场（3 人以上）`, duo: `和好友完成 ${n} 次每周任务`,
     tier: kind === 'tier' ? `通过 ${TIER[n - 1].replace('IELTS', '雅思')}${n < TIER.length ? ' 或更高的考试' : ' 的考试'}` : '', title: kind === 'title' ? `${hasTest(of) ? `通过 ${titleText(of, 'zh')} 等级测试，或模拟考试达到目标分` : `${titleText(of, 'zh')} 模拟考试达到目标分`}` : '', fest: kind === 'fest' ? `${FESTS[of as Look['frame']]![0].slice(0, 4)} 年${festDays(of, 'zh-CN').join('到')}打开 app` : '',
   })[kind],
   now, got: (n, all) => `已得到 ${n} / ${all}`, fresh: (n) => `你的熊得到了 ${n} 件新装扮！`, see: '去试试',

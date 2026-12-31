@@ -120,6 +120,7 @@ function Lobby() {
 /** Waiting for the answer, then game and result. */
 function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   const { s, t, addXP, missed, set } = useStore();
+  const { startMatch } = useFriends();
   const [room, setRoom] = useState<Room | null>(null);
   const [online, setOnline] = useState(true);
   const [quitting, setQuitting] = useState(false);
@@ -150,7 +151,7 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   const oppReady = !!oppId && room?.ready?.[oppId] === nextN;
   const mineU = room?.players[seat.uid]?.units, oppU = opp?.units;
   // A friend is asked about everything both have finished, a matched opponent about the stage both are in.
-  const { units, at } = useMemo(() => (!mineU || !oppU ? { units: [], at: -1 } : seat.rival ? rivalUnits(mineU, oppU) : { units: sharedUnits(mineU, oppU), at: -1 }), [mineU, oppU, seat.rival]);
+  const { units, at } = useMemo(() => (!mineU || !oppU ? { units: [], at: -1 } : seat.rival || seat.bot ? rivalUnits(mineU, oppU) : { units: sharedUnits(mineU, oppU), at: -1 }), [mineU, oppU, seat.rival, seat.bot]);
   const enough = wordCount(units) >= ROUNDS;
   const qs = useMemo(() => (game && enough ? questions(units, game.seed) : []), [units, enough, game?.seed]);
   const canStart = enough && iAmReady && oppReady && !opp?.left && (!game || over);
@@ -159,14 +160,14 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
   const diff = room && game ? sum(ptsOf(room, game.n, seat.uid)) - sum(ptsOf(room, game.n, oppId)) : 0;
   const finished = !!game && (over ? doneN >= game.n || !!opp?.left : !!opp?.left);
   const won = finished && ((!!opp?.left && !over) || diff > 0); // leaving in the middle gives the game away
-  useEffect(() => { if (won && room && game) addWin(seat, room, game.n).then((pk) => set((x) => ({ ...x, games: { ...x.games, pk: Math.max(pk, x.games.pk) } }))); }, [won, game?.n]);
+  useEffect(() => { if (won && room && game && !seat.bot) addWin(seat, room, game.n).then((pk) => set((x) => ({ ...x, games: { ...x.games, pk: Math.max(pk, x.games.pk) } }))); }, [won, game?.n]);
 
   // For matching: a game counts from its start, so leaving in the middle is a loss.
   const counted = useRef({ n: seat.back ?? 0, done: false });
   const tied = finished && !won && diff === 0;
   const rec = (f: (r?: PkRecord) => PkRecord) => set((x) => ({ ...x, games: { ...x.games, rec: f(x.games.rec) } }));
   useEffect(() => {
-    if (!game) return;
+    if (!game || seat.bot) return;
     if (counted.current.n !== game.n) { counted.current = { n: game.n, done: false }; rec((r) => ({ ...r, n: (r?.n ?? 0) + 1, w: r?.w ?? 0 })); if (seat.rival) keepOpen({ code: seat.code, uid: seat.uid, n: game.n }); }
     if (finished && !counted.current.done) { counted.current.done = true; dropOpen(); rec((r) => playedOut(r, won ? 1 : tied ? 0.5 : 0)); }
   }, [game?.n, finished]);
@@ -191,7 +192,7 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
 
   if (game && doneN < game.n && !opp?.left) return (<>
     {quitBox}
-    <DuelRound key={game.n} room={room} game={game} qs={qs} seat={seat} online={online} topic={mineU && at >= 0 ? stageName(mineU, t, at) : undefined}
+    <DuelRound key={game.n} room={room} game={game} qs={qs} seat={seat} online={online} topic={mineU && at >= 0 ? stageName(mineU, t, at) + (seat.bot ? ` · ${t.mtPractice}` : '') : undefined}
       onAnswer={(h, right) => {
         if (gain.current.n !== game.n) gain.current = { n: game.n, xp: 0 };
         if (right) gain.current.xp += addXP(5); else missed(h);
@@ -220,17 +221,19 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
               <Text style={[st.label, { marginTop: 8 }]} numberOfLines={1}>{p.name}</Text>
               <Text style={st.total}>{sum(p.pts)}</Text>
               <Text style={{ color: C.mute }}>{t.pkRight(p.pts.filter((x) => x).length, ROUNDS)}</Text>
-              <Text style={{ color: C.mute }}>{t.pkWins(p.wins)}</Text>
+              {!seat.bot && <Text style={{ color: C.mute }}>{t.pkWins(p.wins)}</Text>}
               <View style={st.dots}>{p.pts.map((x, i) => <View key={i} style={[st.dot, { backgroundColor: x ? C.jade : C.line }]} />)}</View>
             </View>
           ))}
         </View>
-        <NextPiece kinds={['pk']} />
+        {!seat.bot && <NextPiece kinds={['pk']} />}
         {gain.current.n === game.n && gain.current.xp > 0 && <View style={S.tip}><Text style={S.tipT}>+{gain.current.xp} XP</Text></View>}
         {opp?.left ? <View style={S.note}><Text style={S.noteT}>{t.pkLeft(opp.name)}</Text></View> : (<>
           {oppReady && !iAmReady && <View style={S.note}><Text style={S.noteT}>{t.pkOppAgain(opp?.name ?? '')}</Text></View>}
           {readyBtn(t.pkAgain)}
         </>)}
+        {seat.bot && <Text style={[S.sub, { textAlign: 'center', marginTop: 12, marginBottom: 0 }]}>{t.mtBotS}</Text>}
+        {seat.bot && <Pressable style={[S.btn, { marginTop: 10 }]} accessibilityRole="button" onPress={startMatch}><Text style={S.btnT}>{t.mtReal}</Text></Pressable>}
         <Pressable style={[S.btn, S.ghost, { marginTop: 10 }]} accessibilityRole="button" onPress={onExit}><Text style={S.ghostT}>{t.pkQuit}</Text></Pressable>
         {seat.rival && opp && <Pressable style={st.report} disabled={told} accessibilityRole="button" onPress={tellOn}><Text style={{ color: C.mute, fontWeight: '700' }}>{t.sfOne}</Text></Pressable>}
       </ScrollView>

@@ -10,9 +10,9 @@ import { stagesOf } from './teach';
 //   match/{uid} = { room, units, score, print, at }
 // Stages are read from `units`. The one who came later closes the own room and joins the other. Rules: server/database.rules.json.
 
-export const MATCH_MS = 90_000;
+export const MATCH_MS = 20_000; // then the computer plays, see lib/bot.ts
 /** Same stage first, then the stage next to it, then anyone; `gap` in stages, `diff` in points, `ms` = how long the other one has been waiting. */
-const fits = (ms: number, gap: number, diff: number) => (ms < 8_000 ? gap === 0 && diff <= 100 : ms < 20_000 ? gap === 0 : ms < 40_000 ? gap <= 1 : true);
+const fits = (ms: number, gap: number, diff: number) => (ms < 5_000 ? gap === 0 && diff <= 100 : ms < 10_000 ? gap === 0 : ms < 15_000 ? gap <= 1 : true);
 
 // ---- stages of a course ----
 
@@ -163,7 +163,17 @@ export function findRival(who: Me, uid: string, score: number, isBlocked: (uid: 
 
   const offList = onValue(ref(db, 'match'), (v) => { list = v.val() ?? {}; step(); }, () => end('offline'));
   const tick = setInterval(step, 2000); // the longer the wait, the wider the choice
-  const late = setTimeout(() => { const room = own; end('nobody'); if (room) clear(room); }, MATCH_MS);
+  /** Time is up. Whoever comes in at the last moment is still my opponent. */
+  const expire = async () => {
+    const room = own;
+    if (over) return;
+    if (!working && room) {
+      working = true;
+      if (await close(room).catch(() => true)) { end('nobody'); return; }
+    }
+    late = setTimeout(expire, 500); // joining or being joined right now
+  };
+  let late = setTimeout(expire, MATCH_MS);
   again();
   return () => { if (over) return; const room = own; finish(); if (room) clear(room); };
 }

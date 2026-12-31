@@ -7,6 +7,7 @@ import { FIRST_LOOK, gain, GOALS } from './look';
 import { packUnits, ROUNDS, sharedUnits, unitCount, wordCount } from './duel';
 import { onIdTokenChanged } from 'firebase/auth';
 import { clearWins, connect, createRoom, dropMyRooms, dropOpen, forgetUser, guarded, joinRoom, loadOpen, loadWins, Me, openAuth, pkConfigured, raiseWins, roomError, Seat, sendLook, serverNow, setReady, signIn, stateOf } from './room';
+import { openBot } from './bot';
 import { canMatch, findRival, leftGame, pauseLeft, pkScore, QUIT_COST, WhyNot } from './match';
 import { leaveLastParty, PARTY_NAME_KEY } from './party';
 import { mask, useBlocked } from './safety';
@@ -26,7 +27,7 @@ type Week = { k: string; xp: number }; // k = the Monday it started
 type User = Me & { code: string; online: boolean; busy: boolean; week?: Week };
 /** to: the friend I invited, while I wait for the answer. */
 /** rival: found by matching, so not somebody I know. */
-export type PkSeat = Seat & { to?: { uid: string; name: string }; rival?: boolean; /** The game that was running when the page closed. */ back?: number };
+export type PkSeat = Seat & { to?: { uid: string; name: string }; rival?: boolean; /** The computer: only practice, nothing counts for wins and score. */ bot?: boolean; /** The game that was running when the page closed. */ back?: number };
 
 const KEY = 'xuezhongwen-pk-me';
 export const INVITE_MS = 30_000;
@@ -288,11 +289,12 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   }, [seat, uid]);
 
   const startMatch = () => {
-    if (!me || busy || seat) return false;
+    if (!me || busy || (seat && !seat.bot)) return false;
     if (!canMatch(units)) { setNotice(t.mtFirst); return false; }
     const pause = pauseLeft(s.games.rec, Date.now());
     if (pause) { setNotice(t.mtPause(Math.ceil(pause / 60_000))); return false; }
     setNotice('');
+    setSeat(null); // the game with the computer is over
     setMatching(true);
     return true;
   };
@@ -304,7 +306,10 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
       if (over) return;
       stop = findRival(who, me.uid, live.current.score, (id) => live.current.blocked.has(id), (w) => { why = w || why; setWhyNot(w); }, (r) => {
         if (typeof r === 'object') setSeat({ ...r, rival: true });
-        else if (r === 'nobody') setNotice(why ? live.current.t.mtWhy[why] : live.current.t.mtNobody);
+        else if (r === 'nobody') {
+          setNotice(why ? live.current.t.mtWhy[why] : live.current.t.mtNobody); // read after the game
+          setSeat({ code: openBot(who, me.uid, live.current.t.mtBot, serverNow()), uid: me.uid, bot: true });
+        }
         else if (r === 'same') setNotice(live.current.t.mtSame);
         else failed(Object.assign(new Error(r), { room: r }));
         setMatching(false);

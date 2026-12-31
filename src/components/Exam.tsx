@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react';
 import { BackHandler, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useRow } from '../lib/chime';
 import { Course } from '../lib/data';
 import { say } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { Ask } from '../lib/teach';
 import { C, S } from '../lib/theme';
-import { Bear } from './Bear';
+import { CheerBear, RowBadge } from './Cheer';
 import { LeaveSheet } from './LeaveSheet';
 
 type Props = {
@@ -27,6 +28,7 @@ export function Exam({ c, asks, onAnswer, onDone, onQuit, dontKnow }: Props) {
   const [built, setBuilt] = useState<number[]>([]); // order: indexes into words
   const [right, setRight] = useState(0);
   const [leaving, setLeaving] = useState(false);
+  const { row, answer: ring } = useRow();
   const a = asks[i];
   const started = i > 0 || pick != null;
 
@@ -40,6 +42,7 @@ export function Exam({ c, asks, onAnswer, onDone, onQuit, dontKnow }: Props) {
     if (pick != null) return;
     setPick(x);
     const good = isRight(a, x);
+    ring(good);
     if (good) setRight(right + 1);
     onAnswer?.(a, good);
   };
@@ -94,7 +97,7 @@ export function Exam({ c, asks, onAnswer, onDone, onQuit, dontKnow }: Props) {
       <View style={st.foot}>
         {pick != null && (
           <View style={[st.fb, { backgroundColor: good ? C.jadebg : C.badbg }]} accessibilityLiveRegion="polite">
-            <View style={st.fbHead}><Bear size={48} mood={good ? 'right' : 'wrong'} /><Text style={[st.fbT, { color: good ? C.jade : C.bad }]}>{good ? t.right : t.wrong}</Text></View>
+            <View style={st.fbHead}><CheerBear good={good} row={row} /><Text style={[st.fbT, { color: good ? C.jade : C.bad }]}>{good ? t.right : t.wrong}</Text><RowBadge row={row} /></View>
             <Text style={{ color: good ? C.jade : C.bad, fontSize: 16 }}>{a.after}</Text>
             <Pressable style={[S.btn, { marginTop: 12 }, good && { backgroundColor: C.jade, borderBottomColor: '#08553e' }]} accessibilityRole="button" onPress={next}><Text style={S.btnT}>{t.cont}</Text></Pressable>
           </View>
@@ -131,6 +134,6 @@ const st = StyleSheet.create({
   tileT: { fontSize: 20, fontWeight: '700', color: C.ink },
   foot: { minHeight: 150, paddingHorizontal: 16, paddingBottom: 16, justifyContent: 'flex-end' },
   fb: { borderRadius: 16, padding: 14 },
-  fbHead: { flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 4 },
+  fbHead: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginBottom: 4 },
   fbT: { fontSize: 19, fontWeight: '800', marginBottom: 2 },
 });

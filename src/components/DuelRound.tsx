@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useRow } from '../lib/chime';
 import { LIMIT, points, Question, ROUNDS } from '../lib/duel';
 import { FIRST_LOOK } from '../lib/look';
 import { meaning } from '../lib/quiz';
@@ -26,6 +27,8 @@ export function DuelRound({ room, game, qs, seat, online, topic, onAnswer, onDon
   const [now, setNow] = useState(serverNow);
   const [picks, setPicks] = useState<Record<number, number>>({}); // question -> option, -1 = time ran out
 
+  const { answer: ring } = useRow();
+
   const oppId = oppOf(room, seat.uid);
   const opp = oppId ? room.players[oppId] : undefined;
   const mine = ptsOf(room, game.n, seat.uid);
@@ -44,6 +47,7 @@ export function DuelRound({ room, game, qs, seat, online, topic, onAnswer, onDon
     const right = k >= 0 && q.opts[k].h === q.w.h;
     setPicks((p) => ({ ...p, [shown]: k }));
     sendPoints(seat, game, points(right, start + LIMIT - serverNow()));
+    if (k >= 0) ring(right);
     onAnswer(q.w.key, right);
   };
 

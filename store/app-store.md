@@ -49,7 +49,7 @@ open ios/*.xcworkspace
 审核备注可以写：
 
 > No login is needed; an account with an email is optional and keeps progress online. Lessons, review, speaking and the alarm work on one device. Friends and game rooms use an anonymous account.
-> To try a game room, open Friends > Open or join a room on one device and join with the room number on a second one (Undercover needs three).
+> To try a game room, open Games > Open a room on one device and join with the room number on a second one (Undercover needs three).
 > Players can be reported and blocked from every room and from the Friends tab. "Delete my online data" is at the bottom of the Friends tab; "Delete my account" is on the account page (我, top right).
 
 举报会存在 Firebase 数据库的 `reports` 里，在 Firebase 控制台看。规则页写了 24 小时内处理，所以要每天看一次。

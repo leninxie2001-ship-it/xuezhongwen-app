@@ -40,7 +40,7 @@ export type Pose = {
   fur?: Fur; x: number; /** Where the feet are. */ y: number; s: number;
   lean?: number; sy?: number; lift?: number; yaw?: number; head?: number; nod?: number;
   armL: Arm; armR: Arm; /** Swing of the legs in degrees, and how far the feet are off the floor. */ legL?: number; legR?: number; upL?: number; upR?: number;
-  lid?: number; happy?: boolean; /** Eyebrows: sad or worried up to 1, angry down to -1. */ brow?: number; /** Red cheeks, 0 to 1. */ blush?: number; hat?: React.ReactNode; look?: [number, number]; mouth?: number; frown?: number; shadow?: boolean; hold?: React.ReactNode; /** In the left paw. */ holdL?: React.ReactNode; legs?: boolean;
+  lid?: number; happy?: boolean; /** Eyebrows: sad or worried up to 1, angry down to -1. */ brow?: number; /** Red cheeks, 0 to 1. */ blush?: number; hat?: React.ReactNode; look?: [number, number]; mouth?: number; frown?: number; shadow?: boolean; hold?: React.ReactNode; /** In the left paw. */ holdL?: React.ReactNode; legs?: boolean; /** Clothes on the body, and the colours of their sleeves. */ wear?: React.ReactNode; sleeve?: { f: string; o: string };
 };
 export const rad = Math.PI / 180;
 const armPath = (side: 1 | -1, { a, e, r = 1 }: Arm) => {
@@ -49,7 +49,7 @@ const armPath = (side: 1 | -1, { a, e, r = 1 }: Arm) => {
 };
 export function Bear(p: Pose) {
   const { fur = SNOW, sy = 1, lean = 0, lift = 0, yaw = 0, head = 0, nod = 0, lid = 0, brow = 0, look = [0, 0], mouth = 0, frown = 0, legL = 0, legR = 0, upL = 0, upR = 0 } = p;
-  const limb = (d: string) => <><Line d={d} c={fur.o} w={19} /><Line d={d} c={fur.f} w={14.5} /></>; // not a component: a new one per frame would be mounted again each time
+  const limb = (d: string, c: { f: string; o: string } = fur) => <><Line d={d} c={c.o} w={19} /><Line d={d} c={c.f} w={14.5} /></>; // not a component: a new one per frame would be mounted again each time
   const leg = (hx: number, a: number, up: number) => `M${hx} 150L${hx + 14 * Math.sin(a * rad) + 3 * Math.sign(yaw) * (up / 10)} ${150 + 14 * Math.cos(a * rad) - up * 0.2}L${hx + 27 * Math.sin(a * rad)} ${150 + 27 * Math.cos(a * rad) - up}`;
   const L = armPath(-1, p.armL), R = armPath(1, p.armR), eye = 10 * yaw, nose = 13 * yaw;
   return (<>
@@ -59,6 +59,7 @@ export function Bear(p: Pose) {
       <G transform={`rotate(${lean} 100 158)`}>
         <Ellipse cx={100} cy={125} rx={31} ry={35} fill={fur.f} stroke={fur.o} strokeWidth={2.4} />
         <Ellipse cx={100 + 7 * yaw} cy={130} rx={18 - 3 * Math.abs(yaw)} ry={21} fill={fur.m} />
+        {p.wear}
         <G transform={`translate(100 ${68 + nod}) rotate(${head} 0 28) scale(0.95) translate(-50 -54)`}>
           {[25, 75].map((x) => <G key={x}><Circle cx={x - 8 * yaw} cy={29} r={12.5} fill={fur.f} stroke={fur.o} strokeWidth={2.5} /><Circle cx={x - 8 * yaw} cy={29} r={6.5} fill={fur.e} /></G>)}
           <Path d="M50 19C73 19 87 34 87 54C87 75 72 86 50 86C28 86 13 75 13 54C13 34 27 19 50 19Z" fill={fur.f} stroke={fur.o} strokeWidth={2.5} />
@@ -77,7 +78,8 @@ export function Bear(p: Pose) {
           </G>
           {p.hat}
         </G>
-        {limb(L.d)}{limb(R.d)}
+        {limb(L.d, p.sleeve)}{limb(R.d, p.sleeve)}
+        {p.sleeve && [L, R].map((h, i) => <Circle key={i} cx={h.hx} cy={h.hy} r={9} fill={fur.f} stroke={fur.o} strokeWidth={2.4} />)}
         {p.holdL && <G transform={`translate(${L.hx} ${L.hy})`}>{p.holdL}</G>}
         {p.hold && <G transform={`translate(${R.hx} ${R.hy})`}>{p.hold}</G>}
       </G>

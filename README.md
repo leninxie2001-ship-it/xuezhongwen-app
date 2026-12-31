@@ -170,13 +170,13 @@ The Friends tab ranks you and your friends by XP earned since Monday. Each phone
 profile (`users/{uid}/week`), a few seconds after it changes. Publish `server/database.rules.json` before or together with
 the app: older rules refuse the profile. Without the Firebase settings the tab shows only you.
 
-Friends > Invite a friend shows your PK friends and who is online. Tap Invite; the friend gets a pop-up on whatever screen is
+Games > Play with a friend shows your PK friends and who is online. Tap Invite; the friend gets a pop-up on whatever screen is
 open, and accepting starts the game on both phones: the same 10 questions at the same moment, only from lessons both have
 finished. Friends are added once with a friend code. Invitations reach friends who have the app open; waking a closed app
 would need push notifications. It uses Firebase Realtime Database. Guests are signed in
 anonymously, so without an account (next section) reinstalling the app means a new friend code.
 
-Friends > Find an opponent needs no friend (`src/lib/match.ts`). Everyone who is looking opens a room and lists it in `match/{uid}`; the
+Games > Find now needs no friend (`src/lib/match.ts`). Everyone who is looking opens a room and lists it in `match/{uid}`; the
 one who came later joins the other. The score (`pkScore`) is made of the finished words of the open course and the share of PKs won
 since matching exists. It must be within 100 points at first, 250 after 8 seconds, and after 18 seconds anyone with a finished
 lesson in common will do. While it searches, the screen says why the others who are looking do not fit (`WhyNot`). After 90 seconds without anybody it stops. Leaving a matched game in the middle is a loss and costs 30 points
@@ -215,7 +215,7 @@ asks for an equal private option such as Sign in with Apple (guideline 4.8). The
 
 ### Game rooms
 
-Friends > Open or join a room. One player opens a room and shares its 6-digit number (or, in the browser, a link); the
+Games > Open a room. One player opens a room and shares its 6-digit number (or, in the browser, a link); the
 others join with a name, no friend code needed. Up to 30 players. The host can also invite friends who are online, and picks the game:
 
 - **Quiz race**: everyone gets the same question, faster right answers score more (500 to 1000), a ranking after each
@@ -233,6 +233,14 @@ optional). A guess that is nearly right gets a hint that only that player sees.
 The host's phone moves the game on, so it pauses while the host is offline and the room closes when the host leaves. Secret
 words are stored apart from the room (`partySecrets`), where each player can read only their own. The host's phone deals
 the words, so it can read them all. The drawing on screen is in `partyInk` and is deleted with each new turn. A room is good for 3 hours; after that its number can be used again. These rooms need the current `server/database.rules.json`.
+
+### Start screen and my page
+
+Someone new on a phone first sees the start screen (`src/components/Welcome.tsx`): Dr. Snow Bear (`Doctor.tsx`)
+greets in the language of the chosen course, out loud after a tap, and the learner picks a course and starts, or signs in. It is shown in place
+of the tabs until they start (`begun`, kept on the phone), sign in or have any progress, so nobody who already learns here sees it, and links to a
+game room do not pass through it. After signing out it comes back for the next person. The small pictures of the tabs, games and steps are in `Icon.tsx`. My page is the last tab (`src/app/(tabs)/me.tsx`):
+streak, XP, words, progress per course, games won and the settings.
 
 ### The bear family (avatars)
 
@@ -263,7 +271,7 @@ Without it, the Speak tab still records and plays back your voice next to the mo
 
 ## Layout
 
-- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Speak, Friends, Alarm; `lesson/[unit]`, `stage`, `stories`, `story`, `place`, `mock`, `review-quiz`, `duel` (PK), `party` (game rooms), `ring`.
+- `src/app/` screens (Expo Router): `(tabs)/` Learn, Review, Games (matching, a friend, a room), Friends and Me at the bottom, Speak (opened from Learn) and Alarm (from Me); `account`, `lesson/[unit]`, `stage`, `stories`, `story`, `place`, `mock`, `review-quiz`, `duel` (PK), `party` (game rooms), `ring`.
 - `src/lib/` data (word list), i18n (English and Spanish), store (progress saved on the phone), quiz helpers, `pron.ts` (Azure scoring).
 - `server/functions/` the token function.
 

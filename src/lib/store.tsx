@@ -36,6 +36,7 @@ export type State = {
   fresh: string[]; // earned and not looked at yet, on this phone
   alarm: { time: string; on: boolean; need: number; notifId?: string };
   begun: boolean; // left the start screen on this phone
+  came: string; // friend code of whoever invited me, on this phone, until both have their present: see lib/invite.ts
 };
 
 // Spanish first: a phone set to Spanish opens in Spanish, everything else in English.
@@ -47,7 +48,7 @@ const device = deviceLang();
 const DEF: State = {
   lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'en' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, cards: {}, wrong: {},
   day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 }, look: '', sign: '', games: NO_GAMES, got: [], fresh: [],
-  alarm: { time: '07:00', on: false, need: 3 }, begun: false,
+  alarm: { time: '07:00', on: false, need: 3 }, begun: false, came: '',
 };
 
 // Saves without `course` are from the old HSK 2.0 word list.
@@ -66,10 +67,12 @@ function migrate({ level, ...v }: Partial<State> & { level?: number }): State {
 /** A new learner on this phone. The language and the alarm belong to the phone, not to the learner. */
 export const blankState = (phone: State): State => roll({ ...DEF, lang: phone.lang, alarm: phone.alarm });
 /** The part of the state that an account keeps online. */
-export const packState = ({ lang, alarm, fresh, begun, ...s }: State) => JSON.stringify(s);
+export const packState = ({ lang, alarm, fresh, begun, came, ...s }: State) => JSON.stringify(s);
 /** Changes when there is something new to save. */
 export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards, s.look, s.got, s.games, s.sign]);
-export const unpackState = (v: string, phone: State): State => roll({ ...migrate(JSON.parse(v)), lang: phone.lang, alarm: phone.alarm, fresh: phone.fresh, begun: phone.begun });
+/** Whoever has finished a lesson before is not new, so an invitation no longer counts. */
+const hasLesson = (s: Partial<State>) => Object.keys(s.best ?? {}).length > 0;
+export const unpackState = (v: string, phone: State): State => roll({ ...migrate(JSON.parse(v)), lang: phone.lang, alarm: phone.alarm, fresh: phone.fresh, begun: phone.begun, came: hasLesson(JSON.parse(v)) ? '' : phone.came });
 /** Joins the progress of this phone and of the account, when both have something new. Nothing learned is lost. */
 export function mergeState(cloud: State, phone: State): State {
   const best = { ...cloud.best };

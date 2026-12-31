@@ -72,6 +72,16 @@ function lantern(x: number, y: number): Layer[] {
   ];
 }
 
+/** The head of a little bear. */
+const cub = (x: number, y: number, r: number, fur: string, edge: string, muzzle: string): Layer[] => [
+  { d: dot(x - r * 0.68, y - r * 0.72, r * 0.36) + dot(x + r * 0.68, y - r * 0.72, r * 0.36), fill: fur, line: edge, w: 0.6 },
+  { d: dot(x, y, r), fill: fur, line: edge, w: 0.6 },
+  { d: dot(x, y + r * 0.38, r * 0.42), fill: muzzle },
+  { d: dot(x - r * 0.42, y - r * 0.1, r * 0.13) + dot(x + r * 0.42, y - r * 0.1, r * 0.13) + dot(x, y + r * 0.2, r * 0.17), fill: '#2B170A' },
+  { d: dot(x - r * 0.66, y + r * 0.3, r * 0.17) + dot(x + r * 0.66, y + r * 0.3, r * 0.17), fill: '#F7A6B4' },
+];
+const heart = (x: number, y: number, r: number) => `M${n1(x)} ${n1(y + r)}C${n1(x - r * 2)} ${n1(y - r * 0.3)} ${n1(x - r * 0.9)} ${n1(y - r * 1.5)} ${n1(x)} ${n1(y - r * 0.4)}C${n1(x + r * 0.9)} ${n1(y - r * 1.5)} ${n1(x + r * 2)} ${n1(y - r * 0.3)} ${n1(x)} ${n1(y + r)}Z`;
+
 const both = (spots: Spot[]): Spot[] => spots.flatMap(([a, r, z]): Spot[] => [[a, r, z], [360 - a, r, z]]);
 
 const DRAW: Record<Exclude<Look['frame'], 'none'>, () => Layer[]> = {
@@ -131,6 +141,17 @@ const DRAW: Record<Exclude<Look['frame'], 'none'>, () => Layer[]> = {
     ...peony([[180, 39.5, 10.5], [156, 41.5, 7.5], [204, 41.5, 7.5]], RED),
     dots([[12, 48.5, 1], [348, 48.5, 1], [35, 48, 1], [325, 48, 1], [168, 48.5, 1], [192, 48.5, 1], [140, 47, 1.1], [220, 47, 1.1]], '#FFC247'),
   ],
+  // For inviting a friend: two bears side by side, one half of the ring in the colours of each.
+  pair: () => [
+    stem(0, 360, G2, 1.4),
+    { d: leaves(range(8, 150, 12), 41, 11, 1) + leaves(range(210, 352, 12), 41, 11, -1), fill: G1, line: G2, w: 0.4 },
+    ...five([[128, 41.5, 7], [82, 41.5, 7.5], [36, 42, 6.5]], PINK), ...daisy([[105, 42.5, 6], [59, 42.5, 6]]),
+    ...five([[232, 41.5, 7], [278, 41.5, 7.5], [324, 42, 6.5]], BLUE), ...daisy([[255, 42.5, 6], [301, 42.5, 6]]),
+    dots(both([[117, 48, 0.9], [94, 48, 0.9], [70, 48, 0.9], [47, 48, 0.9], [20, 47, 0.9]]), '#FFC247'),
+    { d: heart(50, 8.5, 4.6), fill: '#E5484F', line: '#8E1626', w: 0.6 },
+    ...cub(39.5, 87.5, 10, '#FFFFFF', '#9DB6CC', '#E3EFF9'), ...cub(60.5, 87.5, 10, '#B87443', '#7A4321', '#F6DDBB'),
+    { d: heart(50, 95, 2.4), fill: '#E5484F', line: '#FFFFFF', w: 0.5 },
+  ],
 };
 const done: Partial<Record<Look['frame'], Layer[]>> = {};
 export const frameOf = (f: Look['frame']): Layer[] => (f === 'none' ? [] : (done[f] ??= DRAW[f]()));
@@ -154,5 +175,14 @@ export const HAIR = {
     { d: 'M17 33Q28 11 50 10Q72 11 83 33', line: G3, w: 3 },
     { d: [[24, 24, 200], [34, 15, 20], [44, 12, 160], [56, 12, 200], [66, 15, 340], [76, 24, 160]].map(([x, y, a]) => leaf(x, y, a, 11)).join(''), fill: G2, line: G3, w: 0.8 },
     ...peony([spot(-52, 13, 8)], VIOLET), ...peony([spot(8, 13, 8)], BLUE), ...peony([spot(-41, 0, 9)], PINK), ...peony([spot(-3, 0, 9)], GOLD), ...peony([spot(-22, -7, 11)], RED),
+  ],
+  // A sun hat full of little flowers.
+  posy: [
+    { d: 'M29 20Q29 -10 50 -10Q71 -10 71 20Z', fill: '#FFE3A6', line: '#D9A24A', w: 2 },
+    { d: 'M36 6Q50 1 64 6M41 -4Q50 -7 59 -4', line: '#EBC27A', w: 1.6 },
+    { d: 'M10 28Q12 16 30 15Q50 9 70 15Q88 16 90 28Q50 14 10 28Z', fill: '#FFEFC9', line: '#D9A24A', w: 2 },
+    { d: 'M29 15Q50 8 71 15', line: '#F08FAE', w: 4.5 },
+    { d: leaf(37, 12, 250, 10) + leaf(63, 12, 110, 10) + leaf(50, 8, 20, 11), fill: G1, line: G2, w: 0.8 },
+    ...five([spot(-34, -4, 8.5), spot(-8, -4, 8.5)], BLUE), ...five([spot(-21, -8, 11)], PINK),
   ],
 } satisfies Partial<Record<Look['hat'], Layer[]>>;

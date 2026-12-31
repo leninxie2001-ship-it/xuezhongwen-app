@@ -18,7 +18,7 @@ import { useWide } from '../../lib/wide';
 /** My page: who I am, what I have learned and won, and the way to the settings. */
 export default function Me() {
   const { s, lang, t, set, streakNow } = useStore();
-  const { login, called, saved } = useAccount();
+  const { login, called, saved, admin } = useAccount();
   const { wide } = useWide();
   const top = useSafeAreaInsets().top;
   const [courses, setCourses] = useState(false);
@@ -87,6 +87,7 @@ export default function Me() {
         <Text style={st.head}>{t.meSet}</Text>
         <View style={[S.panel, { paddingVertical: 4 }]}>
           {pkConfigured && <Row title={t.acT} sub={login?.email} onPress={() => router.push('/account')} />}
+          {admin && <Row title={t.adT} sub={t.adS} line onPress={() => router.push('/admin')} />}
           <Row title={t.meCourse} line={pkConfigured} onPress={() => setCourses(true)} />
           {Platform.OS !== 'web' && <Row title={t.alarm} line onPress={() => router.navigate('/alarm')} />}
           <View style={[st.row, st.line]}><Text style={[st.bold, { flex: 1 }]}>{t.meSound}</Text><Switch testID="sounds" accessibilityLabel={t.meSound} value={!s.quiet} onValueChange={(v) => set((y) => ({ ...y, quiet: !v }))} trackColor={{ true: C.jade }} /></View>

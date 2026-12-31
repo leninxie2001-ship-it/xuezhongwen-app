@@ -3,7 +3,7 @@ import { isLook, readLook, titleText } from '../lib/look';
 import { useStore } from '../lib/store';
 
 // From a sprout to a garden: the colours of the frames of the same level.
-const TONE: [back: string, text: string, edge: string][] = [
+export const TONE: [back: string, text: string, edge: string][] = [
   ['#E4F3D9', '#2F6B34', '#7DBB5B'], ['#FFFFFF', '#4A5B6C', '#A9BACB'], ['#E3EFFD', '#1F4E97', '#4C8FE0'], ['#FCE4E4', '#9A1B2C', '#E5484F'],
   ['#2B2533', '#FFD98A', '#D9A63A'], ['#FFF0C2', '#7A4B08', '#F5B02E'], ['#F1E9FC', '#5B3A9A', '#9B7BD4'],
 ];

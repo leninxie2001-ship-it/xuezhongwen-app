@@ -1,10 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import { BackHandler, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { useRow } from '../lib/chime';
 import { pairMeaning, pairParts, pairPinyin, pairText } from '../lib/pairs';
 import { exMeaning, fit, gapped, Item, meaning, options, say, shuffle } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
-import { Bear } from './Bear';
+import { CheerBear, RowBadge } from './Cheer';
 import { LeaveSheet } from './LeaveSheet';
 import { WordPic } from './WordPic';
 
@@ -25,6 +26,7 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
   const [i, setI] = useState(0);
   const [ans, setAns] = useState<number | null>(null);
   const [leaving, setLeaving] = useState(false);
+  const { row, answer } = useRow();
   const it = items[i];
   const started = i > 0 || ans != null;
   const quit = () => { if (started) setLeaving(true); else onQuit(); };
@@ -43,6 +45,7 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
     if (ans != null) return;
     setAns(k);
     const good = it.opts[k].ok;
+    answer(good, !!it.pair);
     if (it.pair) say(pairText(it.w.c, it.pair), it.w.c);
     if (onAnswer(it, good)) {
       if (it.type === 'pair') { setItems((a) => [...a, { ...it, opts: shuffle(it.opts) }]); return; }
@@ -95,7 +98,7 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
         <View style={[st.fb, { backgroundColor: good ? C.jadebg : C.badbg }]}>
           <View style={st.fbRow}>
             <View style={{ flex: 1 }}>
-              <View style={st.fbHead}><Bear size={48} mood={good ? 'right' : 'wrong'} /><Text style={[st.fbT, { color: good ? C.jade : C.bad }]}>{good ? t.right : t.wrong}</Text></View>
+              <View style={st.fbHead}><CheerBear good={good} row={row} /><Text style={[st.fbT, { color: good ? C.jade : C.bad }]}>{good ? t.right : t.wrong}</Text><RowBadge row={row} /></View>
               <Text style={{ color: good ? C.jade : C.bad, fontSize: 16 }}>{it.pair
                 ? `${pairText(it.w.c, it.pair)}${it.w.c === 'zh' ? `  ${pairPinyin(it.pair)}` : ''} · ${pairMeaning(it.pair, lang)}`
                 : `${it.w.h}  ${it.w.p} · ${meaning(it.w, lang)}`}</Text>
@@ -133,6 +136,6 @@ const st = StyleSheet.create({
   foot: { minHeight: 162, paddingHorizontal: 16, paddingBottom: 16, justifyContent: 'flex-end' },
   fb: { borderRadius: 16, padding: 14 },
   fbRow: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  fbHead: { flexDirection: 'row', alignItems: 'center', gap: 10, marginBottom: 4 },
+  fbHead: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginBottom: 4 },
   fbT: { fontSize: 19, fontWeight: '800', marginBottom: 2 },
 });

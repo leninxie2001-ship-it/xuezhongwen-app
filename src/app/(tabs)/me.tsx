@@ -1,6 +1,6 @@
 import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Platform, Pressable, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar } from '../../components/Avatar';
 import { CourseSheet, FULL } from '../../components/CourseSheet';
@@ -90,6 +90,7 @@ export default function Me() {
           {admin && <Row title={t.adT} sub={t.adS} line onPress={() => router.push('/admin')} />}
           <Row title={t.meCourse} line={pkConfigured} onPress={() => setCourses(true)} />
           {Platform.OS !== 'web' && <Row title={t.alarm} line onPress={() => router.navigate('/alarm')} />}
+          <View style={[st.row, st.line]}><Text style={[st.bold, { flex: 1 }]}>{t.meSound}</Text><Switch testID="sounds" accessibilityLabel={t.meSound} value={!s.quiet} onValueChange={(v) => set((y) => ({ ...y, quiet: !v }))} trackColor={{ true: C.jade }} /></View>
           {s.learn === 'zh' && <View style={[st.row, st.line]}><Text style={[st.bold, { flex: 1 }]}>{t.meLang}</Text><LangSwitch /></View>}
         </View>
       </View>

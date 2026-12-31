@@ -8,6 +8,7 @@ import { packUnits, ROUNDS, sharedUnits, unitCount, wordCount } from './duel';
 import { onIdTokenChanged } from 'firebase/auth';
 import { clearWins, connect, createRoom, dropMyRooms, dropOpen, forgetUser, guarded, joinRoom, loadOpen, loadWins, Me, openAuth, pkConfigured, raiseWins, roomError, Seat, sendLook, serverNow, setReady, signIn, stateOf } from './room';
 import { openBot } from './bot';
+import { forgetInvites } from './invite';
 import { canMatch, findRival, leftGame, pauseLeft, pkScore, QUIT_COST, WhyNot } from './match';
 import { leaveLastParty, PARTY_NAME_KEY } from './party';
 import { mask, useBlocked } from './safety';
@@ -378,6 +379,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
         await guarded((async () => {
           await onDisconnect(ref(db, `users/${mine.uid}/online`)).cancel();
           await Promise.all(allIds.flatMap((id) => [`friends/${id}/${mine.uid}`, `friends/${mine.uid}/${id}`, `invites/${id}/${mine.uid}`]).map((x) => remove(ref(db, x))));
+          await forgetInvites(mine.uid);
           await remove(ref(db, `codes/${mine.code}`));
           await remove(ref(db, `users/${mine.uid}`));
         })()).catch((e) => { setMe(mine); throw e; });

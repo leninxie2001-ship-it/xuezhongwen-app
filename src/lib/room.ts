@@ -4,6 +4,7 @@ import { FirebaseApp, getApps, initializeApp } from 'firebase/app';
 import { Auth, connectAuthEmulator, getAuth, getReactNativePersistence, initializeAuth, inMemoryPersistence, signInAnonymously, signOut } from 'firebase/auth';
 import { connectDatabaseEmulator, Database, get, getDatabase, onDisconnect, onValue, ref, remove, runTransaction, serverTimestamp, set, update } from 'firebase/database';
 import { Platform } from 'react-native';
+import { isBot, leaveBot, nextBot, pointsBot, readyBot, startBot, watchBot } from './bot';
 import { contentPrint, LIMIT, ROUNDS } from './duel';
 
 // Live PK rooms in Firebase Realtime Database. Rules: server/database.rules.json.
@@ -155,6 +156,7 @@ export const joinRoom = (code: string, { look, sign, ...me }: Me) => guarded((as
 
 /** Follows the room and keeps my "here" flag right through lost connections. */
 export function watchRoom({ code, uid }: Seat, onRoom: (r: Room | null) => void, onOnline: (on: boolean) => void) {
+  if (isBot(code)) return watchBot(code, onRoom);
   const { db } = connect();
   const here = ref(db, `rooms/${code}/players/${uid}/here`);
   const off = [
@@ -167,16 +169,16 @@ export function watchRoom({ code, uid }: Seat, onRoom: (r: Room | null) => void,
   return () => { off.forEach((f) => f()); onDisconnect(here).cancel().catch(() => {}); };
 }
 
-export const setReady = ({ code, uid }: Seat, n: number) => set(ref(connect().db, `rooms/${code}/ready/${uid}`), n).catch(() => {});
-export const sendPoints = ({ code, uid }: Seat, g: Game, pts: number) =>
-  set(ref(connect().db, `rooms/${code}/pts/${g.n}/${uid}/${g.i}`), pts).catch(() => {}); // too late: counts as 0
+export const setReady = async ({ code, uid }: Seat, n: number) => isBot(code) ? readyBot(code, uid, n) : set(ref(connect().db, `rooms/${code}/ready/${uid}`), n).catch(() => {});
+export const sendPoints = async ({ code, uid }: Seat, g: Game, pts: number) =>
+  isBot(code) ? pointsBot(code, uid, g, pts) : set(ref(connect().db, `rooms/${code}/pts/${g.n}/${uid}/${g.i}`), pts).catch(() => {}); // too late: counts as 0
 
 // Either phone may move the game on; the transaction lets only the first one through.
 const moveGame = (code: string, f: (g: Game | null) => object | undefined) =>
   runTransaction(ref(connect().db, `rooms/${code}/game`), f, { applyLocally: false }).then(() => {}, () => {});
-export const startGame = (code: string, n: number) => moveGame(code, (g) =>
+export const startGame = async (code: string, n: number) => isBot(code) ? startBot(code, n, serverNow(), lead(0)) : moveGame(code, (g) =>
   (g?.n ?? 0) === n - 1 && (!g || g.i >= ROUNDS) ? { n, seed: Math.floor(Math.random() * 0x100000000), i: 0, at: serverTimestamp() } : undefined);
-export const nextQuestion = (code: string, from: Game) => moveGame(code, (g) =>
+export const nextQuestion = async (code: string, from: Game) => isBot(code) ? nextBot(code, from, serverNow(), lead(from.i + 1)) : moveGame(code, (g) =>
   // null = not loaded yet; returning it makes Firebase fetch the real value and ask again
   g === null ? (null as never) : g.n === from.n && g.i === from.i ? { ...g, i: g.i + 1, at: serverTimestamp() } : undefined);
 export const timeUp = (g: Game) => serverNow() > g.at + lead(g.i) + LIMIT + GRACE;
@@ -203,7 +205,8 @@ export async function addWin({ code, uid }: Seat, room: Room, n: number): Promis
   return w.wins + 1;
 }
 
-export function leaveRoom({ code, uid }: Seat, room: Room | null) {
+export async function leaveRoom({ code, uid }: Seat, room: Room | null) {
+  if (isBot(code)) { leaveBot(code); return; }
   const { db } = connect();
   const opp = room && oppOf(room, uid);
   const alone = !opp || !room.players[opp] || room.players[opp].left;

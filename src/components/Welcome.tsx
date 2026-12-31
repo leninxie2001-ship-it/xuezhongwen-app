@@ -7,6 +7,7 @@ import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 import { FULL } from './CourseSheet';
 import { Doctor } from './Doctor';
+import { InvitedHello } from './Gift';
 import { LangSwitch } from './LangSwitch';
 
 /** The start screen: pick a course and go. Shown until the learner starts, signs in or has any progress. */
@@ -23,6 +24,7 @@ export function Welcome() {
         </View>
         <Doctor course={s.learn} small={small} />
         <View style={[st.col, { paddingTop: 20 }]}>
+          <InvitedHello />
           <Text style={st.ask}>{t.course}</Text>
           {COURSES.map((c) => {
             const on = c === s.learn;

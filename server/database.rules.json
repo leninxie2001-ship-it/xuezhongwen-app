@@ -76,6 +76,18 @@
         }
       }
     },
+    "invited": {
+      ".read": "auth != null && query.orderByChild === 'by' && query.equalTo === auth.uid",
+      ".indexOn": "by",
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && ((auth.uid === $uid && (!data.exists() || !newData.exists())) || (!newData.exists() && data.child('by').val() === auth.uid))",
+        ".validate": "newData.hasChildren(['by', 'at']) && root.child('users').child($uid).child('units').val().matches(/^[0-9][0-9a-f]*[1-9a-f]/)",
+        "by": { ".validate": "newData.isString() && newData.val() !== auth.uid && root.child('users').child(newData.val()).exists()" },
+        "at": { ".validate": "newData.val() === now" },
+        "$other": { ".validate": false }
+      }
+    },
     "invites": {
       "$to": {
         ".read": "auth != null && auth.uid === $to",

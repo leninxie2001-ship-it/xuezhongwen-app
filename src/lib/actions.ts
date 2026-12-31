@@ -33,7 +33,7 @@ export const gameActionOf = (w: Word): Action | undefined => actionOf(w) ?? (Obj
 /** Pictures that also fit the other word, so the two are never answers to the same question. */
 const ALIKE: [Action, Action][] = [
   ['speak', 'phone'], ['look', 'search'], ['look', 'read'], ['work', 'write'], ['buy', 'give'], ['comfort', 'hug'], ['comfort', 'apologize'], ['regret', 'apologize'],
-  ['mistake', 'quarrel'], ['mistake', 'apologize'], ['mistake', 'regret'], ['lost', 'search'], ['lost', 'hesitate'],
+  ['mistake', 'quarrel'], ['mistake', 'apologize'], ['mistake', 'regret'], ['lost', 'search'], ['lost', 'hesitate'], ['sit', 'drive'],
 ];
 export const alike = (a: Action, b: Action) => a === b || ALIKE.some((x) => x.includes(a) && x.includes(b));
 

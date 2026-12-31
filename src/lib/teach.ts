@@ -38,7 +38,8 @@ export function stageUnits(c: Course, lv: number, k: number): number[] {
 
 type Best = Record<string, number>;
 const passed = (best: Best, id: string) => (best[id] ?? 0) >= PASS;
-/** Whatever was done once stays open, so nobody loses lessons they had before there were stages. */
+/** The first lesson of every level is open, so learners can start at their own level.
+ * Whatever was done once stays open, so nobody loses lessons they had before there were stages. */
 export function unitOpen(best: Best, i: number): boolean {
   const u = UNITS[i];
   if (u.n === 0 || best[u.id] != null) return true;

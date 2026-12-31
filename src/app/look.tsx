@@ -4,13 +4,15 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar } from '../components/Avatar';
 import { TitleTag } from '../components/TitleTag';
+import { useAccount } from '../lib/account';
 import { counted, GOALS, listed, Look, LOOK_TEXT, packLook, Part, PART_KEYS, PARTS, pieceId, progress, readLook, tally } from '../lib/look';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
 
-/** Dressing room. A tap wears what is earned; what is locked is only shown on the bear, with what to do for it. */
+/** Dressing room. A tap wears what is earned; what is locked is only shown on the bear, with what to do for it. An admin may wear everything. */
 export default function LookScreen() {
   const { s, lang, t, set } = useStore();
+  const { admin } = useAccount();
   const x = LOOK_TEXT[lang], top = useSafeAreaInsets().top;
   // Opened from the "you earned something" note: start where the newest piece is.
   const [part, setPart] = useState<Part>(() => (s.fresh.at(-1)?.split(':')[0] as Part) ?? 'bear');
@@ -51,8 +53,8 @@ export default function LookScreen() {
       </View>
       <ScrollView contentContainerStyle={S.pad}>
         <View style={st.grid}>
-          {PARTS[part].filter((v) => listed(pieceId(part, v), s.got, s.learn)).map((v) => {
-            const id = pieceId(part, v), g = GOALS[id], locked = !!g && !s.got.includes(id), on = look[part] === v;
+          {PARTS[part].filter((v) => admin || listed(pieceId(part, v), s.got, s.learn)).map((v) => {
+            const id = pieceId(part, v), g = GOALS[id], locked = !admin && !!g && !s.got.includes(id), on = look[part] === v;
             return (
               <Pressable key={v} testID={id} onPress={() => pick(v, locked)} accessibilityRole="button" accessibilityState={{ selected: on }} accessibilityLabel={`${x.names[id]}${locked ? `. ${x.locked}. ${x.goal(g)}` : ''}`}
                 style={[st.piece, on && { borderColor: C.red, backgroundColor: C.soft }, trying === v && { borderColor: C.mute }]}>

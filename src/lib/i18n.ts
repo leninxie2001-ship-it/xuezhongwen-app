@@ -130,6 +130,7 @@ const en = {
   kdAgree: 'I am the mother, father or legal guardian, I have read the consent form and the privacy policy, and I agree that my child uses the app.', kdForm: 'Read and print the consent form',
   kdWait: 'Waiting for approval', kdWaitS: 'Lessons and saved progress already work. Friends, PK and game rooms open after these steps:', kdSteps: ['The parent confirms the email with the link we sent.', 'The parent prints and signs the consent form.', 'Give it to your teacher, who approves the account.'],
   kdOk: 'A parent agreed. Friends and games are open.', kdStop: 'To withdraw the consent, delete the account below.', kdMissing: 'A parent still has to agree.', kdSend: 'I agree',
+  adT: 'Admin: all lessons', adS: 'Open any lesson, story or test.', adFind: 'Lesson number, title or word', adNone: 'Nothing found in this level.', adLesson: (n: number) => `Lesson ${n}`,
   kdList: 'Children to approve', kdListS: 'Approve only when you have the form signed by the parent and you know who they are.', kdNone: 'No child accounts yet.', kdYes: 'I have the signed form: approve', kdNo: 'Take back the approval', kdOn: 'Approved', kdOff: 'Not approved yet', kdId: 'Account ID:',
 };
 export type Strings = typeof en;
@@ -257,6 +258,7 @@ const es: Strings = {
   kdAgree: 'Soy la madre, el padre o el tutor legal, leí el consentimiento y la política de privacidad, y acepto que mi hijo o hija use la app.', kdForm: 'Leer e imprimir el consentimiento',
   kdWait: 'Esperando aprobación', kdWaitS: 'Las lecciones y el progreso guardado ya funcionan. Amigos, PK y las salas de juegos se abren después de estos pasos:', kdSteps: ['El adulto confirma su correo con el enlace que enviamos.', 'El adulto imprime y firma el consentimiento.', 'Entréguenlo a tu profesor o profesora, que aprueba la cuenta.'],
   kdOk: 'Un adulto responsable aceptó. Amigos y juegos están abiertos.', kdStop: 'Para retirar el consentimiento, borra la cuenta aquí abajo.', kdMissing: 'Falta que un adulto responsable acepte.', kdSend: 'Acepto',
+  adT: 'Admin: todas las lecciones', adS: 'Abre cualquier lección, historia o prueba.', adFind: 'Número de lección, título o palabra', adNone: 'No hay nada en este nivel.', adLesson: (n) => `Lección ${n}`,
   kdList: 'Niños por aprobar', kdListS: 'Aprueba solo cuando tengas el consentimiento firmado y sepas quién es el adulto.', kdNone: 'Aún no hay cuentas de niños.', kdYes: 'Tengo el consentimiento firmado: aprobar', kdNo: 'Quitar la aprobación', kdOn: 'Aprobada', kdOff: 'Sin aprobar', kdId: 'ID de la cuenta:',
 };
 
@@ -383,6 +385,7 @@ const zh: Strings = {
   kdAgree: '我是孩子的父母或法定监护人，已经看过同意书和隐私政策，同意孩子使用这个 app。', kdForm: '查看并打印同意书',
   kdWait: '等待批准', kdWaitS: '课程和保存进度已经可以用。完成下面几步后，会开放好友、PK 和游戏房间：', kdSteps: ['家长点我们发的邮件链接，确认邮箱。', '家长打印同意书并签名。', '交给老师，由老师批准账号。'],
   kdOk: '家长已经同意，好友和游戏已开放。', kdStop: '如果要收回同意，请在下面删除账号。', kdMissing: '还需要家长同意。', kdSend: '我同意',
+  adT: '管理员：所有关卡', adS: '直接打开任意一课、故事或测试。', adFind: '第几课、标题或词', adNone: '这个级别里没有找到。', adLesson: (n) => `第 ${n} 课`,
   kdList: '待批准的孩子', kdListS: '收到家长签名的同意书，并确认家长身份后，再批准。', kdNone: '还没有孩子的账号。', kdYes: '已收到签名的同意书，批准', kdNo: '取消批准', kdOn: '已批准', kdOff: '还没批准', kdId: '账号编号：',
   pkAgain: '再来一局', pkOppAgain: (n) => `${n} 想再来一局！`, pkLeft: (n) => `${n} 已退出。`,
 };

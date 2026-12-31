@@ -60,6 +60,7 @@ export default function Root() {
         <Stack.Screen name="account" />
         <Stack.Screen name="look" />
         <Stack.Screen name="parents" />
+        <Stack.Screen name="admin" />
         <Stack.Screen name="duel" options={{ gestureEnabled: false }} />
         <Stack.Screen name="party" options={{ gestureEnabled: false }} />
         <Stack.Screen name="ring" options={{ gestureEnabled: false, presentation: 'fullScreenModal' }} />

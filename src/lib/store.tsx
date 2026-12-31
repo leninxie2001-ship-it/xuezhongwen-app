@@ -112,7 +112,6 @@ type Ctx = {
   finishLesson: (unit: number, pct: number) => { gain: number; newUnlock: boolean };
   bestOf: (unit: number) => number | undefined;
   streakNow: () => number;
-  unlocked: (i: number) => boolean;
   learned: () => Word[];
 };
 const C = createContext<Ctx | null>(null);
@@ -173,9 +172,6 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     s, lang, t: STRINGS[lang], ready, set, addXP, missed, known, finish, finishLesson,
     streakNow: () => (s.last === today() || s.last === yday() ? s.streak : 0),
     bestOf: (i) => s.best[UNITS[i].id],
-    // The first lesson of every level is open, so learners can start at their own level. Finished lessons stay
-    // open even when the one before is not done, which happens when progress came from the old word list.
-    unlocked: (i) => unitOpen(s.best, i),
     learned: () => {
       const ws = ALL.filter((w) => w.c === s.learn && s.best[UNITS[w.u].id] != null);
       return ws.length >= 8 ? ws : UNITS.filter((u) => u.c === s.learn).slice(0, 3).flatMap((u) => u.words);

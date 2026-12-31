@@ -1,18 +1,23 @@
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { gameActionOf } from '../lib/actions';
 import { Question } from '../lib/duel';
 import { exMeaning, fit, gapped, label, meaning } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C } from '../lib/theme';
+import { ActionPic } from './ActionPic';
 
 /** A question with its four answers, for PK and the group quiz. */
 export function QuestionCard({ q, pick, reveal, disabled, onPick }: {
   q: Question; pick?: number; reveal: boolean; disabled: boolean; onPick: (k: number) => void;
 }) {
   const { t, lang } = useStore();
+  const { height } = useWindowDimensions();
+  const action = q.type === 'act' && gameActionOf(q.w);
   return (<>
     <View style={st.prompt}>
-      <Text style={st.lbl}>{q.type === 'mean' ? t.qMean : q.type === 'py' ? t.qPy : q.type === 'gap' ? t.qGap : t.qHanzi}</Text>
-      {q.type === 'hanzi'
+      <Text style={st.lbl}>{q.type === 'mean' ? t.qMean : q.type === 'py' ? t.qPy : q.type === 'gap' ? t.qGap : q.type === 'act' ? t.gmActQ : t.qHanzi}</Text>
+      {action ? <ActionPic key={q.w.key} action={action} size={reveal ? 120 : height < 700 ? 190 : 240} />
+        : q.type === 'hanzi'
         ? <Text style={st.m}>“{meaning(q.w, lang)}”</Text>
         : q.type === 'gap' ? <><Text style={st.m}>{gapped(q.w)}</Text><Text style={[st.lbl, { marginTop: 8 }]}>{exMeaning(q.w, lang)}</Text></>
         : <Text style={[st.big, { fontSize: fit(q.w, 72) }]} adjustsFontSizeToFit numberOfLines={1}>{q.w.h}</Text>}
@@ -24,7 +29,7 @@ export function QuestionCard({ q, pick, reveal, disabled, onPick }: {
         return (
           <Pressable key={o.h} testID={`opt${k}`} onPress={() => onPick(k)} disabled={disabled} accessibilityRole="button" accessibilityState={{ selected: pick === k }}
             style={[st.opt, pick === k && !reveal && st.picked, ok && st.ok, no && st.no]}>
-            <Text style={[st.optT, q.type === 'hanzi' && o.c === 'zh' && st.optHz, ok && { color: C.jade }, no && { color: C.bad }]}>{label(o, q.type, lang)}</Text>
+            <Text style={[st.optT, (q.type === 'hanzi' || q.type === 'act') && o.c === 'zh' && st.optHz, ok && { color: C.jade }, no && { color: C.bad }]}>{label(o, q.type === 'act' ? 'hanzi' : q.type, lang)}</Text>
           </Pressable>
         );
       })}

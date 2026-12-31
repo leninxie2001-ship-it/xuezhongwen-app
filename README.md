@@ -217,15 +217,20 @@ asks for an equal private option such as Sign in with Apple (guideline 4.8). The
 ### Game rooms
 
 Games > Open a room. One player opens a room and shares its 6-digit number (or, in the browser, a link); the
-others join with a name, no friend code needed. Up to 30 players. The host can also invite friends who are online, and picks the game:
+others join with a name, no friend code needed. The host can also invite friends who are online, and picks the game:
 
-- **Quiz race**: everyone gets the same question, faster right answers score more (500 to 1000), a ranking after each
+- **Quiz race**, 2 to 6 players: everyone gets the same question, faster right answers score more (500 to 1000), a ranking after each
   question and a podium at the end. Questions come from what everyone has learned, from an HSK level or from chosen lessons.
+- **Guess the action** (动作竞猜), 2 to 6 players: the bear acts out a word (`src/lib/actions.ts`) and everyone picks it from
+  four, scored like the quiz race. Pictures that fit two words are never offered together (`ALIKE` in the same file).
 - **Undercover** (谁是卧底), 3 to 12 players: everyone gets the same word except one (two from 7 players), who gets a similar
   one from `src/lib/spyPairs.ts`. Players describe their word in turn, typed or out loud, then vote.
 - **Draw and guess** (你画我猜), 2 to 12 players: players take turns to draw one of three words from `src/lib/drawWords.ts`
   with a finger, and the others see it live and write it. Faster guesses score more; whoever draws earns the average of the
   others. In the second half of the time four options help.
+
+How many can play is in `SEATS` in `src/lib/party.ts`. The first two games open with all players: one half of the screen
+each for two, a card each for more, then a countdown (`src/components/Versus.tsx`).
 
 The word games run in the course the host has open, and both files have a list per course. Answers must be in that language:
 characters in Chinese (pinyin does not count), the exact spelling in English, and accents and ñ in Spanish (the article is

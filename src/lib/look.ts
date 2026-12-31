@@ -177,7 +177,7 @@ const en: Texts = {
   goal: ({ kind, need: n, of = '' }) => ({
     lessons: n === 1 ? 'Finish 1 lesson' : `Finish ${n} lessons`, words: `Learn ${n} words in lessons`, streak: `Study ${n} days in a row`, xp: `Earn ${n} XP`,
     stages: n === 1 ? 'Pass 1 stage test' : `Pass ${n} stage tests`, levels: 'Pass a level test', kept: `Get ${n} words right 3 times in a row in Review`, mock: `Score ${n}% in a mock exam`,
-    pk: `Win ${n} PKs`, quiz: `Win ${n} quiz races`, draw: `Win ${n} games of draw and guess with 3 or more players`, run: `Win ${n} games of draw and guess in a row, with 3 or more players`,
+    pk: `Win ${n} PKs`, quiz: `Win ${n} games of quiz race or guess the action`, draw: `Win ${n} games of draw and guess with 3 or more players`, run: `Win ${n} games of draw and guess in a row, with 3 or more players`,
     tier: `Pass an exam: ${TIER[n - 1]} or higher`, title: kind === 'title' ? `Pass the ${titleText(of, 'en')} ${hasTest(of) ? 'level test, or reach the target in its mock exam' : 'mock exam with the target score'}` : '', invite: 'Invite a friend with your link. When they finish their first lesson, you both get it', fest: kind === 'fest' ? `Open the app between ${festDays(of, 'en-GB').join(' and ')} ${FESTS[of as Look['frame']]![0].slice(0, 4)}` : '',
   })[kind],
   now, got: (n, all) => `${n} of ${all} earned`, fresh: (n) => (n === 1 ? 'You earned something for your bear!' : `You earned ${n} things for your bear!`), see: 'Try it on',
@@ -200,7 +200,7 @@ const es: Texts = {
   goal: ({ kind, need: n, of = '' }) => ({
     lessons: n === 1 ? 'Termina 1 lección' : `Termina ${n} lecciones`, words: `Aprende ${n} palabras en las lecciones`, streak: `Estudia ${n} días seguidos`, xp: `Gana ${n} XP`,
     stages: n === 1 ? 'Aprueba 1 prueba de etapa' : `Aprueba ${n} pruebas de etapa`, levels: 'Aprueba una prueba de nivel', kept: `Acierta ${n} palabras 3 veces seguidas en Repasar`, mock: `Saca un ${n}% en un examen de práctica`,
-    pk: `Gana ${n} PK`, quiz: `Gana ${n} carreras de preguntas`, draw: `Gana ${n} partidas de dibuja y adivina entre 3 o más`, run: `Gana ${n} partidas seguidas de dibuja y adivina entre 3 o más`,
+    pk: `Gana ${n} PK`, quiz: `Gana ${n} carreras de preguntas o partidas de adivina la acción`, draw: `Gana ${n} partidas de dibuja y adivina entre 3 o más`, run: `Gana ${n} partidas seguidas de dibuja y adivina entre 3 o más`,
     tier: `Aprueba un examen: ${TIER[n - 1]} o superior`, title: kind === 'title' ? `${hasTest(of) ? `Aprueba la prueba de nivel ${titleText(of, 'es')}, o llega a la meta en su examen de práctica` : `Llega a la meta en el examen de práctica ${titleText(of, 'es')}`}` : '', invite: 'Invita a un amigo con tu enlace. Cuando termine su primera lección, los dos lo reciben', fest: kind === 'fest' ? `Abre la app entre el ${festDays(of, 'es').join(' y el ')} de ${FESTS[of as Look['frame']]![0].slice(0, 4)}` : '',
   })[kind],
   now, got: (n, all) => `${n} de ${all} conseguidos`, fresh: (n) => (n === 1 ? '¡Ganaste algo para tu oso!' : `¡Ganaste ${n} cosas para tu oso!`), see: 'Probar',
@@ -223,7 +223,7 @@ const zh: Texts = {
   goal: ({ kind, need: n, of = '' }) => ({
     lessons: `学完 ${n} 课`, words: `在课里学 ${n} 个词`, streak: `连续学习 ${n} 天`, xp: `得到 ${n} XP`,
     stages: `通过 ${n} 次阶段测试`, levels: '通过一次等级测试', kept: `复习时有 ${n} 个词连续答对 3 次`, mock: `模拟考试得 ${n}%`,
-    pk: `PK 赢 ${n} 场`, quiz: `抢答赢 ${n} 场`, draw: `你画我猜赢 ${n} 场（3 人以上）`, run: `你画我猜连续赢 ${n} 场（3 人以上）`,
+    pk: `PK 赢 ${n} 场`, quiz: `抢答或动作竞猜赢 ${n} 场`, draw: `你画我猜赢 ${n} 场（3 人以上）`, run: `你画我猜连续赢 ${n} 场（3 人以上）`,
     tier: kind === 'tier' ? `通过 ${TIER[n - 1].replace('IELTS', '雅思')}${n < TIER.length ? ' 或更高的考试' : ' 的考试'}` : '', title: kind === 'title' ? `${hasTest(of) ? `通过 ${titleText(of, 'zh')} 等级测试，或模拟考试达到目标分` : `${titleText(of, 'zh')} 模拟考试达到目标分`}` : '', invite: '用你的链接邀请朋友，朋友学完第一课，两个人都得到', fest: kind === 'fest' ? `${FESTS[of as Look['frame']]![0].slice(0, 4)} 年${festDays(of, 'zh-CN').join('到')}打开 app` : '',
   })[kind],
   now, got: (n, all) => `已得到 ${n} / ${all}`, fresh: (n) => `你的熊得到了 ${n} 件新装扮！`, see: '去试试',

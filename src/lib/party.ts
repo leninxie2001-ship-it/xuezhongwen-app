@@ -1,10 +1,11 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update } from 'firebase/database';
-import { clash, contentPrint, rng, sharedUnits, shuffled } from './duel';
+import { alike, gameActionOf } from './actions';
+import { clash, contentPrint, Question, rng, sharedUnits, shuffled } from './duel';
 import { connect, guarded, INTRO, RoomError, sendLook, sendSign, serverNow, signIn } from './room';
 import { bare } from './quiz';
 import { mask } from './safety';
-import { BY, Course, COURSES, Word } from './data';
+import { BY, Course, COURSES, Unit, UNITS, Word } from './data';
 import { DRAW } from './drawWords';
 import { PAIRS } from './spyPairs';
 
@@ -14,12 +15,10 @@ import { PAIRS } from './spyPairs';
 //   partySecrets/{pin}/{uid}  a player's secret word, readable only by that player (and the host's phone, which deals)
 //   partyInk/{pin}            the drawing on screen, kept apart so that only the board follows it
 
-export const MAX_PLAYERS = 30;
-export const SPY_MIN = 3;
-export const SPY_MAX = 12;
+/** The fewest and the most players of each game. */
+export const SEATS: Record<Game['kind'], [min: number, max: number]> = { quiz: [2, 6], act: [2, 6], spy: [3, 12], draw: [2, 12] };
+const MAX_PLAYERS = Math.max(...Object.values(SEATS).map(([, max]) => max));
 export const clueMax = (c: Course) => (c === 'zh' ? 40 : 80);
-export const DRAW_MIN = 2;
-export const DRAW_MAX = 12;
 export const DRAW_WIN_MIN = 3; // with two, who draws earns the same as who guesses, so it is always a tie
 export const PICK_MS = 15_000; // to choose a word to draw
 export const TRY_MAX = 30;
@@ -28,8 +27,8 @@ const STALE = 3 * 3600_000;
 /** units: finished lessons, see packUnits. */
 export type PartyPlayer = { name: string; units: string; here: boolean; look?: string; sign?: string };
 type Base = { n: string; at: number }; // n = id of this game, at = server time of the last step
-/** i = question number, show = its result is on screen. i === count means the podium. */
-export type QuizGame = Base & { kind: 'quiz'; seed: number; units: string; count: number; sec: number; i: number; show: boolean };
+/** Quiz race, or act: guess the action. i = question number, show = its result is on screen. i === count means the podium. */
+export type QuizGame = Base & { kind: 'quiz' | 'act'; seed: number; units: string; count: number; sec: number; i: number; show: boolean };
 export type SpyGame = Base & {
   kind: 'spy'; order: string[]; round: number; phase: 'clue' | 'vote' | 'out' | 'end';
   turn: string; // whose clue we wait for
@@ -80,7 +79,9 @@ export const joinParty = (pin: string, { look, sign, ...me }: Omit<PartyPlayer, 
   const p = (await get(at(pin))).val() as Party | null;
   if (!p?.players || old(p)) return fail('missing');
   if (p.print !== contentPrint()) return fail('version');
-  if (!p.players[uid] && Object.keys(p.players).length >= MAX_PLAYERS) return fail('full');
+  // Who comes in during a quiz plays the rest of it; the other games only let them watch.
+  const g = p.game, max = (g?.kind === 'quiz' || g?.kind === 'act') && g.i < g.count ? SEATS[g.kind][1] : MAX_PLAYERS;
+  if (!p.players[uid] && Object.keys(p.players).length >= max) return fail('full');
   await set(at(pin, `/players/${uid}`), { ...me, here: true });
   sendLook(`parties/${pin}/players/${uid}`, look);
   sendSign(`parties/${pin}/players/${uid}`, sign);
@@ -130,17 +131,31 @@ export const setGame = (pin: string, game: Omit<QuizGame, 'at'> | Omit<SpyGame, 
   set(at(pin, '/game'), game && { ...game, at: serverTimestamp() }).catch(() => {});
 const newId = () => `g${Math.floor(Math.random() * 1e9).toString(36)}`;
 
-// ---- quiz ----
+// ---- quiz race and guess the action ----
 
 export const QUIZ_LEAD = INTRO; // the players, then the countdown
 export const quizStart = (g: QuizGame) => g.at + (g.i === 0 ? QUIZ_LEAD : 800);
 export const quizPoints = (right: boolean, msLeft: number, sec: number) =>
   right ? 500 + Math.round(500 * Math.min(1, Math.max(0, msLeft / (sec * 1000)))) : 0;
-export const startQuiz = (pin: string, units: string, count: number, sec: number) =>
-  setGame(pin, { n: newId(), kind: 'quiz', seed: Math.floor(Math.random() * 0x100000000), units, count, sec, i: 0, show: false });
+export const startQuiz = (pin: string, kind: QuizGame['kind'], units: string, count: number, sec: number) =>
+  setGame(pin, { n: newId(), kind, seed: Math.floor(Math.random() * 0x100000000), units, count, sec, i: 0, show: false });
 export const sendQuizPoints = ({ pin, uid }: PartySeat, g: QuizGame | DrawGame, pts: number) =>
   set(at(pin, `/pts/${g.n}/${g.i}/${uid}`), pts).catch(() => {}); // too late: counts as 0
 export const quizUnits = (g: QuizGame) => sharedUnits(g.units, g.units);
+
+const actWords = (units: Unit[]) => units.flatMap((u) => u.words).filter(gameActionOf);
+/** How many different moving pictures the words of these lessons have. */
+export const actCount = (units: Unit[]) => new Set(actWords(units).map(gameActionOf)).size;
+/** Every picture once, with its word and three others. Wrong answers come from the same lessons first. */
+export function actQuestions(units: Unit[], seed: number, count: number): Question[] {
+  const rand = rng(seed), act = (w: Word) => gameActionOf(w)!;
+  const pool = shuffled(actWords(units), rand), more = shuffled(actWords(UNITS.filter((u) => u.c === units[0]?.c)), rand);
+  return pool.filter((w, i) => pool.findIndex((x) => act(x) === act(w)) === i).slice(0, count).map((w) => {
+    const opts = [w];
+    for (const x of [...shuffled(pool, rand), ...more]) if (opts.length < 4 && opts.every((o) => !clash(o, x) && act(o) !== act(x)) && !alike(act(w), act(x))) opts.push(x);
+    return { w, type: 'act', opts: shuffled(opts, rand) };
+  });
+}
 
 export type Rank = { uid: string; name: string; look?: string; total: number; last: number; place: number };
 export function ranking(p: Party, g: QuizGame | DrawGame): Rank[] {

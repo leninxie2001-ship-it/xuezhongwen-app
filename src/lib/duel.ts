@@ -1,5 +1,6 @@
 import { ALL, Course, COURSES, UNITS, Word } from './data';
 import { gapped, sameMeaning } from './quiz';
+import { gameActionOf } from './actions';
 import { DRAW } from './drawWords';
 
 // Questions and scoring for PK. Both phones build the same questions from the room's seed.
@@ -10,7 +11,8 @@ export const NAME_MAX = 12;
 const RIGHT = 100;
 const SPEED = 50;
 
-export type DuelType = 'mean' | 'hanzi' | 'py' | 'gap';
+/** act: a moving picture, only in the game Guess the action. */
+export type DuelType = 'mean' | 'hanzi' | 'py' | 'gap' | 'act';
 const typeOf = (w: Word, i: number): DuelType => (['mean', 'hanzi', w.c === 'zh' ? 'py' : gapped(w) ? 'gap' : 'mean'] as const)[i % 3];
 /** Options are words, not labels, so an English and a Spanish player still get the same question. */
 export type Question = { w: Word; type: DuelType; opts: Word[] };
@@ -87,5 +89,6 @@ export function contentPrint() {
   let h = 0x811c9dc5 ^ RULES;
   for (const w of ALL) for (const c of `${w.u}|${w.h}|${w.p}|${w.en}|${w.es}|${w.zh}|${w.c === 'zh' ? '' : w.ex}\n`) h = Math.imul(h ^ c.codePointAt(0)!, 0x01000193);
   for (const w of COURSES.flatMap((c) => DRAW[c])) for (const c of `${w}\n`) h = Math.imul(h ^ c.codePointAt(0)!, 0x01000193);
+  for (const w of ALL) if (gameActionOf(w)) for (const c of `${w.key}|${gameActionOf(w)}\n`) h = Math.imul(h ^ c.codePointAt(0)!, 0x01000193);
   return (print = h >>> 0);
 }

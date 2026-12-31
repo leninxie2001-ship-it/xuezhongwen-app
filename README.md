@@ -269,6 +269,19 @@ app only after Sunday still gets the reward; it needs the current `server/databa
 
 "Almost there" on Learn and on My page shows what is left to do for the nearest pieces.
 
+### Sharing a result and inviting friends
+
+After a PK played to the end, "Share my result" makes a picture of 1080 × 1350 (`src/components/PkCard.tsx`, one SVG drawing) and hands it to the share
+window of the phone, where WhatsApp, WeChat or Instagram can be picked (`src/lib/shareFile.ts`; browsers use the Web Share API, and
+where that is missing the picture can be saved). The opponent's name and bear are never on it. Adults can leave out their own name and
+the QR code with their invitation; the pictures of children never have either.
+
+The invitation is a link with the friend code, `/invite?from=12345678` (`src/lib/invite.ts`). It only counts for somebody without any
+progress. After the first lesson the new learner answers the age question and picks a name; then `invited/{uid}` is written once and both
+get the frame `pair` and the hat `posy`. The rules ask for a finished lesson and one inviter per person. A child who may not meet
+others yet gets the pieces on the phone only, and the inviter gets nothing. Links open the browser version; somebody who
+installs the app from a store after tapping one is not counted. Publish `server/database.rules.json` before the app.
+
 ### Reporting, blocking and deleting data
 
 Names, clues and guesses pass a word filter (`src/lib/safety.ts`). Players can report and block from every room and from the

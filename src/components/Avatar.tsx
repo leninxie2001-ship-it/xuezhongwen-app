@@ -1,6 +1,6 @@
 import { useId } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
-import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, Stop } from 'react-native-svg';
+import Svg, { Circle, ClipPath, Defs, Ellipse, G, LinearGradient, Path, Stop } from 'react-native-svg';
 import { frameOf, HAIR, INNER, type Layer } from '../lib/flowers';
 import { isLook, Look, readLook } from '../lib/look';
 
@@ -111,7 +111,7 @@ export const HAT: Record<Look['hat'], React.ReactNode> = {
     <Ellipse cx={46} cy={13} rx={6} ry={4} fill="#A8743C" />
   </>),
   sprout: <Layers of={HAIR.sprout} />, daisy: <Layers of={HAIR.daisy} />, bluet: <Layers of={HAIR.bluet} />, peony: <Layers of={HAIR.peony} />,
-  inky: <Layers of={HAIR.inky} />, golden: <Layers of={HAIR.golden} />, wreath: <Layers of={HAIR.wreath} />,
+  inky: <Layers of={HAIR.inky} />, golden: <Layers of={HAIR.golden} />, wreath: <Layers of={HAIR.wreath} />, posy: <Layers of={HAIR.posy} />,
 };
 export const EYES: Record<Look['eyes'], React.ReactNode> = {
   none: null,
@@ -206,14 +206,32 @@ export function Avatar({ look, size }: { look: Look; size: number }) {
   );
 }
 
-function Head({ look, size }: { look: Look; size: number }) {
+/** The same bear as one part of a larger drawing, for example the picture to share. x, y: the top left corner. */
+export function AvatarArt({ look, x, y, size }: { look: Look; x: number; y: number; size: number }) {
+  const id = `disc${useId().replace(/\W/g, '')}`, framed = look.frame !== 'none';
+  const r = framed ? (size * INNER) / 100 : size / 2, c = size / 2;
+  return (
+    <G transform={`translate(${x} ${y})`}>
+      <Defs><ClipPath id={id}><Circle cx={c} cy={c} r={r} /></ClipPath></Defs>
+      <Circle cx={c} cy={c} r={r} fill={BG[look.bg]} />
+      <G clipPath={`url(#${id})`}><G transform={`translate(${c - r} ${c - r}) scale(${(2 * r) / 118}) translate(9 15)`}><HeadArt look={look} /></G></G>
+      {framed && <G transform={`scale(${size / 100})`}><Layers of={frameOf(look.frame)} /></G>}
+    </G>
+  );
+}
+
+const Head = ({ look, size }: { look: Look; size: number }) => (
+  <View style={{ width: size, height: size, borderRadius: size / 2, overflow: 'hidden', backgroundColor: BG[look.bg] }} aria-hidden>
+    <Svg width={size} height={size} viewBox="-9 -15 118 118"><HeadArt look={look} /></Svg>
+  </View>
+);
+
+function HeadArt({ look }: { look: Look }) {
   const b: Kind = { ...BEAR[look.bear], ...FUR[look.fur] }, shade = `fur${useId().replace(/\W/g, '')}`;
   if (look.fur === 'rainbow') b.f = `url(#${shade})`;
   const limb = b.dark ?? b.f, ear = b.baby ? 14 : 12.5;
   const place = `${look.hat === 'none' ? 'translate(-7 -11) scale(1.14)' : ''} ${b.baby ? 'translate(7 14) scale(0.86)' : ''}`.trim();
-  return (
-    <View style={{ width: size, height: size, borderRadius: size / 2, overflow: 'hidden', backgroundColor: BG[look.bg] }} aria-hidden>
-      <Svg width={size} height={size} viewBox="-9 -15 118 118">
+  return (<>
         {look.fur === 'rainbow' && <Defs><LinearGradient id={shade} x1="0" y1="0" x2="1" y2="1">{RAINBOW.map((c, i) => <Stop key={c} offset={i / (RAINBOW.length - 1)} stopColor={c} />)}</LinearGradient></Defs>}
         {SCENE[look.bg]}
         <G {...(place && { transform: place })}>
@@ -232,9 +250,7 @@ function Head({ look, size }: { look: Look; size: number }) {
           {HAT[look.hat]}
           {NECK[look.neck]}
         </G>
-      </Svg>
-    </View>
-  );
+  </>);
 }
 
 const COLORS = ['#0c7a58', '#2f6fd6', '#c2410c', '#7c3aed', '#b45309'];

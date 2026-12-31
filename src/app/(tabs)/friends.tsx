@@ -3,6 +3,7 @@ import { useCallback, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SocialGate } from '../../components/AgeGate';
 import { Avatar, Face } from '../../components/Avatar';
+import { InviteEntry } from '../../components/Gift';
 import { TitleTag } from '../../components/TitleTag';
 import { AddFriendPanel, NamePanel, PrivacyPanel } from '../../components/FriendPanels';
 import { DuoQuest } from '../../components/Keep';
@@ -105,6 +106,7 @@ function Friends() {
           </View>
         )}
         {/* The first time, only the name is asked; after that my friend code exists. */}
+        {pkConfigured && <InviteEntry />}
         {pkConfigured && (me ? <AddFriendPanel /> : <NamePanel />)}
 
         </View><View style={rail && { flex: 2 }}>

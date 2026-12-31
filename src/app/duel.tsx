@@ -7,12 +7,15 @@ import { DuelRound } from '../components/DuelRound';
 import { SocialGate } from '../components/AgeGate';
 import { ShieldPanel } from '../components/Keep';
 import { NextPiece } from '../components/NewPiece';
+import type { PkResult } from '../components/PkCard';
+import { ShareSheet } from '../components/ShareSheet';
 import { AddFriendPanel, NamePanel } from '../components/FriendPanels';
 import { LIMIT, packUnits, questions, ROUNDS, sharedUnits, wordCount } from '../lib/duel';
 import { useAccount } from '../lib/account';
 import { canPlay, PkSeat, useFriends } from '../lib/friends';
+import { INVITE_TEXT } from '../lib/invite';
 import { cardsLeft, pkBegan, pkEnded } from '../lib/keep';
-import { FIRST_LOOK, PkRecord } from '../lib/look';
+import { FIRST_LOOK, PkRecord, readLook } from '../lib/look';
 import { leftGame, pauseLeft, playedOut, QUIT_COST, rivalUnits, stageName } from '../lib/match';
 import { addWin, dropOpen, keepOpen, leaveRoom, oppOf, pkConfigured, ptsOf, Room, setReady, startGame, sum, watchRoom } from '../lib/room';
 import { block, mask, readSign, report } from '../lib/safety';
@@ -121,7 +124,8 @@ function Lobby() {
 
 /** Waiting for the answer, then game and result. */
 function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
-  const { s, t, addXP, missed, set } = useStore();
+  const [sharing, setSharing] = useState<PkResult | null>(null);
+  const { s, lang, t, addXP, missed, set } = useStore();
   const { startMatch } = useFriends();
   const [room, setRoom] = useState<Room | null>(null);
   const [online, setOnline] = useState(true);
@@ -231,6 +235,8 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
         </View>
         {!seat.bot && <NextPiece kinds={['pk']} />}
         {!seat.bot && <ShieldPanel fresh={counted.current.done && cardsLeft(s.shield) > cards.current} />}
+        {over && <Pressable testID="share" style={[S.btn, S.ghost, { marginTop: 12 }]} accessibilityRole="button" onPress={() => setSharing({ end: won ? 'won' : tie ? 'tied' : 'lost', look: readLook(s.look), mine: sides[0].pts.map((p) => p ?? 0), theirs: sum(sides[1].pts), wins: s.games.pk, bot: !!seat.bot })}><Text style={S.ghostT}>{INVITE_TEXT[lang].share}</Text></Pressable>}
+        {sharing && <ShareSheet result={sharing} onClose={() => setSharing(null)} />}
         {gain.current.n === game.n && gain.current.xp > 0 && <View style={S.tip}><Text style={S.tipT}>+{gain.current.xp} XP</Text></View>}
         {opp?.left ? <View style={S.note}><Text style={S.noteT}>{t.pkLeft(opp.name)}</Text></View> : (<>
           {oppReady && !iAmReady && <View style={S.note}><Text style={S.noteT}>{t.pkOppAgain(opp?.name ?? '')}</Text></View>}

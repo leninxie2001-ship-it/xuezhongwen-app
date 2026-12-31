@@ -155,7 +155,7 @@
         },
         "game": {
           ".write": "auth != null && data.parent().child('host').val() === auth.uid",
-          ".validate": "newData.hasChildren(['n', 'kind', 'at']) && ((newData.child('kind').val() === 'quiz' && newData.hasChildren(['seed', 'units', 'count', 'sec', 'i', 'show'])) || (newData.child('kind').val() === 'spy' && newData.hasChildren(['order', 'round', 'phase', 'turn'])) || (newData.child('kind').val() === 'draw' && newData.hasChildren(['seed', 'lv', 'order', 'count', 'sec', 'i', 'show', 'turn'])))",
+          ".validate": "newData.hasChildren(['n', 'kind', 'at']) && (((newData.child('kind').val() === 'quiz' || newData.child('kind').val() === 'act') && newData.hasChildren(['seed', 'units', 'count', 'sec', 'i', 'show'])) || (newData.child('kind').val() === 'spy' && newData.hasChildren(['order', 'round', 'phase', 'turn'])) || (newData.child('kind').val() === 'draw' && newData.hasChildren(['seed', 'lv', 'order', 'count', 'sec', 'i', 'show', 'turn'])))",
           "n": { ".validate": "newData.isString() && newData.val().matches(/^g[0-9a-z]{1,8}$/)" },
           "kind": { ".validate": "newData.isString()" },
           "at": { ".validate": "newData.val() === now" },

@@ -7,6 +7,7 @@ import { Bear } from '../../components/Bear';
 import { Quiz } from '../../components/Quiz';
 import { WordPic } from '../../components/WordPic';
 import { hasPicture } from '../../lib/actions';
+import { useEndChime } from '../../lib/chime';
 import { UNITS } from '../../lib/data';
 import { pairItems, pairMeaning, pairParts, pairPinyin, pairsOf, pairText } from '../../lib/pairs';
 import { exMeaning, fit, lessonTypes, makeItems, meaning, say, unitTitle } from '../../lib/quiz';
@@ -18,6 +19,7 @@ export default function Lesson() {
   const u = UNITS[unit];
   const high = useWindowDimensions().height;
   const { lang, t, addXP, missed, known, finishLesson, streakNow } = useStore();
+  const chime = useEndChime();
   const [phase, setPhase] = useState<'cards' | 'quiz' | 'result'>('cards');
   const [i, setI] = useState(0);
   const [run, setRun] = useState(0);
@@ -43,6 +45,7 @@ export default function Lesson() {
           const f = finishLesson(unit, pct);
           setRes({ ok: stats.ok, gain: stats.gain + f.gain, pct, newUnlock: f.newUnlock });
           setPhase('result');
+          if (pct >= 80) chime();
         }} />
     </SafeAreaView>
   );

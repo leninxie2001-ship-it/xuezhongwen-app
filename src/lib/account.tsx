@@ -65,7 +65,7 @@ type Ctx = {
   kid: Kid | null;
   /** May meet other people: friends, PK, game rooms. */
   social: boolean;
-  /** Runs the app: may approve children. */
+  /** Runs the app: may approve children, open every lesson and wear everything. */
   admin: boolean;
   setKid: (kid: boolean) => void;
   /** Accounts used on this device before. */
@@ -116,8 +116,11 @@ export function AccountProvider({ children }: { children: React.ReactNode }) {
     setKidInfo(undefined); setAdmin(false);
     if (!uid) return;
     const { db } = connect();
-    get(ref(db, `admins/${uid}`)).then((v) => setAdmin(v.exists()), () => {});
-    return onValue(ref(db, `kids/${uid}`), (v) => setKidInfo(v.val()), () => setKidInfo(null));
+    const offs = [
+      onValue(ref(db, `admins/${uid}`), (v) => setAdmin(v.exists()), () => setAdmin(false)),
+      onValue(ref(db, `kids/${uid}`), (v) => setKidInfo(v.val()), () => setKidInfo(null)),
+    ];
+    return () => offs.forEach((off) => off());
   }, [uid]);
   const age: Age = answer === undefined || !ready || (uid && kid === undefined) ? 'loading' : (uid && kid) || answer ? 'kid' : answer === null ? 'unknown' : 'adult';
   const social = !pkConfigured || age === 'adult' || (!!uid && kid?.ok === true);

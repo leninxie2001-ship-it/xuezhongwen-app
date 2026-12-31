@@ -73,6 +73,11 @@ const DRAW = {
   </>),
   // The games of a room.
   quiz: (p: Paint) => shape('M18.5 2.5L6 18H14.5L12.5 29.5L26 13H17Z', p.gold, p.l),
+  act: (p: Paint) => (<>
+    <Rect x={3} y={12} width={26} height={16.5} rx={2.5} fill={p.blue} stroke={p.l} strokeWidth={2} />
+    <G transform="rotate(-9 4 12)"><Rect x={3} y={5.5} width={26} height={6.5} rx={1.6} fill={p.w} stroke={p.l} strokeWidth={2} />{line('M10.5 6.2L7.6 11.4M17 6.2L14.1 11.4M23.5 6.2L20.6 11.4', p.l, 2.4)}</G>
+    {shape('M13 16V24.6L20.6 20.3Z', p.gold, p.l)}
+  </>),
   spy: (p: Paint) => (<>
     {shape('M9 13.5L10.5 5.5Q11 3.5 13.5 4.5L16 5.5L18.5 4.5Q21 3.5 21.5 5.5L23 13.5Z', p.wood, p.l)}{line('M9.6 11H22.4', p.red, 2.6)}
     {line('M3 14.5Q16 18 29 14.5', p.l, 3)}

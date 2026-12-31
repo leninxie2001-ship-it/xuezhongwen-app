@@ -40,6 +40,7 @@ export type State = {
   games: Games; // games won against others
   fresh: string[]; // earned and not looked at yet, on this phone
   alarm: { time: string; on: boolean; need: number; notifId?: string };
+  quiet: boolean; // no sounds for answers on this phone
   begun: boolean; // left the start screen on this phone
   came: string; // friend code of whoever invited me, on this phone, until both have their present: see lib/invite.ts
 };
@@ -53,7 +54,7 @@ const device = deviceLang();
 const DEF: State = {
   lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'en' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, cards: {}, wrong: {},
   day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 }, prev: { k: '', xp: 0 }, shield: NO_SHIELD, duo: [], look: '', sign: '', games: NO_GAMES, got: [], fresh: [],
-  alarm: { time: '07:00', on: false, need: 3 }, begun: false, came: '',
+  alarm: { time: '07:00', on: false, need: 3 }, quiet: false, begun: false, came: '',
 };
 
 // Saves without `course` are from the old HSK 2.0 word list.
@@ -70,14 +71,14 @@ function migrate({ level, ...v }: Partial<State> & { level?: number }): State {
 // ---- progress of an account (lib/account.tsx) ----
 
 /** A new learner on this phone. The language and the alarm belong to the phone, not to the learner. */
-export const blankState = (phone: State): State => roll({ ...DEF, lang: phone.lang, alarm: phone.alarm });
+export const blankState = (phone: State): State => roll({ ...DEF, lang: phone.lang, alarm: phone.alarm, quiet: phone.quiet });
 /** The part of the state that an account keeps online. */
-export const packState = ({ lang, alarm, fresh, begun, came, ...s }: State) => JSON.stringify(s);
+export const packState = ({ lang, alarm, quiet, fresh, begun, came, ...s }: State) => JSON.stringify(s);
 /** Changes when there is something new to save. */
 export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards, s.look, s.got, s.games, s.sign, s.shield, s.duo]);
 /** Whoever has finished a lesson before is not new, so an invitation no longer counts. */
 const hasLesson = (s: Partial<State>) => Object.keys(s.best ?? {}).length > 0;
-export const unpackState = (v: string, phone: State): State => roll({ ...migrate(JSON.parse(v)), lang: phone.lang, alarm: phone.alarm, fresh: phone.fresh, begun: phone.begun, came: hasLesson(JSON.parse(v)) ? '' : phone.came });
+export const unpackState = (v: string, phone: State): State => roll({ ...migrate(JSON.parse(v)), lang: phone.lang, alarm: phone.alarm, quiet: phone.quiet, fresh: phone.fresh, begun: phone.begun, came: hasLesson(JSON.parse(v)) ? '' : phone.came });
 /** Joins the progress of this phone and of the account, when both have something new. Nothing learned is lost. */
 export function mergeState(cloud: State, phone: State): State {
   const best = { ...cloud.best };
@@ -121,7 +122,6 @@ type Ctx = {
   finishLesson: (unit: number, pct: number) => { gain: number; newUnlock: boolean };
   bestOf: (unit: number) => number | undefined;
   streakNow: () => number;
-  unlocked: (i: number) => boolean;
   learned: () => Word[];
 };
 const C = createContext<Ctx | null>(null);
@@ -185,9 +185,6 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     s, lang, t: STRINGS[lang], ready, set, addXP, missed, known, finish, finishLesson,
     streakNow: () => (s.last === today() || s.last === yday() || savable(s).length ? s.streak : 0),
     bestOf: (i) => s.best[UNITS[i].id],
-    // The first lesson of every level is open, so learners can start at their own level. Finished lessons stay
-    // open even when the one before is not done, which happens when progress came from the old word list.
-    unlocked: (i) => unitOpen(s.best, i),
     learned: () => {
       const ws = ALL.filter((w) => w.c === s.learn && s.best[UNITS[w.u].id] != null);
       return ws.length >= 8 ? ws : UNITS.filter((u) => u.c === s.learn).slice(0, 3).flatMap((u) => u.words);

@@ -3,6 +3,7 @@ import { useCallback, useState } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SocialGate } from '../../components/AgeGate';
 import { Avatar, Face } from '../../components/Avatar';
+import { TitleTag } from '../../components/TitleTag';
 import { AddFriendPanel, NamePanel, PrivacyPanel } from '../../components/FriendPanels';
 import { canPlay, Friend, useFriends } from '../../lib/friends';
 import { GOALS, isLook, LOOK_TEXT, PART_KEYS, pieceId, readLook } from '../../lib/look';
@@ -59,7 +60,7 @@ function Friends() {
                   {f?.online && <View style={st.on} />}
                 </View>
                 <View style={{ flex: 1 }}>
-                  <Text style={st.name} numberOfLines={1}>{name}</Text>
+                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}><Text style={[st.name, { flexShrink: 1 }]} numberOfLines={1}>{name}</Text><TitleTag look={f ? f.look : s.look} /></View>
                   <Text style={st.small}>{!f ? `${dayXP}/300 XP · ${t.today}` : <><Text style={f.online && { color: C.jade, fontWeight: '800' }}>{f.online ? '●' : '○'} {!f.online ? t.pkAway : f.busy ? t.pkBusy : t.pkOnline}</Text> · {t.pkWins(f.wins)}</>}</Text>
                 </View>
                 <Text style={st.name}>{xp} XP</Text>

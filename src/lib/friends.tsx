@@ -3,7 +3,7 @@ import { get, onDisconnect, onValue, ref, remove, serverTimestamp, set, update }
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { router, usePathname } from 'expo-router';
 import { AppState } from 'react-native';
-import { FIRST_LOOK } from './look';
+import { FIRST_LOOK, gain, GOALS } from './look';
 import { packUnits, ROUNDS, sharedUnits, unitCount, wordCount } from './duel';
 import { onIdTokenChanged } from 'firebase/auth';
 import { clearWins, connect, createRoom, dropMyRooms, dropOpen, forgetUser, guarded, joinRoom, loadOpen, loadWins, Me, openAuth, pkConfigured, raiseWins, roomError, Seat, sendLook, serverNow, setReady, signIn, stateOf } from './room';
@@ -14,6 +14,7 @@ import { monday, useStore } from './store';
 
 // PK friends: who is online, and invitations. Rules: server/database.rules.json.
 //   codes/{friend code} = uid      users/{uid} = profile, presence and this week's XP
+//   grants/{uid}/{title} = true    an exam title given by an admin, for example es4 (see lib/look.ts)
 //   friends/{uid}/{friend} = true  invites/{to}/{from} = { room, at }, or { party, at } for a game room
 
 /** common: words in lessons both finished. lessons: lessons the friend finished. xp: earned since Monday. */
@@ -175,6 +176,15 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     if (!uid || !ready) return;
     loadWins().then((pk) => setState((x) => (pk > x.games.pk ? { ...x, games: { ...x.games, pk } } : x)));
   }, [uid, ready]);
+
+  // Titles somebody was given. Checked again when the progress of the account comes in, which may not have them yet.
+  const [grants, setGrants] = useState<string[]>([]);
+  useEffect(() => {
+    setGrants([]);
+    if (!uid) return;
+    return onValue(ref(connect().db, `grants/${uid}`), (v) => setGrants(Object.keys(v.val() ?? {}).map((x) => `title:${x}`).filter((id) => GOALS[id])), () => {});
+  }, [uid]);
+  useEffect(() => { if (ready && grants.some((id) => !s.got.includes(id))) setState((x) => gain(x, grants)); }, [ready, grants, s.got]);
 
   // Weekly XP for the friends ranking.
   useEffect(() => {

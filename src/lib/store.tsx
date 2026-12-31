@@ -4,7 +4,7 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useR
 import { ALL, BY, Course, COURSES, UNITS, Word } from './data';
 import { Lang, STRINGS, Strings } from './i18n';
 import { moveProgress } from './migrate';
-import { earned, Games, mergeGames, NO_GAMES } from './look';
+import { earned, gain, Games, mergeGames, NO_GAMES } from './look';
 import { isMistakeKey } from './mistakes';
 import { Cards, forgotten, mergeCards, plan, remembered } from './srs';
 import { unitOpen } from './teach';
@@ -135,7 +135,7 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (!ready) return;
     const add = earned(s).filter((id) => !s.got.includes(id));
-    if (add.length) set((x) => ({ ...x, got: [...x.got, ...add], fresh: [...x.fresh, ...add] }));
+    if (add.length) set((x) => gain(x, add));
   }, [ready, s.best, s.xp, s.streak, s.cards, s.got, s.games]);
 
   const addXP = useCallback((n: number) => { const [ns, g] = withXP(ref.current, n); set(() => ns); return g; }, [set]);

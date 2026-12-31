@@ -79,7 +79,7 @@ export function Versus({ players, left, topic, onQuit, quit }: { players: Fighte
     <Animated.View style={[st.side, end && { flexDirection: 'row-reverse' }, from(end ? 1 : -1)]}>
       <View style={st.disc}><Face look={p.look} name={p.name} id={p.id} size={size} /></View>
       <View style={{ flex: 1, alignItems: end ? 'flex-end' : 'flex-start' }}>
-        <Text style={st.name} numberOfLines={1}>{p.name}</Text>
+        <Text style={[st.name, end && { textAlign: 'right' }]} numberOfLines={2}>{p.name}</Text>
         <View><TitleTag look={p.look} /></View>
         {words(p, end ? 'right' : 'left')}
       </View>

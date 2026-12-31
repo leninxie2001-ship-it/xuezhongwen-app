@@ -4,6 +4,7 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Exam } from '../components/Exam';
 import { TalkView } from '../components/TalkView';
+import { useEndChime } from '../lib/chime';
 import { Course, levelsOf, levelTitle } from '../lib/data';
 import { say } from '../lib/quiz';
 import { useStore } from '../lib/store';
@@ -16,6 +17,7 @@ export default function StageScreen() {
   const { t, lang, set, addXP, missed, finish, streakNow } = useStore();
   const c = p.c ?? 'zh', lv = Number(p.lv) || 1, k = Number(p.k) || 0, step = p.step ?? 'g';
   const stage = stagesOf(c, lv)[k];
+  const chime = useEndChime();
   const [run, setRun] = useState(0);
   const [part, setPart] = useState(0); // which grammar point or conversation
   const [asking, setAsking] = useState(step === 't' || step === 'l');
@@ -34,6 +36,7 @@ export default function StageScreen() {
     const pct = Math.round((x.ok / x.all) * 100);
     const gain = x.gain + finish(step === 'l' ? levelTestId(c, lv) : stepId(c, lv, k, step), pct);
     setEnd({ pct, gain });
+    if (pct >= PASS) chime();
   };
   const again = () => { sum.current = { ok: 0, all: 0, gain: 0 }; setPart(0); setAsking(step === 't' || step === 'l'); setEnd(null); setRun(run + 1); };
 

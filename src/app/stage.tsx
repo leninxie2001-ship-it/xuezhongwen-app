@@ -16,7 +16,7 @@ export default function StageScreen() {
   const p = useLocalSearchParams<{ c: Course; lv: string; k: string; step: Step | 'l' }>();
   const { t, lang, set, addXP, missed, finish, streakNow } = useStore();
   const c = p.c ?? 'zh', lv = Number(p.lv) || 1, k = Number(p.k) || 0, step = p.step ?? 'g';
-  const stage = stagesOf(c, lv)[k];
+  const stage = stagesOf(c, lv)[step === 'l' ? 0 : k]; // the level test belongs to no stage, and its k is one past the last
   const chime = useEndChime();
   const [run, setRun] = useState(0);
   const [part, setPart] = useState(0); // which grammar point or conversation

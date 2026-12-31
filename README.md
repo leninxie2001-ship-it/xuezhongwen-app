@@ -208,7 +208,8 @@ Before creating an account and before Friends, PK and game rooms, the app asks t
 sign-in is hidden and a parent creates the account with their own email. `kids/{uid}` then blocks everything social, in the app
 and in the database rules, until an admin sets `ok` on the "Children to approve" page (account page, admins only). Approve only
 with the signed `public/consent.html` in hand. Make someone an admin by adding `admins/{their account ID}: true` in the Firebase
-console; the ID is at the bottom of the account page. Fill in the operator and contact in both pages in `public/` first.
+console; the ID is at the bottom of the account page. Nobody can add themselves. For an admin every lesson is open and every piece for
+the bear can be worn (nothing is added to `got`), and My page has a list to open any lesson, story, test or mock exam directly (`src/app/admin.tsx`). Fill in the operator and contact in both pages in `public/` first.
 
 Google sign-in works in the browser version only. The installed app needs a native Google sign-in module first, and Apple then
 asks for an equal private option such as Sign in with Apple (guideline 4.8). The free Firebase plan allows 100 open connections.

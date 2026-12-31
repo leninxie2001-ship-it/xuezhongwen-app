@@ -27,7 +27,7 @@ const FUR: Record<Look['fur'], Fur | null> = {
   rainbow: { f: '', o: '#7A61A8', m: '#FFFFFF', e: '#FFF3DC' }, // f is a gradient, see below
 };
 const RAINBOW = ['#F58C9B', '#FFC98A', '#FFE98F', '#A5E0B5', '#9CC9EC', '#C3A8EA'];
-const BG: Record<Look['bg'], string> = { sky: '#CFE6F7', honey: '#FFE3A6', rose: '#FBD3CF', mint: '#CDEBDD', lilac: '#E3D9F5', cream: '#FFE9C9', night: '#34407A' };
+const BG: Record<Look['bg'], string> = { sky: '#CFE6F7', honey: '#FFE3A6', rose: '#FBD3CF', mint: '#CDEBDD', lilac: '#E3D9F5', cream: '#FFE9C9', night: '#34407A', meadow: '#BFE3F7', sunset: '#FFC98A' };
 const STARS = [[14, 2, 1.8], [30, -7, 1.3], [72, -9, 1.6], [-1, 24, 1.4], [99, 26, 1.8], [4, 44, 1.1], [103, 48, 1.3], [58, -11, 1.1], [92, 12, 1.2]];
 
 const Line = ({ d, c, w = 3.5 }: { d: string; c: string; w?: number }) => <Path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
@@ -160,9 +160,31 @@ const NECK: Record<Look['neck'], React.ReactNode> = {
   bronze: <Medal c="#D58A4E" edge="#8F5222" />,
   silver: <Medal c="#D5DBE3" edge="#7C8794" />,
   gold: <Medal c="#FFD34D" edge="#B9851B" />,
+  bell: (<>
+    <Line d="M24 81Q50 97 76 81" c="#E5383B" w={6} />
+    <Circle cx={50} cy={94} r={8} fill="#FFC247" stroke="#B9851B" strokeWidth={2} /><Line d="M43 92.5H57" c="#B9851B" w={2} /><Line d="M50 97V101" c="#B9851B" w={2.4} />
+  </>),
+  heart: (<>
+    <Line d="M27 80Q50 95 73 80" c="#FFC247" w={3} />
+    <Path d="M50 102Q38 94 40 88Q44 82 50 88Q56 82 60 88Q62 94 50 102Z" fill="#EE6C8A" stroke="#C94566" strokeWidth={2} strokeLinejoin="round" />
+  </>),
   rainbow: (<>
     <Path d="M57 86L62 86L66 109L61 110Z" fill="#E5383B" /><Path d="M62 86L67 85.5L71.5 108L66 109Z" fill="#FFC247" /><Path d="M67 85.5L72 84.5L77 107L71.5 108Z" fill="#4FA3E0" />
     <Line d="M22 78.5Q50 96.5 78 78.5" c="#E5383B" w={5} /><Line d="M22 82.5Q50 101 78 82.5" c="#FFC247" w={4.5} /><Line d="M23 86.5Q50 105 77 86.5" c="#4FA3E0" w={4.5} />
+  </>),
+};
+
+const SCENE: Partial<Record<Look['bg'], React.ReactNode>> = {
+  night: STARS.map(([x, y, r]) => <Dot key={x} x={x} y={y} r={r} c="#FFE98F" />),
+  meadow: (<>
+    <Dot x={92} y={4} r={9} c="#FFE98F" />
+    <Path d="M2 14Q2 7 9 8Q12 1 19 5Q27 5 26 14Z" fill="#FFFFFF" />
+    <Path d="M-12 62Q14 44 44 64Q80 40 112 58V106H-12Z" fill="#8CCB8A" /><Path d="M-12 78Q20 66 50 80Q84 64 112 76V106H-12Z" fill="#63B06B" />
+    {[[-1, 70, '#FFFFFF'], [6, 82, '#F58C9B'], [101, 70, '#F58C9B'], [95, 82, '#FFFFFF']].map(([x, y, c]) => <G key={`${x}`}><Dot x={Number(x)} y={Number(y)} r={3.4} c={`${c}`} /><Dot x={Number(x)} y={Number(y)} r={1.4} c="#FFC247" /></G>)}
+  </>),
+  sunset: (<>
+    {[-75, -50, -25, 0, 25, 50, 75].map((a) => <Path key={a} d="M50 50L43 -40H57Z" fill="#FFE3A6" transform={`rotate(${a} 50 50)`} />)}
+    <Path d="M-12 74Q50 58 112 74V106H-12Z" fill="#E98A6B" />
   </>),
 };
 
@@ -211,7 +233,7 @@ function HeadArt({ look }: { look: Look }) {
   const place = `${look.hat === 'none' ? 'translate(-7 -11) scale(1.14)' : ''} ${b.baby ? 'translate(7 14) scale(0.86)' : ''}`.trim();
   return (<>
         {look.fur === 'rainbow' && <Defs><LinearGradient id={shade} x1="0" y1="0" x2="1" y2="1">{RAINBOW.map((c, i) => <Stop key={c} offset={i / (RAINBOW.length - 1)} stopColor={c} />)}</LinearGradient></Defs>}
-        {look.bg === 'night' && STARS.map(([x, y, r]) => <Dot key={x} x={x} y={y} r={r} c="#FFE98F" />)}
+        {SCENE[look.bg]}
         <G {...(place && { transform: place })}>
           <Path d="M50 80C78 80 92 94 95 116H5C8 94 22 80 50 80Z" fill={b.f === '#FFFFFF' && !b.dark ? b.m : limb} stroke={b.o} strokeWidth={2.5} />
           {(b.baby ? [21, 79] : [25, 75]).map((x) => <G key={x}><Circle cx={x} cy={29} r={ear} fill={limb} stroke={b.dark ?? b.o} strokeWidth={2.5} /><Dot x={x} y={29} r={ear * 0.52} c={b.e} /></G>)}

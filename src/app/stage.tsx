@@ -2,6 +2,7 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { Almost, ShieldSaved } from '../components/Keep';
 import { Exam } from '../components/Exam';
 import { TalkView } from '../components/TalkView';
 import { useEndChime } from '../lib/chime';
@@ -53,6 +54,8 @@ export default function StageScreen() {
             {[[`${end.pct}%`, t.acc], [`+${end.gain}`, t.xpE], [String(streakNow()), t.streak]].map(([b, l]) => <View key={l} style={st.stat}><Text style={st.statB}>{b}</Text><Text style={{ fontSize: 13, color: C.mute }}>{l}</Text></View>)}
           </View>
           <View style={[pass ? S.tip : S.note, { alignSelf: 'stretch' }]}><Text style={pass ? S.tipT : S.noteT}>{!pass ? t.need80st : up ? t.lvPass(levelTitle(c, lv), levelTitle(c, up)) : t.stepOk}</Text></View>
+          <ShieldSaved />
+          <Almost one />
           {up > 0 && <Pressable style={[S.btn, { alignSelf: 'stretch' }]} accessibilityRole="button" onPress={() => { set((x) => ({ ...x, levels: { ...x.levels, [c]: up } })); quit(); }}><Text style={S.btnT}>{t.goLevel(levelTitle(c, up))}</Text></Pressable>}
           <View style={[S.row, { alignSelf: 'stretch' }]}>
             <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={again}><Text style={S.ghostT}>{t.retry}</Text></Pressable>

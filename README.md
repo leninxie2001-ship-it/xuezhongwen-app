@@ -263,6 +263,18 @@ Frames for opening the app during a festival have their dates in `FESTS` in `src
 Friends receive the bear as six to eight characters in `users/{uid}/look`, and other players in the same field of their room. Until the current
 `server/database.rules.json` is published, the server refuses only that field: everything else works and others see a letter.
 
+### Streak cards, the quest for two and the next piece
+
+All three are in `src/lib/keep.ts` and `src/components/Keep.tsx`. A streak card saves one missed day. It is earned with 10 PK wins in all or 5 in a row,
+never against the computer; leaving a game ends the row. Cards are used when the first lesson after the missed days is finished, and only if there
+are enough for all of those days.
+
+Quest with a friend: when two friends each earn 300 XP in the same week, both get 50 XP (outside the ranking), and pieces for the bear after 1, 3, 6
+and 10 such weeks. Each phone works this out from the weekly XP in both profiles. `users/{uid}/prev` holds the week before, so that whoever opens the
+app only after Sunday still gets the reward; it needs the current `server/database.rules.json`, and older rules refuse only that field.
+
+"Almost there" on Learn and on My page shows what is left to do for the nearest pieces.
+
 ### Sharing a result and inviting friends
 
 After a PK played to the end, "Share my result" makes a picture of 1080 × 1350 (`src/components/PkCard.tsx`, one SVG drawing) and hands it to the share

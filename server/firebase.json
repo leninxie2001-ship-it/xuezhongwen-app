@@ -56,7 +56,7 @@
           ]
         },
         {
-          "source": "/hear/zh-*/**",
+          "source": "/hear/@(zh|es)-*/**",
           "headers": [
             {
               "key": "Cache-Control",

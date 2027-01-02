@@ -65,6 +65,14 @@ e Mi hijo se ducha por la noche.|我儿子晚上洗澡。
 f ____ levanto a las seis.|Me;Te;Se|我六点起床。
 f Ana ____ ducha por la mañana.|se;me;te|安娜早上洗澡。
 o Los domingos me levanto a las diez. / Me levanto a las diez los domingos. / Me levanto los domingos a las diez.|星期天我十点起床。
+G 提问词：qué、quién、cuándo、por qué
+! 提问词放在句子开头，都带重音符号：qué（什么）、quién（谁）、cuándo（什么时候）、dónde（哪里）、cómo（怎么）、cuántos / cuántas（多少，跟着名词变）、por qué（为什么）。回答“为什么”用 porque，写成一个词，没有重音符号。问句前后都要写问号：¿…?
+e ¿Qué haces hoy?|你今天做什么？
+e ¿Cuántos hermanos tienes?|你有几个兄弟姐妹？
+e ¿Por qué estudias español? Porque me gusta.|你为什么学西班牙语？因为我喜欢。
+f ¿____ es tu cumpleaños?|Cuándo;Quién;Cuántos|你的生日是什么时候？
+f ¿____ es esa chica?|Quién;Cuándo;Por qué|那个女孩是谁？
+o ¿Cuántas hermanas tiene ella?|她有几个姐妹？
 D ¿Qué haces?（你做什么工作？）
 A ¿Dónde trabajas?|你在哪里工作？
 B Trabajo en un hospital. Soy médico.|我在医院工作，我是医生。
@@ -108,6 +116,14 @@ e Las llaves están en la mesa.|钥匙在桌子上。
 f ____ una silla en la cocina.|Hay;Está;Es|厨房里有一把椅子。
 f La llave ____ en la mesa.|está;hay;es|钥匙在桌子上。
 o El gato está en la cama. / En la cama está el gato.|猫在床上。
+G “不”和“也”：no、también、tampoco
+! “不”和“没”都是 no，放在动词前面：No trabajo hoy。回答时常说两次：No, no tengo。“也”是 también；“也不”要用 tampoco，不能说 también no。
+e No tengo hermanos.|我没有兄弟姐妹。
+e Yo también soy estudiante.|我也是学生。
+e No bebo café. Yo tampoco.|我不喝咖啡。我也不喝。
+f Ana no come carne y yo ____.|tampoco;también;no también|安娜不吃肉，我也不吃。
+f ¿Eres de China? Yo ____ soy de China.|también;tampoco;nada|你是中国人吗？我也是中国人。
+o Hoy no trabajo en casa. / No trabajo en casa hoy. / Hoy en casa no trabajo.|我今天不在家工作。
 D En el restaurante（在餐厅）
 A Buenas noches. ¿Qué quiere comer?|晚上好。您想吃什么？
 B Para mí, el pescado, por favor.|我要鱼，谢谢。
@@ -150,6 +166,14 @@ e Es demasiado caro.|太贵了。
 f ¿Cuánto ____ la bolsa?|cuesta;cuestan;costar|这个包多少钱？
 f ¿Cuánto ____ los zapatos?|cuestan;cuesta;cuestas|这双鞋多少钱？
 o El libro cuesta cinco euros.|这本书五欧元。
+G 很和很多：muy、mucho
+! “很”加形容词或副词用 muy，不变：muy grande、muy bien。“很多”加名词用 mucho，要跟着名词变：mucho café、mucha agua、muchos amigos、muchas cosas。动词后面也用 mucho，不变：Trabajo mucho。
+e La casa es muy grande.|房子很大。
+e Tengo muchos amigos.|我有很多朋友。
+e Mi padre trabaja mucho.|我爸爸工作很多。
+f El café está ____ bueno.|muy;mucho;mucha|咖啡很好喝。
+f Hoy hay ____ gente aquí.|mucha;muy;mucho|今天这里人很多。
+o Mi hermana estudia mucho en casa. / En casa mi hermana estudia mucho. / Mi hermana en casa estudia mucho.|我妹妹在家学习很多。
 D En la tienda（在商店）
 A Hola, ¿cuánto cuesta esta camisa?|你好，这件衬衫多少钱？
 B Cuesta cien euros.|一百欧元。
@@ -192,6 +216,14 @@ e La ciudad es muy grande.|这座城市很大。
 f Hoy ____ cansada.|estoy;soy;tengo|我今天累了。
 f El hotel ____ muy caro.|es;está;hay|这家酒店很贵。
 o La estación está lejos de aquí.|车站离这里很远。
+G 合成一个词：al、del
+! a + el 要写成 al，de + el 要写成 del：Voy al cine、la puerta del banco。a la、de la、a los、de los 不变。El 是名字的一部分时不合起来：Soy de El Salvador。
+e Voy al mercado.|我去市场。
+e La casa está cerca del parque.|房子在公园附近。
+e Los lunes voy a la escuela.|我星期一去学校。
+f El domingo vamos ____ cine.|al;a el;del|星期天我们去看电影。
+f El banco está al lado ____ hotel.|del;de el;al|银行在酒店旁边。
+o La farmacia está cerca del hotel. / Cerca del hotel está la farmacia.|药店在酒店附近。
 D ¿Dónde está la estación?（问路）
 A Perdón, ¿dónde está la estación?|打扰一下，车站在哪里？
 B Está cerca. En esta calle, a la derecha.|很近。就在这条街上，右边。
@@ -234,6 +266,14 @@ e Si llueve, no salgo.|如果下雨，我就不出门。
 f Este café es ____ mi padre.|para;por;con|这杯咖啡是给我爸爸的。
 f Gracias ____ tu ayuda.|por;para;con|谢谢你的帮助。
 o Voy al cine con mis amigos. / Voy con mis amigos al cine. / Con mis amigos voy al cine.|我和朋友们去看电影。
+G 多久一次：siempre、a veces、nunca
+! siempre（总是）、normalmente（平常）、muchas veces（常常）、a veces（有时候）、nunca（从来不）。nunca 放在动词前面时，不再加 no：Nunca como carne；放在后面时要加 no：No como carne nunca。“每天”是 todos los días。
+e Siempre desayuno en casa.|我总是在家吃早饭。
+e A veces como con mis amigos.|我有时候和朋友一起吃饭。
+e Nunca bebo café por la noche.|我晚上从来不喝咖啡。
+f ____ tomo café, no me gusta.|Nunca;Siempre;A veces|我从来不喝咖啡，我不喜欢。
+f Trabajo todos ____ días.|los;las;el|我每天都工作。
+o Los domingos siempre como con mis padres. / Siempre como con mis padres los domingos. / Los domingos como siempre con mis padres.|星期天我总是和父母一起吃饭。
 D ¿Vamos al parque?（去公园吗？）
 A Hoy hace muy buen tiempo.|今天天气很好。
 B Sí, hace sol. ¿Vamos al parque?|是啊，出太阳了。我们去公园吗？
@@ -360,6 +400,14 @@ e La nevera es vieja, pero la quiero.|冰箱旧了，但是我想要。
 f ¿El bolso? ____ tengo en casa.|Lo;La;Los|包？我放在家里了。
 f Me gustan estos pantalones. ____ compro.|Los;Las;Lo|我喜欢这条裤子，我买了。
 o Esta falda no la compro.|这条裙子我不买。
+G 这里、那里：aquí、ahí、allí
+! aquí 是说话人这里，ahí 是离听话人近的地方，allí 是离两个人都远的地方。它们和 este、ese、aquel 是一组：este libro de aquí、ese libro de ahí、aquel libro de allí。aquel 的其他形式：aquella、aquellos、aquellas。
+e Vivo aquí, en esta calle.|我住在这里，就在这条街上。
+e El baño está ahí, al lado de la puerta.|洗手间在那儿，门的旁边。
+e Aquella casa de allí es de mi abuela.|那边的那座房子是我奶奶的。
+f Ven, siéntate ____, a mi lado.|aquí;allí;aquel|来，坐这儿，坐我旁边。
+f ¿Ves ____ montaña de allí?|aquella;aquel;esta|你看见远处的那座山了吗？
+o El hospital está allí, cerca del parque. / Allí está el hospital, cerca del parque.|医院在那边，公园附近。
 D En la cafetería（在咖啡馆）
 A Buenas tardes. ¿Qué quieren?|下午好，你们要点什么？
 B Un bocadillo de jamón, por favor.|请来一个火腿三明治。
@@ -447,6 +495,14 @@ e A veces voy a pie.|我有时候走路去。
 f Me lavo antes ____ comer.|de;a;que|我吃饭前洗手洗脸。
 f Después de ____, leo un poco.|cenar;ceno;cena|吃完晚饭我看一会儿书。
 o Estudio después de cenar. / Después de cenar estudio.|我晚饭后学习。
+G 多好啊：¡Qué bonito!、¡Qué bien!
+! 感叹用 qué + 形容词、副词或者名词：¡Qué bonito!（真漂亮！）、¡Qué bien!（太好了！）、¡Qué calor!（真热！）。形容词跟着说的东西变：¡Qué bonita es la casa! qué 带重音符号，句子前后都写感叹号。
+e ¡Qué bonita es tu casa!|你家真漂亮！
+e ¡Qué frío hace hoy!|今天真冷！
+e ¡Qué bien hablas español!|你西班牙语说得真好！
+f ¡____ calor hace aquí!|Qué;Cómo;Muy|这里真热！
+f ¡Qué ____ son estas flores!|bonitas;bonitos;bonita|这些花真漂亮！
+o ¡Qué buena está la sopa!|汤真好喝！
 D ¿Estás bien?（你还好吗？）
 A Ana, ¿estás bien?|安娜，你还好吗？
 B No, estoy mal. Me duele la cabeza y tengo frío.|不好，我不舒服。我头疼，觉得冷。

@@ -2,6 +2,7 @@ import { router } from 'expo-router';
 import { FlatList, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Icon } from '../../components/Icon';
 import { Almost, ShieldWaits } from '../../components/Keep';
+import { ListenEntry } from '../../components/ListenEntry';
 import { MockEntry } from '../../components/MockEntry';
 import { StoryEntry } from '../../components/StoryEntry';
 import { ToneLine } from '../../components/ToneLine';
@@ -101,6 +102,7 @@ export default function Learn() {
       )}
       <Pressable style={st.place} accessibilityRole="button" onPress={() => router.push('/place')}><Text style={{ color: C.red, fontWeight: '800' }}>{t.place}</Text></Pressable>
       {c === 'zh' && lv === 1 && (tones ?? 0) >= PASS && toneEntry}
+      <ListenEntry c={c} lv={lv} />
       <StoryEntry c={c} lv={lv} />
       {Platform.OS !== 'web' && (
         <Pressable style={[st.rev, { borderColor: C.line }]} accessibilityRole="button" onPress={() => router.navigate('/speak')}>

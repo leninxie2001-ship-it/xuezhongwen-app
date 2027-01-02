@@ -78,7 +78,8 @@ const EXTRA: Record<string, string> = { 没: 'méi', 话: 'huà', 北京: 'Běij
   抽烟: 'chōuyān', 班长: 'bānzhǎng', 上海: 'Shànghǎi', 王: 'Wáng', 李: 'Lǐ', 妈: 'mā', 房: 'fáng', 袋: 'dài',
   想到: 'xiǎngdào', 想起: 'xiǎngqǐ', 用不着: 'yòngbuzháo', 为的是: 'wèi de shì', 要不然: 'yàobùrán', 不见不散: 'bújiàn-búsàn', 没日没夜: 'méirì-méiyè', 大大小小: 'dàdà-xiǎoxiǎo',
   还好: 'háihǎo', 下雪: 'xiàxuě', 天天: 'tiāntiān', 型: 'xíng', 吉他: 'jítā', 金色: 'jīnsè', 轻轻: 'qīngqīng', 西班牙语: 'Xībānyáyǔ', 国外: 'guówài', 睡着: 'shuìzháo', 早起: 'zǎoqǐ', 那天: 'nà tiān', 春节: 'Chūnjié', 中国人: 'Zhōngguórén', 不少: 'bùshǎo', 记住: 'jìzhù', 抓住: 'zhuāzhù',
-  火车站: 'huǒchēzhàn', 考上: 'kǎoshàng', 开门: 'kāimén', 出汗: 'chūhàn', 有人: 'yǒurén', 单词: 'dāncí', 想要: 'xiǎngyào', 对门: 'duìmén', 画儿: 'huàr', 白费: 'báifèi', 不停: 'bùtíng', 一路: 'yílù', 海水: 'hǎishuǐ' };
+  火车站: 'huǒchēzhàn', 考上: 'kǎoshàng', 开门: 'kāimén', 出汗: 'chūhàn', 有人: 'yǒurén', 单词: 'dāncí', 想要: 'xiǎngyào', 对门: 'duìmén', 画儿: 'huàr', 白费: 'báifèi', 不停: 'bùtíng', 一路: 'yílù', 海水: 'hǎishuǐ',
+  下车: 'xiàchē', 面馆: 'miànguǎn', 收据: 'shōujù', 咖啡店: 'kāfēidiàn', 全家: 'quánjiā', 下棋: 'xiàqí' };
 const fourthTone = (w: string) => /^[^aeiouüāáǎēéěīíǐōóǒūúǔǖǘǚ]*[aeiouü]*[àèìòùǜ]/.test(BY[w]?.p ?? EXTRA[w] ?? '');
 /** 一 before a measure word: yí or yì. */
 export const oneBefore = (next: string) => (next === '个' || fourthTone(next) ? 'yí' : 'yì');

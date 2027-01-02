@@ -37,7 +37,7 @@ export const FIRST_LOOK = packLook(readLook());
 /** Games won, and `run`: draw and guess games won in a row. */
 export type Won = 'pk' | 'quiz' | 'draw' | 'run';
 /** PKs played, and those won; a tie is half a win. Counted since matching exists, so older wins are only in `pk`. */
-export type PkRecord = { n: number; w: number; /** Matched games left in the middle and not made up for yet. */ q?: number; /** When the last ones were left. */ out?: number[] };
+export type PkRecord = { n: number; w: number; /** When the last ones were left. */ out?: number[]; /** PK points in each level, for example { es1: 120 }: see lib/match.ts. */ pts?: Record<string, number> };
 export type Games = Record<Won, number> & { seen: Partial<Record<'quiz' | 'draw', string>>; rec?: PkRecord }; // seen = the last game counted
 export const NO_GAMES: Games = { pk: 0, quiz: 0, draw: 0, run: 0, seen: {} };
 type Kind = 'lessons' | 'words' | 'streak' | 'stages' | 'levels' | 'kept' | 'mock' | 'xp' | 'tier' | 'title' | 'fest' | 'invite' | 'duo' | Won;

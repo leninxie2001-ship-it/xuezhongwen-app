@@ -1,0 +1,36 @@
+D ¿Teletrabajo u oficina?（在家上班还是去办公室？）
+A Hoy hablamos del teletrabajo con Andrés, que dirige una empresa de treinta empleados. Andrés, ¿es verdad que habéis cerrado la oficina?|今天我们和安德烈斯聊远程办公，他管理一家三十人的公司。安德烈斯，你们真的把办公室关了吗？
+B No del todo. La hemos reducido a la mitad y cada equipo viene solo dos días por semana.|没有全关。我们把面积减了一半，每个团队一周只来两天。
+A ¿Y qué os llevó a tomar esa decisión?|是什么让你们做出这个决定的？
+B Hicimos una encuesta y resultó que la gente perdía casi dos horas al día en el transporte.|我们做了调查，发现大家每天在路上花将近两个小时。
+A Supongo que todos estarían encantados.|我想大家都很高兴吧。
+B Pues no. Algunos jóvenes que viven en pisos compartidos preferían la oficina, porque en casa no tienen espacio.|并不是。有些合租的年轻人更愿意来办公室，因为家里没有地方。
+A No se me había ocurrido. ¿Y ha bajado la productividad, como temen muchos jefes?|这我倒没想到。效率像很多老板担心的那样下降了吗？
+B Al contrario, ha subido un poco. Lo que sí ha empeorado es la comunicación entre equipos.|正相反，还提高了一点。变差的是团队之间的沟通。
+A ¿Cómo lo estáis solucionando?|你们怎么解决？
+B Los miércoles comemos todos juntos y está prohibido hablar de trabajo.|每个星期三我们一起吃午饭，而且不许谈工作。
+A ¿Y funciona?|有效果吗？
+B Mejor que cualquier reunión. Las mejores ideas del año han salido de esas comidas.|比任何会议都好。今年最好的点子都是在午饭上想出来的。
+A Entonces, ¿se lo recomendarías a cualquier empresa?|那你会推荐给所有公司吗？
+B Solo si antes escuchan a su gente. Copiar lo que hacen otros sin preguntar es un error.|只有先听听员工的想法才行。不问就照搬别人的做法是错误的。
+? 办公室现在怎么样？|缩小了一半;完全关了;扩大了
+? 哪些人更愿意来办公室？|合租的年轻人;有孩子的父母;老板们
+? 什么变差了？|团队之间的沟通;工作效率;员工的心情
+? 星期三的午饭有什么规定？|不许谈工作;不许带手机;必须说出新点子
+D El vecino ruidoso（吵闹的邻居）
+A No puedo más con el vecino de arriba. Anoche volvió a poner música hasta la una.|楼上的邻居我真受不了了，昨晚又放音乐放到一点。
+B ¿Has hablado con él alguna vez?|你跟他谈过吗？
+A Le dejé una nota en el buzón hace dos semanas, pero no sirvió de nada.|两个星期前我在他信箱里留了字条，可是没用。
+B Las notas a veces sientan mal. Quizá sería mejor que subieras a hablar con él en persona.|字条有时会让人不高兴，也许你上楼当面谈更好。
+A ¿Y si se enfada? No lo conozco de nada.|要是他生气呢？我根本不认识他。
+B A mí me pasó algo parecido. Resulta que mi vecina era sorda de un oído y no se daba cuenta del volumen.|我遇到过类似的事，原来我那位邻居一只耳朵听不见，没注意到声音有多大。
+A ¿De verdad? ¿Y cómo acabó la historia?|真的？后来怎么样了？
+B Le regalé unos auriculares por Navidad y ahora me riega las plantas cuando viajo.|圣诞节我送了她一副耳机，现在我出门时她帮我浇花。
+A Ojalá el mío fuera así. De todas formas, no quiero llamar a la policía sin haberlo intentado antes.|但愿我的邻居也这样。不管怎样，我不想没试过就报警。
+B Eso es. Elige un buen momento, no cuando estés furiosa a la una de la madrugada.|对。挑个合适的时候，别在凌晨一点气冲冲的时候去。
+A El sábado por la mañana, entonces. Le llevaré unos churros.|那就星期六上午，我给他带点油条。
+B ¡Buena idea! Nadie discute con la boca llena.|好主意！嘴里塞满东西的人是不会吵架的。
+? 两个星期前他做了什么？|在信箱里留了字条;报了警;上楼谈话
+? B 的邻居为什么那么吵？|一只耳朵听不见;喜欢办聚会;在学音乐
+? A 为什么还没报警？|想先试着谈谈;害怕警察;邻居道歉了
+? 星期六 A 打算做什么？|带油条去找邻居;搬家;送耳机

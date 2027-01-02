@@ -3,22 +3,24 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Course } from '../lib/data';
 import { hush, say } from '../lib/quiz';
 import { useStore } from '../lib/store';
+import { STUDY } from '../lib/studyText';
 import { isText, pinyin, show, Talk, title, tx } from '../lib/teach';
 import { C, S } from '../lib/theme';
 
 const WHO: Record<string, 'f' | 'm'> = { A: 'f', B: 'm' }; // two voices
 
-/** A conversation: listen to it, then take the part of B. Or a text: listen and read. */
-export function TalkView({ c, talk, easy, onDone }: { c: Course; talk: Talk; /** Pinyin is on at the start. */ easy: boolean; onDone: () => void }) {
+/** A conversation: listen to it without the text, read along, then take the part of B. Or a text: listen and read. */
+export function TalkView({ c, talk, easy, open, last, onDone }: { /** The text is there from the start. */ open?: boolean; /** Another name for the button that ends it. */ last?: string; c: Course; talk: Talk; /** Pinyin is on at the start. */ easy: boolean; onDone: () => void }) {
   const { t, lang } = useStore();
   const [py, setPy] = useState(c === 'zh' && easy);
   const [tr, setTr] = useState(true);
+  const [seen, setSeen] = useState(!!open || isText(talk)); // the text is uncovered
   const [role, setRole] = useState(false);
   const [at, setAt] = useState(-1); // the line being played, or in the role play the last line on screen
   const [shown, setShown] = useState(false); // role play: B's line is uncovered
   useEffect(() => hush, []);
 
-  const lines = talk.lines, text = isText(talk);
+  const lines = talk.lines, text = isText(talk), x = STUDY[lang];
   const voice = (i: number, onDone?: () => void) => say(show(c, lines[i].s), c, { who: WHO[lines[i].who], onDone });
   const playFrom = (i: number) => { setAt(i); voice(i, () => (i + 1 < lines.length ? playFrom(i + 1) : setAt(-1))); };
   const goRole = (i: number) => { setAt(i); setShown(false); if (lines[i].who === 'A') voice(i); };
@@ -28,14 +30,16 @@ export function TalkView({ c, talk, easy, onDone }: { c: Course; talk: Talk; /**
     <ScrollView contentContainerStyle={S.pad}>
       <Text style={{ color: C.mute, fontWeight: '700' }}>{text ? t.texts : t.talks}</Text>
       <Text style={S.h2}>{title(talk.title, lang)}</Text>
-      <Text style={S.sub}>{role ? t.roleS : text ? t.textS : t.talkS}</Text>
+      <Text style={S.sub}>{role ? t.roleS : text ? t.textS : seen ? t.talkS : x.hearS}</Text>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginBottom: 14 }}>
         {!role && <Pressable style={[st.chip, st.on]} accessibilityRole="button" onPress={() => playFrom(0)}><Text style={{ fontWeight: '800', color: '#fff' }}>🔊 {t.playAll}</Text></Pressable>}
-        {c === 'zh' && <Toggle label={t.pinyin} on={py} onPress={() => setPy(!py)} />}
-        <Toggle label={t.translation} on={tr} onPress={() => setTr(!tr)} />
+        {!text && !role && <Toggle label={x.showText} on={seen} onPress={() => setSeen(!seen)} />}
+        {(seen || role) && c === 'zh' && <Toggle label={t.pinyin} on={py} onPress={() => setPy(!py)} />}
+        {(seen || role) && <Toggle label={t.translation} on={tr} onPress={() => setTr(!tr)} />}
       </View>
       {(role ? lines.slice(0, at + 1) : lines).map((l, i) => {
         const b = l.who === 'B', cover = i === at && mine;
+        if (!seen && !role) return <Pressable key={i} testID="covered" accessibilityRole="button" accessibilityLabel={x.hearLine(i + 1)} onPress={() => voice(i)} style={[st.say, b && st.b, { minWidth: '45%' }, i === at && { borderColor: C.red }]}><Text style={{ fontSize: 17, color: C.mute, letterSpacing: 2 }}>🔊 {'· '.repeat(5 + (l.s.length % 6))}</Text></Pressable>;
         return (
           <Pressable key={i} disabled={cover} accessibilityRole="button" onPress={() => voice(i)} style={[st.say, b && st.b, text && st.text, !role && i === at && { borderColor: C.red }]}>
             {cover ? <Text style={{ color: C.red, fontWeight: '800' }}>{t.yourTurn}</Text> : (<>
@@ -50,11 +54,11 @@ export function TalkView({ c, talk, easy, onDone }: { c: Course; talk: Talk; /**
     <View style={S.foot}>
       {!role ? (
         <View style={[S.row, { marginTop: 0 }]}>
-          <Pressable style={[S.btn, !text && S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => { hush(); onDone(); }}><Text style={text ? S.btnT : S.ghostT}>{t.toQs}</Text></Pressable>
-          {!text && <Pressable style={[S.btn, { flex: 1 }]} accessibilityRole="button" onPress={() => { setRole(true); goRole(0); }}><Text style={S.btnT}>{t.role}</Text></Pressable>}
+          <Pressable style={[S.btn, !text && seen && S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => { hush(); onDone(); }}><Text style={text || !seen ? S.btnT : S.ghostT}>{last ?? t.toQs}</Text></Pressable>
+          {!text && seen && <Pressable style={[S.btn, { flex: 1 }]} accessibilityRole="button" onPress={() => { setRole(true); goRole(0); }}><Text style={S.btnT}>{t.role}</Text></Pressable>}
         </View>
       ) : mine ? <Pressable style={S.btn} accessibilityRole="button" onPress={() => { setShown(true); voice(at); }}><Text style={S.btnT}>{t.showIt}</Text></Pressable>
-        : <Pressable style={S.btn} accessibilityRole="button" onPress={() => { if (at + 1 < lines.length) goRole(at + 1); else { hush(); onDone(); } }}><Text style={S.btnT}>{at + 1 < lines.length ? t.cont : t.toQs}</Text></Pressable>}
+        : <Pressable style={S.btn} accessibilityRole="button" onPress={() => { if (at + 1 < lines.length) goRole(at + 1); else { hush(); onDone(); } }}><Text style={S.btnT}>{at + 1 < lines.length ? t.cont : last ?? t.toQs}</Text></Pressable>}
     </View>
   </>);
 }

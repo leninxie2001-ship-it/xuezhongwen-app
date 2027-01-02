@@ -123,6 +123,19 @@ publish the website first. For `npx expo start --web`, run `node scripts/build-s
 "Tones and sounds" (`src/app/tones.tsx`, `src/lib/tones.ts`) comes before the first lesson of HSK 1: the four tones with their pitch as a moving line, then 24
 questions by ear about single words, pairs of tones and sounds such as zh and z. It uses the words of HSK 1 to 3, which nearly all have recordings of real people.
 
+## Long conversations
+
+HSK 1 to 6 and Spanish A1 to C1 have two longer conversations each (`content/listen/`, same format as the conversations in
+`content/teach/`). They open from Learn and hold no lesson up: listen with the text covered, answer four questions, then read along or
+take a part. The conversations inside the lessons start covered too. Check the words of a level with
+`node scripts/check-teach.mjs 4 listen`, then run `node scripts/build-content.mjs`.
+
+## Memory check
+
+Once 8 words have not been seen for a week, Review and Me offer a check of up to 20 of them, half to recognise and half to write
+(`src/lib/memory.ts`). Every word is asked once, and the two results are kept apart. They show what has stayed, which the score of a
+lesson does not. There is a new check at most once a week. The results are saved with the learner's progress only.
+
 ## Daily review
 
 Everything learned comes back after 1, 3, 7, 14, 30, 60 and then every 120 days (`src/lib/srs.ts`). A mistake, in a lesson, a game,
@@ -201,12 +214,16 @@ would need push notifications. It uses Firebase Realtime Database. Guests are si
 anonymously, so without an account (next section) reinstalling the app means a new friend code.
 
 Games > Find now needs no friend (`src/lib/match.ts`). Everyone who is looking opens a room and lists it in `match/{uid}`; the
-one who came later joins the other. The score (`pkScore`) is made of the finished words of the open course and the share of PKs won
-since matching exists. It must be within 100 points at first, 250 after 8 seconds, and after 18 seconds anyone with a finished
-lesson in common will do. While it searches, the screen says why the others who are looking do not fit (`WhyNot`). After 90 seconds without anybody it stops. Leaving a matched game in the middle is a loss and costs 30 points
-(`leftGame`), given back by a game played to the end; two within half an hour mean a pause of 3 minutes, more of them 10. A lost
+one who came later joins the other. The points (`pkScore`) must be within 100 points at first, 250 after 8 seconds, and after 18 seconds anyone with a finished
+lesson in common will do. While it searches, the screen says why the others who are looking do not fit (`WhyNot`). After 90 seconds without anybody it stops. Leaving a matched game in the middle costs 30 points
+(`leftGame`); two within half an hour mean a pause of 3 minutes, more of them 10. A lost
 connection is not leaving: the game goes on, and a closed page returns to it when the app opens again before the last question. Accounts of children cannot use it, also when a parent agreed: the
-consent form does not mention strangers. Publish `server/database.rules.json` before the app.
+consent form does not mention strangers.
+
+Each level of a course has its own PK points, shown as "Spanish A1 · 120": they start at 100, +20 for a win, +5 for a tie, −10 for a loss,
+between 0 and 999. The level is the one of the last stage with a finished lesson. Games with friends count, games with the computer do not.
+They are in `games.rec.pts` of the saved progress; PKs from before there were points are converted once, into the level open then. Each
+phone counts its own, which is fine for matching but not for a public ranking. Publish `server/database.rules.json` before the app.
 
 1. In the [Firebase console](https://console.firebase.google.com), create a project and add a **Web app** to it.
 2. Authentication > Sign-in method: turn on **Anonymous**, **Email/Password** and **Google** (it asks for a support email, which

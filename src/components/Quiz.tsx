@@ -65,7 +65,7 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
     <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
     <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={[S.pad, { flexGrow: 1, paddingBottom: 8 }]}>
       <View style={st.head}>
-        <Pressable onPress={quit} hitSlop={12} accessibilityLabel="Close"><Text style={st.x}>×</Text></Pressable>
+        <Pressable onPress={quit} hitSlop={12} accessibilityRole="button" accessibilityLabel="Close"><Text style={st.x}>×</Text></Pressable>
         <View style={[S.bar, { flex: 1 }]}><View style={[S.barFill, { width: `${(i / items.length) * 100}%` }]} /></View>
         <Text style={st.count}>{i + 1}/{items.length}</Text>
       </View>
@@ -74,12 +74,12 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
         {it.type === 'mean' && (<>
           <Text style={st.lbl}>{t.qMean}</Text>
           <Text style={[st.big, { fontSize: fit(it.w, 80) }]}>{it.w.h}</Text>
-          <Pressable style={st.spk} onPress={() => say(it.w.h, it.w.c)}><Text style={st.spkT}>🔊 {t.listen}</Text></Pressable>
+          <Pressable accessibilityRole="button" style={st.spk} onPress={() => say(it.w.h, it.w.c)}><Text style={st.spkT}>🔊 {t.listen}</Text></Pressable>
         </>)}
         {it.type === 'hanzi' && (<><Text style={st.lbl}>{t.qHanzi}</Text><Text style={st.m}>“{meaning(it.w, lang)}”</Text></>)}
         {it.type === 'listen' && (<>
           <Text style={st.lbl}>{t.qListen}</Text>
-          <Pressable style={[st.spk, { paddingVertical: 24, paddingHorizontal: 32 }]} onPress={() => say(it.w.h, it.w.c)}><Text style={[st.spkT, { fontSize: 18 }]}>🔊 {t.play}</Text></Pressable>
+          <Pressable accessibilityRole="button" style={[st.spk, { paddingVertical: 24, paddingHorizontal: 32 }]} onPress={() => say(it.w.h, it.w.c)}><Text style={[st.spkT, { fontSize: 18 }]}>🔊 {t.play}</Text></Pressable>
         </>)}
         {it.type === 'gap' && (<><Text style={st.lbl}>{t.qGap}</Text><Text style={st.m}>{gapped(it.w)}</Text><Text style={[st.lbl, { marginTop: 8 }]}>{exMeaning(it.w, lang)}</Text></>)}
         {it.type === 'pair' && (<><Text style={st.lbl}>{t.qPair}</Text><Text style={[st.m, it.w.c === 'zh' && { fontSize: 48 }]}>{pairParts(it.w.c, it.pair).map((x, k) => (k === 1 ? '____' : x)).join('')}</Text><Text style={[st.lbl, { marginTop: 8 }]}>{pairMeaning(it.pair, lang)}</Text></>)}
@@ -107,7 +107,7 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
         {it.opts.map((o, k) => {
           const state = ans == null ? '' : o.ok ? 'ok' : k === ans ? 'no' : '';
           return (
-            <Pressable key={k} onPress={() => choose(k)} disabled={ans != null}
+            <Pressable key={k} accessibilityRole="button" onPress={() => choose(k)} disabled={ans != null}
               style={[st.opt, state === 'ok' && st.ok, state === 'no' && st.no]}>
               <Text style={[st.optT, hz && st.optHz, state === 'ok' && { color: C.jade }, state === 'no' && { color: C.bad }]}>{o.l}</Text>
             </Pressable>
@@ -129,7 +129,7 @@ export function Quiz({ items: start, onAnswer, onDone, onQuit, kept }: Props) {
             {/* Only here, after the answer: the picture gives it away. */}
             <WordPic w={it.w} size={high < 700 ? 88 : 112} />
           </View>
-          <Pressable style={[S.btn, { marginTop: 12 }, good && { backgroundColor: C.jade, borderBottomColor: '#08553e' }]} onPress={next}>
+          <Pressable accessibilityRole="button" style={[S.btn, { marginTop: 12 }, good && { backgroundColor: C.jade, borderBottomColor: '#08553e' }]} onPress={next}>
             <Text style={S.btnT}>{t.cont}</Text>
           </Pressable>
         </View>

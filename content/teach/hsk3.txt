@@ -90,6 +90,15 @@ e 解决 这个 问题 需要 时间 。|Solving this problem takes time.|Resolv
 f 生病 了 就 ____ 休息 。|应该;发现;认为|When you are ill you should rest.|Si estás enfermo, deberías descansar.
 f 出国 以前 ____ 买 好 机票 。|必须;相信;或者|You must buy your ticket before going abroad.|Hay que comprar el billete antes de ir al extranjero.
 o 我们 需要 大家 的 帮助 。|We need everybody's help.|Necesitamos la ayuda de todos.
+G 刚，刚才|刚, 刚刚: just; 刚才: a moment ago|刚, 刚刚: acabar de; 刚才: hace un momento
+! 刚 (gāng) or 刚刚 before the verb: it happened only just now: 我刚到. 刚才 (gāngcái) is a time word like 昨天 and can begin the sentence: 刚才你去哪儿了？ Only 刚 can be used with a length of time: 刚来两天.
+¡ 刚 (gāng) o 刚刚 antes del verbo: acaba de ocurrir: 我刚到. 刚才 (gāngcái) es una palabra de tiempo como 昨天 y puede abrir la oración: 刚才你去哪儿了？ Solo 刚 puede ir con una duración: 刚来两天.
+e 我 刚 下班 ， 还 没 吃 饭 。|I've just finished work and haven't eaten yet.|Acabo de salir del trabajo y aún no he comido.
+e 刚才 有人 找 你 。|Somebody was looking for you a moment ago.|Hace un momento te buscaba alguien.
+e 电影 刚刚 开始 。|The film has only just begun.|La película acaba de empezar.
+f 他 ____ 来 两 天 ， 谁 都 不 认识 。|刚;刚才;一直|He only came two days ago and doesn't know anybody.|Lleva aquí solo dos días y no conoce a nadie.
+f ____ 的 电话 是 谁 打 来 的 ？|刚才;刚;已经|Who was that on the phone just now?|¿Quién ha llamado hace un momento?
+o 我 刚才 在 楼 下 看见 他 了 。 / 刚才 我 在 楼 下 看见 他 了 。|I saw him downstairs a moment ago.|Lo he visto abajo hace un momento.
 D 假期去哪儿？|Where to go on holiday|¿Adónde ir de vacaciones?
 A 新年 放假 ， 你 决定 去 哪儿 了 吗 ？|Have you decided where to go for the New Year holiday?|¿Ya decidiste adónde ir en las vacaciones de Año Nuevo?
 B 还 没 决定 。 我 想 去 南方 或者 去 外国 。|Not yet. I'd like to go to the south or abroad.|Todavía no. Quiero ir al sur o al extranjero.
@@ -145,6 +154,15 @@ e 路 不 远 ， 十 分钟 走 得 到 。|It's not far, you can walk there in
 f 字 太 小 了 ， 我 看 ____ 见 。|不;没 有;别|The characters are too small, I can't see them.|Las letras son muy pequeñas, no las veo.
 f 你 今天 做 ____ 完 吗 ？|得;了;着|Can you finish it today?|¿Puedes terminarlo hoy?
 o 我 听 得 懂 他 说 的 话 。|I can understand what he says.|Entiendo lo que dice.
+G 关于 …|关于: about|关于: sobre
+! 关于 (guānyú) names what something is about. It comes at the start of the sentence, or with 的 before a noun: 关于中国的书 = a book about China.
+¡ 关于 (guānyú) dice de qué trata algo. Va al comienzo de la oración, o con 的 delante de un nombre: 关于中国的书 = un libro sobre China.
+e 我 在 看 一 本 关于 中国 历史 的 书 。|I'm reading a book about Chinese history.|Estoy leyendo un libro sobre la historia de China.
+e 关于 这 个 问题 ， 我们 明天 再 说 。|As for this question, let's talk tomorrow.|Sobre esta cuestión hablamos mañana.
+e 他 讲 了 一 个 关于 熊猫 的 故事 。|He told a story about a panda.|Contó un cuento sobre un panda.
+f 这 是 一 个 ____ 动物 的 节目 。|关于;为了;除了|This is a programme about animals.|Es un programa sobre animales.
+f ____ 考试 时间 ， 请 看 网站 。|关于;因为;如果|About the time of the exam, please see the website.|Sobre la hora del examen, consulten la página web.
+o 我 想 听 关于 你 家 的 故事 。|I want to hear stories about your family.|Quiero oír historias sobre tu familia.
 D 问路|Asking the way|Preguntar el camino
 A 请问 ， 去 高铁 站 怎么 走 ？|Excuse me, how do I get to the high-speed railway station?|Disculpe, ¿cómo llego a la estación de alta velocidad?
 B 一直 往 前 走 ， 到 红绿灯 往 右 走 。|Go straight ahead and turn right at the traffic lights.|Siga todo recto y en el semáforo vaya a la derecha.
@@ -200,6 +218,15 @@ e 她 总是 第 一 个 到 教室 。|She is always the first in the classroom
 f 找 了 半 天 ， 我 ____ 找 到 了 手机 。|终于;总是;以为|After looking for ages I found my phone at last.|Después de buscar mucho, por fin encontré el teléfono.
 f 刚才 天气 很 好 ， 现在 ____ 下雨 了 。|突然;总是;终于|The weather was fine just now, and suddenly it's raining.|Hace un momento hacía buen tiempo y de repente llueve.
 o 我 终于 明白 你 的 意思 了 。|I understand what you mean at last.|Por fin entiendo lo que quieres decir.
+G 对 … 来说|对 … 来说, 一般来说: for …; generally|对 … 来说, 一般来说: para …; por lo general
+! 对 (duì) + person + 来说 (láishuō): from that person's point of view. 一般来说 (yìbān lái shuō) = generally speaking, at the start of the sentence.
+¡ 对 (duì) + persona + 来说 (láishuō): desde el punto de vista de esa persona. 一般来说 (yìbān lái shuō) = por lo general, al comienzo de la oración.
+e 对 我 来说 ， 汉字 最 难 。|For me, characters are the hardest.|Para mí, los caracteres son lo más difícil.
+e 一般来说 ， 我 七 点 下班 。|Generally I finish work at seven.|Por lo general salgo del trabajo a las siete.
+e 这 件 事 对 他 来说 很 重要 。|This is very important to him.|Esto es muy importante para él.
+f 对 孩子 ____ ， 玩 也 是 学习 。|来说;开始;以后|For children, playing is learning too.|Para los niños, jugar también es aprender.
+f ____ ， 夏天 的 水果 比较 便宜 。|一般来说;一共;一边|Generally, fruit is cheaper in summer.|Por lo general, la fruta es más barata en verano.
+o 对 老人 来说 健康 最 重要 。 / 健康 对 老人 来说 最 重要 。|For old people, health matters most.|Para los mayores, la salud es lo más importante.
 D 谁拿了我的相机？|Who took my camera?|¿Quién se llevó mi cámara?
 A 你 看见 我 的 相机 了 吗 ？ 我 把 它 放 在 箱子 里 了 。|Have you seen my camera? I put it in the box.|¿Has visto mi cámara? La puse en la caja.
 B 是 不 是 被 弟弟 拿 走 了 ？ 他 今天 去 动物园 。|Maybe your brother took it? He's at the zoo today.|¿No se la habrá llevado tu hermano? Hoy fue al zoo.
@@ -255,6 +282,15 @@ e 外语 课 特别 有意思 。|The foreign language class is especially inter
 f 学校 附近 ____ 没有 商店 。|几乎;认真;主要|There are hardly any shops near the school.|Cerca de la escuela casi no hay tiendas.
 f 他 ____ 到 中国 ， 还 不 会 说 汉语 。|刚;几乎;特别|He has just arrived in China and can't speak Chinese yet.|Acaba de llegar a China y todavía no habla chino.
 o 这些 题 我 几乎 都 会 做 。|I can do almost all of these questions.|Sé hacer casi todos estos ejercicios.
+G 从 … 起|从 … 起, 从 … 开始: from … on|从 … 起, 从 … 开始: a partir de
+! 从 (cóng) + time + 起 (qǐ) or 开始 (kāishǐ): the point from which something is true. 从今天起 = from today on.
+¡ 从 (cóng) + tiempo + 起 (qǐ) o 开始 (kāishǐ): el momento desde el que algo vale. 从今天起 = a partir de hoy.
+e 从 今天 起 ， 我 每 天 跑步 。|From today on I'm going to run every day.|A partir de hoy voy a correr todos los días.
+e 从 下 个 月 开始 ， 图书馆 晚上 也 开 。|From next month the library will be open in the evening too.|A partir del mes que viene la biblioteca abre también por la noche.
+e 从 三 年级 起 ， 我们 有 英语 课 。|From third grade on we have English lessons.|Desde tercero tenemos clase de inglés.
+f 从 明天 ____ ， 我 不 喝 咖啡 了 。|起;到;后|From tomorrow on I won't drink coffee any more.|A partir de mañana ya no bebo café.
+f ____ 八 月 开始 ， 票 更 贵 了 。|从;到;离|Since August tickets have been more expensive.|Desde agosto las entradas son más caras.
+o 从 现在 起 我们 说 中文 。 / 我们 从 现在 起 说 中文 。|From now on we speak Chinese.|A partir de ahora hablamos chino.
 D 新同学|A new classmate|Una compañera nueva
 A 你好 ， 我 是 刚 来 的 留学生 ， 我 叫 安娜 。|Hello, I'm Anna, an international student. I've just arrived.|Hola, soy Ana, estudiante extranjera. Acabo de llegar.
 B 欢迎 你 ！ 你 觉得 我们 学校 怎么样 ？|Welcome! What do you think of our school?|¡Bienvenida! ¿Qué te parece nuestra escuela?
@@ -309,6 +345,15 @@ e 球场 上 一 个 人 都 没有 。|There isn't a single person on the field
 f 这 双 鞋 一点儿 ____ 不 贵 。|也;才;就|These shoes are not expensive at all.|Estos zapatos no son nada caros.
 f 我 一 个 字 ____ 写 。|也 没;没 也;还 是|I haven't written a single character.|No he escrito ni un carácter.
 o 这个 菜 一点儿 也 不 好吃 。|This dish isn't tasty at all.|Este plato no está nada rico.
+G 个个，张张，天天|个个, 张张, 天天: every single one|个个, 张张, 天天: todos y cada uno
+! Say a measure word twice and it means every one: 个个 (gègè) every person or thing, 张张 every sheet, 天天 (tiāntiān) every day. 都 often follows.
+¡ Un clasificador repetido significa todos y cada uno: 个个 (gègè) cada persona o cosa, 张张 cada hoja, 天天 (tiāntiān) cada día. A menudo le sigue 都.
+e 他 的 孩子 个个 都 很 高 。|His children are all tall, every one of them.|Sus hijos son todos altos, uno por uno.
+e 爷爷 天天 去 公园 。|Grandpa goes to the park every day.|El abuelo va al parque todos los días.
+e 这些 照片 张张 都 漂亮 。|Every one of these photos is beautiful.|Estas fotos son bonitas todas y cada una.
+f 班 里 的 学生 ____ 都 努力 。|个个;一 个;几 个|Every student in the class works hard.|Todos y cada uno de los alumnos se esfuerzan.
+f 你 怎么 ____ 迟到 ？|天天;一 天;两 天|How come you're late every single day?|¿Cómo es que llegas tarde todos los días?
+o 她 天天 都 在 图书馆 学习 。|She studies in the library every day.|Estudia en la biblioteca todos los días.
 D 去跑步吧|Let's go running|Vamos a correr
 A 你 周末 有 什么 打算 ？|What are your plans for the weekend?|¿Qué planes tienes para el fin de semana?
 B 在 家 睡觉 。 我 最近 又 累 又 忙 。|Sleeping at home. I've been tired and busy lately.|Dormir en casa. Últimamente estoy cansado y ocupado.
@@ -363,6 +408,15 @@ e 大家 对 这个 成绩 很 满意 。|Everybody is satisfied with this resul
 f 多 喝 水 ____ 身体 好 。|对;向;从|Drinking a lot of water is good for your health.|Beber mucha agua es bueno para la salud.
 f 你 ____ 前 走 五 分钟 就 到 了 。|向;对;给|Walk straight ahead for five minutes and you're there.|Camina cinco minutos hacia adelante y llegas.
 o 这个 经理 对 同事 们 很 好 。|This manager is good to his colleagues.|Este gerente es bueno con sus compañeros.
+G 根据 … ，看来 …|根据: according to; 看来: it seems|根据: según; 看来: parece que
+! 根据 (gēnjù) + source: on the basis of: 根据天气预报. 看来 (kànlái) = it looks as if: a conclusion drawn from what one sees, at the start of the sentence or after the topic.
+¡ 根据 (gēnjù) + fuente: según, a partir de: 根据天气预报. 看来 (kànlái) = parece que: una conclusión sacada de lo que se ve, al comienzo de la oración o tras el tema.
+e 根据 学校 的 要求 ， 我们 要 穿 校服 。|According to the school's rules, we have to wear a uniform.|Según las normas de la escuela, tenemos que llevar uniforme.
+e 天 这么 阴 ， 看来 要 下雨 了 。|The sky is so grey, it looks like rain.|El cielo está muy gris, parece que va a llover.
+e 灯 没 开 ， 看来 他 不 在 家 。|The light isn't on, so it seems he's not at home.|La luz está apagada; parece que no está en casa.
+f ____ 他 的 介绍 ， 我 找 到 了 那 家 店 。|根据;看来;关于|Following his description, I found the shop.|Siguiendo sus indicaciones, encontré la tienda.
+f 他 没 接 电话 ， ____ 还 在 开会 。|看来;根据;关于|He isn't answering; it seems he's still in the meeting.|No contesta; parece que sigue en la reunión.
+o 看来 今天 他 不 来 了 。 / 看来 他 今天 不 来 了 。 / 今天 看来 他 不 来 了 。 / 他 今天 看来 不 来 了 。|It seems he isn't coming today.|Parece que hoy ya no viene.
 D 公园里的老人|The old man in the park|El señor del parque
 A 你 看 ， 骑 自行车 的 那 位 老人 是 谁 ？|Look, who is that old man on the bicycle?|Mira, ¿quién es ese señor mayor de la bicicleta?
 B 你 不 认识 他 吗 ？ 他 是 个 有名 的 画家 。|Don't you know him? He's a famous painter.|¿No lo conoces? Es un pintor famoso.
@@ -418,6 +472,15 @@ e 说 下去 ， 我 在 听 。|Go on, I'm listening.|Sigue hablando, te escuch
 f 他 说 的 话 ， 我 都 记 ____ 了 。|下来;下去;上去|I've written down everything he said.|Apunté todo lo que dijo.
 f 虽然 很 难 ， 但是 我 要 学 ____ 。|下去;出来;过来|Although it's hard, I want to go on studying.|Aunque es difícil, quiero seguir estudiando.
 o 天气 慢 慢 冷 下来 了 。|The weather is slowly getting colder.|El tiempo se va enfriando poco a poco.
+G 到处，别的|到处: everywhere; 别的, 其他: other|到处: por todas partes; 别的, 其他: otro
+! 到处 (dàochù) = everywhere, before the verb, often with 都 or 是: 到处都是人. 别的 (biéde) and 其他 (qítā) = other, others: 还要别的吗？ 其他 is a little more formal and can take a number: 其他两个.
+¡ 到处 (dàochù) = por todas partes, antes del verbo, a menudo con 都 o 是: 到处都是人. 别的 (biéde) y 其他 (qítā) = otro, otros: 还要别的吗？ 其他 es algo más formal y admite un número: 其他两个.
+e 周末 公园 里 到处 都 是 人 。|At the weekend there are people everywhere in the park.|El fin de semana hay gente por todo el parque.
+e 您 还 要 别的 吗 ？|Would you like anything else?|¿Desea algo más?
+e 只有 我 会 做饭 ， 其他 人 都 不 会 。|Only I can cook, the others can't.|Solo yo sé cocinar, los demás no.
+f 我 ____ 找 你 ， 你 在 哪儿 ？|到处;其他;别的|I've been looking for you everywhere, where are you?|Te he buscado por todas partes, ¿dónde estás?
+f 这 件 太 大 了 ， 有 ____ 吗 ？|别的;到处;别人|This one is too big, do you have another?|Esta es demasiado grande, ¿tiene otra?
+o 城市 里 到处 都 是 自行车 。|There are bicycles everywhere in the city.|Hay bicicletas por toda la ciudad.
 D 冰箱里什么都没有|The fridge is empty|La nevera está vacía
 A 我 饿 了 ， 冰箱 里 有 什么 ？|I'm hungry. What's in the fridge?|Tengo hambre. ¿Qué hay en la nevera?
 B 什么 都 没有 。 你 怎么 不 去 买 菜 ？|Nothing at all. Why didn't you go shopping?|No hay nada. ¿Por qué no fuiste a la compra?
@@ -473,6 +536,15 @@ e 走 以前 告诉 我 一 声 。|Let me know before you leave.|Avísame antes
 f 请 你 再 说 一 ____ 。|遍;个;页|Please say it once more.|Dilo otra vez, por favor.
 f 我 去 过 两 ____ 上海 。|次;口;声|I've been to Shanghai twice.|He ido a Shanghái dos veces.
 o 请 把 句子 读 两 遍 。|Please read the sentence twice.|Lee la frase dos veces, por favor.
+G 不一会儿，不久|不一会儿, 不久: a little later|不一会儿, 不久: al poco rato
+! 不一会儿 (bù yíhuìr) = within minutes. 不久 (bùjiǔ) = before long, days or months: 来中国不久. Both stand before the second part, which often has 就.
+¡ 不一会儿 (bù yíhuìr) = en unos minutos. 不久 (bùjiǔ) = al poco tiempo, días o meses: 来中国不久. Ambos van antes de la segunda parte, que suele llevar 就.
+e 不 一会儿 ， 菜 就 做 好 了 。|In no time the food was ready.|En un momento la comida estuvo lista.
+e 他 来 中国 不久 就 会 说 中文 了 。|He could speak Chinese not long after coming to China.|Al poco tiempo de llegar a China ya hablaba chino.
+e 孩子 哭 了 ， 不 一会儿 又 笑 了 。|The child cried, and a moment later laughed again.|El niño lloró y al poco rato volvió a reír.
+f 雨 很 大 ， 可是 ____ 就 小 了 。|不 一会儿;一直;已经|It rained hard, but a little later it eased off.|Llovía mucho, pero al poco rato amainó.
+f 结婚 ____ ， 他们 就 搬家 了 。|不久;多 久;一直|Not long after the wedding they moved.|Al poco de casarse, se mudaron.
+o 不 一会儿 客人 就 到 了 。 / 客人 不 一会儿 就 到 了 。|A little later the guests arrived.|Al poco rato llegaron los invitados.
 D 学做中国菜|Learning to cook|Aprender a cocinar
 A 听说 你 在 学 做 中国 菜 ？|I hear you're learning to cook Chinese food?|¿Es verdad que estás aprendiendo a cocinar comida china?
 B 对 ， 我 对 做饭 很 感兴趣 。 可是 我 做 的 菜 谁 都 不 想 吃 。|Yes, I'm very interested in cooking. But nobody wants to eat my food.|Sí, me interesa mucho la cocina. Pero nadie quiere comer lo que hago.

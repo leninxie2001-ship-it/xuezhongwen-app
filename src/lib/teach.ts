@@ -72,14 +72,31 @@ export const show = (c: Course, s: string) => (c === 'zh' ? s.replace(/ /g, '') 
 const MARKS: Record<string, string> = { '。': '.', '，': ',', '？': '?', '！': '!', '、': ',', '：': ':', '…': '…', '……': '…', '；': ';' };
 const NAMES: Record<string, string> = { 大卫: 'Dàwèi', 安娜: 'Ānnà', 李明: 'Lǐ Míng', 小王: 'Xiǎo Wáng', 小李: 'Xiǎo Lǐ' };
 /** Words the lessons use that the syllabus does not list by themselves. */
-const EXTRA: Record<string, string> = { 没: 'méi', 话: 'huà', 北京: 'Běijīng', 英语: 'Yīngyǔ', 小猫: 'xiǎomāo', 小狗: 'xiǎogǒu', 您好: 'nín hǎo',
+const EXTRA: Record<string, string> = { 什么的: 'shénme de', 泳: 'yǒng', 觉: 'jiào', 唱歌: 'chànggē', 熊猫: 'xióngmāo', 个个: 'gègè', 张张: 'zhāngzhāng', 校服: 'xiàofú', 问问: 'wènwen', 听听: 'tīngting', 想想: 'xiǎngxiang', 有的是: 'yǒudeshì', 就是了: 'jiùshì le', 也就是说: 'yě jiùshì shuō', 半价: 'bànjià', 不多不少: 'bù duō bù shǎo', 河边: 'hébiān', 海边: 'hǎibiān', 真有你的: 'zhēn yǒu nǐ de', 度过: 'dùguò',
+  没: 'méi', 话: 'huà', 北京: 'Běijīng', 英语: 'Yīngyǔ', 小猫: 'xiǎomāo', 小狗: 'xiǎogǒu', 您好: 'nín hǎo',
   瓶: 'píng', 杯: 'bēi', 盒: 'hé', 人们: 'rénmen', 年轻人: 'niánqīngrén', 来说: 'láishuō', 长大: 'zhǎngdà', 还给: 'huángěi', 分之: 'fēn zhī', 百分之: 'bǎi fēn zhī',
   来不了: 'lái bùliǎo', 去不了: 'qù bùliǎo', 吃不了: 'chī bùliǎo', 拿不了: 'ná bùliǎo', 受得了: 'shòu déliǎo', 走过: 'zǒuguò', 回到: 'huídào', 想家: 'xiǎng jiā', 钱包: 'qiánbāo',
   抽烟: 'chōuyān', 班长: 'bānzhǎng', 上海: 'Shànghǎi', 王: 'Wáng', 李: 'Lǐ', 妈: 'mā', 房: 'fáng', 袋: 'dài',
   想到: 'xiǎngdào', 想起: 'xiǎngqǐ', 用不着: 'yòngbuzháo', 为的是: 'wèi de shì', 要不然: 'yàobùrán', 不见不散: 'bújiàn-búsàn', 没日没夜: 'méirì-méiyè', 大大小小: 'dàdà-xiǎoxiǎo',
   还好: 'háihǎo', 下雪: 'xiàxuě', 天天: 'tiāntiān', 型: 'xíng', 吉他: 'jítā', 金色: 'jīnsè', 轻轻: 'qīngqīng', 西班牙语: 'Xībānyáyǔ', 国外: 'guówài', 睡着: 'shuìzháo', 早起: 'zǎoqǐ', 那天: 'nà tiān', 春节: 'Chūnjié', 中国人: 'Zhōngguórén', 不少: 'bùshǎo', 记住: 'jìzhù', 抓住: 'zhuāzhù',
   火车站: 'huǒchēzhàn', 考上: 'kǎoshàng', 开门: 'kāimén', 出汗: 'chūhàn', 有人: 'yǒurén', 单词: 'dāncí', 想要: 'xiǎngyào', 对门: 'duìmén', 画儿: 'huàr', 白费: 'báifèi', 不停: 'bùtíng', 一路: 'yílù', 海水: 'hǎishuǐ',
-  下车: 'xiàchē', 面馆: 'miànguǎn', 收据: 'shōujù', 咖啡店: 'kāfēidiàn', 全家: 'quánjiā', 下棋: 'xiàqí' };
+  整天: 'zhěngtiān', 点儿: 'diǎnr', 剩下: 'shèngxià', 假话: 'jiǎhuà', 巷子: 'xiàngzi', 受冻: 'shòudòng', 享福: 'xiǎngfú', 摇头: 'yáotóu', 早就: 'zǎojiù', 亲兄弟: 'qīnxiōngdì', 相亲: 'xiāngqīn', 哈哈: 'hāhā', 好意思: 'hǎoyìsi', 假若: 'jiǎruò',
+  倒流: 'dàoliú', 纵使: 'zòngshǐ', 相隔: 'xiānggé', 问好: 'wènhǎo', 大海: 'dàhǎi', 互不: 'hùbù', 以防: 'yǐfáng', 吵醒: 'chǎoxǐng', 爬山: 'páshān', 手电筒: 'shǒudiàntǒng', 下山: 'xiàshān', 过夜: 'guòyè', 干什么: 'gàn shénme', 骑车: 'qíchē',
+  一来: 'yīlái', 二来: 'èrlái', 省钱: 'shěngqián', 一则: 'yīzé', 二则: 'èrzé', 慢递: 'màndì', 收信人: 'shōuxìnrén', 开店: 'kāidiàn', 性子: 'xìngzi', 敲门: 'qiāomén', 不善: 'búshàn', 小镇: 'xiǎozhèn', 本次: 'běncì', 大雨: 'dàyǔ',
+  今晚: 'jīnwǎn', 停电: 'tíngdiàn', 一下子: 'yíxiàzi', 下楼: 'xiàlóu', 二胡: 'èrhú', 叹: 'tàn', 纸条: 'zhǐtiáo', 下次: 'xiàcì', 出错: 'chūcuò', 普通人: 'pǔtōngrén', 天色: 'tiānsè', 住下: 'zhùxià', 外国人: 'wàiguórén', 不用说: 'búyòng shuō',
+  买房: 'mǎifáng', 下周: 'xiàzhōu', 轮到: 'lúndào', 忘词: 'wàngcí', 说错: 'shuōcuò', 没人: 'méirén', 笑声: 'xiàoshēng', 起见: 'qǐjiàn', 而言: 'éryán', 订票: 'dìngpiào', 全场: 'quánchǎng', 起立: 'qǐlì', 流浪猫: 'liúlàngmāo', 绝育: 'juéyù',
+  喂食: 'wèishí', 聊天: 'liáotiān', 下水: 'xiàshuǐ', 不可: 'bùkě', 任凭: 'rènpíng', 非学: 'fēixué', 付款: 'fùkuǎn', 好坏: 'hǎohuài', 凡: 'fán', 年满: 'niánmǎn', 展品: 'zhǎnpǐn', 考场: 'kǎochǎng', 馆: 'guǎn', 馆长: 'guǎnzhǎng',
+  而是: 'érshì', 伤人: 'shāngrén', 小事: 'xiǎoshì', 面馆: 'miànguǎn', 犯不着: 'fànbuzháo', 犯得着: 'fàndezháo', 了不得: 'liǎobude', 电影票: 'diànyǐngpiào', 何不: 'hébù', 画画: 'huàhuà', 何尝: 'hécháng', 哥: 'gē', 数学题: 'shùxuétí', 昨晚: 'zuówǎn',
+  打哈欠: 'dǎ hāqian', 火车票: 'huǒchēpiào', 窗外: 'chuāngwài', 上车: 'shàngchē', 眼熟: 'yǎnshú', 下车: 'xiàchē', 星空: 'xīngkōng', 好香: 'hǎoxiāng', 绝不: 'juébù', 路灯: 'lùdēng', 上街: 'shàngjiē', 电灯: 'diàndēng', 带来: 'dàilái', 留给: 'liúgěi',
+  点灯: 'diǎndēng', 守时: 'shǒushí', 做事: 'zuòshì', 周六: 'zhōuliù', 邀请函: 'yāoqǐnghán', 地铁站: 'dìtiězhàn', 远处: 'yuǎnchù', 传来: 'chuánlái', 婚: 'hūn', 海浪: 'hǎilàng', 研究员: 'yánjiūyuán', 忍不住: 'rěnbuzhù', 颇为: 'pōwéi', 有空: 'yǒukòng', 中秋: 'Zhōngqiū',
+  爸: 'bà', 可不: 'kěbù', 玩笑: 'wánxiào', 随口: 'suíkǒu', 摄影师: 'shèyǐngshī', 点点头: 'diǎndiǎn tóu', 不该: 'bùgāi', 小偷: 'xiǎotōu', 趁热: 'chènrè', 夺得: 'duóde', 成名: 'chéngmíng', 街角: 'jiējiǎo', 店主: 'diànzhǔ', 室内: 'shìnèi',
+  加薪: 'jiāxīn', 趁着: 'chènzhe', 当着: 'dāngzhe', 沿着: 'yánzhe', 可信: 'kěxìn', 全国: 'quánguó', 也罢: 'yěbà', 刮风: 'guāfēng', 村子: 'cūnzi', 邻村: 'líncūn', 忽明忽暗: 'hūmíng-hū’àn', 半推半就: 'bàntuī-bànjiù', 忽高忽低: 'hūgāo-hūdī', 时快时慢: 'shíkuài-shímàn',
+  爱理不理: 'àilǐ-bùlǐ', 连说带笑: 'liánshuō-dàixiào', 鹦鹉: 'yīngwǔ', 换句话说: 'huàn jù huà shuō', 综上所述: 'zōngshàng suǒshù', 反过来说: 'fǎn guòlái shuō', 一般来说: 'yìbān lái shuō', 退一步说: 'tuì yí bù shuō', 话又说回来: 'huà yòu shuō huílái', 不瞒你说: 'bù mán nǐ shuō', 老实说: 'lǎoshi shuō', 说真的: 'shuō zhēnde', 讲讲: 'jiǎngjiang', 台下: 'táixià',
+  胆子: 'dǎnzi', 可不是嘛: 'kě búshì ma', 真是的: 'zhēnshi de', 这不: 'zhè bù', 关灯: 'guāndēng', 别提: 'biétí', 送饭: 'sòng fàn', 动不动就: 'dòngbudòng jiù', 发脾气: 'fā píqi', 死机: 'sǐjī', 好不容易: 'hǎobù róngyì', 何至于: 'hé zhìyú', 谈何容易: 'tánhéróngyì', 甚至于: 'shènzhìyú',
+  刷牙: 'shuāyá', 莫过于: 'mòguòyú', 珠穆朗玛峰: 'Zhūmùlǎngmǎ Fēng', 仅次于: 'jǐncìyú', 相当于: 'xiāngdāngyú', 桂林: 'Guìlín', 鸡蛋面: 'jīdànmiàn', 小岛: 'xiǎodǎo', 躲雨: 'duǒyǔ', 视: 'shì', 异: 'yì', 之余: 'zhīyú', 致以: 'zhìyǐ', 谨: 'jǐn',
+  值此: 'zhícǐ', 看在: 'kàn zài', 份上: 'fènshang', 雨天: 'yǔtiān', 等车: 'děngchē', 滑倒: 'huádào', 黑猫: 'hēimāo', 重谢: 'zhòngxiè', 观: 'guān', 放下: 'fàngxià', 消防员: 'xiāofángyuán', 走近: 'zǒujìn', 慢慢: 'mànmàn', 展厅: 'zhǎntīng',
+  吸烟: 'xīyān', 坏事: 'huàishì', 数数: 'shǔshu', 屋里: 'wūli', 全校: 'quánxiào', 系好: 'jìhǎo',
+  收据: 'shōujù', 咖啡店: 'kāfēidiàn', 全家: 'quánjiā', 下棋: 'xiàqí' };
 const fourthTone = (w: string) => /^[^aeiouüāáǎēéěīíǐōóǒūúǔǖǘǚ]*[aeiouü]*[àèìòùǜ]/.test(BY[w]?.p ?? EXTRA[w] ?? '');
 /** 一 before a measure word: yí or yì. */
 export const oneBefore = (next: string) => (next === '个' || fourthTone(next) ? 'yí' : 'yì');

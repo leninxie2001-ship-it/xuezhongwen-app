@@ -7,7 +7,8 @@ export type Take = { uri: string; /** 16 kHz mono; only in browsers. */ pcm?: Fl
 export type Mic = {
   on: boolean;
   /** False when it was cancelled meanwhile. Throws an error named NotAllowedError without permission. */
-  start: () => Promise<boolean>;
+  /** long: for answers of some minutes. It only stops when it is told to, and the recordings are kept until the screen closes. */
+  start: (long?: boolean) => Promise<boolean>;
   stop: () => Promise<Take | null>;
   cancel: () => void;
 };

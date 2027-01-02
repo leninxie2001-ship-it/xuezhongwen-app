@@ -76,6 +76,10 @@ exam; its texts are often shorter here, and the A1 English exam is only modelled
 after editing. The emoji in the files (and in the stories) are shown as drawings from Microsoft's Fluent Emoji (MIT), or our own from
 `content/pics/` where the file has `:name:`: `scripts/build-pics.mjs` writes them to `src/lib/pics.ts`. Listening texts are read aloud as described under Recordings. Learners rate their own texts and spoken answers next to an example.
 
+HSK 3 to 6 also have speaking tests (`src/app/speaking.tsx`), two per level in `content/mock/speakN.txt`; run `node scripts/build-speak.mjs` and
+`node scripts/build-pics.mjs` after editing. Parts, numbers and times are those of the sample tests of 2026, as four guides describe them alike; the official page could not
+be opened from here. Answers are recorded on the device only. The app checks the repeated sentences of HSK 3; for free answers learners tick what they did, and no official score is claimed.
+
 ## Stages: grammar, conversations, texts and tests
 
 A level can have stages: some word lessons, then grammar, one or two conversations or texts and a test. 80% opens the next step,

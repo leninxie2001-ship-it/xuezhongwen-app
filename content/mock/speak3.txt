@@ -1,0 +1,32 @@
+# 1
+R 我每天早上七点起床。|I get up at seven every morning.|Me levanto a las siete todas las mañanas.
+R 这双鞋又便宜又好看。|These shoes are both cheap and pretty.|Estos zapatos son baratos y bonitos.
+R 请把作业写在本子上。|Please write the homework in your notebook.|Escribe los deberes en el cuaderno, por favor.
+R 他跑得比我快多了。|He runs much faster than me.|Él corre mucho más rápido que yo.
+R 我还没决定周末去哪儿玩。|I haven't decided yet where to go this weekend.|Todavía no he decidido adónde ir el fin de semana.
+R 如果明天下雨，我们就不去爬山了。|If it rains tomorrow, we won't go hiking.|Si mañana llueve, no iremos a la montaña.
+R 妈妈一边做饭，一边听音乐。|Mum listens to music while she cooks.|Mamá escucha música mientras cocina.
+R 为了学好中文，她每天练习一个小时。|To learn Chinese well, she practises for an hour every day.|Para aprender bien chino, practica una hora todos los días.
+P 🏊‍♂️|他喜欢游泳，游得非常快。|He likes swimming and swims very fast.|Le gusta nadar y nada muy rápido.
+P 👩🎂🎁|今天是她的生日，朋友送给她一个礼物。|It's her birthday today, and a friend gave her a present.|Hoy es su cumpleaños y un amigo le ha dado un regalo.
+P 🤒🛌|他感冒了，要在家休息几天。|He has a cold and must rest at home for a few days.|Está resfriado y tiene que descansar en casa unos días.
+P 👴🌳🐕|爷爷每天带着小狗去公园玩儿。|Grandpa takes the dog to the park every day.|El abuelo lleva al perro al parque todos los días.
+P 👧🚌🏫|她每天坐车去学校。|She goes to school by bus every day.|Va a la escuela en autobús todos los días.
+Q 你周末常常做什么？为什么喜欢做这些事？|我周末常常去公园跑步，然后跟朋友一起吃饭。我喜欢跑步，因为跑步对身体很好，跑完以后我觉得很舒服。平时我的工作很忙，没有时间见朋友，所以周末我们一定要见面。我们一边吃饭一边聊天，很开心。如果下雨，我就在家看书或者看电影。|What do you often do at the weekend? Why do you like doing these things?|¿Qué haces a menudo el fin de semana? ¿Por qué te gusta?|I named at least two things;I gave a reason with 因为 or 所以;I used words of time, such as 先, 然后 or 以后;I spoke for about a minute|Nombré al menos dos cosas;Di una razón con 因为 o 所以;Usé palabras de tiempo, como 先, 然后 o 以后;Hablé cerca de un minuto
+Q 请介绍一位你的好朋友。你们是怎么认识的？|我的好朋友叫小美，她是我的同学。三年以前，我们在学校认识。那时候我的中文不好，她常常帮助我。小美个子不高，头发很长，非常聪明。她喜欢画画儿，也喜欢运动。我们每个星期六一起打球。有什么问题，我都会告诉她。我觉得有这样的朋友真好。|Introduce a good friend. How did you meet?|Presenta a un buen amigo. ¿Cómo os conocisteis?|I said who the friend is and how we met;I described what the friend looks or is like;I said what we do together;I spoke for about a minute|Dije quién es y cómo nos conocimos;Describí cómo es;Dije qué hacemos juntos;Hablé cerca de un minuto
+# 2
+R 外面很冷，多穿点儿衣服。|It's cold outside, put on more clothes.|Fuera hace frío, abrígate más.
+R 我把手机忘在出租车上了。|I left my phone in the taxi.|Me olvidé el móvil en el taxi.
+R 这个题太难了，我不会做。|This question is too hard, I can't do it.|Esta pregunta es muy difícil, no sé hacerla.
+R 你是坐地铁来的还是开车来的？|Did you come by metro or by car?|¿Has venido en metro o en coche?
+R 除了英语以外，她还会说西班牙语。|Besides English, she also speaks Spanish.|Además de inglés, habla español.
+R 虽然工作很忙，但是他每天都锻炼。|Although he's busy at work, he exercises every day.|Aunque tiene mucho trabajo, hace ejercicio todos los días.
+R 图书馆里很安静，大家都在看书。|It's quiet in the library, everyone is reading.|En la biblioteca hay silencio, todos están leyendo.
+R 我越来越习惯这里的生活了。|I'm getting more and more used to life here.|Me acostumbro cada vez más a la vida de aquí.
+P 👨‍🍳🍜|爸爸正在做面条，他做的面条很好吃。|Dad is making noodles; his noodles are delicious.|Papá está haciendo fideos; le salen muy ricos.
+P 👩🛒🍎|她在超市买水果。|She is buying fruit at the supermarket.|Está comprando fruta en el supermercado.
+P 🧑✈️🧳|他带着行李箱，准备坐飞机去旅游。|He has his suitcase with him and is about to go travelling by plane.|Lleva la maleta y va a salir de viaje en avión.
+P 🌧️☂️👦|外面下雨了，他带了一把伞。|It's raining outside, and he has brought an umbrella.|Está lloviendo y él lleva un paraguas.
+P 👩‍💻🌙|已经很晚了，她还在用电脑工作。|It's very late and she's still working on the computer.|Ya es muy tarde y ella sigue trabajando con el ordenador.
+Q 你最喜欢哪个季节？为什么？|我最喜欢秋天。因为夏天太热了，冬天又太冷，只有秋天不冷也不热，很舒服。秋天的天气很好，很少下雨，很多树都变黄了，非常漂亮。我常常和家人去爬山，一边走一边照相。秋天还有很多水果，比如苹果和香蕉。所以我觉得秋天是一年中最好的季节。|Which season do you like best? Why?|¿Qué estación te gusta más? ¿Por qué?|I named the season;I gave two reasons;I said what I do in that season;I spoke for about a minute|Dije la estación;Di dos razones;Dije qué hago en esa estación;Hablé cerca de un minuto
+Q 你是怎么学习中文的？你觉得中文哪儿最难？|我学习中文一年多了。我每天晚上用手机学二十分钟，先学新词，然后听句子，最后自己说一说。周末我还看中国电影，可以练习听中文。我觉得写汉字最难，因为有的字很像，我常常写错。老师告诉我，要多写、多复习。现在我认识的汉字越来越多了，我很高兴。|How do you study Chinese? What do you find hardest?|¿Cómo estudias chino? ¿Qué te parece lo más difícil?|I described how I study;I said what is hardest and why;I said what I do about it;I spoke for about a minute|Expliqué cómo estudio;Dije qué es lo más difícil y por qué;Dije qué hago para mejorar;Hablé cerca de un minuto

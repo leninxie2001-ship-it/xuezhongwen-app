@@ -4,7 +4,7 @@ import { BANDS, fbank } from './fbank';
 // It is asked how likely a given row of sounds is, which shows wrong tones too; text recognition would guess the usual word.
 
 type Tensor = { data: unknown; dims: readonly number[] };
-type Session = { inputNames: readonly string[]; outputNames: readonly string[]; inputMetadata?: unknown; run(feeds: Record<string, Tensor>): Promise<Record<string, Tensor>> };
+export type Session = { inputNames: readonly string[]; outputNames: readonly string[]; inputMetadata?: unknown; run(feeds: Record<string, Tensor>): Promise<Record<string, Tensor>> };
 /** The part of onnxruntime that is used, the same in browsers and in Node. */
 export type Ort = { Tensor: new (type: 'float32' | 'int64', data: Float32Array | BigInt64Array, dims: number[]) => Tensor };
 export type Nets = { ort: Ort; enc: Session; dec: Session; join: Session; tokens: string[]; /** Shape of each state of the encoder. */ states: [string, number[]][] };

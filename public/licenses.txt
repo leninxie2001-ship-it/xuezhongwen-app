@@ -77,4 +77,7 @@ https://aprendoso.web.app/strokes/ARPHICPL.TXT
 Speech recognition for speaking practice: the model "sherpa-onnx-kws-zipformer-zh-en-3M-2025-12-20" of the k2-fsa project
 (https://github.com/k2-fsa/sherpa-onnx, Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0). The files are unchanged apart
 from their names; the list of sounds is stored in another format.
-It runs with ONNX Runtime Web (https://github.com/microsoft/onnxruntime), Copyright (c) Microsoft Corporation, MIT License.
+The Spanish model is QuartzNet 15x5 (stt_es_quartznet15x5), Copyright (c) NVIDIA Corporation, CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/), converted by OpenVoiceOS and Storyteller
+(https://gitlab.com/storyteller-platform/storyteller). Changed: the weights are rounded to 8 bits.
+Both run with ONNX Runtime Web (https://github.com/microsoft/onnxruntime), Copyright (c) Microsoft Corporation, MIT License.

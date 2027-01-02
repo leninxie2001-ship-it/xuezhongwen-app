@@ -157,8 +157,14 @@ wrong tone, wrong sound or not heard (`src/components/SayIt.tsx`). This runs in 
 - The constants in `score.ts` come from these measurements. A frequent word pulls the model to its usual tone (any "ni" sounds like nǐ), so
   part of that expectation is taken off.
 
-The Spanish and English courses record and compare by ear. So does the installed app, or it scores with Azure when
-`EXPO_PUBLIC_SPEECH_TOKEN_URL` is set: the model would need a native module there.
+Spanish (`spanish.ts`) is marked word by word with QuartzNet 15x5 by NVIDIA (CC BY 4.0), a recognizer that writes letters, so what it writes
+is close to what was said. `public/hear/es-1/` holds it with 8-bit weights (20 MB, made by `scripts/hear-es.py`). A word is right when what was
+heard has the same sounds (b = v, ll = y, z = s), or when it is likely enough next to words with one changed sound (pero, perro).
+Measured with 80 sentences of Latin American speakers (FLEURS) and 104 of our own recordings: about 96% of the words are accepted, another word never,
+and 98% of texts with one changed sound in a word are noticed (the text was changed, not the voice). A missing accent is not noticed.
+
+The English course records and compares by ear. So does the installed app, or it scores with Azure when
+`EXPO_PUBLIC_SPEECH_TOKEN_URL` is set: the models would need a native module there.
 
 ## Daily review
 

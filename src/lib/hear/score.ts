@@ -83,6 +83,11 @@ export async function score(h: Heard, wants: Syl[][]): Promise<Verdict> {
       const top = f.indexOf(max);
       return { p: Math.exp(f[0] - max) / all, top: top ? rows[top - 1] : ref };
     };
+    if (!got) {
+      // Nothing was heard at this place: it needs good evidence of its own, because a longer row always seems a little less unusual.
+      const [there, gone] = await fit([best, row(null)], 0);
+      if (there < gone) { said.push({ mark: 'none', heard: '' }); continue; }
+    }
     const other = clear ? { p: 1, top: ref } : await ask([got, null,
       ...HEADS.filter((g) => g.includes(ref.head)).flat().map((head) => ({ ...ref, head })),
       ...TAILS.filter((g) => g.includes(ref.tail)).flat().map((tail) => ({ ...ref, tail }))].filter((s) => !s || s.head !== ref.head || s.tail !== ref.tail));

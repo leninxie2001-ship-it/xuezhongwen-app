@@ -18,8 +18,9 @@ const LOOK = {
 /**
  * Listen, say it, see what was right. text: what has to be said; pinyin: its reading, when the word list has it.
  * onGood is called once for a text, the first time everything is right.
+ * blind: the learner has to find the words; the text is not shown.
  */
-export function SayIt({ c, text, pinyin, sub, size = 56, onGood }: { c: Course; text: string; pinyin?: string; sub?: string; size?: number; onGood?: () => void }) {
+export function SayIt({ c, text, pinyin, sub, size = 56, blind, onGood, onResult }: { c: Course; text: string; pinyin?: string; sub?: string; size?: number; blind?: boolean; onGood?: () => void; /** Something was heard and checked. */ onResult?: () => void }) {
   const { lang, t } = useStore();
   const x = SPEAK[lang];
   const judge = canJudge(c, text, pinyin);
@@ -41,7 +42,7 @@ export function SayIt({ c, text, pinyin, sub, size = 56, onGood }: { c: Course; 
     try { player.pause(); } catch { /* nothing is loaded */ }
     reset();
     if (judge) warmUp(c).then(() => { loaded.current = true; }, () => {});
-    try { await mic.start(); } catch (e) { setErr((e as Error)?.name === 'NotAllowedError' ? x.mic : t.spErr); }
+    try { await mic.start(); } catch (e) { setErr(/^(NotAllowed|NotFound|Security)Error$/.test((e as Error)?.name) ? x.mic : t.spErr); }
   };
   const stop = async () => {
     const my = ++turn.current, here = () => my === turn.current;
@@ -61,6 +62,7 @@ export function SayIt({ c, text, pinyin, sub, size = 56, onGood }: { c: Course; 
         const r = await hear(c, take.pcm, text, pinyin);
         if (!here()) return;
         setRes(r);
+        if (!r.quiet) onResult?.();
         if (!r.quiet && r.chars.every((k) => k.mark === 'ok')) win();
       } else if (!canHear(c) && scoringEnabled) {
         const r = await assess(take.uri, text, c);
@@ -76,16 +78,16 @@ export function SayIt({ c, text, pinyin, sub, size = 56, onGood }: { c: Course; 
   let n = -1; // the character of the result that belongs to a character of the text
   return (
     <View style={{ alignSelf: 'stretch', alignItems: 'center' }}>
-      <View style={st.chars} accessibilityLabel={text}>
+      {!blind && <View style={st.chars} accessibilityLabel={text}>
         {res && !res.quiet ? [...text].map((ch, k) => {
           const r = /\p{Script=Han}/u.test(ch) ? res.chars[++n] : undefined, l = r && LOOK[r.mark];
           return <View key={k} style={{ alignItems: 'center' }}><Text style={[st.text, { fontSize: size, color: l?.color ?? C.ink }]}>{ch}</Text>{l && <Text testID={`mark-${r.mark}`} style={{ color: l.color, fontWeight: '800', fontSize: 15 }}>{l.sign}</Text>}</View>;
         }) : azure ? azure.chars.map((k, i) => <Text key={i} style={[st.text, { fontSize: size, color: k.score >= 80 ? C.jade : k.score >= 60 ? '#9a5b00' : C.bad }, c !== 'zh' && { marginHorizontal: 5 }]}>{k.ch}</Text>)
           : <Text style={[st.text, { fontSize: size }]}>{text}</Text>}
-      </View>
+      </View>}
       {!!sub && <Text style={[S.sub, { textAlign: 'center', marginBottom: 10 }]}>{sub}</Text>}
       <View style={{ flexDirection: 'row', gap: 10, marginBottom: 16 }}>
-        <Pressable style={st.spk} accessibilityRole="button" disabled={mic.on} onPress={() => say(text, c)}><Text style={st.spkT}>🔊 {t.listen}</Text></Pressable>
+        {!blind && <Pressable style={st.spk} accessibilityRole="button" disabled={mic.on} onPress={() => say(text, c)}><Text style={st.spkT}>🔊 {t.listen}</Text></Pressable>}
         {mine && <Pressable style={st.spk} accessibilityRole="button" disabled={mic.on} onPress={() => { hush(); player.replace({ uri: mine }); player.play(); }}><Text style={st.spkT}>▶ {t.spMine}</Text></Pressable>}
       </View>
 

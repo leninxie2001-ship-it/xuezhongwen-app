@@ -14,7 +14,7 @@ const OLD_PER_DAY = 20;
 export type Cards = Record<string, number>;
 const card = (day: number, step: number) => day * 10 + step;
 const dayOf = (n: number) => Math.floor(n / 10);
-const stepOf = (n: number) => n % 10;
+export const stepOf = (n: number) => n % 10;
 
 /** Today by the clock of the phone. */
 export const dayNow = () => { const d = new Date(); return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5; };

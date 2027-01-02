@@ -17,6 +17,8 @@ export type Talk = { title: string[]; lines: (Line & { who: string })[]; qs: { q
 export const isText = (d: Talk) => d.lines[0]?.who === 'N';
 export type Stage = { units: number; title: string[]; grammar: Grammar[]; talks: Talk[] };
 
+/** Levels of a course that have stages. */
+export const levelsWithStages = (c: Course) => Object.keys(TEACH).filter((k) => k.startsWith(`${c}-`)).map((k) => Number(k.slice(c.length + 1)));
 export const PASS = 80;
 export const stagesOf = (c: Course, lv: number): Stage[] => TEACH[`${c}-${lv}`] ?? [];
 
@@ -125,7 +127,7 @@ export function pinyin(s: string) {
 // ---- questions ----
 
 /** after: shown with the answer. word: goes to review when missed. */
-type Base = { lbl: string; note?: string; after: string; word?: Word };
+type Base = { lbl: string; note?: string; after: string; word?: Word; /** The grammar point, for review. */ gram?: string; /** The rule, shown with a wrong answer. */ tip?: string };
 export type Choice = Base & { kind: 'choice'; big?: string; say?: string; opts: string[]; ok: string };
 /** Tap the words in the right order. */
 export type Order = Base & { kind: 'order'; words: string[]; ok: string; /** Other right orders. */ also: string[] };
@@ -135,7 +137,7 @@ export function wordAsk(w: Word, want: QType, lang: Lang, t: Strings): Choice {
   const type = usable(w, want);
   const opts = options(w, type, lang).map((o) => o.l);
   const ok = label(w, type, lang);
-  const lbl = { mean: t.qMean, hanzi: t.qHanzi, listen: t.qListen, py: t.qPy, gap: t.qGap }[type];
+  const lbl = { mean: t.qMean, hanzi: t.qHanzi, listen: t.qListen, py: t.qPy, gap: t.qGap, type: t.qHanzi }[type];
   const big = type === 'hanzi' ? `“${label(w, 'mean', lang)}”` : type === 'gap' ? gapped(w)! : type === 'listen' ? undefined : w.h;
   return { kind: 'choice', lbl, big, say: type === 'listen' ? w.h : undefined, note: type === 'gap' ? exMeaning(w, lang) : undefined, opts, ok, after: `${w.h}  ${w.p} · ${label(w, 'mean', lang)}`, word: w };
 }
@@ -163,8 +165,12 @@ export const talkAsks = (talk: Talk, lang: Lang, t: Strings): Choice[] => talk.q
   const opts = x.opts[x.opts.length > 1 && lang === 'es' ? 1 : 0];
   return { kind: 'choice', lbl: t.qTalk, big: tx(x.q, lang), opts: shuffle(opts), ok: opts[0], after: opts[0] };
 });
+const GRAM = 'gram:';
+export const isGramKey = (key: string) => key.startsWith(GRAM);
+/** By its Chinese title and first example, not its number, so that new points in a level do not mix them up. */
+export const gramKey = (c: Course, g: Grammar) => `${GRAM}${c}:${g.title[0]}:${show('zh', g.ex[0]?.s ?? '')}`;
 export const grammarAsks = (c: Course, g: Grammar, lang: Lang, t: Strings): Ask[] =>
-  [...g.fill.map((f) => fillAsk(c, f, lang, t)), orderAsk(c, g.order, lang, t)];
+  [...g.fill.map((f) => fillAsk(c, f, lang, t)), orderAsk(c, g.order, lang, t)].map((a) => ({ ...a, gram: gramKey(c, g), tip: tx(g.text, lang) }));
 
 function testOf(c: Course, units: number[], stages: Stage[], n: { words: number; grammar: number; sentences: number }, lang: Lang, t: Strings): Ask[] {
   const types = lessonTypes(c);

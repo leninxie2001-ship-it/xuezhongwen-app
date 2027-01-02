@@ -87,7 +87,7 @@ export function tally({ best, xp, streak, cards, games, got, duo }: Learned): Re
     pk: games.pk, quiz: games.quiz, draw: games.draw, run: games.run, duo: duo.length,
     lessons: done.length, words: done.reduce((n, u) => n + u.words.length, 0), streak, xp,
     stages: passed('-t'), levels: passed('-test'),
-    kept: Object.keys(cards).filter((k) => cards[k] % 10 >= KEPT).length,
+    kept: Object.keys(cards).filter((k) => cards[k] % 10 >= KEPT && !k.startsWith('gram:')).length,
     mock: Math.floor(Math.max(0, ...Object.keys(best).filter((id) => id.startsWith('mock-')).map((id) => best[id]))),
     // Titles in `got` too: some are given, see `grants` in lib/friends.tsx.
     tier: Math.max(0, ...titlesOf(best).map((v) => splitTitle(v).lv), ...got.filter((id) => id.startsWith('title:')).map((id) => Number(id.at(-1)))),

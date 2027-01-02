@@ -1,18 +1,23 @@
 import { router, Stack, useLocalSearchParams } from 'expo-router';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Almost, ShieldSaved } from '../../components/Keep';
 import { Bear } from '../../components/Bear';
 import { Quiz } from '../../components/Quiz';
 import { WordPic } from '../../components/WordPic';
+import { WriteSheet } from '../../components/WriteSheet';
 import { hasPicture } from '../../lib/actions';
 import { useEndChime } from '../../lib/chime';
 import { UNITS } from '../../lib/data';
 import { pairItems, pairMeaning, pairParts, pairPinyin, pairsOf, pairText } from '../../lib/pairs';
-import { exMeaning, fit, lessonTypes, makeItems, meaning, say, unitTitle } from '../../lib/quiz';
+import { CHECK, exMeaning, finalTypes, fit, makeItems, meaning, say, unitTitle } from '../../lib/quiz';
 import { useStore } from '../../lib/store';
+import { STUDY } from '../../lib/studyText';
 import { C, S } from '../../lib/theme';
+
+/** Cards come in groups of about five, each with a short check, because ten at once are too many to keep. */
+const GROUP = 6;
 
 export default function Lesson() {
   const unit = Number(useLocalSearchParams<{ unit: string }>().unit) || 0;
@@ -20,30 +25,40 @@ export default function Lesson() {
   const high = useWindowDimensions().height;
   const { lang, t, addXP, missed, known, finishLesson, streakNow } = useStore();
   const chime = useEndChime();
-  const [phase, setPhase] = useState<'cards' | 'quiz' | 'result'>('cards');
+  const [phase, setPhase] = useState<'cards' | 'check' | 'final' | 'result'>('cards');
+  const [part, setPart] = useState(0); // which group of cards
+  const [writing, setWriting] = useState(false);
   const [i, setI] = useState(0);
   const [run, setRun] = useState(0);
   const [res, setRes] = useState({ ok: 0, gain: 0, pct: 0, newUnlock: false });
-  const missedSet = useMemo(() => new Set<string>(), [run]);
-  const stats = useMemo(() => ({ ok: 0, gain: 0 }), [run]);
-  const items = useMemo(() => [...makeItems(u.words, lessonTypes(u.c), lang), ...pairItems(u.words)], [run, unit]);
-  const w = u.words[i];
+  const sum = useRef({ ok: 0, all: 0, gain: 0, missed: new Set<string>() });
+  const parts = Math.ceil(u.words.length / GROUP), size = Math.ceil(u.words.length / parts);
+  const from = part * size, group = u.words.slice(from, from + size);
+  const items = useMemo(() => (phase === 'check' ? makeItems(group, CHECK, lang)
+    : phase === 'final' ? [...makeItems(u.words, finalTypes(u.c), lang), ...pairItems(u.words)] : []), [run, unit, part, phase]);
+  const w = u.words[i], x = STUDY[lang];
 
   useEffect(() => { if (phase === 'cards') say(w.h, u.c); }, [i, phase]);
 
-  if (phase === 'quiz') return (
+  if (phase === 'check' || phase === 'final') return (
     <SafeAreaView style={S.screen}>
       <Stack.Screen options={{ gestureEnabled: false }} />
-      <Quiz key={run} items={items} onQuit={() => router.back()}
+      <Quiz key={`${run}-${part}-${phase}`} items={items} onQuit={() => router.back()}
         onAnswer={(it, good) => {
-          const id = `${it.type === 'pair' ? 'pair ' : ''}${it.w.key}`; // a word can have two questions
-          if (good) { if (!missedSet.has(id)) stats.ok++; stats.gain += addXP(10); known(it.w.key); return false; }
-          missedSet.add(id); missed(it.w.key); return true;
+          const id = `${phase}${part} ${it.type === 'pair' ? 'pair ' : ''}${it.w.key}`, z = sum.current; // a word has more than one question
+          if (good) { if (!z.missed.has(id)) z.ok++; z.gain += addXP(phase === 'check' ? 5 : 10); known(it.w.key); return false; }
+          z.missed.add(id); missed(it.w.key); return true;
         }}
         onDone={() => {
-          const pct = Math.round((stats.ok / items.length) * 100);
+          const z = sum.current;
+          z.all += items.length;
+          if (phase === 'check') {
+            if (part + 1 < parts) { setPart(part + 1); setI(from + size); setPhase('cards'); } else setPhase('final');
+            return;
+          }
+          const pct = Math.round((z.ok / z.all) * 100);
           const f = finishLesson(unit, pct);
-          setRes({ ok: stats.ok, gain: stats.gain + f.gain, pct, newUnlock: f.newUnlock });
+          setRes({ ok: z.ok, gain: z.gain + f.gain, pct, newUnlock: f.newUnlock });
           setPhase('result');
           if (pct >= 80) chime();
         }} />
@@ -71,7 +86,7 @@ export default function Lesson() {
           <ShieldSaved />
           <Almost one />
           <View style={[S.row, { alignSelf: 'stretch' }]}>
-            <Pressable style={[S.btn, S.ghost, { flex: 1 }]} onPress={() => { setRun(run + 1); setPhase('quiz'); }}><Text style={S.ghostT}>{t.retry}</Text></Pressable>
+            <Pressable style={[S.btn, S.ghost, { flex: 1 }]} onPress={() => { sum.current = { ok: 0, all: 0, gain: 0, missed: new Set() }; setRun(run + 1); setPhase('final'); }}><Text style={S.ghostT}>{t.retry}</Text></Pressable>
             <Pressable style={[S.btn, { flex: 1 }]} onPress={() => router.back()}><Text style={S.btnT}>{t.home}</Text></Pressable>
           </View>
         </ScrollView>
@@ -93,7 +108,10 @@ export default function Lesson() {
           <Text style={[st.big, { fontSize: fit(w, hasPicture(w) ? 72 : 96) }]}>{w.h}</Text>
           <Text style={st.py}>{w.p}</Text>
           <Text style={st.mean}>{meaning(w, lang)}</Text>
-          <Pressable style={st.spk} onPress={() => say(w.h, u.c)}><Text style={{ fontWeight: '700' }}>🔊 {t.listen}</Text></Pressable>
+          <View style={{ flexDirection: 'row', gap: 10 }}>
+            <Pressable style={st.spk} accessibilityRole="button" onPress={() => say(w.h, u.c)}><Text style={st.spkT}>🔊 {t.listen}</Text></Pressable>
+            {u.c === 'zh' && <Pressable style={st.spk} accessibilityRole="button" onPress={() => setWriting(true)}><Text style={st.spkT}>✍️ {x.write}</Text></Pressable>}
+          </View>
           <Pressable style={st.ex} onPress={() => say(w.ex, u.c)}>
             <Text style={{ fontSize: 20, color: C.ink }}>{w.ex}  🔊</Text>
             <Text style={{ color: C.mute, marginTop: 2 }}>{exMeaning(w, lang)}</Text>
@@ -119,12 +137,13 @@ export default function Lesson() {
       </ScrollView>
       <View style={S.foot}>
         <View style={[S.row, { marginTop: 0 }]}>
-          <Pressable style={[S.btn, S.ghost, { flex: 1 }, i === 0 && { opacity: 0.4 }]} disabled={i === 0} onPress={() => setI(i - 1)}><Text style={S.ghostT}>{t.back}</Text></Pressable>
-          {i < u.words.length - 1
+          <Pressable style={[S.btn, S.ghost, { flex: 1 }, i === from && { opacity: 0.4 }]} disabled={i === from} onPress={() => setI(i - 1)}><Text style={S.ghostT}>{t.back}</Text></Pressable>
+          {i < from + group.length - 1
             ? <Pressable style={[S.btn, { flex: 1 }]} onPress={() => setI(i + 1)}><Text style={S.btnT}>{t.next}</Text></Pressable>
-            : <Pressable style={[S.btn, { flex: 1, backgroundColor: C.jade, borderBottomColor: '#08553e' }]} onPress={() => setPhase('quiz')}><Text style={S.btnT}>{t.practice}</Text></Pressable>}
+            : <Pressable style={[S.btn, { flex: 1, backgroundColor: C.jade, borderBottomColor: '#08553e' }]} onPress={() => setPhase('check')}><Text style={S.btnT}>{x.check(group.length)}</Text></Pressable>}
         </View>
       </View>
+      {writing && <WriteSheet w={w} onClose={() => setWriting(false)} />}
     </SafeAreaView>
   );
 }
@@ -134,7 +153,8 @@ const st = StyleSheet.create({
   big: { fontSize: 96, fontWeight: '900', color: C.ink },
   py: { fontSize: 22, color: C.red, fontWeight: '600' },
   mean: { fontSize: 20, fontWeight: '800', color: C.ink, marginTop: 6, marginBottom: 14, textAlign: 'center' },
-  spk: { borderWidth: 2, borderColor: C.line, borderRadius: 12, paddingVertical: 8, paddingHorizontal: 14 },
+  spk: { borderWidth: 2, borderColor: C.line, borderRadius: 12, minHeight: 44, justifyContent: 'center', paddingHorizontal: 14 },
+  spkT: { fontWeight: '700', color: C.ink },
   ex: { backgroundColor: C.soft, borderRadius: 14, padding: 12, marginTop: 16, alignSelf: 'stretch' },
   pairs: { alignSelf: 'stretch', marginTop: 14 },
   pairT: { color: C.mute, fontWeight: '700', marginBottom: 2 },

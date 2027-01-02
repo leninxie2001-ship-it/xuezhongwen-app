@@ -2,6 +2,7 @@ import { router } from 'expo-router';
 import { FlatList, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Icon } from '../../components/Icon';
 import { Almost, ShieldWaits } from '../../components/Keep';
+import { WeekLine } from '../../components/Level';
 import { ListenEntry } from '../../components/ListenEntry';
 import { MockEntry } from '../../components/MockEntry';
 import { StoryEntry } from '../../components/StoryEntry';
@@ -39,7 +40,6 @@ export default function Learn() {
   const nextU = next?.unit != null ? UNITS[next.unit] : undefined;
   const started = nodes.some((n) => s.best[n.id] != null);
   const go = (n: Node) => openNode(c, lv, n);
-  const dayXP = s.day.d === today() ? s.day.xp : 0;
 
   const levelRow = (
       <View style={st.lvRow}>
@@ -81,7 +81,8 @@ export default function Learn() {
             <View style={{ flex: 1 }}>
               <Text style={st.nextT}>{nodeName(c, lv, next, lang, t)}</Text>
               <Text style={st.nd}>{nextU ? `${nextU.words.length} ${t.words}` : next.step === 'l' ? levelTitle(c, lv) : next.step === 'r' ? t.stories : title(stages[next.k].title, lang)}</Text>
-              <Text style={[st.goal, doneToday && { color: C.jade }]}>{doneToday ? `✓ ${t.goalOk} · ${dayXP} XP` : t.goalLeft}</Text>
+              <Text style={[st.goal, doneToday && { color: C.jade }]}>{doneToday ? `✓ ${t.goalOk}` : t.goalLeft}</Text>
+              <WeekLine small />
             </View>
           </View>
           <Pressable style={S.btn} onPress={() => go(next)}>

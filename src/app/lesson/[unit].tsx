@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Almost, ShieldSaved } from '../../components/Keep';
+import { LevelCard } from '../../components/Level';
 import { Bear } from '../../components/Bear';
 import { Quiz } from '../../components/Quiz';
 import { WordPic } from '../../components/WordPic';
@@ -83,6 +84,7 @@ export default function Lesson() {
             ))}
           </View>
           <View style={[pass ? S.tip : S.note, { alignSelf: 'stretch' }]}><Text style={pass ? S.tipT : S.noteT}>{res.newUnlock ? t.unlock : pass ? t.goalDone : t.need80}</Text></View>
+          <LevelCard gain={res.gain} week />
           <ShieldSaved />
           <Almost one />
           <View style={[S.row, { alignSelf: 'stretch' }]}>

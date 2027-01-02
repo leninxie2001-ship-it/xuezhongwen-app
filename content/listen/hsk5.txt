@@ -1,0 +1,37 @@
+D 手机丢在出租车上|A phone left in a taxi|Un teléfono olvidado en un taxi
+A 你好 ， 我 刚才 把 手机 忘 在 你们 公司 的 出租车 上 了 。|Hello, I've just left my phone in one of your taxis.|Hola, acabo de dejarme el móvil en uno de sus taxis.
+B 别 着急 ， 您 记得 车 的 号码 吗 ？|Don't worry. Do you remember the number of the car?|No se preocupe. ¿Recuerda el número del coche?
+A 不 记得 ， 不过 我 有 收据 。 上面 应该 有 吧 ？|No, but I have the receipt. It should be on there, shouldn't it?|No, pero tengo el recibo. Ahí debería estar, ¿no?
+B 有 的 ， 请 把 最 上面 的 数字 念 给 我 听 。|Yes. Please read me the number at the very top.|Sí. Léame, por favor, el número de arriba del todo.
+A 五 零 二 三 八 。 司机 是 一 位 戴 眼镜 的 先生 ， 大概 四 十 多 岁 。|Five zero two three eight. The driver was a man with glasses, about forty-something.|Cinco cero dos tres ocho. El conductor era un señor con gafas, de unos cuarenta y tantos.
+B 找 到 了 。 请 稍 等 ， 我 跟 他 联系 一下 。|Found it. One moment, I'll get in touch with him.|Aquí está. Un momento, me pongo en contacto con él.
+A 谢谢 。 手机 倒 不 贵 ， 可是 里面 有 我 女儿 小 时候 的 照片 。|Thank you. The phone isn't expensive, but it has photos of my daughter since she was little.|Gracias. El móvil no es caro, pero tiene fotos de mi hija desde pequeña.
+B 我 理解 您 的 心情 。 司机 说 他 正好 看 到 了 ， 手机 掉 在 后面 的 座位 底下 。|I understand how you feel. The driver says he has just seen it. It had fallen under the back seat.|Entiendo cómo se siente. El conductor dice que lo acaba de ver: se cayó debajo del asiento de atrás.
+A 太 好 了 ！ 我 现在 去 哪儿 取 ？|Wonderful! Where do I pick it up?|¡Qué bien! ¿Dónde lo recojo?
+B 他 还 有 一 位 乘客 ， 送 完 以后 可以 给 您 送 过去 。 您 在 什么 位置 ？|He still has a passenger. After that he can bring it to you. Where are you?|Todavía lleva a un pasajero. Después puede llevárselo. ¿Dónde está usted?
+A 我 在 中心 医院 门口 。 车 钱 由 我 来 付 。|I'm at the main entrance of the central hospital. I'll pay the fare.|Estoy en la entrada principal del hospital central. Yo pago el viaje.
+B 他 说 不用 给 钱 ， 他 正好 要 往 那边 走 。 大约 二 十 分钟 以后 到 。|He says there's no need, he is going that way anyway. He'll be there in about twenty minutes.|Dice que no hace falta, va en esa dirección. Llega en unos veinte minutos.
+A 真 不 知道 怎么 感谢 你们 才 好 。 能 不 能 告诉 我 他 的 名字 ？ 我 想 写 一 封 感谢 的 信 。|I don't know how to thank you. Could you tell me his name? I'd like to write a thank-you letter.|No sé cómo agradecérselo. ¿Me puede decir su nombre? Quiero escribir una carta de agradecimiento.
+B 他 姓 王 。 以后 下车 之前 ， 记得 回 头 看 一 眼 。|His surname is Wang. Next time, remember to look back before you get out.|Se apellida Wang. La próxima vez, acuérdese de mirar atrás antes de bajar.
+? How did they find the taxi?|¿Cómo encontraron el taxi?|With the number on the receipt;With a photo;The driver called|Con el número del recibo;Con una foto;Llamó el conductor
+? Why is the phone important?|¿Por qué es importante el móvil?|It has photos of the daughter;It was expensive;It belongs to the company|Tiene fotos de la hija;Era caro;Es de la empresa
+? Where was the phone?|¿Dónde estaba el móvil?|Under the back seat;On the front seat;At the hospital|Debajo del asiento de atrás;En el asiento delantero;En el hospital
+? What does the driver want for it?|¿Qué pide el conductor a cambio?|Nothing;The fare;A letter|Nada;El precio del trayecto;Una carta
+D 要不要辞职？|Should I quit?|¿Dejo el trabajo?
+A 我 想 辞职 ， 开 一 家 自己 的 咖啡店 。 你 觉得 怎么样 ？|I want to quit and open my own café. What do you think?|Quiero dejar el trabajo y abrir mi propia cafetería. ¿Qué te parece?
+B 你 是 认真 的 吗 ？ 你 现在 的 工作 又 稳定 ， 收入 又 高 。|Are you serious? Your job is stable and well paid.|¿En serio? Tu trabajo es estable y está bien pagado.
+A 可是 我 每 天 对 着 电脑 ， 一点儿 都 不 开心 。 我 不 想 永远 这样 生活 。|But I sit at a computer all day and I'm not happy at all. I don't want to live like this all my life.|Pero paso el día delante del ordenador y no soy nada feliz. No quiero vivir así toda la vida.
+B 我 理解 ， 不过 开 店 没有 你 想象 的 那么 简单 。 房租 、 装修 、 员工 ， 哪 一样 不 花 钱 ？|I understand, but running a shop isn't as simple as you imagine. Rent, decoration, staff: what doesn't cost money?|Te entiendo, pero llevar un negocio no es tan fácil como imaginas. Alquiler, reforma, empleados: ¿qué no cuesta dinero?
+A 我 算 过 了 ， 我 的 存款 大概 可以 坚持 一 年 。|I've worked it out: my savings would last about a year.|Ya lo he calculado: mis ahorros durarían un año más o menos.
+B 一 年 以后 呢 ？ 万一 生意 不 好 怎么 办 ？|And after a year? What if business is bad?|¿Y después de un año? ¿Y si el negocio va mal?
+A 所以 我 才 来 问 你 。 你 以前 不 是 开 过 饭馆 吗 ？|That's why I'm asking you. Didn't you use to run a restaurant?|Por eso te pregunto. ¿No tuviste tú un restaurante?
+B 对 ， 第 一 年 差点儿 开 不 下去 。 后来 我 发现 ， 问题 是 我 根本 不 了解 顾客 。|Yes, and I almost had to close in the first year. Then I realised I didn't understand my customers at all.|Sí, y el primer año casi tuve que cerrar. Luego me di cuenta de que no conocía nada a mis clientes.
+A 那 你 有 什么 建议 ？|So what do you suggest?|¿Y qué me aconsejas?
+B 先 别 辞职 。 周末 去 别人 的 咖啡店 打工 ， 看 一下 自己 是 不 是 真 的 喜欢 。|Don't quit yet. Work in someone else's café at weekends and see whether you really like it.|No lo dejes todavía. Trabaja los fines de semana en otra cafetería y mira si de verdad te gusta.
+A 这 主意 不错 ， 既 能 学 经验 ， 又 没有 风险 。|That's a good idea: I'd gain experience without any risk.|Buena idea: aprendo y no arriesgo nada.
+B 半 年 以后 如果 你 还 想 开 ， 我 愿意 出 一 部分 钱 。|If you still want to do it in six months, I'm willing to put up part of the money.|Si dentro de medio año todavía quieres, estoy dispuesto a poner una parte del dinero.
+A 真 的 ？ 那么 我 明天 就 去 找 一 家 ！|Really? Then I'll look for a café tomorrow!|¿De verdad? ¡Entonces mañana mismo busco una!
+? Why does A want to quit?|¿Por qué quiere A dejar el trabajo?|The work makes her unhappy;The pay is low;She was told to leave|El trabajo no la hace feliz;Gana poco;La han despedido
+? How long would the savings last?|¿Cuánto durarían los ahorros?|About a year;Half a year;Three years|Un año más o menos;Medio año;Tres años
+? What went wrong in B's restaurant?|¿Qué falló en el restaurante de B?|He didn't know his customers;The food was bad;The rent rose|No conocía a sus clientes;La comida era mala;Subió el alquiler
+? What does B advise?|¿Qué aconseja B?|Try it at weekends first;Open at once;Forget the idea|Probar primero los fines de semana;Abrir ya;Olvidar la idea

@@ -12,7 +12,7 @@ import { TONE } from './TitleTag';
 // that it can become a PNG. The opponent has not agreed to be shown elsewhere and may be a child: only their points are on it.
 
 export const CARD_W = 1080, CARD_H = 1350;
-export type PkResult = { end: 'won' | 'tied' | 'lost'; look: Look; mine: number[]; theirs: number; wins: number; bot: boolean };
+export type PkResult = { end: 'won' | 'tied' | 'lost'; look: Look; mine: number[]; theirs: number; /** Level and points, such as "Spanish A1 · 120 points". */ rank: string; bot: boolean };
 
 /** A QR code as one path, in a square of `size`. */
 export function qrPath(text: string, size: number) {
@@ -53,7 +53,7 @@ export const PkCard = forwardRef<Svg, { id: string; r: PkResult; name: string; c
   const total = r.mine.reduce((a, b) => a + b, 0), right = r.mine.filter((p) => p).length;
   const top = code ? x.come : x.plain, more = code ? x.comeS : x.plainS;
   const word = (s: string, y: number, size: number, fill: string, at = 540, anchor: 'middle' | 'start' = 'middle', weight = '900') => <Text x={at} y={y} fontSize={size} fontWeight={weight} fill={fill} textAnchor={anchor}>{s}</Text>;
-  const info = [r.bot ? x.practice : '', x.right(right, r.mine.length), !r.bot && r.wins > 0 ? x.wins(r.wins) : ''].filter(Boolean).join(' · ');
+  const info = [r.bot ? x.practice : r.rank, x.right(right, r.mine.length)].filter(Boolean).join(' · ');
   return (
     <Svg ref={ref} id={id} width={width} height={(width * CARD_H) / CARD_W} viewBox={`0 0 ${CARD_W} ${CARD_H}`}>
       <Rect width={CARD_W} height={CARD_H} fill={won ? C.red : '#1d5c86'} />
@@ -76,7 +76,7 @@ export const PkCard = forwardRef<Svg, { id: string; r: PkResult; name: string; c
       {word(String(r.theirs), 984, 100, C.mute, 830)}
       {word(':', 970, 80, C.mute)}
       {r.mine.map((p, i) => <Circle key={i} cx={540 + (i - (r.mine.length - 1) / 2) * 24} cy={890} r={8} fill={p ? C.jade : C.line} />)}
-      {word(info, 1036, fit(info, 32, 900), C.ink, 540, 'middle', '700')}
+      {word(info, 1036, fit(info, 36, 900), C.red, 540, 'middle', '800')}
 
       <Rect x={60} y={1084} width={960} height={226} rx={40} fill={C.soft} />
       <Rect x={82} y={1105} width={184} height={184} rx={14} fill="#FFFFFF" />

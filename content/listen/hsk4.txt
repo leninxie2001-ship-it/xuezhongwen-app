@@ -1,0 +1,37 @@
+D 第一次面试|The first job interview|La primera entrevista de trabajo
+A 你 昨天 的 面试 怎么样 ？ 顺利 吗 ？|How was your interview yesterday? Did it go well?|¿Qué tal tu entrevista de ayer? ¿Fue bien?
+B 别 提 了 ！ 我 差点儿 迟到 。|Don't ask! I was almost late.|¡Ni me hables! Casi llego tarde.
+A 怎么 回 事 ？ 你 不 是 提前 一 个 小时 出门 的 吗 ？|What happened? Didn't you leave an hour early?|¿Qué pasó? ¿No saliste una hora antes?
+B 是 啊 ， 可是 路上 堵车 ， 我 只好 下车 跑 过去 。|I did, but there was a traffic jam, so I had to get out and run.|Sí, pero había atasco y tuve que bajarme y correr.
+A 那 你 一定 很 紧张 吧 ？|You must have been very nervous.|Estarías muy nervioso, ¿no?
+B 开始 的 时候 特别 紧张 ， 连 自己 的 名字 都 说 得 不 清楚 。|At first I was so nervous that I couldn't even say my own name clearly.|Al principio estaba tan nervioso que ni siquiera decía bien mi nombre.
+A 后来 呢 ？ 经理 问 了 什么 ？|And then? What did the manager ask?|¿Y luego? ¿Qué preguntó el gerente?
+B 他 问 我 为什么 选择 他们 公司 ， 还 问 我 有 什么 缺点 。|He asked why I chose their company and what my weak points are.|Me preguntó por qué elegí su empresa y cuáles son mis defectos.
+A 缺点 ？ 这个 问题 不 容易 回答 。|Weak points? That's not an easy question.|¿Defectos? No es una pregunta fácil.
+B 我 说 我 做 事情 有点儿 慢 ， 因为 总是 要 检查 好 几 遍 。|I said I'm a bit slow, because I always check everything several times.|Dije que soy un poco lento, porque siempre lo reviso todo varias veces.
+A 聪明 ！ 听 起来 更 像 是 优点 。|Clever! That sounds more like a strength.|¡Qué listo! Suena más bien a una virtud.
+B 他 也 笑 了 ， 说 他们 正 需要 这样 的 人 。|He laughed too and said that's just the kind of person they need.|Él también se rio y dijo que necesitan justo a alguien así.
+A 那么 结果 什么 时候 能 知道 ？|So when will you know the result?|¿Y cuándo sabrás el resultado?
+B 最 晚 下 个 星期 五 。 不管 结果 怎么样 ， 我 都 学 到 了 很 多 。|Next Friday at the latest. Whatever the result, I learned a lot.|El viernes que viene, como muy tarde. Sea cual sea el resultado, aprendí mucho.
+? Why was he almost late?|¿Por qué casi llega tarde?|There was a traffic jam;He got up late;He went to the wrong place|Había atasco;Se levantó tarde;Se equivocó de lugar
+? How was he at first?|¿Cómo estaba al principio?|Very nervous;Quite relaxed;A bit angry|Muy nervioso;Bastante tranquilo;Algo enfadado
+? What weak point did he name?|¿Qué defecto dijo que tiene?|He is a bit slow;He is often late;He speaks too fast|Es un poco lento;A menudo llega tarde;Habla demasiado rápido
+? How did the manager react?|¿Cómo reaccionó el gerente?|He said they need such people;He asked him to leave;He did not listen|Dijo que necesitan gente así;Le pidió que se fuera;No lo escuchó
+D 搬到新城市|Moving to a new city|Mudarse a otra ciudad
+A 听说 你 要 离开 这里 ， 去 南方 工作 ， 是 真 的 吗 ？|I hear you're leaving to work in the south. Is it true?|He oído que te vas a trabajar al sur. ¿Es verdad?
+B 是 的 ， 下 个 月 就 走 。 公司 让 我 去 那边 当 经理 。|Yes, next month. The company is sending me there as a manager.|Sí, el mes que viene. La empresa me manda allí de gerente.
+A 祝贺 你 ！ 不过 你 在 这儿 住 了 八 年 ， 一定 很 难过 吧 ？|Congratulations! But you've lived here for eight years; you must be sad.|¡Enhorabuena! Pero llevas ocho años aquí, te dará pena, ¿no?
+B 当然 难过 。 这里 有 我 的 朋友 ， 还 有 我 最 喜欢 的 那 家 面馆 。|Of course. My friends are here, and so is my favourite noodle shop.|Claro que sí. Aquí están mis amigos y mi restaurante de fideos favorito.
+A 那边 的 气候 你 能 适应 吗 ？ 听说 夏天 特别 热 。|Will you get used to the climate there? They say summers are extremely hot.|¿Te acostumbrarás al clima? Dicen que en verano hace muchísimo calor.
+B 气候 我 不 担心 ， 我 担心 的 是 语言 。 那边 的 人 说 的 话 ， 我 一 句 也 听 不 懂 。|The climate doesn't worry me, the language does. I don't understand a word the locals say.|El clima no me preocupa, me preocupa el idioma. No entiendo ni una palabra de lo que dice la gente de allí.
+A 没 那么 严重 ， 年轻人 都 会 说 普通话 。|It's not that bad. Young people all speak Mandarin.|No es para tanto. Todos los jóvenes hablan mandarín.
+B 也 是 。 而且 公司 已经 帮 我 租 好 了 房子 ， 离 办公室 只有 两 站 地铁 。|True. And the company has already rented a flat for me, just two metro stops from the office.|Es verdad. Además, la empresa ya me ha alquilado un piso a solo dos paradas de metro.
+A 那 真 方便 ！ 你 的 家具 怎么 办 ？|How convenient! What about your furniture?|¡Qué cómodo! ¿Y tus muebles?
+B 很 多 都 送 给 朋友 了 。 对 了 ， 你 需要 沙发 吗 ？|I've given a lot of it to friends. By the way, do you need a sofa?|Muchos se los he dado a amigos. Por cierto, ¿necesitas un sofá?
+A 你 那个 沙发 才 买 了 一 年 ， 送 给 我 太 可惜 了 吧 ？|You only bought that sofa a year ago. Isn't it a pity to give it to me?|Solo hace un año que lo compraste. ¿No es una pena regalármelo?
+B 不 可惜 。 以后 我 回来 看 你 的 时候 ， 就 睡 在 上面 ！|Not at all. When I come back to see you, I'll sleep on it!|Para nada. Cuando vuelva a verte, ¡dormiré en él!
+A 好 ， 那么 说 定 了 。 走 以前 ， 我 请 你 吃 那 家 的 面条儿 。|Deal. Before you go, I'll treat you to those noodles.|Vale, trato hecho. Antes de que te vayas, te invito a esos fideos.
+? Why is B moving?|¿Por qué se muda B?|For a new job;To study;To be with family|Por un trabajo nuevo;Para estudiar;Para estar con su familia
+? What worries B most?|¿Qué le preocupa más a B?|The language;The climate;The rent|El idioma;El clima;El alquiler
+? Where is the new flat?|¿Dónde está el piso nuevo?|Two metro stops from the office;Next to a noodle shop;Outside the city|A dos paradas de metro de la oficina;Al lado de un restaurante;Fuera de la ciudad
+? What does B give to A?|¿Qué le da B a A?|A sofa;A table;A bicycle|Un sofá;Una mesa;Una bicicleta

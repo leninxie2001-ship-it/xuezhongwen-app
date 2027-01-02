@@ -1,9 +1,11 @@
-import { router, Stack, useLocalSearchParams } from 'expo-router';
+import { Redirect, Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Almost, ShieldSaved } from '../../components/Keep';
+import { LevelCard } from '../../components/Level';
 import { Bear } from '../../components/Bear';
+import { NextStep } from '../../components/NextStep';
 import { Quiz } from '../../components/Quiz';
 import { SaySheet } from '../../components/SayIt';
 import { WordPic } from '../../components/WordPic';
@@ -17,12 +19,17 @@ import { SPEAK } from '../../lib/speakText';
 import { useStore } from '../../lib/store';
 import { STUDY } from '../../lib/studyText';
 import { C, S } from '../../lib/theme';
+import { goBack } from '../../lib/back';
 
 /** Cards come in groups of about five, each with a short check, because ten at once are too many to keep. */
 const GROUP = 6;
 
-export default function Lesson() {
+export default function LessonScreen() {
   const unit = Number(useLocalSearchParams<{ unit: string }>().unit) || 0;
+  return UNITS[unit] ? <Lesson key={unit} unit={unit} /> : <Redirect href="/" />; // starts anew when one lesson follows another
+}
+
+function Lesson({ unit }: { unit: number }) {
   const u = UNITS[unit];
   const high = useWindowDimensions().height;
   const { lang, t, addXP, missed, known, finishLesson, streakNow } = useStore();
@@ -47,7 +54,7 @@ export default function Lesson() {
   if (phase === 'check' || phase === 'final') return (
     <SafeAreaView style={S.screen}>
       <Stack.Screen options={{ gestureEnabled: false }} />
-      <Quiz key={`${run}-${part}-${phase}`} items={items} onQuit={() => router.back()}
+      <Quiz key={`${run}-${part}-${phase}`} items={items} onQuit={() => goBack()}
         onAnswer={(it, good) => {
           const id = `${phase}${part} ${it.type === 'pair' ? 'pair ' : ''}${it.w.key}`, z = sum.current; // a word has more than one question
           if (good) { if (!z.missed.has(id)) z.ok++; z.gain += addXP(phase === 'check' ? 5 : 10); known(it.w.key); return false; }
@@ -87,11 +94,13 @@ export default function Lesson() {
             ))}
           </View>
           <View style={[pass ? S.tip : S.note, { alignSelf: 'stretch' }]}><Text style={pass ? S.tipT : S.noteT}>{res.newUnlock ? t.unlock : pass ? t.goalDone : t.need80}</Text></View>
+          <LevelCard gain={res.gain} week />
           <ShieldSaved />
           <Almost one />
+          {pass && <NextStep c={u.c} lv={u.lv} />}
           <View style={[S.row, { alignSelf: 'stretch' }]}>
-            <Pressable style={[S.btn, S.ghost, { flex: 1 }]} onPress={() => { sum.current = { ok: 0, all: 0, gain: 0, missed: new Set() }; setRun(run + 1); setPhase('final'); }}><Text style={S.ghostT}>{t.retry}</Text></Pressable>
-            <Pressable style={[S.btn, { flex: 1 }]} onPress={() => router.back()}><Text style={S.btnT}>{t.home}</Text></Pressable>
+            <Pressable style={[S.btn, pass && S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => { sum.current = { ok: 0, all: 0, gain: 0, missed: new Set() }; setRun(run + 1); setPhase('final'); }}><Text style={pass ? S.ghostT : S.btnT}>{t.retry}</Text></Pressable>
+            <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => goBack()}><Text style={S.ghostT}>{t.home}</Text></Pressable>
           </View>
         </ScrollView>
       </SafeAreaView>
@@ -102,7 +111,7 @@ export default function Lesson() {
     <SafeAreaView style={S.screen}>
       <ScrollView contentContainerStyle={[S.pad, { flexGrow: 1, paddingBottom: 8 }]}>
         <View style={st.head}>
-          <Pressable onPress={() => router.back()} hitSlop={12}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
+          <Pressable onPress={() => goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
           <View style={[S.bar, { flex: 1 }]}><View style={[S.barFill, { width: `${((i + 1) / u.words.length) * 100}%` }]} /></View>
           <Text style={{ fontWeight: '800' }}>{i + 1}/{u.words.length}</Text>
         </View>

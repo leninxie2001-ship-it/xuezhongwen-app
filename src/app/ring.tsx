@@ -1,11 +1,12 @@
 import { useAudioPlayer, setAudioModeAsync } from 'expo-audio';
-import { router, useLocalSearchParams, useNavigation } from 'expo-router';
+import { useLocalSearchParams, useNavigation } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { BackHandler, Pressable, ScrollView, Text, Vibration, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { fit, Item, meaning, options, QType } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 // The alarm screen: no close button, back is blocked, sound loops until enough right answers in a row.
 const BEEP = require('../../assets/alarm.wav');
@@ -52,7 +53,7 @@ export default function Ring() {
         {test && !done && (
           <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', minHeight: 44 }}>
             <Text style={{ color: '#fff', fontWeight: '700' }}>{t.testMode}</Text>
-            <Pressable onPress={() => router.back()} hitSlop={12}><Text style={{ color: '#fff', fontWeight: '800', fontSize: 16 }}>{t.testEnd}</Text></Pressable>
+            <Pressable onPress={() => goBack()} hitSlop={12}><Text style={{ color: '#fff', fontWeight: '800', fontSize: 16 }}>{t.testEnd}</Text></Pressable>
           </View>
         )}
         <Text style={{ fontSize: 72, fontWeight: '800', color: '#fff', textAlign: 'center' }}>{hm}</Text>
@@ -60,7 +61,7 @@ export default function Ring() {
           <View style={{ alignItems: 'center', marginTop: 30 }}>
             <Text style={{ fontSize: 84, color: '#fff', fontWeight: '900' }}>早</Text>
             <Text style={[S.h2, { color: '#fff', textAlign: 'center' }]}>{t.ringDone}</Text>
-            <Pressable style={[S.btn, S.ghost, { alignSelf: 'stretch', marginTop: 16 }]} onPress={() => router.back()}><Text style={S.ghostT}>{t.cont}</Text></Pressable>
+            <Pressable style={[S.btn, S.ghost, { alignSelf: 'stretch', marginTop: 16 }]} onPress={() => goBack()}><Text style={S.ghostT}>{t.cont}</Text></Pressable>
           </View>
         ) : (<>
           <Text style={[S.h2, { color: '#fff', textAlign: 'center' }]}>{t.ringT}</Text>

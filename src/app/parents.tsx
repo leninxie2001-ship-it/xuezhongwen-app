@@ -1,5 +1,4 @@
 import { onValue, ref, set } from 'firebase/database';
-import { router } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -7,6 +6,7 @@ import { useAccount } from '../lib/account';
 import { connect } from '../lib/room';
 import { dkey, useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 type Row = { parent: string; email: string; at: number; ok?: boolean };
 
@@ -23,7 +23,7 @@ export default function Parents() {
   return (
     <SafeAreaView style={S.screen}>
       <ScrollView contentContainerStyle={S.pad}>
-        <Pressable onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.back} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
+        <Pressable onPress={() => goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
         <Text style={S.h2}>{t.kdList}</Text>
         <Text style={S.sub}>{t.kdListS}</Text>
         {failed && <Text style={{ color: C.bad, fontWeight: '700', marginBottom: 12 }}>{t.pkNoNet}</Text>}

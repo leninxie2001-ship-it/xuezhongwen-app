@@ -1,4 +1,4 @@
-import { router, useLocalSearchParams } from 'expo-router';
+import { useLocalSearchParams } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -11,6 +11,7 @@ import { useStore } from '../lib/store';
 import { STUDY } from '../lib/studyText';
 import { PASS, talkAsks, title } from '../lib/teach';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 /** The long conversations of a level: listen without the text, answer questions, then read along and take a part. */
 export default function Listen() {
@@ -31,7 +32,7 @@ export default function Listen() {
   if (!talk || k == null) return (
     <SafeAreaView style={S.screen}>
       <ScrollView contentContainerStyle={S.pad}>
-        <Pressable onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.back} style={{ width: 32 }}><Text style={st.x}>×</Text></Pressable>
+        <Pressable onPress={() => goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack} style={{ width: 32 }}><Text style={st.x}>×</Text></Pressable>
         <Text style={{ color: C.mute, fontWeight: '700', marginTop: 8 }}>{levelTitle(c, lv)}</Text>
         <Text style={S.h2}>{x.lisT}</Text>
         <Text style={S.sub}>{x.lisHow}</Text>
@@ -80,7 +81,7 @@ export default function Listen() {
 
   return (
     <SafeAreaView style={S.screen}>
-      <Pressable onPress={list} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.back} style={{ width: 32, marginLeft: 16, marginTop: 12 }}><Text style={st.x}>×</Text></Pressable>
+      <Pressable onPress={list} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack} style={{ width: 32, marginLeft: 16, marginTop: 12 }}><Text style={st.x}>×</Text></Pressable>
       <TalkView key={`${run}-${phase}`} c={c} easy={lv <= 3} talk={talk} open={phase === 'read'} last={phase === 'read' ? t.alDone : undefined} onDone={() => (phase === 'read' ? list() : setPhase('ask'))} />
     </SafeAreaView>
   );

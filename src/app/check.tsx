@@ -1,4 +1,4 @@
-import { router, Stack } from 'expo-router';
+import { Stack } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -10,6 +10,7 @@ import { dayNow } from '../lib/srs';
 import { useStore } from '../lib/store';
 import { STUDY } from '../lib/studyText';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 /** What is still there of words that were not seen for a week. Every word is asked once. */
 export default function MemoryCheck() {
@@ -22,7 +23,7 @@ export default function MemoryCheck() {
     return shuffle([...makeItems(words.slice(0, half), ['mean'], lang), ...makeItems(words.slice(half), ['type'], lang)]);
   }, [words]);
   const n = useRef({ saw: 0, sawOf: 0, wrote: 0, wroteOf: 0 });
-  const quit = () => (router.canGoBack() ? router.back() : router.replace('/me'));
+  const quit = () => goBack('/me');
   const all = checksOf(s.checks, c), now = all.at(-1), before = all.at(-2);
 
   if (phase === 'quiz') return (
@@ -43,7 +44,7 @@ export default function MemoryCheck() {
   return (
     <SafeAreaView style={S.screen}>
       <ScrollView contentContainerStyle={S.pad}>
-        <Pressable onPress={quit} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.back} style={{ width: 32 }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
+        <Pressable onPress={quit} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack} style={{ width: 32 }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
         <View style={{ alignItems: 'center', gap: 6 }}>
           <Bear size={120} mood={phase === 'end' && now && pct(now.saw, now.sawOf) >= 70 ? 'party' : 'normal'} />
           <Text style={S.h2}>{x.memT}</Text>

@@ -5,6 +5,7 @@ import { ALL, BY, Course, COURSES, UNITS, Word } from './data';
 import { Lang, STRINGS, Strings } from './i18n';
 import { moveProgress } from './migrate';
 import { earned, gain, Games, mergeGames, NO_GAMES } from './look';
+import { weekDays, WEEK_GIFTS } from './level';
 import { mergeShield, NO_SHIELD, savable, Shield } from './keep';
 import { addChecks } from './memory';
 import { isMistakeKey } from './mistakes';
@@ -31,7 +32,7 @@ export type State = {
   cards: Cards; // what to review and when
   wrong: Record<string, number>; // mistakes by word key, from app versions before `cards`; always empty here, but those versions need it
   day: { d: string; xp: number; lessons: number };
-  week: { k: string; xp: number };
+  week: { k: string; xp: number; days?: string[] }; // days = those with a lesson, see lib/level.ts
   prev: { k: string; xp: number }; // the week before
   shield: Shield; // cards that save the streak, won in PK
   checks: string[]; // results of the memory check, see lib/memory.ts
@@ -54,7 +55,7 @@ function deviceLang() {
 const device = deviceLang();
 
 const DEF: State = {
-  lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'en' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, cards: {}, wrong: {},
+  lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'es' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, cards: {}, wrong: {},
   day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 }, prev: { k: '', xp: 0 }, shield: NO_SHIELD, checks: [], duo: [], look: '', sign: '', games: NO_GAMES, got: [], fresh: [],
   alarm: { time: '07:00', on: false, need: 3 }, quiet: false, begun: false, came: '',
 };
@@ -92,7 +93,7 @@ export function mergeState(cloud: State, phone: State): State {
   return {
     ...cloud, best, cards: mergeCards(cloud.cards, phone.cards), xp: Math.max(cloud.xp, phone.xp),
     look: cloud.look || phone.look, sign: cloud.sign || phone.sign, games: mergeGames(cloud.games, phone.games), got: [...new Set([...cloud.got, ...phone.got])],
-    streak: later.streak, last: later.last, day: top(cloud.day, roll(phone).day), week: top(cloud.week, roll(phone).week), prev: top(cloud.prev, roll(phone).prev),
+    streak: later.streak, last: later.last, day: top(cloud.day, roll(phone).day), week: { ...top(cloud.week, roll(phone).week), days: [...new Set([...(cloud.week.days ?? []), ...(roll(phone).week.days ?? [])])] }, prev: top(cloud.prev, roll(phone).prev),
     shield: mergeShield(cloud.shield, phone.shield, [cloud.last, phone.last]), duo: [...new Set([...cloud.duo, ...phone.duo])], checks: addChecks(cloud.checks, phone.checks),
   };
 }
@@ -167,10 +168,14 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     let gain = 0;
     if (x.day.lessons === 0) [x, gain] = withXP(x, 20);
     x = { ...x, day: { ...x.day, lessons: x.day.lessons + 1 } };
+    const before = weekDays(x);
     if (x.last !== today()) {
       const days = savable(x); // missed, but there are cards for them
       x = { ...x, streak: x.last === yday() || days.length ? x.streak + 1 : 1, last: today(), shield: days.length ? { ...x.shield, used: [...x.shield.used, ...days] } : x.shield };
     }
+    const now = [...new Set([...before, today()])], gift = now.length > before.length ? WEEK_GIFTS[now.length] ?? 0 : 0;
+    x = { ...x, xp: x.xp + gift, week: { ...x.week, days: now } };
+    gain += gift;
     set(() => x);
     return gain;
   }, [set]);

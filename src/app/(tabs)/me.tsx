@@ -5,14 +5,16 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar } from '../../components/Avatar';
 import { CourseSheet, FULL } from '../../components/CourseSheet';
 import { Almost, ShieldPanel } from '../../components/Keep';
+import { InstallRow } from '../../components/InstallRow';
 import { LangSwitch } from '../../components/LangSwitch';
+import { LevelCard, WeekLine } from '../../components/Level';
 import { SignPanel } from '../../components/SignPanel';
 import { TitleTag } from '../../components/TitleTag';
 import { useAccount } from '../../lib/account';
 import { BY, Course, COURSES, levelsOf, levelTitle, UNITS } from '../../lib/data';
 import { LOOK_TEXT, progress, readLook, tally } from '../../lib/look';
 import { pkConfigured } from '../../lib/room';
-import { today, useStore } from '../../lib/store';
+import { useStore } from '../../lib/store';
 import { checkReady, checksOf, pct } from '../../lib/memory';
 import { stepOf } from '../../lib/srs';
 import { STUDY } from '../../lib/studyText';
@@ -31,7 +33,6 @@ export default function Me() {
   const met = useMemo(() => Object.keys(s.cards).filter((k) => BY[k]), [s.cards]), stuck = met.filter((k) => stepOf(s.cards[k]) >= 4).length;
   const lastCheck = checksOf(s.checks, s.learn).at(-1), ready = checkReady(s.cards, s.checks, s.learn);
   const [have, all] = progress(s.got);
-  const dayXP = s.day.d === today() ? s.day.xp : 0;
 
   // The open course, and the others once something is done in them. Each shows the level it is set to.
   const rows = COURSES.filter((c) => c === s.learn || UNITS.some((u) => u.c === c && s.best[u.id] != null)).map((c) => {
@@ -60,14 +61,12 @@ export default function Me() {
           <Pressable style={[S.tip, { minHeight: 48, marginTop: 0, justifyContent: 'center' }]} accessibilityRole="button" onPress={() => router.push('/account')}><Text style={S.tipT}>{t.acKeep} ›</Text></Pressable>
         )}
         {pkConfigured && <SignPanel />}
+        <LevelCard />
+        <View style={S.panel}><WeekLine /></View>
         <View style={st.grid}>
-          {([[`🔥 ${streakNow()}`, t.streak], [String(s.xp), 'XP'], [String(n.words), t.meWords], [String(n.lessons), t.meDone]]).map(([v, l]) => (
+          {([[`🔥 ${streakNow()}`, t.streak], [String(n.words), t.meWords], [String(n.lessons), t.meDone]]).map(([v, l]) => (
             <View key={l} style={st.stat}><Text style={st.num}>{v}</Text><Text style={st.small}>{l}</Text></View>
           ))}
-        </View>
-        <View style={{ marginBottom: 24 }}>
-          <Text style={[st.small, { marginBottom: 6 }]}>{t.meToday(dayXP)}</Text>
-          <View style={S.bar}><View style={[S.barFill, { width: `${Math.min(100, dayXP / 3)}%` }]} /></View>
         </View>
 
         {met.length > 0 && (
@@ -109,6 +108,7 @@ export default function Me() {
           {pkConfigured && <Row title={t.acT} sub={login?.email} onPress={() => router.push('/account')} />}
           {admin && <Row title={t.adT} sub={t.adS} line onPress={() => router.push('/admin')} />}
           <Row title={t.meCourse} line={pkConfigured} onPress={() => setCourses(true)} />
+          <InstallRow />
           {Platform.OS !== 'web' && <Row title={t.alarm} line onPress={() => router.navigate('/alarm')} />}
           <View style={[st.row, st.line]}><Text style={[st.bold, { flex: 1 }]}>{t.meSound}</Text><Switch testID="sounds" accessibilityLabel={t.meSound} value={!s.quiet} onValueChange={(v) => set((y) => ({ ...y, quiet: !v }))} trackColor={{ true: C.jade }} /></View>
           {s.learn === 'zh' && <View style={[st.row, st.line]}><Text style={[st.bold, { flex: 1 }]}>{t.meLang}</Text><LangSwitch /></View>}
@@ -135,7 +135,7 @@ const st = StyleSheet.create({
   name: { color: '#fff', fontSize: 26, fontWeight: '900' },
   dress: { minHeight: 36, justifyContent: 'center', backgroundColor: 'rgba(0,0,0,.18)', borderRadius: 99, paddingHorizontal: 14, marginTop: 8 },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginBottom: 14 },
-  stat: { flexGrow: 1, flexBasis: '45%', backgroundColor: C.soft, borderRadius: 16, paddingVertical: 12, paddingHorizontal: 16 },
+  stat: { flexGrow: 1, flexBasis: '28%', backgroundColor: C.soft, borderRadius: 16, paddingVertical: 12, paddingHorizontal: 12 },
   num: { fontSize: 24, fontWeight: '900', color: C.ink },
   small: { color: C.mute, fontSize: 14 },
   bold: { fontWeight: '800', fontSize: 16, color: C.ink },

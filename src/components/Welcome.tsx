@@ -1,11 +1,11 @@
 import { router } from 'expo-router';
+import { useEffect } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { COURSES } from '../lib/data';
 import { pkConfigured } from '../lib/room';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
-import { FULL } from './CourseSheet';
+import { coursesFor, FULL } from './CourseSheet';
 import { Doctor } from './Doctor';
 import { InvitedHello } from './Gift';
 import { LangSwitch } from './LangSwitch';
@@ -15,6 +15,8 @@ export function Welcome() {
   const { s, t, set } = useStore();
   const { top, bottom } = useSafeAreaInsets();
   const small = useWindowDimensions().height < 700; // the courses have to be in sight
+  useEffect(() => { if (s.learn === 'en') set((x) => ({ ...x, learn: 'es' })); }, [s.learn]); // saved by a phone in Chinese before the English course was paused
+  const begin = () => set((x) => ({ ...x, begun: true }));
   return (
     <View style={S.screen}>
       <ScrollView contentContainerStyle={{ flexGrow: 1 }}>
@@ -26,13 +28,13 @@ export function Welcome() {
         <View style={[st.col, { paddingTop: 20 }]}>
           <InvitedHello />
           <Text style={st.ask}>{t.course}</Text>
-          {COURSES.map((c) => {
+          {coursesFor(s).map((c) => {
             const on = c === s.learn;
             return (
               <Pressable key={c} testID={`course-${c}`} accessibilityRole="radio" accessibilityState={{ checked: on }} onPress={() => set((x) => ({ ...x, learn: c }))} style={[st.course, on && { borderColor: C.red, backgroundColor: C.soft }]}>
                 <View style={{ flex: 1 }}>
                   <Text style={{ fontWeight: '800', fontSize: 17, color: C.ink }}>{FULL[c][0]}</Text>
-                  <Text style={{ color: C.mute }}>{FULL[c][1]}</Text>
+                  <Text style={{ color: C.mute }}>{FULL[c][1]}{c !== 'zh' && ` · ${t.forZh}`}</Text>
                 </View>
                 <View style={[st.dot, on && { backgroundColor: C.red, borderColor: C.red }]}>{on && <Text style={{ color: '#fff', fontWeight: '900' }}>✓</Text>}</View>
               </Pressable>
@@ -41,8 +43,11 @@ export function Welcome() {
         </View>
       </ScrollView>
       <View style={[st.col, { paddingTop: 10, paddingBottom: Math.max(12, bottom) }]}>
-        <Pressable testID="start" style={S.btn} accessibilityRole="button" onPress={() => set((x) => ({ ...x, begun: true }))}><Text style={[S.btnT, { fontSize: 19 }]}>{t.wcGo}</Text></Pressable>
+        <Pressable testID="start" style={S.btn} accessibilityRole="button" onPress={begin}><Text style={[S.btnT, { fontSize: 19 }]}>{t.wcGo}</Text></Pressable>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', columnGap: 12 }}>
+        <Pressable testID="some" style={st.link} accessibilityRole="button" onPress={() => { begin(); router.push('/place'); }}><Text style={{ color: C.red, fontWeight: '800', fontSize: 16 }}>{t.wcSome}</Text></Pressable>
         {pkConfigured && <Pressable style={st.link} accessibilityRole="button" onPress={() => router.push({ pathname: '/account', params: { from: 'start' } })}><Text style={{ color: C.red, fontWeight: '800', fontSize: 16 }}>{t.wcIn}</Text></Pressable>}
+        </View>
       </View>
     </View>
   );

@@ -1,4 +1,3 @@
-import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -9,6 +8,7 @@ import { COURSES, levelName, levelsOf, levelTitle, UNITS } from '../lib/data';
 import { Node, nodeInfo, nodeName, openNode, pathOf } from '../lib/path';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 /** For whoever runs the app (`admins/{uid}` in the database): opens any lesson, conversation, story, test or mock exam. */
 export default function Admin() {
@@ -40,7 +40,7 @@ export default function Admin() {
   return (
     <SafeAreaView style={S.screen}>
       <View style={st.top}>
-        <Pressable onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.back} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
+        <Pressable onPress={() => goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
         <Text style={S.h2}>{t.adT}</Text>
         <Text style={[S.sub, { marginBottom: 12 }]}>{t.adS}</Text>
         <View style={st.row}>{COURSES.map((x) => chip(x, x === c, TITLE[x], TITLE[x], () => set((y) => ({ ...y, learn: x }))))}</View>

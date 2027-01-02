@@ -14,8 +14,9 @@ import { claimGift, GIFT, INVITE_TEXT, inviteLink, isCode, useJoined } from '../
 import { gain, packLook } from '../lib/look';
 import { hasProgress, useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
-const out = () => (router.canGoBack() ? router.back() : router.replace('/'));
+const out = () => goBack();
 
 /** Three uses: a link that was opened (`from`), the present after the first lesson, and otherwise my own link. */
 export default function InviteScreen() {
@@ -30,7 +31,7 @@ export default function InviteScreen() {
   return (
     <SafeAreaView style={S.screen}>
       <ScrollView contentContainerStyle={S.pad} keyboardShouldPersistTaps="handled">
-        <Pressable onPress={out} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.back} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
+        <Pressable onPress={out} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
         {mode === 'claim' ? <Claim /> : mode === 'late' && from !== me?.code ? <Late code={from!} /> : <Mine own={mode === 'late'} />}
       </ScrollView>
     </SafeAreaView>

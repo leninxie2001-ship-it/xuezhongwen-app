@@ -51,6 +51,9 @@ Things such as 苹果 have a still picture from Fluent Emoji, shown at the same 
 
 ### English and Spanish courses
 
+The English course is paused: `coursesFor` in `src/components/CourseSheet.tsx` offers it only to learners who are already in it.
+To bring it back, remove that condition.
+
 `content/en1.txt` … `en6.txt` (A1, A2 Key, B1 Preliminary, B2 First, C1 Advanced, IELTS; about 2,600 words) and
 `content/es1.txt` … `es5.txt` (DELE A1 to C1; 601, 886, 1,450, 1,722 and 1,749 words, 6,408 in all), one word per line:
 `word|sounds|chinese|example|example Chinese`. A line `#zh` starts a named lesson. Spanish nouns carry their article.
@@ -99,7 +102,9 @@ draw them with the things in `teachKit.tsx`, and the lists at the end of those f
 are the lesson's own examples or questions, which have a translation and mostly a recording. After changing a film or a text in `content/teach/`, run
 `node scripts/check-films.mjs`. With less motion set on the phone, only the last picture is shown.
 
-"Find my level" asks a few words of each level and suggests where to start. Nothing is locked between levels.
+"Find my level" asks a few words of each level and suggests where to start. Nothing is locked between levels. Whoever knows a stage already can
+take its test at once from the stage heading (`canJump` in `src/lib/path.ts`): with 80% the whole stage is open and the next one begins.
+After a passed step the result page leads straight on to the next one (`NextStep.tsx`).
 
 ## Short stories
 
@@ -210,6 +215,14 @@ phone and computer use the same Expo account, so it does not work for sharing wi
 
 In a browser window 900 px or wider the app uses a computer layout (`src/lib/wide.ts`): menu at the side, lessons in two
 columns, and lessons, games and forms in a centred column. Phones and the installed app keep the phone layout.
+
+### The page around the app
+
+`public/index.html` is the page that the app runs in: it keeps browsers from translating it (that would translate the words to learn and break the
+page), picks fonts with simplified characters, and holds the picture for shared links (`share.png`). With `manifest.webmanifest` and `icons/` the site can be put on the home screen; My page >
+Settings explains how (`InstallRow.tsx`). After a new version is published, a page that is still open asks for files that are gone. `Crash.tsx` then
+loads the page again, and `server/firebase.json` keeps browsers from holding on to the old start page and answers missing files with an error instead
+of the start page. Close screens with `goBack()` from `src/lib/back.ts`, not `router.back()`: after a reload there is nothing to go back to.
 
 ### The address
 
@@ -328,6 +341,11 @@ Friends receive the bear as six to eight characters in `users/{uid}/look`, and o
 All three are in `src/lib/keep.ts` and `src/components/Keep.tsx`. A streak card saves one missed day. It is earned with 10 PK wins in all or 5 in a row,
 never against the computer; leaving a game ends the row. Cards are used when the first lesson after the missed days is finished, and only if there
 are enough for all of those days.
+
+Bear level: a line from the level now to the next, worked out from all XP ever earned (`src/lib/level.ts`), so it never goes down. Level n takes
+`min(300, 30 + 30n)` XP to leave. Levels give backgrounds and one fur colour (goal kind `bear` in `src/lib/look.ts`). It is separate from the
+course level (A1, HSK 1) and from the PK points. Weekly goal: a finished lesson on any 5 days, Monday to Sunday. Day 3 gives 50 XP and day 5
+gives 100 XP, outside the daily limit and the weekly ranking.
 
 Quest with a friend: when two friends each earn 300 XP in the same week, both get 50 XP (outside the ranking), and pieces for the bear after 1, 3, 6
 and 10 such weeks. Each phone works this out from the weekly XP in both profiles. `users/{uid}/prev` holds the week before, so that whoever opens the

@@ -7,6 +7,7 @@ import { InviteEntry } from '../../components/Gift';
 import { TitleTag } from '../../components/TitleTag';
 import { AddFriendPanel, NamePanel, PrivacyPanel } from '../../components/FriendPanels';
 import { DuoQuest } from '../../components/Keep';
+import { LevelMore } from '../../components/Level';
 import { canPlay, Friend, useFriends } from '../../lib/friends';
 import { GOALS, isLook, LOOK_TEXT, PART_KEYS, pieceId, readLook } from '../../lib/look';
 import { pkConfigured } from '../../lib/room';
@@ -15,7 +16,6 @@ import { monday, today, useStore } from '../../lib/store';
 import { C, S } from '../../lib/theme';
 import { useWide } from '../../lib/wide';
 
-const GOAL_EACH = 600; // weekly XP per person, about two full days
 /** What a friend wears that had to be earned. */
 const worn = (look?: string) => { const l = readLook(isLook(look) ? look : ''); return PART_KEYS.map((p) => pieceId(p, l[p])).filter((id) => GOALS[id]); };
 
@@ -37,8 +37,6 @@ function Friends() {
   const mine: Row = { key: 'me', name: t.you, xp: myXP };
   const list = [mine, ...friends.map((f): Row => ({ key: f.uid, name: f.name, xp: f.xp, f }))].sort((a, b) => b.xp - a.xp);
   const above = list[list.indexOf(mine) - 1];
-  const total = list.reduce((a, x) => a + x.xp, 0);
-  const goal = GOAL_EACH * list.length;
   const invite = async (f: Friend) => { if (await sendInvite(f)) router.push('/duel'); };
 
   return (
@@ -63,7 +61,8 @@ function Friends() {
                 </View>
                 <View style={{ flex: 1 }}>
                   <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}><Text style={[st.name, { flexShrink: 1 }]} numberOfLines={1}>{name}</Text><TitleTag look={f ? f.look : s.look} /></View>
-                  <Text style={st.small}>{!f ? `${dayXP}/300 XP · ${t.today}` : <><Text style={f.online && { color: C.jade, fontWeight: '800' }}>{f.online ? '●' : '○'} {!f.online ? t.pkAway : f.busy ? t.pkBusy : t.pkOnline}</Text> · {t.pkWins(f.wins)}</>}</Text>
+                  <Text style={st.small}>{!f ? `${t.today} +${dayXP} XP` : <><Text style={f.online && { color: C.jade, fontWeight: '800' }}>{f.online ? '●' : '○'} {!f.online ? t.pkAway : f.busy ? t.pkBusy : t.pkOnline}</Text> · {t.pkWins(f.wins)}</>}</Text>
+                  {list[0].xp > 0 && <View style={[S.bar, { height: 6, marginTop: 4 }]}><View style={[S.barFill, { width: `${(xp / list[0].xp) * 100}%` }]} /></View>}
                 </View>
                 <Text style={st.name}>{xp} XP</Text>
               </Pressable>
@@ -98,22 +97,12 @@ function Friends() {
         </View>
 
         {pkConfigured && <DuoQuest friends={friends} />}
-        {friends.length > 1 && (
-          <View style={S.panel}>
-            <Text style={st.name}>{t.team} · {Math.min(total, goal)}/{goal} XP</Text>
-            <Text style={[S.sub, { marginBottom: 8 }]}>{t.teamS}</Text>
-            <View style={S.bar}><View style={[S.barFill, { width: `${Math.min(100, (total / goal) * 100)}%` }]} /></View>
-          </View>
-        )}
         {/* The first time, only the name is asked; after that my friend code exists. */}
         {pkConfigured && <InviteEntry />}
         {pkConfigured && (me ? <AddFriendPanel /> : <NamePanel />)}
 
         </View><View style={rail && { flex: 2 }}>
-        <View style={S.panel}>
-          <Text style={[st.name, { marginBottom: 6 }]}>{t.rules}</Text>
-          {[t.r1, t.r2, t.r3, t.r4].map((r) => <Text key={r} style={{ color: C.ink, lineHeight: 24 }}>• {r}</Text>)}
-        </View>
+        <LevelMore />
         <PrivacyPanel />
         </View></View>
       </ScrollView>

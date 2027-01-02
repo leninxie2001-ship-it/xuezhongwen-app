@@ -1,0 +1,41 @@
+<!doctype html>
+<!-- translate="no": a browser that translates the page would translate the words to learn, and break it. lang is set by the app. -->
+<html lang="es" translate="no" class="notranslate">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="google" content="notranslate" />
+    <title>Aprendoso 学熊</title>
+    <meta name="description" content="Aprende chino gratis, desde cero hasta HSK 9 · Learn Chinese for free · 免费学中文和西班牙语" />
+    <meta name="theme-color" content="#7a4321" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Aprendoso" />
+    <meta property="og:title" content="Aprendoso 学熊" />
+    <meta property="og:description" content="Aprende chino gratis, desde cero hasta HSK 9 · Learn Chinese for free" />
+    <meta property="og:url" content="https://aprendoso.web.app/" />
+    <meta property="og:image" content="https://aprendoso.web.app/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/180.png" />
+    <meta name="apple-mobile-web-app-title" content="Aprendoso" />
+    <style id="expo-reset">
+      html, body { height: 100%; }
+      body { overflow: hidden; margin: 0; background: #fff; }
+      #root { display: flex; height: 100%; flex: 1; }
+      /* Chinese characters in their simplified forms: without this, computers set to another language may show Japanese ones. */
+      [dir='auto'], input, textarea { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Noto Sans CJK SC', sans-serif !important; }
+      #wait { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+      #root:not(:empty) + #wait { display: none; }
+      #wait img { width: 112px; border-radius: 26px; animation: wait 1.4s ease-in-out infinite; }
+      @keyframes wait { 50% { transform: scale(0.94); opacity: 0.75; } }
+      @media (prefers-reduced-motion: reduce) { #wait img { animation: none; } }
+    </style>
+  </head>
+  <body>
+    <noscript>Aprendoso necesita JavaScript. · Aprendoso needs JavaScript. · 请打开浏览器的 JavaScript。</noscript>
+    <div id="root"></div>
+    <div id="wait" aria-hidden="true"><img src="/icons/192.png" alt="" /></div>
+  </body>
+</html>

@@ -1,4 +1,4 @@
-import { router, useLocalSearchParams } from 'expo-router';
+import { useLocalSearchParams } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -10,6 +10,7 @@ import { useStore } from '../lib/store';
 import { storiesOf, storyAsks, storyId } from '../lib/story';
 import { title } from '../lib/teach';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 /** One story: read it, then three questions. */
 export default function StoryScreen() {
@@ -21,7 +22,7 @@ export default function StoryScreen() {
   const [end, setEnd] = useState<{ pct: number; gain: number } | null>(null);
   const gain = useRef(0);
   const asks = useMemo(() => (story ? storyAsks(story, lang, t) : []), [asking]);
-  const quit = () => (router.canGoBack() ? router.back() : router.replace('/'));
+  const quit = () => goBack();
   if (!story) return null;
 
   if (end) return (
@@ -45,7 +46,7 @@ export default function StoryScreen() {
         <Exam c={c} asks={asks} onQuit={() => setAsking(false)} onAnswer={(_, good) => { if (good) gain.current += addXP(10); }}
           onDone={(right) => { const pct = Math.round((right / asks.length) * 100); setEnd({ pct, gain: gain.current + finish(storyId(c, lv, k), pct) }); }} />
       ) : (<>
-        <Pressable onPress={quit} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.back} style={{ width: 32, marginLeft: 16, marginTop: 12 }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
+        <Pressable onPress={quit} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack} style={{ width: 32, marginLeft: 16, marginTop: 12 }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
         <StoryText c={c} story={story} onDone={() => setAsking(true)} />
       </>)}
     </SafeAreaView>

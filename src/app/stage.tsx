@@ -1,9 +1,11 @@
-import { router, useLocalSearchParams } from 'expo-router';
+import { useLocalSearchParams } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Almost, ShieldSaved } from '../components/Keep';
+import { LevelCard } from '../components/Level';
 import { Exam } from '../components/Exam';
+import { NextStep } from '../components/NextStep';
 import { TalkView } from '../components/TalkView';
 import { filmOf, TeachFilm } from '../components/TeachFilm';
 import { useEndChime } from '../lib/chime';
@@ -12,10 +14,16 @@ import { say } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { Ask, grammarAsks, isText, levelTest, levelTestId, Line, PASS, pinyin, show, stagesOf, stageTest, Step, stepId, talkAsks, title, tx } from '../lib/teach';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 /** The part of a stage after its words. step: g = grammar, d = conversations, t = stage test, l = test of the whole level. */
+type Params = { c: Course; lv: string; k: string; step: Step | 'l' };
 export default function StageScreen() {
-  const p = useLocalSearchParams<{ c: Course; lv: string; k: string; step: Step | 'l' }>();
+  const p = useLocalSearchParams<Params>();
+  return <StageView key={[p.c, p.lv, p.k, p.step].join()} p={p} />; // starts anew when one step follows another
+}
+
+function StageView({ p }: { p: Params }) {
   const { t, lang, set, addXP, missed, known, finish, streakNow } = useStore();
   const c = p.c ?? 'zh', lv = Number(p.lv) || 1, k = Number(p.k) || 0, step = p.step ?? 'g';
   const stage = stagesOf(c, lv)[step === 'l' ? 0 : k]; // the level test belongs to no stage, and its k is one past the last
@@ -29,7 +37,7 @@ export default function StageScreen() {
   const parts = step === 'g' ? stage?.grammar.length : step === 'd' ? stage?.talks.length : 1;
   const asks = useMemo<Ask[]>(() => (!stage ? [] : step === 'g' ? grammarAsks(c, stage.grammar[part], lang, t) : step === 'd' ? talkAsks(stage.talks[part], lang, t)
     : step === 't' ? stageTest(c, lv, k, lang, t) : levelTest(c, lv, lang, t)), [run, part, lang]);
-  const quit = () => router.back();
+  const quit = () => goBack();
   if (!stage) return null;
 
   const done = (right: number) => {
@@ -56,12 +64,14 @@ export default function StageScreen() {
             {[[`${end.pct}%`, t.acc], [`+${end.gain}`, t.xpE], [String(streakNow()), t.streak]].map(([b, l]) => <View key={l} style={st.stat}><Text style={st.statB}>{b}</Text><Text style={{ fontSize: 13, color: C.mute }}>{l}</Text></View>)}
           </View>
           <View style={[pass ? S.tip : S.note, { alignSelf: 'stretch' }]}><Text style={pass ? S.tipT : S.noteT}>{!pass ? t.need80st : up ? t.lvPass(levelTitle(c, lv), levelTitle(c, up)) : t.stepOk}</Text></View>
+          <LevelCard gain={end.gain} week />
           <ShieldSaved />
           <Almost one />
           {up > 0 && <Pressable style={[S.btn, { alignSelf: 'stretch' }]} accessibilityRole="button" onPress={() => { set((x) => ({ ...x, levels: { ...x.levels, [c]: up } })); quit(); }}><Text style={S.btnT}>{t.goLevel(levelTitle(c, up))}</Text></Pressable>}
+          {pass && !up && <NextStep c={c} lv={lv} />}
           <View style={[S.row, { alignSelf: 'stretch' }]}>
-            <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={again}><Text style={S.ghostT}>{t.retry}</Text></Pressable>
-            <Pressable style={[S.btn, up > 0 && S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={quit}><Text style={up > 0 ? S.ghostT : S.btnT}>{t.home}</Text></Pressable>
+            <Pressable style={[S.btn, pass && S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={again}><Text style={pass ? S.ghostT : S.btnT}>{t.retry}</Text></Pressable>
+            <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={quit}><Text style={S.ghostT}>{t.home}</Text></Pressable>
           </View>
         </ScrollView>
       </SafeAreaView>
@@ -79,7 +89,7 @@ export default function StageScreen() {
   return (
     <SafeAreaView style={S.screen}>
       <View style={st.head}>
-        <Pressable onPress={quit} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.back}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
+        <Pressable onPress={quit} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
         <View style={[S.bar, { flex: 1 }]}><View style={[S.barFill, { width: `${(part / parts) * 100}%` }]} /></View>
         <Text style={{ fontWeight: '800', color: C.ink }}>{part + 1}/{parts}</Text>
       </View>

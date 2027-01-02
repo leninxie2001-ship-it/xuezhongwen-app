@@ -1,13 +1,14 @@
 import { router } from 'expo-router';
 import { BottomTabBar, type BottomTabBarProps, Tabs } from 'expo-router/js-tabs';
 import { useEffect, useState } from 'react';
-import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Platform, Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar } from '../../components/Avatar';
 import { Bear } from '../../components/Bear';
 import { CourseSheet, TITLE } from '../../components/CourseSheet';
 import { Icon, type IconName } from '../../components/Icon';
 import { LangSwitch } from '../../components/LangSwitch';
+import { LevelChip } from '../../components/Level';
 import { StreakSheet } from '../../components/StreakSheet';
 import { Welcome } from '../../components/Welcome';
 import { useAccount } from '../../lib/account';
@@ -20,7 +21,7 @@ function Header() {
   const [open, setOpen] = useState(false);
   const [streak, setStreak] = useState(false);
   const { s, t, set, streakNow } = useStore();
-  const top = useSafeAreaInsets().top;
+  const top = useSafeAreaInsets().top, { width } = useWindowDimensions(); // on a narrow phone the language is only on My page
   const chip = { backgroundColor: 'rgba(0,0,0,.18)', borderRadius: 99, paddingVertical: 5, paddingHorizontal: 11 } as const;
   return (
     <View style={{ backgroundColor: C.red, paddingTop: top + 8, paddingBottom: 12, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', gap: 7 }}>
@@ -31,8 +32,8 @@ function Header() {
       <Pressable style={chip} hitSlop={{ top: 10, bottom: 10 }} onPress={() => setStreak(true)} accessibilityRole="button" accessibilityLabel={t.stT(streakNow())} testID="streak">
         <Text style={{ color: '#fff', fontWeight: '800', userSelect: 'none' }}>🔥 {t.days(streakNow())}</Text>
       </Pressable>
-      <View style={chip}><Text style={{ color: '#fff', fontWeight: '800' }}>{s.xp} XP</Text></View>
-      {s.learn === 'zh' && <Pressable onPress={() => set((x) => ({ ...x, lang: x.lang === 'en' ? 'es' : 'en' }))}
+      <LevelChip />
+      {s.learn === 'zh' && width >= 360 && <Pressable onPress={() => set((x) => ({ ...x, lang: x.lang === 'en' ? 'es' : 'en' }))}
         style={{ borderWidth: 2, borderColor: 'rgba(255,255,255,.7)', borderRadius: 10, paddingVertical: 4, paddingHorizontal: 10 }}>
         <Text style={{ color: '#fff', fontWeight: '800' }}>{s.lang === 'en' ? 'ES' : 'EN'}</Text>
       </Pressable>}
@@ -74,7 +75,7 @@ function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps)
       <View style={{ flex: 1 }} />
       <View style={sd.stats}>
         <Pressable style={{ flex: 1 }} onPress={() => setStreak(true)} accessibilityRole="button" accessibilityLabel={t.stT(streakNow())}><Text style={sd.statN}>🔥 {streakNow()}</Text><Text style={sd.statL}>{t.streak}</Text></Pressable>
-        <View style={{ flex: 1 }}><Text style={sd.statN}>{s.xp}</Text><Text style={sd.statL}>XP</Text></View>
+        <LevelChip side />
       </View>
       {s.learn === 'zh' && <View style={{ marginTop: 10 }}><LangSwitch /></View>}
       <StreakSheet open={streak} onClose={() => setStreak(false)} />

@@ -2,6 +2,7 @@ import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Avatar } from '../../components/Avatar';
+import { pointsText } from '../../components/PkPoints';
 import { Icon, type IconName } from '../../components/Icon';
 import { useAccount } from '../../lib/account';
 import { useFriends } from '../../lib/friends';
@@ -14,10 +15,10 @@ import { useWide } from '../../lib/wide';
 
 /** All games: find an opponent, play with a friend, or open a room. The screens behind ask for age and name where they need them. */
 export default function Games() {
-  const { s, t } = useStore();
+  const { s, lang, t } = useStore();
   const { wide } = useWide();
   const { age, kid, social } = useAccount();
-  const { me, friends, notice, busy, clearNotice, startMatch, score } = useFriends();
+  const { me, friends, notice, busy, clearNotice, startMatch, score, rank } = useFriends();
   const [, redraw] = useState(0);
   useFocusEffect(useCallback(() => clearNotice, []));
   const pause = Math.ceil(pauseLeft(s.games.rec, Date.now()) / 1000);
@@ -39,7 +40,7 @@ export default function Games() {
             <View style={[st.face, st.who]}><Text style={st.q}>?</Text></View>
           </View>
           <Text style={st.lead}>{t.gaS}</Text>
-          {me && <Text style={{ color: '#fff', textAlign: 'center' }}>{t.mtScore(score)}</Text>}
+          {me && <Text style={{ color: '#fff', textAlign: 'center' }}>{t.mtScore(pointsText(rank, score, lang))}</Text>}
           <Pressable testID="match" style={[st.go, off && { opacity: 0.5 }]} disabled={off} accessibilityRole="button" onPress={match}>
             <Text style={st.goT}>{pause ? t.mtPauseIn(`${Math.floor(pause / 60)}:${String(pause % 60).padStart(2, '0')}`) : t.mtStart}</Text>
           </Pressable>

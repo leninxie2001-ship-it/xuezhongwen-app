@@ -10,7 +10,7 @@ import { onIdTokenChanged } from 'firebase/auth';
 import { clearWins, connect, createRoom, dropMyRooms, dropOpen, forgetUser, guarded, joinRoom, loadOpen, loadWins, Me, openAuth, pkConfigured, raiseWins, roomError, Seat, sendLook, serverNow, setReady, signIn, stateOf } from './room';
 import { openBot } from './bot';
 import { forgetInvites } from './invite';
-import { canMatch, findRival, leftGame, pauseLeft, pkScore, QUIT_COST, WhyNot } from './match';
+import { canMatch, findRival, leftGame, levelOf, pauseLeft, pkScore, QUIT_COST, WhyNot } from './match';
 import { leaveLastParty, PARTY_NAME_KEY } from './party';
 import { mask, useBlocked } from './safety';
 import { monday, useStore } from './store';
@@ -57,6 +57,8 @@ type Ctx = {
   decline: (i: Invite) => void;
   /** My score for matching. */
   score: number;
+  /** The level these points are for, such as "es1". */
+  rank: string;
   matching: boolean;
   /** Why the others who are looking do not fit. */
   whyNot: WhyNot;
@@ -85,7 +87,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
   const units = useMemo(() => packUnits(s.learn, (id) => s.best[id] != null), [s.best, s.learn]);
   const week: Week = { k: s.week.k, xp: Math.min(WEEK_MAX, s.week.xp) };
   const away = !!seat || inParty || matching;
-  const score = pkScore(units, s.games.rec);
+  const score = pkScore(units, s.games.rec), rank = levelOf(units);
   const look = s.look || FIRST_LOOK;
   const sign = s.sign;
   const path = usePathname();
@@ -350,7 +352,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
       if (how === 'on') { setSeat({ code: g.code, uid, rival: true, back: g.n }); if (live.current.path !== '/duel') router.push('/duel'); return; }
       dropOpen();
       if (how === 'fair') return;
-      setState((x) => ({ ...x, games: { ...x.games, rec: leftGame(x.games.rec) } }));
+      setState((x) => ({ ...x, games: { ...x.games, rec: leftGame(x.games.rec, live.current.units) } }));
       setNotice(live.current.t.mtLeft(QUIT_COST));
     })();
     return () => { over = true; };
@@ -443,7 +445,7 @@ export function FriendsProvider({ children }: { children: React.ReactNode }) {
     <C.Provider value={{
       me, friends, seat, notice, busy, invite: away ? null : fresh[0] ?? null,
       clearNotice: () => setNotice(''), saveName, addFriend, removeFriend, deleteOnline, goAway, moveTo, sendInvite, inviteToParty, setInParty, accept,
-      score, matching, whyNot, startMatch, stopMatch: () => setMatching(false),
+      score, rank, matching, whyNot, startMatch, stopMatch: () => setMatching(false),
       decline: (i) => { if (me) dropInvite(me.uid, i.from); },
       leave: (room) => setSeat((x) => (x?.code === room ? null : x)),
     }}>{children}</C.Provider>

@@ -2,7 +2,7 @@ import { Redirect, Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { Almost, ShieldSaved } from '../../components/Keep';
+import { ShieldSaved } from '../../components/Keep';
 import { LevelCard } from '../../components/Level';
 import { Bear } from '../../components/Bear';
 import { NextStep } from '../../components/NextStep';
@@ -96,13 +96,14 @@ function Lesson({ unit }: { unit: number }) {
           <View style={[pass ? S.tip : S.note, { alignSelf: 'stretch' }]}><Text style={pass ? S.tipT : S.noteT}>{res.newUnlock ? t.unlock : pass ? t.goalDone : t.need80}</Text></View>
           <LevelCard gain={res.gain} week />
           <ShieldSaved />
-          <Almost one />
+        </ScrollView>
+        <View style={S.foot}>
           {pass && <NextStep c={u.c} lv={u.lv} />}
-          <View style={[S.row, { alignSelf: 'stretch' }]}>
+          <View style={[S.row, !pass && { marginTop: 0 }]}>
             <Pressable style={[S.btn, pass && S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => { sum.current = { ok: 0, all: 0, gain: 0, missed: new Set() }; setRun(run + 1); setPhase('final'); }}><Text style={pass ? S.ghostT : S.btnT}>{t.retry}</Text></Pressable>
             <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => goBack()}><Text style={S.ghostT}>{t.home}</Text></Pressable>
           </View>
-        </ScrollView>
+        </View>
       </SafeAreaView>
     );
   }

@@ -20,7 +20,8 @@ import { useWide } from '../../lib/wide';
 const worn = (look?: string) => { const l = readLook(isLook(look) ? look : ''); return PART_KEYS.map((p) => pieceId(p, l[p])).filter((id) => GOALS[id]); };
 
 export default function FriendsTab() {
-  return <SocialGate><Friends /></SocialGate>;
+  const { t } = useStore();
+  return <SocialGate intro={[t.friends, t.frAlone]}><Friends /></SocialGate>;
 }
 
 function Friends() {

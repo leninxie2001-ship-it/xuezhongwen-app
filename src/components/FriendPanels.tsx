@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Linking, Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Linking, Platform, Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { cleanName, NAME_MAX } from '../lib/duel';
 import { AccountError, useAccount } from '../lib/account';
 import { useFriends } from '../lib/friends';
@@ -15,7 +15,14 @@ export function AddFriendPanel() {
   const { t } = useStore();
   const { me, busy, addFriend } = useFriends();
   const [code, setCode] = useState('');
+  const [copied, setCopied] = useState(false);
   if (!me) return null;
+  const send = async () => {
+    const message = t.pkShareMsg(me.code);
+    try { // most browsers on computers have no window for sharing
+      if (Platform.OS === 'web' && !navigator.share) { await navigator.clipboard.writeText(message); setCopied(true); setTimeout(() => setCopied(false), 2500); } else await Share.share({ message });
+    } catch { /* closed without sharing */ }
+  };
   const off = code.length < 8 || busy;
   return (
     <View style={S.panel}>
@@ -29,7 +36,7 @@ export function AddFriendPanel() {
       </View>
       <View style={st.mine}>
         <Text style={{ flex: 1, color: C.ink }}>{t.pkMyCode} <Text testID="mycode" style={{ fontWeight: '900' }} selectable>{me.code}</Text></Text>
-        <Pressable hitSlop={10} accessibilityRole="button" onPress={() => { Share.share({ message: t.pkShareMsg(me.code) }).catch(() => {}); }}><Text style={{ color: C.red, fontWeight: '800' }}>{t.pkShare}</Text></Pressable>
+        <Pressable hitSlop={10} accessibilityRole="button" onPress={send}><Text style={{ color: C.red, fontWeight: '800' }}>{copied ? t.gmCopied : t.pkShare}</Text></Pressable>
       </View>
     </View>
   );

@@ -10,7 +10,7 @@ import { C, S } from '../../lib/theme';
 import { levelsWithStages } from '../../lib/teach';
 import { useWide } from '../../lib/wide';
 
-const SHOWN = 40;
+const SHOWN = 15;
 
 export default function Review() {
   const { s, t, lang } = useStore();
@@ -33,6 +33,7 @@ export default function Review() {
           <Text style={st.head}>{t.revWords}</Text>
           {words.length > 0 ? (<>
             <Text style={st.due}>{t.revDue(words.length)}</Text>
+            <Pressable accessibilityRole="button" style={[...btn, { marginTop: 0, marginBottom: 14 }]} onPress={() => router.push('/review-quiz')}><Text style={S.btnT}>{t.revStart}</Text></Pressable>
             <View style={st.chips}>
               {words.slice(0, SHOWN).map((w) => <View key={w.key} style={st.chip}><Text style={{ fontSize: s.learn === 'zh' ? 20 : 17, color: C.ink }}>{w.h}</Text></View>)}
               {words.length > SHOWN && <View style={st.chip}><Text style={{ fontSize: 17, color: C.mute }}>+{words.length - SHOWN}</Text></View>}
@@ -44,7 +45,6 @@ export default function Review() {
             </View>
           )}
           {week > 0 && <Text style={st.info}>{t.revNext(soon, week)}</Text>}
-          {words.length > 0 && <Pressable accessibilityRole="button" style={btn} onPress={() => router.push('/review-quiz')}><Text style={S.btnT}>{t.revStart}</Text></Pressable>}
         </View>
         {hasGrammar && (
           <View style={[S.panel, wide && { flex: 1, minWidth: 280, padding: 24 }]}>

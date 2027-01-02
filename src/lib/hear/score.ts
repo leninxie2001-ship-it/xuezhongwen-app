@@ -86,7 +86,8 @@ export async function score(h: Heard, wants: Syl[][]): Promise<Verdict> {
     if (!got) {
       // Nothing was heard at this place: it needs good evidence of its own, because a longer row always seems a little less unusual.
       const [there, gone] = await fit([best, row(null)], 0);
-      if (there < gone) { said.push({ mark: 'none', heard: '' }); continue; }
+      const easy = wants[i].some((s) => !s.tone) ? 3 : 0; // light syllables are short and easily missed
+      if (there + easy < gone) { said.push({ mark: 'none', heard: '' }); continue; }
     }
     const other = clear ? { p: 1, top: ref } : await ask([got, null,
       ...HEADS.filter((g) => g.includes(ref.head)).flat().map((head) => ({ ...ref, head })),

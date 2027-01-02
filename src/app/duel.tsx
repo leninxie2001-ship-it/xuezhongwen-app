@@ -210,16 +210,10 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
       onDone={() => setDoneN(game.n)} onQuit={() => setQuitting(true)} />
   </>);
 
-  const readyBtn = (label: string) => (
-    <Pressable style={[S.btn, { marginTop: 16 }, iAmReady && st.off]} disabled={iAmReady} accessibilityRole="button" onPress={() => setReady(seat, nextN)}>
-      <Text style={S.btnT}>{iAmReady ? t.pkWaitOpp(opp?.name ?? '') : label}</Text>
-    </Pressable>
-  );
-
   if (game) {
     const sides = [{ id: seat.uid, look: s.look || FIRST_LOOK, name: t.you, wins: room.players[seat.uid].wins, pts: ptsOf(room, game.n, seat.uid) }, { id: oppId ?? '', look: opp?.look, name: opp?.name ?? '', wins: opp?.wins ?? 0, pts: ptsOf(room, game.n, oppId) }];
     const tie = !won && diff === 0;
-    return (
+    return (<>
       <ScrollView contentContainerStyle={S.pad}>
         <Close onPress={onExit} label={t.pkQuit} />
         <Text style={[st.mark, !won && { color: C.mute }]}>{won ? '胜' : tie ? '平' : '负'}</Text>
@@ -242,16 +236,18 @@ function RoomView({ seat, onExit }: { seat: PkSeat; onExit: () => void }) {
         {over && <Pressable testID="share" style={[S.btn, S.ghost, { marginTop: 12 }]} accessibilityRole="button" onPress={() => setSharing({ end: won ? 'won' : tie ? 'tied' : 'lost', look: readLook(s.look), mine: sides[0].pts.map((p) => p ?? 0), theirs: sum(sides[1].pts), rank: seat.bot ? '' : pointsText(rank, score, lang), bot: !!seat.bot })}><Text style={S.ghostT}>{INVITE_TEXT[lang].share}</Text></Pressable>}
         {sharing && <ShareSheet result={sharing} onClose={() => setSharing(null)} />}
         {gain.current.n === game.n && gain.current.xp > 0 && <View style={S.tip}><Text style={S.tipT}>+{gain.current.xp} XP</Text></View>}
-        {opp?.left ? <View style={S.note}><Text style={S.noteT}>{t.pkLeft(opp.name)}</Text></View> : (<>
-          {oppReady && !iAmReady && <View style={S.note}><Text style={S.noteT}>{t.pkOppAgain(opp?.name ?? '')}</Text></View>}
-          {readyBtn(t.pkAgain)}
-        </>)}
         {seat.bot && <Text style={[S.sub, { textAlign: 'center', marginTop: 12, marginBottom: 0 }]}>{t.mtBotS}</Text>}
         {seat.bot && <Pressable style={[S.btn, { marginTop: 10 }]} accessibilityRole="button" onPress={startMatch}><Text style={S.btnT}>{t.mtReal}</Text></Pressable>}
-        <Pressable style={[S.btn, S.ghost, { marginTop: 10 }]} accessibilityRole="button" onPress={onExit}><Text style={S.ghostT}>{t.pkQuit}</Text></Pressable>
         {seat.rival && opp && <Pressable style={st.report} disabled={told} accessibilityRole="button" onPress={tellOn}><Text style={{ color: C.mute, fontWeight: '700' }}>{t.sfOne}</Text></Pressable>}
       </ScrollView>
-    );
+      <View style={S.foot}>
+        {(opp?.left || (oppReady && !iAmReady)) && <View style={[S.note, { marginTop: 0, marginBottom: 10 }]} accessibilityLiveRegion="polite"><Text style={S.noteT}>{opp?.left ? t.pkLeft(opp.name) : t.pkOppAgain(opp?.name ?? '')}</Text></View>}
+        <View style={[S.row, { marginTop: 0 }]}>
+          <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={onExit}><Text style={S.ghostT}>{t.pkQuit}</Text></Pressable>
+          {!opp?.left && <Pressable style={[S.btn, { flex: 1 }, iAmReady && st.off]} disabled={iAmReady} accessibilityRole="button" onPress={() => setReady(seat, nextN)}><Text style={[S.btnT, { textAlign: 'center' }]}>{iAmReady ? t.pkWaitOpp(opp?.name ?? '') : t.pkAgain}</Text></Pressable>}
+        </View>
+      </View>
+    </>);
   }
 
   // No game yet: waiting for the answer. Both are ready as soon as the friend accepts.

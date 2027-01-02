@@ -2,7 +2,7 @@ import { useLocalSearchParams } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { Almost, ShieldSaved } from '../components/Keep';
+import { ShieldSaved } from '../components/Keep';
 import { LevelCard } from '../components/Level';
 import { Exam } from '../components/Exam';
 import { NextStep } from '../components/NextStep';
@@ -66,14 +66,15 @@ function StageView({ p }: { p: Params }) {
           <View style={[pass ? S.tip : S.note, { alignSelf: 'stretch' }]}><Text style={pass ? S.tipT : S.noteT}>{!pass ? t.need80st : up ? t.lvPass(levelTitle(c, lv), levelTitle(c, up)) : t.stepOk}</Text></View>
           <LevelCard gain={end.gain} week />
           <ShieldSaved />
-          <Almost one />
+        </ScrollView>
+        <View style={S.foot}>
           {up > 0 && <Pressable style={[S.btn, { alignSelf: 'stretch' }]} accessibilityRole="button" onPress={() => { set((x) => ({ ...x, levels: { ...x.levels, [c]: up } })); quit(); }}><Text style={S.btnT}>{t.goLevel(levelTitle(c, up))}</Text></Pressable>}
           {pass && !up && <NextStep c={c} lv={lv} />}
-          <View style={[S.row, { alignSelf: 'stretch' }]}>
+          <View style={[S.row, !pass && { marginTop: 0 }]}>
             <Pressable style={[S.btn, pass && S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={again}><Text style={pass ? S.ghostT : S.btnT}>{t.retry}</Text></Pressable>
             <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={quit}><Text style={S.ghostT}>{t.home}</Text></Pressable>
           </View>
-        </ScrollView>
+        </View>
       </SafeAreaView>
     );
   }

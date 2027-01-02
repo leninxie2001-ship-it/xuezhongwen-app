@@ -1,5 +1,5 @@
 import { router, usePathname } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useFriends } from '../lib/friends';
@@ -22,7 +22,12 @@ export function NewPiece() {
   const bottom = useSafeAreaInsets().bottom;
   const due = useGift();
   const [later, setLater] = useState(false);
-  if (!ready || invite || !TABS.includes(path)) return null;
+  // It covers a part of the page, so it goes by itself. The pieces stay marked as new at the bear until they are looked at.
+  const [seen, setSeen] = useState(0);
+  const tab = TABS.includes(path), n = s.fresh.length, up = ready && !invite && tab && n > seen && (!due || later);
+  useEffect(() => { if (!n) setSeen(0); }, [n]);
+  useEffect(() => { if (!up) return; const id = setTimeout(() => setSeen(n), 9000); return () => clearTimeout(id); }, [up, n]);
+  if (!ready || invite || !tab) return null;
   if (due && !later) {
     const y = INVITE_TEXT[lang];
     return (
@@ -34,7 +39,7 @@ export function NewPiece() {
       </View>
     );
   }
-  if (!s.fresh.length) return null;
+  if (!up) return null;
   const x = LOOK_TEXT[lang];
   // The bear shows the newest piece on it.
   const [part, v] = s.fresh[s.fresh.length - 1].split(':');

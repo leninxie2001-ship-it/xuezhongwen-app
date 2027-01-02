@@ -5,6 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Bear } from '../components/Bear';
 import { CheerBear } from '../components/Cheer';
 import { LeaveSheet } from '../components/LeaveSheet';
+import { NextStep } from '../components/NextStep';
 import { ToneLine } from '../components/ToneLine';
 import { useEndChime, useRow } from '../lib/chime';
 import { meaning, say } from '../lib/quiz';
@@ -59,9 +60,10 @@ export default function Tones() {
         <Text style={S.h2}>{x.toneT}</Text>
         <Text style={S.sub}>{t.acc} {res.pct}% · +{res.gain} XP</Text>
         <View style={[S.tip, { alignSelf: 'stretch' }]}><Text style={S.tipT}>{x.toneEnd}</Text></View>
+        <NextStep c="zh" lv={1} />
         <View style={[S.row, { alignSelf: 'stretch' }]}>
           <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={start}><Text style={S.ghostT}>{t.retry}</Text></Pressable>
-          <Pressable style={[S.btn, { flex: 1 }]} accessibilityRole="button" onPress={() => goBack()}><Text style={S.btnT}>{t.home}</Text></Pressable>
+          <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={() => goBack()}><Text style={S.ghostT}>{t.home}</Text></Pressable>
         </View>
       </ScrollView>
     </SafeAreaView>

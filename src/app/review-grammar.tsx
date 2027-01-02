@@ -1,4 +1,4 @@
-import { router, Stack } from 'expo-router';
+import { Stack } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Exam } from '../components/Exam';
@@ -6,6 +6,7 @@ import { ReviewEnd } from '../components/ReviewEnd';
 import { dueGrams, gramAsk } from '../lib/grams';
 import { useStore } from '../lib/store';
 import { S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 const ROUND = 10;
 
@@ -21,7 +22,7 @@ export default function ReviewGrammar() {
     <SafeAreaView style={S.screen}>
       <Stack.Screen options={{ gestureEnabled: end != null }} />
       {end != null ? <ReviewEnd ok={end} all={asks.length} gain={gain.current} left={dueGrams(s.cards, s.learn).length} onMore={() => { gain.current = 0; setEnd(null); setRun(run + 1); }} />
-        : <Exam key={run} c={s.learn} asks={asks} onQuit={() => router.back()} onDone={setEnd}
+        : <Exam key={run} c={s.learn} asks={asks} onQuit={() => goBack('/review')} onDone={setEnd}
             onAnswer={(a, good) => { if (good) gain.current += addXP(5); (good ? known : missed)(a.gram!); }} />}
     </SafeAreaView>
   );

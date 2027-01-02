@@ -1,4 +1,4 @@
-import { router, Stack } from 'expo-router';
+import { Stack } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Quiz } from '../components/Quiz';
@@ -8,6 +8,7 @@ import { makeItems, reviewTypes } from '../lib/quiz';
 import { stepOf } from '../lib/srs';
 import { useStore } from '../lib/store';
 import { S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 const ROUND = 20;
 
@@ -25,7 +26,7 @@ export default function ReviewQuiz() {
     <SafeAreaView style={S.screen}>
       <Stack.Screen options={{ gestureEnabled: done }} />
       {done ? <ReviewEnd ok={items.length - bad.current.size} all={items.length} gain={gain.current} left={dueWords(s.cards, s.learn).length} onMore={again} /> : (
-        <Quiz key={run} kept items={items} onQuit={() => router.back()} onDone={() => setDone(true)}
+        <Quiz key={run} kept items={items} onQuit={() => goBack('/review')} onDone={() => setDone(true)}
           onAnswer={(it, good) => {
             if (good) { gain.current += addXP(5); known(it.w.key); return false; }
             bad.current.add(it.w.key);

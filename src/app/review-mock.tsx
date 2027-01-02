@@ -1,4 +1,4 @@
-import { router, Stack } from 'expo-router';
+import { Stack } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackHandler, ScrollView, type ScrollViewInstance, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -12,6 +12,7 @@ import { Answer, isListening, isRight, MOCK_TEXT, playMock, quiet } from '../lib
 import { shuffle } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 const ROUND = 10;
 
@@ -53,7 +54,7 @@ function Round({ start, onMore }: { start: Mistake[]; onMore: () => void }) {
     return () => b.remove();
   }, [started]);
 
-  const leave = () => (router.canGoBack() ? router.back() : router.replace('/review'));
+  const leave = () => goBack('/review');
   if (!it) return <><Stack.Screen options={{ gestureEnabled: true }} /><ReviewEnd ok={start.length - bad.current.size} all={start.length} gain={gain.current} left={dueAsks(s.cards, s.learn).length} onMore={onMore} /></>;
 
   const good = isRight(it.q, a);

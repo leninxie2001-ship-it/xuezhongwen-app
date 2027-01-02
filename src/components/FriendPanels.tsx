@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Linking, Pressable, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { cleanName, NAME_MAX } from '../lib/duel';
 import { AccountError, useAccount } from '../lib/account';
@@ -44,6 +44,9 @@ export function NamePanel() {
   const clean = cleanName(name);
   const off = !clean || busy || !pkConfigured;
   useEffect(() => { if (me) setName(me.name); else if (login?.name) setName(login.name); }, [me, login?.name]);
+  // An account has a name already, so nobody types it twice.
+  const given = cleanName(login?.name ?? ''), tried = useRef(false);
+  useEffect(() => { if (!me && given && !busy && pkConfigured && !tried.current) { tried.current = true; saveName(given); } }, [me, given, busy]);
   const save = async () => { await saveName(clean); if (login && login.name !== clean) rename(clean); };
   return (
     <View style={S.panel}>

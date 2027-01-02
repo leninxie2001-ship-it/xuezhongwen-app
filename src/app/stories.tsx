@@ -7,17 +7,18 @@ import { useStore } from '../lib/store';
 import { storiesOf, storyId } from '../lib/story';
 import { title } from '../lib/teach';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 /** The stories of a level. */
 export default function Stories() {
   const p = useLocalSearchParams<{ c: Course; lv: string }>();
   const { s, t, lang } = useStore();
   const c = p.c ?? s.learn, lv = Number(p.lv) || 1;
-  const quit = () => (router.canGoBack() ? router.back() : router.replace('/'));
+  const quit = () => goBack();
   return (
     <SafeAreaView style={S.screen}>
       <ScrollView contentContainerStyle={S.pad}>
-        <Pressable onPress={quit} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.back} style={{ width: 32 }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
+        <Pressable onPress={quit} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack} style={{ width: 32 }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
         <Text style={{ color: C.mute, fontWeight: '700', marginTop: 8 }}>{levelTitle(c, lv)}</Text>
         <Text style={S.h2}>{t.stories}</Text>
         <Text style={S.sub}>{t.storyS}</Text>

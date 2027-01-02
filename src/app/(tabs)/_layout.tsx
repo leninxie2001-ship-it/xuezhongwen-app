@@ -1,7 +1,7 @@
 import { router } from 'expo-router';
 import { BottomTabBar, type BottomTabBarProps, Tabs } from 'expo-router/js-tabs';
 import { useEffect, useState } from 'react';
-import { Platform, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Platform, Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar } from '../../components/Avatar';
 import { Bear } from '../../components/Bear';
@@ -21,7 +21,7 @@ function Header() {
   const [open, setOpen] = useState(false);
   const [streak, setStreak] = useState(false);
   const { s, t, set, streakNow } = useStore();
-  const top = useSafeAreaInsets().top;
+  const top = useSafeAreaInsets().top, { width } = useWindowDimensions(); // on a narrow phone the language is only on My page
   const chip = { backgroundColor: 'rgba(0,0,0,.18)', borderRadius: 99, paddingVertical: 5, paddingHorizontal: 11 } as const;
   return (
     <View style={{ backgroundColor: C.red, paddingTop: top + 8, paddingBottom: 12, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center', gap: 7 }}>
@@ -33,7 +33,7 @@ function Header() {
         <Text style={{ color: '#fff', fontWeight: '800', userSelect: 'none' }}>🔥 {t.days(streakNow())}</Text>
       </Pressable>
       <LevelChip />
-      {s.learn === 'zh' && <Pressable onPress={() => set((x) => ({ ...x, lang: x.lang === 'en' ? 'es' : 'en' }))}
+      {s.learn === 'zh' && width >= 360 && <Pressable onPress={() => set((x) => ({ ...x, lang: x.lang === 'en' ? 'es' : 'en' }))}
         style={{ borderWidth: 2, borderColor: 'rgba(255,255,255,.7)', borderRadius: 10, paddingVertical: 4, paddingHorizontal: 10 }}>
         <Text style={{ color: '#fff', fontWeight: '800' }}>{s.lang === 'en' ? 'ES' : 'EN'}</Text>
       </Pressable>}

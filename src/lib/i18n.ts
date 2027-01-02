@@ -10,7 +10,8 @@ const ZH: ByCourse = { zh: '中文', en: '英语', es: '西语' };
 const en = {
   goBack: 'Back',
   days: (n: number) => `${n}`, stT: (n: number) => (n === 1 ? '1 day of study' : `${n} days of study in a row`), stS: 'Finish at least one lesson a day and the number goes up by 1. If you miss a day and have no streak card, it starts again.', stOk: 'Got it',
-  wcHi: (c: Course) => `I'm Dr. Snow Bear. Let's learn ${EN[c]} together!`, wcHear: 'Dr. Snow Bear. Hear the greeting', wcGo: 'Start', wcIn: 'I already have an account',
+  wcHi: (c: Course) => `I'm Dr. Snow Bear. Let's learn ${EN[c]} together!`, wcHear: 'Dr. Snow Bear. Hear the greeting', wcGo: 'Start', wcIn: 'I already have an account', wcSome: 'I already know some', forZh: 'For Chinese speakers', nextGo: (n: string) => `Next: ${n}`, lisTile: 'Listening', jump: 'Already know this? Take the test',
+  inT: 'Add to home screen', inS: 'Opens like an app, with its own icon.', inHow: ['Open this page in Safari.', 'Tap the share button (the square with an arrow).', 'Choose “Add to Home Screen”.'], inHowA: ['Open the browser menu (⋮).', 'Choose “Install app” or “Add to Home screen”.'], inAcc: 'The new icon may start empty. Create an account first and sign in there, and your progress comes along.',
   games: 'Games', gaS: 'Find someone about as strong as you and see who is faster.', gaFriend: 'Play with a friend', gaRoom: 'Open a room', gaRoomS: 'Play with a whole group. Open your own room or join one with its number.',
   meTab: 'Me', meT: 'My page', meGuest: 'Guest', meWords: 'Words learned', meDone: 'Lessons done', meCourses: 'My progress', meLessons: (d: number, n: number) => `${d} of ${n} lessons`, meGames: 'Games won', meSet: 'Settings', meLang: 'Language', meSound: 'Sounds for answers', meCourse: 'Change course',
   learn: 'Learn', review: 'Review', speak: 'Speak', friends: 'Friends', alarm: 'Alarm',
@@ -137,7 +138,8 @@ export type Strings = typeof en;
 const es: Strings = {
   goBack: 'Atrás',
   days: (n) => `${n}`, stT: (n) => (n === 1 ? '1 día de estudio' : `${n} días seguidos de estudio`), stS: 'Termina al menos una lección al día y el número sube 1. Si un día no estudias y no tienes carta de racha, empieza de nuevo.', stOk: 'Entendido',
-  wcHi: (c) => `Soy el Dr. Oso de Nieve. ¡Vamos a aprender ${ES[c]}!`, wcHear: 'Dr. Oso de Nieve. Escuchar el saludo', wcGo: 'Empezar', wcIn: 'Ya tengo una cuenta',
+  wcHi: (c) => `Soy el Dr. Oso de Nieve. ¡Vamos a aprender ${ES[c]}!`, wcHear: 'Dr. Oso de Nieve. Escuchar el saludo', wcGo: 'Empezar', wcIn: 'Ya tengo una cuenta', wcSome: 'Ya sé un poco', forZh: 'Para hablantes de chino', nextGo: (n) => `Sigue: ${n}`, lisTile: 'Diálogos', jump: '¿Ya lo sabes? Haz la prueba',
+  inT: 'Poner en la pantalla de inicio', inS: 'Se abre como una app, con su propio icono.', inHow: ['Abre esta página en Safari.', 'Toca el botón de compartir (el cuadro con una flecha).', 'Elige «Añadir a pantalla de inicio».'], inHowA: ['Abre el menú del navegador (⋮).', 'Elige «Instalar app» o «Agregar a la pantalla principal».'], inAcc: 'El icono nuevo puede empezar vacío. Crea antes una cuenta y entra con ella allí: así tu progreso te sigue.',
   games: 'Juegos', gaS: 'Encuentra a alguien de tu nivel y a ver quién es más rápido.', gaFriend: 'Jugar con un amigo', gaRoom: 'Abrir una sala', gaRoomS: 'Juega con todo un grupo. Abre tu sala o entra en otra con su número.',
   meTab: 'Yo', meT: 'Mi página', meGuest: 'Invitado', meWords: 'Palabras aprendidas', meDone: 'Lecciones hechas', meCourses: 'Mi progreso', meLessons: (d, n) => `${d} de ${n} lecciones`, meGames: 'Juegos ganados', meSet: 'Ajustes', meLang: 'Idioma', meSound: 'Sonidos al responder', meCourse: 'Cambiar de curso',
   learn: 'Aprender', review: 'Repasar', speak: 'Hablar', friends: 'Amigos', alarm: 'Alarma',
@@ -264,7 +266,8 @@ const es: Strings = {
 const zh: Strings = {
   goBack: '返回',
   days: (n) => `${n} 天`, stT: (n) => `连续学习 ${n} 天`, stS: '每天至少学完一课，天数就加 1。有一天没学，又没有保护卡，就重新开始算。', stOk: '知道了',
-  wcHi: (c) => `我是雪熊博士，我们一起学${ZH[c]}吧！`, wcHear: '雪熊博士，听一听打招呼', wcGo: '开始', wcIn: '我有账号，直接登录',
+  wcHi: (c) => `我是雪熊博士，我们一起学${ZH[c]}吧！`, wcHear: '雪熊博士，听一听打招呼', wcGo: '开始', wcIn: '我有账号，直接登录', wcSome: '我有基础，先测水平', forZh: '给说中文的人', nextGo: (n) => `下一步：${n}`, lisTile: '长对话', jump: '已经会了？直接考',
+  inT: '放到手机桌面', inS: '像 app 一样打开，有自己的图标。', inHow: ['用 Safari 打开这个网页。', '点分享按钮（方框加箭头）。', '选“添加到主屏幕”。'], inHowA: ['打开浏览器菜单（⋮）。', '选“安装应用”或“添加到主屏幕”。'], inAcc: '从新图标打开时，进度可能是空的。先注册账号，再在那里登录，进度就会跟过去。',
   games: '游戏', gaS: '找个水平差不多的人，比谁答得更快。', gaFriend: '和朋友玩', gaRoom: '开房间', gaRoomS: '和一群人一起玩。自己开一个，或者输入房间号加入。',
   meTab: '个人', meT: '个人主页', meGuest: '游客', meWords: '学过的词', meDone: '学完的课', meCourses: '学习进度', meLessons: (d, n) => `${d} / ${n} 课`, meGames: '赢过的游戏', meSet: '设置', meLang: '界面语言', meSound: '答题音效', meCourse: '换一门课',
   learn: '学习', review: '复习', speak: '口语', friends: '朋友', alarm: '闹钟',

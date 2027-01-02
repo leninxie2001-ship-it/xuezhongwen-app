@@ -3,12 +3,14 @@ import { Stack, router } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
 import { Platform, View } from 'react-native';
+import { Crash } from '../components/Crash';
 import { InviteBanner } from '../components/InviteBanner';
 import { NewPiece } from '../components/NewPiece';
 import { AccountProvider } from '../lib/account';
 import { FriendsProvider } from '../lib/friends';
+import '../lib/install'; // listens from the start
 import { finishMove, moving } from '../lib/move';
-import { StoreProvider } from '../lib/store';
+import { StoreProvider, useStore } from '../lib/store';
 import { C } from '../lib/theme';
 import { useWide } from '../lib/wide';
 
@@ -29,6 +31,15 @@ function Column({ name, children }: { name: string; children: React.ReactNode })
   );
 }
 
+/** The language of the page, for screen readers and the browser. */
+function PageLang() {
+  const { lang } = useStore();
+  useEffect(() => { if (Platform.OS === 'web') document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang; }, [lang]);
+  return null;
+}
+
+export { Crash as ErrorBoundary };
+
 export default function Root() {
   useEffect(() => { if (moving) finishMove(); }, []);
   useEffect(() => {
@@ -47,6 +58,7 @@ export default function Root() {
     <StoreProvider>
       <FriendsProvider>
       <AccountProvider>
+      <PageLang />
       <StatusBar style="light" />
       <Stack screenOptions={{ headerShown: false }} screenLayout={({ route, children }) => <Column name={route.name}>{children}</Column>}>
         <Stack.Screen name="(tabs)" />

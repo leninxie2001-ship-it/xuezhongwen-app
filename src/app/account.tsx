@@ -8,6 +8,7 @@ import { AccountError, PASSWORD_MIN, Past, useAccount } from '../lib/account';
 import { cleanName, NAME_MAX } from '../lib/duel';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 // Google refuses to sign in inside the browsers of other apps, where links from chats open.
 const inApp = Platform.OS === 'web' && typeof navigator !== 'undefined' && /MicroMessenger|WhatsApp|FBAN|FBAV|Instagram|Line\/|; wv\)/.test(navigator.userAgent);
@@ -17,7 +18,7 @@ export default function Account() {
   const { login, ready, busy, saved, age, admin, called: known, rename, signUp, logIn, google, forgot, verify, logOut, past, forget } = useAccount();
   const top = useSafeAreaInsets().top;
   const start = useLocalSearchParams<{ from?: string }>().from === 'start'; // "I already have an account" on the start screen
-  const leave = () => (router.canGoBack() ? router.back() : router.replace('/'));
+  const leave = () => goBack();
   const [fresh, setFresh] = useState(!start); // creating an account, or signing in to one
   const [asking, setAsking] = useState(false); // the age, before Google can create an account
   useEffect(() => { if (past.length) setFresh(false); }, [past.length > 0]);

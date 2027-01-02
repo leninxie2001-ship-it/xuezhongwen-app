@@ -5,6 +5,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Avatar } from '../../components/Avatar';
 import { CourseSheet, FULL } from '../../components/CourseSheet';
 import { Almost, ShieldPanel } from '../../components/Keep';
+import { InstallRow } from '../../components/InstallRow';
 import { LangSwitch } from '../../components/LangSwitch';
 import { LevelCard, WeekLine } from '../../components/Level';
 import { SignPanel } from '../../components/SignPanel';
@@ -107,6 +108,7 @@ export default function Me() {
           {pkConfigured && <Row title={t.acT} sub={login?.email} onPress={() => router.push('/account')} />}
           {admin && <Row title={t.adT} sub={t.adS} line onPress={() => router.push('/admin')} />}
           <Row title={t.meCourse} line={pkConfigured} onPress={() => setCourses(true)} />
+          <InstallRow />
           {Platform.OS !== 'web' && <Row title={t.alarm} line onPress={() => router.navigate('/alarm')} />}
           <View style={[st.row, st.line]}><Text style={[st.bold, { flex: 1 }]}>{t.meSound}</Text><Switch testID="sounds" accessibilityLabel={t.meSound} value={!s.quiet} onValueChange={(v) => set((y) => ({ ...y, quiet: !v }))} trackColor={{ true: C.jade }} /></View>
           {s.learn === 'zh' && <View style={[st.row, st.line]}><Text style={[st.bold, { flex: 1 }]}>{t.meLang}</Text><LangSwitch /></View>}

@@ -55,7 +55,7 @@ function deviceLang() {
 const device = deviceLang();
 
 const DEF: State = {
-  lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'en' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, cards: {}, wrong: {},
+  lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'es' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, cards: {}, wrong: {},
   day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 }, prev: { k: '', xp: 0 }, shield: NO_SHIELD, checks: [], duo: [], look: '', sign: '', games: NO_GAMES, got: [], fresh: [],
   alarm: { time: '07:00', on: false, need: 3 }, quiet: false, begun: false, came: '',
 };

@@ -230,6 +230,11 @@ Settings explains how (`InstallRow.tsx`). After a new version is published, a pa
 loads the page again, and `server/firebase.json` keeps browsers from holding on to the old start page and answers missing files with an error instead
 of the start page. Close screens with `goBack()` from `src/lib/back.ts`, not `router.back()`: after a reload there is nothing to go back to.
 
+The last step of `npm run build:web`, `scripts/split-texts.mjs`, moves the texts of the courses out of the app's script into `server/web/texts/`. Their names
+change only with their content, so a browser that has them downloads only the changed parts after an update. The phrases and mock exams arrive after the
+start (`texts` in `src/lib/store.tsx` goes up then). A part that the start needs and that does not arrive gives a message with a button to try again. If the
+script finds something it does not expect, it prints a warning and leaves everything in one script, which also works.
+
 ### The address
 
 The browser version is at https://aprendoso.web.app. The old address, https://xuezhongwen-app.web.app, only has

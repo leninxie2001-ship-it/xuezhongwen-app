@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getLocales } from 'expo-localization';
+import { Platform } from 'react-native';
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { ALL, BY, Course, COURSES, UNITS, Word } from './data';
 import { Lang, STRINGS, Strings } from './i18n';
@@ -116,6 +117,7 @@ function withXP(s: State, amount: number): [State, number] {
 }
 
 type Ctx = {
+  /** Goes up when more texts have arrived. */ texts: number;
   s: State; lang: Lang; t: Strings; ready: boolean;
   set: (f: (s: State) => State) => void;
   addXP: (n: number) => number;
@@ -199,16 +201,26 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     return { gain, newUnlock: !opens(before) && opens({ ...before, [UNITS[unit].id]: Math.max(before[UNITS[unit].id] ?? 0, pct) }) };
   }, [finish]);
 
+  // In the browser the phrases and mock exams arrive after the start (scripts/split-texts.mjs): then everything is drawn again with them.
+  const [texts, setTexts] = useState(0);
+  useEffect(() => {
+    if (Platform.OS !== 'web') return;
+    const came = () => setTexts((n) => n + 1);
+    window.addEventListener('texts', came);
+    came(); // they may have been quicker than the app
+    return () => window.removeEventListener('texts', came);
+  }, []);
+
   const lang: Lang = s.learn === 'zh' ? s.lang : 'zh';
   const value = useMemo<Ctx>(() => ({
-    s, lang, t: STRINGS[lang], ready, set, addXP, missed, known, finish, finishTask, finishLesson,
+    texts, s, lang, t: STRINGS[lang], ready, set, addXP, missed, known, finish, finishTask, finishLesson,
     streakNow: () => (s.last === today() || s.last === yday() || savable(s).length ? s.streak : 0),
     bestOf: (i) => s.best[UNITS[i].id],
     learned: () => {
       const ws = ALL.filter((w) => w.c === s.learn && s.best[UNITS[w.u].id] != null);
       return ws.length >= 8 ? ws : UNITS.filter((u) => u.c === s.learn).slice(0, 3).flatMap((u) => u.words);
     },
-  }), [s, lang, ready, set, addXP, missed, known, finish, finishTask, finishLesson]);
+  }), [s, lang, ready, set, addXP, missed, known, finish, finishTask, finishLesson, texts]);
 
   return <C.Provider value={value}>{children}</C.Provider>;
 }

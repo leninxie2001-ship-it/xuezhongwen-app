@@ -17,8 +17,14 @@ type Result = { gain: number; words: number; asks: number; late: boolean };
 export default function MockScreen() {
   const p = useLocalSearchParams<{ c: Course; lv: string }>();
   const c = p.c ?? 'zh', lv = Number(p.lv) || 1;
+  const { lang } = useStore(); // in the browser the exam may arrive after the page
   const exam = examOf(c, lv);
-  return exam ? <Mock c={c} lv={lv} exam={exam} /> : null;
+  if (exam) return <Mock c={c} lv={lv} exam={exam} />;
+  return (
+    <SafeAreaView style={S.screen}><Stack.Screen options={{ headerShown: false }} />
+      <View style={S.pad}><Quit label={MOCK_TEXT[lang].quit} onPress={() => goBack()} /><Text style={S.sub}>{MOCK_TEXT[lang].wait}</Text></View>
+    </SafeAreaView>
+  );
 }
 
 function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {

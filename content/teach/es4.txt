@@ -15,6 +15,14 @@ e ¿Qué harías si te tocara la lotería?|如果你中了彩票，你会做什�
 f Si ____ más tiempo, aprendería chino.|tuviera;tendría;tengo|我要是有更多时间，就学中文。
 f Si supiera la respuesta, te la ____.|diría;digo a;dijera ya|我要是知道答案，就告诉你了。
 o Si no lloviera, iríamos a la playa. / Iríamos a la playa si no lloviera.|要是不下雨，我们就去海滩了。
+G 比我想的还……：más de lo que pensaba
+! 和想的、说的、需要的相比，用 más / menos … de lo que + 动词：Es más difícil de lo que pensaba（比我想的难）。比的是名词的数量时，用 del que、de la que、de los que：Vino más gente de la que esperábamos。“一样”还可以说 igual de … que。
+e El examen fue más fácil de lo que pensaba.|考试比我想的容易。
+e Gasta más de lo que gana.|他花的比挣的多。
+e Soy igual de alto que mi padre.|我和我父亲一样高。
+f La casa es más grande ____ lo que parece.|de;que;a|房子比看上去大。
+f Ha costado menos de ____ que creíamos.|lo;el;la|花的钱比我们以为的少。
+o El viaje duró más de lo que esperábamos.|旅途比我们预料的长。
 D ¿Y si te tocara la lotería?（要是中了彩票）
 A Si te tocara un millón de euros, ¿qué harías?|如果你中了一百万欧元，你会做什么？
 B Dejaría el trabajo y me compraría una casa con piscina.|我会辞掉工作，买一座带游泳池的房子。
@@ -41,6 +49,14 @@ e Por muy caro que sea, lo quiero.|再贵我也要。
 f Por muy cansado que ____, siempre sonríe.|esté;está de;estar|再累他也总是微笑。
 f Por ____ que insistas, no voy a ir.|más;muy;tan|不管你怎么坚持，我都不去。
 o Aunque me lo jurara, no lo creería. / No lo creería aunque me lo jurara.|就算他发誓，我也不会信。
+G 慢慢地、一直以来：ir、venir、andar + -ndo
+! 这些动词加现在分词，说动作怎么进行。ir + -ndo = 慢慢地、一点一点地：Voy entendiendo。venir + -ndo = 从过去一直到现在：Vengo diciéndolo hace años。andar + -ndo = 到处、老是在做，常带一点儿不满意：Anda contando mentiras。
+e Poco a poco voy entendiendo el acento.|我慢慢地能听懂这种口音了。
+e Lo vengo diciendo desde hace años.|这话我说了好几年了。
+e Anda buscando trabajo.|他在到处找工作。
+f Los invitados ____ llegando poco a poco.|van;son;hacen|客人们陆陆续续地到了。
+f ¿Por qué ____ diciendo esas cosas de mí?|andas;estás de;eres|你为什么到处说我这些话？
+o La situación va mejorando poco a poco. / Poco a poco la situación va mejorando. / La situación poco a poco va mejorando.|情况正在一点一点地好转。
 T El hombre que fingía（假装的人）
 - Durante treinta años, don Ernesto salió de casa cada mañana con traje y maletín.|三十年来，埃内斯托先生每天早上都穿着西装、提着公文包出门。
 - Los vecinos lo saludaban como si fuera un hombre importante.|邻居们跟他打招呼，好像他是个重要人物。
@@ -67,6 +83,14 @@ e Si hubiera dormido más, ahora no estaría así.|我要是多睡一会儿，�
 f Si lo hubiera ____, te lo habría dicho.|sabido;saber;sabiendo|我要是知道，早就告诉你了。
 f Si no ____ llovido, habríamos salido.|hubiera;habría;había sido|要不是下雨，我们就出门了。
 o Si me lo hubieras pedido, te habría ayudado. / Te habría ayudado si me lo hubieras pedido.|你要是跟我说了，我就帮你了。
+G 做完以后、后悔做过：haber + 过去分词
+! 动词原形也有“完成”的形式：haber + 过去分词。用在前置词和 sentir、recordar 这样的动词后面，说的事发生在前面：después de haberlo leído、Siento haber llegado tarde。me、lo 这些词连在 haber 后面：haberte visto。
+e Siento haber llegado tarde.|对不起，我来晚了。
+e Gracias por haberme ayudado.|谢谢你帮了我。
+e Se arrepiente de no haber estudiado más.|他后悔当时没有多学一点儿。
+f Perdona por no ____ llamado antes.|haberte;habiendo;te haber|对不起，没有早点儿给你打电话。
+f Después de ____ vivido diez años allí, volvió.|haber;habido;ha|在那里住了十年以后，他回来了。
+o No recuerdo haber visto esa película.|我不记得看过那部电影。
 D El último autobús（末班车）
 A Si hubiéramos salido diez minutos antes, no habríamos perdido el autobús.|要是我们早出门十分钟，就不会错过公共汽车了。
 B Y si tú no hubieras vuelto a por el paraguas, estaríamos ya en casa.|你要是没回去拿伞，我们现在已经到家了。
@@ -93,6 +117,14 @@ e Se han vendido todas las entradas.|票都卖完了。
 f La carretera ____ cortada desde ayer.|está;es;ha|这条路从昨天起就封了。
 f ____ ha suspendido el partido por la lluvia.|Se;Lo;Le|比赛因下雨取消了。
 o Se esperan fuertes lluvias en el norte. / En el norte se esperan fuertes lluvias.|预计北部有大雨。
+G 阴阳性不同，意思不同：el capital、la capital
+! 有些词换了冠词，意思就变了：el capital（资本）和 la capital（首都），el orden（顺序）和 la orden（命令），el cura（神父）和 la cura（治疗），el frente（前线）和 la frente（额头），el policía（警察，一个人）和 la policía（警方）。
+e Lima es la capital de Perú.|利马是秘鲁的首都。
+e Las palabras están en orden alfabético.|这些词按字母顺序排列。
+e El soldado cumplió la orden.|士兵执行了命令。
+f La empresa necesita ____ capital para crecer.|el;la;las|公司需要这笔资本才能发展。
+f ____ policía está investigando el caso.|La;Los;Las|警方正在调查这个案子。
+o Se dio un golpe en la frente. / En la frente se dio un golpe.|他撞到了额头。
 T Noticia: un héroe de cuatro patas（新闻：四条腿的英雄）
 - Una familia de cinco personas fue rescatada ayer de su casa durante un incendio.|昨天一家五口在火灾中从家里被救出。
 - El fuego se inició en la cocina hacia las tres de la madrugada, según los bomberos.|据消防员说，火是凌晨三点左右从厨房烧起来的。
@@ -119,6 +151,14 @@ e Prometió que no volvería a pasar.|他答应不会再发生。
 f El ministro ____ que había cometido un error.|reconoció;negó de;sugirió a|部长承认犯了错误。
 f Mi amigo sugirió que ____ en metro.|fuéramos;íbamos;iremos|我朋友建议我们坐地铁去。
 o Se quejó de que nadie lo escuchaba.|他抱怨没人听他说话。
+G 换句话说、总之：es decir、o sea、en resumen
+! 解释刚说的话：es decir、o sea（口语）、en otras palabras（换句话说）。改正：mejor dicho（更准确地说）。总结：en resumen、en definitiva、en pocas palabras。举例：por ejemplo、en concreto（具体来说）。它们前后一般有逗号。
+e Es vegetariano, es decir, no come carne.|他吃素，也就是说，不吃肉。
+e Llegó tarde, mejor dicho, no llegó.|他来晚了，更准确地说，他没来。
+e En resumen, el proyecto ha sido un éxito.|总之，这个项目很成功。
+f Hace frío, llueve y estoy cansado; ____, me quedo en casa.|en resumen;por ejemplo;mejor dicho|天冷，下雨，我又累；总之，我待在家里。
+f Cierran en agosto, ____, no podemos ir hasta septiembre.|o sea;en cambio;por ejemplo|八月他们关门，也就是说，我们九月才能去。
+o En otras palabras, no quiere venir. / No quiere venir, en otras palabras.|换句话说，他不想来。
 D Lo que dijo el testigo（证人说的话）
 A Inspectora, el testigo dice que no vio nada.|警官，证人说他什么也没看见。
 B ¿Ah, sí? Ayer me aseguró que había oído un ruido a medianoche.|是吗？昨天他向我保证说半夜听到了声音。
@@ -145,6 +185,14 @@ e Como era tarde, cogimos un taxi.|因为太晚了，我们坐了出租车。
 f Como no ____ la habitación, no sales hoy.|ordenes;ordenas;ordenarás|你要是不收拾房间，今天就别出门。
 f Lo he hecho ____ me dijiste.|como;cómo;que como|我是按你说的做的。
 o Como vuelvas a mentir, no te creeré nunca más.|你要是再撒谎，我就永远不相信你了。
+G 应该还是大概：deber、deber de
+! deber + 动词原形 = 应该，是义务或者建议：Debes descansar。deber de + 动词原形 = 大概，是猜测：Deben de ser las diez（大概十点了）。猜测也可以用 tener que：Tiene que estar en casa。口语里猜测时也常常省掉 de。
+e Debes llamar a tus padres.|你应该给你父母打电话。
+e Deben de ser las diez.|大概十点了。
+e No contesta, debe de estar durmiendo.|他不接电话，大概在睡觉。
+f Para mejorar, ____ practicar todos los días.|debes;debes de;debes a|要想进步，你应该每天练习。
+f No lo conozco, pero debe ____ tener unos cuarenta años.|de;que;a|我不认识他，不过他大概四十岁左右。
+o Deben de estar cansados del viaje.|他们大概因为旅途累了。
 D Las llaves del coche（车钥匙）
 A Mamá, ¿me dejas el coche esta noche?|妈妈，今晚能把车借给我吗？
 B Te lo dejo siempre y cuando vuelvas antes de las doce.|只要你十二点以前回来，就借给你。
@@ -171,6 +219,14 @@ e Bajó la voz para que no lo oyeran.|他压低声音，不让他们听见。
 f Trabaja de noche con el fin ____ pagar sus estudios.|de;que;para|他晚上工作，为的是付学费。
 f Lo escondió para que nadie lo ____.|encontrara;encontró;encontraría|他把它藏了起来，不让人找到。
 o Han cerrado la calle a fin de evitar accidentes.|他们封了路，以免发生事故。
+G 万一：por si、por si acaso
+! por si + 陈述式 = 以防、万一：Llévate el paraguas por si llueve。por si acaso 更强调“以防万一”，也可以单独放在句子最后。觉得可能性很小时，可以用虚拟式过去时：por si viniera。
+e Llévate el paraguas por si llueve.|带上伞，万一下雨呢。
+e Voy a comprar más pan, por si acaso.|我再多买点儿面包，以防万一。
+e Te dejo mi número por si necesitas algo.|我把号码留给你，万一你需要什么。
+f Lleva una chaqueta ____ hace frío.|por si;para si;como si|带件外套，万一冷呢。
+f Apunta la dirección, por si ____.|acaso;caso;nunca|把地址记下来，以防万一。
+o Salimos temprano por si había tráfico. / Por si había tráfico salimos temprano.|我们早早出发了，怕万一堵车。
 T El pueblo que se vendió por un euro（卖一欧元的村子）
 - En Valdeluna quedaban solo doce habitantes, de los cuales el más joven tenía sesenta y ocho años.|月亮谷只剩下十二个居民，其中最年轻的六十八岁。
 - Las casas estaban tan abandonadas que por las ventanas crecían árboles.|房子荒废得连窗户里都长出了树。
@@ -197,6 +253,14 @@ e Hay un parque, a través del cual se llega al río.|有一个公园，穿过�
 f Aprobaron todos, ____ alegró mucho al profesor.|lo cual;el cual;cual|大家都通过了，这让老师很高兴。
 f Hay una ventana desde ____ se ve el mar.|la cual;el cual;cual|有一扇窗户，从那里看得见大海。
 o Perdió el trabajo lo que cambió su vida.|他失业了，这改变了他的生活。
+G 说话人的看法：afortunadamente、por desgracia、sin duda
+! 这些词说的是说话人怎么看整件事，常放在句子开头，用逗号分开：afortunadamente 或 por suerte（幸好）、desgraciadamente 或 por desgracia（不幸的是）、sin duda（毫无疑问）、francamente（坦率地说）、personalmente（就我个人来说）、por lo visto（看来、据说）。
+e Por suerte, nadie resultó herido.|幸好没有人受伤。
+e Por desgracia, no quedan entradas.|可惜没有票了。
+e Francamente, no me convence.|坦率地说，这说服不了我。
+f ____, el fuego se apagó enseguida.|Afortunadamente;Por desgracia;Lamentablemente|幸好火很快就灭了。
+f ____ lo visto, van a cerrar la fábrica.|Por;Para;Sin|看来工厂要关门了。
+o Sin duda es la mejor solución. / Es la mejor solución sin duda. / Es sin duda la mejor solución.|这无疑是最好的办法。
 T La biblioteca del tren（火车上的图书馆）
 - En el vagón número tres del tren de las siete viaja una biblioteca cuyo dueño nadie conoce.|七点那班火车的三号车厢里有一个图书馆，谁也不认识它的主人。
 - Todo empezó con una novela que alguien dejó en un asiento, dentro de la cual había una nota: “Léeme y déjame aquí”.|一切从有人留在座位上的一本小说开始，书里夹着一张纸条：“读完我，把我留在这里。”
@@ -223,6 +287,14 @@ e Apenas salimos, se puso a nevar.|我们刚出门就下起了雪。
 f ____ abrir la carta, se puso pálido.|Al;En;Cuando|打开信的时候，他脸色变白了。
 f Nada más ____ el examen, me fui a casa.|terminar;terminé;terminando|一考完我就回家了。
 o Al verme, se echó a reír. / Se echó a reír al verme.|看见我，他笑了起来。
+G 到那时已经做完了：habré terminado
+! 将来某个时间以前会做完的事，用 haber 的将来时 + 过去分词：habré、habrás、habrá、habremos、habréis、habrán + terminado。常和 para + 时间、dentro de、cuando + 虚拟式一起用：Para el viernes habré terminado。
+e Para el viernes habré terminado el informe.|到星期五我会写完报告。
+e Cuando llegues, ya habremos cenado.|你到的时候，我们已经吃过晚饭了。
+e Dentro de un año habrán construido el puente.|一年以后桥就建好了。
+f A las ocho ya ____ salido de la oficina.|habré;he;hube|八点钟我应该已经离开办公室了。
+f Para entonces los niños se habrán ____.|dormido;durmiendo;dormir|到那时候孩子们应该已经睡着了。
+o En junio habremos pagado toda la deuda. / Habremos pagado toda la deuda en junio.|到六月我们就还清所有的债了。
 D El truco del violín（小提琴的秘诀）
 A Tocas de maravilla. ¿Cómo aprendiste?|你拉得太好了。你是怎么学会的？
 B Practicando en el metro. Al principio la gente se alejaba al oírme.|在地铁里练习。一开始大家一听见就走开。
@@ -249,6 +321,14 @@ e Me sorprende lo rápido que aprendes.|你学得这么快，我很惊讶。
 f No sabes lo ____ que estoy.|cansada;cansado el;cansancio|你不知道我有多累。（女）
 f ¡____ gente hay en la playa!|Cuánta;Cuánto;Qué de la|海滩上人真多啊！
 o Es increíble lo bien que habla.|他说得那么好，真不可思议。
+G 跟我有关的事：me han robado la cartera、le cortaron el pelo
+! 动作碰到某人的身体、衣服或东西时，西语不说 mi、su，而是用 me、te、le 说明是谁，再用 el、la：Le cortaron el pelo（给他剪了头发）、Me han robado la cartera（我的钱包被偷了）。自己做的用 se：Se lavó las manos。
+e Me han robado la cartera.|我的钱包被偷了。
+e El médico le miró los ojos.|医生检查了他的眼睛。
+e Lávate las manos antes de comer.|吃饭前洗手。
+f A Carlos ____ han roto las gafas.|le;lo;su|卡洛斯的眼镜被人弄坏了。
+f Me he roto ____ pierna esquiando.|la;mi;mía|我滑雪时摔断了腿。
+o Le han reparado el coche gratis. / Le han reparado gratis el coche.|他的车被免费修好了。
 D ¿Dónde estará Rubén?（鲁文会在哪里？）
 A Son las diez y Rubén no ha llegado. ¿Dónde estará?|十点了，鲁文还没到。他会在哪儿呢？
 B Se habrá dormido. Ya sabes lo tarde que se acuesta.|大概睡过头了。你知道他睡得多晚。
@@ -275,6 +355,14 @@ e No me gusta; es más, me parece horrible.|我不喜欢，甚至觉得很难看
 f Yo trabajo mucho, ____ él no hace nada.|mientras que;en cuanto a;es más|我工作很多，而他什么也不做。
 f En cuanto ____ horario, no hay cambios.|al;el;del|至于时间，没有变化。
 o Vive en Francia o mejor dicho en la frontera.|他住在法国，更准确地说是在边境。
+G 已经准备好多少：tener、llevar + 过去分词
+! tener + 过去分词 = 已经做好了，结果还在，分词跟着东西变：Tengo preparadas las maletas。llevar + 过去分词 = 到现在为止完成了多少：Llevo escritas diez páginas。haber + 过去分词只说动作，分词不变：He escrito diez páginas。
+e Ya tengo hechos los deberes.|我的作业已经做好了。
+e Llevo leídas cien páginas.|到现在我看了一百页。
+e Tenemos reservada una mesa para cuatro.|我们订好了一张四个人的桌子。
+f Ya tengo ____ las entradas.|compradas;comprado;comprada|票我已经买好了。
+f Llevamos ____ tres casas esta semana.|vistas;visto;viendo|这个星期我们已经看了三套房子。
+o Tengo pensado cambiar de trabajo este año. / Este año tengo pensado cambiar de trabajo.|我今年打算换工作。
 T ¿Trabajar menos para producir más?（少工作，多产出？）
 - Cada vez son más las empresas que prueban la semana laboral de cuatro días.|试行每周工作四天的公司越来越多。
 - Sus defensores afirman que los empleados descansan mejor y, por consiguiente, cometen menos errores.|支持的人说，员工休息得更好，因此错误更少。
@@ -301,6 +389,14 @@ e Dio un portazo y se fue.|他砰的一声关上门走了。
 f Vivían en una ____ junto al río.|casita;casito;casazo|他们住在河边的一座小房子里。
 f Mi hermano duerme hasta las doce: es un ____.|dormilón;dormidito a;dormitorio|我哥哥睡到十二点，是个瞌睡虫。
 o Se compró un cochazo carísimo.|他买了一辆贵得要命的豪车。
+G 说一般人：uno、tú、la gente
+! 说“人们、一个人”有几种办法。uno / una：Uno nunca sabe（谁也不知道），常常包括自己；se + 动词：Aquí se vive bien；tú：Si no duermes, no rindes，口语里指所有人；动词用 ellos 的形式，不说是谁：Llaman a la puerta。动词本身有 se 时要用 uno：Uno se acostumbra a todo。
+e Uno se acostumbra a todo.|人什么都能习惯。
+e Con este calor no puedes dormir.|这么热的天，人没法睡觉。
+e Llaman a la puerta.|有人敲门。
+f En esta ciudad ____ se aburre enseguida.|uno;se;alguno|在这个城市，人很快就会觉得无聊。
+f ____ a la puerta. ¿Quién será?|Llaman;Llamas;Llamamos|有人敲门。会是谁呢？
+o A veces uno no sabe qué decir. / Uno a veces no sabe qué decir.|有时候人不知道说什么好。
 T La abuela youtuber（当网红的奶奶）
 - Todo empezó por aburrimiento, un domingo de invierno.|一切开始于一个冬天的星期天，因为无聊。
 - Mi abuela, que no sabía ni encender el ordenador, me pidió que la grabara haciendo croquetas.|我奶奶连电脑都不会开，却让我拍她做炸丸子。

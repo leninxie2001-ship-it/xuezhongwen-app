@@ -23,6 +23,14 @@ e Al final no fuimos a la fiesta.|最后我们没有去聚会。
 f Antes de ____, leí un poco.|dormir;dormí;duermo|睡觉以前我看了一会儿书。
 f ____ desayuné y después salí de casa.|Primero;Al final;Nunca|我先吃了早饭，然后出了门。
 o Después de comer dimos un paseo. / Dimos un paseo después de comer.|饭后我们散了步。
+G 什么还是哪个：qué、cuál
+! 名词前面一般用 qué：¿Qué libro lees? 从几个里面选一个，后面直接是动词或者 de 时，用 cuál / cuáles：¿Cuál prefieres?、¿Cuál de los dos es tuyo? 问名字、电话、地址也用 cuál：¿Cuál es tu número de teléfono?
+e ¿Cuál es tu número de teléfono?|你的电话号码是多少？
+e ¿Qué película viste ayer?|你昨天看了什么电影？
+e Hay dos camisas. ¿Cuál te gusta más?|有两件衬衫。你更喜欢哪一件？
+f ¿____ es la capital de Perú?|Cuál;Qué;Quién|秘鲁的首都是哪里？
+f ¿____ música escuchas?|Qué;Cuál;Cuáles|你听什么音乐？
+o ¿Cuál de los dos es más barato?|两个里面哪个更便宜？
 D El fin de semana（周末）
 A ¿Qué hiciste el fin de semana?|你周末做了什么？
 B El sábado fui al mercado y compré fruta. Por la tarde descansé.|星期六我去市场买了水果。下午休息了。
@@ -66,6 +74,14 @@ e Escucho música mientras limpio.|我一边打扫一边听音乐。
 f ____ yo estudiaba, mi hermano veía la televisión.|Mientras;Después;Hasta|我学习的时候，弟弟在看电视。
 f Vivía en Lima ____ tenía diez años.|cuando;desde;hasta|我十岁的时候住在利马。
 o Mientras comíamos, hablábamos de la escuela. / Hablábamos de la escuela mientras comíamos.|我们一边吃饭一边聊学校的事。
+G 去掉 -o：primer、buen、gran
+! 有些形容词放在阳性单数名词前面会变短：primero → primer piso，tercero → tercer día，bueno → buen amigo，malo → mal tiempo。grande 在阳性和阴性单数名词前面都变成 gran，意思常常是“伟大的、很棒的”：una gran ciudad。阴性不变：la primera vez、una buena amiga。
+e Vivo en el tercer piso.|我住在三楼。
+e Luis es un buen amigo.|路易斯是一个好朋友。
+e Fue la primera vez.|那是第一次。
+f Enero es el ____ mes del año.|primer;primero;primera|一月是一年的第一个月。
+f Madrid es una ____ ciudad.|gran;grande;buen|马德里是一座很棒的城市。
+o El primer día hizo mal tiempo. / Hizo mal tiempo el primer día.|第一天天气不好。
 D La foto de la abuela（奶奶的照片）
 A ¿Quién es esta chica de la foto, abuela?|奶奶，照片上这个女孩是谁？
 B ¡Soy yo! Tenía dieciocho años.|是我啊！那时候我十八岁。
@@ -109,6 +125,14 @@ e Mi padre ha dejado de fumar.|我爸爸戒烟了。
 f El tren ____ de salir.|acaba;vuelve;empieza|火车刚开走。
 f Después de un año volví ____ ver a Luis.|a;de;en|过了一年，我又见到了路易斯。
 o Ayer empezó a llover a las seis. / Ayer a las seis empezó a llover.|昨天六点开始下雨。
+G 特别的阴阳性：el problema、la mano、el agua
+! 有些词看词尾会猜错。以 -a 结尾的阳性词：el día、el problema、el mapa、el idioma。以 -o 结尾的阴性词：la mano、la foto、la moto。agua 是阴性，可是单数前面用 el，因为重音在第一个 a 上：el agua fría、las aguas。以 -ción 和 -dad 结尾的都是阴性：la estación、la ciudad。
+e Tengo un problema pequeño.|我有一个小问题。
+e Dame la mano.|把手给我。
+e El agua está muy fría.|水很凉。
+f Hemos hecho ____ fotos.|muchas;muchos;mucho|我们拍了很多照片。
+f El español es ____ idioma bonito.|un;una;la|西班牙语是一种很美的语言。
+o El agua del río está fría.|河里的水很凉。
 D ¿Ya has hecho la maleta?（收拾好行李了吗？）
 A El taxi viene en diez minutos. ¿Ya has hecho la maleta?|出租车十分钟后就到。你收拾好行李了吗？
 B Sí, acabo de cerrarla.|好了，刚关上。
@@ -152,6 +176,14 @@ e El examen fue facilísimo.|考试简单极了。
 f Es la chica más simpática ____ la clase.|de;que;como|她是班上最可爱的女孩。
 f Julio es el mes ____ caluroso del año.|más;mejor;tan|七月是一年里最热的月份。
 o Es el edificio más antiguo de la ciudad.|这是城里最古老的建筑。
+G 所有、另一个、每个：todo、otro、cada
+! todo 后面要有 el、la、los、las 或者 mi、este：toda la noche、todos mis amigos。otro 前面不能加 un：otro café（再来一杯咖啡）、otra vez（再一次）。cada 不变，后面用单数：cada día、cada persona。
+e He trabajado todo el día.|我工作了一整天。
+e ¿Quieres otro café?|你还要一杯咖啡吗？
+e Cada persona es diferente.|每个人都不一样。
+f Este café está frío. Quiero ____.|otro;un otro;cada|这杯咖啡凉了。我要另外一杯。
+f ____ mis amigos viven aquí.|Todos;Cada;Otro|我所有的朋友都住在这里。
+o Cada día aprendo una palabra nueva. / Aprendo una palabra nueva cada día. / Aprendo cada día una palabra nueva.|我每天学一个新词。
 D ¿Cuál compramos?（买哪个？）
 A Mira estos dos móviles. El negro es más barato que el blanco.|你看这两个手机，黑的比白的便宜。
 B Sí, pero el blanco tiene mejor cámara.|对，不过白的相机更好。
@@ -195,6 +227,14 @@ e No me interesa la política. – A mí tampoco.|我对政治不感兴趣。我
 f A Pablo le ____ los libros de historia.|interesan;interesa;interesar|巴勃罗对历史书感兴趣。
 f Me gusta el invierno. – A mí ____.|también;tampoco;nada|我喜欢冬天。我也喜欢。
 o La película nos pareció muy triste. / Nos pareció muy triste la película.|我们觉得这部电影很悲伤。
+G 和我、给你：conmigo、contigo、para ti
+! 前置词后面用 mí（带重音符号）、ti（没有重音符号）、él、ella、usted、nosotros…：para mí、sin ti。只有 con 特别：conmigo（和我）、contigo（和你）。a mí、a ti 用来强调或者比较：A mí me gusta, ¿y a ti?
+e ¿Vienes conmigo al cine?|你和我一起去看电影吗？
+e Este regalo es para ti.|这份礼物是给你的。
+e A mí no me gusta, ¿y a ti?|我不喜欢，你呢？
+f Quiero hablar ____, ¿tienes tiempo?|contigo;con ti;con tú|我想和你谈谈，你有时间吗？
+f ¿Esta carta es para ____?|mí;me;yo|这封信是给我的吗？
+o Mi hermano vive conmigo desde enero. / Desde enero mi hermano vive conmigo. / Desde enero vive conmigo mi hermano.|从一月起我哥哥和我一起住。
 D El regalo de papá（爸爸的礼物）
 A Mañana es el cumpleaños de papá. ¿Qué le compramos?|明天是爸爸的生日。我们给他买什么？
 B ¿Un libro? Le interesa la historia.|买本书？他对历史感兴趣。
@@ -238,6 +278,14 @@ e Compré este sofá hace dos años.|这个沙发是我两年前买的。
 f Estudio español ____ enero.|desde;hace;desde hace|我从一月开始学西班牙语。
 f Nos conocimos ____ diez años.|hace;desde;desde hace que|我们是十年前认识的。
 o Hace tres días que llueve.|下了三天雨了。
+G 什么时候不用冠词
+! 说职业时不用 un：Soy médico。“有没有”某种东西时常常不用：No tengo coche。说喜欢什么，或者泛指一类东西，一定要用 el、la：Me gusta el café、La fruta es buena。“每个星期一”是 los lunes，“这个星期一”是 el lunes。
+e Mi madre es profesora.|我妈妈是老师。
+e No tenemos coche.|我们没有车。
+e Me gusta mucho la música.|我很喜欢音乐。
+f Me encanta ____ chocolate.|el;un;al|我特别喜欢巧克力。
+f ____ lunes tengo clase de español.|Los;Las;En|我每个星期一有西班牙语课。
+o Mi hermana es médica en un hospital.|我姐姐在一家医院当医生。
 D Una habitación en el centro（市中心的房间）
 A Buenos días, llamo por el anuncio. ¿La habitación todavía está libre?|您好，我是看到广告打来的。房间还空着吗？
 B Sí. Tiene cama, armario y mucha luz.|空着。有床、衣柜，光线很好。
@@ -281,6 +329,14 @@ e ¿Me das un poco de agua?|你能给我一点儿水吗？
 f Compra una docena ____ huevos.|de;con;a|买一打鸡蛋。
 f Estos zapatos son ____ caros.|demasiado;demasiados;demasiadas|这双鞋太贵了。
 o Necesito un litro de leche.|我需要一升牛奶。
+G 大约和超过：unos、más de
+! unos / unas + 数字 = 大约：unos veinte euros。más de + 数字 = 超过，menos de + 数字 = 不到，这里用 de，不用 que：más de cien personas。casi = 差不多，还没到：casi mil euros。
+e Cuesta unos veinte euros.|大约二十欧元。
+e Había más de cien personas.|有一百多个人。
+e Son casi las diez.|快十点了。
+f El viaje dura más ____ tres horas.|de;que;como|路上要三个多小时。
+f Hay ____ treinta alumnos en la clase.|unos;un;uno|班里大约有三十个学生。
+o El billete cuesta menos de cincuenta euros.|车票不到五十欧元。
 D La tortilla de la abuela（奶奶的土豆蛋饼）
 A Abuela, enséñame a hacer tu tortilla.|奶奶，教我做您的土豆蛋饼吧。
 B Claro. Primero, corta un kilo de patatas y una cebolla.|好啊。先切一公斤土豆和一个洋葱。
@@ -324,6 +380,14 @@ e Sé cocinar, pero hoy no puedo.|我会做饭，但是今天不行。
 f ¿____ a mi hermano?|Conoces;Sabes;Puedes|你认识我哥哥吗？
 f Mi hija ya ____ leer.|sabe;conoce;es|我女儿已经会认字了。
 o No sé cómo se llama.|我不知道他叫什么。
+G 从来没有：no … nunca、no … nada、no … nadie
+! nunca、nada、nadie、tampoco 放在动词后面时，前面还要有 no；两个否定不会变成肯定：No he comido nada = 我什么都没吃。放在动词前面时不用 no：Nadie lo sabe。回答时可以单独用：¿Quién ha venido? Nadie。
+e No he estado nunca en Chile.|我从来没去过智利。
+e Nadie sabe la respuesta.|没有人知道答案。
+e Hoy no he comprado nada.|我今天什么都没买。
+f No conozco a ____ en esta ciudad.|nadie;alguien;nada|我在这个城市谁也不认识。
+f ____ he visto nunca la nieve.|No;Nunca;Nada|我从来没见过雪。
+o Nunca he viajado solo en avión. / Nunca he viajado en avión solo.|我从来没有一个人坐过飞机。
 D Antes del examen（考试以前）
 A Si apruebo este examen, haré una gran fiesta.|要是这次考试通过了，我要办一个大聚会。
 B ¿Y si no apruebas?|要是没通过呢？
@@ -367,6 +431,14 @@ e Debes beber mucha agua.|你应该多喝水。
 f A mi hijo le ____ la garganta.|duele;duelen;tiene|我儿子嗓子疼。
 f Creo que ____ fiebre.|tengo;estoy;soy|我觉得我发烧了。
 o Desde ayer me duele la espalda. / Me duele la espalda desde ayer.|从昨天起我的背就疼。
+G 那个戴眼镜的：el chico de las gafas
+! de 可以把名词连起来，说材料、内容、样子和主人：una mesa de madera、un vaso de agua、el chico de las gafas（那个戴眼镜的男孩）。con 说带着什么：una habitación con baño；sin 说没有什么：agua sin gas。已经知道说的是什么，可以省掉名词：el de las gafas、la roja。
+e Mi hermano es el chico de las gafas.|我弟弟是那个戴眼镜的男孩。
+e Busco una habitación con baño.|我找一间带浴室的房间。
+e ¿Qué falda quieres? La roja.|你要哪条裙子？红的那条。
+f He comprado una mesa ____ madera.|de;con;por|我买了一张木头桌子。
+f Un café ____ azúcar, por favor. No me gusta dulce.|sin;con;de|一杯不加糖的咖啡，谢谢。我不喜欢甜的。
+o La chica del vestido azul es mi prima. / Mi prima es la chica del vestido azul.|那个穿蓝色连衣裙的女孩是我表妹。
 D En la consulta（看病）
 A Buenos días. ¿Qué le pasa?|您好，哪里不舒服？
 B Me duele el estómago desde el domingo.|从星期天起我就肚子疼。
@@ -411,6 +483,14 @@ e A mí me gusta el mar; en cambio, a él le gusta la montaña.|我喜欢海，�
 f No quiero té, ____ café.|sino;pero;por eso|我不要茶，要咖啡。
 f Perdió el tren y ____ llegó tarde.|por eso;sin embargo;sino|他没赶上火车，所以迟到了。
 o El piso es pequeño pero tiene mucha luz.|房子很小，但是光线很好。
+G 来去、带来带走：ir、venir、llevar、traer
+! 西语看说话人在哪里。venir、traer 是到说话人这里来；ir、llevar 是到别的地方去。对方叫你时，中文说“我来了”，西语要说 Ya voy，不说 Ya vengo。到对方家去也用 ir 和 llevar：Voy a tu casa y llevo el postre。
+e ¿Vienes a mi casa esta tarde?|今天下午你来我家吗？
+e ¡Ya voy! Espera un momento.|我这就来！等一下。
+e ¿Me traes un vaso de agua, por favor?|请给我拿一杯水来，好吗？
+f Mañana voy a tu casa y ____ una tarta.|llevo;traigo;vengo|我明天去你家，带一个蛋糕去。
+f ¿Quieres ____ a mi fiesta el sábado?|venir;traer;llevar|星期六你想来参加我的聚会吗？
+o Voy a llevar a los niños al colegio.|我要送孩子们去学校。
 D ¿Qué te pasa?（你怎么了？）
 A Estás muy callada. ¿Te has enfadado conmigo?|你怎么不说话？你生我的气了吗？
 B No, no estoy enfadada, sino triste. Mi mejor amiga se va a vivir a Canadá.|没有，我不是生气，是难过。我最好的朋友要去加拿大住了。

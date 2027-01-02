@@ -21,7 +21,7 @@ const LOOK = {
  * onGood is called once for a text, the first time everything is right.
  * blind: the learner has to find the words; the text is not shown.
  */
-export function SayIt({ c, text, pinyin, sub, size = 56, blind, onGood, onResult }: { c: Course; text: string; pinyin?: string; sub?: string; size?: number; blind?: boolean; onGood?: () => void; /** Something was heard and checked. */ onResult?: () => void }) {
+export function SayIt({ c, text, pinyin, sub, size = 56, blind, onGood, onResult, onTry }: { c: Course; text: string; pinyin?: string; sub?: string; size?: number; blind?: boolean; onGood?: () => void; /** Something was heard and checked. */ onResult?: () => void; /** Something was recorded, checked or not. */ onTry?: () => void }) {
   const { lang, t } = useStore();
   const x = SPEAK[lang];
   const judge = canJudge(c, text, pinyin);
@@ -53,6 +53,7 @@ export function SayIt({ c, text, pinyin, sub, size = 56, blind, onGood, onResult
       const take = await mic.stop();
       if (!take || !here()) return;
       setMine(take.uri);
+      onTry?.();
       got = true;
       const win = () => { if (!good.current) { good.current = true; onGood?.(); } };
       if (judge && take.pcm) {

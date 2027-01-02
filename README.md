@@ -353,6 +353,12 @@ Bear level: a line from the level now to the next, worked out from all XP ever e
 course level (A1, HSK 1) and from the PK points. Weekly goal: a finished lesson on any 5 days, Monday to Sunday. Day 3 gives 50 XP and day 5
 gives 100 XP, outside the daily limit and the weekly ranking.
 
+Tasks of the day, on the Learn page: one lesson, and one task that fits the open level (`src/lib/daily.ts`, screen `src/app/daily.tsx`). HSK 1–2 and A1
+practise 10 words (those due for review first), HSK 3–4 and A2–B1 say 3 sentences, and above that the learner tells a short story: hear it, say it
+line by line, then tell it freely from the meaning. The speech check only knows given texts, so the free telling is not recorded or marked. A sentence
+counts once it was recorded, right or not. Another kind can be picked. The task gives 20 XP like the first lesson of a day. Only lessons count for the streak
+and the week.
+
 Quest with a friend: when two friends each earn 300 XP in the same week, both get 50 XP (outside the ranking), and pieces for the bear after 1, 3, 6
 and 10 such weeks. Each phone works this out from the weekly XP in both profiles. `users/{uid}/prev` holds the week before, so that whoever opens the
 app only after Sunday still gets the reward; it needs the current `server/database.rules.json`, and older rules refuse only that field.

@@ -93,9 +93,9 @@ need a reading in `EXTRA` in `src/lib/teach.ts` or another word), words taught l
 
 ### Films of grammar points
 
-16 grammar points (13 of HSK 1 to 3, 3 of Spanish) start with a film of one to three sentences: each word lights up when the picture
-shows what it means, then the sentence is read aloud. `src/components/TeachFilm.tsx` plays them, `TeachFilms1.tsx` and `TeachFilms2.tsx`
-draw them with the things in `teachKit.tsx`, and the lists at the end of those two files say which point has which film. The sentences
+28 grammar points (25 of HSK 1 to 4, 3 of Spanish) start with a film of one to three sentences: each word lights up when the picture
+shows what it means, then the sentence is read aloud. `src/components/TeachFilm.tsx` plays them, `TeachFilms1.tsx` to `TeachFilms3.tsx`
+draw them with the things in `teachKit.tsx`, and the lists at the end of those files say which point has which film. The sentences
 are the lesson's own examples or questions, which have a translation and mostly a recording. After changing a film or a text in `content/teach/`, run
 `node scripts/check-films.mjs`. With less motion set on the phone, only the last picture is shown.
 

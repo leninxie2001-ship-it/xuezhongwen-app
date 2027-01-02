@@ -46,17 +46,17 @@ type Texts = {
 };
 const en: Texts = {
   name: 'Bear level', lv: (n) => `Level ${n}`, to: (x, lv, n) => `${x} XP to level ${lv}, about ${n === 1 ? '1 lesson' : `${n} lessons`}`, up: (n) => `You reached level ${n}!`, at: (lv, p) => `At level ${lv}: “${p}”`, got: (p) => `New: “${p}”`,
-  road: 'What you get', how: 'How to earn XP', why: 'Everything you learn, in all courses, lifts your bear. Levels never go down.', rules: [['Right answer in a lesson', '+10'], ['First lesson of the day', '+20'], ['Right answer in review or a game', '+5']], cap: 'Up to 300 XP a day, so that there is something left for tomorrow.', ok: 'Got it', more: 'Levels and XP',
+  road: 'What you get', how: 'How to earn XP', why: 'Everything you learn, in all courses, lifts your bear. Levels never go down.', rules: [['Right answer in a lesson', '+10'], ['First lesson of the day', '+20'], ['Task of the day', '+20'], ['Right answer in review or a game', '+5']], cap: 'Up to 300 XP a day, so that there is something left for tomorrow.', ok: 'Got it', more: 'Levels and XP',
   week: (n) => `This week: ${n === 1 ? '1 day' : `${n} days`}`, weekTo: (d, x) => `${d === 1 ? '1 more day' : `${d} more days`} for +${x} XP`, weekDone: 'Weekly goal reached!', weekOver: 'A new week starts on Monday.', weekHow: 'One finished lesson makes a day.',
 };
 const es: Texts = {
   name: 'Nivel del oso', lv: (n) => `Nivel ${n}`, to: (x, lv, n) => `Te faltan ${x} XP para el nivel ${lv}, más o menos ${n === 1 ? '1 lección' : `${n} lecciones`}`, up: (n) => `¡Llegaste al nivel ${n}!`, at: (lv, p) => `En el nivel ${lv}: “${p}”`, got: (p) => `Nuevo: “${p}”`,
-  road: 'Lo que vas a ganar', how: 'Cómo ganar XP', why: 'Todo lo que aprendes, en todos los cursos, hace subir a tu oso. El nivel nunca baja.', rules: [['Acierto en una lección', '+10'], ['Primera lección del día', '+20'], ['Acierto en repaso o en un juego', '+5']], cap: 'Máximo 300 XP al día, para que quede algo para mañana.', ok: 'Entendido', more: 'Niveles y XP',
+  road: 'Lo que vas a ganar', how: 'Cómo ganar XP', why: 'Todo lo que aprendes, en todos los cursos, hace subir a tu oso. El nivel nunca baja.', rules: [['Acierto en una lección', '+10'], ['Primera lección del día', '+20'], ['Tarea del día', '+20'], ['Acierto en repaso o en un juego', '+5']], cap: 'Máximo 300 XP al día, para que quede algo para mañana.', ok: 'Entendido', more: 'Niveles y XP',
   week: (n) => `Esta semana: ${n === 1 ? '1 día' : `${n} días`}`, weekTo: (d, x) => `${d === 1 ? '1 día más' : `${d} días más`} y ganas +${x} XP`, weekDone: '¡Meta de la semana cumplida!', weekOver: 'El lunes empieza otra semana.', weekHow: 'Una lección terminada cuenta como un día.',
 };
 const zh: Texts = {
   name: '小熊等级', lv: (n) => `${n} 级`, to: (x, lv, n) => `再得 ${x} XP 升到 ${lv} 级，大约 ${n} 课`, up: (n) => `升到 ${n} 级了！`, at: (lv, p) => `到 ${lv} 级得到“${p}”`, got: (p) => `得到“${p}”`,
-  road: '升级能得到什么', how: '怎样得 XP', why: '不管学哪门课，学到的都会让小熊升级。等级不会下降。', rules: [['课里答对一题', '+10'], ['每天学完第一课', '+20'], ['复习或游戏答对一题', '+5']], cap: '每天最多 300 XP，留一点明天再学。', ok: '知道了', more: '等级和 XP',
+  road: '升级能得到什么', how: '怎样得 XP', why: '不管学哪门课，学到的都会让小熊升级。等级不会下降。', rules: [['课里答对一题', '+10'], ['每天学完第一课', '+20'], ['做完当天的任务', '+20'], ['复习或游戏答对一题', '+5']], cap: '每天最多 300 XP，留一点明天再学。', ok: '知道了', more: '等级和 XP',
   week: (n) => `这周学了 ${n} 天`, weekTo: (d, x) => `再学 ${d} 天，得 +${x} XP`, weekDone: '这周的目标完成了！', weekOver: '星期一开始新的一周。', weekHow: '学完一课，就算学了一天。',
 };
 export const LEVEL_TEXT: Record<Lang, Texts> = { en, es, zh };

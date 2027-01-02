@@ -2,7 +2,7 @@ import { router } from 'expo-router';
 import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Icon, } from '../../components/Icon';
 import { Almost, ShieldWaits } from '../../components/Keep';
-import { WeekLine } from '../../components/Level';
+import { DayTasks } from '../../components/DayTasks';
 import { Tile, Tiles } from '../../components/Tiles';
 import { ToneLine } from '../../components/ToneLine';
 import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
@@ -13,6 +13,7 @@ import { useAccount } from '../../lib/account';
 import { pkConfigured } from '../../lib/room';
 import { canFetchOld, fetchOld } from '../../lib/move';
 import { hasProgress, today, useStore } from '../../lib/store';
+import { kindOf } from '../../lib/daily';
 import { useDue } from '../../lib/due';
 import { storiesOf, storyId } from '../../lib/story';
 import { PASS, stagesOf, title } from '../../lib/teach';
@@ -31,7 +32,6 @@ export default function Learn() {
   const { login, ready, admin } = useAccount();
   const doneIn = idx.filter((i) => bestOf(i) != null).length;
   const wordsIn = idx.reduce((a, i) => a + UNITS[i].words.length, 0);
-  const doneToday = s.last === today();
   const stages = stagesOf(c, lv);
   const nodes = pathOf(c, lv, s.best, lang, admin);
   const next = nextNode(nodes, c, lv, s.best);
@@ -53,6 +53,7 @@ export default function Learn() {
   const due = useDue(), left = due.words.length + due.asks.length + due.grams.length, x = STUDY[lang], tones = s.best[TONES_ID];
   const tonesNew = c === 'zh' && lv === 1 && (tones ?? 0) < PASS;
   const listens = listensOf(c, lv), stories = storiesOf(c, lv), exam = examOf(c, lv), mock = MOCK_TEXT[lang], mockBest = s.best[mockId(c, lv)];
+  const inTask = kindOf(c, lv) === 'words' && !(s.day.d === today() && s.day.task); // the words of the review come in the task of the day first
   const count = (ids: string[]) => `${ids.filter((id) => s.best[id] != null).length} / ${ids.length}`;
   // Everything beside the path, small, so that the path itself stays in sight.
   const tiles: Tile[] = [
@@ -65,7 +66,7 @@ export default function Learn() {
   ];
   const actions = (<>
       <ShieldWaits />
-      {left > 0 && (
+      {left > 0 && !inTask && (
         <Pressable style={st.rev} accessibilityRole="button" onPress={() => router.navigate('/review')}>
           <Icon name="review" size={40} />
           <View style={{ flex: 1 }}>
@@ -89,15 +90,15 @@ export default function Learn() {
             <View style={{ flex: 1 }}>
               <Text style={st.nextT}>{nodeName(c, lv, next, lang, t)}</Text>
               <Text style={st.nd}>{nextU ? `${nextU.words.length} ${t.words}` : next.step === 'l' ? levelTitle(c, lv) : next.step === 'r' ? t.stories : title(stages[next.k].title, lang)}</Text>
-              <Text style={[st.goal, doneToday && { color: C.jade }]}>{doneToday ? `✓ ${t.goalOk}` : t.goalLeft}</Text>
-              <WeekLine small />
             </View>
           </View>
+          <DayTasks lv={lv} />
           <Pressable style={S.btn} onPress={() => go(next)}>
             <Text style={S.btnT}>{started ? t.contL : t.startL}</Text>
           </Pressable>
         </View>
       )}
+      {!next && <View style={st.next}><DayTasks lv={lv} /></View>}
       {wide && <Almost one />}
       {pkConfigured && ready && !login && (
         <Pressable style={[S.tip, { minHeight: 44, marginTop: 0 }]} accessibilityRole="button" onPress={() => router.push('/account')}>
@@ -228,7 +229,6 @@ const st = StyleSheet.create({
   nextTop: { flexDirection: 'row', alignItems: 'center', gap: 16 },
   nextHz: { fontSize: 60, fontWeight: '900', color: C.red },
   nextT: { fontWeight: '800', fontSize: 19, color: C.ink },
-  goal: { fontWeight: '700', fontSize: 14, color: C.redd, marginTop: 6 },
   node: { flexDirection: 'row', alignItems: 'center', gap: 14, marginBottom: 16 },
   seal: { width: 72, height: 72, borderRadius: 36, alignItems: 'center', justifyContent: 'center', backgroundColor: C.card, borderWidth: 3, borderColor: C.line, borderBottomWidth: 7 },
   open: { backgroundColor: C.red, borderColor: C.redd },

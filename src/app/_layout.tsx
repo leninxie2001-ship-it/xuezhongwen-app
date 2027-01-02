@@ -68,6 +68,7 @@ export default function Root() {
         <Stack.Screen name="story" options={{ gestureEnabled: false }} />
         <Stack.Screen name="place" />
         <Stack.Screen name="review-quiz" />
+        <Stack.Screen name="daily" />
         <Stack.Screen name="review-mock" />
         <Stack.Screen name="review-grammar" />
         <Stack.Screen name="tones" />

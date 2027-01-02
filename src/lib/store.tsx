@@ -14,6 +14,7 @@ import { gramKey, isGramKey, levelsWithStages, stagesOf, stepId, unitOpen } from
 
 export const KEY = 'xuezhongwen-v1';
 const DAY_CAP = 300;
+export const TASK_XP = 20; // as much as the first lesson of a day
 const COURSE = 'hsk-2025'; // syllabus that the lesson ids in `best` belong to
 
 const pad = (n: number) => String(n).padStart(2, '0');
@@ -31,7 +32,7 @@ export type State = {
   levels: Record<Course, number>; course: string;
   cards: Cards; // what to review and when
   wrong: Record<string, number>; // mistakes by word key, from app versions before `cards`; always empty here, but those versions need it
-  day: { d: string; xp: number; lessons: number };
+  day: { d: string; xp: number; lessons: number; task?: string }; // task = which one of lib/daily.ts is done
   week: { k: string; xp: number; days?: string[] }; // days = those with a lesson, see lib/level.ts
   prev: { k: string; xp: number }; // the week before
   shield: Shield; // cards that save the streak, won in PK
@@ -80,7 +81,7 @@ export const blankState = (phone: State): State => roll({ ...DEF, lang: phone.la
 /** The part of the state that an account keeps online. */
 export const packState = ({ lang, alarm, quiet, fresh, begun, came, ...s }: State) => JSON.stringify(s);
 /** Changes when there is something new to save. */
-export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards, s.look, s.got, s.games, s.sign, s.shield, s.duo, s.checks]);
+export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards, s.look, s.got, s.games, s.sign, s.shield, s.duo, s.checks, s.day.task]);
 /** Whoever has finished a lesson before is not new, so an invitation no longer counts. */
 const hasLesson = (s: Partial<State>) => Object.keys(s.best ?? {}).length > 0;
 export const unpackState = (v: string, phone: State): State => roll({ ...migrate(JSON.parse(v)), lang: phone.lang, alarm: phone.alarm, quiet: phone.quiet, fresh: phone.fresh, begun: phone.begun, came: hasLesson(JSON.parse(v)) ? '' : phone.came });
@@ -93,7 +94,7 @@ export function mergeState(cloud: State, phone: State): State {
   return {
     ...cloud, best, cards: mergeCards(cloud.cards, phone.cards), xp: Math.max(cloud.xp, phone.xp),
     look: cloud.look || phone.look, sign: cloud.sign || phone.sign, games: mergeGames(cloud.games, phone.games), got: [...new Set([...cloud.got, ...phone.got])],
-    streak: later.streak, last: later.last, day: top(cloud.day, roll(phone).day), week: { ...top(cloud.week, roll(phone).week), days: [...new Set([...(cloud.week.days ?? []), ...(roll(phone).week.days ?? [])])] }, prev: top(cloud.prev, roll(phone).prev),
+    streak: later.streak, last: later.last, day: { ...top(cloud.day, roll(phone).day), task: cloud.day.task ?? roll(phone).day.task }, week: { ...top(cloud.week, roll(phone).week), days: [...new Set([...(cloud.week.days ?? []), ...(roll(phone).week.days ?? [])])] }, prev: top(cloud.prev, roll(phone).prev),
     shield: mergeShield(cloud.shield, phone.shield, [cloud.last, phone.last]), duo: [...new Set([...cloud.duo, ...phone.duo])], checks: addChecks(cloud.checks, phone.checks),
   };
 }
@@ -124,6 +125,8 @@ type Ctx = {
   known: (key: string) => void;
   /** Saves a result and counts it as today's lesson. Returns the bonus XP. */
   finish: (id: string, pct: number) => number;
+  /** The task of the day is done. Returns the bonus XP, once a day. */
+  finishTask: (kind: string) => number;
   finishLesson: (unit: number, pct: number) => { gain: number; newUnlock: boolean };
   bestOf: (unit: number) => number | undefined;
   streakNow: () => number;
@@ -179,6 +182,13 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
     set(() => x);
     return gain;
   }, [set]);
+  const finishTask = useCallback((kind: string) => {
+    const x = roll(ref.current);
+    if (x.day.task) return 0;
+    const [y, gain] = withXP(x, TASK_XP);
+    set(() => ({ ...y, day: { ...y.day, task: kind } }));
+    return gain;
+  }, [set]);
   const finishLesson = useCallback((unit: number, pct: number) => {
     const before = ref.current.best;
     const opens = (best: Record<string, number>) => {
@@ -191,14 +201,14 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   const lang: Lang = s.learn === 'zh' ? s.lang : 'zh';
   const value = useMemo<Ctx>(() => ({
-    s, lang, t: STRINGS[lang], ready, set, addXP, missed, known, finish, finishLesson,
+    s, lang, t: STRINGS[lang], ready, set, addXP, missed, known, finish, finishTask, finishLesson,
     streakNow: () => (s.last === today() || s.last === yday() || savable(s).length ? s.streak : 0),
     bestOf: (i) => s.best[UNITS[i].id],
     learned: () => {
       const ws = ALL.filter((w) => w.c === s.learn && s.best[UNITS[w.u].id] != null);
       return ws.length >= 8 ? ws : UNITS.filter((u) => u.c === s.learn).slice(0, 3).flatMap((u) => u.words);
     },
-  }), [s, lang, ready, set, addXP, missed, known, finish, finishLesson]);
+  }), [s, lang, ready, set, addXP, missed, known, finish, finishTask, finishLesson]);
 
   return <C.Provider value={value}>{children}</C.Provider>;
 }

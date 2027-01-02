@@ -55,10 +55,11 @@ The English course is paused: `coursesFor` in `src/components/CourseSheet.tsx` o
 To bring it back, remove that condition.
 
 `content/en1.txt` … `en6.txt` (A1, A2 Key, B1 Preliminary, B2 First, C1 Advanced, IELTS; about 2,600 words) and
-`content/es1.txt` … `es5.txt` (DELE A1 to C1; 601, 886, 1,450, 1,722 and 1,749 words, 6,408 in all), one word per line:
+`content/es1.txt` … `es5.txt` (DELE A1 to C1; 770, 773, 1,415, 1,705 and 1,746 words, 6,409 in all), one word per line:
 `word|sounds|chinese|example|example Chinese`. A line `#zh` starts a named lesson. Spanish nouns carry their article.
-Lessons after the first `#` line are as long as they are written; words before it are cut into lessons of 10. New lessons go at the end
-of a file, because progress is saved by lesson number.
+Lessons after the first `#` line are as long as they are written; words before it are cut into lessons of 10. A `#` alone starts a
+lesson without a name ("Lesson 12"), so a word can move to another level without shifting the lessons after it. New lessons go at
+the end of a file, because progress is saved by lesson number and, for review, by word.
 
 These are not the official exam word lists. A1 and IELTS were written for this app; the other levels reuse the words and
 example sentences of the Chinese course. Their level is an estimate: English from the CEFR level of the word (cefrpy) and

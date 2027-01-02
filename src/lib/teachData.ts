@@ -39862,6 +39862,828 @@ export const TEACH: Record<string, Stage[]> = {
      ]
     }
    ]
+  },
+  {
+   "units": 7,
+   "title": [
+    "人、家和工作"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "一个和几个：libro、libros"
+     ],
+     "text": [
+      "两个以上，名词后面加 -s：libro → libros，casa → casas。辅音结尾的加 -es：hotel → hoteles，profesor → profesores。z 变成 c 再加 -es：lápiz → lápices。前面的 el 变成 los，la 变成 las，形容词也要跟着变：los chicos guapos。"
+     ],
+     "ex": [
+      {
+       "s": "Los profesores son jóvenes.",
+       "m": [
+        "老师们很年轻。"
+       ]
+      },
+      {
+       "s": "Necesito dos lápices.",
+       "m": [
+        "我需要两支铅笔。"
+       ]
+      },
+      {
+       "s": "Las oficinas son grandes.",
+       "m": [
+        "办公室很大。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Tengo tres ____ en la mano.",
+       "opts": [
+        "lápices",
+        "lápiz",
+        "lápizes"
+       ],
+       "m": [
+        "我手里有三支铅笔。"
+       ]
+      },
+      {
+       "s": "____ ejercicios son difíciles.",
+       "opts": [
+        "Los",
+        "El",
+        "Las"
+       ],
+       "m": [
+        "这些练习很难。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Mis compañeros son muy simpáticos.",
+      "m": [
+       "我的同学们很友善。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "谁的：la casa de Ana"
+     ],
+     "text": [
+      "中文说“安娜的房子”，西班牙语反过来说：la casa de Ana（房子 + de + 安娜）。de 后面是 el 的时候合成 del：el coche del director。问“谁的”用 ¿De quién es …?。"
+     ],
+     "ex": [
+      {
+       "s": "Es el hermano de mi madre.",
+       "m": [
+        "他是我妈妈的兄弟。"
+       ]
+      },
+      {
+       "s": "La oficina del jefe está aquí.",
+       "m": [
+        "老板的办公室在这里。"
+       ]
+      },
+      {
+       "s": "¿De quién es este pasaporte?",
+       "m": [
+        "这是谁的护照？"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Es la novia ____ mi hermano.",
+       "opts": [
+        "de",
+        "a",
+        "en"
+       ],
+       "m": [
+        "她是我哥哥的女朋友。"
+       ]
+      },
+      {
+       "s": "Este es el carné ____ director.",
+       "opts": [
+        "del",
+        "de",
+        "al"
+       ],
+       "m": [
+        "这是校长的证件。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "El apartamento de mi tío es pequeño.",
+      "m": [
+       "我叔叔的公寓很小。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "说职业：Soy ingeniero"
+     ],
+     "text": [
+      "说职业时，ser 后面直接放职业，不加 un、una：Soy ingeniero。女的常把 -o 换成 -a：abogado → abogada，ingeniero → ingeniera；-ista 和 -ante 结尾的男女一样：el taxista / la taxista。加了形容词才用 un、una：Es una abogada muy buena。"
+     ],
+     "ex": [
+      {
+       "s": "Mi hermana es abogada.",
+       "m": [
+        "我姐姐是律师。"
+       ]
+      },
+      {
+       "s": "¿Cuál es su profesión?",
+       "m": [
+        "您的职业是什么？"
+       ]
+      },
+      {
+       "s": "Es un cantante muy bueno.",
+       "m": [
+        "他是一个很好的歌手。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Mi madre es ____.",
+       "opts": [
+        "ingeniera",
+        "una ingeniera",
+        "la ingeniera"
+       ],
+       "m": [
+        "我妈妈是工程师。"
+       ]
+      },
+      {
+       "s": "Trabajo ____ una empresa pequeña.",
+       "opts": [
+        "en",
+        "a",
+        "de"
+       ],
+       "m": [
+        "我在一家小公司工作。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Mi prima es actriz y vive en Madrid.",
+      "m": [
+       "我表姐是演员，住在马德里。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "填表：nombre、apellidos、nacionalidad"
+     ],
+     "text": [
+      "西班牙人有两个姓，爸爸的在前，妈妈的在后，所以表上写 apellidos。fecha de nacimiento 是出生日期，nacionalidad 是国籍，firma 是签名。对不熟的人用 su：¿Cuál es su apellido?，对朋友用 tu。"
+     ],
+     "ex": [
+      {
+       "s": "¿Cuál es su número de teléfono?",
+       "m": [
+        "您的电话号码是多少？"
+       ]
+      },
+      {
+       "s": "Mi apellido es Wang y mi nombre es Li.",
+       "m": [
+        "我姓王，名字叫丽。"
+       ]
+      },
+      {
+       "s": "Escriba aquí su dirección, por favor.",
+       "m": [
+        "请您在这里写上地址。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¿____ es su nacionalidad?",
+       "opts": [
+        "Cuál",
+        "Quién",
+        "Dónde"
+       ],
+       "m": [
+        "您的国籍是什么？"
+       ]
+      },
+      {
+       "s": "Señor López, ¿cuál es ____ apellido?",
+       "opts": [
+        "su",
+        "tu",
+        "mi"
+       ],
+       "m": [
+        "López 先生，您的姓是什么？"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Tiene que escribir su dirección aquí.",
+      "m": [
+       "您得在这里写上地址。"
+      ],
+      "also": [
+       "Tiene que escribir aquí su dirección."
+      ]
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "En la escuela de español（报名学西班牙语）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "Buenos días. ¿Cuál es su apellido?",
+       "m": [
+        "早上好。您贵姓？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Wang. Mi nombre es Li.",
+       "m": [
+        "姓王，名字叫丽。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¿Y su nacionalidad?",
+       "m": [
+        "您的国籍呢？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Soy china. Aquí está mi pasaporte.",
+       "m": [
+        "我是中国人。这是我的护照。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Gracias. ¿Cuál es su profesión?",
+       "m": [
+        "谢谢。您的职业是什么？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Soy ingeniera. Trabajo en una empresa grande.",
+       "m": [
+        "我是工程师，在一家大公司工作。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Muy bien. Tiene que firmar aquí.",
+       "m": [
+        "很好。您得在这里签名。"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "她给对方看什么？"
+       ],
+       "opts": [
+        [
+         "护照",
+         "学生证",
+         "照片"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "她做什么工作？"
+       ],
+       "opts": [
+        [
+         "工程师",
+         "律师",
+         "老师"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "Una foto de la fiesta（聚会的照片）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "¿Quién es este chico alto?",
+       "m": [
+        "这个高个子男孩是谁？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Es mi compañero de la universidad.",
+       "m": [
+        "是我的大学同学。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Es guapo. ¿Y la mujer joven?",
+       "m": [
+        "他很帅。那位年轻女士呢？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Es mi tía. Es abogada.",
+       "m": [
+        "是我姑姑，她是律师。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¿Y el hombre de la barba?",
+       "m": [
+        "留胡子的男人呢？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Es mi jefe. Es serio, pero muy bueno.",
+       "m": [
+        "是我老板。他很严肃，但是人很好。"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "高个子男孩是谁？"
+       ],
+       "opts": [
+        [
+         "大学同学",
+         "弟弟",
+         "男朋友"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "老板是什么样的人？"
+       ],
+       "opts": [
+        [
+         "严肃，但是人好",
+         "很害羞",
+         "又年轻又开朗"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "units": 9,
+   "title": [
+    "城市、自然和生活"
+   ],
+   "grammar": [
+    {
+     "title": [
+      "从……到……：de … a、desde … hasta"
+     ],
+     "text": [
+      "说几点到几点：de nueve a dos，或者 desde las nueve hasta las dos。用 de … a 时，钟点和星期前面一般不加冠词：de lunes a viernes；用 desde … hasta 时要加：desde el lunes hasta el viernes。说地方也一样：de Madrid a Sevilla。"
+     ],
+     "ex": [
+      {
+       "s": "El banco abre de nueve a dos.",
+       "m": [
+        "银行九点到两点开门。"
+       ]
+      },
+      {
+       "s": "Trabajo de lunes a viernes.",
+       "m": [
+        "我星期一到星期五上班。"
+       ]
+      },
+      {
+       "s": "El museo está abierto desde las diez hasta las ocho.",
+       "m": [
+        "博物馆从十点开到八点。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "La farmacia abre de diez ____ ocho.",
+       "opts": [
+        "a",
+        "en",
+        "por"
+       ],
+       "m": [
+        "药店十点到八点开门。"
+       ]
+      },
+      {
+       "s": "Hay un tren ____ Madrid a Sevilla.",
+       "opts": [
+        "de",
+        "en",
+        "con"
+       ],
+       "m": [
+        "有一列从马德里到塞维利亚的火车。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "La biblioteca abre de lunes a sábado.",
+      "m": [
+       "图书馆星期一到星期六开门。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "在夏天、在八月、在星期六"
+     ],
+     "text": [
+      "季节和月份前面用 en：en verano，en agosto。星期几前面不用 en，用 el 或者 los：el sábado（这个星期六），los sábados（每个星期六）。钟点前面用 a las：a las tres。一天里的时段用 por：por la mañana。"
+     ],
+     "ex": [
+      {
+       "s": "En invierno hace mucho frío.",
+       "m": [
+        "冬天很冷。"
+       ]
+      },
+      {
+       "s": "Los domingos como con mis padres.",
+       "m": [
+        "每个星期天我和父母吃饭。"
+       ]
+      },
+      {
+       "s": "La película empieza a las ocho.",
+       "m": [
+        "电影八点开始。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ primavera hay muchas flores.",
+       "opts": [
+        "En",
+        "A",
+        "El"
+       ],
+       "m": [
+        "春天有很多花。"
+       ]
+      },
+      {
+       "s": "Juego al tenis ____ sábados.",
+       "opts": [
+        "los",
+        "en",
+        "a"
+       ],
+       "m": [
+        "我每个星期六打网球。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "En verano vamos a la playa.",
+      "m": [
+       "夏天我们去海滩。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "中间会变的动词：empiezo、vuelvo、juego"
+     ],
+     "text": [
+      "有些动词变位时中间的元音会变：empezar → empiezo（e 变 ie），volver → vuelvo（o 变 ue），jugar → juego（u 变 ue）。nosotros 和 vosotros 不变：empezamos，volvemos，jugamos。说打什么球用 jugar a：juego al fútbol。"
+     ],
+     "ex": [
+      {
+       "s": "La clase empieza a las nueve.",
+       "m": [
+        "课九点开始。"
+       ]
+      },
+      {
+       "s": "Mi hijo juega al baloncesto.",
+       "m": [
+        "我儿子打篮球。"
+       ]
+      },
+      {
+       "s": "Volvemos a casa en metro.",
+       "m": [
+        "我们坐地铁回家。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¿A qué hora ____ el examen?",
+       "opts": [
+        "empieza",
+        "empeza",
+        "empezar"
+       ],
+       "m": [
+        "考试几点开始？"
+       ]
+      },
+      {
+       "s": "Nosotros ____ al fútbol en el parque.",
+       "opts": [
+        "jugamos",
+        "juegamos",
+        "juego"
+       ],
+       "m": [
+        "我们在公园踢足球。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Mi hermano juega al tenis muy bien.",
+      "m": [
+       "我哥哥网球打得很好。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "怎么去：en metro、a pie"
+     ],
+     "text": [
+      "坐车用 en：en metro，en taxi，en barco，en tren，中间不加冠词。走路是 a pie。买票说 un billete para …，单程是 de ida，往返是 de ida y vuelta。指路说 a la derecha、a la izquierda、todo recto。"
+     ],
+     "ex": [
+      {
+       "s": "¿Vas al trabajo en metro o a pie?",
+       "m": [
+        "你坐地铁还是走路上班？"
+       ]
+      },
+      {
+       "s": "Un billete de ida y vuelta, por favor.",
+       "m": [
+        "请给我一张往返票。"
+       ]
+      },
+      {
+       "s": "El mercado está a la izquierda.",
+       "m": [
+        "市场在左边。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Voy a la universidad ____ pie.",
+       "opts": [
+        "a",
+        "en",
+        "de"
+       ],
+       "m": [
+        "我走路去大学。"
+       ]
+      },
+      {
+       "s": "Quiero un billete ____ Madrid.",
+       "opts": [
+        "para",
+        "con",
+        "en"
+       ],
+       "m": [
+        "我要一张去马德里的票。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Podemos ir al museo en taxi.",
+      "m": [
+       "我们可以坐出租车去博物馆。"
+      ],
+      "also": []
+     }
+    }
+   ],
+   "talks": [
+    {
+     "title": [
+      "Un billete para Sevilla（去塞维利亚的票）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "Buenos días. Un billete para Sevilla, por favor.",
+       "m": [
+        "早上好。请给我一张去塞维利亚的票。"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "¿De ida y vuelta?",
+       "m": [
+        "要往返的吗？"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "Sí. ¿A qué hora sale el tren?",
+       "m": [
+        "对。火车几点开？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "A las cuatro y media de la tarde.",
+       "m": [
+        "下午四点半。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¿Cuánto cuesta?",
+       "m": [
+        "多少钱？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Cuarenta y siete euros.",
+       "m": [
+        "四十七欧元。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¿Puedo pagar con tarjeta de crédito?",
+       "m": [
+        "可以用信用卡付吗？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Claro que sí.",
+       "m": [
+        "当然可以。"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "火车几点开？"
+       ],
+       "opts": [
+        [
+         "下午四点半",
+         "下午四点",
+         "上午七点半"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "票多少钱？"
+       ],
+       "opts": [
+        [
+         "四十七欧元",
+         "四十欧元",
+         "七十四欧元"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "¿Mar o montaña?（去海边还是山里？）"
+     ],
+     "lines": [
+      {
+       "who": "A",
+       "s": "¿Te gusta más el mar o la montaña?",
+       "m": [
+        "你更喜欢大海还是山？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "La montaña. En verano voy al pueblo de mis abuelos.",
+       "m": [
+        "山。夏天我去祖父母的村子。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¿Y qué haces allí?",
+       "m": [
+        "你在那儿做什么？"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "Nado en el río y juego con los perros.",
+       "m": [
+        "我在河里游泳，和狗玩。"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "¡Qué bien! Yo voy a la playa todos los años.",
+       "m": [
+        "真好！我每年都去海滩。"
+       ]
+      },
+      {
+       "who": "B",
+       "s": "¿Vas en coche?",
+       "m": [
+        "你开车去吗？"
+       ]
+      },
+      {
+       "who": "A",
+       "s": "No, en tren. Es más rápido.",
+       "m": [
+        "不，坐火车，更快。"
+       ]
+      }
+     ],
+     "qs": [
+      {
+       "q": [
+        "夏天 B 去哪里？"
+       ],
+       "opts": [
+        [
+         "祖父母的村子",
+         "海滩",
+         "首都"
+        ]
+       ]
+      },
+      {
+       "q": [
+        "A 怎么去海滩？"
+       ],
+       "opts": [
+        [
+         "坐火车",
+         "开车",
+         "坐船"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "es-2": [

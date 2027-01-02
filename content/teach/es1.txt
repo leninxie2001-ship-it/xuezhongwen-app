@@ -522,3 +522,109 @@ B Significa que no llega tarde.|意思是不会晚。
 A ¡Ah, qué bien! Muchas gracias.|啊，太好了！非常感谢。
 ? 火车几点开？|五点半;五点;六点半
 ? A 请 B 怎么样？|说慢一点;写下来;说英语
+== 7|人、家和工作
+G 一个和几个：libro、libros
+! 两个以上，名词后面加 -s：libro → libros，casa → casas。辅音结尾的加 -es：hotel → hoteles，profesor → profesores。z 变成 c 再加 -es：lápiz → lápices。前面的 el 变成 los，la 变成 las，形容词也要跟着变：los chicos guapos。
+e Los profesores son jóvenes.|老师们很年轻。
+e Necesito dos lápices.|我需要两支铅笔。
+e Las oficinas son grandes.|办公室很大。
+f Tengo tres ____ en la mano.|lápices;lápiz;lápizes|我手里有三支铅笔。
+f ____ ejercicios son difíciles.|Los;El;Las|这些练习很难。
+o Mis compañeros son muy simpáticos.|我的同学们很友善。
+G 谁的：la casa de Ana
+! 中文说“安娜的房子”，西班牙语反过来说：la casa de Ana（房子 + de + 安娜）。de 后面是 el 的时候合成 del：el coche del director。问“谁的”用 ¿De quién es …?。
+e Es el hermano de mi madre.|他是我妈妈的兄弟。
+e La oficina del jefe está aquí.|老板的办公室在这里。
+e ¿De quién es este pasaporte?|这是谁的护照？
+f Es la novia ____ mi hermano.|de;a;en|她是我哥哥的女朋友。
+f Este es el carné ____ director.|del;de;al|这是校长的证件。
+o El apartamento de mi tío es pequeño.|我叔叔的公寓很小。
+G 说职业：Soy ingeniero
+! 说职业时，ser 后面直接放职业，不加 un、una：Soy ingeniero。女的常把 -o 换成 -a：abogado → abogada，ingeniero → ingeniera；-ista 和 -ante 结尾的男女一样：el taxista / la taxista。加了形容词才用 un、una：Es una abogada muy buena。
+e Mi hermana es abogada.|我姐姐是律师。
+e ¿Cuál es su profesión?|您的职业是什么？
+e Es un cantante muy bueno.|他是一个很好的歌手。
+f Mi madre es ____.|ingeniera;una ingeniera;la ingeniera|我妈妈是工程师。
+f Trabajo ____ una empresa pequeña.|en;a;de|我在一家小公司工作。
+o Mi prima es actriz y vive en Madrid.|我表姐是演员，住在马德里。
+G 填表：nombre、apellidos、nacionalidad
+! 西班牙人有两个姓，爸爸的在前，妈妈的在后，所以表上写 apellidos。fecha de nacimiento 是出生日期，nacionalidad 是国籍，firma 是签名。对不熟的人用 su：¿Cuál es su apellido?，对朋友用 tu。
+e ¿Cuál es su número de teléfono?|您的电话号码是多少？
+e Mi apellido es Wang y mi nombre es Li.|我姓王，名字叫丽。
+e Escriba aquí su dirección, por favor.|请您在这里写上地址。
+f ¿____ es su nacionalidad?|Cuál;Quién;Dónde|您的国籍是什么？
+f Señor López, ¿cuál es ____ apellido?|su;tu;mi|López 先生，您的姓是什么？
+o Tiene que escribir su dirección aquí. / Tiene que escribir aquí su dirección.|您得在这里写上地址。
+D En la escuela de español（报名学西班牙语）
+A Buenos días. ¿Cuál es su apellido?|早上好。您贵姓？
+B Wang. Mi nombre es Li.|姓王，名字叫丽。
+A ¿Y su nacionalidad?|您的国籍呢？
+B Soy china. Aquí está mi pasaporte.|我是中国人。这是我的护照。
+A Gracias. ¿Cuál es su profesión?|谢谢。您的职业是什么？
+B Soy ingeniera. Trabajo en una empresa grande.|我是工程师，在一家大公司工作。
+A Muy bien. Tiene que firmar aquí.|很好。您得在这里签名。
+? 她给对方看什么？|护照;学生证;照片
+? 她做什么工作？|工程师;律师;老师
+D Una foto de la fiesta（聚会的照片）
+A ¿Quién es este chico alto?|这个高个子男孩是谁？
+B Es mi compañero de la universidad.|是我的大学同学。
+A Es guapo. ¿Y la mujer joven?|他很帅。那位年轻女士呢？
+B Es mi tía. Es abogada.|是我姑姑，她是律师。
+A ¿Y el hombre de la barba?|留胡子的男人呢？
+B Es mi jefe. Es serio, pero muy bueno.|是我老板。他很严肃，但是人很好。
+? 高个子男孩是谁？|大学同学;弟弟;男朋友
+? 老板是什么样的人？|严肃，但是人好;很害羞;又年轻又开朗
+== 9|城市、自然和生活
+G 从……到……：de … a、desde … hasta
+! 说几点到几点：de nueve a dos，或者 desde las nueve hasta las dos。用 de … a 时，钟点和星期前面一般不加冠词：de lunes a viernes；用 desde … hasta 时要加：desde el lunes hasta el viernes。说地方也一样：de Madrid a Sevilla。
+e El banco abre de nueve a dos.|银行九点到两点开门。
+e Trabajo de lunes a viernes.|我星期一到星期五上班。
+e El museo está abierto desde las diez hasta las ocho.|博物馆从十点开到八点。
+f La farmacia abre de diez ____ ocho.|a;en;por|药店十点到八点开门。
+f Hay un tren ____ Madrid a Sevilla.|de;en;con|有一列从马德里到塞维利亚的火车。
+o La biblioteca abre de lunes a sábado.|图书馆星期一到星期六开门。
+G 在夏天、在八月、在星期六
+! 季节和月份前面用 en：en verano，en agosto。星期几前面不用 en，用 el 或者 los：el sábado（这个星期六），los sábados（每个星期六）。钟点前面用 a las：a las tres。一天里的时段用 por：por la mañana。
+e En invierno hace mucho frío.|冬天很冷。
+e Los domingos como con mis padres.|每个星期天我和父母吃饭。
+e La película empieza a las ocho.|电影八点开始。
+f ____ primavera hay muchas flores.|En;A;El|春天有很多花。
+f Juego al tenis ____ sábados.|los;en;a|我每个星期六打网球。
+o En verano vamos a la playa.|夏天我们去海滩。
+G 中间会变的动词：empiezo、vuelvo、juego
+! 有些动词变位时中间的元音会变：empezar → empiezo（e 变 ie），volver → vuelvo（o 变 ue），jugar → juego（u 变 ue）。nosotros 和 vosotros 不变：empezamos，volvemos，jugamos。说打什么球用 jugar a：juego al fútbol。
+e La clase empieza a las nueve.|课九点开始。
+e Mi hijo juega al baloncesto.|我儿子打篮球。
+e Volvemos a casa en metro.|我们坐地铁回家。
+f ¿A qué hora ____ el examen?|empieza;empeza;empezar|考试几点开始？
+f Nosotros ____ al fútbol en el parque.|jugamos;juegamos;juego|我们在公园踢足球。
+o Mi hermano juega al tenis muy bien.|我哥哥网球打得很好。
+G 怎么去：en metro、a pie
+! 坐车用 en：en metro，en taxi，en barco，en tren，中间不加冠词。走路是 a pie。买票说 un billete para …，单程是 de ida，往返是 de ida y vuelta。指路说 a la derecha、a la izquierda、todo recto。
+e ¿Vas al trabajo en metro o a pie?|你坐地铁还是走路上班？
+e Un billete de ida y vuelta, por favor.|请给我一张往返票。
+e El mercado está a la izquierda.|市场在左边。
+f Voy a la universidad ____ pie.|a;en;de|我走路去大学。
+f Quiero un billete ____ Madrid.|para;con;en|我要一张去马德里的票。
+o Podemos ir al museo en taxi.|我们可以坐出租车去博物馆。
+D Un billete para Sevilla（去塞维利亚的票）
+A Buenos días. Un billete para Sevilla, por favor.|早上好。请给我一张去塞维利亚的票。
+B ¿De ida y vuelta?|要往返的吗？
+A Sí. ¿A qué hora sale el tren?|对。火车几点开？
+B A las cuatro y media de la tarde.|下午四点半。
+A ¿Cuánto cuesta?|多少钱？
+B Cuarenta y siete euros.|四十七欧元。
+A ¿Puedo pagar con tarjeta de crédito?|可以用信用卡付吗？
+B Claro que sí.|当然可以。
+? 火车几点开？|下午四点半;下午四点;上午七点半
+? 票多少钱？|四十七欧元;四十欧元;七十四欧元
+D ¿Mar o montaña?（去海边还是山里？）
+A ¿Te gusta más el mar o la montaña?|你更喜欢大海还是山？
+B La montaña. En verano voy al pueblo de mis abuelos.|山。夏天我去祖父母的村子。
+A ¿Y qué haces allí?|你在那儿做什么？
+B Nado en el río y juego con los perros.|我在河里游泳，和狗玩。
+A ¡Qué bien! Yo voy a la playa todos los años.|真好！我每年都去海滩。
+B ¿Vas en coche?|你开车去吗？
+A No, en tren. Es más rápido.|不，坐火车，更快。
+? 夏天 B 去哪里？|祖父母的村子;海滩;首都
+? A 怎么去海滩？|坐火车;开车;坐船

@@ -1,75 +1,37 @@
 algo|algo [importante]|重要的事|[comer] algo|吃点东西
-después|[mucho] después|很久以后|después de [comer]|饭后
-el país|un país [extranjero]|外国|[visitar] un país|去一个国家
 el momento|[un] momento|一会儿|en [este] momento|在这个时候
 el lado|al [otro] lado|在另一边|al lado [de]|在……旁边
 la cosa|[otra] cosa|别的东西|una cosa [importante]|一件重要的事
 el problema|[resolver] un problema|解决问题|un problema [grave]|严重的问题
-la tarde|[buenas] tardes|下午好|[por] la tarde|在下午
-la universidad|[estudiar] en la universidad|上大学|la [biblioteca] de la universidad|大学图书馆
-la empresa|una empresa [grande]|一家大公司|[trabajar] en una empresa|在公司工作
 conocer|conocer a un [amigo]|认识一个朋友|conocer la [ciudad]|熟悉这座城市
 buscar|buscar [trabajo]|找工作|buscar la [llave]|找钥匙
-la canción|[cantar] una canción|唱歌|una canción [bonita]|一首好听的歌
 la mitad|la mitad del [precio]|半价
-el domingo|el domingo por la [mañana]|星期天上午
 rico|un [plato] rico|一道美味的菜|un [hombre] rico|一个有钱人
-el cine|[ir] al cine|去电影院|una [entrada] de cine|一张电影票
 el asunto|un asunto [importante]|一件重要的事
-el perro|[pasear] al perro|遛狗|un perro [grande]|一只大狗
 el carácter|[buen] carácter|好性格|caracteres [chinos]|汉字
-el minuto|[cinco] minutos|五分钟|[esperar] un minuto|等一分钟
-temprano|[levantarse] temprano|早起|[muy] temprano|很早
-vender|vender [fruta]|卖水果|vender la [casa]|卖房子
-el gato|un gato [negro]|一只黑猫
 la lluvia|una lluvia [fuerte]|大雨|[bajo] la lluvia|在雨中
 divertido|un [juego] divertido|好玩的游戏|[muy] divertido|很有趣
-cantar|cantar una [canción]|唱歌|cantar [bien]|唱得好
 contento|[estar] contento|高兴|[muy] contento|很高兴
-el taxi|[coger] un taxi|坐出租车|[llamar] un taxi|叫出租车
 conducir|conducir un [coche]|开车|conducir [despacio]|慢慢开车
 cocinar|cocinar [pescado]|做鱼|cocinar en [casa]|在家做饭
 descansar|descansar un [rato]|休息一会儿|descansar en [casa]|在家休息
 la taza|una taza de [té]|一杯茶|[romper] una taza|打碎杯子
-el supermercado|[ir] al supermercado|去超市
 la librería|una librería [pequeña]|一家小书店
-la mano|[lavarse] las manos|洗手|la mano [derecha]|右手
-la cabeza|[dolor] de cabeza|头疼
-largo|el [pelo] largo|长头发|un [viaje] largo|漫长的旅行
-alto|un [edificio] alto|高楼|en [voz] alta|大声地
 la salud|[buena] salud|健康|[malo] para la salud|对健康有害
 justo|un [precio] justo|公道的价格
-entrar|entrar en la [habitación]|进房间|entrar por la [puerta]|从门进去
 el color|¿de [qué] color?|什么颜色？|mi color [favorito]|我最喜欢的颜色
-el fútbol|[jugar] al fútbol|踢足球|un [partido] de fútbol|一场足球赛
-empezar|empezar la [clase]|开始上课|empezar a [trabajar]|开始工作
-la entrada|[comprar] una entrada|买门票|la entrada del [cine]|电影院入口
-la izquierda|[girar] a la izquierda|向左转|la [mano] izquierda|左手
-la derecha|[girar] a la derecha|向右转|la [mano] derecha|右手
 interesante|un [libro] interesante|一本有趣的书|una [idea] interesante|有意思的想法
 el edificio|un edificio [alto]|高楼|un edificio [antiguo]|古老的建筑
-terminar|terminar el [trabajo]|完成工作|terminar los [deberes]|写完作业
-el chico|un chico [joven]|一个年轻人|un chico [guapo]|一个帅小伙
-el ojo|ojos [azules]|蓝眼睛|[cerrar] los ojos|闭上眼睛
 la medicina|[tomar] la medicina|吃药|[estudiar] Medicina|学医
-el deporte|[hacer] deporte|做运动|[practicar] un deporte|练一项运动
 presentar|presentar a un [amigo]|介绍朋友|presentar un [proyecto]|介绍项目
 el cumpleaños|[feliz] cumpleaños|生日快乐|una [fiesta] de cumpleaños|生日聚会
-el metro|la [estación] de metro|地铁站|[coger] el metro|坐地铁
 bajar|bajar la [escalera]|下楼梯|bajar del [autobús]|下公交车|bajar el [precio]|降价
-el examen|[aprobar] el examen|通过考试|[preparar] un examen|准备考试
-viajar|viajar en [avión]|坐飞机旅行|viajar al [extranjero]|出国旅行
 la abuela|[visitar] a la abuela|看望奶奶
-correr|correr [rápido]|跑得快|correr por el [parque]|在公园跑步
 regresar|regresar a [casa]|回家|regresar [tarde]|很晚回来
 olvidar|olvidar el [nombre]|忘记名字|olvidar la [llave]|忘带钥匙
-bailar|bailar [salsa]|跳萨尔萨舞|bailar [bien]|跳得好
 la pelota|[jugar] a la pelota|玩球|[lanzar] la pelota|扔球
-el apellido|[nombre] y apellido|姓名|un apellido [común]|常见的姓
 volar|volar a [Madrid]|飞往马德里|volar [alto]|飞得高
 la mochila|[llevar] una mochila|背书包|una mochila [pesada]|沉重的背包
-el baloncesto|[jugar] al baloncesto|打篮球
-la farmacia|[ir] a la farmacia|去药店|una farmacia de [guardia]|值班药店
 el aula|[entrar] en el aula|进教室
 el pájaro|un pájaro [pequeño]|小鸟|el pájaro [canta]|鸟在唱歌
 el boleto|[comprar] un boleto|买票
@@ -78,11 +40,9 @@ la vida|la vida [diaria]|日常生活|una vida [feliz]|幸福的生活
 el mundo|[todo] el mundo|所有人|la [Copa] del Mundo|世界杯
 otro|otra [vez]|再一次|otro [día]|改天
 el lugar|un lugar [tranquilo]|安静的地方|en [primer] lugar|首先
-la historia|la historia de [China]|中国历史|[contar] una historia|讲故事
 el tipo|un tipo de [comida]|一种食物
 el partido|[ganar] el partido|赢得比赛|un partido de [fútbol]|一场足球赛
 importante|una [decisión] importante|重要的决定|[muy] importante|很重要
-el número|el número de [teléfono]|电话号码|un número [par]|偶数
 el nivel|un nivel [alto]|高水平|el nivel del [mar]|海平面
 el programa|un programa de [televisión]|电视节目
 el servicio|un [buen] servicio|好的服务|el servicio al [cliente]|客户服务
@@ -90,88 +50,52 @@ la ayuda|[pedir] ayuda|求助|[necesitar] ayuda|需要帮助
 la cara|[lavarse] la cara|洗脸|una cara [redonda]|圆脸
 la relación|una [buena] relación|良好的关系|una relación de [amistad]|友谊
 poner|poner la [mesa]|摆餐具|poner la [televisión]|打开电视
-difícil|una [pregunta] difícil|难题|[muy] difícil|很难
-fácil|un [ejercicio] fácil|简单的练习|fácil de [usar]|容易使用
 la cultura|la cultura [china]|中国文化
 el sur|el sur de [España]|西班牙南部|[viajar] al sur|去南方旅行
 el norte|el norte de [China]|中国北方
 la voz|en voz [baja]|小声地|una voz [dulce]|甜美的嗓音
 principal|la [calle] principal|主要街道|el [motivo] principal|主要原因
-joven|una [chica] joven|一个年轻姑娘|[muy] joven|很年轻
-la dirección|[escribir] la dirección|写地址|la dirección de [correo]|邮箱地址
 la oportunidad|[perder] una oportunidad|错过机会|una [buena] oportunidad|好机会
-la página|[pasar] la página|翻页|una página [web]|网页
 usar|usar el [ordenador]|用电脑|usar el [móvil]|用手机
-el director|el director de la [empresa]|公司经理|el director de la [película]|电影导演
-el mar|[nadar] en el mar|在海里游泳|un [viaje] por mar|海上旅行
-el río|[cruzar] el río|过河|la [orilla] del río|河岸
 el par|un par de [zapatos]|一双鞋
-el banco|[sacar] dinero del banco|去银行取钱|una [cuenta] de banco|银行账户
-la oficina|[trabajar] en una oficina|在办公室工作|la oficina de [correos]|邮局
-viejo|un [coche] viejo|旧车|un viejo [amigo]|老朋友
-la boca|[abrir] la boca|张嘴|la boca del [metro]|地铁口
 diferente|una [opinión] diferente|不同的意见
 la cámara|una cámara de [fotos]|照相机
 perder|perder el [tren]|错过火车|perder el [tiempo]|浪费时间|perder la [llave]|丢钥匙
-la carta|[escribir] una carta|写信|[enviar] una carta|寄信
-la fiesta|[organizar] una fiesta|办聚会|una fiesta de [cumpleaños]|生日聚会
-el verano|las [vacaciones] de verano|暑假|un verano [caluroso]|炎热的夏天
-el pie|[ir] a pie|步行去|[dolor] de pies|脚疼
 la sala|la sala de [estar]|客厅|la sala de [espera]|候诊室
 el cuidado|[tener] cuidado|小心|[con] cuidado|小心地
 la reunión|[tener] una reunión|开会|una reunión de [trabajo]|工作会议
 mejorar|mejorar la [salud]|改善健康|mejorar el [español]|提高西班牙语
-el parque|[pasear] por el parque|在公园散步|un parque de [atracciones]|游乐园
 triste|una [historia] triste|伤心的故事|[estar] triste|难过
-el pelo|el pelo [corto]|短发|[cortarse] el pelo|剪头发
 lleno|un [vaso] lleno|满满的一杯|lleno de [gente]|挤满了人
 el grado|[veinte] grados|二十度
 parecer|parecer [cansado]|看起来很累|parecer [fácil]|看起来容易
 raro|un [ruido] raro|奇怪的声音|[muy] raro|很奇怪
 el tamaño|el tamaño de la [habitación]|房间的大小|el [mismo] tamaño|一样大
-el piso|un piso [pequeño]|小公寓|[alquilar] un piso|租公寓
 la luna|la luna [llena]|满月|la luna de [miel]|蜜月
-el correo|el correo [electrónico]|电子邮件|[enviar] un correo|发邮件
-corto|el [pelo] corto|短发|una [falda] corta|短裙
 el idioma|[aprender] un idioma|学一门语言|un idioma [extranjero]|外语
 la tarea|[hacer] la tarea|做作业|una tarea [difícil]|艰巨的任务
 dulce|un [pastel] dulce|甜蛋糕|una [voz] dulce|甜美的嗓音
-la biblioteca|[estudiar] en la biblioteca|在图书馆学习
 resolver|resolver un [problema]|解决问题
-inteligente|un [chico] inteligente|聪明的男孩|un [teléfono] inteligente|智能手机
 el cuento|[contar] un cuento|讲故事|un cuento de [hadas]|童话
-el animal|un animal [salvaje]|野生动物|un animal [doméstico]|家养动物
 el regalo|[abrir] un regalo|拆礼物|un regalo de [cumpleaños]|生日礼物
 responder|responder a la [pregunta]|回答问题|responder un [correo]|回复邮件
-el viento|un viento [fuerte]|大风|[hace] viento|刮风
 sencillo|una [comida] sencilla|简单的饭菜
-el invierno|un invierno [frío]|寒冷的冬天|la [ropa] de invierno|冬衣
 la tarjeta|una tarjeta de [crédito]|信用卡|[pagar] con tarjeta|刷卡付款
 el método|un método [eficaz]|有效的方法
-el periódico|[leer] el periódico|看报
-el mapa|[mirar] el mapa|看地图|un mapa de la [ciudad]|城市地图
 famoso|un [actor] famoso|著名演员|una [canción] famosa|一首名曲
 el oeste|el oeste del [país]|国家西部
-el tío|mi tío y mi [tía]|我的叔叔和婶婶
-el árbol|[plantar] un árbol|种树|el árbol de [Navidad]|圣诞树
 útil|un [consejo] útil|有用的建议|[muy] útil|很有用
-la primavera|[en] primavera|在春天|las [flores] de primavera|春天的花
 reconocer|reconocer un [error]|承认错误|reconocer una [voz]|听出声音
 desarrollar|desarrollar la [economía]|发展经济|desarrollar un [plan]|制定计划
 el caballo|[montar] a caballo|骑马
-el jardín|un jardín con [flores]|有花的花园|[regar] el jardín|给花园浇水
 el alcohol|[beber] alcohol|喝酒
-la montaña|[subir] la montaña|爬山|una montaña [alta]|高山
 el paciente|[atender] a un paciente|接待病人
 enviar|enviar un [correo]|发邮件|enviar un [mensaje]|发消息
 el diálogo|[escuchar] un diálogo|听对话
-el barco|[viajar] en barco|坐船旅行|un barco de [vela]|帆船
-la cerveza|una cerveza [fría]|冰啤酒|[beber] cerveza|喝啤酒
 llorar|llorar de [alegría]|喜极而泣|el [bebé] llora|宝宝在哭
 el entorno|[proteger] el entorno|保护环境
 el vecino|un [buen] vecino|好邻居|el vecino de [arriba]|楼上的邻居
 decidir|decidir el [futuro]|决定未来|decidir [viajar]|决定去旅行
-el azúcar|café [sin] azúcar|不加糖的咖啡|un [poco] de azúcar|一点儿糖
 la batería|[cargar] la batería|给电池充电|[tocar] la batería|打架子鼓
 el hielo|[agua] con hielo|冰水|un [cubo] de hielo|冰块
 el invitado|[recibir] a los invitados|接待客人
@@ -181,7 +105,6 @@ la botella|una botella de [vino]|一瓶葡萄酒|una botella [vacía]|空瓶子
 la bicicleta|[montar] en bicicleta|骑自行车|una bicicleta [nueva]|新自行车
 limpio|una [habitación] limpia|干净的房间|el [aire] limpio|清洁的空气
 desaparecer|desaparecer [de repente]|突然消失
-el otoño|las [hojas] de otoño|秋叶|[en] otoño|在秋天
 la cancha|una cancha de [tenis]|网球场
 desde|desde la [ventana]|从窗户|desde [ayer]|从昨天起
 la manera|de [otra] manera|用别的方式|la [mejor] manera|最好的方式
@@ -211,20 +134,14 @@ el camino|un camino [largo]|漫长的路|[perder] el camino|迷路
 la policía|[llamar] a la policía|报警|un [coche] de policía|警车
 la base|la base del [edificio]|建筑的底部
 la obra|una obra de [arte]|艺术品|una obra de [teatro]|一部戏剧
-la capital|la capital de [España]|西班牙首都
 fuerte|un [hombre] fuerte|强壮的男人|un [viento] fuerte|大风
 la fuerza|[con] fuerza|用力|[perder] fuerza|失去力量
-la edad|¿qué edad [tienes]?|你多大了？|la [misma] edad|同岁
 el futuro|[en] el futuro|在将来|[pensar] en el futuro|考虑未来
 el corazón|un corazón [enfermo]|有病的心脏|con [todo] el corazón|全心全意
 la imagen|una imagen [clara]|清晰的图像
 la cantidad|una [gran] cantidad|大量
 el plan|[hacer] planes|制定计划|un plan de [estudios]|学习计划
-el campo|[vivir] en el campo|住在乡下|un campo de [fútbol]|足球场
-internet|[navegar] por internet|上网|la [conexión] a internet|网络连接
-el mercado|[ir] al mercado|去市场|un mercado de [flores]|花市
 el movimiento|un movimiento [rápido]|快速的动作
-el precio|[subir] el precio|涨价|un precio [bajo]|低价
 la respuesta|una respuesta [correcta]|正确答案|[esperar] una respuesta|等待回复
 la experiencia|experiencia [laboral]|工作经验|una experiencia [única]|独特的经历
 el siglo|el siglo [veintiuno]|二十一世纪|[hace] un siglo|一百年前
@@ -234,9 +151,7 @@ el arte|un [museo] de arte|美术馆|el arte [moderno]|现代艺术
 vivo|[música] en vivo|现场音乐|un [color] vivo|鲜艳的颜色
 el resultado|el resultado del [examen]|考试结果|un [buen] resultado|好结果
 la calidad|de [buena] calidad|优质的|la calidad del [aire]|空气质量
-la fecha|la fecha de [nacimiento]|出生日期|[cambiar] la fecha|改日期
 la carrera|[ganar] la carrera|赢得赛跑|[estudiar] una carrera|读大学专业
-el mensaje|[enviar] un mensaje|发消息|un mensaje de [voz]|语音消息
 la nota|[tomar] notas|记笔记|una [buena] nota|好成绩
 ganar|ganar [dinero]|赚钱|ganar el [partido]|赢得比赛
 el interior|el interior de la [casa]|房子内部|el interior del [país]|内地
@@ -248,18 +163,14 @@ el fondo|el fondo del [mar]|海底|[música] de fondo|背景音乐
 el recuerdo|un [buen] recuerdo|美好的回忆
 la actividad|una actividad [física]|体育活动
 la capacidad|la capacidad de [aprender]|学习能力
-la radio|[escuchar] la radio|听广播|un [programa] de radio|广播节目
 el fuego|[apagar] el fuego|灭火
 el diario|[escribir] un diario|写日记
-rápido|un [coche] rápido|快车|[comida] rápida|快餐
 el contenido|el contenido del [libro]|书的内容
-pagar|pagar la [cuenta]|买单|pagar con [tarjeta]|刷卡付款
 normal|un [día] normal|平常的一天
 el error|[cometer] un error|犯错|[corregir] un error|改正错误
 contrario|[al] contrario|相反
 el premio|[ganar] un premio|获奖|el [primer] premio|一等奖
 el instituto|un instituto de [idiomas]|语言学院
-el vino|vino [tinto]|红葡萄酒|una [copa] de vino|一杯葡萄酒
 la noticia|una [buena] noticia|好消息|[ver] las noticias|看新闻
 la tecnología|la [nueva] tecnología|新技术
 el negocio|un [viaje] de negocios|出差|[abrir] un negocio|开店做生意
@@ -268,18 +179,15 @@ la naturaleza|[proteger] la naturaleza|保护大自然
 el material|material de [construcción]|建筑材料|material [escolar]|文具
 la responsabilidad|[tener] la responsabilidad|承担责任|una [gran] responsabilidad|重大责任
 el destino|el destino del [viaje]|旅行目的地
-la revista|[leer] una revista|看杂志|una revista de [moda]|时尚杂志
 la confianza|[tener] confianza|有信心|[ganar] la confianza|赢得信任
 sacar|sacar una [foto]|拍照|sacar [dinero]|取钱|sacar la [basura]|倒垃圾
 la ciencia|la ciencia [moderna]|现代科学|ciencia [ficción]|科幻
 la marca|una marca [famosa]|名牌
 gratis|una [entrada] gratis|免费门票
-la salida|la salida de [emergencia]|紧急出口|la salida del [metro]|地铁出口
 el esfuerzo|[hacer] un esfuerzo|努力|un [gran] esfuerzo|巨大的努力
 verdadero|un [amigo] verdadero|真正的朋友
 excelente|una [idea] excelente|极好的主意|un [trabajo] excelente|出色的工作
 increíble|una [historia] increíble|难以置信的故事
-el teatro|[ir] al teatro|去看戏|una [obra] de teatro|一部戏剧
 la entrevista|una entrevista de [trabajo]|求职面试|[hacer] una entrevista|做采访
 la presión|la presión del [trabajo]|工作压力|la presión [arterial]|血压
 la caja|una caja de [cartón]|纸箱|[pagar] en caja|在收银台付款
@@ -289,7 +197,6 @@ el responsable|el responsable del [proyecto]|项目负责人
 lograr|lograr un [objetivo]|实现目标|lograr el [éxito]|取得成功
 la clave|la clave del [éxito]|成功的关键
 la competencia|la competencia entre [empresas]|公司之间的竞争
-el abogado|[consultar] a un abogado|咨询律师
 la cita|una cita con el [médico]|看病的预约|[pedir] cita|预约
 genial|una [idea] genial|绝妙的主意
 la basura|[sacar] la basura|倒垃圾|la [bolsa] de basura|垃圾袋
@@ -315,13 +222,10 @@ tocar|tocar el [piano]|弹钢琴|tocar la [guitarra]|弹吉他
 el gobierno|el gobierno del [país]|国家政府
 la forma|[en] forma|身体状态好|una forma [redonda]|圆形
 el acuerdo|[firmar] un acuerdo|签协议|[llegar] a un acuerdo|达成协议
-el grupo|[trabajar] en grupo|小组合作|un grupo de [amigos]|一群朋友
 el sistema|un sistema [operativo]|操作系统
 el presidente|el presidente de la [empresa]|公司总裁
-el pueblo|un pueblo [pequeño]|小村子|un pueblo de la [montaña]|山村
 la política|la política [exterior]|外交政策
 claro|una [explicación] clara|清楚的解释|un [color] claro|浅色
-el centro|el centro de la [ciudad]|市中心|un centro [comercial]|购物中心
 el derecho|los derechos [humanos]|人权|[tener] derecho|有权利
 el cambio|un cambio [climático]|气候变化|un cambio de [planes]|计划改变
 la realidad|[en] realidad|实际上
@@ -342,10 +246,8 @@ la suerte|[buena] suerte|祝你好运|[tener] suerte|运气好
 el estudio|un estudio [científico]|科学研究
 actual|la [situación] actual|目前的情况
 la región|una región [montañosa]|山区
-el jefe|el jefe de la [empresa]|公司老板|[hablar] con el jefe|和老板谈话
 la producción|la producción de [coches]|汽车生产
 el valor|[tener] valor|有勇气|un [objeto] de valor|贵重物品
-la plaza|la plaza del [pueblo]|村广场|una plaza de [aparcamiento]|停车位
 la duda|[sin] duda|毫无疑问|[tener] una duda|有疑问
 el interés|[mostrar] interés|表现出兴趣
 el principio|[al] principio|一开始|el principio del [libro]|书的开头

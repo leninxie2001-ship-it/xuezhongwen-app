@@ -68,7 +68,6 @@ extender|extender el [plazo]|延长期限
 arrancar|arrancar el [motor]|发动引擎
 el béisbol|[jugar] al béisbol|打棒球
 incómodo|una [silla] incómoda|不舒服的椅子|un [silencio] incómodo|尴尬的沉默
-marrón|[ojos] marrones|棕色的眼睛
 dividir|dividir en dos [partes]|分成两份
 horizontal|una [línea] horizontal|水平线
 el obstáculo|[superar] un obstáculo|克服障碍
@@ -183,7 +182,6 @@ despertar|despertar a los [niños]|叫醒孩子
 mover|mover la [mesa]|移动桌子
 la invitación|[aceptar] una invitación|接受邀请|una invitación de [boda]|婚礼请柬
 la inspiración|[buscar] inspiración|寻找灵感
-alegre|una [canción] alegre|欢快的歌
 la discriminación|la discriminación [racial]|种族歧视
 el camión|[conducir] un camión|开卡车
 la tumba|[visitar] la tumba|扫墓
@@ -222,7 +220,6 @@ la fibra|[alimentos] con fibra|高纤维食品
 proponer|proponer una [idea]|提出想法
 estrecho|una [calle] estrecha|窄街
 financiar|financiar un [proyecto]|资助项目
-el billete|un billete de [avión]|机票|un billete de diez [euros]|十欧元纸币
 la especialidad|la especialidad de la [casa]|招牌菜
 valorar|valorar el [esfuerzo]|看重努力
 faltar|faltar a [clase]|缺课

@@ -1,21 +1,14 @@
 el cuaderno|[escribir] en el cuaderno|写在本子上
-nadar|nadar en la [piscina]|在泳池里游泳|nadar [bien]|游得好
 el pasatiempo|mi pasatiempo [favorito]|我最喜欢的消遣
 el gerente|el gerente del [hotel]|酒店经理
 la pierna|una pierna [rota]|骨折的腿
-el tenis|[jugar] al tenis|打网球|una [pista] de tenis|网球场
 fresco|[pescado] fresco|新鲜的鱼|[aire] fresco|新鲜空气
-el diccionario|[consultar] el diccionario|查词典
-practicar|practicar [deporte]|做运动|practicar el [español]|练习西班牙语
 el helado|un helado de [chocolate]|巧克力冰淇淋|[tomar] un helado|吃冰淇淋
 el gimnasio|[ir] al gimnasio|去健身房
 el semestre|el [primer] semestre|第一学期
-el pasaporte|[renovar] el pasaporte|换护照|[enseñar] el pasaporte|出示护照
 la bebida|una bebida [fría]|冷饮
 nacer|nacer en [España]|在西班牙出生
 prestar|prestar [dinero]|借钱给人|prestar [atención]|注意
-la escalera|[subir] la escalera|上楼梯|la escalera [mecánica]|自动扶梯
-delgado|un [chico] delgado|瘦男孩
 afectar|afectar a la [salud]|影响健康
 el colega|un colega de [trabajo]|同事
 sucio|[ropa] sucia|脏衣服|las [manos] sucias|脏手
@@ -27,16 +20,10 @@ satisfecho|un [cliente] satisfecho|满意的顾客
 separar|separar la [basura]|垃圾分类
 la hierba|la hierba [verde]|绿草
 la oreja|orejas [grandes]|大耳朵
-el sofá|[sentarse] en el sofá|坐在沙发上
 invitar|invitar a los [amigos]|邀请朋友|invitar a [cenar]|请吃晚饭
 apagar|apagar la [luz]|关灯|apagar el [móvil]|关手机
-el ascensor|[coger] el ascensor|坐电梯
-el menú|el menú del [día]|当日套餐|[pedir] el menú|要菜单
 el diente|[lavarse] los dientes|刷牙|[dolor] de dientes|牙疼
-el lápiz|[escribir] con lápiz|用铅笔写
-la maleta|[hacer] la maleta|收拾行李箱|una maleta [pesada]|很重的箱子
 el equipaje|el equipaje de [mano]|手提行李|[facturar] el equipaje|托运行李
-el turista|un turista [extranjero]|外国游客
 el zoológico|[visitar] el zoológico|参观动物园
 el paraguas|[abrir] el paraguas|撑开伞|[llevar] paraguas|带伞
 anotar|anotar el [número]|记下号码|anotar un [gol]|进球
@@ -44,14 +31,12 @@ charlar|charlar con los [amigos]|和朋友聊天
 la cuchara|una cuchara de [sopa]|汤勺
 adorable|un [bebé] adorable|可爱的宝宝
 el plátano|[pelar] un plátano|剥香蕉
-la pizarra|[escribir] en la pizarra|写在黑板上
 el semáforo|el semáforo en [rojo]|红灯
 la amistad|una [larga] amistad|长久的友谊
 el cliente|[atender] a un cliente|接待顾客|un cliente [habitual]|老顾客
 proteger|proteger la [naturaleza]|保护自然|proteger la [piel]|保护皮肤
 reducir|reducir los [gastos]|减少开支|reducir la [velocidad]|减速
 parar|parar el [coche]|停车|[sin] parar|不停地
-el salón|el salón de [belleza]|美容院
 el bosque|[pasear] por el bosque|在森林里散步|un [incendio] en el bosque|森林火灾
 la sal|una [pizca] de sal|一撮盐|[añadir] sal|加盐
 la personalidad|una personalidad [fuerte]|个性强
@@ -73,13 +58,11 @@ crecer|crecer en el [campo]|在乡下长大|crecer [rápido]|长得快
 la fábrica|una fábrica de [coches]|汽车厂
 superar|superar una [dificultad]|克服困难
 peligroso|una [carretera] peligrosa|危险的公路|un [animal] peligroso|危险的动物
-el cantante|un cantante [famoso]|著名歌手
 el fracaso|un fracaso [total]|彻底的失败
 el aceite|aceite de [oliva]|橄榄油
 el sabor|un sabor [dulce]|甜味
 el socio|un socio de la [empresa]|公司合伙人
 el horario|el horario de [trabajo]|工作时间|el horario de [trenes]|火车时刻表
-la cena|[preparar] la cena|做晚饭|una cena [romántica]|浪漫的晚餐
 el chocolate|una [tableta] de chocolate|一块巧克力|chocolate con [churros]|热巧克力配油条
 el espejo|[mirarse] en el espejo|照镜子
 levantar|levantar la [mano]|举手
@@ -94,16 +77,13 @@ organizar|organizar un [viaje]|组织旅行|organizar una [fiesta]|组织聚会
 virtual|una [clase] virtual|网课
 valiente|un [soldado] valiente|勇敢的士兵
 la hoja|una hoja de [papel]|一张纸|las hojas [caen]|叶子落下
-la profesión|una profesión [difícil]|辛苦的职业
 el asiento|un asiento [libre]|空座位|[reservar] un asiento|预订座位
 orgulloso|orgulloso de su [hijo]|为儿子骄傲
 preparar|preparar la [comida]|做饭|preparar un [examen]|准备考试
 expresar|expresar una [opinión]|表达意见
-la actriz|una actriz [famosa]|著名女演员
 la embajada|la embajada de [China]|中国大使馆
 formal|una [carta] formal|正式信件
 respetar|respetar las [normas]|遵守规则|respetar a los [mayores]|尊敬长辈
-la nacionalidad|nacionalidad [china]|中国国籍
 la fila|la [primera] fila|第一排|[hacer] fila|排队
 el paisaje|un paisaje [bonito]|美丽的风景
 el chiste|[contar] un chiste|讲笑话
@@ -129,9 +109,7 @@ contratar|contratar a un [empleado]|雇用员工
 el almuerzo|[preparar] el almuerzo|做午饭
 ahorrar|ahorrar [dinero]|存钱|ahorrar [agua]|节约用水
 la beca|[conseguir] una beca|获得奖学金
-la sopa|sopa de [verduras]|蔬菜汤|un [plato] de sopa|一盘汤
 el oso|un oso [polar]|北极熊
-guapo|un [chico] guapo|帅小伙|[muy] guapo|很帅
 el cuchillo|[cortar] con el cuchillo|用刀切
 instalar|instalar un [programa]|安装程序
 prohibir|prohibir [fumar]|禁止吸烟
@@ -160,7 +138,6 @@ el suelo|[barrer] el suelo|扫地|[caer] al suelo|掉在地上
 el transporte|el transporte [público]|公共交通
 el informe|[escribir] un informe|写报告
 perfecto|un [día] perfecto|完美的一天
-la pareja|una pareja [feliz]|幸福的一对|[vivir] en pareja|两人同居
 completo|el [nombre] completo|全名|un [hotel] completo|客满的酒店
 el deseo|[pedir] un deseo|许愿
 la propuesta|[aceptar] una propuesta|接受提议
@@ -196,7 +173,6 @@ la literatura|la literatura [española]|西班牙文学
 construir|construir una [casa]|盖房子|construir un [puente]|建桥
 la pantalla|la pantalla del [móvil]|手机屏幕
 la pérdida|una pérdida de [tiempo]|浪费时间
-el compañero|un compañero de [clase]|同班同学|un compañero de [piso]|室友
 subir|subir la [escalera]|上楼梯|subir al [autobús]|上公交车|subir el [volumen]|调高音量
 la rosa|un [ramo] de rosas|一束玫瑰
 el secreto|[guardar] un secreto|保守秘密
@@ -204,7 +180,6 @@ la madera|una [mesa] de madera|木桌
 el accidente|un accidente de [tráfico]|交通事故|[tener] un accidente|出事故
 formar|formar un [equipo]|组队|formar una [familia]|组建家庭
 el enemigo|[vencer] al enemigo|战胜敌人
-el museo|un museo de [arte]|美术馆|[visitar] un museo|参观博物馆
 la conferencia|[dar] una conferencia|做讲座
 la estrella|una estrella de [cine]|电影明星|un [hotel] de cinco estrellas|五星级酒店
 la exposición|una exposición de [pintura]|画展
@@ -246,7 +221,6 @@ la regla|[seguir] las reglas|遵守规则|las reglas del [juego]|游戏规则
 la ventaja|una [gran] ventaja|很大的优势
 el aniversario|el aniversario de [boda]|结婚纪念日
 la pared|[pintar] la pared|刷墙|un [reloj] de pared|挂钟
-oscuro|una [habitación] oscura|黑暗的房间|[azul] oscuro|深蓝色
 el lago|[nadar] en el lago|在湖里游泳
 el dedo|[cortarse] el dedo|切到手指
 moderno|un [edificio] moderno|现代建筑
@@ -254,8 +228,6 @@ el documental|un documental sobre [animales]|动物纪录片
 publicar|publicar un [libro]|出版书
 el empleado|un empleado de [banco]|银行职员
 la conclusión|[sacar] una conclusión|得出结论
-comprender|comprender el [problema]|理解问题
-el ingeniero|un ingeniero [informático]|计算机工程师
 manejar|manejar una [máquina]|操作机器
 el laboratorio|un laboratorio de [química]|化学实验室
 importar|[no] importa|没关系
@@ -287,14 +259,12 @@ negativo|una [respuesta] negativa|否定的回答
 aprovechar|aprovechar la [oportunidad]|抓住机会|aprovechar el [tiempo]|利用时间
 la emoción|[llorar] de emoción|激动得流泪
 la gasolina|[echar] gasolina|加油
-gris|el [pelo] gris|灰白头发|un [cielo] gris|灰色的天空
 el tesoro|[encontrar] un tesoro|找到宝藏
 fijo|un [precio] fijo|固定价格|un [trabajo] fijo|稳定的工作
 el desconocido|[hablar] con un desconocido|和陌生人说话
 la alimentación|una alimentación [sana]|健康饮食
 guardar|guardar un [secreto]|保守秘密|guardar el [archivo]|保存文件
 el ala|las alas del [pájaro]|鸟的翅膀
-firmar|firmar un [documento]|签文件
 asistir|asistir a una [reunión]|参加会议|asistir a [clase]|上课
 renunciar|renunciar al [trabajo]|辞职
 sobrevivir|sobrevivir al [accidente]|在事故中生还
@@ -304,7 +274,6 @@ amable|una [persona] amable|和气的人|[muy] amable|很和气
 estable|un [trabajo] estable|稳定的工作
 la naranja|[zumo] de naranja|橙汁|[pelar] una naranja|剥橙子
 recoger|recoger la [mesa]|收拾餐桌|recoger a los [niños]|接孩子
-el apartamento|[alquilar] un apartamento|租公寓
 el fruto|frutos [secos]|坚果
 ocupar|ocupar un [puesto]|担任职位|ocupar mucho [espacio]|占很多地方
 el puesto|un puesto de [trabajo]|工作岗位|un puesto de [fruta]|水果摊
@@ -369,7 +338,6 @@ el trato|un trato [amable]|友善的对待
 el comienzo|el comienzo del [curso]|开学
 explicar|explicar la [gramática]|讲解语法|explicar el [motivo]|说明原因
 el palacio|el Palacio [Real]|王宫
-bonito|un [vestido] bonito|漂亮的裙子
 el capítulo|el [primer] capítulo|第一章
 luchar|luchar contra la [pobreza]|与贫穷斗争
 el arma|un arma de [fuego]|枪支
@@ -382,6 +350,4 @@ la información|[buscar] información|查找信息|[pedir] información|询问�
 la razón|[tener] razón|有道理|[sin] razón|无缘无故
 propio|su propia [casa]|自己的房子
 la llama|la llama de la [vela]|蜡烛的火焰
-cambiar|cambiar [dinero]|换钱|cambiar de [ropa]|换衣服|cambiar de [trabajo]|换工作
 el objetivo|[lograr] un objetivo|实现目标
-serio|un [problema] serio|严重的问题|una [persona] seria|严肃的人

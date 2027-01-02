@@ -47,14 +47,16 @@ for (const c of COURSES) for (const [lvS, raw] of Object.entries(LEVEL_RAW[c])) 
     UNITS.push(unit);
     return unit;
   };
+  const numbered = () => start(`第${n + 1}课`, `Lesson ${n + 1}`, `Lección ${n + 1}`);
   lines.forEach((l, i) => {
     if (l[0] === '#') {
       named = true;
       const [zh, en = zh, es = zh] = l.slice(1).split('|');
-      start(zh, en, es);
+      if (zh) start(zh, en, es);
+      else numbered(); // a '#' alone: a lesson without a name, as long as it is written
       return;
     }
-    if (!unit || (!named && unit.words.length === PER_UNIT && plain - i >= MIN_UNIT)) unit = start(`第${n + 1}课`, `Lesson ${n + 1}`, `Lección ${n + 1}`);
+    if (!unit || (!named && unit.words.length === PER_UNIT && plain - i >= MIN_UNIT)) unit = numbered();
     const base = { c, u: UNITS.length - 1, lv, en: '', es: '', zh: '', xen: '', xes: '', xzh: '' };
     if (c === 'zh') {
       const [h, p, en, es, ex, xen, xes] = l.split('|');

@@ -47,7 +47,7 @@ export function LevelCard({ gain = 0, week, plain }: { gain?: number; week?: boo
     <Text style={[st.title, up && { color: C.jade }]}>{up ? x.up(lv) : `${x.name} · ${x.lv(lv)}`}</Text>
     <View style={st.line}>
       <Star lv={lv} size={46} />
-      <View style={st.track}><Animated.View style={[S.barFill, { width: grow.interpolate({ inputRange: [0, 1], outputRange: ['0%', '100%'] }) }]} /></View>
+      <View style={st.track}><Animated.View style={[S.barFill, { width: grow.interpolate({ inputRange: [0, 1], outputRange: ['5%', '100%'] }) }]} /></View>
       <Star lv={lv + 1} size={40} pale />
     </View>
     <Text style={st.text}>{x.to(left, lv + 1, lessons)}</Text>

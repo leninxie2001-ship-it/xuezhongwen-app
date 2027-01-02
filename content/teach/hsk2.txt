@@ -35,6 +35,24 @@ e 坐 火车 比 坐 飞机 便宜 多 了 。|Going by train is much cheaper th
 f 这 件 衣服 ____ 那 件 贵 。|比;最;从|This piece of clothing is more expensive than that one.|Esta prenda es más cara que esa.
 f 今天 比 昨天 ____ 。|热 一点儿;很 热;太 热|Today is a little hotter than yesterday.|Hoy hace un poco más de calor que ayer.
 o 网上 的 东西 比 商店 里 的 便宜 。|Things online are cheaper than in the shop.|Las cosas en internet son más baratas que en la tienda.
+G 请，让|请, 让: to ask or let someone do something|请, 让: pedir o dejar que alguien haga algo
+! 让 (ràng) + person + verb = let, have or tell somebody do something. 请 (qǐng) + person + verb = invite or ask politely. 不 and 没 come before 让.
+¡ 让 (ràng) + persona + verbo = dejar, hacer o decir que alguien haga algo. 请 (qǐng) + persona + verbo = invitar o pedir con cortesía. 不 y 没 van antes de 让.
+e 妈妈 让 我 买 水果 。|Mum told me to buy fruit.|Mamá me dijo que comprara fruta.
+e 我 请 你 吃 饭 。|I'll treat you to a meal.|Te invito a comer.
+e 爸爸 不 让 我 玩 手机 。|Dad doesn't let me play on my phone.|Papá no me deja jugar con el móvil.
+f 老师 ____ 我们 读 书 。|让;比;从|The teacher has us read.|El profesor nos hace leer.
+f 我 想 ____ 你 看 电影 。|请;去;从|I'd like to invite you to the cinema.|Quiero invitarte al cine.
+o 医生 让 他 多 喝 水 。|The doctor told him to drink more water.|El médico le dijo que bebiera más agua.
+G 一 … 就 …|一 … 就 …: as soon as|一 … 就 …: en cuanto
+! 一 (yī) before the first verb, 就 (jiù) before the second: the second thing follows at once. The person comes before 一 and before 就: 他 一 来 ， 我 就 走.
+¡ 一 (yī) antes del primer verbo, 就 (jiù) antes del segundo: lo segundo ocurre enseguida. La persona va antes de 一 y antes de 就: 他 一 来 ， 我 就 走.
+e 我 一 下课 就 回 家 。|I go home as soon as class is over.|Me voy a casa en cuanto acaba la clase.
+e 她 一 看见 我 就 笑 了 。|She smiled as soon as she saw me.|En cuanto me vio, sonrió.
+e 天气 一 冷 ， 他 就 生病 。|He falls ill as soon as it gets cold.|En cuanto hace frío, se pone enfermo.
+f 他 一 起床 ____ 喝 水 。|就;还;也|He drinks water as soon as he gets up.|Bebe agua en cuanto se levanta.
+f 我 ____ 到 北京 就 给 你 打电话 。|一;就;从|I'll call you as soon as I get to Beijing.|Te llamo en cuanto llegue a Pekín.
+o 孩子 一 回 家 就 看 电视 。|The child watches TV as soon as he gets home.|El niño ve la tele en cuanto llega a casa.
 D 你快下来！|Come down!|¡Baja!
 A 喂 ， 我 已经 在 你 家 下面 了 ， 你 快 下来 吧 ！|Hello, I'm already downstairs at your place. Come down quickly!|Hola, ya estoy abajo de tu casa. ¡Baja rápido!
 B 你 上来 吧 ， 外面 太 冷 了 。|You come up, it's too cold outside.|Sube tú, afuera hace demasiado frío.
@@ -90,6 +108,15 @@ e 酒店 离 医院 不 远 ， 我们 走路 去 吧 。|The hotel isn't far fr
 f 学校 ____ 我 家 不 远 。|离;从;比|The school is not far from my home.|La escuela no está lejos de mi casa.
 f 我们 ____ 酒店 去 车站 。|从;离;让|We are going to the station from the hotel.|Vamos a la estación desde el hotel.
 o 车站 离 酒店 很 近 。 / 酒店 离 车站 很 近 。|The station is very near the hotel.|La estación está muy cerca del hotel.
+G 面包、牛奶什么的|什么的: and things like that|什么的: y cosas así
+! In speech 什么的 (shénme de) closes a list: things of that kind. Join the examples with a pause or 、.
+¡ Al hablar, 什么的 (shénme de) cierra una lista: y cosas por el estilo. Une los ejemplos con una pausa o con 、.
+e 我 去 超市 买 了 面包 、 牛奶 什么的 。|I went to the supermarket and bought bread, milk and so on.|Fui al súper y compré pan, leche y cosas así.
+e 他 喜欢 唱 歌 、 看 电影 什么的 。|He likes singing, films and things like that.|Le gusta cantar, ver películas y cosas así.
+e 桌子 上 有 书 、 本子 什么的 。|There are books, notebooks and so on on the table.|En la mesa hay libros, cuadernos y cosas así.
+f 我 想 买 几 件 衣服 、 裤子 ____ 。|什么的;什么;有的|I want to buy some clothes, trousers and so on.|Quiero comprar ropa, pantalones y cosas así.
+f 早饭 我们 吃 鸡蛋 、 包子 ____ 。|什么的;有的;多少|For breakfast we eat eggs, buns and things like that.|En el desayuno comemos huevos, bollos y cosas así.
+o 桌子 上 有 苹果 、 面包 什么的 。 / 桌子 上 有 面包 、 苹果 什么的 。|There are apples, bread and so on on the table.|En la mesa hay manzanas, pan y cosas así.
 D 准备出国|Going abroad|Un viaje al extranjero
 A 你 机票 买 好 了 吗 ？|Have you bought your plane ticket?|¿Ya compraste el billete de avión?
 B 买 好 了 ， 星期 五 早上 八 点 的 飞机 。|Yes, the flight is on Friday at eight in the morning.|Sí, el vuelo es el viernes a las ocho de la mañana.
@@ -255,6 +282,15 @@ e 他 每 天 上网 两 个 小时 。|He is online for two hours every day.|Se
 f 我 等 了 他 ____ 。|半 个 小时;八 点 半;昨天|I waited for him for half an hour.|Lo esperé media hora.
 f 奶奶 每 天 早上 ____ 。|走路 二 十 分钟;二 十 分钟 走路 了;走路 八 点|Grandma walks for twenty minutes every morning.|La abuela camina veinte minutos cada mañana.
 o 他 教 了 十 年 中文 。|He taught Chinese for ten years.|Enseñó chino diez años.
+G 帮我的忙，游了一会儿泳|Verbs that split in two|Verbos que se parten en dos
+! Verbs such as 帮忙, 游泳, 唱歌, 睡觉, 上课 are verb + thing. 了, 过, a time or a person goes in the middle: 帮 我 的 忙, 唱 了 一会儿 歌.
+¡ Verbos como 帮忙, 游泳, 唱歌, 睡觉, 上课 son verbo + cosa. 了, 过, un tiempo o una persona van en medio: 帮 我 的 忙, 唱 了 一会儿 歌.
+e 你 能 帮 我 一 个 忙 吗 ？|Can you do me a favour?|¿Me puedes hacer un favor?
+e 我们 游 了 一 个 小时 泳 。|We swam for an hour.|Nadamos una hora.
+e 昨天 我 只 睡 了 五 个 小时 觉 。|Yesterday I slept only five hours.|Ayer dormí solo cinco horas.
+f 昨天 他 帮 了 我 一 个 大 ____ 。|忙;帮忙;帮|He did me a big favour yesterday.|Ayer me hizo un gran favor.
+f 他们 唱 了 一会儿 ____ 。|歌;唱歌;唱|They sang for a while.|Cantaron un rato.
+o 谢谢 你 帮 了 我 的 忙 。|Thank you for helping me.|Gracias por ayudarme.
 D 你去过北京吗？|Have you been to Beijing?|¿Has ido a Pekín?
 A 你 去 过 北京 吗 ？|Have you been to Beijing?|¿Has ido a Pekín?
 B 去 过 一 次 ， 在 那儿 住 了 两 个 星期 。|Once. I stayed there for two weeks.|Una vez. Estuve allí dos semanas.

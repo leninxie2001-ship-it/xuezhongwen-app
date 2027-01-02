@@ -3,6 +3,7 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Course } from '../lib/data';
 import { canJudge } from '../lib/hear/engine';
 import { hush, say } from '../lib/quiz';
+import { SPEAK } from '../lib/speakText';
 import { useStore } from '../lib/store';
 import { STUDY } from '../lib/studyText';
 import { isText, pinyin, show, Talk, title, tx } from '../lib/teach';
@@ -35,7 +36,7 @@ export function TalkView({ c, talk, easy, open, last, onDone }: { /** The text i
     <ScrollView contentContainerStyle={S.pad}>
       <Text style={{ color: C.mute, fontWeight: '700' }}>{text ? t.texts : t.talks}</Text>
       <Text style={S.h2}>{title(talk.title, lang)}</Text>
-      <Text style={S.sub}>{role ? t.roleS : text ? t.textS : seen ? t.talkS : x.hearS}</Text>
+      <Text style={S.sub}>{role ? (lines.some((l) => l.who === 'B' && canJudge(c, show(c, l.s), c === 'zh' ? pinyin(l.s) : undefined)) ? SPEAK[lang].role : t.roleS) : text ? t.textS : seen ? t.talkS : x.hearS}</Text>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginBottom: 14 }}>
         {!role && <Pressable style={[st.chip, st.on]} accessibilityRole="button" onPress={() => playFrom(0)}><Text style={{ fontWeight: '800', color: '#fff' }}>🔊 {t.playAll}</Text></Pressable>}
         {!text && !role && <Toggle label={x.showText} on={seen} onPress={() => setSeen(!seen)} />}

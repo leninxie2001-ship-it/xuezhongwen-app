@@ -79,7 +79,7 @@ after editing. The emoji in the files (and in the stories) are shown as drawings
 ## Stages: grammar, conversations, texts and tests
 
 A level can have stages: some word lessons, then grammar, one or two conversations or texts and a test. 80% opens the next step,
-and a test of the whole level comes last. HSK 1 to 6 and DELE A1 to C1 have them; HSK 7–9 and English are still words only. The grammar
+and a test of the whole level comes last. HSK 1 to 6, HSK 7–9 (one course, `content/teach/hsk7.txt`) and DELE A1 to C1 have them; English is still words only. The grammar
 points of HSK 2 to 6 come from the official syllabus (November 2025); sentences and texts are our own. They are in
 `content/teach/hskN.txt` and `content/teach/esN.txt` and go into `src/lib/teachData.ts` with the same build script:
 
@@ -157,8 +157,14 @@ wrong tone, wrong sound or not heard (`src/components/SayIt.tsx`). This runs in 
 - The constants in `score.ts` come from these measurements. A frequent word pulls the model to its usual tone (any "ni" sounds like nǐ), so
   part of that expectation is taken off.
 
-The Spanish and English courses record and compare by ear. So does the installed app, or it scores with Azure when
-`EXPO_PUBLIC_SPEECH_TOKEN_URL` is set: the model would need a native module there.
+Spanish (`spanish.ts`) is marked word by word with QuartzNet 15x5 by NVIDIA (CC BY 4.0), a recognizer that writes letters, so what it writes
+is close to what was said. `public/hear/es-1/` holds it with 8-bit weights (20 MB, made by `scripts/hear-es.py`). A word is right when what was
+heard has the same sounds (b = v, ll = y, z = s), or when it is likely enough next to words with one changed sound (pero, perro).
+Measured with 80 sentences of Latin American speakers (FLEURS) and 104 of our own recordings: about 96% of the words are accepted, another word never,
+and 98% of texts with one changed sound in a word are noticed (the text was changed, not the voice). A missing accent is not noticed.
+
+The English course records and compares by ear. So does the installed app, or it scores with Azure when
+`EXPO_PUBLIC_SPEECH_TOKEN_URL` is set: the models would need a native module there.
 
 ## Daily review
 

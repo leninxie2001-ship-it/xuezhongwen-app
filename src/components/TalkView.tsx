@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useEffect, useRef, useState } from 'react';
+import { Pressable, ScrollView, type ScrollViewInstance, StyleSheet, Text, View } from 'react-native';
 import { Course } from '../lib/data';
 import { canJudge } from '../lib/hear/engine';
 import { hush, say } from '../lib/quiz';
@@ -21,6 +21,7 @@ export function TalkView({ c, talk, easy, open, last, onDone }: { /** The text i
   const [role, setRole] = useState(false);
   const [at, setAt] = useState(-1); // the line being played, or in the role play the last line on screen
   const [shown, setShown] = useState(false); // role play: B's line is uncovered
+  const view = useRef<ScrollViewInstance>(null);
   useEffect(() => hush, []);
 
   const lines = talk.lines, text = isText(talk), x = STUDY[lang];
@@ -33,7 +34,7 @@ export function TalkView({ c, talk, easy, open, last, onDone }: { /** The text i
   const mine = role && lines[at]?.who === 'B' && !shown;
 
   return (<>
-    <ScrollView contentContainerStyle={S.pad}>
+    <ScrollView ref={view} contentContainerStyle={S.pad} onContentSizeChange={() => { if (role) view.current?.scrollToEnd({ animated: true }); /* the newest line stays in sight */ }}>
       <Text style={{ color: C.mute, fontWeight: '700' }}>{text ? t.texts : t.talks}</Text>
       <Text style={S.h2}>{title(talk.title, lang)}</Text>
       <Text style={S.sub}>{role ? (lines.some((l) => l.who === 'B' && canJudge(c, show(c, l.s), c === 'zh' ? pinyin(l.s) : undefined)) ? SPEAK[lang].role : t.roleS) : text ? t.textS : seen ? t.talkS : x.hearS}</Text>

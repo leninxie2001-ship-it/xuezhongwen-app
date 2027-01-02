@@ -43,7 +43,7 @@
       // Before the app is there: says so when the connection is slow, and offers to try again when a part of it does not arrive.
       (function () {
         var x = { es: ['Cargando…', 'No se pudo cargar. Revisa tu conexión.', 'Intentar otra vez'], zh: ['正在加载…', '没有加载出来，请检查网络。', '再试一次'], en: ['Loading…', 'It could not be loaded. Check your connection.', 'Try again'] };
-        var t = x[(navigator.language || '').slice(0, 2)] || x.en, p = document.getElementById('late');
+        var t = x[(navigator.language || '').slice(0, 2)] || x.en, p = document.getElementById('late'), lost = {};
         setTimeout(function () { if (!p.firstChild) p.textContent = t[0]; }, 2500);
         window.addEventListener('error', function (e) {
           var f = e.target, n;
@@ -59,10 +59,16 @@
             return;
           }
           if (f.async || document.getElementById('root').firstChild) return;
+          lost[f.src] = 1;
+          if (p.querySelector('button')) return;
           p.textContent = t[1];
           var b = document.createElement('button');
           b.textContent = t[2];
-          b.onclick = function () { location.reload(); };
+          b.onclick = function () { // the browser may have kept the answer "not there": the lost scripts are asked for anew
+            b.disabled = true;
+            var again = function () { location.reload(); };
+            Promise.all([].map.call(document.querySelectorAll('script[src]'), function (x) { return lost[x.src] && fetch(x.src, { cache: 'reload' }); })).then(again, again);
+          };
           p.appendChild(b);
         }, true);
       })();

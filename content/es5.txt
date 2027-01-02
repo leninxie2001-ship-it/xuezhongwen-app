@@ -1,3 +1,4 @@
+#
 el malentendido|/malentenˈdiðo/|误会|Es un malentendido.|这是一个误会。
 el gramo|/ˈɡɾamo/|克|Esta tableta de chocolate pesa cien gramos.|这块巧克力一百克。
 estacionar|/estaθjoˈnaɾ/|停车（拉美）|¿Se puede estacionar aquí?|这里可以停车吗？
@@ -8,6 +9,7 @@ el tambor|/tamˈboɾ/|鼓|Sabe tocar el tambor.|他会打鼓。
 el itinerario|/itineˈɾaɾjo/|行程|Este es nuestro itinerario de mañana.|这是我们明天的行程。
 guiar|/ɡjaɾ/|领|Nos guió en una visita por la escuela.|他领我们参观了学校。
 fiable|/ˈfjaβle/|可靠|Es una persona muy fiable.|他是个很可靠的人。
+#
 perjudicar|/peɾxuðiˈkaɾ/|损害|Fumar perjudica la salud.|抽烟损害健康。
 filmar|/filˈmaɾ/|拍摄|Esta película se filmó en Shanghái.|这部电影在上海拍摄。
 derribar|/deriˈβaɾ/|拆|Van a derribar este edificio viejo.|这座旧楼要拆了。
@@ -18,6 +20,7 @@ la medicación|/meðikaˈθjon/|药物|Recibe tratamiento con medicación.|他�
 ascender|/asθenˈdeɾ/|上升|La temperatura está ascendiendo.|气温正在上升。
 abrazar|/aβɾaˈθaɾ/|拥抱|Se abrazaron al verse.|他们见面时拥抱了。
 el cuestionario|/kwestjoˈnaɾjo/|问卷|Rellena un cuestionario, por favor.|请帮我填一份问卷。
+#
 blando|/ˈblando/|软|Esta cama es blanda.|这张床很软。
 audaz|/aʊˈðaθ/|大胆|Es una idea audaz.|这是一个大胆的想法。
 absorber|/aβsoɾˈβeɾ/|吸收|Las plantas absorben agua de la tierra.|植物从土里吸收水分。
@@ -28,6 +31,7 @@ chocar|/tʃoˈkaɾ/|撞|Chocaron dos coches.|两辆车撞了。
 sobresaliente|/soβɾesaˈljente/|出色|Su actuación fue sobresaliente.|她的表演很出色。
 ilimitado|/ilimiˈtaðo/|无限|La imaginación de los niños es ilimitada.|孩子的想象力是无限的。
 el estanque|/esˈtanke/|池|En el estanque hay muchos pececitos.|池里有很多小鱼。
+#
 subjetivo|/suβxeˈtiβo/|主观|Es solo mi opinión subjetiva.|这只是我的主观看法。
 asignar|/asiɡˈnaɾ/|分配|El profesor nos asigna tareas.|老师给我们分配任务。
 beneficioso|/benefiˈθjoso/|有益|Caminar es beneficioso para la salud.|散步对健康有益。
@@ -38,6 +42,7 @@ la precipitación|/pɾeθipitaˈθjon/|降水|Este año hay más precipitaciones
 adelgazar|/aðelɣaˈθaɾ/|减肥|Está a dieta para adelgazar.|她在减肥。
 la barbacoa|/baɾβaˈkoa/|烧烤|El fin de semana hacemos una barbacoa en el parque.|周末我们去公园烧烤。
 aplaudir|/aplaʊˈðiɾ/|鼓掌|Todos lo aplaudieron.|大家都为他鼓掌。
+#
 disputar|/dispuˈtaɾ/|争|Los dos niños se disputan un juguete.|两个孩子在争一个玩具。
 la tonelada|/toneˈlaða/|吨|Este vehículo pesa dos toneladas.|这辆车重两吨。
 el novato|/noˈβato/|新人|Es un novato en la empresa.|他是公司的新人。
@@ -48,6 +53,7 @@ concentrar|/konθenˈtɾaɾ/|集中|Hay que concentrarse en clase.|上课要集�
 la lágrima|/ˈlaɣɾima/|泪|Tenía lágrimas en los ojos.|她眼里含着泪。
 exquisito|/ekskiˈsito/|美味|Gracias por la exquisita cena.|谢谢你美味的晚餐。
 el grosor|/ɡɾoˈsoɾ/|厚度|El grosor del hielo es de diez centímetros.|冰的厚度有十厘米。
+#
 rellenar|/reʎeˈnaɾ/|填|Rellene el formulario, por favor.|请把表填好。
 recopilar|/rekopiˈlaɾ/|收集|Está recopilando información.|他在收集资料。
 arder|/aɾˈðeɾ/|燃烧|La madera está ardiendo.|木头在燃烧。
@@ -58,6 +64,7 @@ unificar|/unifiˈkaɾ/|统一|Tenemos que unificar opiniones.|我们要统一意
 numeroso|/numeˈɾoso/|众多|La población de China es numerosa.|中国人口众多。
 retornar|/retoɾˈnaɾ/|返回|El avión ya retornó a Pekín.|飞机已经返回北京。
 trascendental|/tɾasθendenˈtal/|深远|El efecto de este hecho fue trascendental.|这件事的影响很深远。
+#
 decorar|/dekoˈɾaɾ/|装饰|Decoramos la habitación con flores.|我们用花装饰房间。
 prever|/pɾeˈβeɾ/|预计|Se prevé que el avión llegue a las nueve.|飞机预计九点到达。
 la sábana|/ˈsaβana/|床单|Cambio las sábanas una vez a la semana.|我每周换一次床单。
@@ -68,6 +75,7 @@ subrayar|/suβɾaˈʝaɾ/|强调|El maestro subrayó este tema.|老师强调了�
 la bufanda|/buˈfanda/|围巾|Hace frío, ponte la bufanda.|天冷了，戴上围巾。
 el centímetro|/θenˈtimetɾo/|厘米|Esta línea mide diez centímetros.|这条线长十厘米。
 corresponder|/koresponˈdeɾ/|应当|Debemos cumplir la ley, como corresponde.|我们应当遵守法律。
+#
 desfavorable|/desfaβoˈɾaβle/|不利|El tiempo es desfavorable para el partido.|天气对比赛不利。
 alargar|/alaɾˈɣaɾ/|延长|La reunión se alargó una hora.|会议延长了一个小时。
 derramar|/deraˈmaɾ/|洒|El agua se derramó por el suelo.|水洒了一地。
@@ -78,6 +86,7 @@ la avería|/aβeˈɾia/|毛病|Mi ordenador tiene una avería.|我的电脑出�
 renombrado|/renomˈbɾaðo/|知名|Es una empresa renombrada.|这是一家知名企业。
 el despertador|/despeɾtaˈðoɾ/|闹钟|Puse el despertador a las seis.|我把闹钟定在六点。
 enérgicamente|/eˈneɾxikaˈmente/|大力|El gobierno impulsa enérgicamente la educación.|政府大力发展教育。
+#
 rodear|/roðeˈaɾ/|围|Todos rodearon al profesor para hacerle preguntas.|大家围着老师问问题。
 residir|/resiˈðiɾ/|居住|Reside en Pekín.|他居住在北京。
 el andén|/anˈden/|站台|Espere en el andén, por favor.|请在站台上等车。
@@ -88,6 +97,7 @@ la caligrafía|/kaliɣɾaˈfia/|书法|Está aprendiendo caligrafía china.|他�
 comestible|/komesˈtiβle/|食用|Esta flor es comestible.|这种花可以食用。
 relatar|/relaˈtaɾ/|讲述|Relató sus propias experiencias.|他讲述了自己的经历。
 acortar|/akoɾˈtaɾ/|缩短|La nueva carretera acortó el tiempo.|新路缩短了时间。
+#
 diagnosticar|/djaɡnostiˈkaɾ/|诊断|El médico le diagnosticó un resfriado.|医生诊断他得了感冒。
 travieso|/tɾaˈβjeso/|调皮|Este niño es travieso.|这个孩子很调皮。
 el autógrafo|/aʊˈtoɣɾafo/|签名|¡Conseguí su autógrafo!|我要到了他的签名！
@@ -98,6 +108,7 @@ el veneno|/beˈneno/|毒|Este tipo de serpiente tiene veneno.|这种蛇有毒。
 lejano|/leˈxano/|遥远|Viene de un país lejano.|他来自一个遥远的国家。
 transformar|/tɾansfoɾˈmaɾ/|改造|Transformaron la casa vieja en una cafetería.|老房子改造成了咖啡馆。
 frenar|/fɾeˈnaɾ/|刹车|El conductor frenó de golpe.|司机急忙刹车。
+#
 el sólido|/ˈsoliðo/|固体|El hielo es un sólido.|冰是固体。
 el relieve|/reˈljeβe/|地形|El relieve de aquí es complejo.|这里的地形很复杂。
 la gimnasia|/ximˈnasja/|体操|Practica gimnasia desde pequeña.|她从小练体操。
@@ -108,16 +119,17 @@ el visitante|/bisiˈtante/|游人|Hay muchos visitantes en el parque.|公园里�
 el poblado|/poˈβlaðo/|村庄|Al pie de la montaña hay un pequeño poblado.|山下有一个小村庄。
 extender|/ekstenˈdeɾ/|铺|Extendió un mantel sobre la mesa.|她在桌子上铺了一块布。
 considerablemente|/konsiðeˈɾaβleˈmente/|大幅|Este año los precios bajaron considerablemente.|今年价格大幅下降。
+#
 el cemento|/θeˈmento/|水泥|Los obreros están mezclando cemento.|工人在搅拌水泥。
 arrancar|/aranˈkaɾ/|发动|Arrancó el coche.|他发动了汽车。
 el béisbol|/ˈbeisβol/|棒球|Juega al béisbol en la escuela.|他在学校打棒球。
 incómodo|/inˈkomoðo/|尴尬|El ambiente era muy incómodo.|当时的气氛很尴尬。
-marrón|/maˈron/|棕色|Lleva unos zapatos marrones.|他穿着一双棕色的鞋。
 dividir|/diβiˈðiɾ/|划分|Divide a los estudiantes en tres grupos.|把学生划分成三组。
 horizontal|/oɾiθonˈtal/|横|El primer trazo de este carácter es horizontal.|这个字第一笔是横。
 el obstáculo|/oβsˈtakulo/|障碍|El idioma ya no es un obstáculo.|语言不再是障碍。
 el pasillo|/paˈsiʎo/|楼道|La luz del pasillo no funciona.|楼道里的灯坏了。
 la adolescencia|/aðolesˈθenθja/|青春期|Su hijo está en plena adolescencia.|他儿子正处在青春期。
+#
 el fabricante|/faβɾiˈkante/|厂家|Puedes contactar directamente con el fabricante.|你可以直接联系厂家。
 mediano|/meˈðjano/|中等|Es de estatura mediana.|他中等身高。
 dedicar|/deðiˈkaɾ/|奉献|Dedicó su vida a la educación.|她把一生奉献给了教育。
@@ -128,6 +140,7 @@ el pabellón|/paβeˈʎon/|场馆|En este pabellón caben veinte mil personas.|�
 el perfume|/peɾˈfume/|香水|Le gusta el olor de este perfume.|她喜欢这种香水的味道。
 el instinto|/insˈtinto/|本能|Proteger a los hijos es el instinto de una madre.|保护孩子是母亲的本能。
 plural|/pluˈɾal/|多元|Es una ciudad de cultura plural.|这是一个多元文化的城市。
+#
 soltar|/solˈtaɾ/|放飞|Los niños soltaron los globos.|孩子们放飞了气球。
 generoso|/xeneˈɾoso/|大方|Es generoso con sus amigos.|他对朋友很大方。
 el muelle|/ˈmweʎe/|码头|El barco está en el muelle.|船停在码头。
@@ -138,6 +151,7 @@ obligar|/oβliˈɣaɾ/|强迫|No obligues a los demás a hacer lo que no les gus
 revelar|/reβeˈlaɾ/|透露|No quiere revelar la fuente de la noticia.|他不肯透露消息的来源。
 surgir|/suɾˈxiɾ/|兴起|Este deporte surgió hace poco.|这种运动最近才兴起。
 el collar|/koˈʎaɾ/|项链|Este collar es precioso.|这条项链很漂亮。
+#
 la inmunidad|/inmuniˈðad/|免疫|Hacer ejercicio aumenta la inmunidad.|多运动可以提高免疫力。
 crucial|/kɾuˈθjal/|至关重要|La salud es crucial para todos.|健康对每个人都至关重要。
 dañar|/daˈɲaɾ/|损坏|Este ordenador está dañado.|这台电脑损坏了。
@@ -148,6 +162,7 @@ la flecha|/ˈfletʃa/|箭|El tiempo vuela como una flecha.|时间过得像箭一
 verbal|/beɾˈβal/|口头|Solo tenemos un acuerdo verbal.|我们只是口头约定。
 coordinar|/kooɾðiˈnaɾ/|对接|Los dos departamentos deben coordinar su trabajo.|两个部门需要对接工作。
 furioso|/fuˈɾjoso/|愤怒|Está furioso.|他非常愤怒。
+#
 compensar|/kompenˈsaɾ/|弥补|Quiero compensar mi error.|我想弥补我的错误。
 expresamente|/eksˈpɾesaˈmente/|特意|Vine expresamente a verte.|我特意来看你。
 el micrófono|/miˈkɾofono/|麦克风|Por favor, hable al micrófono.|请对着麦克风说话。
@@ -158,6 +173,7 @@ preliminar|/pɾelimiˈnaɾ/|初步|Llegamos a un acuerdo preliminar.|我们达�
 la inyección|/iɲekˈθjon/|针|La enfermera me puso una inyección.|护士给我打了一针。
 severo|/seˈβeɾo/|严厉|Mi maestro es muy severo.|我的老师很严厉。
 la lotería|/loteˈɾia/|彩票|Ganó un gran premio en la lotería.|他买彩票中了大奖。
+#
 la perla|/ˈpeɾla/|珍珠|Lleva un collar de perlas.|她戴着一条珍珠项链。
 el malestar|/malesˈtaɾ/|不适|Si siente malestar, deje la medicina de inmediato.|如果感到不适，请马上停药。
 cálido|/ˈkaliðo/|暖|Llegó la primavera y el tiempo es cálido.|春天来了，天气暖了。
@@ -168,6 +184,7 @@ restaurar|/restaʊˈɾaɾ/|修复|Están restaurando este templo antiguo.|这座
 el pulmón|/pulˈmon/|肺|Fumar es malo para los pulmones.|抽烟对肺不好。
 la órbita|/ˈoɾβita/|轨道|El satélite entró en órbita.|卫星进入了轨道。
 la tortuga|/toɾˈtuɣa/|乌龟|Las tortugas caminan despacio.|乌龟走得很慢。
+#
 otorgar|/otoɾˈɣaɾ/|赋予|La ley nos otorga derechos.|法律赋予我们权利。
 el ladrillo|/laˈðɾiʎo/|砖|Esta casa es de ladrillo.|这座房子是用砖建的。
 el manuscrito|/manusˈkɾito/|稿件|El editor está revisando los manuscritos.|编辑在看稿件。
@@ -178,6 +195,7 @@ cuestionar|/kwestjoˈnaɾ/|质疑|Mucha gente cuestiona este resultado.|很多�
 la célula|/ˈθelula/|细胞|El cuerpo humano está formado por células.|人体由细胞组成。
 el tiburón|/tiβuˈɾon/|鲨鱼|Vi tiburones en el acuario.|我在水族馆看到了鲨鱼。
 la catástrofe|/kaˈtastɾofe/|灾难|Es una catástrofe terrible.|这是一场可怕的灾难。
+#
 la proteína|/pɾoteˈina/|蛋白质|Los huevos tienen mucha proteína.|鸡蛋含有很多蛋白质。
 viable|/ˈbjaβle/|可行|¿Es viable este plan?|这个计划可行吗？
 el ídolo|/ˈiðolo/|偶像|Este cantante es su ídolo.|这位歌手是她的偶像。
@@ -188,6 +206,7 @@ la almohada|/almoˈaða/|枕头|Esta almohada es demasiado alta.|这个枕头太
 orgánico|/oɾˈɣaniko/|有机|Solo compra verduras orgánicas.|她只买有机蔬菜。
 repartir|/repaɾˈtiɾ/|发放|El gobierno repartió subsidios.|政府发放了生活补贴。
 la altitud|/altiˈtud/|海拔|Esta montaña tiene tres mil metros de altitud.|这座山海拔三千米。
+#
 asombroso|/asomˈbɾoso/|惊人|Su memoria es asombrosa.|他的记忆力很惊人。
 el apetito|/apeˈtito/|胃口|Hoy no tengo apetito.|我今天没有胃口。
 neto|/ˈneto/|净|El peso neto de esta bolsa de arroz es de cinco kilos.|这袋米净重五千克。
@@ -198,6 +217,7 @@ el síntoma|/ˈsintoma/|症状|¿Qué síntomas tiene un resfriado?|感冒有什
 el masaje|/maˈsaxe/|按摩|Un masaje en los hombros te sentará bien.|按摩一下肩膀会舒服些。
 concentrado|/konθenˈtɾaðo/|专注|Está muy concentrado cuando trabaja.|他工作的时候很专注。
 la travesía|/tɾaβeˈsia/|旅程|Fue una travesía agradable.|这是一次愉快的旅程。
+#
 imitar|/imiˈtaɾ/|模仿|A los niños les gusta imitar a los adultos.|孩子喜欢模仿大人。
 primordial|/pɾimoɾˈðjal/|首要|La seguridad es lo primordial.|安全是首要的。
 retroceder|/retɾoθeˈðeɾ/|后退|Retrocedan un paso, por favor.|请大家后退一步。
@@ -208,6 +228,7 @@ innecesario|/inneθeˈsaɾjo/|多余|Tu preocupación es innecesaria.|你的担�
 la espina|/esˈpina/|刺|Las rosas tienen espinas.|玫瑰有刺。
 el porte|/ˈpoɾte/|气质|Tiene un porte muy elegante.|她的气质很好。
 la calefacción|/kalefakˈθjon/|暖气|En la habitación hay calefacción, no hace frío.|房间里有暖气，不冷。
+#
 la arqueología|/aɾkeoloˈxia/|考古|Es experto en arqueología.|他是考古专家。
 el dialecto|/djaˈlekto/|方言|Habla el dialecto de Shanghái.|他说的是上海方言。
 obedecer|/oβeðeˈθeɾ/|服从|Los soldados deben obedecer órdenes.|士兵要服从命令。
@@ -218,6 +239,7 @@ la obesidad|/oβesiˈðad/|肥胖|La obesidad provoca muchas enfermedades.|肥�
 pisar|/piˈsaɾ/|踩|Perdón, te pisé.|对不起，我踩到你了。
 almacenar|/almaθeˈnaɾ/|存储|Las fotos están almacenadas en el celular.|照片都存储在手机里。
 elemental|/elemenˈtal/|初等|Es un libro de matemáticas elementales.|这是一本初等数学书。
+#
 el contable|/konˈtaβle/|会计|Mi hermana mayor es contable.|我姐姐是会计。
 exportar|/ekspoɾˈtaɾ/|输出|La computadora puede exportar distintos archivos.|电脑可以输出不同的文件。
 la inundación|/inundaˈθjon/|洪水|La inundación destruyó casas.|洪水冲毁了房子。
@@ -228,6 +250,7 @@ encantador|/enkantaˈðoɾ/|迷人|El paisaje de aquí es encantador.|这里的�
 el fax|/faks/|传真|Envíame el documento por fax.|请把文件传真给我。
 el renombre|/reˈnombɾe/|名气|Este restaurante tiene mucho renombre.|这家餐厅很有名气。
 la vitamina|/bitaˈmina/|维生素|La fruta tiene muchas vitaminas.|水果里有很多维生素。
+#
 admirar|/admiˈɾaɾ/|观赏|Mucha gente viene a admirar los cerezos en flor.|很多人来这里观赏樱花。
 el vinagre|/biˈnaɣɾe/|醋|A los jiaozi se les pone un poco de vinagre.|吃饺子要放点儿醋。
 tragar|/tɾaˈɣaɾ/|吞|Se tragó la medicina de un golpe.|他一口把药吞了下去。
@@ -238,6 +261,7 @@ el nervio|/ˈneɾβjo/|神经|Tiene los nervios a flor de piel.|他的神经太�
 denso|/ˈdenso/|密集|Esta zona es densa en población.|这里人口密集。
 idéntico|/iˈðentiko/|一模一样|Los gemelos son idénticos.|双胞胎长得一模一样。
 el aprendiz|/apɾenˈdiθ/|徒弟|El maestro tiene tres aprendices.|师傅带了三个徒弟。
+#
 la asignatura|/asiɡnaˈtuɾa/|科目|¿Qué asignatura te gusta más?|你最喜欢哪个科目？
 luminoso|/lumiˈnoso/|明亮|La habitación es grande y luminosa.|房间又大又明亮。
 el anhelo|/aˈnelo/|心愿|Mi anhelo es estudiar en China.|我的心愿是去中国留学。
@@ -248,6 +272,7 @@ abstracto|/aβsˈtɾakto/|抽象|Este cuadro es muy abstracto.|这幅画很抽�
 la acera|/aˈθeɾa/|人行道|Camine por la acera, por favor.|请走人行道。
 fértil|/ˈfeɾtil/|肥沃|La tierra aquí es fértil.|这里的土地很肥沃。
 sancionar|/sanθjoˈnaɾ/|处罚|Quien incumpla las normas será sancionado.|违反规定的人会受到处罚。
+#
 implantar|/implanˈtaɾ/|推行|La ciudad empezó a implantar la clasificación de basura.|城市开始推行垃圾分类。
 enterrar|/enteˈraɾ/|埋|El perro enterró el hueso en la tierra.|小狗把骨头埋在土里。
 la porcelana|/poɾθeˈlana/|瓷器|La porcelana china es famosa en el mundo.|中国的瓷器世界闻名。
@@ -258,6 +283,7 @@ la ventanilla|/bentaˈniʎa/|窗口|Pase a la ventanilla número tres.|请到三
 la astronomía|/astɾonoˈmia/|天文|Le interesa mucho la astronomía.|他对天文很感兴趣。
 brillar|/bɾiˈʎaɾ/|发光|Las estrellas brillan en el cielo nocturno.|星星在夜空中发光。
 la tubería|/tuβeˈɾia/|管道|Los obreros reparan la tubería.|工人在修理管道。
+#
 pesimista|/pesiˈmista/|悲观|No seas tan pesimista.|别那么悲观。
 reventar|/reβenˈtaɾ/|爆|La llanta reventó de repente.|车胎突然爆了。
 la inflamación|/imflamaˈθjon/|炎症|Esta medicina trata la inflamación.|这种药可以治疗炎症。
@@ -268,6 +294,7 @@ la abeja|/aˈβexa/|蜜蜂|Las abejas vuelan sobre las flores.|蜜蜂在花上�
 la aptitud|/apːtiˈtud/|才能|Tiene aptitudes para la música.|他有音乐方面的才能。
 la beneficencia|/benefiˈθenθja/|公益|Participa con entusiasmo en actividades de beneficencia.|她热心公益活动。
 la metrópolis|/meˈtɾopolis/|都市|Shanghái es una metrópolis internacional.|上海是一个国际大都市。
+#
 vasto|/ˈbasto/|广阔|Aquí hay vastas praderas.|这里有广阔的草原。
 el relámpago|/reˈlampaɣo/|闪电|Apareció un relámpago en el cielo.|天空中出现了闪电。
 la ceja|/ˈθexa/|眉毛|Tiene unas cejas preciosas.|她的眉毛很漂亮。
@@ -278,6 +305,7 @@ quebrar|/keˈβɾaɾ/|破产|Esa empresa quebró.|那家公司破产了。
 picar|/piˈkaɾ/|痒|Me picó un mosquito, me pica mucho.|蚊子咬了，好痒。
 impaciente|/impaˈθjente/|急切|Está impaciente por saber el resultado.|他急切地想知道结果。
 la cáscara|/ˈkaskaɾa/|皮|¿Le quitas la cáscara a la manzana?|吃苹果要不要去皮？
+#
 reclutar|/rekluˈtaɾ/|招|Esta empresa está reclutando gente.|这家公司在招人。
 motivar|/motiˈβaɾ/|激励|Su historia motivó a mucha gente.|他的故事激励了很多人。
 la hormiga|/oɾˈmiɣa/|蚂蚁|Hay muchas hormigas en el suelo.|地上有很多蚂蚁。
@@ -288,6 +316,7 @@ abarcar|/aβaɾˈkaɾ/|涉及|Este tema abarca muchos aspectos.|这个问题涉�
 simplificar|/simplifiˈkaɾ/|简化|Tenemos que simplificar los trámites.|我们要简化手续。
 encargar|/enkaɾˈɣaɾ/|委托|Le encargué a un amigo que me comprara las entradas.|我委托朋友帮我买票。
 el pegamento|/peɣaˈmento/|胶水|Pega el papel con pegamento.|用胶水把纸粘上。
+#
 robusto|/roˈβusto/|强壮|Tiene un cuerpo robusto.|他的身体很强壮。
 el embalse|/emˈbalse/|水库|El agua de la ciudad viene de este embalse.|城市的水来自这个水库。
 la neumonía|/neʊmoˈnia/|肺炎|Tuvo neumonía y lo hospitalizaron.|他得了肺炎，住院了。
@@ -298,6 +327,7 @@ la honradez|/onraˈðeθ/|诚信|En los negocios lo principal es la honradez.|�
 deprisa|/deˈpɾisa/|匆匆|Comió deprisa y se fue.|他匆匆吃完饭就走了。
 el interruptor|/interupːˈtoɾ/|开关|El interruptor de la luz está junto a la puerta.|灯的开关在门旁边。
 el enchufe|/enˈtʃufe/|插座|¿Cuántos enchufes hay en la habitación?|房间里有几个插座？
+#
 inspeccionar|/inspekθjoˈnaɾ/|考察|Unos expertos vinieron a inspeccionar.|专家来这里考察。
 flamante|/flaˈmante/|崭新|Compró un coche nuevo flamante.|他买了一辆崭新的车。
 inesperadamente|/inespeˈɾaðaˈmente/|不料|Inesperadamente empezó a llover.|不料天突然下起了雨。
@@ -308,6 +338,7 @@ la zanja|/ˈθaŋxa/|沟|Cuidado, hay una zanja adelante.|小心，前面有一�
 optimizar|/opːtimiˈθaɾ/|优化|Tenemos que optimizar el proceso.|我们需要优化流程。
 la salchicha|/salˈtʃitʃa/|香肠|El desayuno lleva huevos y salchicha.|早餐有鸡蛋和香肠。
 abastecer|/aβasteˈθeɾ/|供应|El mercado está bien abastecido de verduras.|市场上蔬菜供应充足。
+#
 estudioso|/estuˈðjoso/|用功|Es muy estudiosa.|她学习很用功。
 socializar|/soθjaliˈθaɾ/|交际|Se le da muy bien socializar.|她很会交际。
 heredar|/eɾeˈðaɾ/|继承|Heredó la empresa de su padre.|他继承了父亲的公司。
@@ -318,6 +349,7 @@ el billar|/biˈʎaɾ/|台球|Juguemos al billar el fin de semana.|我们周末�
 reciclado|/reθiˈklaðo/|再生|Esto está hecho de papel reciclado.|这是用再生纸做的。
 diminuto|/dimiˈnuto/|微小|Este insecto es diminuto.|这种虫子非常微小。
 traspasar|/tɾaspaˈsaɾ/|转让|Se traspasa esta tienda.|这家店要转让。
+#
 la pediatría|/peðjaˈtɾia/|儿科|Es médica de pediatría.|她是儿科医生。
 hospitalario|/ospitaˈlaɾjo/|好客|La gente de aquí es muy hospitalaria.|这里的人很好客。
 intensificar|/intensifiˈkaɾ/|强化|Se inscribió en un curso intensivo de chino, para intensificar su aprendizaje.|他参加了汉语强化班。
@@ -328,6 +360,7 @@ la orquídea|/oɾˈkiðea/|兰花|La abuela cultiva unas orquídeas.|奶奶养�
 costero|/kosˈteɾo/|沿海|Vive en una ciudad costera.|他住在沿海城市。
 el estafador|/estafaˈðoɾ/|骗子|Cuidado, es un estafador.|小心，他是个骗子。
 la sílaba|/ˈsilaβa/|音节|"Zhōngguó" tiene dos sílabas.|“中国”有两个音节。
+#
 retratar|/retɾaˈtaɾ/|描绘|Este cuadro retrata un paisaje de primavera.|这幅画描绘了春天的景色。
 sofocar|/sofoˈkaɾ/|扑灭|Por fin sofocaron el gran incendio.|大火终于被扑灭了。
 la calamidad|/kalamiˈðad/|灾|Este lugar volvió a sufrir una calamidad.|这个地方又遭了灾。
@@ -338,6 +371,7 @@ la excusa|/eksˈkusa/|借口|Deja de poner excusas.|别找借口了。
 el acusado|/akuˈsaðo/|被告|El acusado no reconoce su culpa.|被告不承认错误。
 el órgano|/ˈoɾɣano/|器官|El corazón es un órgano vital.|心脏是重要的器官。
 el asesino|/aseˈsino/|凶手|La policía atrapó al asesino.|警察抓住了凶手。
+#
 el rechazo|/reˈtʃaθo/|反感|Este comportamiento me provoca rechazo.|我对这种行为很反感。
 maravilloso|/maɾaβiˈʎoso/|奇妙|Fue un viaje maravilloso.|这是一次奇妙的旅行。
 ridículo|/riˈðikulo/|可笑|Su idea es ridícula.|他的想法很可笑。
@@ -348,6 +382,7 @@ adicional|/aðiθjoˈnal/|额外|Este servicio tiene un cargo adicional.|这项�
 el reglamento|/reɣlaˈmento/|规章|Los empleados deben cumplir el reglamento de la empresa.|员工要遵守公司的规章制度。
 el bolsillo|/bolˈsiʎo/|兜|Tiene las llaves en el bolsillo.|他的兜里有钥匙。
 el acero|/aˈθeɾo/|钢铁|Este puente es de acero.|这座桥是钢铁做的。
+#
 la soberanía|/soβeɾaˈnia/|主权|Cada país tiene soberanía.|每个国家都有主权。
 el misterio|/misˈteɾjo/|奥秘|Los científicos exploran los misterios del universo.|科学家在探索宇宙的奥秘。
 despertar|/despeɾˈtaɾ/|觉醒；唤醒|La gente empieza a despertar.|人们开始觉醒了。
@@ -355,9 +390,9 @@ mover|/moˈβeɾ/|挪|Ayúdame a mover la mesa.|帮我把桌子挪一下。
 la invitación|/imbitaˈθjon/|请柬|Recibí la invitación de la boda.|我收到了婚礼的请柬。
 la inspiración|/inspiɾaˈθjon/|灵感|Viajar me dio mucha inspiración.|旅行给了我很多灵感。
 la cuenca|/ˈkwenka/|盆地|Sichuan es una cuenca.|四川是一个盆地。
-alegre|/aˈleɣɾe/|开朗|Tiene un carácter muy alegre.|她性格很开朗。
 cruel|/kɾuˈel/|残酷|La guerra es cruel.|战争是残酷的。
 la discriminación|/diskɾiminaˈθjon/|歧视|Nos oponemos a la discriminación racial.|我们反对种族歧视。
+#
 la comprensión|/kompɾenˈsjon/|谅解|Te pido comprensión.|请你谅解我。
 el camión|/kaˈmjon/|卡车|Hay muchos camiones en la carretera.|路上有很多卡车。
 la invasión|/imbaˈsjon/|侵略|Se oponen a las guerras de invasión.|他们反对侵略战争。
@@ -368,6 +403,7 @@ la reputación|/reputaˈθjon/|名誉|Cuida mucho su reputación.|他很重视�
 gritar|/ɡɾiˈtaɾ/|嚷|No grites, el niño está durmiendo.|别嚷了，孩子在睡觉。
 el paraíso|/paɾaˈiso/|天堂|Esto es un auténtico paraíso.|这里简直是天堂。
 digno|/ˈdiɡno/|体面|Tiene un trabajo digno.|他有一份体面的工作。
+#
 la ola|/ˈola/|波浪|Las olas del mar son grandes.|海上的波浪很大。
 aclarar|/aklaˈɾaɾ/|澄清|Quiero aclarar un malentendido.|我想澄清一个误会。
 el recibo|/reˈθiβo/|收据|Deme un recibo, por favor.|请给我一张收据。
@@ -378,6 +414,7 @@ la vela|/ˈbela/|蜡烛|Hay diez velas en la tarta de cumpleaños.|生日蛋糕�
 el mérito|/ˈmeɾito/|功劳|Parte del mérito de este éxito es tuyo.|这次成功有你的功劳。
 la trampa|/ˈtɾampa/|圈套|Cuidado, no caigas en la trampa.|小心别中了圈套。
 la bahía|/baˈia/|港湾|El barco está en la bahía.|船停在港湾里。
+#
 estúpido|/esˈtupiðo/|愚蠢|Es una decisión estúpida.|这是一个愚蠢的决定。
 absurdo|/aβˈsuɾðo/|荒谬|Esta idea es absurda.|这个想法太荒谬了。
 el déficit|/ˈdefiθit/|赤字|El gobierno tiene déficit fiscal.|政府出现了财政赤字。
@@ -388,6 +425,7 @@ conservador|/konseɾβaˈðoɾ/|保守|Sus ideas son conservadoras.|他的想法
 espacial|/espaˈθjal/|航天|El programa espacial chino avanza rápido.|中国的航天事业发展很快。
 el retrato|/reˈtɾato/|肖像|En la pared cuelga un retrato.|墙上挂着一幅肖像。
 libremente|/ˈliβɾeˈmente/|任意|Puedes elegir libremente.|你可以任意选择。
+#
 mentir|/menˈtiɾ/|撒谎|No deberías mentir.|你不应该撒谎。
 el pilar|/piˈlaɾ/|支柱|El turismo es el pilar de la economía local.|旅游业是这里的支柱产业。
 espectacular|/espektakuˈlaɾ/|壮观|El amanecer es espectacular.|日出非常壮观。
@@ -398,6 +436,7 @@ la cueva|/ˈkweβa/|洞穴|En la montaña hay una gran cueva.|山里有一个大
 devolver|/deβolˈβeɾ/|偿还|Por fin devolvió el préstamo.|他终于偿还了贷款。
 la creencia|/kɾeˈenθja/|信仰|Cada uno tiene sus creencias.|每个人都有自己的信仰。
 eterno|/eˈteɾno/|永恒|El amor de madre es eterno.|母爱是永恒的。
+#
 el cuero|/ˈkweɾo/|皮革|Este bolso es de cuero auténtico.|这个包是真皮革的。
 el demonio|/deˈmonjo/|魔鬼|En la historia hay un demonio.|故事里有一个魔鬼。
 gobernar|/ɡoβeɾˈnaɾ/|统治|Esta dinastía gobernó trescientos años.|这个王朝统治了三百年。
@@ -408,6 +447,7 @@ paralelo|/paɾaˈlelo/|平行|Estas dos líneas son paralelas.|这两条线是�
 la barrera|/baˈreɾa/|屏障|Las montañas son una barrera natural.|山是天然的屏障。
 el acento|/aˈθento/|口音|Habla con acento del sur.|他说话有南方口音。
 sabio|/ˈsaβjo/|英明|Es una decisión sabia.|这是一个英明的决定。
+#
 gratuito|/ɡɾaˈtwito/|无偿|Ayuda a los demás de forma gratuita.|他无偿帮助别人。
 el prestigio|/pɾesˈtixjo/|威望|Tiene mucho prestigio en el pueblo.|他在村里很有威望。
 la instrucción|/instɾukˈθjon/|指令|El ordenador ejecutó la instrucción.|电脑执行了指令。
@@ -418,6 +458,7 @@ la sanción|/sanˈθjon/|制裁|La ONU impuso sanciones a ese país.|联合国�
 la recompensa|/rekomˈpensa/|奖赏|Es la recompensa por tu esfuerzo.|这是对你努力的奖赏。
 el trasero|/tɾaˈseɾo/|屁股|El niño se cayó y le duele el trasero.|小孩摔倒了，屁股很疼。
 proponer|/pɾopoˈneɾ/|提议|Propongo ir a la playa.|我提议去海边。
+#
 estrecho|/esˈtɾetʃo/|狭窄|Este callejón es muy estrecho.|这条胡同很狭窄。
 nombrar|/nomˈbɾaɾ/|任命|Lo nombraron director.|他被任命为校长。
 el satélite|/saˈtelite/|卫星|China lanzó un satélite.|中国发射了一颗卫星。
@@ -425,9 +466,9 @@ la conspiración|/konspiɾaˈθjon/|阴谋|Es una conspiración.|这是一个阴
 financiar|/finanˈθjaɾ/|资助|Ha financiado a muchos estudiantes sin recursos.|他资助了很多贫困学生。
 el horizonte|/oɾiˈθonte/|视野|Leer amplía los horizontes.|读书可以开阔视野。
 leal|/leˈal/|忠诚|Los perros son leales a sus dueños.|狗对主人很忠诚。
-el billete|/biˈʎete/|钞票|Tiene un fajo de billetes en el bolsillo.|他口袋里有一叠钞票。
 el prisionero|/pɾisjoˈneɾo/|俘虏|Hicieron muchos prisioneros.|他们抓了很多俘虏。
 la especialidad|/espeθjaliˈðad/|专长|Su especialidad es la traducción.|她的专长是翻译。
+#
 valorar|/baloˈɾaɾ/|爱惜|Hay que valorar la comida.|要爱惜粮食。
 la radiación|/raðjaˈθjon/|辐射|¿Los móviles emiten radiación?|手机有辐射吗？
 faltar|/falˈtaɾ/|缺席|Hoy faltó a la reunión.|他今天缺席了会议。
@@ -438,6 +479,7 @@ el rumor|/ruˈmoɾ/|谣言|No te creas los rumores.|别相信谣言。
 el cañón|/kaˈɲon/|峡谷|Este cañón es muy profundo.|这个峡谷很深。
 el delincuente|/delinˈkwente/|罪犯|La policía atrapó al delincuente.|警察抓住了罪犯。
 el cobarde|/koˈβaɾðe/|胆小鬼|¡No seas cobarde!|别做胆小鬼！
+#
 perseguir|/peɾseˈɣiɾ/|迫害|Fueron perseguidos.|他们受到了迫害。
 legítimo|/leˈxitimo/|正当|Es una petición legítima.|这是正当的要求。
 el esclavo|/esˈklaβo/|奴隶|No seas esclavo del dinero.|不要做金钱的奴隶。
@@ -448,6 +490,7 @@ la lata|/ˈlata/|罐头|Todavía hay unas latas de conserva en casa.|家里还�
 abundante|/aβunˈdante/|丰盛|La cena de Nochevieja fue muy abundante.|年夜饭很丰盛。
 la cortesía|/koɾteˈsia/|礼节|Los chinos dan mucha importancia a la cortesía.|中国人很重视礼节。
 el nido|/ˈniðo/|窝|En el árbol hay un nido.|树上有一个鸟窝。
+#
 ceder|/θeˈðeɾ/|迁就|Los padres no pueden ceder siempre ante los hijos.|父母不能总是迁就孩子。
 el consulado|/konsuˈlaðo/|领事馆|Voy al consulado a tramitar el visado.|我去领事馆办签证。
 limitar|/limiˈtaɾ/|制约|La falta de fondos limitó el desarrollo.|资金不足制约了发展。
@@ -458,6 +501,7 @@ la táctica|/ˈtaktika/|战术|El entrenador cambió la táctica del partido.|�
 violar|/bjoˈlaɾ/|侵犯|No violes la privacidad de los demás.|不要侵犯别人的隐私。
 insultar|/insulˈtaɾ/|侮辱|No puedes insultar a los demás.|你不能侮辱别人。
 la estafa|/esˈtafa/|诈骗|Cuidado con las estafas telefónicas.|小心电话诈骗。
+#
 el pulso|/ˈpulso/|脉搏|El médico le está tomando el pulso.|医生在量他的脉搏。
 la ganadería|/ɡanaðeˈɾia/|畜牧|Esta región vive principalmente de la ganadería.|这个地区以畜牧业为主。
 culpar|/kulˈpaɾ/|责怪|No te culpes.|不要责怪自己。
@@ -468,6 +512,7 @@ confundir|/komfunˈdiɾ/|混淆|No confundas estos dos caracteres.|别把这两�
 vigilar|/bixiˈlaɾ/|监视|La policía está vigilando ese edificio.|警察在监视那栋楼。
 navegar|/naβeˈɣaɾ/|航行|El barco navega por el mar.|船在海上航行。
 el renacimiento|/renaθiˈmjento/|复兴|Es una época de renacimiento nacional.|这是一个民族复兴的时代。
+#
 inmenso|/inˈmenso/|茫茫|En el inmenso mar solo hay un barco.|茫茫大海上只有一条船。
 la pausa|/ˈpaʊsa/|停顿|Hizo una pausa al hablar.|他说话时停顿了一下。
 calvo|/ˈkalβo/|秃|Se está quedando un poco calvo.|他的头有点秃了。
@@ -478,6 +523,7 @@ el jabón|/xaˈβon/|肥皂|Lávate las manos con jabón.|用肥皂洗手。
 el camarada|/kamaˈɾaða/|同志|¡Camaradas, gracias por su esfuerzo!|同志们，辛苦了！
 el espía|/esˈpia/|间谍|Es un espía.|他是一名间谍。
 manipular|/manipuˈlaɾ/|操纵|Él lo está manipulando todo en la sombra.|他在背后操纵这一切。
+#
 el rastro|/ˈrastɾo/|踪迹|La policía no encuentra su rastro.|警察找不到他的踪迹。
 la escultura|/eskulˈtuɾa/|雕塑|En la plaza hay una escultura.|广场上有一座雕塑。
 ofender|/ofenˈdeɾ/|得罪|No quiero ofender a nadie.|我不想得罪任何人。
@@ -488,6 +534,7 @@ la puntuación|/puntwaˈθjon/|标点|No olvides la puntuación.|别忘了写标
 la emisora|/emiˈsoɾa/|电台|Esta emisora pone buena música.|这个电台的音乐很好听。
 la cortina|/koɾˈtina/|窗帘|Cierra las cortinas, por favor.|请拉上窗帘。
 hipócrita|/iˈpokɾita/|虚伪|Es un hipócrita.|他是一个虚伪的人。
+#
 la ambición|/ambiˈθjon/|野心|Tiene mucha ambición.|他的野心很大。
 trágico|/ˈtɾaxiko/|悲惨|Es una historia trágica.|这是一个悲惨的故事。
 el inconveniente|/inkombeˈnjente/|弊端|Tenemos que corregir estos inconvenientes.|我们要改正这些弊端。
@@ -498,6 +545,7 @@ el cheque|/ˈtʃeke/|支票|Hoy pocos usan cheques.|现在很少有人用支票�
 el radar|/raˈðaɾ/|雷达|El avión apareció en el radar.|飞机出现在雷达上。
 húmedo|/ˈumeðo/|湿润|En el sur el aire es húmedo.|南方的空气很湿润。
 la tentación|/tentaˈθjon/|诱惑|Resistió la tentación.|他抵制住了诱惑。
+#
 el puño|/ˈpuɲo/|拳头|Apretó el puño.|他握紧了拳头。
 el detective|/detekˈtiβe/|侦探|Me gustan las novelas de detectives.|我喜欢看侦探小说。
 el tumor|/tuˈmoɾ/|肿瘤|El médico encontró un tumor.|医生发现了一个肿瘤。
@@ -508,6 +556,7 @@ textil|/teksˈtil/|纺织|Esta ciudad tiene muchas fábricas textiles.|这个城
 la espuma|/esˈpuma/|泡沫|La cerveza tiene mucha espuma.|啤酒上有很多泡沫。
 la balanza|/baˈlanθa/|秤|Pon las manzanas en la balanza para pesarlas.|把苹果放在秤上称一下。
 la recesión|/reθeˈsjon/|衰退|La economía entró en recesión.|经济出现了衰退。
+#
 vulgar|/bulˈɣaɾ/|庸俗|Este tipo de programas es vulgar.|这种节目很庸俗。
 egoísta|/eɣoˈista/|自私|No seas tan egoísta.|不要太自私。
 sacrificar|/sakɾifiˈkaɾ/|牺牲|Nuestros padres sacrificaron mucho por nosotros.|父母为我们牺牲了很多。
@@ -518,6 +567,7 @@ condenar|/kondeˈnaɾ/|谴责|Todos condenan este comportamiento.|大家谴责�
 el empeño|/emˈpeɲo/|心血|Puso mucho empeño en este libro.|这本书花了他很多心血。
 la logística|/loˈxistika/|后勤|Se encarga de la logística.|他负责后勤工作。
 arruinar|/aruiˈnaɾ/|败坏|Este asunto arruinó su reputación.|这件事败坏了他的名声。
+#
 feroz|/feˈɾoθ/|凶恶|Ese perro parece feroz.|那只狗看起来很凶恶。
 cazar|/kaˈθaɾ/|打猎|Los fines de semana va a cazar a la montaña.|他周末去山里打猎。
 recaudar|/rekaʊˈðaɾ/|征收|El gobierno recaudó un nuevo impuesto.|政府征收了新税。
@@ -528,6 +578,7 @@ el elenco|/eˈlenko/|阵容|Esta película tiene un elenco muy fuerte.|这部电
 el empuje|/emˈpuxe/|干劲|Los jóvenes tienen mucho empuje.|年轻人干劲十足。
 el hito|/ˈito/|里程碑|Es un hito en la historia.|这是历史上的里程碑。
 estallar|/estaˈʎaɾ/|迸发|Estalló un caluroso aplauso.|大家迸发出热烈的掌声。
+#
 el cohete|/koˈete/|火箭|El cohete se lanzó con éxito.|火箭发射成功了。
 inaceptable|/inaθepːˈtaβle/|不像话|¡Lo que hiciste es inaceptable!|你这样做太不像话了！
 agudo|/aˈɣuðo/|尖锐|Hizo una pregunta muy aguda.|他提了一个很尖锐的问题。
@@ -538,6 +589,7 @@ expulsar|/ekspulˈsaɾ/|开除|Lo expulsaron de la escuela.|他被学校开除�
 insignificante|/insiɡnifiˈkante/|渺小|Ante la naturaleza, el ser humano es insignificante.|在大自然面前，人很渺小。
 reprimir|/repɾiˈmiɾ/|压制|No reprimas las opiniones de los demás.|不要压制别人的意见。
 escalar|/eskaˈlaɾ/|攀登|Escalaron hasta la cima.|他们攀登上了山顶。
+#
 el callejón|/kaʎeˈxon/|巷|Vive en un callejón.|他住在一条小巷里。
 criar|/kɾiˈaɾ/|抚养|Mi abuela me crió.|奶奶把我抚养长大。
 la diarrea|/djaˈrea/|腹泻|Comió algo en mal estado y tuvo diarrea.|他吃坏了东西，腹泻了。
@@ -548,6 +600,7 @@ el recipiente|/reθiˈpjente/|容器|Vierte el agua en el recipiente.|把水倒�
 el bastón|/basˈton/|拐杖|El abuelo camina con bastón.|爷爷走路要用拐杖。
 la palanca|/paˈlanka/|杠杆|Con una palanca se pueden levantar cosas pesadas.|用杠杆可以抬起重物。
 expandir|/ekspanˈdiɾ/|扩张|La empresa no para de expandirse.|公司在不断扩张。
+#
 repugnante|/repuɡˈnante/|丑恶|Hay que denunciar los fenómenos repugnantes.|我们要揭露丑恶的现象。
 vomitar|/bomiˈtaɾ/|呕吐|Se marea en el coche y no para de vomitar.|他晕车，一直呕吐。
 solemne|/soˈlemne/|隆重|La escuela celebró una ceremonia solemne.|学校举行了隆重的典礼。
@@ -558,6 +611,7 @@ amenazar|/amenaˈθaɾ/|恐吓|Alguien lo amenazó por teléfono.|有人打电�
 abusar|/aβuˈsaɾ/|欺负|No abuses de los compañeros más pequeños.|不要欺负小同学。
 la arteria|/aɾˈteɾja/|动脉|El corazón bombea sangre a las arterias.|心脏把血液送进动脉。
 pálido|/ˈpaliðo/|苍白|Estás muy pálido.|你的脸色很苍白。
+#
 secuestrar|/sekwesˈtɾaɾ/|绑架|La policía rescató al niño secuestrado.|警察救出了被绑架的孩子。
 la anestesia|/anesˈtesja/|麻醉|Antes de operar se pone anestesia.|手术前要打麻醉。
 la hazaña|/aˈθaɲa/|事迹|Sus hazañas conmovieron a todos.|他的英雄事迹感动了大家。
@@ -568,6 +622,7 @@ temblar|/temˈblaɾ/|发抖|Temblando de frío.|冷得发抖。
 el metabolismo|/metaβoˈlismo/|新陈代谢|El ejercicio acelera el metabolismo.|运动可以加快新陈代谢。
 planificar|/planifiˈkaɾ/|部署|La empresa planificó el trabajo del año próximo.|公司部署了明年的工作。
 la cascada|/kasˈkaða/|瀑布|Esta cascada es espectacular.|这个瀑布很壮观。
+#
 el pescador|/peskaˈðoɾ/|渔民|Los pescadores salieron al mar temprano.|渔民一早就出海了。
 el indicio|/inˈdiθjo/|迹象|Hay indicios de que la economía mejora.|有迹象表明经济在好转。
 disimular|/disimuˈlaɾ/|掩饰|No pudo disimular su alegría.|她掩饰不住自己的高兴。
@@ -578,6 +633,7 @@ derrocar|/deroˈkaɾ/|推翻|El pueblo derrocó al antiguo gobierno.|人民推�
 respetuoso|/respeˈtwoso/|恭敬|Hizo una reverencia respetuosa al maestro.|他恭敬地向老师鞠躬。
 arrestar|/aresˈtaɾ/|逮捕|Fue arrestado por la policía.|他被警察逮捕了。
 la aspiración|/aspiɾaˈθjon/|志气|Los jóvenes deben tener aspiraciones.|年轻人要有志气。
+#
 el descuido|/desˈkwiðo/|疏忽|Fue un descuido mío.|这是我的疏忽。
 grosero|/ɡɾoˈseɾo/|粗鲁|Habla de forma grosera.|他说话很粗鲁。
 depositar|/deposiˈtaɾ/|寄托|Los padres depositan sus esperanzas en sus hijos.|父母把希望寄托在孩子身上。
@@ -588,6 +644,7 @@ el demandante|/demanˈdante/|原告|El demandante exige una indemnización.|原�
 la cicatriz|/θikaˈtɾiθ/|疤|Tiene una cicatriz en la cara.|他脸上有一道疤。
 la perseverancia|/peɾseβeˈɾanθja/|毅力|Aprender un idioma requiere perseverancia.|学语言需要毅力。
 la cesta|/ˈθesta/|筐|Lleva una cesta de manzanas.|她提着一筐苹果。
+#
 lamentar|/lamenˈtaɾ/|惋惜|Todos lo lamentaron por él.|大家都为他感到惋惜。
 el soborno|/soˈβoɾno/|贿赂|Lo arrestaron por soborno.|他因为贿赂被抓了。
 riguroso|/riɣuˈɾoso/|严密|Su plan es riguroso.|他的计划很严密。
@@ -598,6 +655,7 @@ disolver|/disolˈβeɾ/|解散|Este grupo musical ya se disolvió.|这个乐队�
 cariñoso|/kaɾiˈɲoso/|亲热|Los dos son muy cariñosos.|他们俩很亲热。
 la desviación|/desβjaˈθjon/|偏差|Los datos tienen algunas desviaciones.|数据有一些偏差。
 la emperatriz|/empeɾaˈtɾiθ/|皇后|La emperatriz llevaba ropa preciosa.|皇后穿着漂亮的衣服。
+#
 el accionista|/akθjoˈnista/|股东|Es accionista de esta empresa.|他是这家公司的股东。
 sonoro|/soˈnoɾo/|响亮|Tiene una voz muy sonora.|他的声音很响亮。
 el tallo|/ˈtaʎo/|茎|Esta flor tiene un tallo largo.|这朵花的茎很长。
@@ -608,6 +666,7 @@ el sastre|/ˈsastɾe/|裁缝|Esta prenda la hizo un sastre.|这件衣服是裁�
 evolucionar|/eβoluθjoˈnaɾ/|演变|Los caracteres chinos evolucionaron a partir de dibujos.|汉字是从图画演变来的。
 la emboscada|/embosˈkaða/|埋伏|El enemigo tendió una emboscada en la colina.|敌人在山上埋伏。
 el cónyuge|/ˈkoɲuxe/|配偶|Escriba el nombre de su cónyuge.|请填写配偶的姓名。
+#
 la argumentación|/aɾɣumentaˈθjon/|论证|Su argumentación es convincente.|他的论证很有说服力。
 feudal|/feʊˈðal/|封建|Es una idea de la sociedad feudal.|那是封建社会的思想。
 el simulacro|/simuˈlakɾo/|演习|La escuela hizo un simulacro de incendio.|学校举行了消防演习。
@@ -618,6 +677,7 @@ espontáneo|/esponˈtaneo/|自发|Los vecinos limpiaron la calle de forma espont
 exhibir|/eksiˈβiɾ/|陈列|El museo exhibe muchas antigüedades.|博物馆陈列着很多古物。
 el rehén|/reˈen/|人质|La policía rescató a los rehenes.|警察救出了人质。
 el reverso|/reˈβeɾso/|反面|Mira el reverso de la hoja.|请看纸的反面。
+#
 traicionar|/tɾaɪθjoˈnaɾ/|背叛|Traicionó a su amigo.|他背叛了朋友。
 la discrepancia|/diskɾeˈpanθja/|分歧|Tenemos algunas discrepancias.|我们之间有一些分歧。
 la manija|/maˈnixa/|把手|La manija de la puerta está rota.|门把手坏了。
@@ -628,6 +688,7 @@ astuto|/asˈtuto/|狡猾|El zorro es astuto.|狐狸很狡猾。
 la bocina|/boˈθina/|喇叭|El conductor tocó la bocina.|司机按了一下喇叭。
 el grifo|/ˈɡɾifo/|水龙头|El grifo gotea.|水龙头在漏水。
 debilitar|/deβiliˈtaɾ/|削弱|Esto debilitó su influencia.|这件事削弱了他的影响力。
+#
 sinvergüenza|/simbeɾɣuˈenθa/|无赖|Es un sinvergüenza.|他是个无赖。
 desperdiciar|/despeɾðiˈθjaɾ/|糟蹋|No desperdicies la comida.|别糟蹋粮食。
 intermitente|/inteɾmiˈtente/|断断续续|Llovió de forma intermitente todo el día.|雨断断续续下了一天。
@@ -638,6 +699,7 @@ encubrir|/enkuˈβɾiɾ/|掩盖|Quiere encubrir los hechos.|他想掩盖事实�
 atar|/aˈtaɾ/|束缚|No te dejes atar por ideas viejas.|不要被旧观念束缚。
 el mendigo|/menˈdiɣo/|乞丐|Hay un mendigo en la calle.|街上有一个乞丐。
 saquear|/sakeˈaɾ/|掠夺|Saquearon el pueblo.|他们掠夺了村子。
+#
 el diésel|/ˈdjesel/|柴油|Este camión funciona con diésel.|这辆卡车用柴油。
 sereno|/seˈɾeno/|安详|El anciano se durmió sereno.|老人安详地睡着了。
 la deducción|/deðukˈθjon/|推论|Esta deducción es correcta.|这个推论是正确的。
@@ -648,6 +710,7 @@ agredir|/aɣɾeˈðiɾ/|殴打|Lo detuvieron por agredir a alguien.|他因为殴
 el chisme|/ˈtʃisme/|玩意儿|¿Qué es este chisme?|这是什么玩意儿？
 la audacia|/aʊˈðaθja/|魄力|Actúa con mucha audacia.|他做事很有魄力。
 íntegro|/ˈinteɣɾo/|廉洁|Es un funcionario íntegro.|他是一个廉洁的官员。
+#
 mediar|/meˈðjaɾ/|调解|El vecino medió en su conflicto.|邻居帮他们调解矛盾。
 la malversación|/malβeɾsaˈθjon/|贪污|Arrestaron al funcionario por malversación.|这个官员因为贪污被抓了。
 el peine|/ˈpeɪne/|梳子|No encuentro mi peine.|我的梳子不见了。
@@ -658,6 +721,7 @@ la especificación|/espeθifikaˈθjon/|规格|Estos productos tienen especifica
 la fábula|/ˈfaβula/|寓言|Leímos una fábula.|我们读了一个寓言故事。
 descaradamente|/deskaˈɾaðaˈmente/|公然|Violó las normas descaradamente.|他公然违反规定。
 vagamente|/ˈbaɣaˈmente/|隐约|Oí vagamente que alguien me llamaba.|我隐约听到有人在叫我。
+#
 la píldora|/ˈpilðoɾa/|丸|Es una píldora de medicina china.|这是一种中药丸。
 el subordinado|/suβoɾðiˈnaðo/|下属|Trata bien a sus subordinados.|他对下属很好。
 tejer|/teˈxeɾ/|编织|La abuela está tejiendo un jersey.|奶奶在编织毛衣。
@@ -668,6 +732,7 @@ remediar|/remeˈðjaɾ/|补救|Todavía estamos a tiempo de remediarlo.|现在�
 sacudir|/sakuˈðiɾ/|甩|Sacudió el pelo.|她甩了甩头发。
 omitir|/omiˈtiɾ/|省略|Aquí se puede omitir el sujeto.|这里的主语可以省略。
 el clímax|/ˈklimaks/|高潮|El clímax de la película es emocionante.|电影的高潮部分很精彩。
+#
 deslumbrante|/deslumˈbɾante/|耀眼|La luz del sol es deslumbrante.|阳光很耀眼。
 incitar|/inθiˈtaɾ/|鼓动|Alguien incitó a los trabajadores a hacer huelga.|有人鼓动工人罢工。
 desatar|/desaˈtaɾ/|掀起|Esta película desató una fiebre.|这部电影掀起了一股热潮。

@@ -163,3 +163,147 @@ pequeño|un [piso] pequeño|一套小公寓|una [casa] pequeña|一座小房子
 bueno|un buen [amigo]|一个好朋友|una buena [idea]|一个好主意
 malo|una mala [idea]|一个坏主意|un mal [día]|糟糕的一天
 nuevo|un [coche] nuevo|一辆新车|una [casa] nueva|一座新房子|un [trabajo] nuevo|一份新工作
+después|[mucho] después|很久以后|después de [comer]|饭后
+el país|un país [extranjero]|外国
+la tarde|[buenas] tardes|下午好|[por] la tarde|在下午
+la universidad|[estudiar] en la universidad|上大学|la [biblioteca] de la universidad|大学图书馆
+la empresa|una empresa [grande]|一家大公司|[trabajar] en una empresa|在公司工作
+la canción|[cantar] una canción|唱歌|una canción [bonita]|一首好听的歌
+el domingo|el domingo por la [mañana]|星期天上午
+el cine|[ir] al cine|去电影院|una [entrada] de cine|一张电影票
+el perro|un perro [grande]|一只大狗
+el minuto|[cinco] minutos|五分钟|[esperar] un minuto|等一分钟
+temprano|[levantarse] temprano|早起|[muy] temprano|很早
+vender|vender [fruta]|卖水果|vender la [casa]|卖房子
+el gato|un gato [negro]|一只黑猫
+cantar|cantar una [canción]|唱歌|cantar [bien]|唱得好
+el taxi|[coger] un taxi|坐出租车|[llamar] un taxi|叫出租车
+el supermercado|[ir] al supermercado|去超市
+la mano|[lavarse] las manos|洗手|la mano [derecha]|右手
+la cabeza|[dolor] de cabeza|头疼
+largo|el [pelo] largo|长头发|un [viaje] largo|漫长的旅行
+alto|un [edificio] alto|高楼|en [voz] alta|大声地
+entrar|entrar en la [habitación]|进房间|entrar por la [puerta]|从门进去
+el fútbol|[jugar] al fútbol|踢足球|un [partido] de fútbol|一场足球赛
+empezar|empezar la [clase]|开始上课|empezar a [trabajar]|开始工作
+la entrada|[comprar] una entrada|买门票|la entrada del [cine]|电影院入口
+la izquierda|[girar] a la izquierda|向左转|la [mano] izquierda|左手
+la derecha|[girar] a la derecha|向右转|la [mano] derecha|右手
+terminar|terminar el [trabajo]|完成工作|terminar los [deberes]|写完作业
+el chico|un chico [joven]|一个年轻人|un chico [guapo]|一个帅小伙
+el ojo|ojos [azules]|蓝眼睛|[cerrar] los ojos|闭上眼睛
+el deporte|[hacer] deporte|做运动|[practicar] un deporte|练一项运动
+el metro|la [estación] de metro|地铁站|[coger] el metro|坐地铁
+el examen|[aprobar] el examen|通过考试
+viajar|viajar en [avión]|坐飞机旅行|viajar al [extranjero]|出国旅行
+correr|correr [rápido]|跑得快|correr por el [parque]|在公园跑步
+bailar|bailar [bien]|跳得好
+el apellido|[nombre] y apellido|姓名|un apellido [común]|常见的姓
+el baloncesto|[jugar] al baloncesto|打篮球
+la farmacia|[ir] a la farmacia|去药店
+la historia|la historia de [China]|中国历史|[contar] una historia|讲故事
+el número|el número de [teléfono]|电话号码|un número [par]|偶数
+difícil|una [pregunta] difícil|难题|[muy] difícil|很难
+fácil|un [ejercicio] fácil|简单的练习|fácil de [usar]|容易使用
+joven|una [chica] joven|一个年轻姑娘|[muy] joven|很年轻
+la dirección|[escribir] la dirección|写地址|la dirección de [correo]|邮箱地址
+la página|[pasar] la página|翻页|una página [web]|网页
+el director|el director de la [empresa]|公司经理|el director de la [película]|电影导演
+el mar|[nadar] en el mar|在海里游泳|un [viaje] por mar|海上旅行
+el banco|[sacar] dinero del banco|去银行取钱|una [cuenta] de banco|银行账户
+la oficina|[trabajar] en una oficina|在办公室工作|la oficina de [correos]|邮局
+viejo|un [coche] viejo|旧车|un viejo [amigo]|老朋友
+la boca|[abrir] la boca|张嘴|la boca del [metro]|地铁口
+la carta|[escribir] una carta|写信|[enviar] una carta|寄信
+la fiesta|una fiesta de [cumpleaños]|生日聚会
+el verano|las [vacaciones] de verano|暑假
+el pie|[ir] a pie|步行去|[dolor] de pies|脚疼
+el parque|un parque de [atracciones]|游乐园
+el pelo|el pelo [corto]|短发
+el piso|un piso [pequeño]|小公寓|[alquilar] un piso|租公寓
+el correo|el correo [electrónico]|电子邮件|[enviar] un correo|发邮件
+corto|el [pelo] corto|短发|una [falda] corta|短裙
+la biblioteca|[estudiar] en la biblioteca|在图书馆学习
+inteligente|un [chico] inteligente|聪明的男孩|un [teléfono] inteligente|智能手机
+el viento|un viento [fuerte]|大风|[hace] viento|刮风
+el invierno|un invierno [frío]|寒冷的冬天|la [ropa] de invierno|冬衣
+el periódico|[leer] el periódico|看报
+el mapa|[mirar] el mapa|看地图|un mapa de la [ciudad]|城市地图
+el tío|mi tío y mi [tía]|我的叔叔和婶婶
+el árbol|[plantar] un árbol|种树|el árbol de [Navidad]|圣诞树
+la primavera|[en] primavera|在春天|las [flores] de primavera|春天的花
+el jardín|un jardín con [flores]|有花的花园
+la montaña|una montaña [alta]|高山
+el barco|[viajar] en barco|坐船旅行|un barco de [vela]|帆船
+la cerveza|una cerveza [fría]|冰啤酒|[beber] cerveza|喝啤酒
+el azúcar|café [sin] azúcar|不加糖的咖啡|un [poco] de azúcar|一点儿糖
+el otoño|[en] otoño|在秋天
+la edad|la [misma] edad|同岁
+el campo|[vivir] en el campo|住在乡下|un campo de [fútbol]|足球场
+internet|la [conexión] a internet|网络连接
+el mercado|[ir] al mercado|去市场|un mercado de [flores]|花市
+el precio|un precio [bajo]|低价
+la fecha|la fecha de [nacimiento]|出生日期|[cambiar] la fecha|改日期
+el mensaje|[enviar] un mensaje|发消息|un mensaje de [voz]|语音消息
+la radio|[escuchar] la radio|听广播|un [programa] de radio|广播节目
+rápido|un [coche] rápido|快车|[comida] rápida|快餐
+pagar|pagar la [cuenta]|买单|pagar con [tarjeta]|刷卡付款
+el vino|vino [tinto]|红葡萄酒|una [copa] de vino|一杯葡萄酒
+la revista|[leer] una revista|看杂志
+la salida|la salida del [metro]|地铁出口
+el teatro|[ir] al teatro|去看戏|una [obra] de teatro|一部戏剧
+el grupo|[trabajar] en grupo|小组合作|un grupo de [amigos]|一群朋友
+el pueblo|un pueblo [pequeño]|小村子|un pueblo de la [montaña]|山村
+el centro|el centro de la [ciudad]|市中心|un centro [comercial]|购物中心
+el jefe|el jefe de la [empresa]|公司老板|[hablar] con el jefe|和老板谈话
+la plaza|la plaza del [pueblo]|村广场|una plaza de [aparcamiento]|停车位
+nadar|nadar en la [piscina]|在泳池里游泳|nadar [bien]|游得好
+el tenis|[jugar] al tenis|打网球|una [pista] de tenis|网球场
+practicar|practicar [deporte]|做运动|practicar el [español]|练习西班牙语
+el pasaporte|[enseñar] el pasaporte|出示护照
+la escalera|la escalera [mecánica]|自动扶梯
+delgado|un [chico] delgado|瘦男孩
+el sofá|[sentarse] en el sofá|坐在沙发上
+el ascensor|[coger] el ascensor|坐电梯
+el menú|el menú del [día]|当日套餐
+el lápiz|[escribir] con lápiz|用铅笔写
+la maleta|[hacer] la maleta|收拾行李箱
+el turista|un turista [extranjero]|外国游客
+la pizarra|[escribir] en la pizarra|写在黑板上
+el cantante|un cantante [famoso]|著名歌手
+la profesión|una profesión [difícil]|辛苦的职业
+la actriz|una actriz [famosa]|著名女演员
+la nacionalidad|nacionalidad [china]|中国国籍
+la sopa|sopa de [verduras]|蔬菜汤|un [plato] de sopa|一盘汤
+guapo|un [chico] guapo|帅小伙|[muy] guapo|很帅
+la pareja|una pareja [feliz]|幸福的一对|[vivir] en pareja|两人同居
+el compañero|un compañero de [clase]|同班同学|un compañero de [piso]|室友
+el museo|un museo de [arte]|美术馆
+oscuro|una [habitación] oscura|黑暗的房间|[azul] oscuro|深蓝色
+comprender|comprender el [problema]|理解问题
+el ingeniero|un ingeniero [informático]|计算机工程师
+gris|el [pelo] gris|灰白头发
+el apartamento|[alquilar] un apartamento|租公寓
+bonito|un [vestido] bonito|漂亮的裙子
+cambiar|cambiar [dinero]|换钱|cambiar de [ropa]|换衣服|cambiar de [trabajo]|换工作
+serio|un [problema] serio|严重的问题|una [persona] seria|严肃的人
+alquilar|alquilar un [piso]|租公寓|alquilar un [coche]|租车
+tímido|un [niño] tímido|害羞的孩子
+el carné|el carné de [conducir]|驾照
+el postre|[tomar] postre|吃甜点|[de] postre|作为甜点
+el dormitorio|un [piso] de dos dormitorios|两居室
+recto|[seguir] recto|直走|una [línea] recta|直线
+trabajador|una [chica] trabajadora|勤劳的姑娘
+el plato|[fregar] los platos|洗盘子|el [primer] plato|第一道菜
+amarillo|una [flor] amarilla|黄花
+la lección|[aprender] la lección|吸取教训|la [primera] lección|第一课
+la barba|[afeitarse] la barba|刮胡子
+la playa|[tomar] el sol en la playa|在海滩晒太阳
+el reloj|[mirar] el reloj|看表
+lento|un [tren] lento|慢车|a [paso] lento|慢步
+marrón|[ojos] marrones|棕色的眼睛
+alegre|una [canción] alegre|欢快的歌
+el billete|un billete de [avión]|机票|un billete de diez [euros]|十欧元纸币
+firmar|firmar [aquí]|在这里签名
+la capital|la capital del [país]|国家的首都
+la cena|una cena con [amigos]|和朋友吃的晚饭

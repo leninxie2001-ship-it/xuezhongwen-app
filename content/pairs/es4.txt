@@ -27,7 +27,6 @@ la gorra|[llevar] gorra|戴帽子
 puntual|[llegar] puntual|准时到
 aliviar|aliviar el [dolor]|缓解疼痛
 acelerar|acelerar el [proceso]|加快进程
-alquilar|alquilar un [piso]|租公寓|alquilar un [coche]|租车
 ecológico|[productos] ecológicos|环保产品
 inolvidable|un [viaje] inolvidable|难忘的旅行
 picante|una [salsa] picante|辣酱
@@ -43,13 +42,11 @@ sabroso|un [plato] sabroso|美味的菜
 el refresco|un refresco de [limón]|柠檬汽水
 aterrizar|aterrizar en el [aeropuerto]|在机场降落
 acumular|acumular [experiencia]|积累经验
-tímido|un [niño] tímido|害羞的孩子
 reservar|reservar una [mesa]|订桌位|reservar una [habitación]|订房间
 conmovedor|una [historia] conmovedora|感人的故事
 la galleta|una [caja] de galletas|一盒饼干
 el voleibol|[jugar] al voleibol|打排球
 el yogur|un yogur de [fresa]|草莓酸奶
-el carné|el carné de [identidad]|身份证|el carné de [conducir]|驾照
 informar|informar a los [clientes]|通知顾客
 causar|causar [problemas]|造成问题|causar buena [impresión]|留下好印象
 difundir|difundir una [noticia]|传播消息
@@ -115,7 +112,6 @@ el voluntario|[trabajar] de voluntario|当志愿者
 entrenar|entrenar a un [equipo]|训练球队
 el cuadrado|un [metro] cuadrado|一平方米
 valioso|un [regalo] valioso|贵重的礼物|una [experiencia] valiosa|宝贵的经验
-el postre|[tomar] postre|吃甜点|[de] postre|作为甜点
 registrar|registrar una [marca]|注册商标
 anunciar|anunciar el [resultado]|宣布结果
 durar|durar dos [horas]|持续两小时
@@ -126,7 +122,6 @@ reemplazar|reemplazar una [pieza]|更换零件
 la gastronomía|la gastronomía [española]|西班牙美食
 el trimestre|el [primer] trimestre|第一季度
 la serpiente|una serpiente [venenosa]|毒蛇
-el dormitorio|un [piso] de dos dormitorios|两居室
 la aduana|[pasar] la aduana|过海关
 el alojamiento|[buscar] alojamiento|找住处
 el pato|pato [asado]|烤鸭
@@ -149,7 +144,6 @@ inesperado|una [visita] inesperada|意外的来访
 el balcón|[salir] al balcón|到阳台上
 el vocabulario|[aprender] vocabulario|学词汇
 inventar|inventar una [historia]|编故事|inventar una [máquina]|发明机器
-el armario|[guardar] la ropa en el armario|把衣服收进衣柜
 fabricar|fabricar [coches]|制造汽车
 cultivar|cultivar [verduras]|种菜|cultivar la [amistad]|培养友谊
 diseñar|diseñar un [edificio]|设计建筑|diseñar [ropa]|设计服装
@@ -159,7 +153,6 @@ la mariposa|una mariposa de [colores]|彩色蝴蝶
 actualizar|actualizar el [programa]|更新程序
 el timbre|[tocar] el timbre|按门铃
 el ramo|un ramo de [flores]|一束花
-recto|[seguir] recto|直走|una [línea] recta|直线
 el músculo|[estirar] los músculos|拉伸肌肉
 el pronóstico|el pronóstico del [tiempo]|天气预报
 trasladar|trasladar los [muebles]|搬家具
@@ -224,7 +217,6 @@ el anuncio|un anuncio de [televisión]|电视广告
 el índice|el índice del [libro]|书的目录
 el intercambio|un intercambio de [estudiantes]|学生交流
 el virus|un virus [informático]|电脑病毒
-trabajador|una [chica] trabajadora|勤劳的姑娘
 el metal|una [caja] de metal|金属盒
 el polvo|[quitar] el polvo|擦灰
 sufrir|sufrir un [accidente]|遭遇事故|sufrir [dolor]|忍受疼痛
@@ -242,7 +234,6 @@ el incendio|[apagar] un incendio|灭火|un incendio [forestal]|森林火灾
 funcionar|la [máquina] no funciona|机器坏了
 el palo|un palo de [madera]|木棍
 el fallo|un fallo [técnico]|技术故障
-el plato|[fregar] los platos|洗盘子|el [primer] plato|第一道菜
 la medalla|[ganar] una medalla|获得奖牌
 la ceremonia|una ceremonia de [boda]|婚礼|la ceremonia de [apertura]|开幕式
 la rueda|una rueda [pinchada]|爆胎
@@ -250,11 +241,9 @@ el pendiente|[llevar] pendientes|戴耳环
 el funcionario|un funcionario del [gobierno]|政府公务员
 la manga|una camisa de manga [corta]|短袖衬衫
 típico|un [plato] típico|特色菜
-la tía|[visitar] a la tía|看望姑妈
 analizar|analizar los [datos]|分析数据
 suave|una [piel] suave|柔软的皮肤|una [voz] suave|轻柔的声音
 parcial|un [trabajo] a tiempo parcial|兼职
-amarillo|una [flor] amarilla|黄花
 combatir|combatir la [pobreza]|与贫困作斗争
 la garantía|una garantía de dos [años]|两年保修
 la moto|[montar] en moto|骑摩托车
@@ -264,7 +253,6 @@ la promesa|[cumplir] una promesa|信守诺言
 la cirugía|cirugía [estética]|整容手术
 el aparato|un aparato [eléctrico]|电器
 la oscuridad|[miedo] a la oscuridad|怕黑
-la lección|[aprender] la lección|吸取教训|la [primera] lección|第一课
 convertir|convertir en [realidad]|变成现实
 la apariencia|la apariencia [física]|外貌
 la rama|la rama del [árbol]|树枝
@@ -295,7 +283,6 @@ el hueso|[romperse] un hueso|骨折
 la humedad|la humedad del [aire]|空气湿度
 medir|medir la [temperatura]|测量温度|medir la [altura]|测量高度
 retirar|retirar [dinero]|取钱
-la barba|[afeitarse] la barba|刮胡子
 solitario|un [viajero] solitario|孤独的旅人
 colocar|colocar los [libros]|摆放书
 obligatorio|la [enseñanza] obligatoria|义务教育
@@ -338,7 +325,6 @@ la conciencia|una conciencia [tranquila]|问心无愧
 la intención|[tener] la intención|有意
 la frontera|[cruzar] la frontera|过边境
 el tratado|un tratado de [paz]|和平条约
-la playa|[tomar] el sol en la playa|在海滩晒太阳|una playa [tranquila]|安静的海滩
 la voluntad|la [fuerza] de voluntad|意志力
 la bandera|la bandera [nacional]|国旗
 la actualidad|[en] la actualidad|目前
@@ -370,10 +356,8 @@ brillante|una [idea] brillante|绝妙的主意|un [futuro] brillante|光明的�
 abandonar|abandonar el [barco]|弃船|abandonar los [estudios]|辍学
 atacar|atacar al [enemigo]|攻击敌人
 la agenda|una agenda [apretada]|很满的日程
-el reloj|[mirar] el reloj|看表|un reloj de [pulsera]|手表
 la roca|[escalar] una roca|攀岩
 el salto|salto de [altura]|跳高|un salto de [agua]|瀑布
-lento|un [tren] lento|慢车|a [paso] lento|慢步
 el instante|[en] un instante|一瞬间
 la fórmula|una fórmula [matemática]|数学公式
 el borde|el borde de la [mesa]|桌子边缘

@@ -4,18 +4,18 @@ import { Bear, bell, blink, BLUE, DARK, Drop, Fade, Film, flow, Fur, GOLD, GREEN
 
 // The second set of bear films, see BearFilms.tsx.
 
-const SAKURA: Fur = { f: '#F7B9C4', o: '#C9728A', m: '#FFEFF1', e: '#FFDCE2' };
-const MINT: Fur = { f: '#9ED8BF', o: '#4E9A7C', m: '#EAF8F1', e: '#D2F0E3' };
-const BROWN: Fur = { f: '#C98A58', o: '#7A4321', m: '#F6DDBB', e: '#EBB58A' };
+export const SAKURA: Fur = { f: '#F7B9C4', o: '#C9728A', m: '#FFEFF1', e: '#FFDCE2' };
+export const MINT: Fur = { f: '#9ED8BF', o: '#4E9A7C', m: '#EAF8F1', e: '#D2F0E3' };
+export const BROWN: Fur = { f: '#C98A58', o: '#7A4321', m: '#F6DDBB', e: '#EBB58A' };
 
 /** Legs of a walk: `k` from 0 (standing) to 1. */
-const walk = (t: number, k: number, period = 560) => ({
+export const walk = (t: number, k: number, period = 560) => ({
   legL: 26 * k * wave(t, period), legR: -26 * k * wave(t, period), upL: 7 * k * Math.max(0, wave(t, period, 0.25)), upR: 7 * k * Math.max(0, wave(t, period, 0.75)), lift: 2.5 * k * Math.abs(wave(t, period)),
 });
 const Floor = ({ y = 156, c, edge }: { y?: number; c: string; edge?: string }) => <><Rect x={0} y={y} width={200} height={200 - y} fill={c} />{edge && <Rect x={0} y={y} width={200} height={4} fill={edge} />}</>;
-const Tree = ({ x, y = 158, s = 1, c = '#5DB58A' }: { x: number; y?: number; s?: number; c?: string }) => <G transform={`translate(${x} ${y}) scale(${s})`}><Rect x={-6} y={-46} width={12} height={48} fill={DARK} /><Path d="M0 -118L30 -66H16L38 -30H-38L-16 -66H-30Z" fill={c} strokeLinejoin="round" /></G>;
+export const Tree = ({ x, y = 158, s = 1, c = '#5DB58A' }: { x: number; y?: number; s?: number; c?: string }) => <G transform={`translate(${x} ${y}) scale(${s})`}><Rect x={-6} y={-46} width={12} height={48} fill={DARK} /><Path d="M0 -118L30 -66H16L38 -30H-38L-16 -66H-30Z" fill={c} strokeLinejoin="round" /></G>;
 const Heart = ({ x, y, s, o = 1 }: { x: number; y: number; s: number; o?: number }) => <Path transform={`translate(${x} ${y}) scale(${s})`} opacity={o} d="M0 9Q-13 -1 -9 -8Q-4 -13 0 -6Q4 -13 9 -8Q13 -1 0 9Z" fill="#EE4F6B" />;
-const Ask = ({ x, y, s = 1, o = 1 }: { x: number; y: number; s?: number; o?: number }) => <G transform={`translate(${x} ${y}) scale(${s})`} opacity={o}><Line d="M-9 -9Q-9 -19 0 -19Q9 -19 9 -10Q9 -4 0 0V6" c={RED} w={5} /><Circle cx={0} cy={15} r={3.4} fill={RED} /></G>;
+export const Ask = ({ x, y, s = 1, o = 1 }: { x: number; y: number; s?: number; o?: number }) => <G transform={`translate(${x} ${y}) scale(${s})`} opacity={o}><Line d="M-9 -9Q-9 -19 0 -19Q9 -19 9 -10Q9 -4 0 0V6" c={RED} w={5} /><Circle cx={0} cy={15} r={3.4} fill={RED} /></G>;
 /** The sign of anger, next to a head. */
 const Cross = ({ x, y, s = 1, o = 1 }: { x: number; y: number; s?: number; o?: number }) => <G transform={`translate(${x} ${y}) scale(${s})`} opacity={o}><Line d="M-9 -3Q-3 -3 -3 -9M3 -9Q3 -3 9 -3M9 3Q3 3 3 9M-3 9Q-3 3 -9 3" c={RED} w={3.2} /></G>;
 

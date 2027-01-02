@@ -5,6 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Almost, ShieldSaved } from '../components/Keep';
 import { Exam } from '../components/Exam';
 import { TalkView } from '../components/TalkView';
+import { filmOf, TeachFilm } from '../components/TeachFilm';
 import { useEndChime } from '../lib/chime';
 import { Course, levelsOf, levelTitle } from '../lib/data';
 import { say } from '../lib/quiz';
@@ -22,6 +23,7 @@ export default function StageScreen() {
   const [run, setRun] = useState(0);
   const [part, setPart] = useState(0); // which grammar point or conversation
   const [asking, setAsking] = useState(step === 't' || step === 'l');
+  const [tapped, setTapped] = useState(0); // an example read aloud ends the film
   const [end, setEnd] = useState<{ pct: number; gain: number } | null>(null);
   const sum = useRef({ ok: 0, all: 0, gain: 0 });
   const parts = step === 'g' ? stage?.grammar.length : step === 'd' ? stage?.talks.length : 1;
@@ -33,13 +35,13 @@ export default function StageScreen() {
   const done = (right: number) => {
     const x = sum.current;
     x.ok += right; x.all += asks.length;
-    if (part + 1 < parts) { setPart(part + 1); setAsking(false); return; }
+    if (part + 1 < parts) { setPart(part + 1); setTapped(0); setAsking(false); return; }
     const pct = Math.round((x.ok / x.all) * 100);
     const gain = x.gain + finish(step === 'l' ? levelTestId(c, lv) : stepId(c, lv, k, step), pct);
     setEnd({ pct, gain });
     if (pct >= PASS) chime();
   };
-  const again = () => { sum.current = { ok: 0, all: 0, gain: 0 }; setPart(0); setAsking(step === 't' || step === 'l'); setEnd(null); setRun(run + 1); };
+  const again = () => { setTapped(0); sum.current = { ok: 0, all: 0, gain: 0 }; setPart(0); setAsking(step === 't' || step === 'l'); setEnd(null); setRun(run + 1); };
 
   if (end) {
     const pass = end.pct >= PASS;
@@ -73,7 +75,7 @@ export default function StageScreen() {
     </SafeAreaView>
   );
 
-  const g = step === 'g' ? stage.grammar[part] : undefined;
+  const g = step === 'g' ? stage.grammar[part] : undefined, film = g && filmOf(c, g);
   return (
     <SafeAreaView style={S.screen}>
       <View style={st.head}>
@@ -85,8 +87,9 @@ export default function StageScreen() {
         <ScrollView contentContainerStyle={S.pad}>
           <Text style={{ color: C.mute, fontWeight: '700' }}>{t.gram}</Text>
           <Text style={S.h2}>{title(g.title, lang)}</Text>
+          {film && <TeachFilm key={part} c={c} g={g} parts={film} stop={tapped} />}
           <Text style={st.text}>{tx(g.text, lang)}</Text>
-          {g.ex.map((l) => <Example key={l.s} c={c} l={l} />)}
+          {g.ex.map((l) => <Example key={l.s} c={c} l={l} onTap={() => setTapped((n) => n + 1)} />)}
         </ScrollView>
         <View style={S.foot}><Pressable style={S.btn} accessibilityRole="button" onPress={() => setAsking(true)}><Text style={S.btnT}>{t.practice}</Text></Pressable></View>
       </>) : <TalkView key={part} c={c} easy={lv <= 3} talk={stage.talks[part]} onDone={() => setAsking(true)} />}
@@ -94,10 +97,10 @@ export default function StageScreen() {
   );
 }
 
-function Example({ c, l }: { c: Course; l: Line }) {
+function Example({ c, l, onTap }: { c: Course; l: Line; onTap: () => void }) {
   const { lang } = useStore();
   return (
-    <Pressable style={st.ex} accessibilityRole="button" onPress={() => say(show(c, l.s), c)}>
+    <Pressable style={st.ex} accessibilityRole="button" onPress={() => { onTap(); say(show(c, l.s), c); }}>
       <Text style={{ fontSize: 22, fontWeight: '700', color: C.ink }}>{show(c, l.s)}  🔊</Text>
       {c === 'zh' && <Text style={{ color: C.red, fontSize: 16 }}>{pinyin(l.s)}</Text>}
       <Text style={{ color: C.mute, fontSize: 15, marginTop: 2 }}>{tx(l.m, lang)}</Text>

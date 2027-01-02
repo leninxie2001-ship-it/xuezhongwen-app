@@ -17,6 +17,15 @@ e 周末 他 要么 睡觉 ， 要么 玩 游戏 。|At weekends he either sleep
 f 你 要么 说 实话 ， ____ 什么 都 别 说 。|要么;还是;而且|Either tell the truth or say nothing.|O dices la verdad o no digas nada.
 f ____ 现在 开始 ， 要么 永远 不 开始 。|要么;除非;不但|Either start now or never.|O empiezas ahora o nunca.
 o 你 要么 道歉 要么 离开 这里 。|Either you apologise or you leave.|O te disculpas o te vas de aquí.
+G 一同|一同, 一道: together, in writing|一同, 一道: juntos, en la lengua escrita
+! 一同 (yìtóng) = 一起, more formal; it stands before the verb and can't be used for a place: say 在一起, not 在一同.
+¡ 一同 (yìtóng) = 一起, más formal; va antes del verbo y no sirve para un lugar: se dice 在一起, no 在一同.
+e 两 国 领导 一同 参观 了 博物馆 。|The leaders of the two countries visited the museum together.|Los líderes de ambos países visitaron juntos el museo.
+e 我们 愿意 与 您 一同 努力 。|We are willing to work together with you.|Queremos esforzarnos junto a usted.
+e 她 和 家人 一同 度过 了 假期 。|She spent the holidays together with her family.|Pasó las vacaciones junto a su familia.
+f 父亲 与 儿子 ____ 参加 了 比赛 。|一同;相同;不同|Father and son took part in the competition together.|Padre e hijo participaron juntos en la competición.
+f 我 喜欢 跟 朋友 在 ____ 。|一起;一同;一共|I like being with my friends.|Me gusta estar con mis amigos.
+o 我 愿意 与 你们 一同 前往 。|I am willing to go there together with you.|Estoy dispuesto a ir con vosotros.
 D 去不去滑雪？|Skiing or not?|¿A esquiar o no?
 A 寒假 快 到 了 ， 我们 一起 去 滑雪 吧 ！|The winter holidays are nearly here, let's go skiing!|Ya casi son las vacaciones de invierno, ¡vamos a esquiar!
 B 滑雪 ？ 除非 有人 教 我 ， 否则 我 不 敢 去 。|Skiing? I don't dare to go unless someone teaches me.|¿Esquiar? No me atrevo, a menos que alguien me enseñe.
@@ -129,6 +138,15 @@ e 你 倒是 说话 啊 ！|Well, say something!|¡Pero di algo!
 f 房间 ____ 不 大 ， 但是 很 舒服 。|倒是;未必;除非|The room isn't big, true, but it's comfortable.|La habitación no es grande, es verdad, pero es cómoda.
 f 他 没 说 什么 ， 他 妻子 ____ 生气 了 。|倒是;人家;要么|He said nothing. It was his wife who got angry.|Él no dijo nada; en cambio, su mujer se enfadó.
 o 这 件 衣服 样子 倒是 很 漂亮 。|The style of this dress is pretty, I admit.|El modelo de esta prenda sí que es bonito.
+G 那倒也是|那倒是, 那倒也是: that's true, I suppose|那倒是, 那倒也是: bueno, eso es verdad
+! 那倒是 or 那倒也是 (nà dào yě shì): an answer that gives in: I hadn't seen it that way, but you have a point. 那倒不一定 = not necessarily.
+¡ 那倒是 o 那倒也是 (nà dào yě shì): una respuesta que cede: no lo había visto así, pero tienes razón. 那倒不一定 = no necesariamente.
+e “ 打车 比 开车 便宜 。 ” “ 那 倒 也 是 。 ”|“A taxi is cheaper than driving.” “That's true, I suppose.”|«Un taxi sale más barato que ir en coche». «Bueno, eso es verdad».
+e 那 倒 是 ， 我 怎么 没 想到 呢 ？|That's true, why didn't I think of it?|Es verdad, ¿cómo no se me ocurrió?
+e “ 贵 的 一定 好 。 ” “ 那 倒 不 一定 。 ”|“What's expensive must be good.” “Not necessarily.”|«Lo caro tiene que ser bueno». «No necesariamente».
+f “ 一 个 人 去 太 无聊 。 ” “ ____ ， 那 我 陪 你 吧 。 ”|那 倒 也 是;那 倒 不 是;那 倒 没有|“Going alone is too boring.” “That's true. I'll come with you, then.”|«Ir solo es muy aburrido». «Eso es verdad; entonces te acompaño».
+f “ 有 钱 就 会 幸福 。 ” “ 那 倒 ____ ， 他 就 不 幸福 。 ”|不 一定;一定;可能|“Money makes you happy.” “Not necessarily: he isn't happy.”|«El dinero da la felicidad». «No necesariamente: él no es feliz».
+o 那 倒 也 是 ， 我们 再 想想 办法 吧 。|That's true, let's think again.|Es verdad, pensémoslo otra vez.
 D 相亲|A blind date|Una cita a ciegas
 A 妈 ， 我 说 过 了 ， 我 不 想 去 见 那个 人 。|Mum, I've told you, I don't want to meet that man.|Mamá, ya te lo dije, no quiero conocer a ese hombre.
 B 人家 是 医生 ， 性格 好 ， 又 会 做饭 ， 你 为什么 不 见 ？|He's a doctor, good-natured, and he can cook. Why won't you meet him?|Es médico, tiene buen carácter y sabe cocinar. ¿Por qué no?
@@ -185,6 +203,15 @@ e 我 只 负责 设计 ， 至于 生产 ， 你 得 问 他 。|I'm only in ch
 f 工作 我 找 到 了 ， ____ 住 的 地方 ， 还 在 找 。|至于;凡是;除非|I've found a job. As for a place to live, I'm still looking.|Ya encontré trabajo; en cuanto a dónde vivir, sigo buscando.
 f 他 可能 会 生气 ， 但是 ____ 不 理 你 。|不至于;至于 不;一再|He may get angry, but he won't go so far as to ignore you.|Quizás se enfade, pero no llegará a dejar de hablarte.
 o 至于 结果 我们 明天 才 知道 。|As for the result, we'll only know tomorrow.|En cuanto al resultado, no lo sabremos hasta mañana.
+G 看你说的，瞧他忙的|看你说的, 好你个 …: reactions between friends|看你说的, 好你个 …: reacciones entre amigos
+! 看你说的 (kàn nǐ shuō de) = come now, what a thing to say, a modest answer. 看 / 瞧 (qiáo) + person + adjective + 的: just look how …: 瞧他忙的. 好你个小李！ = oh you, Xiao Li! mock anger.
+¡ 看你说的 (kàn nǐ shuō de) = anda ya, qué cosas dices, respuesta modesta. 看 / 瞧 (qiáo) + persona + adjetivo + 的: mira qué …: 瞧他忙的. 好你个小李！ = ¡ay, Xiao Li, qué pillo!, enfado en broma.
+e 看 你 说 的 ， 帮 朋友 是 应该 的 。|Come now, helping a friend goes without saying.|Anda ya, ayudar a un amigo es lo normal.
+e 瞧 他 高兴 的 ， 嘴 都 合 不 上 了 。|Just look how happy he is, he can't stop grinning.|Mira qué contento está, no puede cerrar la boca.
+e 好 你 个 小李 ， 又 把 我 的 咖啡 喝 了 ！|Oh you, Xiao Li, you've drunk my coffee again!|¡Ay, Xiao Li, ya te has vuelto a beber mi café!
+f “ 太 麻烦 你 了 。 ” “ ____ ， 一点儿 都 不 麻烦 。 ”|看 你 说 的;好 你 个;瞧 他 忙 的|“I've put you to so much trouble.” “Come now, no trouble at all.”|«Cuánta molestia te he dado». «Anda ya, ninguna molestia».
+f ____ 他 急 的 ， 鞋 都 穿 反 了 。|瞧;听;叫|Just look what a hurry he's in, he's got his shoes on the wrong feet.|Mira qué prisa lleva, se ha puesto los zapatos al revés.
+o 看 你 累 的 ， 快 坐 下 休息 吧 。|Look how tired you are, sit down and rest.|Mira qué cansado estás, siéntate a descansar.
 D 一夜出名|Famous overnight|Famosa en una noche
 A 你 看 新闻 了 吗 ？ 我们 学校 门口 卖 面条儿 的 阿姨 出名 啦 ！|Have you seen the news? The noodle lady at our school gate has become famous!|¿Viste las noticias? ¡La señora que vende fideos en la puerta de la escuela se ha hecho famosa!
 B 真 的 ？ 为什么 ？|Really? Why?|¿De verdad? ¿Por qué?

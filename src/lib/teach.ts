@@ -72,7 +72,8 @@ export const show = (c: Course, s: string) => (c === 'zh' ? s.replace(/ /g, '') 
 const MARKS: Record<string, string> = { '。': '.', '，': ',', '？': '?', '！': '!', '、': ',', '：': ':', '…': '…', '……': '…', '；': ';' };
 const NAMES: Record<string, string> = { 大卫: 'Dàwèi', 安娜: 'Ānnà', 李明: 'Lǐ Míng', 小王: 'Xiǎo Wáng', 小李: 'Xiǎo Lǐ' };
 /** Words the lessons use that the syllabus does not list by themselves. */
-const EXTRA: Record<string, string> = { 没: 'méi', 话: 'huà', 北京: 'Běijīng', 英语: 'Yīngyǔ', 小猫: 'xiǎomāo', 小狗: 'xiǎogǒu', 您好: 'nín hǎo',
+const EXTRA: Record<string, string> = { 什么的: 'shénme de', 泳: 'yǒng', 觉: 'jiào', 唱歌: 'chànggē', 熊猫: 'xióngmāo', 个个: 'gègè', 张张: 'zhāngzhāng', 校服: 'xiàofú', 问问: 'wènwen', 听听: 'tīngting', 想想: 'xiǎngxiang', 有的是: 'yǒudeshì', 就是了: 'jiùshì le', 也就是说: 'yě jiùshì shuō', 半价: 'bànjià', 不多不少: 'bù duō bù shǎo', 河边: 'hébiān', 海边: 'hǎibiān', 真有你的: 'zhēn yǒu nǐ de', 度过: 'dùguò',
+  没: 'méi', 话: 'huà', 北京: 'Běijīng', 英语: 'Yīngyǔ', 小猫: 'xiǎomāo', 小狗: 'xiǎogǒu', 您好: 'nín hǎo',
   瓶: 'píng', 杯: 'bēi', 盒: 'hé', 人们: 'rénmen', 年轻人: 'niánqīngrén', 来说: 'láishuō', 长大: 'zhǎngdà', 还给: 'huángěi', 分之: 'fēn zhī', 百分之: 'bǎi fēn zhī',
   来不了: 'lái bùliǎo', 去不了: 'qù bùliǎo', 吃不了: 'chī bùliǎo', 拿不了: 'ná bùliǎo', 受得了: 'shòu déliǎo', 走过: 'zǒuguò', 回到: 'huídào', 想家: 'xiǎng jiā', 钱包: 'qiánbāo',
   抽烟: 'chōuyān', 班长: 'bānzhǎng', 上海: 'Shànghǎi', 王: 'Wáng', 李: 'Lǐ', 妈: 'mā', 房: 'fáng', 袋: 'dài',

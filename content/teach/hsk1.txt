@@ -70,6 +70,15 @@ e 他 不 在 这儿 。|He is not here.|No está aquí.
 f 爸爸 ____ 家 。|在;是;有|Dad is at home.|Papá está en casa.
 f 你 在 ____ ？|哪儿;谁;几|Where are you?|¿Dónde estás?
 o 我 朋友 在 外边 。|My friend is outside.|Mi amigo está afuera.
+G 第一，第二|第: first, second, third|第: primero, segundo, tercero
+! Put 第 (dì) before a number and it says which one in order: 第 一 first, 第 三 个 the third one. To ask, use 第 几 (dì jǐ).
+¡ Pon 第 (dì) delante de un número y dice el orden: 第 一 primero, 第 三 个 el tercero. Para preguntar, usa 第 几 (dì jǐ).
+e 我 是 第 一 ！|I'm first!|¡Soy el primero!
+e 她 是 第 三 个 。|She's the third one.|Ella es la tercera.
+e 你 是 第 几 个 ？|Which number are you?|¿Qué número eres?
+f 这 是 我 ____ 一 个 孩子 。|第;几;两|This is my first child.|Este es mi primer hijo.
+f 他 是 第 ____ 个 ？|几;哪;多少|Which number is he?|¿Qué número es él?
+o 你 是 第 二 个 。|You are the second one.|Tú eres el segundo.
 D 你家有几口人？|How big is your family?|¿Cuántos son en tu familia?
 A 你 家 有 几 口 人 ？|How many people are in your family?|¿Cuántos son en tu familia?
 B 五 口 人 。 爸爸 、 妈妈 、 两 个 弟弟 和 我 。|Five: Dad, Mum, two younger brothers and me.|Cinco: papá, mamá, dos hermanos menores y yo.
@@ -116,6 +125,24 @@ e 她 昨天 没有 来 。|She did not come yesterday.|Ayer no vino.
 f 爸爸 睡觉 ____ 。|了;呢 吗;不|Dad has gone to sleep.|Papá ya se durmió.
 f 他 昨天 ____ 来 。|没有;不 是;了|He did not come yesterday.|Ayer no vino.
 o 我 妹妹 起床 了 。|My younger sister has got up.|Mi hermana menor ya se levantó.
+G 去不去？是不是？|Yes or no: the verb twice|Sí o no: el verbo dos veces
+! Say the verb, 不 (bù) and the verb again, and you have a yes-or-no question without 吗: 你 去 不 去 ？ With 有, use 没有: 你 有 没有 时间 ？
+¡ Di el verbo, 不 (bù) y otra vez el verbo, y ya tienes una pregunta de sí o no sin 吗: 你 去 不 去 ？ Con 有 se usa 没有: 你 有 没有 时间 ？
+e 他 是 不 是 你 哥哥 ？|Is he your elder brother?|¿Es él tu hermano mayor?
+e 你 明天 来 不 来 ？|Are you coming tomorrow or not?|¿Vienes mañana o no?
+e 你 有 没有 时间 ？|Do you have time?|¿Tienes tiempo?
+f 你 明天 去 ____ 去 ？|不;吗;了|Are you going tomorrow?|¿Vas mañana?
+f 你 有 ____ 孩子 ？|没有;不;吗|Do you have children?|¿Tienes hijos?
+o 她 是 不 是 你 朋友 ？|Is she your friend?|¿Es ella tu amiga?
+G 也，都|也: too, 都: all|也: también, 都: todos
+! 也 (yě) = also and 都 (dōu) = all stand after the person and before the verb: 我 也 去. 都 comes after the people it counts: 我们 都 去. Together: 也 都.
+¡ 也 (yě) = también y 都 (dōu) = todos van después de la persona y antes del verbo: 我 也 去. 都 va detrás de las personas que cuenta: 我们 都 去. Juntos: 也 都.
+e 我 也 有 时间 。|I have time too.|Yo también tengo tiempo.
+e 我们 都 在 家 。|We're all at home.|Estamos todos en casa.
+e 爸爸 妈妈 都 起床 了 。|Dad and Mum are both up.|Papá y mamá ya se han levantado los dos.
+f 我 有 一 个 妹妹 ， 他 ____ 有 一 个 妹妹 。|也;都;和|I have a younger sister and he has one too.|Yo tengo una hermana menor y él también.
+f 我们 三 个 人 ____ 是 朋友 。|都;和;吗|The three of us are all friends.|Los tres somos amigos.
+o 他们 也 都 来 了 。|They all came too.|Ellos también vinieron todos.
 D 几点了？|What time is it?|¿Qué hora es?
 A 现在 几 点 ？|What time is it now?|¿Qué hora es?
 B 现在 七 点 半 。|It's half past seven.|Son las siete y media.

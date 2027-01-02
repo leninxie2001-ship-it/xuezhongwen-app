@@ -26,6 +26,15 @@ e 节目 由 我们 班 准备 。|The programme is being prepared by our class.
 f 晚饭 ____ 我 来 做 ， 你 休息 吧 。|由;被;与|I'll make dinner, you have a rest.|La cena la hago yo, tú descansa.
 f 去 哪儿 玩 由 孩子 们 ____ 。|决定;被 决定;成为|Where to go is for the children to decide.|Adónde ir lo deciden los niños.
 o 这 次 活动 由 学生 自己 举行 。|This event is held by the students themselves.|Esta actividad la organizan los propios alumnos.
+G 仅仅|仅, 仅仅: only, merely|仅, 仅仅: solo, únicamente
+! 仅 (jǐn) and 仅仅 (jǐnjǐn) = 只, a bit more formal. They stress how little it is and often stand before a number: 仅仅用了三天. 不仅仅 = not only.
+¡ 仅 (jǐn) y 仅仅 (jǐnjǐn) = 只, algo más formal. Subrayan lo poco que es y suelen ir ante un número: 仅仅用了三天. 不仅仅 = no solo.
+e 他 仅仅 用 了 三 天 就 完成 了 。|He finished in only three days.|Lo terminó en solo tres días.
+e 这 仅仅 是 开始 。|This is only the beginning.|Esto es solo el principio.
+e 工作 不 仅仅 是 为了 钱 。|Work isn't only about money.|El trabajo no es solo por dinero.
+f 票 ____ 卖 了 十 分钟 就 没有 了 。|仅仅;尤其;十分|The tickets were gone after only ten minutes.|Las entradas se agotaron en solo diez minutos.
+f 他 来 这里 ____ 一 个 月 ， 就 认识 了 很 多 人 。|仅仅;甚至;另外|He has been here for only a month and already knows many people.|Lleva aquí solo un mes y ya conoce a mucha gente.
+o 我 仅仅 见 过 他 一 次 。|I have met him only once.|Solo lo he visto una vez.
 T 换乘|Changing trains|El transbordo
 - 小李 刚 到 上海 工作 的 时候 ， 不 敢 一 个 人 坐 地铁 。|When Xiao Li had just come to Shanghai to work, she didn't dare to take the underground alone.|Cuando Xiao Li llegó a Shanghái a trabajar, no se atrevía a ir sola en metro.
 - 地铁 里 人 多 ， 换乘 的 地方 也 多 ， 她 总是 坐 错 方向 。|It was crowded, there were many places to change, and she always went in the wrong direction.|Había mucha gente y muchos transbordos, y siempre se equivocaba de dirección.
@@ -62,6 +71,15 @@ e 他 没 接 电话 ， 大概 在 开会 。|He isn't answering, he's probably
 f 别 担心 ， 他 ____ 没事 ， 医生 都 说 了 。|肯定;也许 不;甚至|Don't worry, he is certainly fine, the doctor said so.|No te preocupes, seguro que está bien, lo dijo el médico.
 f 我 还 没 决定 ， ____ 去 ， 也许 不 去 。|也许;肯定;完全|I haven't decided: maybe I'll go, maybe I won't.|No lo he decidido: quizás vaya, quizás no.
 o 他 肯定 不 知道 这 件 事 。 / 这 件 事 他 肯定 不 知道 。|He certainly doesn't know about this.|Seguro que él no sabe esto.
+G … ，并且 …|并且: and also; 并不: not at all|并且: y además; 并不: en absoluto
+! 并 or 并且 (bìngqiě) joins two verbs or sentences: and, and moreover. Before 不 or 没, 并 makes the no stronger and corrects an idea: 我并不累 = I'm not tired, whatever you think.
+¡ 并 o 并且 (bìngqiě) une dos verbos u oraciones: y, y además. Ante 不 o 没, 并 refuerza el no y corrige una idea: 我并不累 = no estoy cansado, aunque lo creas.
+e 他 会 说 英语 ， 并且 说 得 很 流利 。|He speaks English, and fluently too.|Habla inglés y, además, con fluidez.
+e 大家 讨论 并 通过 了 这 个 计划 。|Everyone discussed the plan and passed it.|Todos debatieron el plan y lo aprobaron.
+e 这 道 题 看 起来 难 ， 其实 并 不 难 。|This question looks hard, but it isn't really.|Esta pregunta parece difícil, pero no lo es en absoluto.
+f 房间 很 大 ， ____ 很 干净 。|并且;否则;于是|The room is big, and clean as well.|La habitación es grande y, además, limpia.
+f 我 ____ 没有 生气 ， 你 别 担心 。|并;把;被|I'm not angry at all, don't worry.|No estoy enfadado en absoluto, no te preocupes.
+o 事情 并 不 像 你 想 的 那样 。|Things are not as you think.|Las cosas no son como piensas.
 D 面试的消息|News about a job|Noticias de un trabajo
 A 你 找 工作 的 事情 怎么样 了 ？|How is your job search going?|¿Cómo va tu búsqueda de trabajo?
 B 别 提 了 。 我 参加 了 八 次 面试 ， 连 一 个 消息 都 没有 。|Don't ask. I've had eight interviews and not even one reply.|Ni me preguntes. Hice ocho entrevistas y no tengo ni una respuesta.
@@ -99,6 +117,15 @@ e 由于 天气 的 原因 ， 活动 改 到 明天 。|Because of the weather,
 f 这个 任务 很 重要 ， ____ 大家 都 很 认真 。|因此;不管;甚至|This task is important, so everyone is very careful.|Esta tarea es importante, por eso todos la hacen con cuidado.
 f ____ 技术 问题 ， 网页 打 不 开 。|由于;因此;不管|Due to a technical problem, the page can't be opened.|Debido a un problema técnico, la página no se abre.
 o 他 帮 过 我 因此 我 很 感谢 他 。|He has helped me, and so I'm very grateful to him.|Me ayudó, por eso le estoy muy agradecido.
+G 跟 … 相比|跟 … 相比: compared with|跟 … 相比: comparado con
+! 跟 or 与 (yǔ) + what one compares with + 相比 (xiāngbǐ), then the result, often with 更, 比较 or 多了.
+¡ 跟 o 与 (yǔ) + aquello con lo que se compara + 相比 (xiāngbǐ), y luego el resultado, a menudo con 更, 比较 o 多了.
+e 跟 去年 相比 ， 今年 冬天 暖和 多 了 。|Compared with last year, this winter is much warmer.|En comparación con el año pasado, este invierno es mucho más cálido.
+e 与 大 城市 相比 ， 我 更 喜欢 小 城市 。|Compared with big cities, I prefer small ones.|Comparadas con las grandes, prefiero las ciudades pequeñas.
+e 跟 哥哥 相比 ， 弟弟 更 活泼 。|The younger brother is livelier than the elder.|En comparación con su hermano, el pequeño es más vivo.
+f 与 飞机 ____ ， 火车 更 便宜 。|相比;比赛;相反|Compared with the plane, the train is cheaper.|En comparación con el avión, el tren es más barato.
+f ____ 以前 相比 ， 他 瘦 了 很 多 。|跟;把;对|Compared with before, he has lost a lot of weight.|Comparado con antes, ha adelgazado mucho.
+o 跟 北方 相比 南方 更 热 。 / 南方 跟 北方 相比 更 热 。|Compared with the north, the south is hotter.|En comparación con el norte, el sur es más caluroso.
 T 第一个任务|The first task|La primera tarea
 - 小王 是 一 名 年轻 的 记者 。 上班 第 一 天 ， 经理 就 给 了 他 一 个 任务 。|Xiao Wang is a young reporter. On his very first day the boss gave him a task.|Xiao Wang es un joven periodista. El primer día de trabajo, el jefe ya le dio una tarea.
 - 他 需要 写 一 条 新闻 ， 介绍 一 位 话剧 演员 。|He had to write a news item about a stage actor.|Tenía que escribir una noticia sobre un actor de teatro.
@@ -136,6 +163,15 @@ e 这么 简单 的 问题 ， 难道 他 不 懂 吗 ？|It's so simple, surely
 f ____ 你 连 我 都 不 认识 了 吗 ？|难道;无论;本来|Don't you even recognise me any more?|¿Acaso ya no me reconoces?
 f 难道 我 说 错 了 ____ ？|吗;吧;呢 了|Did I say something wrong?|¿Acaso dije algo malo?
 o 难道 你 不 想 回 家 吗 ？ / 你 难道 不 想 回 家 吗 ？|Don't you want to go home?|¿Acaso no quieres volver a casa?
+G 再也不，再也没|再也不, 再也没: never again|再也不, 再也没: nunca más
+! 再也不 (zài yě bù) + verb = from now on, never again. 再也没 + verb + 过 = and it never happened again after that. 了 often closes a sentence with 再也不.
+¡ 再也不 (zài yě bù) + verbo = de ahora en adelante, nunca más. 再也没 + verbo + 过 = y desde entonces no volvió a pasar. Con 再也不 suele cerrarse con 了.
+e 我 再 也 不 喝 酒 了 。|I'll never drink again.|No vuelvo a beber nunca más.
+e 从 那 以后 ， 我 再 也 没 见 过 他 。|I never saw him again after that.|Desde entonces no lo he vuelto a ver.
+e 这样 的 事 ， 我 再 也 不 会 做 了 。|I won't do a thing like that again.|No volveré a hacer algo así.
+f 太 辣 了 ， 我 ____ 也 不 吃 了 。|再;又;还|It's too hot, I'll never eat it again.|Pica demasiado, no lo como nunca más.
+f 毕业 以后 ， 他们 再 也 ____ 联系 过 。|没;不;别|After graduating they never got in touch again.|Tras graduarse no volvieron a ponerse en contacto.
+o 我 再 也 不 相信 他 了 。|I'll never believe him again.|Nunca más volveré a creerle.
 T 妈妈的意见|What Mum thought|La opinión de mamá
 - 高中 毕业 的 时候 ， 我 想 学 画 画 ， 可是 母亲 不 同意 。|When I finished high school I wanted to study painting, but my mother was against it.|Al terminar el bachillerato quería estudiar pintura, pero mi madre no estaba de acuerdo.
 - 她 说 ： “ 难道 画 画 能 当 饭 吃 吗 ？ 你 应该 选 一 个 容易 找 工作 的 专业 。 ”|She said: “Can you live on painting? You should choose a subject that makes it easy to find a job.”|Me dijo: «¿Acaso se come de la pintura? Deberías elegir una carrera con la que sea fácil encontrar trabajo».
@@ -173,6 +209,15 @@ e 你 已经 够 努力 了 ， 休息 一下 吧 。|You've worked hard enough,
 f 时间 不 ____ 了 ， 我们 快 点 走 吧 。|够;适合;于是|There isn't enough time, let's hurry.|No hay bastante tiempo, démonos prisa.
 f 你 的 房间 ____ 乱 的 ！|够;很 够;真 够 很|Your room is quite a mess!|¡Vaya desorden tienes en la habitación!
 o 这些 苹果 够 我们 吃 一 个 星期 。|These apples are enough for us for a week.|Estas manzanas nos bastan para una semana.
+G 不怎么|不怎么: not very, not much|不怎么: no muy, no mucho
+! 不怎么 (bù zěnme) softens a no: 不怎么喜欢 = don't like it much; 不怎么贵 = not very expensive. 没怎么 is for what has happened: 昨天没怎么睡.
+¡ 不怎么 (bù zěnme) suaviza un no: 不怎么喜欢 = no me gusta mucho; 不怎么贵 = no es muy caro. 没怎么 es para lo que ha pasado: 昨天没怎么睡.
+e 我 不 怎么 喜欢 吃 甜 的 。|I don't much like sweet things.|No me gusta mucho lo dulce.
+e 昨天 晚上 我 没 怎么 睡 。|I hardly slept last night.|Anoche casi no dormí.
+e 那 家 饭馆 的 菜 不 怎么 好吃 。|The food in that restaurant isn't very good.|La comida de ese restaurante no es muy buena.
+f 他 平时 不 ____ 运动 。|怎么;什么;多少|He doesn't exercise much.|No hace mucho ejercicio.
+f 我 ____ 怎么 学习 ， 所以 没 考 好 。|没;别;比|I hardly studied, so I didn't do well.|Casi no estudié, por eso me salió mal.
+o 这 双 鞋 不 怎么 舒服 。|These shoes aren't very comfortable.|Estos zapatos no son muy cómodos.
 D 不能带进去|Not allowed inside|Prohibido entrar con eso
 A 您 好 ， 这个 不 能 带 进去 。 这 是 我们 的 规定 。|Hello, you can't take this inside. Those are our rules.|Hola, no puede entrar con esto. Son nuestras normas.
 B 这 只是 一 瓶 汽水 ！ 从来 没有 人 说 过 不 可以 。|It's only a bottle of pop! Nobody has ever said it wasn't allowed.|¡Es solo un refresco! Nunca nadie me ha dicho que no se pueda.
@@ -210,6 +255,15 @@ e 这么 难 的 题 ， 她 竟然 做 对 了 。|Such a hard question, and sh
 f 今天 起 得 太 晚 ， 我 ____ 迟到 。|差点儿;竟然 不;按照|I got up so late today that I was nearly late.|Hoy me levanté tan tarde que casi no llego a tiempo.
 f 才 十 岁 ， 他 ____ 会 说 四 种 语言 ！|竟然;差点儿;否则|Only ten, and he actually speaks four languages!|Con solo diez años, ¡habla cuatro idiomas!
 o 他 竟然 一 个 人 吃 完 了 。|He actually finished it all by himself.|¡Se lo terminó él solo!
+G 说不定|说不定, 看样子: perhaps; by the look of it|说不定, 看样子: a lo mejor; por lo que parece
+! 说不定 (shuōbudìng) = who knows, maybe, before or after the subject. 看样子 (kàn yàngzi) = judging by what one sees. Both belong to speech.
+¡ 说不定 (shuōbudìng) = quién sabe, a lo mejor, antes o después del sujeto. 看样子 (kàn yàngzi) = a juzgar por lo que se ve. Ambos son del habla.
+e 再 等 一 等 吧 ， 说不定 他 一会儿 就 来 。|Let's wait a bit, maybe he'll be here in a moment.|Esperemos un poco, a lo mejor viene enseguida.
+e 看 样子 ， 今天 不 会 下雨 了 。|By the look of it, it won't rain today any more.|Por lo que parece, hoy ya no va a llover.
+e 你 去 问问 ， 说不定 还 有 票 呢 。|Go and ask, perhaps there are still tickets.|Pregunta, a lo mejor todavía quedan entradas.
+f 别 放弃 ， 明天 ____ 就 成功 了 。|说不定;来不及;受不了|Don't give up, perhaps you'll succeed tomorrow.|No te rindas, a lo mejor lo consigues mañana.
+f ____ ， 他 已经 三 十 多 岁 了 。|看 样子;一样;样子|By the look of him, he's over thirty.|Por su aspecto, pasa de los treinta.
+o 说不定 她 已经 到 家 了 。 / 她 说不定 已经 到 家 了 。|Perhaps she's home already.|A lo mejor ya ha llegado a casa.
 T 没坐上的车|The bus I didn't catch|El autobús que perdí
 - 上 个 星期 ， 我 去 参加 一 个 很 重要 的 考试 。|Last week I had a very important exam.|La semana pasada tenía un examen muy importante.
 - 早上 我 醒 得 太 晚 ， 差点儿 没 赶上 公交车 。|I woke up too late and nearly missed the bus.|Me desperté muy tarde y casi pierdo el autobús.
@@ -247,6 +301,15 @@ e 考试 的 时候 千万 别 紧张 。|Whatever you do, don't be nervous in t
 f 过 马路 要 小心 ， ____ 别 看 手机 。|千万;竟然;差点儿|Be careful when crossing the road, and whatever you do, don't look at your phone.|Ten cuidado al cruzar y, sobre todo, no mires el teléfono.
 f 请 ____ 垃圾 扔 到 外面 。|将;被;使|Please take the rubbish out.|Saque la basura, por favor.
 o 你 千万 不要 告诉 别人 。|Don't tell anyone, whatever you do.|Por nada del mundo se lo cuentes a nadie.
+G 有的是|有的是: there's plenty of|有的是: hay de sobra
+! X 有的是 (yǒudeshì): X is there in plenty, so don't worry. The thing comes first: 时间有的是. Or: 我有的是时间.
+¡ X 有的是 (yǒudeshì): de X hay de sobra, así que tranquilo. La cosa va delante: 时间有的是. O bien: 我有的是时间.
+e 别 着急 ， 时间 有的是 。|Don't worry, there's plenty of time.|No te apures, tiempo hay de sobra.
+e 他 有的是 办法 。|He's never short of ideas.|Ideas le sobran.
+e 这样 的 机会 以后 有的是 。|There will be plenty of chances like this.|Oportunidades así habrá de sobra.
+f 你 慢慢 吃 ， 我 ____ 时间 。|有的是;有的;有点儿|Take your time eating, I've plenty of time.|Come tranquilo, tengo tiempo de sobra.
+f 这 种 花 在 山 上 ____ 。|有的是;有 时候;有点儿|There are plenty of these flowers on the mountain.|En la montaña hay flores de estas de sobra.
+o 我 家 有的是 书 。|We have plenty of books at home.|En casa tenemos libros de sobra.
 D 要不要换专业？|Should I change my subject?|¿Cambio de carrera?
 A 我 不 想 学 经济 了 ， 每 天 看 数字 ， 真 让 人 讨厌 。|I don't want to study economics any more. Looking at figures every day is so annoying.|Ya no quiero estudiar economía. Mirar números todos los días es un fastidio.
 B 你 究竟 对 什么 感兴趣 ？|What are you really interested in?|¿Y qué es lo que te interesa de verdad?
@@ -284,6 +347,15 @@ e 还 不 吃 饭 ？ 我 饿 死 了 ！|Aren't we eating yet? I'm starving!|¿
 f 我 昨天 没 睡 ， 现在 困 ____ 了 。|死;完;住|I didn't sleep last night, I'm dead tired now.|Anoche no dormí, ahora me muero de sueño.
 f 他 的 头 疼 得 ____ 。|厉害;死 了;极|His head aches badly.|Le duele muchísimo la cabeza.
 o 考试 以前 我 紧张 死 了 。 / 我 考试 以前 紧张 死 了 。|I was terribly nervous before the exam.|Antes del examen estaba nerviosísimo.
+G 然而|然而: however, in writing|然而: sin embargo, en la lengua escrita
+! 然而 (rán'ér) = 但是, more written. It opens the second sentence, and a comma may follow it.
+¡ 然而 (rán'ér) = 但是, más escrito. Abre la segunda oración, y puede llevar coma detrás.
+e 他 做 了 很 多 努力 ， 然而 没有 成功 。|He made a great effort; however, he didn't succeed.|Se esforzó mucho; sin embargo, no lo consiguió.
+e 天气 很 冷 ， 然而 大家 的 心 是 热 的 。|The weather was cold, yet everyone's heart was warm.|Hacía frío y, sin embargo, todos sentían calor en el corazón.
+e 生活 很 忙 。 然而 ， 我们 不 能 忘 了 家人 。|Life is busy. However, we mustn't forget our family.|La vida es ajetreada. Sin embargo, no debemos olvidar a la familia.
+f 大家 都 以为 他 会 赢 ， ____ 他 输 了 。|然而;因此;不仅|Everyone thought he would win; however, he lost.|Todos creían que ganaría; sin embargo, perdió.
+f 这 本 书 很 有名 ， ____ 我 觉得 一般 。|然而;甚至;首先|This book is famous, yet I find it ordinary.|Este libro es famoso; sin embargo, a mí me parece normal.
+o 他 很 有 钱 ， 然而 并 不 快乐 。|He is rich, yet he isn't happy.|Es rico y, sin embargo, no es feliz.
 T 一座桥|A bridge|Un puente
 - 我 家乡 有 一 座 老 桥 ， 大约 有 三 百 年 的 历史 。|In my home town there is an old bridge, about three hundred years old.|En mi pueblo hay un puente viejo, de unos trescientos años.
 - 小时候 ， 我 每 天 从 桥 上 走过 去 上学 。 桥 下 的 水 很 干净 ， 能 看见 鱼 。|As a child I crossed it every day on my way to school. The water below was so clean that you could see fish.|De niño lo cruzaba cada día para ir a la escuela. El agua era tan limpia que se veían peces.
@@ -321,6 +393,15 @@ e 这 双 鞋 我 穿 正好 。|These shoes fit me exactly.|Estos zapatos me qu
 f 他 肯定 听见 了 ， 他 是 ____ 不 回答 的 。|故意;正好;及时|He certainly heard it. He isn't answering on purpose.|Seguro que lo oyó. No contesta a propósito.
 f 你 来 得 ____ ， 我们 要 吃 饭 了 。|正好;故意;尤其|You've come at just the right time, we're about to eat.|Llegas justo a tiempo, vamos a comer.
 o 我 明天 正好 没有 课 。 / 明天 我 正好 没有 课 。|As it happens, I have no classes tomorrow.|Justo mañana no tengo clase.
+G 作为 …|作为: as, in the role of|作为: como, en calidad de
+! 作为 (zuòwéi) + role, then a sentence about what this person does or ought to do. The subject stands before it or after the comma: 作为老师，我应该 ….
+¡ 作为 (zuòwéi) + papel, y luego una oración sobre lo que hace o debe hacer esa persona. El sujeto va delante o tras la coma: 作为老师，我应该 ….
+e 作为 医生 ， 我 建议 您 多 休息 。|As a doctor I advise you to rest more.|Como médico, le aconsejo que descanse más.
+e 作为 朋友 ， 我 应该 帮 你 。|As a friend I ought to help you.|Como amigo, debo ayudarte.
+e 他 把 跑步 作为 一 种 习惯 。|He has made running a habit.|Ha hecho del correr una costumbre.
+f ____ 一 名 记者 ， 她 去 过 很 多 国家 。|作为;因为;为了|As a journalist she has been to many countries.|Como periodista, ha estado en muchos países.
+f ____ 父母 ， 我们 要 多 听听 孩子 的 想法 。|作为;为了;成为|As parents we should listen more to our children.|Como padres, debemos escuchar más a los hijos.
+o 作为 学生 你 应该 按时 上课 。 / 你 作为 学生 应该 按时 上课 。|As a student you should come to class on time.|Como estudiante, debes llegar a clase a tiempo.
 D 年轻的老板|A young boss|Una jefa joven
 A 听说 你 不 做 律师 了 ， 自己 开 了 一 家 咖啡 店 ？|I hear you're no longer a lawyer and have opened a café?|¿Es verdad que ya no eres abogada y abriste una cafetería?
 B 对 。 律师 的 工资 很 高 ， 可是 压力 太 大 ， 我 觉得 不 快乐 。|Yes. A lawyer's pay is high, but there was too much pressure and I wasn't happy.|Sí. Un abogado gana mucho, pero había demasiada presión y no era feliz.
@@ -358,6 +439,15 @@ e 她 的 作品 获得 了 很 多 奖 。|Her work has won many prizes.|Su obr
 f 由于 天气 的 原因 ， 航班 ____ 了 影响 。|受到;获得;引起 被|Because of the weather, flights were affected.|Los vuelos se vieron afectados por el tiempo.
 f 经过 努力 ， 他 终于 ____ 了 成功 。|获得;受到;批评|After much effort he finally succeeded.|Tras mucho esfuerzo, por fin tuvo éxito.
 o 这个 歌手 受到 很 多 年轻人 的 欢迎 。|This singer is popular with many young people.|Este cantante gusta a muchos jóvenes.
+G 赶紧，重新|赶紧: quickly; 重新: again, from the start|赶紧: enseguida; 重新: de nuevo
+! 赶紧 (gǎnjǐn) = at once, without losing time. 重新 (chóngxīn) = do it all over again, or begin afresh. 再次 (zàicì) = once more, formal. All stand before the verb.
+¡ 赶紧 (gǎnjǐn) = enseguida, sin perder tiempo. 重新 (chóngxīn) = hacerlo otra vez desde el principio. 再次 (zàicì) = una vez más, formal. Todos van antes del verbo.
+e 要 迟到 了 ， 赶紧 走 吧 ！|We're going to be late, let's hurry!|Vamos a llegar tarde, ¡venga, deprisa!
+e 这 张 表 写 错 了 ， 请 重新 写 一 张 。|This form is filled in wrong, please do a new one.|Este formulario está mal; rellene otro, por favor.
+e 再次 感谢 大家 的 帮助 。|Thank you all once again for your help.|Gracias a todos una vez más por su ayuda.
+f 我 忘 了 密码 ， 我 得 ____ 申请 一 个 。|重新;从来;几乎|I forgot my password and have to apply for a new one.|He olvidado la contraseña y tengo que pedir otra.
+f 下雨 了 ， ____ 把 衣服 收 进来 。|赶紧;重新;再次|It's raining, quickly bring in the washing.|Está lloviendo, recoge enseguida la ropa.
+o 我们 重新 认识 一下 吧 。|Let's get to know each other all over again.|Empecemos de nuevo a conocernos.
 T 奶奶学上网|Grandma goes online|La abuela aprende internet
 - 随着 手机 的 流行 ， 大家 买 东西 、 看病 、 坐 车 都 用 手机 。|As phones have become common, everyone uses them to shop, see a doctor and take the bus.|Con la popularidad del teléfono, todo el mundo lo usa para comprar, ir al médico y viajar.
 - 奶奶 今年 七 十 五 岁 ， 以前 连 短信 都 不 会 发 。|Grandma is seventy-five. She used to be unable even to send a text message.|Mi abuela tiene setenta y cinco años y antes no sabía ni mandar un mensaje.
@@ -395,6 +485,15 @@ e 今天 比 昨天 稍微 暖和 一些 。|Today is a little warmer than yeste
 f 你 能 ____ 说 慢 一点儿 吗 ？|稍微;往往;顺便|Could you speak a little more slowly?|¿Puedes hablar un poco más despacio?
 f 盐 稍微 多 了 ____ 。|一点儿;很;非常|There's a little too much salt.|Tiene un poco de sal de más.
 o 他 的 房间 比 我 的 稍微 大 一点儿 。|His room is a little bigger than mine.|Su habitación es un poco más grande que la mía.
+G … 就是了|… 就是了: just do it, that's all|… 就是了: y ya está
+! 就是了 (jiùshì le) at the end: that is all it takes, no need to worry or explain. Friendly in an offer, a little impatient in a complaint.
+¡ 就是了 (jiùshì le) al final: con eso basta, no hay que preocuparse ni explicar. Amable en un ofrecimiento, algo impaciente en una queja.
+e 你 放心 ， 我 去 就是了 。|Don't worry, I'll simply go.|Tranquilo, voy yo y ya está.
+e 不 喜欢 就 别 买 就是了 。|If you don't like it, just don't buy it.|Si no te gusta, no lo compres y ya está.
+e 有 什么 问题 ， 问 我 就是了 。|If you have a question, just ask me.|Si tienes alguna duda, me preguntas y listo.
+f 别 生气 ， 我 以后 早 点儿 回来 ____ 。|就是了;才 是;就 要|Don't be angry, I'll come home earlier, all right.|No te enfades, volveré más temprano y ya está.
+f 钱 不 够 ， 我 借 给 你 ____ 。|就是了;起来;的话|If you're short of money, I'll just lend you some.|Si no te llega el dinero, te lo presto y ya está.
+o 你 想 要 我 送 你 就是了 。|If you want it, I'll just give it to you.|Si lo quieres, te lo regalo y ya está.
 D 错过的约会|A missed date|Una cita perdida
 A 你 怎么 现在 才 来 ？ 我 等 了 你 一 个 小时 ！|Why have you only come now? I've been waiting for an hour!|¿Cómo llegas ahora? ¡Te esperé una hora!
 B 对不起 ， 航班 晚点 了 ， 手机 也 没 电 了 。|Sorry, my flight was delayed and my phone was flat.|Perdona, el vuelo se retrasó y el teléfono se quedó sin batería.
@@ -432,6 +531,15 @@ e 镜子 让 我 打 破 了 。|I broke the mirror.|Rompí el espejo.
 f 我 的 座位 ____ 人 坐 了 。|让;把;将|Someone has taken my seat.|Alguien ocupó mi asiento.
 f 袜子 叫 小狗 ____ 了 。|拿 走;拿;走 拿|The puppy ran off with the sock.|El perrito se llevó el calcetín.
 o 那 本 杂志 让 他 借 走 了 。|He borrowed that magazine.|Él se llevó prestada esa revista.
+G 也就是说|也就是说: that is to say|也就是说: es decir
+! 也就是说 (yě jiùshì shuō) or 就是说 says the same thing again more clearly, or draws the conclusion. 这就是说 refers to the whole sentence before.
+¡ 也就是说 (yě jiùshì shuō) o 就是说 repite lo mismo con más claridad o saca la conclusión. 这就是说 se refiere a toda la oración anterior.
+e 他 明天 出差 ， 也就是说 ， 会议 要 改 时间 。|He's away on business tomorrow, that is to say, the meeting has to be moved.|Mañana está de viaje, es decir, hay que cambiar la reunión.
+e 今天 三 十 号 ， 也就是说 ， 明天 是 最后 一 天 。|Today is the thirtieth, so tomorrow is the last day.|Hoy es día 30, es decir, mañana es el último día.
+e 门票 半价 ， 也就是说 ， 两 个 人 只 要 一 百 块 。|Tickets are half price, that is, only a hundred yuan for two.|La entrada está a mitad de precio, es decir, dos personas pagan solo cien yuanes.
+f 商店 九 点 关 门 ， ____ ， 我们 还 有 半 个 小时 。|也就是说;比如;虽然|The shop closes at nine, that is, we have half an hour left.|La tienda cierra a las nueve, es decir, nos queda media hora.
+f 她 是 我 妈妈 的 姐姐 ， 也就是说 ， 是 我 的 ____ 。|阿姨;奶奶;妹妹|She's my mother's elder sister, that is to say, my aunt.|Es la hermana mayor de mi madre, es decir, mi tía.
+o 也就是说 你 不 同意 。|That is to say, you don't agree.|Es decir, que no estás de acuerdo.
 T 热心的师傅|A kind driver|Un conductor amable
 - 去年 冬天 ， 我 第 一 次 去 首都 北京 。|Last winter I went to the capital, Beijing, for the first time.|El invierno pasado fui por primera vez a la capital, Pekín.
 - 下 了 火车 ， 我 忽然 发现 钱包 让 人 拿 走 了 。|When I got off the train, I suddenly found that someone had taken my wallet.|Al bajar del tren, descubrí de repente que alguien se había llevado mi cartera.
@@ -469,6 +577,15 @@ e 因为 生病 ， 他 不得不 放弃 比赛 。|Because of illness he was fo
 f 最后 一 班 车 走 了 ， 我们 ____ 打车 。|不得不;不 能;没有 不|The last bus had gone, so we were forced to take a taxi.|El último autobús se había ido y tuvimos que tomar un taxi.
 f 他 是 我 最 好 的 朋友 ， 他 的 生日 我 不 能 ____ 参加 。|不;没有;别|He's my best friend, I can't miss his birthday.|Es mi mejor amigo, no puedo faltar a su cumpleaños.
 o 我们 班 没有 人 不 喜欢 他 。|There is nobody in our class who doesn't like him.|En nuestra clase no hay nadie a quien no le caiga bien.
+G 一趟，一顿，一幅|趟, 顿, 幅, 袋: more measure words|趟, 顿, 幅, 袋: más clasificadores
+! 趟 (tàng) counts trips: 去了一趟北京. 顿 (dùn) counts meals and scoldings: 一顿饭. 幅 (fú) is for pictures: 一幅画. 袋 (dài) = bag of: 一袋米.
+¡ 趟 (tàng) cuenta viajes: 去了一趟北京. 顿 (dùn) cuenta comidas y regañinas: 一顿饭. 幅 (fú) es para cuadros: 一幅画. 袋 (dài) = bolsa de: 一袋米.
+e 下午 我 得 去 一 趟 银行 。|I have to go to the bank this afternoon.|Esta tarde tengo que ir al banco.
+e 我们 一起 吃 了 一 顿 饭 。|We had a meal together.|Comimos juntos.
+e 房间 里 挂 着 一 幅 画 。|There's a picture hanging in the room.|En la habitación hay un cuadro colgado.
+f 他 上 个 月 回 了 一 ____ 老家 。|趟;顿;幅|He made a trip home last month.|El mes pasado hizo un viaje a su pueblo.
+f 爸爸 批评 了 我 一 ____ 。|顿;趟;袋|Dad gave me a good telling-off.|Papá me echó una buena regañina.
+o 请 你 来 一 趟 办公室 。|Please come to the office.|Ven un momento a la oficina, por favor.
 D 作文题目|The essay|La redacción
 A 你 的 作文 写 完 了 吗 ？ 明天 就 要 交 了 。|Have you finished your essay? It has to be handed in tomorrow.|¿Terminaste la redacción? Hay que entregarla mañana.
 B 还 没 开始 呢 ！ 对 我 来说 ， 写 作文 比 考试 还 难 。|I haven't even started! For me, writing essays is harder than exams.|¡Ni la he empezado! Para mí, escribir es más difícil que un examen.
@@ -506,6 +623,15 @@ e 经理 批评 我 工作 太 粗心 。|The manager criticised me for being ca
 f 我们 都 选 小李 ____ 班长 。|当;使;被|We all chose Xiao Li as class leader.|Todos elegimos a Xiao Li como delegada.
 f 妈妈 ____ 我 乱 花 钱 。|批评;表扬;把|Mum criticised me for wasting money.|Mamá me regañó por gastar dinero sin sentido.
 o 我 感谢 他 帮助 过 我 。|I thank him for having helped me.|Le agradezco que me haya ayudado.
+G 任何|任何: any, every … whatever|任何: cualquier, ningún
+! 任何 (rènhé) + noun: without exception. 都 or 也 follows: 任何人都可以. With a negative it means none at all: 没有任何问题.
+¡ 任何 (rènhé) + nombre: sin excepción. Le sigue 都 o 也: 任何人都可以. Con una negación significa ninguno en absoluto: 没有任何问题.
+e 任何 人 都 有 缺点 。|Everybody has faults.|Cualquier persona tiene defectos.
+e 我 没有 任何 意见 。|I have no objection whatsoever.|No tengo ninguna objeción.
+e 有 任何 问题 ， 请 给 我 打电话 。|If you have any question, please call me.|Para cualquier duda, llámeme.
+f 在 这里 ， ____ 人 都 不 能 抽烟 。|任何;一下;一点儿|Nobody may smoke here.|Aquí no puede fumar nadie.
+f 医生 说 他 没有 ____ 问题 。|任何;所有;全部|The doctor says there is nothing at all wrong with him.|El médico dice que no tiene ningún problema.
+o 你 任何 时候 都 可以 来 找 我 。 / 任何 时候 你 都 可以 来 找 我 。|You can come to me at any time.|Puedes venir a verme en cualquier momento.
 T 兄弟俩|Two brothers|Dos hermanos
 - 哥哥 和 弟弟 只 差 两 岁 ， 性格 却 完全 相反 。|The two brothers are only two years apart, and yet they are complete opposites.|Los dos hermanos se llevan solo dos años y, sin embargo, son completamente opuestos.
 - 哥哥 既 安静 又 细心 ， 老师 经常 表扬 他 学习 认真 。|The older one is quiet and careful, and teachers often praised him for studying hard.|El mayor es tranquilo y cuidadoso; los profesores lo elogiaban por estudiar en serio.
@@ -543,6 +669,15 @@ e 到底 发生 了 什么 事 ？|What on earth has happened?|¿Pero qué ha pa
 f 你 ____ 什么 时候 能 完成 ？|到底;竟然;恐怕|When exactly can you finish?|¿Cuándo vas a terminar de una vez?
 f 他 到底 ____ ？|同意 不 同意;同意 吗;很 同意|Does he agree or not?|¿Está de acuerdo o no?
 o 你 究竟 有 没有 听见 我 说 的 话 ？|Did you hear what I said or not?|¿Oíste lo que dije o no?
+G 三点五，零点二|Decimals: 点|Los decimales: 点
+! The point of a decimal is read 点 (diǎn), and the figures after it one by one: 3.14 = 三点一四. Zero is 零: 0.5 = 零点五.
+¡ La coma decimal se lee 点 (diǎn), y las cifras de detrás, una por una: 3,14 = 三点一四. El cero es 零: 0,5 = 零点五.
+e 我 家 离 公司 三 点 八 公里 。|My home is 3.8 kilometres from the office.|Mi casa está a 3,8 kilómetros de la oficina.
+e 这 个 箱子 重 二 十 点 五 公斤 。|This suitcase weighs 20.5 kilos.|Esta maleta pesa 20,5 kilos.
+e 我 只 差 零 点 五 分 。|I'm only 0.5 points short.|Me faltan solo 0,5 puntos.
+f 这 条 鱼 重 两 ____ 三 公斤 。|点;分;个|This fish weighs 2.3 kilos.|Este pez pesa 2,3 kilos.
+f 零 点 五 就 是 ____ 。|一半;两 个;五 个|0.5 is a half.|0,5 es la mitad.
+o 这 条 路 长 六 点 五 公里 。|This road is 6.5 kilometres long.|Esta carretera mide 6,5 kilómetros.
 D 停车场的麻烦|Trouble in the car park|Problemas en el aparcamiento
 A 您好 ， 我 的 车 不见 了 ！ 我 就 停 在 这儿 的 。|Hello, my car is gone! I'm sure I parked it here.|Hola, ¡mi coche no está! Estoy seguro de que lo aparqué aquí.
 B 您 先 别 着急 。 您 到底 停 在 几 层 ？|Don't panic. Which floor exactly did you park on?|Tranquilo. ¿En qué planta aparcó exactamente?

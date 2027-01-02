@@ -604,6 +604,74 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "第一，第二",
+      "第: first, second, third",
+      "第: primero, segundo, tercero"
+     ],
+     "text": [
+      "Put 第 (dì) before a number and it says which one in order: 第 一 first, 第 三 个 the third one. To ask, use 第 几 (dì jǐ).",
+      "Pon 第 (dì) delante de un número y dice el orden: 第 一 primero, 第 三 个 el tercero. Para preguntar, usa 第 几 (dì jǐ)."
+     ],
+     "ex": [
+      {
+       "s": "我 是 第 一 ！",
+       "m": [
+        "I'm first!",
+        "¡Soy el primero!"
+       ]
+      },
+      {
+       "s": "她 是 第 三 个 。",
+       "m": [
+        "She's the third one.",
+        "Ella es la tercera."
+       ]
+      },
+      {
+       "s": "你 是 第 几 个 ？",
+       "m": [
+        "Which number are you?",
+        "¿Qué número eres?"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这 是 我 ____ 一 个 孩子 。",
+       "opts": [
+        "第",
+        "几",
+        "两"
+       ],
+       "m": [
+        "This is my first child.",
+        "Este es mi primer hijo."
+       ]
+      },
+      {
+       "s": "他 是 第 ____ 个 ？",
+       "opts": [
+        "几",
+        "哪",
+        "多少"
+       ],
+       "m": [
+        "Which number is he?",
+        "¿Qué número es él?"
+       ]
+      }
+     ],
+     "order": {
+      "s": "你 是 第 二 个 。",
+      "m": [
+       "You are the second one.",
+       "Tú eres el segundo."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -1009,6 +1077,142 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "My younger sister has got up.",
        "Mi hermana menor ya se levantó."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "去不去？是不是？",
+      "Yes or no: the verb twice",
+      "Sí o no: el verbo dos veces"
+     ],
+     "text": [
+      "Say the verb, 不 (bù) and the verb again, and you have a yes-or-no question without 吗: 你 去 不 去 ？ With 有, use 没有: 你 有 没有 时间 ？",
+      "Di el verbo, 不 (bù) y otra vez el verbo, y ya tienes una pregunta de sí o no sin 吗: 你 去 不 去 ？ Con 有 se usa 没有: 你 有 没有 时间 ？"
+     ],
+     "ex": [
+      {
+       "s": "他 是 不 是 你 哥哥 ？",
+       "m": [
+        "Is he your elder brother?",
+        "¿Es él tu hermano mayor?"
+       ]
+      },
+      {
+       "s": "你 明天 来 不 来 ？",
+       "m": [
+        "Are you coming tomorrow or not?",
+        "¿Vienes mañana o no?"
+       ]
+      },
+      {
+       "s": "你 有 没有 时间 ？",
+       "m": [
+        "Do you have time?",
+        "¿Tienes tiempo?"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "你 明天 去 ____ 去 ？",
+       "opts": [
+        "不",
+        "吗",
+        "了"
+       ],
+       "m": [
+        "Are you going tomorrow?",
+        "¿Vas mañana?"
+       ]
+      },
+      {
+       "s": "你 有 ____ 孩子 ？",
+       "opts": [
+        "没有",
+        "不",
+        "吗"
+       ],
+       "m": [
+        "Do you have children?",
+        "¿Tienes hijos?"
+       ]
+      }
+     ],
+     "order": {
+      "s": "她 是 不 是 你 朋友 ？",
+      "m": [
+       "Is she your friend?",
+       "¿Es ella tu amiga?"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "也，都",
+      "也: too, 都: all",
+      "也: también, 都: todos"
+     ],
+     "text": [
+      "也 (yě) = also and 都 (dōu) = all stand after the person and before the verb: 我 也 去. 都 comes after the people it counts: 我们 都 去. Together: 也 都.",
+      "也 (yě) = también y 都 (dōu) = todos van después de la persona y antes del verbo: 我 也 去. 都 va detrás de las personas que cuenta: 我们 都 去. Juntos: 也 都."
+     ],
+     "ex": [
+      {
+       "s": "我 也 有 时间 。",
+       "m": [
+        "I have time too.",
+        "Yo también tengo tiempo."
+       ]
+      },
+      {
+       "s": "我们 都 在 家 。",
+       "m": [
+        "We're all at home.",
+        "Estamos todos en casa."
+       ]
+      },
+      {
+       "s": "爸爸 妈妈 都 起床 了 。",
+       "m": [
+        "Dad and Mum are both up.",
+        "Papá y mamá ya se han levantado los dos."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "我 有 一 个 妹妹 ， 他 ____ 有 一 个 妹妹 。",
+       "opts": [
+        "也",
+        "都",
+        "和"
+       ],
+       "m": [
+        "I have a younger sister and he has one too.",
+        "Yo tengo una hermana menor y él también."
+       ]
+      },
+      {
+       "s": "我们 三 个 人 ____ 是 朋友 。",
+       "opts": [
+        "都",
+        "和",
+        "吗"
+       ],
+       "m": [
+        "The three of us are all friends.",
+        "Los tres somos amigos."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他们 也 都 来 了 。",
+      "m": [
+       "They all came too.",
+       "Ellos también vinieron todos."
       ],
       "also": []
      }
@@ -2674,6 +2878,142 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "请，让",
+      "请, 让: to ask or let someone do something",
+      "请, 让: pedir o dejar que alguien haga algo"
+     ],
+     "text": [
+      "让 (ràng) + person + verb = let, have or tell somebody do something. 请 (qǐng) + person + verb = invite or ask politely. 不 and 没 come before 让.",
+      "让 (ràng) + persona + verbo = dejar, hacer o decir que alguien haga algo. 请 (qǐng) + persona + verbo = invitar o pedir con cortesía. 不 y 没 van antes de 让."
+     ],
+     "ex": [
+      {
+       "s": "妈妈 让 我 买 水果 。",
+       "m": [
+        "Mum told me to buy fruit.",
+        "Mamá me dijo que comprara fruta."
+       ]
+      },
+      {
+       "s": "我 请 你 吃 饭 。",
+       "m": [
+        "I'll treat you to a meal.",
+        "Te invito a comer."
+       ]
+      },
+      {
+       "s": "爸爸 不 让 我 玩 手机 。",
+       "m": [
+        "Dad doesn't let me play on my phone.",
+        "Papá no me deja jugar con el móvil."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "老师 ____ 我们 读 书 。",
+       "opts": [
+        "让",
+        "比",
+        "从"
+       ],
+       "m": [
+        "The teacher has us read.",
+        "El profesor nos hace leer."
+       ]
+      },
+      {
+       "s": "我 想 ____ 你 看 电影 。",
+       "opts": [
+        "请",
+        "去",
+        "从"
+       ],
+       "m": [
+        "I'd like to invite you to the cinema.",
+        "Quiero invitarte al cine."
+       ]
+      }
+     ],
+     "order": {
+      "s": "医生 让 他 多 喝 水 。",
+      "m": [
+       "The doctor told him to drink more water.",
+       "El médico le dijo que bebiera más agua."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "一 … 就 …",
+      "一 … 就 …: as soon as",
+      "一 … 就 …: en cuanto"
+     ],
+     "text": [
+      "一 (yī) before the first verb, 就 (jiù) before the second: the second thing follows at once. The person comes before 一 and before 就: 他 一 来 ， 我 就 走.",
+      "一 (yī) antes del primer verbo, 就 (jiù) antes del segundo: lo segundo ocurre enseguida. La persona va antes de 一 y antes de 就: 他 一 来 ， 我 就 走."
+     ],
+     "ex": [
+      {
+       "s": "我 一 下课 就 回 家 。",
+       "m": [
+        "I go home as soon as class is over.",
+        "Me voy a casa en cuanto acaba la clase."
+       ]
+      },
+      {
+       "s": "她 一 看见 我 就 笑 了 。",
+       "m": [
+        "She smiled as soon as she saw me.",
+        "En cuanto me vio, sonrió."
+       ]
+      },
+      {
+       "s": "天气 一 冷 ， 他 就 生病 。",
+       "m": [
+        "He falls ill as soon as it gets cold.",
+        "En cuanto hace frío, se pone enfermo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 一 起床 ____ 喝 水 。",
+       "opts": [
+        "就",
+        "还",
+        "也"
+       ],
+       "m": [
+        "He drinks water as soon as he gets up.",
+        "Bebe agua en cuanto se levanta."
+       ]
+      },
+      {
+       "s": "我 ____ 到 北京 就 给 你 打电话 。",
+       "opts": [
+        "一",
+        "就",
+        "从"
+       ],
+       "m": [
+        "I'll call you as soon as I get to Beijing.",
+        "Te llamo en cuanto llegue a Pekín."
+       ]
+      }
+     ],
+     "order": {
+      "s": "孩子 一 回 家 就 看 电视 。",
+      "m": [
+       "The child watches TV as soon as he gets home.",
+       "El niño ve la tele en cuanto llega a casa."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -3148,6 +3488,76 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": [
        "酒店 离 车站 很 近 。"
+      ]
+     }
+    },
+    {
+     "title": [
+      "面包、牛奶什么的",
+      "什么的: and things like that",
+      "什么的: y cosas así"
+     ],
+     "text": [
+      "In speech 什么的 (shénme de) closes a list: things of that kind. Join the examples with a pause or 、.",
+      "Al hablar, 什么的 (shénme de) cierra una lista: y cosas por el estilo. Une los ejemplos con una pausa o con 、."
+     ],
+     "ex": [
+      {
+       "s": "我 去 超市 买 了 面包 、 牛奶 什么的 。",
+       "m": [
+        "I went to the supermarket and bought bread, milk and so on.",
+        "Fui al súper y compré pan, leche y cosas así."
+       ]
+      },
+      {
+       "s": "他 喜欢 唱 歌 、 看 电影 什么的 。",
+       "m": [
+        "He likes singing, films and things like that.",
+        "Le gusta cantar, ver películas y cosas así."
+       ]
+      },
+      {
+       "s": "桌子 上 有 书 、 本子 什么的 。",
+       "m": [
+        "There are books, notebooks and so on on the table.",
+        "En la mesa hay libros, cuadernos y cosas así."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "我 想 买 几 件 衣服 、 裤子 ____ 。",
+       "opts": [
+        "什么的",
+        "什么",
+        "有的"
+       ],
+       "m": [
+        "I want to buy some clothes, trousers and so on.",
+        "Quiero comprar ropa, pantalones y cosas así."
+       ]
+      },
+      {
+       "s": "早饭 我们 吃 鸡蛋 、 包子 ____ 。",
+       "opts": [
+        "什么的",
+        "有的",
+        "多少"
+       ],
+       "m": [
+        "For breakfast we eat eggs, buns and things like that.",
+        "En el desayuno comemos huevos, bollos y cosas así."
+       ]
+      }
+     ],
+     "order": {
+      "s": "桌子 上 有 苹果 、 面包 什么的 。",
+      "m": [
+       "There are apples, bread and so on on the table.",
+       "En la mesa hay manzanas, pan y cosas así."
+      ],
+      "also": [
+       "桌子 上 有 面包 、 苹果 什么的 。"
       ]
      }
     }
@@ -4576,6 +4986,74 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "帮我的忙，游了一会儿泳",
+      "Verbs that split in two",
+      "Verbos que se parten en dos"
+     ],
+     "text": [
+      "Verbs such as 帮忙, 游泳, 唱歌, 睡觉, 上课 are verb + thing. 了, 过, a time or a person goes in the middle: 帮 我 的 忙, 唱 了 一会儿 歌.",
+      "Verbos como 帮忙, 游泳, 唱歌, 睡觉, 上课 son verbo + cosa. 了, 过, un tiempo o una persona van en medio: 帮 我 的 忙, 唱 了 一会儿 歌."
+     ],
+     "ex": [
+      {
+       "s": "你 能 帮 我 一 个 忙 吗 ？",
+       "m": [
+        "Can you do me a favour?",
+        "¿Me puedes hacer un favor?"
+       ]
+      },
+      {
+       "s": "我们 游 了 一 个 小时 泳 。",
+       "m": [
+        "We swam for an hour.",
+        "Nadamos una hora."
+       ]
+      },
+      {
+       "s": "昨天 我 只 睡 了 五 个 小时 觉 。",
+       "m": [
+        "Yesterday I slept only five hours.",
+        "Ayer dormí solo cinco horas."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "昨天 他 帮 了 我 一 个 大 ____ 。",
+       "opts": [
+        "忙",
+        "帮忙",
+        "帮"
+       ],
+       "m": [
+        "He did me a big favour yesterday.",
+        "Ayer me hizo un gran favor."
+       ]
+      },
+      {
+       "s": "他们 唱 了 一会儿 ____ 。",
+       "opts": [
+        "歌",
+        "唱歌",
+        "唱"
+       ],
+       "m": [
+        "They sang for a while.",
+        "Cantaron un rato."
+       ]
+      }
+     ],
+     "order": {
+      "s": "谢谢 你 帮 了 我 的 忙 。",
+      "m": [
+       "Thank you for helping me.",
+       "Gracias por ayudarme."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -5520,6 +5998,76 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "刚，刚才",
+      "刚, 刚刚: just; 刚才: a moment ago",
+      "刚, 刚刚: acabar de; 刚才: hace un momento"
+     ],
+     "text": [
+      "刚 (gāng) or 刚刚 before the verb: it happened only just now: 我刚到. 刚才 (gāngcái) is a time word like 昨天 and can begin the sentence: 刚才你去哪儿了？ Only 刚 can be used with a length of time: 刚来两天.",
+      "刚 (gāng) o 刚刚 antes del verbo: acaba de ocurrir: 我刚到. 刚才 (gāngcái) es una palabra de tiempo como 昨天 y puede abrir la oración: 刚才你去哪儿了？ Solo 刚 puede ir con una duración: 刚来两天."
+     ],
+     "ex": [
+      {
+       "s": "我 刚 下班 ， 还 没 吃 饭 。",
+       "m": [
+        "I've just finished work and haven't eaten yet.",
+        "Acabo de salir del trabajo y aún no he comido."
+       ]
+      },
+      {
+       "s": "刚才 有人 找 你 。",
+       "m": [
+        "Somebody was looking for you a moment ago.",
+        "Hace un momento te buscaba alguien."
+       ]
+      },
+      {
+       "s": "电影 刚刚 开始 。",
+       "m": [
+        "The film has only just begun.",
+        "La película acaba de empezar."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 ____ 来 两 天 ， 谁 都 不 认识 。",
+       "opts": [
+        "刚",
+        "刚才",
+        "一直"
+       ],
+       "m": [
+        "He only came two days ago and doesn't know anybody.",
+        "Lleva aquí solo dos días y no conoce a nadie."
+       ]
+      },
+      {
+       "s": "____ 的 电话 是 谁 打 来 的 ？",
+       "opts": [
+        "刚才",
+        "刚",
+        "已经"
+       ],
+       "m": [
+        "Who was that on the phone just now?",
+        "¿Quién ha llamado hace un momento?"
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 刚才 在 楼 下 看见 他 了 。",
+      "m": [
+       "I saw him downstairs a moment ago.",
+       "Lo he visto abajo hace un momento."
+      ],
+      "also": [
+       "刚才 我 在 楼 下 看见 他 了 。"
+      ]
+     }
     }
    ],
    "talks": [
@@ -5991,6 +6539,74 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "I can understand what he says.",
        "Entiendo lo que dice."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "关于 …",
+      "关于: about",
+      "关于: sobre"
+     ],
+     "text": [
+      "关于 (guānyú) names what something is about. It comes at the start of the sentence, or with 的 before a noun: 关于中国的书 = a book about China.",
+      "关于 (guānyú) dice de qué trata algo. Va al comienzo de la oración, o con 的 delante de un nombre: 关于中国的书 = un libro sobre China."
+     ],
+     "ex": [
+      {
+       "s": "我 在 看 一 本 关于 中国 历史 的 书 。",
+       "m": [
+        "I'm reading a book about Chinese history.",
+        "Estoy leyendo un libro sobre la historia de China."
+       ]
+      },
+      {
+       "s": "关于 这 个 问题 ， 我们 明天 再 说 。",
+       "m": [
+        "As for this question, let's talk tomorrow.",
+        "Sobre esta cuestión hablamos mañana."
+       ]
+      },
+      {
+       "s": "他 讲 了 一 个 关于 熊猫 的 故事 。",
+       "m": [
+        "He told a story about a panda.",
+        "Contó un cuento sobre un panda."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这 是 一 个 ____ 动物 的 节目 。",
+       "opts": [
+        "关于",
+        "为了",
+        "除了"
+       ],
+       "m": [
+        "This is a programme about animals.",
+        "Es un programa sobre animales."
+       ]
+      },
+      {
+       "s": "____ 考试 时间 ， 请 看 网站 。",
+       "opts": [
+        "关于",
+        "因为",
+        "如果"
+       ],
+       "m": [
+        "About the time of the exam, please see the website.",
+        "Sobre la hora del examen, consulten la página web."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 想 听 关于 你 家 的 故事 。",
+      "m": [
+       "I want to hear stories about your family.",
+       "Quiero oír historias sobre tu familia."
       ],
       "also": []
      }
@@ -6468,6 +7084,76 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "对 … 来说",
+      "对 … 来说, 一般来说: for …; generally",
+      "对 … 来说, 一般来说: para …; por lo general"
+     ],
+     "text": [
+      "对 (duì) + person + 来说 (láishuō): from that person's point of view. 一般来说 (yìbān lái shuō) = generally speaking, at the start of the sentence.",
+      "对 (duì) + persona + 来说 (láishuō): desde el punto de vista de esa persona. 一般来说 (yìbān lái shuō) = por lo general, al comienzo de la oración."
+     ],
+     "ex": [
+      {
+       "s": "对 我 来说 ， 汉字 最 难 。",
+       "m": [
+        "For me, characters are the hardest.",
+        "Para mí, los caracteres son lo más difícil."
+       ]
+      },
+      {
+       "s": "一般来说 ， 我 七 点 下班 。",
+       "m": [
+        "Generally I finish work at seven.",
+        "Por lo general salgo del trabajo a las siete."
+       ]
+      },
+      {
+       "s": "这 件 事 对 他 来说 很 重要 。",
+       "m": [
+        "This is very important to him.",
+        "Esto es muy importante para él."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "对 孩子 ____ ， 玩 也 是 学习 。",
+       "opts": [
+        "来说",
+        "开始",
+        "以后"
+       ],
+       "m": [
+        "For children, playing is learning too.",
+        "Para los niños, jugar también es aprender."
+       ]
+      },
+      {
+       "s": "____ ， 夏天 的 水果 比较 便宜 。",
+       "opts": [
+        "一般来说",
+        "一共",
+        "一边"
+       ],
+       "m": [
+        "Generally, fruit is cheaper in summer.",
+        "Por lo general, la fruta es más barata en verano."
+       ]
+      }
+     ],
+     "order": {
+      "s": "对 老人 来说 健康 最 重要 。",
+      "m": [
+       "For old people, health matters most.",
+       "Para los mayores, la salud es lo más importante."
+      ],
+      "also": [
+       "健康 对 老人 来说 最 重要 。"
+      ]
+     }
     }
    ],
    "talks": [
@@ -6942,6 +7628,76 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "从 … 起",
+      "从 … 起, 从 … 开始: from … on",
+      "从 … 起, 从 … 开始: a partir de"
+     ],
+     "text": [
+      "从 (cóng) + time + 起 (qǐ) or 开始 (kāishǐ): the point from which something is true. 从今天起 = from today on.",
+      "从 (cóng) + tiempo + 起 (qǐ) o 开始 (kāishǐ): el momento desde el que algo vale. 从今天起 = a partir de hoy."
+     ],
+     "ex": [
+      {
+       "s": "从 今天 起 ， 我 每 天 跑步 。",
+       "m": [
+        "From today on I'm going to run every day.",
+        "A partir de hoy voy a correr todos los días."
+       ]
+      },
+      {
+       "s": "从 下 个 月 开始 ， 图书馆 晚上 也 开 。",
+       "m": [
+        "From next month the library will be open in the evening too.",
+        "A partir del mes que viene la biblioteca abre también por la noche."
+       ]
+      },
+      {
+       "s": "从 三 年级 起 ， 我们 有 英语 课 。",
+       "m": [
+        "From third grade on we have English lessons.",
+        "Desde tercero tenemos clase de inglés."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "从 明天 ____ ， 我 不 喝 咖啡 了 。",
+       "opts": [
+        "起",
+        "到",
+        "后"
+       ],
+       "m": [
+        "From tomorrow on I won't drink coffee any more.",
+        "A partir de mañana ya no bebo café."
+       ]
+      },
+      {
+       "s": "____ 八 月 开始 ， 票 更 贵 了 。",
+       "opts": [
+        "从",
+        "到",
+        "离"
+       ],
+       "m": [
+        "Since August tickets have been more expensive.",
+        "Desde agosto las entradas son más caras."
+       ]
+      }
+     ],
+     "order": {
+      "s": "从 现在 起 我们 说 中文 。",
+      "m": [
+       "From now on we speak Chinese.",
+       "A partir de ahora hablamos chino."
+      ],
+      "also": [
+       "我们 从 现在 起 说 中文 。"
+      ]
+     }
     }
    ],
    "talks": [
@@ -7410,6 +8166,74 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "个个，张张，天天",
+      "个个, 张张, 天天: every single one",
+      "个个, 张张, 天天: todos y cada uno"
+     ],
+     "text": [
+      "Say a measure word twice and it means every one: 个个 (gègè) every person or thing, 张张 every sheet, 天天 (tiāntiān) every day. 都 often follows.",
+      "Un clasificador repetido significa todos y cada uno: 个个 (gègè) cada persona o cosa, 张张 cada hoja, 天天 (tiāntiān) cada día. A menudo le sigue 都."
+     ],
+     "ex": [
+      {
+       "s": "他 的 孩子 个个 都 很 高 。",
+       "m": [
+        "His children are all tall, every one of them.",
+        "Sus hijos son todos altos, uno por uno."
+       ]
+      },
+      {
+       "s": "爷爷 天天 去 公园 。",
+       "m": [
+        "Grandpa goes to the park every day.",
+        "El abuelo va al parque todos los días."
+       ]
+      },
+      {
+       "s": "这些 照片 张张 都 漂亮 。",
+       "m": [
+        "Every one of these photos is beautiful.",
+        "Estas fotos son bonitas todas y cada una."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "班 里 的 学生 ____ 都 努力 。",
+       "opts": [
+        "个个",
+        "一 个",
+        "几 个"
+       ],
+       "m": [
+        "Every student in the class works hard.",
+        "Todos y cada uno de los alumnos se esfuerzan."
+       ]
+      },
+      {
+       "s": "你 怎么 ____ 迟到 ？",
+       "opts": [
+        "天天",
+        "一 天",
+        "两 天"
+       ],
+       "m": [
+        "How come you're late every single day?",
+        "¿Cómo es que llegas tarde todos los días?"
+       ]
+      }
+     ],
+     "order": {
+      "s": "她 天天 都 在 图书馆 学习 。",
+      "m": [
+       "She studies in the library every day.",
+       "Estudia en la biblioteca todos los días."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -7875,6 +8699,78 @@ export const TEACH: Record<string, Stage[]> = {
        "Este gerente es bueno con sus compañeros."
       ],
       "also": []
+     }
+    },
+    {
+     "title": [
+      "根据 … ，看来 …",
+      "根据: according to; 看来: it seems",
+      "根据: según; 看来: parece que"
+     ],
+     "text": [
+      "根据 (gēnjù) + source: on the basis of: 根据天气预报. 看来 (kànlái) = it looks as if: a conclusion drawn from what one sees, at the start of the sentence or after the topic.",
+      "根据 (gēnjù) + fuente: según, a partir de: 根据天气预报. 看来 (kànlái) = parece que: una conclusión sacada de lo que se ve, al comienzo de la oración o tras el tema."
+     ],
+     "ex": [
+      {
+       "s": "根据 学校 的 要求 ， 我们 要 穿 校服 。",
+       "m": [
+        "According to the school's rules, we have to wear a uniform.",
+        "Según las normas de la escuela, tenemos que llevar uniforme."
+       ]
+      },
+      {
+       "s": "天 这么 阴 ， 看来 要 下雨 了 。",
+       "m": [
+        "The sky is so grey, it looks like rain.",
+        "El cielo está muy gris, parece que va a llover."
+       ]
+      },
+      {
+       "s": "灯 没 开 ， 看来 他 不 在 家 。",
+       "m": [
+        "The light isn't on, so it seems he's not at home.",
+        "La luz está apagada; parece que no está en casa."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ 他 的 介绍 ， 我 找 到 了 那 家 店 。",
+       "opts": [
+        "根据",
+        "看来",
+        "关于"
+       ],
+       "m": [
+        "Following his description, I found the shop.",
+        "Siguiendo sus indicaciones, encontré la tienda."
+       ]
+      },
+      {
+       "s": "他 没 接 电话 ， ____ 还 在 开会 。",
+       "opts": [
+        "看来",
+        "根据",
+        "关于"
+       ],
+       "m": [
+        "He isn't answering; it seems he's still in the meeting.",
+        "No contesta; parece que sigue en la reunión."
+       ]
+      }
+     ],
+     "order": {
+      "s": "看来 今天 他 不 来 了 。",
+      "m": [
+       "It seems he isn't coming today.",
+       "Parece que hoy ya no viene."
+      ],
+      "also": [
+       "看来 他 今天 不 来 了 。",
+       "今天 看来 他 不 来 了 。",
+       "他 今天 看来 不 来 了 。"
+      ]
      }
     }
    ],
@@ -8352,6 +9248,74 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "到处，别的",
+      "到处: everywhere; 别的, 其他: other",
+      "到处: por todas partes; 别的, 其他: otro"
+     ],
+     "text": [
+      "到处 (dàochù) = everywhere, before the verb, often with 都 or 是: 到处都是人. 别的 (biéde) and 其他 (qítā) = other, others: 还要别的吗？ 其他 is a little more formal and can take a number: 其他两个.",
+      "到处 (dàochù) = por todas partes, antes del verbo, a menudo con 都 o 是: 到处都是人. 别的 (biéde) y 其他 (qítā) = otro, otros: 还要别的吗？ 其他 es algo más formal y admite un número: 其他两个."
+     ],
+     "ex": [
+      {
+       "s": "周末 公园 里 到处 都 是 人 。",
+       "m": [
+        "At the weekend there are people everywhere in the park.",
+        "El fin de semana hay gente por todo el parque."
+       ]
+      },
+      {
+       "s": "您 还 要 别的 吗 ？",
+       "m": [
+        "Would you like anything else?",
+        "¿Desea algo más?"
+       ]
+      },
+      {
+       "s": "只有 我 会 做饭 ， 其他 人 都 不 会 。",
+       "m": [
+        "Only I can cook, the others can't.",
+        "Solo yo sé cocinar, los demás no."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "我 ____ 找 你 ， 你 在 哪儿 ？",
+       "opts": [
+        "到处",
+        "其他",
+        "别的"
+       ],
+       "m": [
+        "I've been looking for you everywhere, where are you?",
+        "Te he buscado por todas partes, ¿dónde estás?"
+       ]
+      },
+      {
+       "s": "这 件 太 大 了 ， 有 ____ 吗 ？",
+       "opts": [
+        "别的",
+        "到处",
+        "别人"
+       ],
+       "m": [
+        "This one is too big, do you have another?",
+        "Esta es demasiado grande, ¿tiene otra?"
+       ]
+      }
+     ],
+     "order": {
+      "s": "城市 里 到处 都 是 自行车 。",
+      "m": [
+       "There are bicycles everywhere in the city.",
+       "Hay bicicletas por toda la ciudad."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -8825,6 +9789,76 @@ export const TEACH: Record<string, Stage[]> = {
        "Lee la frase dos veces, por favor."
       ],
       "also": []
+     }
+    },
+    {
+     "title": [
+      "不一会儿，不久",
+      "不一会儿, 不久: a little later",
+      "不一会儿, 不久: al poco rato"
+     ],
+     "text": [
+      "不一会儿 (bù yíhuìr) = within minutes. 不久 (bùjiǔ) = before long, days or months: 来中国不久. Both stand before the second part, which often has 就.",
+      "不一会儿 (bù yíhuìr) = en unos minutos. 不久 (bùjiǔ) = al poco tiempo, días o meses: 来中国不久. Ambos van antes de la segunda parte, que suele llevar 就."
+     ],
+     "ex": [
+      {
+       "s": "不 一会儿 ， 菜 就 做 好 了 。",
+       "m": [
+        "In no time the food was ready.",
+        "En un momento la comida estuvo lista."
+       ]
+      },
+      {
+       "s": "他 来 中国 不久 就 会 说 中文 了 。",
+       "m": [
+        "He could speak Chinese not long after coming to China.",
+        "Al poco tiempo de llegar a China ya hablaba chino."
+       ]
+      },
+      {
+       "s": "孩子 哭 了 ， 不 一会儿 又 笑 了 。",
+       "m": [
+        "The child cried, and a moment later laughed again.",
+        "El niño lloró y al poco rato volvió a reír."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "雨 很 大 ， 可是 ____ 就 小 了 。",
+       "opts": [
+        "不 一会儿",
+        "一直",
+        "已经"
+       ],
+       "m": [
+        "It rained hard, but a little later it eased off.",
+        "Llovía mucho, pero al poco rato amainó."
+       ]
+      },
+      {
+       "s": "结婚 ____ ， 他们 就 搬家 了 。",
+       "opts": [
+        "不久",
+        "多 久",
+        "一直"
+       ],
+       "m": [
+        "Not long after the wedding they moved.",
+        "Al poco de casarse, se mudaron."
+       ]
+      }
+     ],
+     "order": {
+      "s": "不 一会儿 客人 就 到 了 。",
+      "m": [
+       "A little later the guests arrived.",
+       "Al poco rato llegaron los invitados."
+      ],
+      "also": [
+       "客人 不 一会儿 就 到 了 。"
+      ]
      }
     }
    ],
@@ -9710,6 +10744,74 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "仅仅",
+      "仅, 仅仅: only, merely",
+      "仅, 仅仅: solo, únicamente"
+     ],
+     "text": [
+      "仅 (jǐn) and 仅仅 (jǐnjǐn) = 只, a bit more formal. They stress how little it is and often stand before a number: 仅仅用了三天. 不仅仅 = not only.",
+      "仅 (jǐn) y 仅仅 (jǐnjǐn) = 只, algo más formal. Subrayan lo poco que es y suelen ir ante un número: 仅仅用了三天. 不仅仅 = no solo."
+     ],
+     "ex": [
+      {
+       "s": "他 仅仅 用 了 三 天 就 完成 了 。",
+       "m": [
+        "He finished in only three days.",
+        "Lo terminó en solo tres días."
+       ]
+      },
+      {
+       "s": "这 仅仅 是 开始 。",
+       "m": [
+        "This is only the beginning.",
+        "Esto es solo el principio."
+       ]
+      },
+      {
+       "s": "工作 不 仅仅 是 为了 钱 。",
+       "m": [
+        "Work isn't only about money.",
+        "El trabajo no es solo por dinero."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "票 ____ 卖 了 十 分钟 就 没有 了 。",
+       "opts": [
+        "仅仅",
+        "尤其",
+        "十分"
+       ],
+       "m": [
+        "The tickets were gone after only ten minutes.",
+        "Las entradas se agotaron en solo diez minutos."
+       ]
+      },
+      {
+       "s": "他 来 这里 ____ 一 个 月 ， 就 认识 了 很 多 人 。",
+       "opts": [
+        "仅仅",
+        "甚至",
+        "另外"
+       ],
+       "m": [
+        "He has been here for only a month and already knows many people.",
+        "Lleva aquí solo un mes y ya conoce a mucha gente."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 仅仅 见 过 他 一 次 。",
+      "m": [
+       "I have met him only once.",
+       "Solo lo he visto una vez."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -10014,6 +11116,74 @@ export const TEACH: Record<string, Stage[]> = {
       "also": [
        "这 件 事 他 肯定 不 知道 。"
       ]
+     }
+    },
+    {
+     "title": [
+      "… ，并且 …",
+      "并且: and also; 并不: not at all",
+      "并且: y además; 并不: en absoluto"
+     ],
+     "text": [
+      "并 or 并且 (bìngqiě) joins two verbs or sentences: and, and moreover. Before 不 or 没, 并 makes the no stronger and corrects an idea: 我并不累 = I'm not tired, whatever you think.",
+      "并 o 并且 (bìngqiě) une dos verbos u oraciones: y, y además. Ante 不 o 没, 并 refuerza el no y corrige una idea: 我并不累 = no estoy cansado, aunque lo creas."
+     ],
+     "ex": [
+      {
+       "s": "他 会 说 英语 ， 并且 说 得 很 流利 。",
+       "m": [
+        "He speaks English, and fluently too.",
+        "Habla inglés y, además, con fluidez."
+       ]
+      },
+      {
+       "s": "大家 讨论 并 通过 了 这 个 计划 。",
+       "m": [
+        "Everyone discussed the plan and passed it.",
+        "Todos debatieron el plan y lo aprobaron."
+       ]
+      },
+      {
+       "s": "这 道 题 看 起来 难 ， 其实 并 不 难 。",
+       "m": [
+        "This question looks hard, but it isn't really.",
+        "Esta pregunta parece difícil, pero no lo es en absoluto."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "房间 很 大 ， ____ 很 干净 。",
+       "opts": [
+        "并且",
+        "否则",
+        "于是"
+       ],
+       "m": [
+        "The room is big, and clean as well.",
+        "La habitación es grande y, además, limpia."
+       ]
+      },
+      {
+       "s": "我 ____ 没有 生气 ， 你 别 担心 。",
+       "opts": [
+        "并",
+        "把",
+        "被"
+       ],
+       "m": [
+        "I'm not angry at all, don't worry.",
+        "No estoy enfadado en absoluto, no te preocupes."
+       ]
+      }
+     ],
+     "order": {
+      "s": "事情 并 不 像 你 想 的 那样 。",
+      "m": [
+       "Things are not as you think.",
+       "Las cosas no son como piensas."
+      ],
+      "also": []
      }
     }
    ],
@@ -10328,6 +11498,76 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "跟 … 相比",
+      "跟 … 相比: compared with",
+      "跟 … 相比: comparado con"
+     ],
+     "text": [
+      "跟 or 与 (yǔ) + what one compares with + 相比 (xiāngbǐ), then the result, often with 更, 比较 or 多了.",
+      "跟 o 与 (yǔ) + aquello con lo que se compara + 相比 (xiāngbǐ), y luego el resultado, a menudo con 更, 比较 o 多了."
+     ],
+     "ex": [
+      {
+       "s": "跟 去年 相比 ， 今年 冬天 暖和 多 了 。",
+       "m": [
+        "Compared with last year, this winter is much warmer.",
+        "En comparación con el año pasado, este invierno es mucho más cálido."
+       ]
+      },
+      {
+       "s": "与 大 城市 相比 ， 我 更 喜欢 小 城市 。",
+       "m": [
+        "Compared with big cities, I prefer small ones.",
+        "Comparadas con las grandes, prefiero las ciudades pequeñas."
+       ]
+      },
+      {
+       "s": "跟 哥哥 相比 ， 弟弟 更 活泼 。",
+       "m": [
+        "The younger brother is livelier than the elder.",
+        "En comparación con su hermano, el pequeño es más vivo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "与 飞机 ____ ， 火车 更 便宜 。",
+       "opts": [
+        "相比",
+        "比赛",
+        "相反"
+       ],
+       "m": [
+        "Compared with the plane, the train is cheaper.",
+        "En comparación con el avión, el tren es más barato."
+       ]
+      },
+      {
+       "s": "____ 以前 相比 ， 他 瘦 了 很 多 。",
+       "opts": [
+        "跟",
+        "把",
+        "对"
+       ],
+       "m": [
+        "Compared with before, he has lost a lot of weight.",
+        "Comparado con antes, ha adelgazado mucho."
+       ]
+      }
+     ],
+     "order": {
+      "s": "跟 北方 相比 南方 更 热 。",
+      "m": [
+       "Compared with the north, the south is hotter.",
+       "En comparación con el norte, el sur es más caluroso."
+      ],
+      "also": [
+       "南方 跟 北方 相比 更 热 。"
+      ]
+     }
     }
    ],
    "talks": [
@@ -10641,6 +11881,74 @@ export const TEACH: Record<string, Stage[]> = {
        "你 难道 不 想 回 家 吗 ？"
       ]
      }
+    },
+    {
+     "title": [
+      "再也不，再也没",
+      "再也不, 再也没: never again",
+      "再也不, 再也没: nunca más"
+     ],
+     "text": [
+      "再也不 (zài yě bù) + verb = from now on, never again. 再也没 + verb + 过 = and it never happened again after that. 了 often closes a sentence with 再也不.",
+      "再也不 (zài yě bù) + verbo = de ahora en adelante, nunca más. 再也没 + verbo + 过 = y desde entonces no volvió a pasar. Con 再也不 suele cerrarse con 了."
+     ],
+     "ex": [
+      {
+       "s": "我 再 也 不 喝 酒 了 。",
+       "m": [
+        "I'll never drink again.",
+        "No vuelvo a beber nunca más."
+       ]
+      },
+      {
+       "s": "从 那 以后 ， 我 再 也 没 见 过 他 。",
+       "m": [
+        "I never saw him again after that.",
+        "Desde entonces no lo he vuelto a ver."
+       ]
+      },
+      {
+       "s": "这样 的 事 ， 我 再 也 不 会 做 了 。",
+       "m": [
+        "I won't do a thing like that again.",
+        "No volveré a hacer algo así."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "太 辣 了 ， 我 ____ 也 不 吃 了 。",
+       "opts": [
+        "再",
+        "又",
+        "还"
+       ],
+       "m": [
+        "It's too hot, I'll never eat it again.",
+        "Pica demasiado, no lo como nunca más."
+       ]
+      },
+      {
+       "s": "毕业 以后 ， 他们 再 也 ____ 联系 过 。",
+       "opts": [
+        "没",
+        "不",
+        "别"
+       ],
+       "m": [
+        "After graduating they never got in touch again.",
+        "Tras graduarse no volvieron a ponerse en contacto."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 再 也 不 相信 他 了 。",
+      "m": [
+       "I'll never believe him again.",
+       "Nunca más volveré a creerle."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -10949,6 +12257,74 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "These apples are enough for us for a week.",
        "Estas manzanas nos bastan para una semana."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "不怎么",
+      "不怎么: not very, not much",
+      "不怎么: no muy, no mucho"
+     ],
+     "text": [
+      "不怎么 (bù zěnme) softens a no: 不怎么喜欢 = don't like it much; 不怎么贵 = not very expensive. 没怎么 is for what has happened: 昨天没怎么睡.",
+      "不怎么 (bù zěnme) suaviza un no: 不怎么喜欢 = no me gusta mucho; 不怎么贵 = no es muy caro. 没怎么 es para lo que ha pasado: 昨天没怎么睡."
+     ],
+     "ex": [
+      {
+       "s": "我 不 怎么 喜欢 吃 甜 的 。",
+       "m": [
+        "I don't much like sweet things.",
+        "No me gusta mucho lo dulce."
+       ]
+      },
+      {
+       "s": "昨天 晚上 我 没 怎么 睡 。",
+       "m": [
+        "I hardly slept last night.",
+        "Anoche casi no dormí."
+       ]
+      },
+      {
+       "s": "那 家 饭馆 的 菜 不 怎么 好吃 。",
+       "m": [
+        "The food in that restaurant isn't very good.",
+        "La comida de ese restaurante no es muy buena."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 平时 不 ____ 运动 。",
+       "opts": [
+        "怎么",
+        "什么",
+        "多少"
+       ],
+       "m": [
+        "He doesn't exercise much.",
+        "No hace mucho ejercicio."
+       ]
+      },
+      {
+       "s": "我 ____ 怎么 学习 ， 所以 没 考 好 。",
+       "opts": [
+        "没",
+        "别",
+        "比"
+       ],
+       "m": [
+        "I hardly studied, so I didn't do well.",
+        "Casi no estudié, por eso me salió mal."
+       ]
+      }
+     ],
+     "order": {
+      "s": "这 双 鞋 不 怎么 舒服 。",
+      "m": [
+       "These shoes aren't very comfortable.",
+       "Estos zapatos no son muy cómodos."
       ],
       "also": []
      }
@@ -11265,6 +12641,76 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "说不定",
+      "说不定, 看样子: perhaps; by the look of it",
+      "说不定, 看样子: a lo mejor; por lo que parece"
+     ],
+     "text": [
+      "说不定 (shuōbudìng) = who knows, maybe, before or after the subject. 看样子 (kàn yàngzi) = judging by what one sees. Both belong to speech.",
+      "说不定 (shuōbudìng) = quién sabe, a lo mejor, antes o después del sujeto. 看样子 (kàn yàngzi) = a juzgar por lo que se ve. Ambos son del habla."
+     ],
+     "ex": [
+      {
+       "s": "再 等 一 等 吧 ， 说不定 他 一会儿 就 来 。",
+       "m": [
+        "Let's wait a bit, maybe he'll be here in a moment.",
+        "Esperemos un poco, a lo mejor viene enseguida."
+       ]
+      },
+      {
+       "s": "看 样子 ， 今天 不 会 下雨 了 。",
+       "m": [
+        "By the look of it, it won't rain today any more.",
+        "Por lo que parece, hoy ya no va a llover."
+       ]
+      },
+      {
+       "s": "你 去 问问 ， 说不定 还 有 票 呢 。",
+       "m": [
+        "Go and ask, perhaps there are still tickets.",
+        "Pregunta, a lo mejor todavía quedan entradas."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "别 放弃 ， 明天 ____ 就 成功 了 。",
+       "opts": [
+        "说不定",
+        "来不及",
+        "受不了"
+       ],
+       "m": [
+        "Don't give up, perhaps you'll succeed tomorrow.",
+        "No te rindas, a lo mejor lo consigues mañana."
+       ]
+      },
+      {
+       "s": "____ ， 他 已经 三 十 多 岁 了 。",
+       "opts": [
+        "看 样子",
+        "一样",
+        "样子"
+       ],
+       "m": [
+        "By the look of him, he's over thirty.",
+        "Por su aspecto, pasa de los treinta."
+       ]
+      }
+     ],
+     "order": {
+      "s": "说不定 她 已经 到 家 了 。",
+      "m": [
+       "Perhaps she's home already.",
+       "A lo mejor ya ha llegado a casa."
+      ],
+      "also": [
+       "她 说不定 已经 到 家 了 。"
+      ]
+     }
     }
    ],
    "talks": [
@@ -11573,6 +13019,74 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "Don't tell anyone, whatever you do.",
        "Por nada del mundo se lo cuentes a nadie."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "有的是",
+      "有的是: there's plenty of",
+      "有的是: hay de sobra"
+     ],
+     "text": [
+      "X 有的是 (yǒudeshì): X is there in plenty, so don't worry. The thing comes first: 时间有的是. Or: 我有的是时间.",
+      "X 有的是 (yǒudeshì): de X hay de sobra, así que tranquilo. La cosa va delante: 时间有的是. O bien: 我有的是时间."
+     ],
+     "ex": [
+      {
+       "s": "别 着急 ， 时间 有的是 。",
+       "m": [
+        "Don't worry, there's plenty of time.",
+        "No te apures, tiempo hay de sobra."
+       ]
+      },
+      {
+       "s": "他 有的是 办法 。",
+       "m": [
+        "He's never short of ideas.",
+        "Ideas le sobran."
+       ]
+      },
+      {
+       "s": "这样 的 机会 以后 有的是 。",
+       "m": [
+        "There will be plenty of chances like this.",
+        "Oportunidades así habrá de sobra."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "你 慢慢 吃 ， 我 ____ 时间 。",
+       "opts": [
+        "有的是",
+        "有的",
+        "有点儿"
+       ],
+       "m": [
+        "Take your time eating, I've plenty of time.",
+        "Come tranquilo, tengo tiempo de sobra."
+       ]
+      },
+      {
+       "s": "这 种 花 在 山 上 ____ 。",
+       "opts": [
+        "有的是",
+        "有 时候",
+        "有点儿"
+       ],
+       "m": [
+        "There are plenty of these flowers on the mountain.",
+        "En la montaña hay flores de estas de sobra."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 家 有的是 书 。",
+      "m": [
+       "We have plenty of books at home.",
+       "En casa tenemos libros de sobra."
       ],
       "also": []
      }
@@ -11889,6 +13403,74 @@ export const TEACH: Record<string, Stage[]> = {
        "我 考试 以前 紧张 死 了 。"
       ]
      }
+    },
+    {
+     "title": [
+      "然而",
+      "然而: however, in writing",
+      "然而: sin embargo, en la lengua escrita"
+     ],
+     "text": [
+      "然而 (rán'ér) = 但是, more written. It opens the second sentence, and a comma may follow it.",
+      "然而 (rán'ér) = 但是, más escrito. Abre la segunda oración, y puede llevar coma detrás."
+     ],
+     "ex": [
+      {
+       "s": "他 做 了 很 多 努力 ， 然而 没有 成功 。",
+       "m": [
+        "He made a great effort; however, he didn't succeed.",
+        "Se esforzó mucho; sin embargo, no lo consiguió."
+       ]
+      },
+      {
+       "s": "天气 很 冷 ， 然而 大家 的 心 是 热 的 。",
+       "m": [
+        "The weather was cold, yet everyone's heart was warm.",
+        "Hacía frío y, sin embargo, todos sentían calor en el corazón."
+       ]
+      },
+      {
+       "s": "生活 很 忙 。 然而 ， 我们 不 能 忘 了 家人 。",
+       "m": [
+        "Life is busy. However, we mustn't forget our family.",
+        "La vida es ajetreada. Sin embargo, no debemos olvidar a la familia."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "大家 都 以为 他 会 赢 ， ____ 他 输 了 。",
+       "opts": [
+        "然而",
+        "因此",
+        "不仅"
+       ],
+       "m": [
+        "Everyone thought he would win; however, he lost.",
+        "Todos creían que ganaría; sin embargo, perdió."
+       ]
+      },
+      {
+       "s": "这 本 书 很 有名 ， ____ 我 觉得 一般 。",
+       "opts": [
+        "然而",
+        "甚至",
+        "首先"
+       ],
+       "m": [
+        "This book is famous, yet I find it ordinary.",
+        "Este libro es famoso; sin embargo, a mí me parece normal."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 很 有 钱 ， 然而 并 不 快乐 。",
+      "m": [
+       "He is rich, yet he isn't happy.",
+       "Es rico y, sin embargo, no es feliz."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -12202,6 +13784,76 @@ export const TEACH: Record<string, Stage[]> = {
        "明天 我 正好 没有 课 。"
       ]
      }
+    },
+    {
+     "title": [
+      "作为 …",
+      "作为: as, in the role of",
+      "作为: como, en calidad de"
+     ],
+     "text": [
+      "作为 (zuòwéi) + role, then a sentence about what this person does or ought to do. The subject stands before it or after the comma: 作为老师，我应该 ….",
+      "作为 (zuòwéi) + papel, y luego una oración sobre lo que hace o debe hacer esa persona. El sujeto va delante o tras la coma: 作为老师，我应该 …."
+     ],
+     "ex": [
+      {
+       "s": "作为 医生 ， 我 建议 您 多 休息 。",
+       "m": [
+        "As a doctor I advise you to rest more.",
+        "Como médico, le aconsejo que descanse más."
+       ]
+      },
+      {
+       "s": "作为 朋友 ， 我 应该 帮 你 。",
+       "m": [
+        "As a friend I ought to help you.",
+        "Como amigo, debo ayudarte."
+       ]
+      },
+      {
+       "s": "他 把 跑步 作为 一 种 习惯 。",
+       "m": [
+        "He has made running a habit.",
+        "Ha hecho del correr una costumbre."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ 一 名 记者 ， 她 去 过 很 多 国家 。",
+       "opts": [
+        "作为",
+        "因为",
+        "为了"
+       ],
+       "m": [
+        "As a journalist she has been to many countries.",
+        "Como periodista, ha estado en muchos países."
+       ]
+      },
+      {
+       "s": "____ 父母 ， 我们 要 多 听听 孩子 的 想法 。",
+       "opts": [
+        "作为",
+        "为了",
+        "成为"
+       ],
+       "m": [
+        "As parents we should listen more to our children.",
+        "Como padres, debemos escuchar más a los hijos."
+       ]
+      }
+     ],
+     "order": {
+      "s": "作为 学生 你 应该 按时 上课 。",
+      "m": [
+       "As a student you should come to class on time.",
+       "Como estudiante, debes llegar a clase a tiempo."
+      ],
+      "also": [
+       "你 作为 学生 应该 按时 上课 。"
+      ]
+     }
     }
    ],
    "talks": [
@@ -12510,6 +14162,74 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "This singer is popular with many young people.",
        "Este cantante gusta a muchos jóvenes."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "赶紧，重新",
+      "赶紧: quickly; 重新: again, from the start",
+      "赶紧: enseguida; 重新: de nuevo"
+     ],
+     "text": [
+      "赶紧 (gǎnjǐn) = at once, without losing time. 重新 (chóngxīn) = do it all over again, or begin afresh. 再次 (zàicì) = once more, formal. All stand before the verb.",
+      "赶紧 (gǎnjǐn) = enseguida, sin perder tiempo. 重新 (chóngxīn) = hacerlo otra vez desde el principio. 再次 (zàicì) = una vez más, formal. Todos van antes del verbo."
+     ],
+     "ex": [
+      {
+       "s": "要 迟到 了 ， 赶紧 走 吧 ！",
+       "m": [
+        "We're going to be late, let's hurry!",
+        "Vamos a llegar tarde, ¡venga, deprisa!"
+       ]
+      },
+      {
+       "s": "这 张 表 写 错 了 ， 请 重新 写 一 张 。",
+       "m": [
+        "This form is filled in wrong, please do a new one.",
+        "Este formulario está mal; rellene otro, por favor."
+       ]
+      },
+      {
+       "s": "再次 感谢 大家 的 帮助 。",
+       "m": [
+        "Thank you all once again for your help.",
+        "Gracias a todos una vez más por su ayuda."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "我 忘 了 密码 ， 我 得 ____ 申请 一 个 。",
+       "opts": [
+        "重新",
+        "从来",
+        "几乎"
+       ],
+       "m": [
+        "I forgot my password and have to apply for a new one.",
+        "He olvidado la contraseña y tengo que pedir otra."
+       ]
+      },
+      {
+       "s": "下雨 了 ， ____ 把 衣服 收 进来 。",
+       "opts": [
+        "赶紧",
+        "重新",
+        "再次"
+       ],
+       "m": [
+        "It's raining, quickly bring in the washing.",
+        "Está lloviendo, recoge enseguida la ropa."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我们 重新 认识 一下 吧 。",
+      "m": [
+       "Let's get to know each other all over again.",
+       "Empecemos de nuevo a conocernos."
       ],
       "also": []
      }
@@ -12824,6 +14544,74 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "… 就是了",
+      "… 就是了: just do it, that's all",
+      "… 就是了: y ya está"
+     ],
+     "text": [
+      "就是了 (jiùshì le) at the end: that is all it takes, no need to worry or explain. Friendly in an offer, a little impatient in a complaint.",
+      "就是了 (jiùshì le) al final: con eso basta, no hay que preocuparse ni explicar. Amable en un ofrecimiento, algo impaciente en una queja."
+     ],
+     "ex": [
+      {
+       "s": "你 放心 ， 我 去 就是了 。",
+       "m": [
+        "Don't worry, I'll simply go.",
+        "Tranquilo, voy yo y ya está."
+       ]
+      },
+      {
+       "s": "不 喜欢 就 别 买 就是了 。",
+       "m": [
+        "If you don't like it, just don't buy it.",
+        "Si no te gusta, no lo compres y ya está."
+       ]
+      },
+      {
+       "s": "有 什么 问题 ， 问 我 就是了 。",
+       "m": [
+        "If you have a question, just ask me.",
+        "Si tienes alguna duda, me preguntas y listo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "别 生气 ， 我 以后 早 点儿 回来 ____ 。",
+       "opts": [
+        "就是了",
+        "才 是",
+        "就 要"
+       ],
+       "m": [
+        "Don't be angry, I'll come home earlier, all right.",
+        "No te enfades, volveré más temprano y ya está."
+       ]
+      },
+      {
+       "s": "钱 不 够 ， 我 借 给 你 ____ 。",
+       "opts": [
+        "就是了",
+        "起来",
+        "的话"
+       ],
+       "m": [
+        "If you're short of money, I'll just lend you some.",
+        "Si no te llega el dinero, te lo presto y ya está."
+       ]
+      }
+     ],
+     "order": {
+      "s": "你 想 要 我 送 你 就是了 。",
+      "m": [
+       "If you want it, I'll just give it to you.",
+       "Si lo quieres, te lo regalo y ya está."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -13132,6 +14920,74 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "He borrowed that magazine.",
        "Él se llevó prestada esa revista."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "也就是说",
+      "也就是说: that is to say",
+      "也就是说: es decir"
+     ],
+     "text": [
+      "也就是说 (yě jiùshì shuō) or 就是说 says the same thing again more clearly, or draws the conclusion. 这就是说 refers to the whole sentence before.",
+      "也就是说 (yě jiùshì shuō) o 就是说 repite lo mismo con más claridad o saca la conclusión. 这就是说 se refiere a toda la oración anterior."
+     ],
+     "ex": [
+      {
+       "s": "他 明天 出差 ， 也就是说 ， 会议 要 改 时间 。",
+       "m": [
+        "He's away on business tomorrow, that is to say, the meeting has to be moved.",
+        "Mañana está de viaje, es decir, hay que cambiar la reunión."
+       ]
+      },
+      {
+       "s": "今天 三 十 号 ， 也就是说 ， 明天 是 最后 一 天 。",
+       "m": [
+        "Today is the thirtieth, so tomorrow is the last day.",
+        "Hoy es día 30, es decir, mañana es el último día."
+       ]
+      },
+      {
+       "s": "门票 半价 ， 也就是说 ， 两 个 人 只 要 一 百 块 。",
+       "m": [
+        "Tickets are half price, that is, only a hundred yuan for two.",
+        "La entrada está a mitad de precio, es decir, dos personas pagan solo cien yuanes."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "商店 九 点 关 门 ， ____ ， 我们 还 有 半 个 小时 。",
+       "opts": [
+        "也就是说",
+        "比如",
+        "虽然"
+       ],
+       "m": [
+        "The shop closes at nine, that is, we have half an hour left.",
+        "La tienda cierra a las nueve, es decir, nos queda media hora."
+       ]
+      },
+      {
+       "s": "她 是 我 妈妈 的 姐姐 ， 也就是说 ， 是 我 的 ____ 。",
+       "opts": [
+        "阿姨",
+        "奶奶",
+        "妹妹"
+       ],
+       "m": [
+        "She's my mother's elder sister, that is to say, my aunt.",
+        "Es la hermana mayor de mi madre, es decir, mi tía."
+       ]
+      }
+     ],
+     "order": {
+      "s": "也就是说 你 不 同意 。",
+      "m": [
+       "That is to say, you don't agree.",
+       "Es decir, que no estás de acuerdo."
       ],
       "also": []
      }
@@ -13445,6 +15301,74 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "There is nobody in our class who doesn't like him.",
        "En nuestra clase no hay nadie a quien no le caiga bien."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "一趟，一顿，一幅",
+      "趟, 顿, 幅, 袋: more measure words",
+      "趟, 顿, 幅, 袋: más clasificadores"
+     ],
+     "text": [
+      "趟 (tàng) counts trips: 去了一趟北京. 顿 (dùn) counts meals and scoldings: 一顿饭. 幅 (fú) is for pictures: 一幅画. 袋 (dài) = bag of: 一袋米.",
+      "趟 (tàng) cuenta viajes: 去了一趟北京. 顿 (dùn) cuenta comidas y regañinas: 一顿饭. 幅 (fú) es para cuadros: 一幅画. 袋 (dài) = bolsa de: 一袋米."
+     ],
+     "ex": [
+      {
+       "s": "下午 我 得 去 一 趟 银行 。",
+       "m": [
+        "I have to go to the bank this afternoon.",
+        "Esta tarde tengo que ir al banco."
+       ]
+      },
+      {
+       "s": "我们 一起 吃 了 一 顿 饭 。",
+       "m": [
+        "We had a meal together.",
+        "Comimos juntos."
+       ]
+      },
+      {
+       "s": "房间 里 挂 着 一 幅 画 。",
+       "m": [
+        "There's a picture hanging in the room.",
+        "En la habitación hay un cuadro colgado."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他 上 个 月 回 了 一 ____ 老家 。",
+       "opts": [
+        "趟",
+        "顿",
+        "幅"
+       ],
+       "m": [
+        "He made a trip home last month.",
+        "El mes pasado hizo un viaje a su pueblo."
+       ]
+      },
+      {
+       "s": "爸爸 批评 了 我 一 ____ 。",
+       "opts": [
+        "顿",
+        "趟",
+        "袋"
+       ],
+       "m": [
+        "Dad gave me a good telling-off.",
+        "Papá me echó una buena regañina."
+       ]
+      }
+     ],
+     "order": {
+      "s": "请 你 来 一 趟 办公室 。",
+      "m": [
+       "Please come to the office.",
+       "Ven un momento a la oficina, por favor."
       ],
       "also": []
      }
@@ -13763,6 +15687,76 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "任何",
+      "任何: any, every … whatever",
+      "任何: cualquier, ningún"
+     ],
+     "text": [
+      "任何 (rènhé) + noun: without exception. 都 or 也 follows: 任何人都可以. With a negative it means none at all: 没有任何问题.",
+      "任何 (rènhé) + nombre: sin excepción. Le sigue 都 o 也: 任何人都可以. Con una negación significa ninguno en absoluto: 没有任何问题."
+     ],
+     "ex": [
+      {
+       "s": "任何 人 都 有 缺点 。",
+       "m": [
+        "Everybody has faults.",
+        "Cualquier persona tiene defectos."
+       ]
+      },
+      {
+       "s": "我 没有 任何 意见 。",
+       "m": [
+        "I have no objection whatsoever.",
+        "No tengo ninguna objeción."
+       ]
+      },
+      {
+       "s": "有 任何 问题 ， 请 给 我 打电话 。",
+       "m": [
+        "If you have any question, please call me.",
+        "Para cualquier duda, llámeme."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "在 这里 ， ____ 人 都 不 能 抽烟 。",
+       "opts": [
+        "任何",
+        "一下",
+        "一点儿"
+       ],
+       "m": [
+        "Nobody may smoke here.",
+        "Aquí no puede fumar nadie."
+       ]
+      },
+      {
+       "s": "医生 说 他 没有 ____ 问题 。",
+       "opts": [
+        "任何",
+        "所有",
+        "全部"
+       ],
+       "m": [
+        "The doctor says there is nothing at all wrong with him.",
+        "El médico dice que no tiene ningún problema."
+       ]
+      }
+     ],
+     "order": {
+      "s": "你 任何 时候 都 可以 来 找 我 。",
+      "m": [
+       "You can come to me at any time.",
+       "Puedes venir a verme en cualquier momento."
+      ],
+      "also": [
+       "任何 时候 你 都 可以 来 找 我 。"
+      ]
+     }
     }
    ],
    "talks": [
@@ -14071,6 +16065,74 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "Did you hear what I said or not?",
        "¿Oíste lo que dije o no?"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "三点五，零点二",
+      "Decimals: 点",
+      "Los decimales: 点"
+     ],
+     "text": [
+      "The point of a decimal is read 点 (diǎn), and the figures after it one by one: 3.14 = 三点一四. Zero is 零: 0.5 = 零点五.",
+      "La coma decimal se lee 点 (diǎn), y las cifras de detrás, una por una: 3,14 = 三点一四. El cero es 零: 0,5 = 零点五."
+     ],
+     "ex": [
+      {
+       "s": "我 家 离 公司 三 点 八 公里 。",
+       "m": [
+        "My home is 3.8 kilometres from the office.",
+        "Mi casa está a 3,8 kilómetros de la oficina."
+       ]
+      },
+      {
+       "s": "这 个 箱子 重 二 十 点 五 公斤 。",
+       "m": [
+        "This suitcase weighs 20.5 kilos.",
+        "Esta maleta pesa 20,5 kilos."
+       ]
+      },
+      {
+       "s": "我 只 差 零 点 五 分 。",
+       "m": [
+        "I'm only 0.5 points short.",
+        "Me faltan solo 0,5 puntos."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这 条 鱼 重 两 ____ 三 公斤 。",
+       "opts": [
+        "点",
+        "分",
+        "个"
+       ],
+       "m": [
+        "This fish weighs 2.3 kilos.",
+        "Este pez pesa 2,3 kilos."
+       ]
+      },
+      {
+       "s": "零 点 五 就 是 ____ 。",
+       "opts": [
+        "一半",
+        "两 个",
+        "五 个"
+       ],
+       "m": [
+        "0.5 is a half.",
+        "0,5 es la mitad."
+       ]
+      }
+     ],
+     "order": {
+      "s": "这 条 路 长 六 点 五 公里 。",
+      "m": [
+       "This road is 6.5 kilometres long.",
+       "Esta carretera mide 6,5 kilómetros."
       ],
       "also": []
      }
@@ -14700,6 +16762,74 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "刚好",
+      "刚好: just right; just at that moment",
+      "刚好: justo; justo en ese momento"
+     ],
+     "text": [
+      "刚好 (gānghǎo) = exactly as needed: 大小刚好. Or: by a lucky chance at that moment: 我刚好有时间. Close to 正好.",
+      "刚好 (gānghǎo) = justo lo necesario: 大小刚好. O bien: por suerte, justo en ese momento: 我刚好有时间. Parecido a 正好."
+     ],
+     "ex": [
+      {
+       "s": "这 双 鞋 我 穿 刚好 。",
+       "m": [
+        "These shoes fit me perfectly.",
+        "Estos zapatos me quedan justo bien."
+       ]
+      },
+      {
+       "s": "他 来 的 时候 ， 我 刚好 在 家 。",
+       "m": [
+        "When he came I just happened to be at home.",
+        "Cuando vino, yo estaba justo en casa."
+       ]
+      },
+      {
+       "s": "不多不少 ， 刚好 一 百 块 。",
+       "m": [
+        "No more, no less: exactly a hundred yuan.",
+        "Ni más ni menos: cien yuanes justos."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "我 ____ 也 要 去 那儿 ， 一起 走 吧 。",
+       "opts": [
+        "刚好",
+        "刚才",
+        "赶紧"
+       ],
+       "m": [
+        "I happen to be going there too, let's go together.",
+        "Justo voy yo también allí, vamos juntos."
+       ]
+      },
+      {
+       "s": "菜 不 咸 也 不 淡 ， 味道 ____ 。",
+       "opts": [
+        "刚好",
+        "好久",
+        "只好"
+       ],
+       "m": [
+        "The food is neither too salty nor too bland, just right.",
+        "La comida no está ni salada ni sosa: está en su punto."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我们 刚好 坐 同 一 班 飞机 。",
+      "m": [
+       "We happen to be on the same flight.",
+       "Casualmente vamos en el mismo avión."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -15010,6 +17140,74 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "He took one look and understood.",
        "Echó un vistazo y lo entendió."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "彼此",
+      "彼此, 互相: each other",
+      "彼此, 互相: el uno al otro"
+     ],
+     "text": [
+      "彼此 (bǐcǐ) = this side and that, each other. Unlike 互相 it can be the subject or take 的: 彼此的秘密. 彼此彼此 answers a compliment or thanks: the same to you.",
+      "彼此 (bǐcǐ) = una parte y otra, mutuamente. A diferencia de 互相, puede ser sujeto o llevar 的: 彼此的秘密. 彼此彼此 responde a un elogio: lo mismo digo."
+     ],
+     "ex": [
+      {
+       "s": "我们 彼此 都 很 了解 。",
+       "m": [
+        "We know each other very well.",
+        "Nos conocemos muy bien el uno al otro."
+       ]
+      },
+      {
+       "s": "朋友 之间 应该 尊重 彼此 的 选择 。",
+       "m": [
+        "Friends should respect each other's choices.",
+        "Los amigos deben respetar las decisiones del otro."
+       ]
+      },
+      {
+       "s": "“ 辛苦 了 ！ ” “ 彼此 彼此 。 ”",
+       "m": [
+        "“You've worked hard!” “So have you.”",
+        "«¡Qué buen trabajo!». «Lo mismo digo»."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他们 住 得 近 ， ____ 常常 见面 。",
+       "opts": [
+        "彼此",
+        "自己",
+        "个人"
+       ],
+       "m": [
+        "They live close to each other and often see one another.",
+        "Viven cerca y se ven a menudo."
+       ]
+      },
+      {
+       "s": "两 个 人 都 知道 ____ 的 秘密 。",
+       "opts": [
+        "彼此",
+        "互相",
+        "相互"
+       ],
+       "m": [
+        "Both know each other's secrets.",
+        "Los dos conocen los secretos del otro."
+       ]
+      }
+     ],
+     "order": {
+      "s": "两 家 公司 需要 彼此 信任 。",
+      "m": [
+       "The two companies need to trust each other.",
+       "Las dos empresas necesitan confiar la una en la otra."
       ],
       "also": []
      }
@@ -15324,6 +17522,76 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "沿着 …",
+      "沿着, 朝: along; towards",
+      "沿着, 朝: a lo largo de; hacia"
+     ],
+     "text": [
+      "沿 or 沿着 (yánzhe) + road, river, wall = along it. 朝 (cháo) + direction = towards: 朝南, 朝我笑. Both come before the verb.",
+      "沿 o 沿着 (yánzhe) + camino, río, muro = a lo largo de él. 朝 (cháo) + dirección = hacia: 朝南, 朝我笑. Ambos van antes del verbo."
+     ],
+     "ex": [
+      {
+       "s": "沿着 这 条 路 一直 走 ， 就 到 了 。",
+       "m": [
+        "Go straight along this road and you're there.",
+        "Siga todo recto por esta calle y ya está."
+       ]
+      },
+      {
+       "s": "他们 沿着 河边 散步 。",
+       "m": [
+        "They strolled along the river.",
+        "Pasearon por la orilla del río."
+       ]
+      },
+      {
+       "s": "她 朝 我 笑 了 笑 。",
+       "m": [
+        "She gave me a smile.",
+        "Me dirigió una sonrisa."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "我们 ____ 海边 骑 了 一 下午 车 。",
+       "opts": [
+        "沿着",
+        "随着",
+        "当着"
+       ],
+       "m": [
+        "We cycled along the sea all afternoon.",
+        "Montamos en bici toda la tarde por la orilla del mar."
+       ]
+      },
+      {
+       "s": "我 的 房间 ____ 南 ， 阳光 很 好 。",
+       "opts": [
+        "朝",
+        "沿",
+        "据"
+       ],
+       "m": [
+        "My room faces south and gets a lot of sun.",
+        "Mi habitación da al sur y tiene mucho sol."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 沿着 墙 慢慢 地 走 。",
+      "m": [
+       "He walked slowly along the wall.",
+       "Caminaba despacio a lo largo del muro."
+      ],
+      "also": [
+       "他 慢慢 地 沿着 墙 走 。"
+      ]
+     }
     }
    ],
    "talks": [
@@ -15632,6 +17900,74 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "Put on more clothes, or you'll catch a cold.",
        "Abrígate más, si no te resfriarás."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "一朵花，一架飞机",
+      "朵, 架, 颗, 匹, 册: more measure words",
+      "朵, 架, 颗, 匹, 册: más clasificadores"
+     ],
+     "text": [
+      "朵 (duǒ) for flowers and clouds, 架 (jià) for planes and pianos, 颗 (kē) for small round things, teeth and stars, 匹 (pǐ) for horses, 册 (cè) for copies of books, 副 (fù) for glasses and chess sets.",
+      "朵 (duǒ) para flores y nubes, 架 (jià) para aviones y pianos, 颗 (kē) para cosas pequeñas y redondas, dientes y estrellas, 匹 (pǐ) para caballos, 册 (cè) para ejemplares de libros, 副 (fù) para gafas y juegos de ajedrez."
+     ],
+     "ex": [
+      {
+       "s": "天 上 有 一 朵 白 云 。",
+       "m": [
+        "There's a white cloud in the sky.",
+        "Hay una nube blanca en el cielo."
+       ]
+      },
+      {
+       "s": "孩子 掉 了 一 颗 牙 。",
+       "m": [
+        "The child lost a tooth.",
+        "Al niño se le cayó un diente."
+       ]
+      },
+      {
+       "s": "一 架 飞机 从 头 上 飞 过去 。",
+       "m": [
+        "A plane flew overhead.",
+        "Un avión pasó volando por encima."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "山 下 跑 来 一 ____ 马 。",
+       "opts": [
+        "匹",
+        "朵",
+        "颗"
+       ],
+       "m": [
+        "A horse came running from the foot of the hill.",
+        "Del pie del monte vino corriendo un caballo."
+       ]
+      },
+      {
+       "s": "她 家 有 一 ____ 钢琴 。",
+       "opts": [
+        "架",
+        "匹",
+        "册"
+       ],
+       "m": [
+        "They have a piano at home.",
+        "En su casa hay un piano."
+       ]
+      }
+     ],
+     "order": {
+      "s": "他 送 给 她 一 朵 花 。",
+      "m": [
+       "He gave her a flower.",
+       "Le regaló una flor."
       ],
       "also": []
      }
@@ -15946,6 +18282,74 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "绝对",
+      "绝对: absolutely",
+      "绝对: absolutamente"
+     ],
+     "text": [
+      "绝对 (juéduì) leaves no doubt. With 不 it forbids or rules out: 绝对不行. It can also be an adjective: 没有绝对的好坏.",
+      "绝对 (juéduì) no deja duda. Con 不 prohíbe o descarta: 绝对不行. También puede ser adjetivo: 没有绝对的好坏."
+     ],
+     "ex": [
+      {
+       "s": "这 个 消息 绝对 可靠 。",
+       "m": [
+        "This news is absolutely reliable.",
+        "Esta noticia es absolutamente fiable."
+       ]
+      },
+      {
+       "s": "开车 的 时候 绝对 不 能 看 手机 。",
+       "m": [
+        "You must never look at your phone while driving.",
+        "Conduciendo no se puede mirar el móvil en absoluto."
+       ]
+      },
+      {
+       "s": "我 绝对 相信 你 。",
+       "m": [
+        "I trust you absolutely.",
+        "Confío en ti por completo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "这 件 事 你 ____ 不 能 告诉 别人 。",
+       "opts": [
+        "绝对",
+        "相对",
+        "互相"
+       ],
+       "m": [
+        "You must absolutely not tell anyone about this.",
+        "Esto no se lo puedes contar a nadie en absoluto."
+       ]
+      },
+      {
+       "s": "他 ____ 是 我们 班 最 聪明 的 。",
+       "opts": [
+        "绝对",
+        "对于",
+        "对面"
+       ],
+       "m": [
+        "He is definitely the cleverest in our class.",
+        "Es sin duda el más listo de la clase."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 绝对 不 会 忘记 你 。",
+      "m": [
+       "I will absolutely never forget you.",
+       "Jamás te olvidaré, te lo aseguro."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -16257,6 +18661,76 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "… ，或是 …",
+      "或是, 或者: or",
+      "或是, 或者: o"
+     ],
+     "text": [
+      "或是 (huòshì) = 或者 with a slightly written tone, and it can repeat: 或是 … ，或是 …. It states possibilities. To ask for a choice, use 还是.",
+      "或是 (huòshì) = 或者 con un tono algo más escrito, y puede repetirse: 或是 … ，或是 …. Enuncia posibilidades. Para preguntar por una elección se usa 还是."
+     ],
+     "ex": [
+      {
+       "s": "你 可以 打电话 ， 或是 发 邮件 。",
+       "m": [
+        "You can phone or send an e-mail.",
+        "Puedes llamar o mandar un correo."
+       ]
+      },
+      {
+       "s": "周末 他 或是 爬 山 ， 或是 看 书 。",
+       "m": [
+        "At weekends he either goes hiking or reads.",
+        "Los fines de semana hace senderismo o lee."
+       ]
+      },
+      {
+       "s": "茶 或是 咖啡 都 行 。",
+       "m": [
+        "Tea or coffee, either is fine.",
+        "Té o café, cualquiera me va bien."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "明天 ____ 后天 ， 我 都 有 时间 。",
+       "opts": [
+        "或是",
+        "要是",
+        "就是"
+       ],
+       "m": [
+        "Tomorrow or the day after, I have time on both.",
+        "Mañana o pasado, tengo tiempo los dos días."
+       ]
+      },
+      {
+       "s": "你 想 喝 茶 ____ 咖啡 ？",
+       "opts": [
+        "还是",
+        "或是",
+        "或者"
+       ],
+       "m": [
+        "Would you like tea or coffee?",
+        "¿Quieres té o café?"
+       ]
+      }
+     ],
+     "order": {
+      "s": "你 可以 坐 地铁 或是 打车 。",
+      "m": [
+       "You can go by metro or take a taxi.",
+       "Puedes ir en metro o en taxi."
+      ],
+      "also": [
+       "你 可以 打车 或是 坐 地铁 。"
+      ]
+     }
     }
    ],
    "talks": [
@@ -16565,6 +19039,74 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "He is always saying how busy he is.",
        "Siempre anda diciendo que está muy ocupado."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "被 … 给 …",
+      "被 … 给 …, 把 … 给 …: 给 in spoken Chinese",
+      "被 … 给 …, 把 … 给 …: 给 en el habla"
+     ],
+     "text": [
+      "In speech a 给 (gěi) without meaning of its own often stands before the verb of a 被 or 把 sentence: 被他给忘了, 把杯子给打破了. It makes the result sound stronger and may be left out.",
+      "Al hablar, un 给 (gěi) sin significado propio suele ir antes del verbo de una oración con 被 o 把: 被他给忘了, 把杯子给打破了. Refuerza el resultado y puede omitirse."
+     ],
+     "ex": [
+      {
+       "s": "蛋糕 被 弟弟 给 吃 完 了 。",
+       "m": [
+        "My little brother ate up the cake.",
+        "Mi hermano pequeño se comió todo el pastel."
+       ]
+      },
+      {
+       "s": "我 把 这 件 事 给 忘 了 。",
+       "m": [
+        "I completely forgot about it.",
+        "Se me olvidó por completo."
+       ]
+      },
+      {
+       "s": "这 件 事 把 他 给 急 坏 了 。",
+       "m": [
+        "This got him terribly worried.",
+        "Esto lo puso nerviosísimo."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "自行车 被 人 ____ 骑 走 了 。",
+       "opts": [
+        "给",
+        "让",
+        "把"
+       ],
+       "m": [
+        "Somebody has ridden off with the bicycle.",
+        "Alguien se ha llevado la bicicleta."
+       ]
+      },
+      {
+       "s": "谁 ____ 窗户 给 打 开 了 ？",
+       "opts": [
+        "把",
+        "被",
+        "叫"
+       ],
+       "m": [
+        "Who opened the window?",
+        "¿Quién ha abierto la ventana?"
+       ]
+      }
+     ],
+     "order": {
+      "s": "钱包 被 我 给 丢 了 。",
+      "m": [
+       "I've lost my wallet.",
+       "He perdido la cartera."
       ],
       "also": []
      }
@@ -16879,6 +19421,76 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "吃也不是，不吃也不是",
+      "A也不是，B也不是: whatever you do is wrong",
+      "A也不是，B也不是: hagas lo que hagas, mal"
+     ],
+     "text": [
+      "走也不是，不走也不是: neither way is right, and one feels awkward. The pattern uses a verb and its negative, or two opposites: 哭也不是，笑也不是.",
+      "走也不是，不走也不是: ninguna de las dos cosas está bien, y uno se siente incómodo. Se usa un verbo y su negación, o dos contrarios: 哭也不是，笑也不是."
+     ],
+     "ex": [
+      {
+       "s": "菜 太 咸 了 ， 我 吃 也 不 是 ， 不 吃 也 不 是 。",
+       "m": [
+        "The food was too salty: I could neither eat it nor leave it.",
+        "La comida estaba tan salada que ni comerla ni dejarla."
+       ]
+      },
+      {
+       "s": "听 了 他 的 话 ， 我 哭 也 不 是 ， 笑 也 不 是 。",
+       "m": [
+        "Hearing him, I didn't know whether to laugh or cry.",
+        "Al oírlo no sabía si reír o llorar."
+       ]
+      },
+      {
+       "s": "门口 站 满 了 人 ， 我 进 也 不 是 ， 退 也 不 是 。",
+       "m": [
+        "The doorway was full of people, and I could go neither in nor back.",
+        "La puerta estaba llena de gente, y yo no podía ni entrar ni volver atrás."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "他们 俩 在 谈 自己 的 事 ， 我 走 也 不 是 ， ____ 走 也 不 是 。",
+       "opts": [
+        "不",
+        "没",
+        "别"
+       ],
+       "m": [
+        "The two were talking about private things, and I could neither leave nor stay.",
+        "Los dos hablaban de cosas suyas, y yo no sabía si irme o quedarme."
+       ]
+      },
+      {
+       "s": "礼物 太 贵 ， 我 收 也 不 是 ， 不 收 ____ 不 是 。",
+       "opts": [
+        "也",
+        "就",
+        "才"
+       ],
+       "m": [
+        "The present was too expensive: wrong to take it, wrong not to.",
+        "El regalo era muy caro: mal si lo aceptaba, mal si no."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 说 也 不 是 ， 不 说 也 不 是 。",
+      "m": [
+       "It's wrong if I say it and wrong if I don't.",
+       "Si lo digo, mal; si no lo digo, también."
+      ],
+      "also": [
+       "我 不 说 也 不 是 ， 说 也 不 是 。"
+      ]
+     }
     }
    ],
    "talks": [
@@ -17187,6 +19799,74 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "Her health is slowly getting better.",
        "Su salud va mejorando poco a poco."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "真有你的",
+      "真有你的, 有两下子: you're quite something",
+      "真有你的, 有两下子: eres un crack"
+     ],
+     "text": [
+      "Set phrases of praise among friends. 真有你的 (zhēn yǒu nǐ de) = well done, trust you! It can also tease. 有两下子 (yǒu liǎngxiàzi) = to know one's stuff.",
+      "Frases hechas de elogio entre amigos. 真有你的 (zhēn yǒu nǐ de) = ¡qué bueno, solo tú! También puede ser broma. 有两下子 (yǒu liǎngxiàzi) = saber lo que uno se hace."
+     ],
+     "ex": [
+      {
+       "s": "真有你的 ， 这么 难 的 题 也 会 ！",
+       "m": [
+        "Well done, even such a hard question!",
+        "¡Eres un crack, hasta una pregunta tan difícil!"
+       ]
+      },
+      {
+       "s": "他 修 电脑 真 有 两下子 。",
+       "m": [
+        "He really knows how to repair computers.",
+        "Arreglando ordenadores sabe lo que hace."
+       ]
+      },
+      {
+       "s": "真有你的 ， 连 这 种 理由 都 想 得 出来 ！",
+       "m": [
+        "Trust you to come up with an excuse like that!",
+        "¡Solo a ti se te ocurre una excusa así!"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "一 个 人 做 了 十 个 菜 ？ ____ ！",
+       "opts": [
+        "真有你的",
+        "真是的",
+        "有的是"
+       ],
+       "m": [
+        "You made ten dishes all by yourself? Well done!",
+        "¿Diez platos tú solo? ¡Eres un crack!"
+       ]
+      },
+      {
+       "s": "她 唱 得 真 好 ， 真 有 ____ 。",
+       "opts": [
+        "两下子",
+        "一下子",
+        "两 次"
+       ],
+       "m": [
+        "She sings really well, she has a real gift.",
+        "Canta muy bien, tiene mucha mano."
+       ]
+      }
+     ],
+     "order": {
+      "s": "你 这 个 人 真 有 两下子 。",
+      "m": [
+       "You really know your stuff.",
+       "Tú sí que sabes lo que te haces."
       ],
       "also": []
      }
@@ -19616,6 +22296,74 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "一同",
+      "一同, 一道: together, in writing",
+      "一同, 一道: juntos, en la lengua escrita"
+     ],
+     "text": [
+      "一同 (yìtóng) = 一起, more formal; it stands before the verb and can't be used for a place: say 在一起, not 在一同.",
+      "一同 (yìtóng) = 一起, más formal; va antes del verbo y no sirve para un lugar: se dice 在一起, no 在一同."
+     ],
+     "ex": [
+      {
+       "s": "两 国 领导 一同 参观 了 博物馆 。",
+       "m": [
+        "The leaders of the two countries visited the museum together.",
+        "Los líderes de ambos países visitaron juntos el museo."
+       ]
+      },
+      {
+       "s": "我们 愿意 与 您 一同 努力 。",
+       "m": [
+        "We are willing to work together with you.",
+        "Queremos esforzarnos junto a usted."
+       ]
+      },
+      {
+       "s": "她 和 家人 一同 度过 了 假期 。",
+       "m": [
+        "She spent the holidays together with her family.",
+        "Pasó las vacaciones junto a su familia."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "父亲 与 儿子 ____ 参加 了 比赛 。",
+       "opts": [
+        "一同",
+        "相同",
+        "不同"
+       ],
+       "m": [
+        "Father and son took part in the competition together.",
+        "Padre e hijo participaron juntos en la competición."
+       ]
+      },
+      {
+       "s": "我 喜欢 跟 朋友 在 ____ 。",
+       "opts": [
+        "一起",
+        "一同",
+        "一共"
+       ],
+       "m": [
+        "I like being with my friends.",
+        "Me gusta estar con mis amigos."
+       ]
+      }
+     ],
+     "order": {
+      "s": "我 愿意 与 你们 一同 前往 。",
+      "m": [
+       "I am willing to go there together with you.",
+       "Estoy dispuesto a ir con vosotros."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -20588,6 +23336,74 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "那倒也是",
+      "那倒是, 那倒也是: that's true, I suppose",
+      "那倒是, 那倒也是: bueno, eso es verdad"
+     ],
+     "text": [
+      "那倒是 or 那倒也是 (nà dào yě shì): an answer that gives in: I hadn't seen it that way, but you have a point. 那倒不一定 = not necessarily.",
+      "那倒是 o 那倒也是 (nà dào yě shì): una respuesta que cede: no lo había visto así, pero tienes razón. 那倒不一定 = no necesariamente."
+     ],
+     "ex": [
+      {
+       "s": "“ 打车 比 开车 便宜 。 ” “ 那 倒 也 是 。 ”",
+       "m": [
+        "“A taxi is cheaper than driving.” “That's true, I suppose.”",
+        "«Un taxi sale más barato que ir en coche». «Bueno, eso es verdad»."
+       ]
+      },
+      {
+       "s": "那 倒 是 ， 我 怎么 没 想到 呢 ？",
+       "m": [
+        "That's true, why didn't I think of it?",
+        "Es verdad, ¿cómo no se me ocurrió?"
+       ]
+      },
+      {
+       "s": "“ 贵 的 一定 好 。 ” “ 那 倒 不 一定 。 ”",
+       "m": [
+        "“What's expensive must be good.” “Not necessarily.”",
+        "«Lo caro tiene que ser bueno». «No necesariamente»."
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "“ 一 个 人 去 太 无聊 。 ” “ ____ ， 那 我 陪 你 吧 。 ”",
+       "opts": [
+        "那 倒 也 是",
+        "那 倒 不 是",
+        "那 倒 没有"
+       ],
+       "m": [
+        "“Going alone is too boring.” “That's true. I'll come with you, then.”",
+        "«Ir solo es muy aburrido». «Eso es verdad; entonces te acompaño»."
+       ]
+      },
+      {
+       "s": "“ 有 钱 就 会 幸福 。 ” “ 那 倒 ____ ， 他 就 不 幸福 。 ”",
+       "opts": [
+        "不 一定",
+        "一定",
+        "可能"
+       ],
+       "m": [
+        "“Money makes you happy.” “Not necessarily: he isn't happy.”",
+        "«El dinero da la felicidad». «No necesariamente: él no es feliz»."
+       ]
+      }
+     ],
+     "order": {
+      "s": "那 倒 也 是 ， 我们 再 想想 办法 吧 。",
+      "m": [
+       "That's true, let's think again.",
+       "Es verdad, pensémoslo otra vez."
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -21073,6 +23889,74 @@ export const TEACH: Record<string, Stage[]> = {
       "m": [
        "As for the result, we'll only know tomorrow.",
        "En cuanto al resultado, no lo sabremos hasta mañana."
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "看你说的，瞧他忙的",
+      "看你说的, 好你个 …: reactions between friends",
+      "看你说的, 好你个 …: reacciones entre amigos"
+     ],
+     "text": [
+      "看你说的 (kàn nǐ shuō de) = come now, what a thing to say, a modest answer. 看 / 瞧 (qiáo) + person + adjective + 的: just look how …: 瞧他忙的. 好你个小李！ = oh you, Xiao Li! mock anger.",
+      "看你说的 (kàn nǐ shuō de) = anda ya, qué cosas dices, respuesta modesta. 看 / 瞧 (qiáo) + persona + adjetivo + 的: mira qué …: 瞧他忙的. 好你个小李！ = ¡ay, Xiao Li, qué pillo!, enfado en broma."
+     ],
+     "ex": [
+      {
+       "s": "看 你 说 的 ， 帮 朋友 是 应该 的 。",
+       "m": [
+        "Come now, helping a friend goes without saying.",
+        "Anda ya, ayudar a un amigo es lo normal."
+       ]
+      },
+      {
+       "s": "瞧 他 高兴 的 ， 嘴 都 合 不 上 了 。",
+       "m": [
+        "Just look how happy he is, he can't stop grinning.",
+        "Mira qué contento está, no puede cerrar la boca."
+       ]
+      },
+      {
+       "s": "好 你 个 小李 ， 又 把 我 的 咖啡 喝 了 ！",
+       "m": [
+        "Oh you, Xiao Li, you've drunk my coffee again!",
+        "¡Ay, Xiao Li, ya te has vuelto a beber mi café!"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "“ 太 麻烦 你 了 。 ” “ ____ ， 一点儿 都 不 麻烦 。 ”",
+       "opts": [
+        "看 你 说 的",
+        "好 你 个",
+        "瞧 他 忙 的"
+       ],
+       "m": [
+        "“I've put you to so much trouble.” “Come now, no trouble at all.”",
+        "«Cuánta molestia te he dado». «Anda ya, ninguna molestia»."
+       ]
+      },
+      {
+       "s": "____ 他 急 的 ， 鞋 都 穿 反 了 。",
+       "opts": [
+        "瞧",
+        "听",
+        "叫"
+       ],
+       "m": [
+        "Just look what a hurry he's in, he's got his shoes on the wrong feet.",
+        "Mira qué prisa lleva, se ha puesto los zapatos al revés."
+       ]
+      }
+     ],
+     "order": {
+      "s": "看 你 累 的 ， 快 坐 下 休息 吧 。",
+      "m": [
+       "Look how tired you are, sit down and rest.",
+       "Mira qué cansado estás, siéntate a descansar."
       ],
       "also": []
      }
@@ -24534,10 +27418,10 @@ export const TEACH: Record<string, Stage[]> = {
       },
       {
        "who": "N",
-       "s": "去年 冬天 他 病 了 一 场 ， 整 条 巷子 的 人 才 发现 ， 原来 大家 的 鞋 都 没 坏 。",
+       "s": "去年 冬天 他 病 了 几 天 ， 整 条 巷子 的 人 才 发现 ， 原来 大家 的 鞋 都 没 坏 。",
        "m": [
-        "Last winter he fell ill, and only then did the whole lane notice that nobody's shoes were actually broken.",
-        "El invierno pasado enfermó, y todo el callejón descubrió entonces que nadie tenía los zapatos rotos."
+        "Last winter he was ill for a few days, and only then did the whole lane notice that nobody's shoes were actually broken.",
+        "El invierno pasado estuvo unos días enfermo, y todo el callejón descubrió entonces que nadie tenía los zapatos rotos."
        ]
       }
      ],
@@ -31266,7 +34150,7 @@ export const TEACH: Record<string, Stage[]> = {
        ]
       },
       {
-       "s": "不 就是 一 场 雨 吗 ？ 有 什么 ____ 怕 的 ？",
+       "s": "不 就是 下雨 吗 ？ 有 什么 ____ 怕 的 ？",
        "opts": [
         "好",
         "多",
@@ -32689,7 +35573,7 @@ export const TEACH: Record<string, Stage[]> = {
      ],
      "ex": [
       {
-       "s": "要是 你 有 空 ， 就 来 坐 坐 吧 。",
+       "s": "要是 你 有空 ， 就 来 坐 坐 吧 。",
        "m": [
         "If you have time, drop in. (spoken)",
         "Si tienes un rato, pásate por aquí. (hablado)"

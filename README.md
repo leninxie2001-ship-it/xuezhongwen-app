@@ -329,6 +329,11 @@ All three are in `src/lib/keep.ts` and `src/components/Keep.tsx`. A streak card 
 never against the computer; leaving a game ends the row. Cards are used when the first lesson after the missed days is finished, and only if there
 are enough for all of those days.
 
+Bear level: a line from the level now to the next, worked out from all XP ever earned (`src/lib/level.ts`), so it never goes down. Level n takes
+`min(300, 30 + 30n)` XP to leave. Levels give backgrounds and one fur colour (goal kind `bear` in `src/lib/look.ts`). It is separate from the
+course level (A1, HSK 1) and from the PK points. Weekly goal: a finished lesson on any 5 days, Monday to Sunday. Day 3 gives 50 XP and day 5
+gives 100 XP, outside the daily limit and the weekly ranking.
+
 Quest with a friend: when two friends each earn 300 XP in the same week, both get 50 XP (outside the ranking), and pieces for the bear after 1, 3, 6
 and 10 such weeks. Each phone works this out from the weekly XP in both profiles. `users/{uid}/prev` holds the week before, so that whoever opens the
 app only after Sunday still gets the reward; it needs the current `server/database.rules.json`, and older rules refuse only that field.

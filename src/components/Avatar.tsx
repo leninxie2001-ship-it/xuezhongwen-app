@@ -27,7 +27,7 @@ const FUR: Record<Look['fur'], Fur | null> = {
   rainbow: { f: '', o: '#7A61A8', m: '#FFFFFF', e: '#FFF3DC' }, // f is a gradient, see below
 };
 const RAINBOW = ['#F58C9B', '#FFC98A', '#FFE98F', '#A5E0B5', '#9CC9EC', '#C3A8EA'];
-const BG: Record<Look['bg'], string> = { sky: '#CFE6F7', honey: '#FFE3A6', rose: '#FBD3CF', mint: '#CDEBDD', lilac: '#E3D9F5', cream: '#FFE9C9', night: '#34407A', meadow: '#BFE3F7', sunset: '#FFC98A' };
+const BG: Record<Look['bg'], string> = { sky: '#CFE6F7', honey: '#FFE3A6', rose: '#FBD3CF', mint: '#CDEBDD', lilac: '#E3D9F5', cream: '#FFE9C9', night: '#34407A', meadow: '#BFE3F7', sunset: '#FFC98A', clouds: '#9CCBF0', bamboo: '#DDF0C8', sea: '#BFE8F5', autumn: '#FFE0B0', winter: '#A9C6E6', lantern: '#7A1F2E', blossom: '#DDEBFA', peaks: '#F9D3C0', aurora: '#1E2F52', galaxy: '#2B1F52' };
 const STARS = [[14, 2, 1.8], [30, -7, 1.3], [72, -9, 1.6], [-1, 24, 1.4], [99, 26, 1.8], [4, 44, 1.1], [103, 48, 1.3], [58, -11, 1.1], [92, 12, 1.2]];
 
 const Line = ({ d, c, w = 3.5 }: { d: string; c: string; w?: number }) => <Path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
@@ -185,6 +185,41 @@ const SCENE: Partial<Record<Look['bg'], React.ReactNode>> = {
   sunset: (<>
     {[-75, -50, -25, 0, 25, 50, 75].map((a) => <Path key={a} d="M50 50L43 -40H57Z" fill="#FFE3A6" transform={`rotate(${a} 50 50)`} />)}
     <Path d="M-12 74Q50 58 112 74V106H-12Z" fill="#E98A6B" />
+  </>),
+  // One for the levels of the bear. What is special has to be at the edge: the head covers the middle.
+  clouds: <>{[[16, 4, 1.1], [84, 0, 0.9], [102, 40, 0.8], [-2, 44, 0.9], [4, 84, 1], [98, 82, 1]].map(([x, y, k]) => <Path key={x} transform={`translate(${x} ${y}) scale(${k})`} d="M-17 7A7 7 0 0 1 -11 -5A10 10 0 0 1 8 -7A8 8 0 0 1 16 7Z" fill="#FFFFFF" />)}</>,
+  bamboo: (<>
+    {[-2, 12, 90, 103].map((x, i) => <G key={x}><Path d={`M${x} -16V106`} stroke={i % 3 ? '#6FAE4E' : '#8CC468'} strokeWidth={7} /><Line d={`M${x - 3.5} ${8 + i * 5}H${x + 3.5}M${x - 3.5} ${38 - i * 3}H${x + 3.5}M${x - 3.5} ${70 + i * 3}H${x + 3.5}`} c="#4B8236" w={1.8} /></G>)}
+    <Path d="M14 2Q26 -8 36 -2Q26 4 14 2ZM14 6Q24 4 30 13Q20 14 14 6ZM88 -2Q76 -12 66 -6Q76 0 88 -2ZM88 4Q80 4 74 12Q84 13 88 4Z" fill="#4E9A52" />
+  </>),
+  sea: (<>
+    <Dot x={18} y={2} r={9} c="#FFD34D" />
+    <Path d="M-12 50Q-4 44 4 50T20 50T36 50T52 50T68 50T84 50T100 50T116 50V106H-12Z" fill="#4FA3E0" /><Path d="M-12 68Q-2 61 8 68T28 68T48 68T68 68T88 68T108 68V106H-12Z" fill="#2F7FC2" />
+    <Path d="M92 44L92 16L106 44ZM89 44L89 24L80 44Z" fill="#FFFFFF" /><Path d="M78 47H110L104 56H84Z" fill="#E5383B" />
+  </>),
+  autumn: <>{[[10, 6, 20], [32, -7, 70], [70, -8, 130], [92, 8, 200], [102, 34, 250], [-2, 30, 300], [-1, 58, 40], [102, 62, 100], [8, 84, 160], [94, 88, 220]].map(([x, y, a], i) => <G key={a} transform={`translate(${x} ${y}) rotate(${a})`}><Path d="M0 -9Q7 -2 0 8Q-7 -2 0 -9Z" fill={['#E5582B', '#F28C28', '#C9342E'][i % 3]} /><Line d="M0 -4V12" c="#8F3A1E" w={1.2} /></G>)}</>,
+  winter: (<>
+    <Path d="M-12 62Q12 46 40 62Q78 42 112 58V106H-12Z" fill="#FFFFFF" />
+    {[[2, 50], [97, 48]].map(([x, y]) => <Path key={x} d={`M${x} ${y - 30}L${x + 9} ${y - 14}H${x + 5}L${x + 12} ${y + 4}H${x - 12}L${x - 5} ${y - 14}H${x - 9}Z`} fill="#3F8068" />)}
+    {[[14, 4], [30, -6], [48, -10], [70, -5], [86, 5], [20, 18], [80, 16], [102, 10], [-3, 12]].map(([x, y]) => <Dot key={x} x={x} y={y} r={2.2} c="#FFFFFF" />)}
+  </>),
+  lantern: <>{[[10, 8, 1], [90, 8, 1], [32, -5, 0.7], [68, -5, 0.7], [0, 50, 0.9], [101, 50, 0.9]].map(([x, y, k]) => <G key={x} transform={`translate(${x} ${y}) scale(${k})`}><Line d="M0 -40V-9M0 9V17" c="#FFC247" w={1.6} /><Ellipse cx={0} cy={0} rx={11} ry={9} fill="#F0503C" stroke="#FFC247" strokeWidth={1.4} /><Line d="M0 -8V8M-5 -7Q-8 0 -5 7M5 -7Q8 0 5 7" c="#FFC247" w={1} /></G>)}</>,
+  blossom: (<>
+    <Line d="M-14 30Q10 14 26 -4M4 17Q2 2 10 -8M114 34Q96 18 74 -2M97 19Q100 4 92 -8" c="#7A4B3A" w={4.5} />
+    {[[-3, 24], [9, 9], [24, -3], [5, -2], [102, 26], [90, 10], [76, -3], [97, 0], [-1, 44], [104, 50]].map(([x, y]) => <G key={x} transform={`translate(${x} ${y})`}>{[0, 72, 144, 216, 288].map((a) => <Ellipse key={a} cx={0} cy={-4.4} rx={3} ry={4} fill="#F7A9BF" transform={`rotate(${a})`} />)}<Dot x={0} y={0} r={1.7} c="#FFC247" /></G>)}
+  </>),
+  peaks: (<>
+    <Path d="M-16 66L10 2L34 50L62 -8L92 46L106 20L120 66V106H-16Z" fill="#7C86B5" /><Path d="M10 2L2 21L9 17L13 22L19 20ZM62 -8L52 13L60 9L66 15L74 13ZM106 20L99 33L106 31L112 34Z" fill="#FFFFFF" />
+    <Path d="M-12 78Q14 62 50 78Q84 62 112 76V106H-12Z" fill="#5A6698" />
+  </>),
+  aurora: (<>
+    <Line d="M-12 26Q14 -12 44 4T112 -4" c="#5BE0A8" w={9} /><Line d="M-12 40Q12 6 46 16T112 10" c="#4FC3D9" w={6} /><Line d="M-12 12Q18 -22 48 -6T112 -16" c="#A98BEA" w={6} />
+    {[[0, 58], [102, 40], [98, 66], [6, 74]].map(([x, y]) => <Dot key={x} x={x} y={y} r={1.6} c="#FFFFFF" />)}
+  </>),
+  galaxy: (<>
+    {STARS.map(([x, y, r]) => <Dot key={x} x={x} y={y} r={r} c="#FFFFFF" />)}
+    <Dot x={13} y={8} r={8} c="#F2A65A" /><Ellipse cx={13} cy={8} rx={15} ry={4} fill="none" stroke="#FFE3A6" strokeWidth={2.2} transform="rotate(-22 13 8)" />
+    <Dot x={94} y={64} r={7} c="#4FC3D9" /><Path d={star(87, 4, 6)} fill="#FFD34D" /><Path d={star(3, 62, 4)} fill="#F7A9BF" />
   </>),
 };
 

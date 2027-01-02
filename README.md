@@ -12,7 +12,7 @@ in 29 themed units, the rest in lessons of 10 words), each word with
 pinyin, English and Spanish meaning and an example
 sentence; flashcards with audio,
 quizzes, daily spaced review of words and mock exam mistakes, weekly friends ranking, live PK, group game rooms, quiz alarm, and
-speaking practice with pronunciation scores from Azure AI Speech.
+speaking practice that hears wrong sounds and tones.
 
 ## Content
 
@@ -96,8 +96,8 @@ need a reading in `EXTRA` in `src/lib/teach.ts` or another word), words taught l
 
 ### Films of grammar points
 
-28 grammar points (25 of HSK 1 to 4, 3 of Spanish) start with a film of one to three sentences: each word lights up when the picture
-shows what it means, then the sentence is read aloud. `src/components/TeachFilm.tsx` plays them, `TeachFilms1.tsx` to `TeachFilms3.tsx`
+40 grammar points (25 of HSK 1 to 4, 15 of Spanish) start with a film of one to three sentences: each word lights up when the picture
+shows what it means, then the sentence is read aloud. `src/components/TeachFilm.tsx` plays them, `TeachFilms1.tsx` to `TeachFilms4.tsx`
 draw them with the things in `teachKit.tsx`, and the lists at the end of those files say which point has which film. The sentences
 are the lesson's own examples or questions, which have a translation and mostly a recording. After changing a film or a text in `content/teach/`, run
 `node scripts/check-films.mjs`. With less motion set on the phone, only the last picture is shown.
@@ -140,6 +140,25 @@ take a part. The conversations inside the lessons start covered too. Check the w
 Once 8 words have not been seen for a week, Review and Me offer a check of up to 20 of them, half to recognise and half to write
 (`src/lib/memory.ts`). Every word is asked once, and the two results are kept apart. They show what has stayed, which the score of a
 lesson does not. There is a new check at most once a week. The results are saved with the learner's progress only.
+
+## Speaking
+
+"Say it" on a lesson card, the Speak page and the role play of conversations record the learner and mark every Chinese character as right,
+wrong tone, wrong sound or not heard (`src/components/SayIt.tsx`). This runs in the browser; the recording is not sent anywhere. In `src/lib/hear/`:
+
+- The model is a 3M-parameter zipformer transducer from [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache 2.0; 5.4 MB, in
+  `public/hear/zh-1/`). Its units are pinyin initials and finals **with the tone**, so it can be asked how well "mǎ" fits compared with "má".
+  Ordinary speech recognition writes the usual characters and hides a wrong tone. `scripts/build-hear.mjs` copies ONNX Runtime Web next to it
+  (14.8 MB, about 4 MB compressed).
+- `fbank.ts` makes the same features as Kaldi, `model.ts` runs the model, `score.ts` compares what was heard with the other tones and with
+  sounds that are easy to mix up, `readings.ts` says which readings are right (the 3-3 rule, light syllables, 一 and 不).
+- Measured with Audio-CMN: 92% of the words said by a native speaker are accepted whole, another word of the same length never (0 of 221).
+  It notices about 84% of single syllables really said with a wrong tone. Learners and children have not been measured; the screen says it can be wrong.
+- The constants in `score.ts` come from these measurements. A frequent word pulls the model to its usual tone (any "ni" sounds like nǐ), so
+  part of that expectation is taken off.
+
+The Spanish and English courses record and compare by ear. So does the installed app, or it scores with Azure when
+`EXPO_PUBLIC_SPEECH_TOKEN_URL` is set: the model would need a native module there.
 
 ## Daily review
 
@@ -190,7 +209,7 @@ time in the header). The home-screen name is "Aprendoso", and "学熊" on a phon
 ## Let friends try it in a browser
 
 `npm run build:web`, then in `server/`: `firebase deploy --only hosting --project <your-project>`. Friends open the link on
-any phone. The browser version has lessons, review, PK and game rooms; recording and the alarm need the installed app. Progress is kept
+any phone. The browser version has lessons, review, speaking, PK and game rooms; the alarm needs the installed app. Progress is kept
 in that browser. Set up friends and live PK first, so its settings are in the build. (Expo Go on an iPhone only opens a project when
 phone and computer use the same Expo account, so it does not work for sharing with friends.)
 
@@ -322,6 +341,11 @@ Friends receive the bear as six to eight characters in `users/{uid}/look`, and o
 All three are in `src/lib/keep.ts` and `src/components/Keep.tsx`. A streak card saves one missed day. It is earned with 10 PK wins in all or 5 in a row,
 never against the computer; leaving a game ends the row. Cards are used when the first lesson after the missed days is finished, and only if there
 are enough for all of those days.
+
+Bear level: a line from the level now to the next, worked out from all XP ever earned (`src/lib/level.ts`), so it never goes down. Level n takes
+`min(300, 30 + 30n)` XP to leave. Levels give backgrounds and one fur colour (goal kind `bear` in `src/lib/look.ts`). It is separate from the
+course level (A1, HSK 1) and from the PK points. Weekly goal: a finished lesson on any 5 days, Monday to Sunday. Day 3 gives 50 XP and day 5
+gives 100 XP, outside the daily limit and the weekly ranking.
 
 Quest with a friend: when two friends each earn 300 XP in the same week, both get 50 XP (outside the ranking), and pieces for the bear after 1, 3, 6
 and 10 such weeks. Each phone works this out from the weekly XP in both profiles. `users/{uid}/prev` holds the week before, so that whoever opens the

@@ -8,6 +8,7 @@ import { Bear } from '../../components/Bear';
 import { CourseSheet, TITLE } from '../../components/CourseSheet';
 import { Icon, type IconName } from '../../components/Icon';
 import { LangSwitch } from '../../components/LangSwitch';
+import { LevelChip } from '../../components/Level';
 import { StreakSheet } from '../../components/StreakSheet';
 import { Welcome } from '../../components/Welcome';
 import { useAccount } from '../../lib/account';
@@ -31,7 +32,7 @@ function Header() {
       <Pressable style={chip} hitSlop={{ top: 10, bottom: 10 }} onPress={() => setStreak(true)} accessibilityRole="button" accessibilityLabel={t.stT(streakNow())} testID="streak">
         <Text style={{ color: '#fff', fontWeight: '800', userSelect: 'none' }}>🔥 {t.days(streakNow())}</Text>
       </Pressable>
-      <View style={chip}><Text style={{ color: '#fff', fontWeight: '800' }}>{s.xp} XP</Text></View>
+      <LevelChip />
       {s.learn === 'zh' && width >= 360 && <Pressable onPress={() => set((x) => ({ ...x, lang: x.lang === 'en' ? 'es' : 'en' }))}
         style={{ borderWidth: 2, borderColor: 'rgba(255,255,255,.7)', borderRadius: 10, paddingVertical: 4, paddingHorizontal: 10 }}>
         <Text style={{ color: '#fff', fontWeight: '800' }}>{s.lang === 'en' ? 'ES' : 'EN'}</Text>
@@ -74,7 +75,7 @@ function Side({ state, descriptors, emitter, navigateToTab }: BottomTabBarProps)
       <View style={{ flex: 1 }} />
       <View style={sd.stats}>
         <Pressable style={{ flex: 1 }} onPress={() => setStreak(true)} accessibilityRole="button" accessibilityLabel={t.stT(streakNow())}><Text style={sd.statN}>🔥 {streakNow()}</Text><Text style={sd.statL}>{t.streak}</Text></Pressable>
-        <View style={{ flex: 1 }}><Text style={sd.statN}>{s.xp}</Text><Text style={sd.statL}>XP</Text></View>
+        <LevelChip side />
       </View>
       {s.learn === 'zh' && <View style={{ marginTop: 10 }}><LangSwitch /></View>}
       <StreakSheet open={streak} onClose={() => setStreak(false)} />
@@ -96,7 +97,7 @@ const sd = StyleSheet.create({
   statL: { fontSize: 13, color: C.mute },
 });
 
-// Five places at the bottom. Speaking opens from Learn and the alarm from my page; both need the installed app, so browsers do not show them.
+// Five places at the bottom. Speaking opens from Learn and the alarm from my page; the alarm needs the installed app.
 const EXTRA = ['speak', 'alarm'];
 
 const icon = (name: IconName) => ({ focused }: { focused: boolean }) => <Icon name={name} size={28} pale={!focused} />;

@@ -3,9 +3,11 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Almost, ShieldSaved } from '../../components/Keep';
+import { LevelCard } from '../../components/Level';
 import { Bear } from '../../components/Bear';
 import { NextStep } from '../../components/NextStep';
 import { Quiz } from '../../components/Quiz';
+import { SaySheet } from '../../components/SayIt';
 import { WordPic } from '../../components/WordPic';
 import { WriteSheet } from '../../components/WriteSheet';
 import { hasPicture } from '../../lib/actions';
@@ -13,6 +15,7 @@ import { useEndChime } from '../../lib/chime';
 import { UNITS } from '../../lib/data';
 import { pairItems, pairMeaning, pairParts, pairPinyin, pairsOf, pairText } from '../../lib/pairs';
 import { CHECK, exMeaning, finalTypes, fit, makeItems, meaning, say, unitTitle } from '../../lib/quiz';
+import { SPEAK } from '../../lib/speakText';
 import { useStore } from '../../lib/store';
 import { STUDY } from '../../lib/studyText';
 import { C, S } from '../../lib/theme';
@@ -34,6 +37,8 @@ function Lesson({ unit }: { unit: number }) {
   const [phase, setPhase] = useState<'cards' | 'check' | 'final' | 'result'>('cards');
   const [part, setPart] = useState(0); // which group of cards
   const [writing, setWriting] = useState(false);
+  const [saying, setSaying] = useState(false);
+  const spoken = useRef(new Set<string>());
   const [i, setI] = useState(0);
   const [run, setRun] = useState(0);
   const [res, setRes] = useState({ ok: 0, gain: 0, pct: 0, newUnlock: false });
@@ -89,6 +94,7 @@ function Lesson({ unit }: { unit: number }) {
             ))}
           </View>
           <View style={[pass ? S.tip : S.note, { alignSelf: 'stretch' }]}><Text style={pass ? S.tipT : S.noteT}>{res.newUnlock ? t.unlock : pass ? t.goalDone : t.need80}</Text></View>
+          <LevelCard gain={res.gain} week />
           <ShieldSaved />
           <Almost one />
           {pass && <NextStep c={u.c} lv={u.lv} />}
@@ -115,9 +121,10 @@ function Lesson({ unit }: { unit: number }) {
           <Text style={[st.big, { fontSize: fit(w, hasPicture(w) ? 72 : 96) }]}>{w.h}</Text>
           <Text style={st.py}>{w.p}</Text>
           <Text style={st.mean}>{meaning(w, lang)}</Text>
-          <View style={{ flexDirection: 'row', gap: 10 }}>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 10 }}>
             <Pressable style={st.spk} accessibilityRole="button" onPress={() => say(w.h, u.c)}><Text style={st.spkT}>🔊 {t.listen}</Text></Pressable>
             {u.c === 'zh' && <Pressable style={st.spk} accessibilityRole="button" onPress={() => setWriting(true)}><Text style={st.spkT}>✍️ {x.write}</Text></Pressable>}
+            <Pressable style={st.spk} accessibilityRole="button" onPress={() => setSaying(true)}><Text style={st.spkT}>🎤 {SPEAK[lang].say}</Text></Pressable>
           </View>
           <Pressable style={st.ex} onPress={() => say(w.ex, u.c)}>
             <Text style={{ fontSize: 20, color: C.ink }}>{w.ex}  🔊</Text>
@@ -151,6 +158,7 @@ function Lesson({ unit }: { unit: number }) {
         </View>
       </View>
       {writing && <WriteSheet w={w} onClose={() => setWriting(false)} />}
+      {saying && <SaySheet w={w} onClose={() => setSaying(false)} onGood={() => { if (!spoken.current.has(w.key)) { spoken.current.add(w.key); addXP(5); } }} />}
     </SafeAreaView>
   );
 }

@@ -1,7 +1,8 @@
 import { router } from 'expo-router';
-import { FlatList, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { Icon, type IconName } from '../../components/Icon';
+import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Icon, } from '../../components/Icon';
 import { Almost, ShieldWaits } from '../../components/Keep';
+import { WeekLine } from '../../components/Level';
 import { Tile, Tiles } from '../../components/Tiles';
 import { ToneLine } from '../../components/ToneLine';
 import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
@@ -37,7 +38,6 @@ export default function Learn() {
   const nextU = next?.unit != null ? UNITS[next.unit] : undefined;
   const started = nodes.some((n) => s.best[n.id] != null);
   const go = (n: Node) => openNode(c, lv, n);
-  const dayXP = s.day.d === today() ? s.day.xp : 0;
 
   const levelRow = (
       <View style={st.lvRow}>
@@ -56,9 +56,9 @@ export default function Learn() {
   const count = (ids: string[]) => `${ids.filter((id) => s.best[id] != null).length} / ${ids.length}`;
   // Everything beside the path, small, so that the path itself stays in sight.
   const tiles: Tile[] = [
+    { id: 'speak', icon: 'speak', title: t.spT, go: () => router.navigate('/speak') },
     ...(listens.length ? [{ id: 'listen', icon: 'talks' as const, title: t.lisTile, sub: count(listens.map((_, k) => listenId(c, lv, k))), go: () => router.push({ pathname: '/listen', params: { c, lv } }) }] : []),
     ...(stories.length ? [{ id: 'stories', icon: 'story' as const, title: t.stories, sub: count(stories.map((_, k) => storyId(c, lv, k))), go: () => router.push({ pathname: '/stories', params: { c, lv } }) }] : []),
-    ...(Platform.OS !== 'web' ? [{ id: 'speak', icon: 'speak' as const, title: t.spT, go: () => router.navigate('/speak') }] : []),
     ...(c === 'zh' && !tonesNew ? [{ id: 'tones', tone: true, title: x.toneT, sub: tones != null ? x.toneDone(tones) : undefined, go: () => router.push('/tones') }] : []),
     ...(exam ? [{ id: 'mock', icon: 'test' as const, title: mock.entry, sub: mockBest != null ? mock.best(Math.round((mockBest * maxOf(exam)) / 100), maxOf(exam)) : `${minutesOf(exam)} min`, go: () => router.push({ pathname: '/mock', params: { c, lv } }) }] : []),
     { id: 'place', icon: 'level', title: t.place, go: () => router.push('/place') },
@@ -89,7 +89,8 @@ export default function Learn() {
             <View style={{ flex: 1 }}>
               <Text style={st.nextT}>{nodeName(c, lv, next, lang, t)}</Text>
               <Text style={st.nd}>{nextU ? `${nextU.words.length} ${t.words}` : next.step === 'l' ? levelTitle(c, lv) : next.step === 'r' ? t.stories : title(stages[next.k].title, lang)}</Text>
-              <Text style={[st.goal, doneToday && { color: C.jade }]}>{doneToday ? `✓ ${t.goalOk} · ${dayXP} XP` : t.goalLeft}</Text>
+              <Text style={[st.goal, doneToday && { color: C.jade }]}>{doneToday ? `✓ ${t.goalOk}` : t.goalLeft}</Text>
+              <WeekLine small />
             </View>
           </View>
           <Pressable style={S.btn} onPress={() => go(next)}>

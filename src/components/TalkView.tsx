@@ -1,11 +1,13 @@
 import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Course } from '../lib/data';
+import { canJudge } from '../lib/hear/engine';
 import { hush, say } from '../lib/quiz';
 import { useStore } from '../lib/store';
 import { STUDY } from '../lib/studyText';
 import { isText, pinyin, show, Talk, title, tx } from '../lib/teach';
 import { C, S } from '../lib/theme';
+import { SayIt } from './SayIt';
 
 const WHO: Record<string, 'f' | 'm'> = { A: 'f', B: 'm' }; // two voices
 
@@ -24,6 +26,9 @@ export function TalkView({ c, talk, easy, open, last, onDone }: { /** The text i
   const voice = (i: number, onDone?: () => void) => say(show(c, lines[i].s), c, { who: WHO[lines[i].who], onDone });
   const playFrom = (i: number) => { setAt(i); voice(i, () => (i + 1 < lines.length ? playFrom(i + 1) : setAt(-1))); };
   const goRole = (i: number) => { setAt(i); setShown(false); if (lines[i].who === 'A') voice(i); };
+  // In the role play the learner says the covered line, and it is checked where that is possible.
+  const line = role && lines[at]?.who === 'B' ? show(c, lines[at].s) : '', read = c === 'zh' && line ? pinyin(lines[at].s) : undefined;
+  const checked = !!line && canJudge(c, line, read);
   const mine = role && lines[at]?.who === 'B' && !shown;
 
   return (<>
@@ -50,6 +55,7 @@ export function TalkView({ c, talk, easy, open, last, onDone }: { /** The text i
           </Pressable>
         );
       })}
+      {checked && <View style={{ marginTop: 10 }}><SayIt key={at} c={c} text={line} pinyin={read} size={30} blind={!shown} onResult={() => setShown(true)} /></View>}
     </ScrollView>
     <View style={S.foot}>
       {!role ? (

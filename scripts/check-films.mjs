@@ -9,7 +9,7 @@ const points = new Map(Object.entries(TEACH).flatMap(([lv, stages]) => stages.fl
 const SIGN = /^[。，？！、：；…“”]+$/;
 let bad = 0, films = 0, sentences = 0;
 const fail = (x) => { bad++; console.log(x); };
-for (const file of ['src/components/TeachFilms1.tsx', 'src/components/TeachFilms2.tsx', 'src/components/TeachFilms3.tsx']) {
+for (const file of ['src/components/TeachFilms1.tsx', 'src/components/TeachFilms2.tsx', 'src/components/TeachFilms3.tsx', 'src/components/TeachFilms4.tsx']) {
   const src = ts.createSourceFile(file, readFileSync(file, 'utf8'), ts.ScriptTarget.ES2022, true, ts.ScriptKind.TSX), parts = new Map();
   const num = (n) => Number(n.getText());
   const visit = (n) => {

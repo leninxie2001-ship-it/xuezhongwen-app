@@ -23,6 +23,14 @@ e Al cabo de un rato volvió con dos cafés.|过了一会儿，他拿着两杯�
 f Todo estaba tranquilo y, ____, oímos un grito.|de repente;por fin;siempre|一切都很安静，突然我们听到一声喊叫。
 f Después de tres intentos, ____ aprobé el examen.|por fin;de repente;mientras|考了三次，我终于通过了。
 o Entonces sonó el teléfono otra vez.|这时电话又响了。
+G por 还有这些用法：por la calle、por teléfono
+! por 不只是“因为”。经过或在某个范围里：pasear por el parque；方式：hablar por teléfono；价钱和交换：por diez euros；时间：por la mañana；频率：dos veces por semana。para 说的是目的、对象、方向和期限：para el lunes（星期一以前要）。
+e Paseamos por el centro.|我们在市中心散步。
+e Lo compré por diez euros.|我花十欧元买的。
+e Voy al gimnasio dos veces por semana.|我每周去两次健身房。
+f Hablamos ____ teléfono todas las noches.|por;para;a|我们每天晚上打电话。
+f Necesito el informe ____ el lunes.|para;por;de|这份报告我星期一要。
+o Viajamos por el sur de España en verano. / En verano viajamos por el sur de España.|夏天我们在西班牙南部旅行。
 T La maleta cambiada（拿错的箱子）
 - El año pasado volé a Bogotá por primera vez. Nunca había viajado tan lejos.|去年我第一次飞去波哥大。我以前从来没有去过那么远的地方。
 - En el aeropuerto recogí mi maleta y fui en taxi al hotel.|在机场我取了箱子，坐出租车去了酒店。
@@ -57,6 +65,14 @@ e Ojalá encuentres un buen trabajo.|但愿你找到好工作。
 f ¡Que ____ un buen fin de semana!|tengas;tienes;tener|周末愉快！
 f Ojalá ____ aprobar todos.|podamos;podemos;poder|但愿我们都能通过。
 o Ojalá no sea nada grave.|但愿不是什么严重的事。
+G 好的地方、最重要的：lo bueno、lo mejor
+! lo + 形容词（阳性单数）= ……的事、……的地方：lo bueno（好的地方）、lo importante（重要的事）、lo mejor de …（……最好的部分）。lo de + 名词 = ……那件事：lo de ayer（昨天那件事）。lo 后面不能跟名词。
+e Lo importante es estar juntos.|重要的是在一起。
+e Lo mejor del viaje fue la comida.|这次旅行最棒的是吃的。
+e Perdona por lo de ayer.|昨天的事对不起。
+f ____ difícil es empezar.|Lo;El;La|难的是开始。
+f ____ peor fue el tiempo.|Lo;Las;Los|最糟糕的是天气。
+o Lo mejor del barrio es el parque. / El parque es lo mejor del barrio.|这个小区最好的地方是公园。
 D Una despedida（告别）
 A Bueno, mi avión sale en una hora. Tengo que irme.|好了，我的飞机一小时后起飞，得走了。
 B ¡Que tengas un buen viaje! Y quiero que me escribas cuando llegues.|一路顺风！到了以后给我写信。
@@ -91,6 +107,14 @@ e Es verdad que trabaja mucho.|他确实工作很多。
 f No pienso que él ____ culpable.|sea;es;será|我不认为他有罪。
 f Está claro que ellos no ____ venir.|quieren;quieran;querer|很明显他们不想来。
 o No creo que lleguen a tiempo.|我觉得他们不会准时到。
+G 非常非常：-ísimo、-ísima
+! 形容词去掉最后的元音，加 -ísimo、-ísima = 非常：mucho → muchísimo，caro → carísimo。注意拼写：rico → riquísimo，largo → larguísimo。前面不能再加 muy。口语里也常用 súper：súper fácil。
+e La cena estaba riquísima.|晚饭好吃极了。
+e Me alegro muchísimo.|我高兴极了。
+e Este hotel es carísimo.|这家酒店贵极了。
+f Estas botas son ____.|comodísimas;muy comodísimas;comodísima|这双靴子舒服极了。
+f El examen fue ____.|dificilísimo;dificilísima;muy dificilísimo|考试难极了。
+o El tren era rapidísimo y muy cómodo. / El tren era muy cómodo y rapidísimo.|火车非常快，也很舒服。
 D Un vecino ruidoso（吵闹的邻居）
 A Me molesta mucho que el vecino toque la batería por la noche.|邻居晚上打鼓，我真受不了。
 B Es normal que estés enfadada. ¿Has hablado con él?|你生气很正常。你跟他谈过吗？
@@ -126,6 +150,14 @@ e Deberías ir al médico.|你应该去看医生。
 f Yo en tu lugar ____ ese trabajo.|aceptaría;acepté;acepte|我要是你，就接受那份工作。
 f ¿Le ____ cerrar la ventana?|importaría;importó;importe|您介意关一下窗户吗？
 o Nos gustaría reservar una mesa para dos.|我们想订一张两个人的桌子。
+G 互相：se quieren、nos ayudamos
+! nos、os、se 也可以表示“互相”，动词用复数：Nos vemos mañana（明天见）、Se quieren mucho（他们很相爱）。想说得更清楚，就加 el uno al otro：Se ayudan el uno al otro。
+e Nos conocimos en la universidad.|我们是在大学认识的。
+e Mis padres se quieren mucho.|我父母很相爱。
+e Los vecinos se ayudan el uno al otro.|邻居们互相帮助。
+f Ana y Luis ____ escriben todos los días.|se;les;nos|安娜和路易斯每天互相写信。
+f Mi amiga y yo ____ contamos todo.|nos;se;os|我和我朋友什么都互相说。
+o Nos vemos mañana en la estación. / Mañana nos vemos en la estación.|明天车站见。
 D ¿Quién será?（会是谁呢？）
 A Han llamado a la puerta. ¿Quién será a estas horas?|有人敲门。这个时候会是谁呢？
 B Será el vecino. Siempre necesita sal.|大概是邻居吧，他总是缺盐。
@@ -160,6 +192,14 @@ e Hago deporte para estar en forma.|我运动是为了保持身体好。
 f Abro la ventana para que ____ aire fresco.|entre;entra;entrar|我开窗让新鲜空气进来。
 f Ha venido para ____ con usted.|hablar;hable;que habla|他是来跟您谈话的。
 o Habla más alto para que te oigamos.|大声一点儿，好让我们听见。
+G 随便哪个：cualquier、cualquiera、varios
+! cualquier 放在单数名词前面，阳性阴性都一样：cualquier día（哪天都行）、cualquier cosa。单独用，或者后面有 de 时，是 cualquiera：cualquiera de ellos。varios / varias = 好几个，总是复数。
+e Puedes llamarme a cualquier hora.|你什么时候都可以给我打电话。
+e Cualquiera puede aprender a nadar.|谁都能学会游泳。
+e He leído este libro varias veces.|这本书我看过好几遍。
+f ____ de estos dos me gusta.|Cualquiera;Cualquier;Varios|这两个里面哪个我都喜欢。
+f Si tienes ____ problema, dímelo.|cualquier;cualquiera;varios|你有什么问题就告诉我。
+o Puedes venir a casa cualquier día. / Puedes venir cualquier día a casa. / Cualquier día puedes venir a casa.|你哪天来我家都行。
 T La carta del abuelo（爷爷的信）
 - Cuando mi abuelo cumplió ochenta años, nos dio a cada nieto un sobre cerrado.|爷爷八十岁的时候，给每个孙子孙女一个封好的信封。
 - “Ábranlo cuando terminen la carrera”, dijo. “No antes.”|“大学毕业时再打开，”他说，“不要提前。”
@@ -194,6 +234,14 @@ e A pesar del frío, se bañaron en el mar.|尽管很冷，他们还是下海游
 f ____ estaba enferma, fue a trabajar.|Aunque;Como;Porque|她虽然病了，还是去上班了。
 f A pesar ____ ser joven, tiene mucha experiencia.|de;que;a|他虽然年轻，却很有经验。
 o Aunque estudió mucho, no aprobó el examen. / No aprobó el examen aunque estudió mucho.|他虽然学得很努力，还是没通过考试。
+G 一半、两倍、大多数：la mitad、el doble、la mayoría
+! la mitad de = 一半，el doble de = 两倍，la mayoría de = 大多数，un tercio de = 三分之一。几倍用 veces：tres veces más。la mayoría de + 复数名词后面，动词用单数或复数都对：La mayoría de los alumnos viene / vienen。
+e La mitad de la clase está enferma.|班里有一半人病了。
+e Ahora gano el doble.|我现在挣的是以前的两倍。
+e La mayoría de la gente va en metro.|大多数人坐地铁去。
+f Solo he leído la ____ del libro.|mitad;doble;medio|这本书我只看了一半。
+f Este piso cuesta el ____ que el otro.|doble;mitad;mayoría|这套房子的价钱是那套的两倍。
+o La mayoría de mis amigos trabaja aquí. / Aquí trabaja la mayoría de mis amigos.|我的大多数朋友在这里工作。
 T El corredor más lento（跑得最慢的人）
 - Como mi médico me dijo que tenía que hacer deporte, me apunté a una carrera de diez kilómetros.|因为医生说我必须运动，我就报名参加了一个十公里的赛跑。
 - Me había preparado solo dos semanas, así que no esperaba ganar.|我只准备了两个星期，所以没指望能赢。
@@ -228,6 +276,14 @@ e Me pide que le ayude.|他请我帮他。
 f “¡Espera!” → Dice que ____.|esperes;esperas;esperar|他让你等一下。
 f Mamá dice que ____ la mesa, que ya está la comida.|pongas;pones;pondrás|妈妈让你摆桌子，饭已经好了。
 o Dile que venga mañana a las nueve.|让他明天九点来。
+G 也不……也不：ni … ni、ni siquiera
+! ni … ni … = 既不……也不……。放在动词后面时，前面要有 no：No como ni carne ni pescado。ni siquiera = 连……都不：Ni siquiera me saludó。反过来，tanto … como … 是“……和……都”。
+e No tengo ni tiempo ni dinero.|我既没有时间，也没有钱。
+e Ni siquiera me llamó.|他连电话都没给我打。
+e Ni mi hermano ni yo sabemos cocinar.|我哥哥和我都不会做饭。
+f No bebe ____ café ni té.|ni;o;también|他既不喝咖啡，也不喝茶。
+f Estaba tan cansado que ____ siquiera cené.|ni;no;nada|我累得连晚饭都没吃。
+o No me gusta ni el frío ni el calor. / No me gusta ni el calor ni el frío.|我既不喜欢冷，也不喜欢热。
 D El recado（留言）
 A Ha llamado tu jefa mientras te duchabas.|你洗澡的时候，你的老板打电话来了。
 B ¿Mi jefa? ¿Qué quería?|我老板？她有什么事？
@@ -263,6 +319,14 @@ e Con el dinero se volvió egoísta.|有了钱以后，他变得自私了。
 f Estudió mucho y ____ abogada.|se hizo;se puso;se quedó|她努力学习，当上了律师。
 f Cuando la vio, ____ rojo.|se puso;se hizo;se volvió de|看见她的时候，他脸红了。
 o Todos nos quedamos sorprendidos con la noticia. / Con la noticia todos nos quedamos sorprendidos.|听到这个消息，我们都很惊讶。
+G 连、除了、只有：incluso、excepto、solo
+! incluso 或 hasta = 连……也：Incluso los niños lo saben。excepto、menos 或 salvo = 除了……以外（不包括）：todos menos yo，后面用 yo、tú。además de = 除了……还有（包括）。solo = 只。
+e Incluso mi abuelo usa el móvil.|连我爷爷也用手机。
+e El museo abre todos los días excepto los lunes.|博物馆除了星期一每天都开。
+e Además de inglés, habla chino.|除了英语，他还会说中文。
+f Vinieron todos ____ Marta, que estaba enferma.|menos;ni;sin|除了生病的玛尔塔，大家都来了。
+f ____ de cantar, toca la guitarra.|Además;Excepto;Incluso|他除了唱歌，还弹吉他。
+o Todos lo sabían excepto yo. / Excepto yo lo sabían todos. / Lo sabían todos excepto yo.|除了我，大家都知道。
 D ¿Sigues tocando?（你还在弹吗？）
 A ¡Sergio! ¡Llevaba años sin verte! ¿Sigues tocando la guitarra?|塞尔希奥！好多年没见你了！你还在弹吉他吗？
 B Sí, pero solo los fines de semana. Me hice profesor de música.|还弹，不过只在周末。我当了音乐老师。
@@ -297,6 +361,14 @@ e Las entradas están agotadas.|票卖完了。
 f Las ventanas están ____.|abiertas;abierto;abriendo|窗户开着。
 f Este libro ____ escrito en catalán.|está;ha;es estado|这本书是用加泰罗尼亚语写的。
 o La mesa ya está puesta.|桌子已经摆好了。
+G 我的一个朋友：un amigo mío
+! mío、tuyo、suyo、nuestro 可以放在名词后面：un amigo mío = 我的一个朋友，mi amigo = 我那个朋友（已经知道是谁）。也可以跟数字和 algunos：dos primas mías。ser 后面不加冠词，说东西是谁的：Este libro es mío；加冠词是从几个里面指出来：Este es el mío。
+e Un amigo mío vive en Bogotá.|我的一个朋友住在波哥大。
+e Esa maleta es nuestra.|那个行李箱是我们的。
+e Han venido dos compañeras tuyas.|你的两个女同事来了。
+f Ayer conocí a una prima ____.|tuya;tu;tuyo|昨天我认识了你的一个表妹。
+f ¿De quién es esta chaqueta? Es ____.|mía;mi;mío|这件外套是谁的？是我的。
+o Una amiga mía trabaja en el aeropuerto. / En el aeropuerto trabaja una amiga mía.|我的一个朋友在机场工作。
 D Un mal día en la cocina（厨房里糟糕的一天）
 A ¿Qué ha pasado aquí? ¡El suelo está lleno de cristales!|这里怎么了？地上全是玻璃！
 B Se me ha caído la jarra. Y se me ha quemado el arroz.|我把水壶掉了，米饭也烧煳了。
@@ -331,6 +403,14 @@ e No hay nada que me guste.|没有我喜欢的。
 f ¿Conoces a alguien que ____ arreglar ordenadores?|sepa;sabe a;saber|你认识会修电脑的人吗？
 f Mi hermano tiene un perro que ____ abrir puertas.|sabe;sepa;saber|我弟弟有一只会开门的狗。
 o Necesitamos una persona que tenga experiencia.|我们需要一个有经验的人。
+G 让、不让、看见别人做：dejar、hacer、ver + 动词
+! dejar + 人 + 动词原形 = 让、允许：Mis padres no me dejan salir。hacer + 动词原形 = 使、让人觉得：Me hizo reír。ver 和 oír + 动词原形 = 看见、听见某人做某事：La oí cantar。人用 me、te、lo、la … 放在前面。
+e Mi madre no me deja salir solo.|我妈妈不让我一个人出去。
+e Esa película me hizo llorar.|那部电影让我哭了。
+e Te vi entrar en el banco.|我看见你走进银行了。
+f ¿Me ____ usar tu ordenador un momento?|dejas;haces;ves|能让我用一下你的电脑吗？
+f Siempre nos hace ____ con sus historias.|reír;reímos;riendo|他的故事总是让我们笑。
+o Anoche oí cantar a los vecinos. / Oí cantar a los vecinos anoche.|昨天晚上我听见邻居们唱歌了。
 D El compañero de piso ideal（理想的室友）
 A Buscamos a alguien que sea limpio y que no fume.|我们找一个爱干净、不抽烟的人。
 B Yo no fumo. Y lo que más me gusta en la vida es ordenar.|我不抽烟。我这辈子最喜欢的就是收拾东西。
@@ -365,6 +445,14 @@ e Yo que tú no diría nada.|我要是你，就什么都不说。
 f Lo mejor es que ____ a la policía.|llames;llamas;llamarías|你最好报警。
 f Yo que tú ____ otro trabajo.|buscaría;busque;buscar|我要是你，就另找工作。
 o Te recomiendo que visites el museo.|我建议你去参观那个博物馆。
+G 多一个 se，意思变了：irse、dormirse、quedarse
+! 有些动词加上 me、te、se 意思会变。ir = 去，irse = 离开、走了；dormir = 睡，dormirse = 睡着；quedar = 约见面、剩下，quedarse = 留下；llevar = 带去，llevarse = 拿走；parecer = 好像，parecerse a = 长得像。
+e Me voy, que es tarde.|我走了，时间不早了。
+e Me dormí en el autobús.|我在公交车上睡着了。
+e Hoy me quedo en casa.|今天我待在家里。
+f Estaba tan cansada que ____ enseguida.|se durmió;durmió;se duerme|她累得马上就睡着了。
+f Te ____ mucho a tu madre.|pareces;parece;pareces a|你长得很像你妈妈。
+o Ayer me fui de la fiesta muy pronto. / Me fui de la fiesta muy pronto ayer. / Ayer me fui muy pronto de la fiesta.|昨天我很早就离开了聚会。
 T Consejos para hablar mejor（说得更好的建议）
 - No tengas miedo de equivocarte: los errores son buenos maestros.|别怕说错，错误是好老师。
 - Habla contigo mismo. Cuéntate en español lo que haces mientras cocinas.|跟自己说话。做饭的时候用西班牙语讲讲你在做什么。
@@ -399,6 +487,14 @@ e Vinieron más de mil personas.|来了一千多人。
 f Hay ____ vez más bicicletas en la ciudad.|cada;toda;alguna|城里的自行车越来越多。
 f El concierto duró más ____ tres horas.|de;que;a|音乐会超过三个小时。
 o Cuanto antes salgamos mejor.|我们越早出发越好。
+G 跟谁、关于什么：¿Con quién…?、¿De qué…?
+! 动词需要前置词时，提问要把前置词放在提问词前面：¿Con quién vas?、¿De qué habláis?、¿Para qué sirve?、¿A quién llamas? 不能把它留在句子后面。回答时前置词也要说：Con Marta。
+e ¿Con quién trabajas?|你和谁一起工作？
+e ¿De qué estáis hablando?|你们在说什么？
+e ¿Para qué sirve esto?|这个是做什么用的？
+f ¿____ quién es este paraguas?|De;Por;Con|这把伞是谁的？
+f ¿____ quién has visto en la fiesta?|A;En;De|你在聚会上看见谁了？
+o ¿En qué ciudad nació tu padre?|你父亲出生在哪个城市？
 D ¿Una ciudad sin coches?（没有汽车的城市？）
 A ¿Has leído que quieren cerrar el centro a los coches?|你看到了吗？他们想禁止汽车进市中心。
 B Sí, y estoy completamente a favor. Cada vez hay más contaminación.|看到了，我完全支持。污染越来越严重。
@@ -433,6 +529,14 @@ e Quedo a la espera de su respuesta.|期待您的回复。
 f ____ señora Ruiz:|Estimada;Querido;Hola a|尊敬的鲁伊斯女士：
 f Le agradecería que me ____ la dirección.|enviara;envió;envía|如果您能把地址发给我，我会非常感谢。
 o Me pongo en contacto con usted para solicitar el puesto.|我与您联系，是想申请这个职位。
+G tener 的固定说法：tener ganas de、tener razón
+! 很多中文用形容词或动词说的事，西语用 tener + 名词：tener ganas de（想、很想做）、tener razón（有道理、对）、tener prisa（着急、赶时间）、tener éxito（成功）、tener suerte（运气好）、tener cuidado（小心）。“很”用 mucho、mucha。
+e Tengo ganas de verte.|我很想见你。
+e Tienes razón, es mejor esperar.|你说得对，还是等一等好。
+e Ten cuidado con el coche.|小心车。
+f Lo siento, tengo mucha ____.|prisa;rápido;pronto|对不起，我很赶时间。
+f No tengo ganas ____ cocinar hoy.|de;a;por|我今天不想做饭。
+o Hemos tenido mucha suerte con el tiempo. / Con el tiempo hemos tenido mucha suerte.|我们运气很好，天气不错。
 T Una solicitud de trabajo（一封求职信）
 - Estimada señora Ruiz: le escribo para solicitar el puesto de recepcionista en su hotel.|尊敬的鲁伊斯女士：我写信申请贵酒店前台的职位。
 - Llevo tres años trabajando en un hostal y estoy acostumbrado a tratar con clientes de todo el mundo.|我在一家小旅馆工作了三年，习惯和世界各地的客人打交道。

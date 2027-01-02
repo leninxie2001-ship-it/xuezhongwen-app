@@ -15,6 +15,14 @@ e ¡Ni que fuera el fin del mundo!|又不是世界末日！
 f No es que no me ____, es que no tengo hambre.|guste;gusta;gustará|不是我不喜欢，是我不饿。
 f ¡Qué cara pones! ¡Ni que ____ un fantasma!|hubieras visto;has visto;habrás visto|你这是什么表情！又不是见了鬼！
 o No es que desconfíe de ti, sino que prefiero comprobarlo.|不是我不信任你，而是我想核实一下。
+G 书面的“要”和“大致上”：haber de、venir a + 动词
+! haber de + 动词原形 = 应该、必定，比 tener que 正式：Hemos de reconocer que …。venir a + 动词原形 = 大致上、等于：Viene a costar lo mismo（价钱差不多）、Esto viene a confirmar …（这正好证实了……）。
+e Hemos de reconocer nuestros errores.|我们应当承认自己的错误。
+e Los dos pisos vienen a costar lo mismo.|两套房子的价钱差不多。
+e Los datos vienen a confirmar la teoría.|这些数据正好证实了这个理论。
+f Has ____ tener paciencia con él.|de;que;a|你要对他有耐心。
+f Su respuesta ____ a decir que no.|viene;va de;ha|他的回答等于说“不”。
+o El informe viene a decir lo mismo.|报告说的大致是同一个意思。
 T El silencio de los ascensores（电梯里的沉默）
 - No es que seamos maleducados: es que nadie nos ha enseñado a compartir un metro cuadrado con un desconocido.|不是我们没礼貌，而是从来没有人教过我们怎么和陌生人共用一平方米。
 - Miramos el techo, el móvil apagado, los números que cambian, como si en ellos se decidiera nuestro destino.|我们看天花板，看没开机的手机，看变化的楼层数字，好像那里决定着我们的命运。
@@ -119,6 +127,14 @@ e ¿Cómo te llamabas?|你叫什么来着？
 f Buenas tardes, ____ preguntarle una cosa.|quería;quisiese a;querría de|下午好，我想问您一件事。
 f Vale, tú ____ el médico y yo el enfermo.|eras;fuiste;has sido|好，你当医生，我当病人。
 o Un paso más y se caía al agua.|再走一步他就掉进水里了。
+G 一副……的样子：a lo loco、a lo grande
+! a lo + 形容词或名词 = 用……的方式：a lo loco（乱来、不考虑）、a lo grande（隆重地、大手笔）、a lo bestia（粗暴地，口语）。a la + 阴性形容词也说方式，常用在菜名里：a la española、a la mexicana。a + 复数名词：a gritos（大喊着）、a ciegas（盲目地）、a escondidas（偷偷地）。
+e Celebraron la boda a lo grande.|他们隆重地办了婚礼。
+e Gasta el dinero a lo loco.|他花钱大手大脚，毫不考虑。
+e Salió de casa a escondidas.|他偷偷地离开了家。
+f Siempre discuten a ____.|gritos;grito;gritando|他们总是大喊大叫地吵架。
+f No tomes decisiones a ____ loco.|lo;la;el|不要不加考虑地做决定。
+o Nos recibieron a gritos en la puerta. / En la puerta nos recibieron a gritos.|他们在门口大喊着迎接我们。
 T La mujer que contaba las olas（数海浪的女人）
 - Nace en 1902 en un faro del norte, hija y nieta de fareros.|1902 年，她出生在北方的一座灯塔里，父亲和祖父都是守塔人。
 - A los siete años ya sabe leer el cielo; a los quince, sustituye a su padre enfermo sin que nadie en tierra se entere.|七岁她就会看天象，十五岁代替生病的父亲工作，岸上没有人知道。
@@ -145,6 +161,14 @@ e Llevaron a cabo una encuesta.|他们进行了一次调查。
 f Debemos ____ una decisión cuanto antes.|tomar;hacer;poner|我们必须尽快做决定。
 f El error dio ____ a una larga discusión.|lugar;fin;cabo|这个错误引起了长时间的争论。
 o Conviene prestar atención a los detalles.|应该注意细节。
+G 句子开头的 que：¡Que sí!、Que dice Ana que…
+! 口语里 que 可以放在句子最前面，前面省掉了“我说”“我告诉你”。强调或重复：¡Que sí!（真的是！）、¡Que no quiero!（我说了不要！）；转告：Que dice Ana que no viene；说明理由：Corre, que llegamos tarde；¡Que + 虚拟式! 是命令或者愿望：¡Que pase!
+e ¡Que no quiero ir!|我说了我不想去！
+e Date prisa, que perdemos el tren.|快点儿，我们要赶不上火车了。
+e Que dice tu madre que la llames.|你妈妈说让你给她打电话。
+f Habla más bajo, ____ los niños duermen.|que;cual;lo que|说话小点儿声，孩子们在睡觉呢。
+f El siguiente, ¡que ____!|pase;pasa;pasar|下一位，请进！
+o Ponte el abrigo, que hace frío.|穿上大衣，外面冷。
 T Informe sobre el uso de la cafetera（关于咖啡机使用的报告）
 - El presente informe tiene por objeto el análisis de los hechos ocurridos en la cocina de la segunda planta.|本报告旨在分析二楼厨房发生的事件。
 - La instalación de la nueva cafetera dio lugar a un notable aumento de las reuniones informales.|新咖啡机的安装使非正式会议明显增加。
@@ -171,6 +195,14 @@ e Le han roto el coche a mi vecino.|我邻居的车被人弄坏了。
 f Abrígate, que no quiero que te ____ resfríes.|me;se;le|多穿点儿，我可不想让你给我感冒了。
 f A mi abuela ____ han robado el bolso.|le;la;se|我奶奶的包被偷了。
 o El bebé no me duerme por las noches. / Por las noches, el bebé no me duerme.|孩子晚上就是不好好睡觉，真愁人。
+G 那个家伙：el tipo ese、aquellos tiempos
+! 指示词放在名词后面时，前面要加冠词。ese、este 放在后面常常带一点儿看不起或者不耐烦：el tipo ese。aquel 放在后面带一点儿怀念：en los tiempos aquellos。书面语里，este 指后面提到的那个，aquel 指前面提到的那个。
+e No me fío del tipo ese.|我不相信那个家伙。
+e ¡Qué tiempos aquellos!|那个年代真叫人怀念啊！
+e Llegaron Ana y Luis; este, serio; aquella, contenta.|安娜和路易斯来了；后者很严肃，前者很高兴。
+f ¿Qué quería la mujer ____?|esa;ese;eso|那个女人想干什么？
+f No soporto ____ ruido ese.|el;un;lo|我受不了那个噪音。
+o No pienso volver al bar ese. / Al bar ese no pienso volver.|那家酒吧我再也不打算去了。
 D Se me ha ido（她走了）
 A ¿Qué tal, Carmen? Te veo rara.|卡门，怎么样？你看起来不太对劲。
 B Se me ha ido la niña a estudiar a Dublín. La casa se me cae encima.|我女儿去都柏林读书了。家里空得让我难受。
@@ -223,6 +255,14 @@ e A fin de cuentas, lo que importa es la salud.|归根到底，重要的是健�
 f Se redujo el personal en ____ de la eficiencia.|aras;suma;cuentas|为了提高效率，裁减了人员。
 f La casa es preciosa; ____, está lejos de todo.|ahora bien;por ende;asimismo|房子非常漂亮，不过离哪儿都远。
 o En suma, los resultados son positivos.|总之，结果是好的。
+G 两个 -mente 连在一起：rápida y eficazmente
+! 两个以 -mente 结尾的副词用 y、pero、ni 连起来时，只有最后一个保留 -mente，前面的用阴性形容词：lenta y cuidadosamente。这样写更好听，也更正式。也可以用 de manera / de forma + 形容词：de manera clara、con + 名词：con claridad。
+e Explicó el plan clara y brevemente.|他简明清楚地解释了计划。
+e El conflicto se resolvió rápida y eficazmente.|冲突得到了迅速而有效的解决。
+e Actuó de manera responsable.|他的做法很负责任。
+f Respondió ____ y educadamente.|tranquila;tranquilo;tranquilamente a|他平静而有礼貌地回答了。
+f Habló con ____ sobre sus errores.|sinceridad;sincera;sinceramente|他真诚地谈了自己的错误。
+o Trabaja lenta pero cuidadosamente.|他做事慢，但是很仔细。
 T Elogio del aburrimiento（赞美无聊）
 - Cabe preguntarse cuándo fue la última vez que nos aburrimos de verdad.|我们不妨问问自己，上一次真正觉得无聊是什么时候。
 - En la cola del banco, en la sala de espera, en el baño incluso, sacamos el teléfono en aras de no perder ni un segundo.|在银行排队、在候诊室，甚至在厕所里，我们都拿出手机，为的是不浪费一秒钟。
@@ -275,6 +315,14 @@ e ¡Menuda ayuda! Me has roto dos platos.|你可真会帮忙！打碎了我两�
 f Mi tío está como una ____: se baña en el río en enero.|cabra;lima;tortuga|我叔叔真是疯了，一月份在河里洗澡。
 f Me muero ____ sueño.|de;con;por el|我困死了。
 o Tu hermano come como una lima.|你弟弟特别能吃。
+G 多少啊：¡La de …!、¡Cuánto …!、¡Cómo …!
+! 感叹数量：¡La de gente que había!（人真多啊！）、¡Cuántos libros tienes! 感叹程度：¡Cuánto ha crecido!（长得真快！）、¡Cómo llueve!（雨真大！）、¡Con lo que me gusta!（我那么喜欢！）、¡Menudo lío!（真是一团糟！）menudo 跟着名词变。
+e ¡La de veces que te lo he dicho!|我跟你说过多少次了！
+e ¡Cuánto han crecido los niños!|孩子们长得真快！
+e ¡Menudo susto me diste!|你吓了我一大跳！
+f ¡____ de gente que había en la plaza!|La;Lo;El|广场上人真多啊！
+f ¡____ sorpresa nos dieron!|Menuda;Menudo;Cuánto|他们给了我们一个多大的惊喜啊！
+o ¡Cómo pasa el tiempo sin darnos cuenta!|时间过得真快，我们都没感觉到！
 D Al grano（说重点）
 A Jefe, no quiero andarme por las ramas, pero... bueno, verá, el caso es que...|老板，我不想绕圈子，不过……嗯，是这样的，问题是……
 B Al grano, Ramírez, que no doy abasto.|说重点，拉米雷斯，我忙不过来。
@@ -301,6 +349,14 @@ e El suceso ocurrió de madrugada.|事件发生在凌晨。
 f La obra fue un gran ____.|éxito;suceso;salida|这部戏很成功。
 f Actualmente vive en Quito, es decir, ____.|ahora;en realidad;antes|他目前住在基多，也就是说，现在。
 o Asistieron a la ceremonia más de cien personas. / Más de cien personas asistieron a la ceremonia.|一百多人出席了仪式。
+G 两个都、各自：ambos、sendos、demás
+! ambos / ambas = 两个都，不加冠词，不加 dos：en ambos casos。sendos / sendas = 每人各一个，很书面：Los dos ganadores recibieron sendos premios（每人一个奖），不是“两个”的意思。los demás = 其余的，不变：las demás personas。tal = 这样的：en tal caso。
+e Ambos candidatos están bien preparados.|两位候选人都准备得很好。
+e Los dos actores recibieron sendos premios.|两位演员各得了一个奖。
+e No me importa lo que piensen los demás.|别人怎么想我不在乎。
+f En ____ casos la respuesta es la misma.|ambos;ambas;los ambos|两种情况下答案都一样。
+f Ayuda siempre a ____ demás.|los;el;lo|他总是帮助别人。
+o Las demás propuestas fueron rechazadas por unanimidad. / Por unanimidad fueron rechazadas las demás propuestas.|其他提案被一致否决了。
 T El coleccionista de palabras（收集词的人）
 - Don Anselmo no colecciona sellos ni monedas, sino palabras que ya nadie usa.|安塞尔莫先生不收集邮票，也不收集硬币，而是收集已经没有人用的词。
 - Las encuentra en cartas viejas, en recetas, en boca de pastores casi centenarios.|他在旧信、菜谱和快一百岁的牧羊人口中找到它们。
@@ -353,6 +409,14 @@ e Bueno, me voy, que es tarde.|好了，我走了，不早了。
 f ¿Por qué no viniste? – ____ estaba malo.|Es que;O sea;A ver|你为什么没来？是这样，我病了。
 f No me llamó ni me escribió, ____, que no quiere venir.|o sea;a ver;oye|他没打电话也没写信，也就是说，他不想来。
 o Oye, ¿tienes un momento para hablar?|喂，你有时间聊一会儿吗？
+G 讲故事的口语：va y me dice、coge y se va
+! 聊天讲故事时，ir y、coger y + 动词表示“居然、二话不说就……”：Va y me dice que no（他居然跟我说不行）、Cogió y se fue（他二话不说就走了）。在美洲的很多地方，coger 是粗话，要说 agarrar y。两个动词用一样的时间和人称。
+e Estábamos cenando y va y suena el teléfono.|我们正吃晚饭呢，电话偏偏响了。
+e Se enfadó, cogió y se fue.|他生气了，二话不说就走了。
+e Le pido ayuda y va y me dice que está ocupado.|我请他帮忙，他居然说他忙。
+f Fue y se lo ____ a todo el mundo.|contó;contar;contando|他居然把这事告诉了所有人。
+f Si te molesta, ____ y te vas.|coges;cogiendo;coger|你要是觉得烦，就干脆走。
+o Cogió y vendió la casa sin avisar. / Sin avisar cogió y vendió la casa.|他招呼也不打就把房子卖了。
 D Perdidos en la misma lengua（同一种语言里迷路）
 A Che, ¿vos sabés dónde paran los colectivos?|哎，你知道 colectivo 停在哪儿吗？
 B ¿Los colectivos de qué? ¿De vecinos? ¿De artistas?|什么 colectivo？居民团体？艺术家团体？

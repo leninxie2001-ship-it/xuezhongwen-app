@@ -36249,6 +36249,65 @@ export const TEACH: Record<string, Stage[]> = {
        "Me levanto los domingos a las diez."
       ]
      }
+    },
+    {
+     "title": [
+      "提问词：qué、quién、cuándo、por qué"
+     ],
+     "text": [
+      "提问词放在句子开头，都带重音符号：qué（什么）、quién（谁）、cuándo（什么时候）、dónde（哪里）、cómo（怎么）、cuántos / cuántas（多少，跟着名词变）、por qué（为什么）。回答“为什么”用 porque，写成一个词，没有重音符号。问句前后都要写问号：¿…?"
+     ],
+     "ex": [
+      {
+       "s": "¿Qué haces hoy?",
+       "m": [
+        "你今天做什么？"
+       ]
+      },
+      {
+       "s": "¿Cuántos hermanos tienes?",
+       "m": [
+        "你有几个兄弟姐妹？"
+       ]
+      },
+      {
+       "s": "¿Por qué estudias español? Porque me gusta.",
+       "m": [
+        "你为什么学西班牙语？因为我喜欢。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¿____ es tu cumpleaños?",
+       "opts": [
+        "Cuándo",
+        "Quién",
+        "Cuántos"
+       ],
+       "m": [
+        "你的生日是什么时候？"
+       ]
+      },
+      {
+       "s": "¿____ es esa chica?",
+       "opts": [
+        "Quién",
+        "Cuándo",
+        "Por qué"
+       ],
+       "m": [
+        "那个女孩是谁？"
+       ]
+      }
+     ],
+     "order": {
+      "s": "¿Cuántas hermanas tiene ella?",
+      "m": [
+       "她有几个姐妹？"
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -36591,6 +36650,68 @@ export const TEACH: Record<string, Stage[]> = {
        "En la cama está el gato."
       ]
      }
+    },
+    {
+     "title": [
+      "“不”和“也”：no、también、tampoco"
+     ],
+     "text": [
+      "“不”和“没”都是 no，放在动词前面：No trabajo hoy。回答时常说两次：No, no tengo。“也”是 también；“也不”要用 tampoco，不能说 también no。"
+     ],
+     "ex": [
+      {
+       "s": "No tengo hermanos.",
+       "m": [
+        "我没有兄弟姐妹。"
+       ]
+      },
+      {
+       "s": "Yo también soy estudiante.",
+       "m": [
+        "我也是学生。"
+       ]
+      },
+      {
+       "s": "No bebo café. Yo tampoco.",
+       "m": [
+        "我不喝咖啡。我也不喝。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Ana no come carne y yo ____.",
+       "opts": [
+        "tampoco",
+        "también",
+        "no también"
+       ],
+       "m": [
+        "安娜不吃肉，我也不吃。"
+       ]
+      },
+      {
+       "s": "¿Eres de China? Yo ____ soy de China.",
+       "opts": [
+        "también",
+        "tampoco",
+        "nada"
+       ],
+       "m": [
+        "你是中国人吗？我也是中国人。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Hoy no trabajo en casa.",
+      "m": [
+       "我今天不在家工作。"
+      ],
+      "also": [
+       "No trabajo en casa hoy.",
+       "Hoy en casa no trabajo."
+      ]
+     }
     }
    ],
    "talks": [
@@ -36922,6 +37043,68 @@ export const TEACH: Record<string, Stage[]> = {
        "这本书五欧元。"
       ],
       "also": []
+     }
+    },
+    {
+     "title": [
+      "很和很多：muy、mucho"
+     ],
+     "text": [
+      "“很”加形容词或副词用 muy，不变：muy grande、muy bien。“很多”加名词用 mucho，要跟着名词变：mucho café、mucha agua、muchos amigos、muchas cosas。动词后面也用 mucho，不变：Trabajo mucho。"
+     ],
+     "ex": [
+      {
+       "s": "La casa es muy grande.",
+       "m": [
+        "房子很大。"
+       ]
+      },
+      {
+       "s": "Tengo muchos amigos.",
+       "m": [
+        "我有很多朋友。"
+       ]
+      },
+      {
+       "s": "Mi padre trabaja mucho.",
+       "m": [
+        "我爸爸工作很多。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "El café está ____ bueno.",
+       "opts": [
+        "muy",
+        "mucho",
+        "mucha"
+       ],
+       "m": [
+        "咖啡很好喝。"
+       ]
+      },
+      {
+       "s": "Hoy hay ____ gente aquí.",
+       "opts": [
+        "mucha",
+        "muy",
+        "mucho"
+       ],
+       "m": [
+        "今天这里人很多。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Mi hermana estudia mucho en casa.",
+      "m": [
+       "我妹妹在家学习很多。"
+      ],
+      "also": [
+       "En casa mi hermana estudia mucho.",
+       "Mi hermana en casa estudia mucho."
+      ]
      }
     }
    ],
@@ -37257,6 +37440,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "合成一个词：al、del"
+     ],
+     "text": [
+      "a + el 要写成 al，de + el 要写成 del：Voy al cine、la puerta del banco。a la、de la、a los、de los 不变。El 是名字的一部分时不合起来：Soy de El Salvador。"
+     ],
+     "ex": [
+      {
+       "s": "Voy al mercado.",
+       "m": [
+        "我去市场。"
+       ]
+      },
+      {
+       "s": "La casa está cerca del parque.",
+       "m": [
+        "房子在公园附近。"
+       ]
+      },
+      {
+       "s": "Los lunes voy a la escuela.",
+       "m": [
+        "我星期一去学校。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "El domingo vamos ____ cine.",
+       "opts": [
+        "al",
+        "a el",
+        "del"
+       ],
+       "m": [
+        "星期天我们去看电影。"
+       ]
+      },
+      {
+       "s": "El banco está al lado ____ hotel.",
+       "opts": [
+        "del",
+        "de el",
+        "al"
+       ],
+       "m": [
+        "银行在酒店旁边。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "La farmacia está cerca del hotel.",
+      "m": [
+       "药店在酒店附近。"
+      ],
+      "also": [
+       "Cerca del hotel está la farmacia."
+      ]
+     }
     }
    ],
    "talks": [
@@ -37590,6 +37834,68 @@ export const TEACH: Record<string, Stage[]> = {
       "also": [
        "Voy con mis amigos al cine.",
        "Con mis amigos voy al cine."
+      ]
+     }
+    },
+    {
+     "title": [
+      "多久一次：siempre、a veces、nunca"
+     ],
+     "text": [
+      "siempre（总是）、normalmente（平常）、muchas veces（常常）、a veces（有时候）、nunca（从来不）。nunca 放在动词前面时，不再加 no：Nunca como carne；放在后面时要加 no：No como carne nunca。“每天”是 todos los días。"
+     ],
+     "ex": [
+      {
+       "s": "Siempre desayuno en casa.",
+       "m": [
+        "我总是在家吃早饭。"
+       ]
+      },
+      {
+       "s": "A veces como con mis amigos.",
+       "m": [
+        "我有时候和朋友一起吃饭。"
+       ]
+      },
+      {
+       "s": "Nunca bebo café por la noche.",
+       "m": [
+        "我晚上从来不喝咖啡。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ tomo café, no me gusta.",
+       "opts": [
+        "Nunca",
+        "Siempre",
+        "A veces"
+       ],
+       "m": [
+        "我从来不喝咖啡，我不喜欢。"
+       ]
+      },
+      {
+       "s": "Trabajo todos ____ días.",
+       "opts": [
+        "los",
+        "las",
+        "el"
+       ],
+       "m": [
+        "我每天都工作。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Los domingos siempre como con mis padres.",
+      "m": [
+       "星期天我总是和父母一起吃饭。"
+      ],
+      "also": [
+       "Siempre como con mis padres los domingos.",
+       "Los domingos como siempre con mis padres."
       ]
      }
     }
@@ -38590,6 +38896,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "这里、那里：aquí、ahí、allí"
+     ],
+     "text": [
+      "aquí 是说话人这里，ahí 是离听话人近的地方，allí 是离两个人都远的地方。它们和 este、ese、aquel 是一组：este libro de aquí、ese libro de ahí、aquel libro de allí。aquel 的其他形式：aquella、aquellos、aquellas。"
+     ],
+     "ex": [
+      {
+       "s": "Vivo aquí, en esta calle.",
+       "m": [
+        "我住在这里，就在这条街上。"
+       ]
+      },
+      {
+       "s": "El baño está ahí, al lado de la puerta.",
+       "m": [
+        "洗手间在那儿，门的旁边。"
+       ]
+      },
+      {
+       "s": "Aquella casa de allí es de mi abuela.",
+       "m": [
+        "那边的那座房子是我奶奶的。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Ven, siéntate ____, a mi lado.",
+       "opts": [
+        "aquí",
+        "allí",
+        "aquel"
+       ],
+       "m": [
+        "来，坐这儿，坐我旁边。"
+       ]
+      },
+      {
+       "s": "¿Ves ____ montaña de allí?",
+       "opts": [
+        "aquella",
+        "aquel",
+        "esta"
+       ],
+       "m": [
+        "你看见远处的那座山了吗？"
+       ]
+      }
+     ],
+     "order": {
+      "s": "El hospital está allí, cerca del parque.",
+      "m": [
+       "医院在那边，公园附近。"
+      ],
+      "also": [
+       "Allí está el hospital, cerca del parque."
+      ]
+     }
     }
    ],
    "talks": [
@@ -39275,6 +39642,65 @@ export const TEACH: Record<string, Stage[]> = {
        "Después de cenar estudio."
       ]
      }
+    },
+    {
+     "title": [
+      "多好啊：¡Qué bonito!、¡Qué bien!"
+     ],
+     "text": [
+      "感叹用 qué + 形容词、副词或者名词：¡Qué bonito!（真漂亮！）、¡Qué bien!（太好了！）、¡Qué calor!（真热！）。形容词跟着说的东西变：¡Qué bonita es la casa! qué 带重音符号，句子前后都写感叹号。"
+     ],
+     "ex": [
+      {
+       "s": "¡Qué bonita es tu casa!",
+       "m": [
+        "你家真漂亮！"
+       ]
+      },
+      {
+       "s": "¡Qué frío hace hoy!",
+       "m": [
+        "今天真冷！"
+       ]
+      },
+      {
+       "s": "¡Qué bien hablas español!",
+       "m": [
+        "你西班牙语说得真好！"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¡____ calor hace aquí!",
+       "opts": [
+        "Qué",
+        "Cómo",
+        "Muy"
+       ],
+       "m": [
+        "这里真热！"
+       ]
+      },
+      {
+       "s": "¡Qué ____ son estas flores!",
+       "opts": [
+        "bonitas",
+        "bonitos",
+        "bonita"
+       ],
+       "m": [
+        "这些花真漂亮！"
+       ]
+      }
+     ],
+     "order": {
+      "s": "¡Qué buena está la sopa!",
+      "m": [
+       "汤真好喝！"
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -39627,6 +40053,65 @@ export const TEACH: Record<string, Stage[]> = {
        "Dimos un paseo después de comer."
       ]
      }
+    },
+    {
+     "title": [
+      "什么还是哪个：qué、cuál"
+     ],
+     "text": [
+      "名词前面一般用 qué：¿Qué libro lees? 从几个里面选一个，后面直接是动词或者 de 时，用 cuál / cuáles：¿Cuál prefieres?、¿Cuál de los dos es tuyo? 问名字、电话、地址也用 cuál：¿Cuál es tu número de teléfono?"
+     ],
+     "ex": [
+      {
+       "s": "¿Cuál es tu número de teléfono?",
+       "m": [
+        "你的电话号码是多少？"
+       ]
+      },
+      {
+       "s": "¿Qué película viste ayer?",
+       "m": [
+        "你昨天看了什么电影？"
+       ]
+      },
+      {
+       "s": "Hay dos camisas. ¿Cuál te gusta más?",
+       "m": [
+        "有两件衬衫。你更喜欢哪一件？"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¿____ es la capital de Perú?",
+       "opts": [
+        "Cuál",
+        "Qué",
+        "Quién"
+       ],
+       "m": [
+        "秘鲁的首都是哪里？"
+       ]
+      },
+      {
+       "s": "¿____ música escuchas?",
+       "opts": [
+        "Qué",
+        "Cuál",
+        "Cuáles"
+       ],
+       "m": [
+        "你听什么音乐？"
+       ]
+      }
+     ],
+     "order": {
+      "s": "¿Cuál de los dos es más barato?",
+      "m": [
+       "两个里面哪个更便宜？"
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -39968,6 +40453,67 @@ export const TEACH: Record<string, Stage[]> = {
        "Hablábamos de la escuela mientras comíamos."
       ]
      }
+    },
+    {
+     "title": [
+      "去掉 -o：primer、buen、gran"
+     ],
+     "text": [
+      "有些形容词放在阳性单数名词前面会变短：primero → primer piso，tercero → tercer día，bueno → buen amigo，malo → mal tiempo。grande 在阳性和阴性单数名词前面都变成 gran，意思常常是“伟大的、很棒的”：una gran ciudad。阴性不变：la primera vez、una buena amiga。"
+     ],
+     "ex": [
+      {
+       "s": "Vivo en el tercer piso.",
+       "m": [
+        "我住在三楼。"
+       ]
+      },
+      {
+       "s": "Luis es un buen amigo.",
+       "m": [
+        "路易斯是一个好朋友。"
+       ]
+      },
+      {
+       "s": "Fue la primera vez.",
+       "m": [
+        "那是第一次。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Enero es el ____ mes del año.",
+       "opts": [
+        "primer",
+        "primero",
+        "primera"
+       ],
+       "m": [
+        "一月是一年的第一个月。"
+       ]
+      },
+      {
+       "s": "Madrid es una ____ ciudad.",
+       "opts": [
+        "gran",
+        "grande",
+        "buen"
+       ],
+       "m": [
+        "马德里是一座很棒的城市。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "El primer día hizo mal tiempo.",
+      "m": [
+       "第一天天气不好。"
+      ],
+      "also": [
+       "Hizo mal tiempo el primer día."
+      ]
+     }
     }
    ],
    "talks": [
@@ -40307,6 +40853,65 @@ export const TEACH: Record<string, Stage[]> = {
        "Ayer a las seis empezó a llover."
       ]
      }
+    },
+    {
+     "title": [
+      "特别的阴阳性：el problema、la mano、el agua"
+     ],
+     "text": [
+      "有些词看词尾会猜错。以 -a 结尾的阳性词：el día、el problema、el mapa、el idioma。以 -o 结尾的阴性词：la mano、la foto、la moto。agua 是阴性，可是单数前面用 el，因为重音在第一个 a 上：el agua fría、las aguas。以 -ción 和 -dad 结尾的都是阴性：la estación、la ciudad。"
+     ],
+     "ex": [
+      {
+       "s": "Tengo un problema pequeño.",
+       "m": [
+        "我有一个小问题。"
+       ]
+      },
+      {
+       "s": "Dame la mano.",
+       "m": [
+        "把手给我。"
+       ]
+      },
+      {
+       "s": "El agua está muy fría.",
+       "m": [
+        "水很凉。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Hemos hecho ____ fotos.",
+       "opts": [
+        "muchas",
+        "muchos",
+        "mucho"
+       ],
+       "m": [
+        "我们拍了很多照片。"
+       ]
+      },
+      {
+       "s": "El español es ____ idioma bonito.",
+       "opts": [
+        "un",
+        "una",
+        "la"
+       ],
+       "m": [
+        "西班牙语是一种很美的语言。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "El agua del río está fría.",
+      "m": [
+       "河里的水很凉。"
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -40643,6 +41248,68 @@ export const TEACH: Record<string, Stage[]> = {
        "这是城里最古老的建筑。"
       ],
       "also": []
+     }
+    },
+    {
+     "title": [
+      "所有、另一个、每个：todo、otro、cada"
+     ],
+     "text": [
+      "todo 后面要有 el、la、los、las 或者 mi、este：toda la noche、todos mis amigos。otro 前面不能加 un：otro café（再来一杯咖啡）、otra vez（再一次）。cada 不变，后面用单数：cada día、cada persona。"
+     ],
+     "ex": [
+      {
+       "s": "He trabajado todo el día.",
+       "m": [
+        "我工作了一整天。"
+       ]
+      },
+      {
+       "s": "¿Quieres otro café?",
+       "m": [
+        "你还要一杯咖啡吗？"
+       ]
+      },
+      {
+       "s": "Cada persona es diferente.",
+       "m": [
+        "每个人都不一样。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Este café está frío. Quiero ____.",
+       "opts": [
+        "otro",
+        "un otro",
+        "cada"
+       ],
+       "m": [
+        "这杯咖啡凉了。我要另外一杯。"
+       ]
+      },
+      {
+       "s": "____ mis amigos viven aquí.",
+       "opts": [
+        "Todos",
+        "Cada",
+        "Otro"
+       ],
+       "m": [
+        "我所有的朋友都住在这里。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Cada día aprendo una palabra nueva.",
+      "m": [
+       "我每天学一个新词。"
+      ],
+      "also": [
+       "Aprendo una palabra nueva cada día.",
+       "Aprendo cada día una palabra nueva."
+      ]
      }
     }
    ],
@@ -40983,6 +41650,68 @@ export const TEACH: Record<string, Stage[]> = {
        "Nos pareció muy triste la película."
       ]
      }
+    },
+    {
+     "title": [
+      "和我、给你：conmigo、contigo、para ti"
+     ],
+     "text": [
+      "前置词后面用 mí（带重音符号）、ti（没有重音符号）、él、ella、usted、nosotros…：para mí、sin ti。只有 con 特别：conmigo（和我）、contigo（和你）。a mí、a ti 用来强调或者比较：A mí me gusta, ¿y a ti?"
+     ],
+     "ex": [
+      {
+       "s": "¿Vienes conmigo al cine?",
+       "m": [
+        "你和我一起去看电影吗？"
+       ]
+      },
+      {
+       "s": "Este regalo es para ti.",
+       "m": [
+        "这份礼物是给你的。"
+       ]
+      },
+      {
+       "s": "A mí no me gusta, ¿y a ti?",
+       "m": [
+        "我不喜欢，你呢？"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Quiero hablar ____, ¿tienes tiempo?",
+       "opts": [
+        "contigo",
+        "con ti",
+        "con tú"
+       ],
+       "m": [
+        "我想和你谈谈，你有时间吗？"
+       ]
+      },
+      {
+       "s": "¿Esta carta es para ____?",
+       "opts": [
+        "mí",
+        "me",
+        "yo"
+       ],
+       "m": [
+        "这封信是给我的吗？"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Mi hermano vive conmigo desde enero.",
+      "m": [
+       "从一月起我哥哥和我一起住。"
+      ],
+      "also": [
+       "Desde enero mi hermano vive conmigo.",
+       "Desde enero vive conmigo mi hermano."
+      ]
+     }
     }
    ],
    "talks": [
@@ -41317,6 +42046,65 @@ export const TEACH: Record<string, Stage[]> = {
       "s": "Hace tres días que llueve.",
       "m": [
        "下了三天雨了。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "什么时候不用冠词"
+     ],
+     "text": [
+      "说职业时不用 un：Soy médico。“有没有”某种东西时常常不用：No tengo coche。说喜欢什么，或者泛指一类东西，一定要用 el、la：Me gusta el café、La fruta es buena。“每个星期一”是 los lunes，“这个星期一”是 el lunes。"
+     ],
+     "ex": [
+      {
+       "s": "Mi madre es profesora.",
+       "m": [
+        "我妈妈是老师。"
+       ]
+      },
+      {
+       "s": "No tenemos coche.",
+       "m": [
+        "我们没有车。"
+       ]
+      },
+      {
+       "s": "Me gusta mucho la música.",
+       "m": [
+        "我很喜欢音乐。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Me encanta ____ chocolate.",
+       "opts": [
+        "el",
+        "un",
+        "al"
+       ],
+       "m": [
+        "我特别喜欢巧克力。"
+       ]
+      },
+      {
+       "s": "____ lunes tengo clase de español.",
+       "opts": [
+        "Los",
+        "Las",
+        "En"
+       ],
+       "m": [
+        "我每个星期一有西班牙语课。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Mi hermana es médica en un hospital.",
+      "m": [
+       "我姐姐在一家医院当医生。"
       ],
       "also": []
      }
@@ -41656,6 +42444,65 @@ export const TEACH: Record<string, Stage[]> = {
       "s": "Necesito un litro de leche.",
       "m": [
        "我需要一升牛奶。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "大约和超过：unos、más de"
+     ],
+     "text": [
+      "unos / unas + 数字 = 大约：unos veinte euros。más de + 数字 = 超过，menos de + 数字 = 不到，这里用 de，不用 que：más de cien personas。casi = 差不多，还没到：casi mil euros。"
+     ],
+     "ex": [
+      {
+       "s": "Cuesta unos veinte euros.",
+       "m": [
+        "大约二十欧元。"
+       ]
+      },
+      {
+       "s": "Había más de cien personas.",
+       "m": [
+        "有一百多个人。"
+       ]
+      },
+      {
+       "s": "Son casi las diez.",
+       "m": [
+        "快十点了。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "El viaje dura más ____ tres horas.",
+       "opts": [
+        "de",
+        "que",
+        "como"
+       ],
+       "m": [
+        "路上要三个多小时。"
+       ]
+      },
+      {
+       "s": "Hay ____ treinta alumnos en la clase.",
+       "opts": [
+        "unos",
+        "un",
+        "uno"
+       ],
+       "m": [
+        "班里大约有三十个学生。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "El billete cuesta menos de cincuenta euros.",
+      "m": [
+       "车票不到五十欧元。"
       ],
       "also": []
      }
@@ -42000,6 +42847,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "从来没有：no … nunca、no … nada、no … nadie"
+     ],
+     "text": [
+      "nunca、nada、nadie、tampoco 放在动词后面时，前面还要有 no；两个否定不会变成肯定：No he comido nada = 我什么都没吃。放在动词前面时不用 no：Nadie lo sabe。回答时可以单独用：¿Quién ha venido? Nadie。"
+     ],
+     "ex": [
+      {
+       "s": "No he estado nunca en Chile.",
+       "m": [
+        "我从来没去过智利。"
+       ]
+      },
+      {
+       "s": "Nadie sabe la respuesta.",
+       "m": [
+        "没有人知道答案。"
+       ]
+      },
+      {
+       "s": "Hoy no he comprado nada.",
+       "m": [
+        "我今天什么都没买。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "No conozco a ____ en esta ciudad.",
+       "opts": [
+        "nadie",
+        "alguien",
+        "nada"
+       ],
+       "m": [
+        "我在这个城市谁也不认识。"
+       ]
+      },
+      {
+       "s": "____ he visto nunca la nieve.",
+       "opts": [
+        "No",
+        "Nunca",
+        "Nada"
+       ],
+       "m": [
+        "我从来没见过雪。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Nunca he viajado solo en avión.",
+      "m": [
+       "我从来没有一个人坐过飞机。"
+      ],
+      "also": [
+       "Nunca he viajado en avión solo."
+      ]
+     }
     }
    ],
    "talks": [
@@ -42339,6 +43247,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": [
        "Me duele la espalda desde ayer."
+      ]
+     }
+    },
+    {
+     "title": [
+      "那个戴眼镜的：el chico de las gafas"
+     ],
+     "text": [
+      "de 可以把名词连起来，说材料、内容、样子和主人：una mesa de madera、un vaso de agua、el chico de las gafas（那个戴眼镜的男孩）。con 说带着什么：una habitación con baño；sin 说没有什么：agua sin gas。已经知道说的是什么，可以省掉名词：el de las gafas、la roja。"
+     ],
+     "ex": [
+      {
+       "s": "Mi hermano es el chico de las gafas.",
+       "m": [
+        "我弟弟是那个戴眼镜的男孩。"
+       ]
+      },
+      {
+       "s": "Busco una habitación con baño.",
+       "m": [
+        "我找一间带浴室的房间。"
+       ]
+      },
+      {
+       "s": "¿Qué falda quieres? La roja.",
+       "m": [
+        "你要哪条裙子？红的那条。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "He comprado una mesa ____ madera.",
+       "opts": [
+        "de",
+        "con",
+        "por"
+       ],
+       "m": [
+        "我买了一张木头桌子。"
+       ]
+      },
+      {
+       "s": "Un café ____ azúcar, por favor. No me gusta dulce.",
+       "opts": [
+        "sin",
+        "con",
+        "de"
+       ],
+       "m": [
+        "一杯不加糖的咖啡，谢谢。我不喜欢甜的。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "La chica del vestido azul es mi prima.",
+      "m": [
+       "那个穿蓝色连衣裙的女孩是我表妹。"
+      ],
+      "also": [
+       "Mi prima es la chica del vestido azul."
       ]
      }
     }
@@ -42687,6 +43656,65 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "来去、带来带走：ir、venir、llevar、traer"
+     ],
+     "text": [
+      "西语看说话人在哪里。venir、traer 是到说话人这里来；ir、llevar 是到别的地方去。对方叫你时，中文说“我来了”，西语要说 Ya voy，不说 Ya vengo。到对方家去也用 ir 和 llevar：Voy a tu casa y llevo el postre。"
+     ],
+     "ex": [
+      {
+       "s": "¿Vienes a mi casa esta tarde?",
+       "m": [
+        "今天下午你来我家吗？"
+       ]
+      },
+      {
+       "s": "¡Ya voy! Espera un momento.",
+       "m": [
+        "我这就来！等一下。"
+       ]
+      },
+      {
+       "s": "¿Me traes un vaso de agua, por favor?",
+       "m": [
+        "请给我拿一杯水来，好吗？"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Mañana voy a tu casa y ____ una tarta.",
+       "opts": [
+        "llevo",
+        "traigo",
+        "vengo"
+       ],
+       "m": [
+        "我明天去你家，带一个蛋糕去。"
+       ]
+      },
+      {
+       "s": "¿Quieres ____ a mi fiesta el sábado?",
+       "opts": [
+        "venir",
+        "traer",
+        "llevar"
+       ],
+       "m": [
+        "星期六你想来参加我的聚会吗？"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Voy a llevar a los niños al colegio.",
+      "m": [
+       "我要送孩子们去学校。"
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -43030,6 +44058,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "por 还有这些用法：por la calle、por teléfono"
+     ],
+     "text": [
+      "por 不只是“因为”。经过或在某个范围里：pasear por el parque；方式：hablar por teléfono；价钱和交换：por diez euros；时间：por la mañana；频率：dos veces por semana。para 说的是目的、对象、方向和期限：para el lunes（星期一以前要）。"
+     ],
+     "ex": [
+      {
+       "s": "Paseamos por el centro.",
+       "m": [
+        "我们在市中心散步。"
+       ]
+      },
+      {
+       "s": "Lo compré por diez euros.",
+       "m": [
+        "我花十欧元买的。"
+       ]
+      },
+      {
+       "s": "Voy al gimnasio dos veces por semana.",
+       "m": [
+        "我每周去两次健身房。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Hablamos ____ teléfono todas las noches.",
+       "opts": [
+        "por",
+        "para",
+        "a"
+       ],
+       "m": [
+        "我们每天晚上打电话。"
+       ]
+      },
+      {
+       "s": "Necesito el informe ____ el lunes.",
+       "opts": [
+        "para",
+        "por",
+        "de"
+       ],
+       "m": [
+        "这份报告我星期一要。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Viajamos por el sur de España en verano.",
+      "m": [
+       "夏天我们在西班牙南部旅行。"
+      ],
+      "also": [
+       "En verano viajamos por el sur de España."
+      ]
+     }
     }
    ],
    "talks": [
@@ -43292,6 +44381,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "好的地方、最重要的：lo bueno、lo mejor"
+     ],
+     "text": [
+      "lo + 形容词（阳性单数）= ……的事、……的地方：lo bueno（好的地方）、lo importante（重要的事）、lo mejor de …（……最好的部分）。lo de + 名词 = ……那件事：lo de ayer（昨天那件事）。lo 后面不能跟名词。"
+     ],
+     "ex": [
+      {
+       "s": "Lo importante es estar juntos.",
+       "m": [
+        "重要的是在一起。"
+       ]
+      },
+      {
+       "s": "Lo mejor del viaje fue la comida.",
+       "m": [
+        "这次旅行最棒的是吃的。"
+       ]
+      },
+      {
+       "s": "Perdona por lo de ayer.",
+       "m": [
+        "昨天的事对不起。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ difícil es empezar.",
+       "opts": [
+        "Lo",
+        "El",
+        "La"
+       ],
+       "m": [
+        "难的是开始。"
+       ]
+      },
+      {
+       "s": "____ peor fue el tiempo.",
+       "opts": [
+        "Lo",
+        "Las",
+        "Los"
+       ],
+       "m": [
+        "最糟糕的是天气。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Lo mejor del barrio es el parque.",
+      "m": [
+       "这个小区最好的地方是公园。"
+      ],
+      "also": [
+       "El parque es lo mejor del barrio."
+      ]
+     }
     }
    ],
    "talks": [
@@ -43553,6 +44703,67 @@ export const TEACH: Record<string, Stage[]> = {
        "我觉得他们不会准时到。"
       ],
       "also": []
+     }
+    },
+    {
+     "title": [
+      "非常非常：-ísimo、-ísima"
+     ],
+     "text": [
+      "形容词去掉最后的元音，加 -ísimo、-ísima = 非常：mucho → muchísimo，caro → carísimo。注意拼写：rico → riquísimo，largo → larguísimo。前面不能再加 muy。口语里也常用 súper：súper fácil。"
+     ],
+     "ex": [
+      {
+       "s": "La cena estaba riquísima.",
+       "m": [
+        "晚饭好吃极了。"
+       ]
+      },
+      {
+       "s": "Me alegro muchísimo.",
+       "m": [
+        "我高兴极了。"
+       ]
+      },
+      {
+       "s": "Este hotel es carísimo.",
+       "m": [
+        "这家酒店贵极了。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Estas botas son ____.",
+       "opts": [
+        "comodísimas",
+        "muy comodísimas",
+        "comodísima"
+       ],
+       "m": [
+        "这双靴子舒服极了。"
+       ]
+      },
+      {
+       "s": "El examen fue ____.",
+       "opts": [
+        "dificilísimo",
+        "dificilísima",
+        "muy dificilísimo"
+       ],
+       "m": [
+        "考试难极了。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "El tren era rapidísimo y muy cómodo.",
+      "m": [
+       "火车非常快，也很舒服。"
+      ],
+      "also": [
+       "El tren era muy cómodo y rapidísimo."
+      ]
      }
     }
    ],
@@ -43823,6 +45034,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "互相：se quieren、nos ayudamos"
+     ],
+     "text": [
+      "nos、os、se 也可以表示“互相”，动词用复数：Nos vemos mañana（明天见）、Se quieren mucho（他们很相爱）。想说得更清楚，就加 el uno al otro：Se ayudan el uno al otro。"
+     ],
+     "ex": [
+      {
+       "s": "Nos conocimos en la universidad.",
+       "m": [
+        "我们是在大学认识的。"
+       ]
+      },
+      {
+       "s": "Mis padres se quieren mucho.",
+       "m": [
+        "我父母很相爱。"
+       ]
+      },
+      {
+       "s": "Los vecinos se ayudan el uno al otro.",
+       "m": [
+        "邻居们互相帮助。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Ana y Luis ____ escriben todos los días.",
+       "opts": [
+        "se",
+        "les",
+        "nos"
+       ],
+       "m": [
+        "安娜和路易斯每天互相写信。"
+       ]
+      },
+      {
+       "s": "Mi amiga y yo ____ contamos todo.",
+       "opts": [
+        "nos",
+        "se",
+        "os"
+       ],
+       "m": [
+        "我和我朋友什么都互相说。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Nos vemos mañana en la estación.",
+      "m": [
+       "明天车站见。"
+      ],
+      "also": [
+       "Mañana nos vemos en la estación."
+      ]
+     }
     }
    ],
    "talks": [
@@ -44089,6 +45361,68 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "随便哪个：cualquier、cualquiera、varios"
+     ],
+     "text": [
+      "cualquier 放在单数名词前面，阳性阴性都一样：cualquier día（哪天都行）、cualquier cosa。单独用，或者后面有 de 时，是 cualquiera：cualquiera de ellos。varios / varias = 好几个，总是复数。"
+     ],
+     "ex": [
+      {
+       "s": "Puedes llamarme a cualquier hora.",
+       "m": [
+        "你什么时候都可以给我打电话。"
+       ]
+      },
+      {
+       "s": "Cualquiera puede aprender a nadar.",
+       "m": [
+        "谁都能学会游泳。"
+       ]
+      },
+      {
+       "s": "He leído este libro varias veces.",
+       "m": [
+        "这本书我看过好几遍。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____ de estos dos me gusta.",
+       "opts": [
+        "Cualquiera",
+        "Cualquier",
+        "Varios"
+       ],
+       "m": [
+        "这两个里面哪个我都喜欢。"
+       ]
+      },
+      {
+       "s": "Si tienes ____ problema, dímelo.",
+       "opts": [
+        "cualquier",
+        "cualquiera",
+        "varios"
+       ],
+       "m": [
+        "你有什么问题就告诉我。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Puedes venir a casa cualquier día.",
+      "m": [
+       "你哪天来我家都行。"
+      ],
+      "also": [
+       "Puedes venir cualquier día a casa.",
+       "Cualquier día puedes venir a casa."
+      ]
+     }
     }
    ],
    "talks": [
@@ -44353,6 +45687,67 @@ export const TEACH: Record<string, Stage[]> = {
        "No aprobó el examen aunque estudió mucho."
       ]
      }
+    },
+    {
+     "title": [
+      "一半、两倍、大多数：la mitad、el doble、la mayoría"
+     ],
+     "text": [
+      "la mitad de = 一半，el doble de = 两倍，la mayoría de = 大多数，un tercio de = 三分之一。几倍用 veces：tres veces más。la mayoría de + 复数名词后面，动词用单数或复数都对：La mayoría de los alumnos viene / vienen。"
+     ],
+     "ex": [
+      {
+       "s": "La mitad de la clase está enferma.",
+       "m": [
+        "班里有一半人病了。"
+       ]
+      },
+      {
+       "s": "Ahora gano el doble.",
+       "m": [
+        "我现在挣的是以前的两倍。"
+       ]
+      },
+      {
+       "s": "La mayoría de la gente va en metro.",
+       "m": [
+        "大多数人坐地铁去。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Solo he leído la ____ del libro.",
+       "opts": [
+        "mitad",
+        "doble",
+        "medio"
+       ],
+       "m": [
+        "这本书我只看了一半。"
+       ]
+      },
+      {
+       "s": "Este piso cuesta el ____ que el otro.",
+       "opts": [
+        "doble",
+        "mitad",
+        "mayoría"
+       ],
+       "m": [
+        "这套房子的价钱是那套的两倍。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "La mayoría de mis amigos trabaja aquí.",
+      "m": [
+       "我的大多数朋友在这里工作。"
+      ],
+      "also": [
+       "Aquí trabaja la mayoría de mis amigos."
+      ]
+     }
     }
    ],
    "talks": [
@@ -44614,6 +46009,67 @@ export const TEACH: Record<string, Stage[]> = {
        "让他明天九点来。"
       ],
       "also": []
+     }
+    },
+    {
+     "title": [
+      "也不……也不：ni … ni、ni siquiera"
+     ],
+     "text": [
+      "ni … ni … = 既不……也不……。放在动词后面时，前面要有 no：No como ni carne ni pescado。ni siquiera = 连……都不：Ni siquiera me saludó。反过来，tanto … como … 是“……和……都”。"
+     ],
+     "ex": [
+      {
+       "s": "No tengo ni tiempo ni dinero.",
+       "m": [
+        "我既没有时间，也没有钱。"
+       ]
+      },
+      {
+       "s": "Ni siquiera me llamó.",
+       "m": [
+        "他连电话都没给我打。"
+       ]
+      },
+      {
+       "s": "Ni mi hermano ni yo sabemos cocinar.",
+       "m": [
+        "我哥哥和我都不会做饭。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "No bebe ____ café ni té.",
+       "opts": [
+        "ni",
+        "o",
+        "también"
+       ],
+       "m": [
+        "他既不喝咖啡，也不喝茶。"
+       ]
+      },
+      {
+       "s": "Estaba tan cansado que ____ siquiera cené.",
+       "opts": [
+        "ni",
+        "no",
+        "nada"
+       ],
+       "m": [
+        "我累得连晚饭都没吃。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "No me gusta ni el frío ni el calor.",
+      "m": [
+       "我既不喜欢冷，也不喜欢热。"
+      ],
+      "also": [
+       "No me gusta ni el calor ni el frío."
+      ]
      }
     }
    ],
@@ -44886,6 +46342,68 @@ export const TEACH: Record<string, Stage[]> = {
        "Con la noticia todos nos quedamos sorprendidos."
       ]
      }
+    },
+    {
+     "title": [
+      "连、除了、只有：incluso、excepto、solo"
+     ],
+     "text": [
+      "incluso 或 hasta = 连……也：Incluso los niños lo saben。excepto、menos 或 salvo = 除了……以外（不包括）：todos menos yo，后面用 yo、tú。además de = 除了……还有（包括）。solo = 只。"
+     ],
+     "ex": [
+      {
+       "s": "Incluso mi abuelo usa el móvil.",
+       "m": [
+        "连我爷爷也用手机。"
+       ]
+      },
+      {
+       "s": "El museo abre todos los días excepto los lunes.",
+       "m": [
+        "博物馆除了星期一每天都开。"
+       ]
+      },
+      {
+       "s": "Además de inglés, habla chino.",
+       "m": [
+        "除了英语，他还会说中文。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Vinieron todos ____ Marta, que estaba enferma.",
+       "opts": [
+        "menos",
+        "ni",
+        "sin"
+       ],
+       "m": [
+        "除了生病的玛尔塔，大家都来了。"
+       ]
+      },
+      {
+       "s": "____ de cantar, toca la guitarra.",
+       "opts": [
+        "Además",
+        "Excepto",
+        "Incluso"
+       ],
+       "m": [
+        "他除了唱歌，还弹吉他。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Todos lo sabían excepto yo.",
+      "m": [
+       "除了我，大家都知道。"
+      ],
+      "also": [
+       "Excepto yo lo sabían todos.",
+       "Lo sabían todos excepto yo."
+      ]
+     }
     }
    ],
    "talks": [
@@ -45150,6 +46668,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "我的一个朋友：un amigo mío"
+     ],
+     "text": [
+      "mío、tuyo、suyo、nuestro 可以放在名词后面：un amigo mío = 我的一个朋友，mi amigo = 我那个朋友（已经知道是谁）。也可以跟数字和 algunos：dos primas mías。ser 后面不加冠词，说东西是谁的：Este libro es mío；加冠词是从几个里面指出来：Este es el mío。"
+     ],
+     "ex": [
+      {
+       "s": "Un amigo mío vive en Bogotá.",
+       "m": [
+        "我的一个朋友住在波哥大。"
+       ]
+      },
+      {
+       "s": "Esa maleta es nuestra.",
+       "m": [
+        "那个行李箱是我们的。"
+       ]
+      },
+      {
+       "s": "Han venido dos compañeras tuyas.",
+       "m": [
+        "你的两个女同事来了。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Ayer conocí a una prima ____.",
+       "opts": [
+        "tuya",
+        "tu",
+        "tuyo"
+       ],
+       "m": [
+        "昨天我认识了你的一个表妹。"
+       ]
+      },
+      {
+       "s": "¿De quién es esta chaqueta? Es ____.",
+       "opts": [
+        "mía",
+        "mi",
+        "mío"
+       ],
+       "m": [
+        "这件外套是谁的？是我的。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Una amiga mía trabaja en el aeropuerto.",
+      "m": [
+       "我的一个朋友在机场工作。"
+      ],
+      "also": [
+       "En el aeropuerto trabaja una amiga mía."
+      ]
+     }
     }
    ],
    "talks": [
@@ -45411,6 +46990,67 @@ export const TEACH: Record<string, Stage[]> = {
        "我们需要一个有经验的人。"
       ],
       "also": []
+     }
+    },
+    {
+     "title": [
+      "让、不让、看见别人做：dejar、hacer、ver + 动词"
+     ],
+     "text": [
+      "dejar + 人 + 动词原形 = 让、允许：Mis padres no me dejan salir。hacer + 动词原形 = 使、让人觉得：Me hizo reír。ver 和 oír + 动词原形 = 看见、听见某人做某事：La oí cantar。人用 me、te、lo、la … 放在前面。"
+     ],
+     "ex": [
+      {
+       "s": "Mi madre no me deja salir solo.",
+       "m": [
+        "我妈妈不让我一个人出去。"
+       ]
+      },
+      {
+       "s": "Esa película me hizo llorar.",
+       "m": [
+        "那部电影让我哭了。"
+       ]
+      },
+      {
+       "s": "Te vi entrar en el banco.",
+       "m": [
+        "我看见你走进银行了。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¿Me ____ usar tu ordenador un momento?",
+       "opts": [
+        "dejas",
+        "haces",
+        "ves"
+       ],
+       "m": [
+        "能让我用一下你的电脑吗？"
+       ]
+      },
+      {
+       "s": "Siempre nos hace ____ con sus historias.",
+       "opts": [
+        "reír",
+        "reímos",
+        "riendo"
+       ],
+       "m": [
+        "他的故事总是让我们笑。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Anoche oí cantar a los vecinos.",
+      "m": [
+       "昨天晚上我听见邻居们唱歌了。"
+      ],
+      "also": [
+       "Oí cantar a los vecinos anoche."
+      ]
      }
     }
    ],
@@ -45676,6 +47316,68 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "多一个 se，意思变了：irse、dormirse、quedarse"
+     ],
+     "text": [
+      "有些动词加上 me、te、se 意思会变。ir = 去，irse = 离开、走了；dormir = 睡，dormirse = 睡着；quedar = 约见面、剩下，quedarse = 留下；llevar = 带去，llevarse = 拿走；parecer = 好像，parecerse a = 长得像。"
+     ],
+     "ex": [
+      {
+       "s": "Me voy, que es tarde.",
+       "m": [
+        "我走了，时间不早了。"
+       ]
+      },
+      {
+       "s": "Me dormí en el autobús.",
+       "m": [
+        "我在公交车上睡着了。"
+       ]
+      },
+      {
+       "s": "Hoy me quedo en casa.",
+       "m": [
+        "今天我待在家里。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Estaba tan cansada que ____ enseguida.",
+       "opts": [
+        "se durmió",
+        "durmió",
+        "se duerme"
+       ],
+       "m": [
+        "她累得马上就睡着了。"
+       ]
+      },
+      {
+       "s": "Te ____ mucho a tu madre.",
+       "opts": [
+        "pareces",
+        "parece",
+        "pareces a"
+       ],
+       "m": [
+        "你长得很像你妈妈。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Ayer me fui de la fiesta muy pronto.",
+      "m": [
+       "昨天我很早就离开了聚会。"
+      ],
+      "also": [
+       "Me fui de la fiesta muy pronto ayer.",
+       "Ayer me fui muy pronto de la fiesta."
+      ]
+     }
     }
    ],
    "talks": [
@@ -45937,6 +47639,65 @@ export const TEACH: Record<string, Stage[]> = {
       "s": "Cuanto antes salgamos mejor.",
       "m": [
        "我们越早出发越好。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "跟谁、关于什么：¿Con quién…?、¿De qué…?"
+     ],
+     "text": [
+      "动词需要前置词时，提问要把前置词放在提问词前面：¿Con quién vas?、¿De qué habláis?、¿Para qué sirve?、¿A quién llamas? 不能把它留在句子后面。回答时前置词也要说：Con Marta。"
+     ],
+     "ex": [
+      {
+       "s": "¿Con quién trabajas?",
+       "m": [
+        "你和谁一起工作？"
+       ]
+      },
+      {
+       "s": "¿De qué estáis hablando?",
+       "m": [
+        "你们在说什么？"
+       ]
+      },
+      {
+       "s": "¿Para qué sirve esto?",
+       "m": [
+        "这个是做什么用的？"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¿____ quién es este paraguas?",
+       "opts": [
+        "De",
+        "Por",
+        "Con"
+       ],
+       "m": [
+        "这把伞是谁的？"
+       ]
+      },
+      {
+       "s": "¿____ quién has visto en la fiesta?",
+       "opts": [
+        "A",
+        "En",
+        "De"
+       ],
+       "m": [
+        "你在聚会上看见谁了？"
+       ]
+      }
+     ],
+     "order": {
+      "s": "¿En qué ciudad nació tu padre?",
+      "m": [
+       "你父亲出生在哪个城市？"
       ],
       "also": []
      }
@@ -46204,6 +47965,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "tener 的固定说法：tener ganas de、tener razón"
+     ],
+     "text": [
+      "很多中文用形容词或动词说的事，西语用 tener + 名词：tener ganas de（想、很想做）、tener razón（有道理、对）、tener prisa（着急、赶时间）、tener éxito（成功）、tener suerte（运气好）、tener cuidado（小心）。“很”用 mucho、mucha。"
+     ],
+     "ex": [
+      {
+       "s": "Tengo ganas de verte.",
+       "m": [
+        "我很想见你。"
+       ]
+      },
+      {
+       "s": "Tienes razón, es mejor esperar.",
+       "m": [
+        "你说得对，还是等一等好。"
+       ]
+      },
+      {
+       "s": "Ten cuidado con el coche.",
+       "m": [
+        "小心车。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Lo siento, tengo mucha ____.",
+       "opts": [
+        "prisa",
+        "rápido",
+        "pronto"
+       ],
+       "m": [
+        "对不起，我很赶时间。"
+       ]
+      },
+      {
+       "s": "No tengo ganas ____ cocinar hoy.",
+       "opts": [
+        "de",
+        "a",
+        "por"
+       ],
+       "m": [
+        "我今天不想做饭。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Hemos tenido mucha suerte con el tiempo.",
+      "m": [
+       "我们运气很好，天气不错。"
+      ],
+      "also": [
+       "Con el tiempo hemos tenido mucha suerte."
+      ]
+     }
     }
    ],
    "talks": [
@@ -46411,6 +48233,65 @@ export const TEACH: Record<string, Stage[]> = {
        "Iríamos a la playa si no lloviera."
       ]
      }
+    },
+    {
+     "title": [
+      "比我想的还……：más de lo que pensaba"
+     ],
+     "text": [
+      "和想的、说的、需要的相比，用 más / menos … de lo que + 动词：Es más difícil de lo que pensaba（比我想的难）。比的是名词的数量时，用 del que、de la que、de los que：Vino más gente de la que esperábamos。“一样”还可以说 igual de … que。"
+     ],
+     "ex": [
+      {
+       "s": "El examen fue más fácil de lo que pensaba.",
+       "m": [
+        "考试比我想的容易。"
+       ]
+      },
+      {
+       "s": "Gasta más de lo que gana.",
+       "m": [
+        "他花的比挣的多。"
+       ]
+      },
+      {
+       "s": "Soy igual de alto que mi padre.",
+       "m": [
+        "我和我父亲一样高。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "La casa es más grande ____ lo que parece.",
+       "opts": [
+        "de",
+        "que",
+        "a"
+       ],
+       "m": [
+        "房子比看上去大。"
+       ]
+      },
+      {
+       "s": "Ha costado menos de ____ que creíamos.",
+       "opts": [
+        "lo",
+        "el",
+        "la"
+       ],
+       "m": [
+        "花的钱比我们以为的少。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "El viaje duró más de lo que esperábamos.",
+      "m": [
+       "旅途比我们预料的长。"
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -46614,6 +48495,68 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": [
        "No lo creería aunque me lo jurara."
+      ]
+     }
+    },
+    {
+     "title": [
+      "慢慢地、一直以来：ir、venir、andar + -ndo"
+     ],
+     "text": [
+      "这些动词加现在分词，说动作怎么进行。ir + -ndo = 慢慢地、一点一点地：Voy entendiendo。venir + -ndo = 从过去一直到现在：Vengo diciéndolo hace años。andar + -ndo = 到处、老是在做，常带一点儿不满意：Anda contando mentiras。"
+     ],
+     "ex": [
+      {
+       "s": "Poco a poco voy entendiendo el acento.",
+       "m": [
+        "我慢慢地能听懂这种口音了。"
+       ]
+      },
+      {
+       "s": "Lo vengo diciendo desde hace años.",
+       "m": [
+        "这话我说了好几年了。"
+       ]
+      },
+      {
+       "s": "Anda buscando trabajo.",
+       "m": [
+        "他在到处找工作。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Los invitados ____ llegando poco a poco.",
+       "opts": [
+        "van",
+        "son",
+        "hacen"
+       ],
+       "m": [
+        "客人们陆陆续续地到了。"
+       ]
+      },
+      {
+       "s": "¿Por qué ____ diciendo esas cosas de mí?",
+       "opts": [
+        "andas",
+        "estás de",
+        "eres"
+       ],
+       "m": [
+        "你为什么到处说我这些话？"
+       ]
+      }
+     ],
+     "order": {
+      "s": "La situación va mejorando poco a poco.",
+      "m": [
+       "情况正在一点一点地好转。"
+      ],
+      "also": [
+       "Poco a poco la situación va mejorando.",
+       "La situación poco a poco va mejorando."
       ]
      }
     }
@@ -46821,6 +48764,65 @@ export const TEACH: Record<string, Stage[]> = {
        "Te habría ayudado si me lo hubieras pedido."
       ]
      }
+    },
+    {
+     "title": [
+      "做完以后、后悔做过：haber + 过去分词"
+     ],
+     "text": [
+      "动词原形也有“完成”的形式：haber + 过去分词。用在前置词和 sentir、recordar 这样的动词后面，说的事发生在前面：después de haberlo leído、Siento haber llegado tarde。me、lo 这些词连在 haber 后面：haberte visto。"
+     ],
+     "ex": [
+      {
+       "s": "Siento haber llegado tarde.",
+       "m": [
+        "对不起，我来晚了。"
+       ]
+      },
+      {
+       "s": "Gracias por haberme ayudado.",
+       "m": [
+        "谢谢你帮了我。"
+       ]
+      },
+      {
+       "s": "Se arrepiente de no haber estudiado más.",
+       "m": [
+        "他后悔当时没有多学一点儿。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Perdona por no ____ llamado antes.",
+       "opts": [
+        "haberte",
+        "habiendo",
+        "te haber"
+       ],
+       "m": [
+        "对不起，没有早点儿给你打电话。"
+       ]
+      },
+      {
+       "s": "Después de ____ vivido diez años allí, volvió.",
+       "opts": [
+        "haber",
+        "habido",
+        "ha"
+       ],
+       "m": [
+        "在那里住了十年以后，他回来了。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "No recuerdo haber visto esa película.",
+      "m": [
+       "我不记得看过那部电影。"
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -47026,6 +49028,67 @@ export const TEACH: Record<string, Stage[]> = {
        "En el norte se esperan fuertes lluvias."
       ]
      }
+    },
+    {
+     "title": [
+      "阴阳性不同，意思不同：el capital、la capital"
+     ],
+     "text": [
+      "有些词换了冠词，意思就变了：el capital（资本）和 la capital（首都），el orden（顺序）和 la orden（命令），el cura（神父）和 la cura（治疗），el frente（前线）和 la frente（额头），el policía（警察，一个人）和 la policía（警方）。"
+     ],
+     "ex": [
+      {
+       "s": "Lima es la capital de Perú.",
+       "m": [
+        "利马是秘鲁的首都。"
+       ]
+      },
+      {
+       "s": "Las palabras están en orden alfabético.",
+       "m": [
+        "这些词按字母顺序排列。"
+       ]
+      },
+      {
+       "s": "El soldado cumplió la orden.",
+       "m": [
+        "士兵执行了命令。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "La empresa necesita ____ capital para crecer.",
+       "opts": [
+        "el",
+        "la",
+        "las"
+       ],
+       "m": [
+        "公司需要这笔资本才能发展。"
+       ]
+      },
+      {
+       "s": "____ policía está investigando el caso.",
+       "opts": [
+        "La",
+        "Los",
+        "Las"
+       ],
+       "m": [
+        "警方正在调查这个案子。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Se dio un golpe en la frente.",
+      "m": [
+       "他撞到了额头。"
+      ],
+      "also": [
+       "En la frente se dio un golpe."
+      ]
+     }
     }
    ],
    "talks": [
@@ -47228,6 +49291,67 @@ export const TEACH: Record<string, Stage[]> = {
        "他抱怨没人听他说话。"
       ],
       "also": []
+     }
+    },
+    {
+     "title": [
+      "换句话说、总之：es decir、o sea、en resumen"
+     ],
+     "text": [
+      "解释刚说的话：es decir、o sea（口语）、en otras palabras（换句话说）。改正：mejor dicho（更准确地说）。总结：en resumen、en definitiva、en pocas palabras。举例：por ejemplo、en concreto（具体来说）。它们前后一般有逗号。"
+     ],
+     "ex": [
+      {
+       "s": "Es vegetariano, es decir, no come carne.",
+       "m": [
+        "他吃素，也就是说，不吃肉。"
+       ]
+      },
+      {
+       "s": "Llegó tarde, mejor dicho, no llegó.",
+       "m": [
+        "他来晚了，更准确地说，他没来。"
+       ]
+      },
+      {
+       "s": "En resumen, el proyecto ha sido un éxito.",
+       "m": [
+        "总之，这个项目很成功。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Hace frío, llueve y estoy cansado; ____, me quedo en casa.",
+       "opts": [
+        "en resumen",
+        "por ejemplo",
+        "mejor dicho"
+       ],
+       "m": [
+        "天冷，下雨，我又累；总之，我待在家里。"
+       ]
+      },
+      {
+       "s": "Cierran en agosto, ____, no podemos ir hasta septiembre.",
+       "opts": [
+        "o sea",
+        "en cambio",
+        "por ejemplo"
+       ],
+       "m": [
+        "八月他们关门，也就是说，我们九月才能去。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "En otras palabras, no quiere venir.",
+      "m": [
+       "换句话说，他不想来。"
+      ],
+      "also": [
+       "No quiere venir, en otras palabras."
+      ]
      }
     }
    ],
@@ -47434,6 +49558,65 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "应该还是大概：deber、deber de"
+     ],
+     "text": [
+      "deber + 动词原形 = 应该，是义务或者建议：Debes descansar。deber de + 动词原形 = 大概，是猜测：Deben de ser las diez（大概十点了）。猜测也可以用 tener que：Tiene que estar en casa。口语里猜测时也常常省掉 de。"
+     ],
+     "ex": [
+      {
+       "s": "Debes llamar a tus padres.",
+       "m": [
+        "你应该给你父母打电话。"
+       ]
+      },
+      {
+       "s": "Deben de ser las diez.",
+       "m": [
+        "大概十点了。"
+       ]
+      },
+      {
+       "s": "No contesta, debe de estar durmiendo.",
+       "m": [
+        "他不接电话，大概在睡觉。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Para mejorar, ____ practicar todos los días.",
+       "opts": [
+        "debes",
+        "debes de",
+        "debes a"
+       ],
+       "m": [
+        "要想进步，你应该每天练习。"
+       ]
+      },
+      {
+       "s": "No lo conozco, pero debe ____ tener unos cuarenta años.",
+       "opts": [
+        "de",
+        "que",
+        "a"
+       ],
+       "m": [
+        "我不认识他，不过他大概四十岁左右。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Deben de estar cansados del viaje.",
+      "m": [
+       "他们大概因为旅途累了。"
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -47636,6 +49819,67 @@ export const TEACH: Record<string, Stage[]> = {
        "他们封了路，以免发生事故。"
       ],
       "also": []
+     }
+    },
+    {
+     "title": [
+      "万一：por si、por si acaso"
+     ],
+     "text": [
+      "por si + 陈述式 = 以防、万一：Llévate el paraguas por si llueve。por si acaso 更强调“以防万一”，也可以单独放在句子最后。觉得可能性很小时，可以用虚拟式过去时：por si viniera。"
+     ],
+     "ex": [
+      {
+       "s": "Llévate el paraguas por si llueve.",
+       "m": [
+        "带上伞，万一下雨呢。"
+       ]
+      },
+      {
+       "s": "Voy a comprar más pan, por si acaso.",
+       "m": [
+        "我再多买点儿面包，以防万一。"
+       ]
+      },
+      {
+       "s": "Te dejo mi número por si necesitas algo.",
+       "m": [
+        "我把号码留给你，万一你需要什么。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Lleva una chaqueta ____ hace frío.",
+       "opts": [
+        "por si",
+        "para si",
+        "como si"
+       ],
+       "m": [
+        "带件外套，万一冷呢。"
+       ]
+      },
+      {
+       "s": "Apunta la dirección, por si ____.",
+       "opts": [
+        "acaso",
+        "caso",
+        "nunca"
+       ],
+       "m": [
+        "把地址记下来，以防万一。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Salimos temprano por si había tráfico.",
+      "m": [
+       "我们早早出发了，怕万一堵车。"
+      ],
+      "also": [
+       "Por si había tráfico salimos temprano."
+      ]
      }
     }
    ],
@@ -47840,6 +50084,68 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "说话人的看法：afortunadamente、por desgracia、sin duda"
+     ],
+     "text": [
+      "这些词说的是说话人怎么看整件事，常放在句子开头，用逗号分开：afortunadamente 或 por suerte（幸好）、desgraciadamente 或 por desgracia（不幸的是）、sin duda（毫无疑问）、francamente（坦率地说）、personalmente（就我个人来说）、por lo visto（看来、据说）。"
+     ],
+     "ex": [
+      {
+       "s": "Por suerte, nadie resultó herido.",
+       "m": [
+        "幸好没有人受伤。"
+       ]
+      },
+      {
+       "s": "Por desgracia, no quedan entradas.",
+       "m": [
+        "可惜没有票了。"
+       ]
+      },
+      {
+       "s": "Francamente, no me convence.",
+       "m": [
+        "坦率地说，这说服不了我。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "____, el fuego se apagó enseguida.",
+       "opts": [
+        "Afortunadamente",
+        "Por desgracia",
+        "Lamentablemente"
+       ],
+       "m": [
+        "幸好火很快就灭了。"
+       ]
+      },
+      {
+       "s": "____ lo visto, van a cerrar la fábrica.",
+       "opts": [
+        "Por",
+        "Para",
+        "Sin"
+       ],
+       "m": [
+        "看来工厂要关门了。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Sin duda es la mejor solución.",
+      "m": [
+       "这无疑是最好的办法。"
+      ],
+      "also": [
+       "Es la mejor solución sin duda.",
+       "Es sin duda la mejor solución."
+      ]
+     }
     }
    ],
    "talks": [
@@ -48043,6 +50349,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": [
        "Se echó a reír al verme."
+      ]
+     }
+    },
+    {
+     "title": [
+      "到那时已经做完了：habré terminado"
+     ],
+     "text": [
+      "将来某个时间以前会做完的事，用 haber 的将来时 + 过去分词：habré、habrás、habrá、habremos、habréis、habrán + terminado。常和 para + 时间、dentro de、cuando + 虚拟式一起用：Para el viernes habré terminado。"
+     ],
+     "ex": [
+      {
+       "s": "Para el viernes habré terminado el informe.",
+       "m": [
+        "到星期五我会写完报告。"
+       ]
+      },
+      {
+       "s": "Cuando llegues, ya habremos cenado.",
+       "m": [
+        "你到的时候，我们已经吃过晚饭了。"
+       ]
+      },
+      {
+       "s": "Dentro de un año habrán construido el puente.",
+       "m": [
+        "一年以后桥就建好了。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "A las ocho ya ____ salido de la oficina.",
+       "opts": [
+        "habré",
+        "he",
+        "hube"
+       ],
+       "m": [
+        "八点钟我应该已经离开办公室了。"
+       ]
+      },
+      {
+       "s": "Para entonces los niños se habrán ____.",
+       "opts": [
+        "dormido",
+        "durmiendo",
+        "dormir"
+       ],
+       "m": [
+        "到那时候孩子们应该已经睡着了。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "En junio habremos pagado toda la deuda.",
+      "m": [
+       "到六月我们就还清所有的债了。"
+      ],
+      "also": [
+       "Habremos pagado toda la deuda en junio."
       ]
      }
     }
@@ -48250,6 +50617,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "跟我有关的事：me han robado la cartera、le cortaron el pelo"
+     ],
+     "text": [
+      "动作碰到某人的身体、衣服或东西时，西语不说 mi、su，而是用 me、te、le 说明是谁，再用 el、la：Le cortaron el pelo（给他剪了头发）、Me han robado la cartera（我的钱包被偷了）。自己做的用 se：Se lavó las manos。"
+     ],
+     "ex": [
+      {
+       "s": "Me han robado la cartera.",
+       "m": [
+        "我的钱包被偷了。"
+       ]
+      },
+      {
+       "s": "El médico le miró los ojos.",
+       "m": [
+        "医生检查了他的眼睛。"
+       ]
+      },
+      {
+       "s": "Lávate las manos antes de comer.",
+       "m": [
+        "吃饭前洗手。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "A Carlos ____ han roto las gafas.",
+       "opts": [
+        "le",
+        "lo",
+        "su"
+       ],
+       "m": [
+        "卡洛斯的眼镜被人弄坏了。"
+       ]
+      },
+      {
+       "s": "Me he roto ____ pierna esquiando.",
+       "opts": [
+        "la",
+        "mi",
+        "mía"
+       ],
+       "m": [
+        "我滑雪时摔断了腿。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Le han reparado el coche gratis.",
+      "m": [
+       "他的车被免费修好了。"
+      ],
+      "also": [
+       "Le han reparado gratis el coche."
+      ]
+     }
     }
    ],
    "talks": [
@@ -48455,6 +50883,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "已经准备好多少：tener、llevar + 过去分词"
+     ],
+     "text": [
+      "tener + 过去分词 = 已经做好了，结果还在，分词跟着东西变：Tengo preparadas las maletas。llevar + 过去分词 = 到现在为止完成了多少：Llevo escritas diez páginas。haber + 过去分词只说动作，分词不变：He escrito diez páginas。"
+     ],
+     "ex": [
+      {
+       "s": "Ya tengo hechos los deberes.",
+       "m": [
+        "我的作业已经做好了。"
+       ]
+      },
+      {
+       "s": "Llevo leídas cien páginas.",
+       "m": [
+        "到现在我看了一百页。"
+       ]
+      },
+      {
+       "s": "Tenemos reservada una mesa para cuatro.",
+       "m": [
+        "我们订好了一张四个人的桌子。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Ya tengo ____ las entradas.",
+       "opts": [
+        "compradas",
+        "comprado",
+        "comprada"
+       ],
+       "m": [
+        "票我已经买好了。"
+       ]
+      },
+      {
+       "s": "Llevamos ____ tres casas esta semana.",
+       "opts": [
+        "vistas",
+        "visto",
+        "viendo"
+       ],
+       "m": [
+        "这个星期我们已经看了三套房子。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Tengo pensado cambiar de trabajo este año.",
+      "m": [
+       "我今年打算换工作。"
+      ],
+      "also": [
+       "Este año tengo pensado cambiar de trabajo."
+      ]
+     }
     }
    ],
    "talks": [
@@ -48657,6 +51146,67 @@ export const TEACH: Record<string, Stage[]> = {
        "他买了一辆贵得要命的豪车。"
       ],
       "also": []
+     }
+    },
+    {
+     "title": [
+      "说一般人：uno、tú、la gente"
+     ],
+     "text": [
+      "说“人们、一个人”有几种办法。uno / una：Uno nunca sabe（谁也不知道），常常包括自己；se + 动词：Aquí se vive bien；tú：Si no duermes, no rindes，口语里指所有人；动词用 ellos 的形式，不说是谁：Llaman a la puerta。动词本身有 se 时要用 uno：Uno se acostumbra a todo。"
+     ],
+     "ex": [
+      {
+       "s": "Uno se acostumbra a todo.",
+       "m": [
+        "人什么都能习惯。"
+       ]
+      },
+      {
+       "s": "Con este calor no puedes dormir.",
+       "m": [
+        "这么热的天，人没法睡觉。"
+       ]
+      },
+      {
+       "s": "Llaman a la puerta.",
+       "m": [
+        "有人敲门。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "En esta ciudad ____ se aburre enseguida.",
+       "opts": [
+        "uno",
+        "se",
+        "alguno"
+       ],
+       "m": [
+        "在这个城市，人很快就会觉得无聊。"
+       ]
+      },
+      {
+       "s": "____ a la puerta. ¿Quién será?",
+       "opts": [
+        "Llaman",
+        "Llamas",
+        "Llamamos"
+       ],
+       "m": [
+        "有人敲门。会是谁呢？"
+       ]
+      }
+     ],
+     "order": {
+      "s": "A veces uno no sabe qué decir.",
+      "m": [
+       "有时候人不知道说什么好。"
+      ],
+      "also": [
+       "Uno a veces no sabe qué decir."
+      ]
      }
     }
    ],
@@ -49476,6 +52026,65 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "书面的“要”和“大致上”：haber de、venir a + 动词"
+     ],
+     "text": [
+      "haber de + 动词原形 = 应该、必定，比 tener que 正式：Hemos de reconocer que …。venir a + 动词原形 = 大致上、等于：Viene a costar lo mismo（价钱差不多）、Esto viene a confirmar …（这正好证实了……）。"
+     ],
+     "ex": [
+      {
+       "s": "Hemos de reconocer nuestros errores.",
+       "m": [
+        "我们应当承认自己的错误。"
+       ]
+      },
+      {
+       "s": "Los dos pisos vienen a costar lo mismo.",
+       "m": [
+        "两套房子的价钱差不多。"
+       ]
+      },
+      {
+       "s": "Los datos vienen a confirmar la teoría.",
+       "m": [
+        "这些数据正好证实了这个理论。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Has ____ tener paciencia con él.",
+       "opts": [
+        "de",
+        "que",
+        "a"
+       ],
+       "m": [
+        "你要对他有耐心。"
+       ]
+      },
+      {
+       "s": "Su respuesta ____ a decir que no.",
+       "opts": [
+        "viene",
+        "va de",
+        "ha"
+       ],
+       "m": [
+        "他的回答等于说“不”。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "El informe viene a decir lo mismo.",
+      "m": [
+       "报告说的大致是同一个意思。"
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -50292,6 +52901,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "一副……的样子：a lo loco、a lo grande"
+     ],
+     "text": [
+      "a lo + 形容词或名词 = 用……的方式：a lo loco（乱来、不考虑）、a lo grande（隆重地、大手笔）、a lo bestia（粗暴地，口语）。a la + 阴性形容词也说方式，常用在菜名里：a la española、a la mexicana。a + 复数名词：a gritos（大喊着）、a ciegas（盲目地）、a escondidas（偷偷地）。"
+     ],
+     "ex": [
+      {
+       "s": "Celebraron la boda a lo grande.",
+       "m": [
+        "他们隆重地办了婚礼。"
+       ]
+      },
+      {
+       "s": "Gasta el dinero a lo loco.",
+       "m": [
+        "他花钱大手大脚，毫不考虑。"
+       ]
+      },
+      {
+       "s": "Salió de casa a escondidas.",
+       "m": [
+        "他偷偷地离开了家。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Siempre discuten a ____.",
+       "opts": [
+        "gritos",
+        "grito",
+        "gritando"
+       ],
+       "m": [
+        "他们总是大喊大叫地吵架。"
+       ]
+      },
+      {
+       "s": "No tomes decisiones a ____ loco.",
+       "opts": [
+        "lo",
+        "la",
+        "el"
+       ],
+       "m": [
+        "不要不加考虑地做决定。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Nos recibieron a gritos en la puerta.",
+      "m": [
+       "他们在门口大喊着迎接我们。"
+      ],
+      "also": [
+       "En la puerta nos recibieron a gritos."
+      ]
+     }
     }
    ],
    "talks": [
@@ -50492,6 +53162,65 @@ export const TEACH: Record<string, Stage[]> = {
       "s": "Conviene prestar atención a los detalles.",
       "m": [
        "应该注意细节。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "句子开头的 que：¡Que sí!、Que dice Ana que…"
+     ],
+     "text": [
+      "口语里 que 可以放在句子最前面，前面省掉了“我说”“我告诉你”。强调或重复：¡Que sí!（真的是！）、¡Que no quiero!（我说了不要！）；转告：Que dice Ana que no viene；说明理由：Corre, que llegamos tarde；¡Que + 虚拟式! 是命令或者愿望：¡Que pase!"
+     ],
+     "ex": [
+      {
+       "s": "¡Que no quiero ir!",
+       "m": [
+        "我说了我不想去！"
+       ]
+      },
+      {
+       "s": "Date prisa, que perdemos el tren.",
+       "m": [
+        "快点儿，我们要赶不上火车了。"
+       ]
+      },
+      {
+       "s": "Que dice tu madre que la llames.",
+       "m": [
+        "你妈妈说让你给她打电话。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Habla más bajo, ____ los niños duermen.",
+       "opts": [
+        "que",
+        "cual",
+        "lo que"
+       ],
+       "m": [
+        "说话小点儿声，孩子们在睡觉呢。"
+       ]
+      },
+      {
+       "s": "El siguiente, ¡que ____!",
+       "opts": [
+        "pase",
+        "pasa",
+        "pasar"
+       ],
+       "m": [
+        "下一位，请进！"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Ponte el abrigo, que hace frío.",
+      "m": [
+       "穿上大衣，外面冷。"
       ],
       "also": []
      }
@@ -50700,6 +53429,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": [
        "Por las noches, el bebé no me duerme."
+      ]
+     }
+    },
+    {
+     "title": [
+      "那个家伙：el tipo ese、aquellos tiempos"
+     ],
+     "text": [
+      "指示词放在名词后面时，前面要加冠词。ese、este 放在后面常常带一点儿看不起或者不耐烦：el tipo ese。aquel 放在后面带一点儿怀念：en los tiempos aquellos。书面语里，este 指后面提到的那个，aquel 指前面提到的那个。"
+     ],
+     "ex": [
+      {
+       "s": "No me fío del tipo ese.",
+       "m": [
+        "我不相信那个家伙。"
+       ]
+      },
+      {
+       "s": "¡Qué tiempos aquellos!",
+       "m": [
+        "那个年代真叫人怀念啊！"
+       ]
+      },
+      {
+       "s": "Llegaron Ana y Luis; este, serio; aquella, contenta.",
+       "m": [
+        "安娜和路易斯来了；后者很严肃，前者很高兴。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¿Qué quería la mujer ____?",
+       "opts": [
+        "esa",
+        "ese",
+        "eso"
+       ],
+       "m": [
+        "那个女人想干什么？"
+       ]
+      },
+      {
+       "s": "No soporto ____ ruido ese.",
+       "opts": [
+        "el",
+        "un",
+        "lo"
+       ],
+       "m": [
+        "我受不了那个噪音。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "No pienso volver al bar ese.",
+      "m": [
+       "那家酒吧我再也不打算去了。"
+      ],
+      "also": [
+       "Al bar ese no pienso volver."
       ]
      }
     }
@@ -51105,6 +53895,65 @@ export const TEACH: Record<string, Stage[]> = {
       "s": "En suma, los resultados son positivos.",
       "m": [
        "总之，结果是好的。"
+      ],
+      "also": []
+     }
+    },
+    {
+     "title": [
+      "两个 -mente 连在一起：rápida y eficazmente"
+     ],
+     "text": [
+      "两个以 -mente 结尾的副词用 y、pero、ni 连起来时，只有最后一个保留 -mente，前面的用阴性形容词：lenta y cuidadosamente。这样写更好听，也更正式。也可以用 de manera / de forma + 形容词：de manera clara、con + 名词：con claridad。"
+     ],
+     "ex": [
+      {
+       "s": "Explicó el plan clara y brevemente.",
+       "m": [
+        "他简明清楚地解释了计划。"
+       ]
+      },
+      {
+       "s": "El conflicto se resolvió rápida y eficazmente.",
+       "m": [
+        "冲突得到了迅速而有效的解决。"
+       ]
+      },
+      {
+       "s": "Actuó de manera responsable.",
+       "m": [
+        "他的做法很负责任。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Respondió ____ y educadamente.",
+       "opts": [
+        "tranquila",
+        "tranquilo",
+        "tranquilamente a"
+       ],
+       "m": [
+        "他平静而有礼貌地回答了。"
+       ]
+      },
+      {
+       "s": "Habló con ____ sobre sus errores.",
+       "opts": [
+        "sinceridad",
+        "sincera",
+        "sinceramente"
+       ],
+       "m": [
+        "他真诚地谈了自己的错误。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Trabaja lenta pero cuidadosamente.",
+      "m": [
+       "他做事慢，但是很仔细。"
       ],
       "also": []
      }
@@ -51514,6 +54363,65 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": []
      }
+    },
+    {
+     "title": [
+      "多少啊：¡La de …!、¡Cuánto …!、¡Cómo …!"
+     ],
+     "text": [
+      "感叹数量：¡La de gente que había!（人真多啊！）、¡Cuántos libros tienes! 感叹程度：¡Cuánto ha crecido!（长得真快！）、¡Cómo llueve!（雨真大！）、¡Con lo que me gusta!（我那么喜欢！）、¡Menudo lío!（真是一团糟！）menudo 跟着名词变。"
+     ],
+     "ex": [
+      {
+       "s": "¡La de veces que te lo he dicho!",
+       "m": [
+        "我跟你说过多少次了！"
+       ]
+      },
+      {
+       "s": "¡Cuánto han crecido los niños!",
+       "m": [
+        "孩子们长得真快！"
+       ]
+      },
+      {
+       "s": "¡Menudo susto me diste!",
+       "m": [
+        "你吓了我一大跳！"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "¡____ de gente que había en la plaza!",
+       "opts": [
+        "La",
+        "Lo",
+        "El"
+       ],
+       "m": [
+        "广场上人真多啊！"
+       ]
+      },
+      {
+       "s": "¡____ sorpresa nos dieron!",
+       "opts": [
+        "Menuda",
+        "Menudo",
+        "Cuánto"
+       ],
+       "m": [
+        "他们给了我们一个多大的惊喜啊！"
+       ]
+      }
+     ],
+     "order": {
+      "s": "¡Cómo pasa el tiempo sin darnos cuenta!",
+      "m": [
+       "时间过得真快，我们都没感觉到！"
+      ],
+      "also": []
+     }
     }
    ],
    "talks": [
@@ -51719,6 +54627,67 @@ export const TEACH: Record<string, Stage[]> = {
       ],
       "also": [
        "Más de cien personas asistieron a la ceremonia."
+      ]
+     }
+    },
+    {
+     "title": [
+      "两个都、各自：ambos、sendos、demás"
+     ],
+     "text": [
+      "ambos / ambas = 两个都，不加冠词，不加 dos：en ambos casos。sendos / sendas = 每人各一个，很书面：Los dos ganadores recibieron sendos premios（每人一个奖），不是“两个”的意思。los demás = 其余的，不变：las demás personas。tal = 这样的：en tal caso。"
+     ],
+     "ex": [
+      {
+       "s": "Ambos candidatos están bien preparados.",
+       "m": [
+        "两位候选人都准备得很好。"
+       ]
+      },
+      {
+       "s": "Los dos actores recibieron sendos premios.",
+       "m": [
+        "两位演员各得了一个奖。"
+       ]
+      },
+      {
+       "s": "No me importa lo que piensen los demás.",
+       "m": [
+        "别人怎么想我不在乎。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "En ____ casos la respuesta es la misma.",
+       "opts": [
+        "ambos",
+        "ambas",
+        "los ambos"
+       ],
+       "m": [
+        "两种情况下答案都一样。"
+       ]
+      },
+      {
+       "s": "Ayuda siempre a ____ demás.",
+       "opts": [
+        "los",
+        "el",
+        "lo"
+       ],
+       "m": [
+        "他总是帮助别人。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Las demás propuestas fueron rechazadas por unanimidad.",
+      "m": [
+       "其他提案被一致否决了。"
+      ],
+      "also": [
+       "Por unanimidad fueron rechazadas las demás propuestas."
       ]
      }
     }
@@ -52126,6 +55095,67 @@ export const TEACH: Record<string, Stage[]> = {
        "喂，你有时间聊一会儿吗？"
       ],
       "also": []
+     }
+    },
+    {
+     "title": [
+      "讲故事的口语：va y me dice、coge y se va"
+     ],
+     "text": [
+      "聊天讲故事时，ir y、coger y + 动词表示“居然、二话不说就……”：Va y me dice que no（他居然跟我说不行）、Cogió y se fue（他二话不说就走了）。在美洲的很多地方，coger 是粗话，要说 agarrar y。两个动词用一样的时间和人称。"
+     ],
+     "ex": [
+      {
+       "s": "Estábamos cenando y va y suena el teléfono.",
+       "m": [
+        "我们正吃晚饭呢，电话偏偏响了。"
+       ]
+      },
+      {
+       "s": "Se enfadó, cogió y se fue.",
+       "m": [
+        "他生气了，二话不说就走了。"
+       ]
+      },
+      {
+       "s": "Le pido ayuda y va y me dice que está ocupado.",
+       "m": [
+        "我请他帮忙，他居然说他忙。"
+       ]
+      }
+     ],
+     "fill": [
+      {
+       "s": "Fue y se lo ____ a todo el mundo.",
+       "opts": [
+        "contó",
+        "contar",
+        "contando"
+       ],
+       "m": [
+        "他居然把这事告诉了所有人。"
+       ]
+      },
+      {
+       "s": "Si te molesta, ____ y te vas.",
+       "opts": [
+        "coges",
+        "cogiendo",
+        "coger"
+       ],
+       "m": [
+        "你要是觉得烦，就干脆走。"
+       ]
+      }
+     ],
+     "order": {
+      "s": "Cogió y vendió la casa sin avisar.",
+      "m": [
+       "他招呼也不打就把房子卖了。"
+      ],
+      "also": [
+       "Sin avisar cogió y vendió la casa."
+      ]
      }
     }
    ],

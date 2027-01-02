@@ -1,0 +1,37 @@
+D 坐错了火车|The wrong train|El tren equivocado
+A 你 好 ， 请问 我 是 不 是 坐 这里 ？|Hello, do I sit here?|Hola, ¿me siento aquí?
+B 我 看 一下 你 的 票 。 你 要 去 上海 ？ 这 辆 车 是 去 北京 的 ！|Let me see your ticket. You're going to Shanghai? This train goes to Beijing!|A ver tu billete. ¿Vas a Shanghái? ¡Este tren va a Pekín!
+A 什么 ？ 我 上 错 车 了 ？|What? I got on the wrong train?|¿Qué? ¿Me subí al tren equivocado?
+B 别 着急 。 现在 离 开车 还 有 六 分钟 ， 你 马上 下去 还 可以 。|Don't panic. There are still six minutes before it leaves. If you get off now, you can still make it.|Tranquila. Faltan seis minutos para que salga. Si bajas ahora, todavía llegas.
+A 可是 我 的 箱子 特别 大 ， 还 有 两 个 包 。|But my suitcase is very big, and I have two bags as well.|Pero mi maleta es muy grande y además tengo dos bolsas.
+B 我 帮 你 拿 箱子 ， 你 拿 包 。 快 走 ！|I'll take the suitcase and you take the bags. Quick!|Yo te llevo la maleta y tú las bolsas. ¡Rápido!
+A 太 谢谢 你 了 ！ 去 上海 的 车 在 哪儿 ？|Thank you so much! Where is the train to Shanghai?|¡Muchísimas gracias! ¿Dónde está el tren a Shanghái?
+B 你 看 ， 就 在 对 面 。 车 上 写 着 “ 上海 ” 两 个 字 。|Look, it's right across from here. It says “Shanghai” on it.|Mira, está justo enfrente. Pone «Shanghái» en el tren.
+A 我 刚才 一边 打 电话 一边 走路 ， 没 注意 看 。|I was talking on the phone while walking and didn't look.|Iba hablando por teléfono y no me fijé.
+B 我 以前 也 坐 错 过 。 那 次 更 奇怪 ， 我 到 了 站 才 发现 。|I've done that too. Mine was even stranger: I only noticed when I arrived.|A mí también me pasó. Fue todavía más raro: no me di cuenta hasta llegar.
+A 真 的 吗 ？ 后来 怎么 办 了 ？|Really? What did you do then?|¿De verdad? ¿Y qué hiciste?
+B 我 在 那儿 住 了 一 个 晚上 ， 还 认识 了 我 现在 的 妻子 。|I stayed there for a night, and I met the woman who is now my wife.|Me quedé una noche allí y conocí a la que hoy es mi esposa.
+A 那么 坐 错 车 也 不 一定 是 坏 事 ！|So the wrong train isn't always a bad thing!|¡Entonces equivocarse de tren no siempre es malo!
+B 对 啊 。 但是 今天 你 还是 坐 对 的 车 吧 。 再见 ！|Right. But today you'd better take the right one. Goodbye!|Sí. Pero hoy mejor toma el tren correcto. ¡Adiós!
+? Where does the woman want to go?|¿Adónde quiere ir la mujer?|Shanghai;Beijing;Home|A Shanghái;A Pekín;A casa
+? Why did she get on the wrong train?|¿Por qué se subió al tren equivocado?|She was on the phone;She was late;The ticket was wrong|Iba hablando por teléfono;Llegó tarde;El billete estaba mal
+? What does the man do for her?|¿Qué hace el hombre por ella?|He carries her suitcase;He buys a ticket;He makes a call|Le lleva la maleta;Le compra un billete;Hace una llamada
+? What happened when he took the wrong train?|¿Qué pasó cuando él se equivocó de tren?|He met his wife;He lost his bag;He missed a meeting|Conoció a su esposa;Perdió su bolsa;Faltó a una reunión
+D 要不要养狗？|Should we get a dog?|¿Tenemos un perro?
+A 爸爸 ， 我们 可以 养 一 只 狗 吗 ？ 我 的 同学 都 有 。|Dad, can we get a dog? All my classmates have one.|Papá, ¿podemos tener un perro? Todos mis compañeros tienen uno.
+B 养 狗 不 是 一 件 简单 的 事情 。 谁 来 照顾 它 呢 ？|Keeping a dog isn't simple. Who would look after it?|Tener un perro no es sencillo. ¿Quién lo cuidará?
+A 我 来 照顾 ！ 我 每 天 带 它 出去 跑步 。|I will! I'll take it out for a run every day.|¡Yo! Lo sacaré a correr todos los días.
+B 你 早上 七 点 才 起床 ， 有 时间 吗 ？|You don't get up until seven. Will you have time?|No te levantas hasta las siete. ¿Tendrás tiempo?
+A 我 可以 早 一点儿 ， 六 点 就 起床 。|I can get up a bit earlier, at six.|Puedo levantarme antes, a las seis.
+B 冬天 也 六 点 起床 吗 ？ 天气 不 好 也 要 出去 。|At six in winter too? You'd have to go out in bad weather too.|¿También en invierno? Hay que salir aunque haga mal tiempo.
+A 我 愿意 。 我 真 的 特别 喜欢 狗 。|I'm willing. I really love dogs.|Sí, quiero. De verdad me encantan los perros.
+B 那么 我们 先 试 一 个 月 。 叔叔 下 个 月 出国 ， 他 的 狗 需要 有 人 照顾 。|Then let's try it for a month first. Your uncle is going abroad next month and his dog needs looking after.|Entonces probemos un mes. Tu tío se va al extranjero el mes que viene y alguien tiene que cuidar a su perro.
+A 是 那 只 白色 的 小 狗 吗 ？ 太 可爱 了 ！|The little white dog? It's so cute!|¿El perrito blanco? ¡Es monísimo!
+B 如果 你 每 天 都 做 到 了 ， 我们 再 决定 买 不 买 。|If you manage it every day, then we'll decide whether to buy one.|Si cumples todos los días, entonces decidiremos si compramos uno.
+A 好 ！ 除了 跑步 ， 我 还 要 给 它 洗澡 。|Yes! Besides running I'll also give it baths.|¡Vale! Además de correr, también lo bañaré.
+B 还 有 ， 你 的 作业 必须 先 写 完 。|And your homework has to be finished first.|Y otra cosa: primero tienes que terminar los deberes.
+A 没 问题 ， 爸爸 ， 你 放心 吧 ！|No problem, Dad, don't worry!|¡Sin problema, papá, no te preocupes!
+? What does the father worry about?|¿Qué le preocupa al padre?|Who will look after the dog;The price;The neighbours|Quién cuidará al perro;El precio;Los vecinos
+? When does the child get up now?|¿A qué hora se levanta ahora?|At seven;At six;At eight|A las siete;A las seis;A las ocho
+? What will they do first?|¿Qué harán primero?|Look after the uncle's dog;Buy a dog;Ask the classmates|Cuidar al perro del tío;Comprar un perro;Preguntar a los compañeros
+? What must be finished first every day?|¿Qué hay que terminar primero cada día?|Homework;Dinner;The run|Los deberes;La cena;La carrera

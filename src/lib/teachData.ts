@@ -25434,7 +25434,7 @@ export const TEACH: Record<string, Stage[]> = {
        ]
       },
       {
-       "s": "他 所谓 的 “ 帮忙 ” ， 只 是 站 在 旁边 看 ____ 。",
+       "s": "他 所谓 的 “ 帮忙 ” ， 只是 站 在 旁边 看 ____ 。",
        "opts": [
         "而已",
         "不已",
@@ -26060,7 +26060,7 @@ export const TEACH: Record<string, Stage[]> = {
      ],
      "ex": [
       {
-       "s": "为 安全 起见 ， 请 系 好 安全带 。",
+       "s": "为 安全 起见 ， 请 系好 安全带 。",
        "m": [
         "For safety's sake, please fasten your seat belt.",
         "Por seguridad, abróchense el cinturón."
@@ -26689,7 +26689,7 @@ export const TEACH: Record<string, Stage[]> = {
       },
       {
        "who": "N",
-       "s": "有 读者 写 信 抱怨 ： “ 有些 人 进来 只 是 为了 吹 空调 、 睡觉 ， 应该 把 他们 赶 出去 。 ”",
+       "s": "有 读者 写 信 抱怨 ： “ 有些 人 进来 只是 为了 吹 空调 、 睡觉 ， 应该 把 他们 赶 出去 。 ”",
        "m": [
         "A reader wrote to complain: “Some people only come in for the air conditioning and to sleep. They should be turned out.”",
         "Un lector se quejó por carta: «Algunos solo entran por el aire acondicionado y para dormir. Habría que echarlos»."
@@ -27357,7 +27357,7 @@ export const TEACH: Record<string, Stage[]> = {
        ]
       },
       {
-       "s": "我 何尝 不 想 回 家 ， 只 是 工作 太 忙 。",
+       "s": "我 何尝 不 想 回 家 ， 只是 工作 太 忙 。",
        "m": [
         "Of course I'd like to go home, only I'm too busy at work.",
         "Claro que quiero volver a casa, pero tengo demasiado trabajo."
@@ -27518,7 +27518,7 @@ export const TEACH: Record<string, Stage[]> = {
      ],
      "ex": [
       {
-       "s": "怪不得 屋 里 这么 冷 ， 原来 窗户 开 着 。",
+       "s": "怪不得 屋里 这么 冷 ， 原来 窗户 开 着 。",
        "m": [
         "No wonder it's so cold in here, the window is open.",
         "Con razón hace tanto frío aquí: la ventana está abierta."
@@ -28120,7 +28120,7 @@ export const TEACH: Record<string, Stage[]> = {
       }
      ],
      "order": {
-      "s": "这 只 是 小事 ， 你 无须 道歉 。",
+      "s": "这 只是 小事 ， 你 无须 道歉 。",
       "m": [
        "It's only a trifle, there's no need to apologise.",
        "Es una tontería, no hace falta que te disculpes."
@@ -28147,7 +28147,7 @@ export const TEACH: Record<string, Stage[]> = {
       },
       {
        "who": "N",
-       "s": "电灯 出现 以后 ， 人们 说 ： “ 这 个 职业 势必 消失 。 ” 果然 ， 没 过 几 年 就 没有 人 做 了 。",
+       "s": "电灯 出现 以后 ， 人们 说 ： “ 这 个 职业 势必 消失 。 ” 果然 ， 几 年 以后 就 没有 人 做 了 。",
        "m": [
         "When electric light appeared, people said: “This job is bound to disappear.” Indeed, within a few years nobody did it any more.",
         "Cuando apareció la luz eléctrica, la gente dijo: «Este oficio acabará por desaparecer». Y, en efecto, en pocos años ya nadie lo ejercía."
@@ -29067,7 +29067,7 @@ export const TEACH: Record<string, Stage[]> = {
      ],
      "fill": [
       {
-       "s": "他 只 是 随口 说 说 ____ ， 你 别 当真 。",
+       "s": "他 只是 随口 说 说 ____ ， 你 别 当真 。",
        "opts": [
         "罢了",
         "为止",
@@ -29092,7 +29092,7 @@ export const TEACH: Record<string, Stage[]> = {
       }
      ],
      "order": {
-      "s": "我 只 是 有点儿 累 罢了 。",
+      "s": "我 只是 有点儿 累 罢了 。",
       "m": [
        "I'm just a little tired, that's all.",
        "Solo estoy un poco cansado, nada más."
@@ -29362,7 +29362,7 @@ export const TEACH: Record<string, Stage[]> = {
       },
       {
        "who": "B",
-       "s": "我 没有 ！ 我 只 是 趁 你 不 在 ， 检查 了 一下 它 新鲜 不 新鲜 。",
+       "s": "我 没有 ！ 我 只是 趁 你 不 在 ， 检查 了 一下 它 新鲜 不 新鲜 。",
        "m": [
         "Not me! I only checked whether it was fresh while you were out.",
         "¡Yo no! Solo aproveché que no estabas para comprobar si estaba fresco."
@@ -30282,7 +30282,7 @@ export const TEACH: Record<string, Stage[]> = {
      ],
      "fill": [
       {
-       "s": "屋 里 没有 别人 ， 他 在 ____ 。",
+       "s": "屋里 没有 别人 ， 他 在 ____ 。",
        "opts": [
         "自言自语",
         "无忧无虑",
@@ -30326,7 +30326,7 @@ export const TEACH: Record<string, Stage[]> = {
      "lines": [
       {
        "who": "A",
-       "s": "你 在 跟 谁 说话 ？ 屋 里 没有 人 啊 。",
+       "s": "你 在 跟 谁 说话 ？ 屋里 没有 人 啊 。",
        "m": [
         "Who are you talking to? There's nobody in the room.",
         "¿Con quién hablas? Aquí no hay nadie."
@@ -31231,21 +31231,21 @@ export const TEACH: Record<string, Stage[]> = {
      ],
      "ex": [
       {
-       "s": "只 是 小 伤 ， 没 什 么 好 担心 的 。",
+       "s": "只是 小 伤 ， 没 什么 好 担心 的 。",
        "m": [
         "It's only a small injury, nothing to worry about.",
         "Es solo una herida pequeña, no hay nada de que preocuparse."
        ]
       },
       {
-       "s": "大家 都 知道 了 ， 有 什 么 好 保密 的 ？",
+       "s": "大家 都 知道 了 ， 有 什么 好 保密 的 ？",
        "m": [
         "Everybody knows already, so what is there to keep secret?",
         "Ya lo sabe todo el mundo, ¿qué hay que ocultar?"
        ]
       },
       {
-       "s": "事情 已经 过去 了 ， 没 什 么 好 后悔 的 。",
+       "s": "事情 已经 过去 了 ， 没 什么 好 后悔 的 。",
        "m": [
         "It's over now, there's nothing to regret.",
         "Ya ha pasado, no hay nada que lamentar."
@@ -31256,9 +31256,9 @@ export const TEACH: Record<string, Stage[]> = {
       {
        "s": "事实 就 在 眼前 ， ____ 好 争 的 。",
        "opts": [
-        "没 什 么",
+        "没 什么",
         "为什么",
-        "说 什 么"
+        "说 什么"
        ],
        "m": [
         "The facts are in front of us, there's nothing to argue about.",
@@ -31279,7 +31279,7 @@ export const TEACH: Record<string, Stage[]> = {
       }
      ],
      "order": {
-      "s": "这 件 事 没 什 么 好 解释 的 。",
+      "s": "这 件 事 没 什么 好 解释 的 。",
       "m": [
        "There's nothing to explain about this.",
        "No hay nada que explicar sobre esto."
@@ -31800,7 +31800,7 @@ export const TEACH: Record<string, Stage[]> = {
       },
       {
        "who": "A",
-       "s": "正式 不 正式 ， 视 场合 而 定 。 这 可是 全 校 大会 。",
+       "s": "正式 不 正式 ， 视 场合 而 定 。 这 可是 全校 大会 。",
        "m": [
         "How formal it is depends on the occasion. This is a meeting of the whole school.",
         "Que sea formal o no depende de la ocasión. Es una reunión de todo el colegio."
@@ -32059,10 +32059,10 @@ export const TEACH: Record<string, Stage[]> = {
       },
       {
        "who": "N",
-       "s": "我 打开 一 看 ， 伞 把 上 刻 着 我 的 名字 。",
+       "s": "我 打开 一 看 ， 伞 上 刻 着 我 的 名字 。",
        "m": [
-        "I opened it, and on the handle was my own name.",
-        "Lo abrí: en el mango estaba grabado mi nombre."
+        "I opened it, and carved into it was my own name.",
+        "Lo abrí: tenía grabado mi nombre."
        ]
       },
       {

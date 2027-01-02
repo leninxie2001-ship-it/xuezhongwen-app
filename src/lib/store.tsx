@@ -6,6 +6,7 @@ import { Lang, STRINGS, Strings } from './i18n';
 import { moveProgress } from './migrate';
 import { earned, gain, Games, mergeGames, NO_GAMES } from './look';
 import { mergeShield, NO_SHIELD, savable, Shield } from './keep';
+import { addChecks } from './memory';
 import { isMistakeKey } from './mistakes';
 import { Cards, forgotten, mergeCards, plan, remembered } from './srs';
 import { gramKey, isGramKey, levelsWithStages, stagesOf, stepId, unitOpen } from './teach';
@@ -33,6 +34,7 @@ export type State = {
   week: { k: string; xp: number };
   prev: { k: string; xp: number }; // the week before
   shield: Shield; // cards that save the streak, won in PK
+  checks: string[]; // results of the memory check, see lib/memory.ts
   duo: string[]; // weeks in which the goal for two friends was reached
   look: string; // my bear, see lib/look.ts; empty until it is changed
   sign: string; // a few words about me for other players: own text, or #n for a ready sentence
@@ -53,7 +55,7 @@ const device = deviceLang();
 
 const DEF: State = {
   lang: device === 'es' ? 'es' : 'en', learn: device === 'zh' ? 'en' : 'zh', xp: 0, streak: 0, last: '', best: {}, levels: { zh: 1, en: 1, es: 1 }, course: COURSE, cards: {}, wrong: {},
-  day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 }, prev: { k: '', xp: 0 }, shield: NO_SHIELD, duo: [], look: '', sign: '', games: NO_GAMES, got: [], fresh: [],
+  day: { d: '', xp: 0, lessons: 0 }, week: { k: '', xp: 0 }, prev: { k: '', xp: 0 }, shield: NO_SHIELD, checks: [], duo: [], look: '', sign: '', games: NO_GAMES, got: [], fresh: [],
   alarm: { time: '07:00', on: false, need: 3 }, quiet: false, begun: false, came: '',
 };
 
@@ -77,7 +79,7 @@ export const blankState = (phone: State): State => roll({ ...DEF, lang: phone.la
 /** The part of the state that an account keeps online. */
 export const packState = ({ lang, alarm, quiet, fresh, begun, came, ...s }: State) => JSON.stringify(s);
 /** Changes when there is something new to save. */
-export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards, s.look, s.got, s.games, s.sign, s.shield, s.duo]);
+export const progressMark = (s: State) => JSON.stringify([s.xp, s.last, s.best, s.cards, s.look, s.got, s.games, s.sign, s.shield, s.duo, s.checks]);
 /** Whoever has finished a lesson before is not new, so an invitation no longer counts. */
 const hasLesson = (s: Partial<State>) => Object.keys(s.best ?? {}).length > 0;
 export const unpackState = (v: string, phone: State): State => roll({ ...migrate(JSON.parse(v)), lang: phone.lang, alarm: phone.alarm, quiet: phone.quiet, fresh: phone.fresh, begun: phone.begun, came: hasLesson(JSON.parse(v)) ? '' : phone.came });
@@ -91,7 +93,7 @@ export function mergeState(cloud: State, phone: State): State {
     ...cloud, best, cards: mergeCards(cloud.cards, phone.cards), xp: Math.max(cloud.xp, phone.xp),
     look: cloud.look || phone.look, sign: cloud.sign || phone.sign, games: mergeGames(cloud.games, phone.games), got: [...new Set([...cloud.got, ...phone.got])],
     streak: later.streak, last: later.last, day: top(cloud.day, roll(phone).day), week: top(cloud.week, roll(phone).week), prev: top(cloud.prev, roll(phone).prev),
-    shield: mergeShield(cloud.shield, phone.shield, [cloud.last, phone.last]), duo: [...new Set([...cloud.duo, ...phone.duo])],
+    shield: mergeShield(cloud.shield, phone.shield, [cloud.last, phone.last]), duo: [...new Set([...cloud.duo, ...phone.duo])], checks: addChecks(cloud.checks, phone.checks),
   };
 }
 

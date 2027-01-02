@@ -1,0 +1,37 @@
+D Compartir piso（合租）
+A Hola, llamo por el anuncio de la habitación. ¿Todavía está libre?|你好，我看到租房广告，房间还空着吗？
+B Sí, aunque ya ha venido bastante gente a verla. ¿Cuándo querrías mudarte?|还空着，不过已经有不少人来看过了。你想什么时候搬进来？
+A A principios de mes, si es posible. ¿Cuánto es el alquiler?|可以的话月初。房租多少？
+B Trescientos cincuenta euros, con agua e internet incluidos. La luz se paga aparte.|三百五十欧元，包水费和网费，电费另付。
+A Me parece bien. ¿Cuántas personas viven en el piso?|可以接受。房子里住几个人？
+B Somos tres: yo trabajo en un hospital y los otros dos son estudiantes.|我们三个人：我在医院上班，另外两个是学生。
+A ¿Y hay normas? En mi piso anterior nadie limpiaba la cocina.|有什么规定吗？我以前住的地方没人打扫厨房。
+B Te entiendo. Aquí cada uno limpia una semana, y no hacemos fiestas entre semana, porque a veces trabajo de noche.|我懂。我们这儿每人打扫一周，平时不办聚会，因为我有时上夜班。
+A Perfecto, a mí también me gusta la tranquilidad. Solo hay una cosa: tengo un gato.|太好了，我也喜欢安静。只是有一件事：我有一只猫。
+B Uf, uno de los chicos es alérgico. Tendría que preguntarle.|哎呀，有个男生过敏，我得问问他。
+A Claro, lo entiendo. Si es un problema, mi hermana podría quedarse con él.|当然，我理解。如果不行，我姐姐可以养它。
+B Mira, ¿por qué no vienes mañana por la tarde y nos conocemos todos?|这样吧，你明天下午过来，大家认识一下，怎么样？
+A Genial. Llevaré un pastel, ¡pero no el gato!|太好了。我带个蛋糕来，猫就不带了！
+? 房租不包括什么？|电费;水费;网费
+? 为什么平时不办聚会？|有人有时上夜班;邻居会生气;房子太小
+? 养猫有什么问题？|有人过敏;房东不同意;猫太吵
+? 他们最后怎么决定？|明天见面认识一下;马上签合同;不租了
+D Un cambio de vida（换一种生活）
+A Mateo, me han dicho que has dejado la ciudad. ¿Es cierto?|马特奥，听说你离开城市了，是真的吗？
+B Sí, llevo seis meses viviendo en un pueblo de doscientos habitantes.|是的，我在一个两百人的村子里住了六个月了。
+A ¡Doscientos! ¿Y no te aburres?|两百人！你不觉得无聊吗？
+B Al principio pensaba que me aburriría, pero nunca he estado tan ocupado.|开始我以为会无聊，可我从来没这么忙过。
+A ¿Y qué haces allí?|你在那儿做什么？
+B Trabajo por internet por las mañanas y por las tardes cuido el huerto. ¡Ya he recogido mis primeros tomates!|上午在网上工作，下午照料菜园。我已经收了第一批番茄！
+A ¿Qué es lo que más echas de menos?|你最想念什么？
+B El cine, sin duda. El más cercano está a una hora en coche.|肯定是电影院，最近的开车要一个小时。
+A ¿Y los vecinos? ¿Te han recibido bien?|邻居们呢？对你好吗？
+B Muy bien. El primer día me dejaron una cesta de huevos en la puerta, sin decir quién era.|很好。第一天有人在我门口放了一篮鸡蛋，没说是谁放的。
+A ¡Qué detalle! ¿Y descubriste quién fue?|真贴心！后来知道是谁了吗？
+B Sí, una señora de noventa años. Ahora desayunamos juntos todos los sábados.|知道了，是一位九十岁的老太太。现在我们每个星期六一起吃早饭。
+A Me estás dando envidia. Quizá vaya a visitarte en primavera.|你让我羡慕了，也许春天我去看你。
+B Ven cuando quieras. Eso sí, ¡trae alguna película!|随时来。不过，记得带部电影！
+? 马特奥在村子里住了多久？|六个月;一年;两个月
+? 他上午做什么？|在网上工作;照料菜园;去看电影
+? 他最想念什么？|电影院;朋友;餐厅
+? 鸡蛋是谁送的？|一位九十岁的老太太;他的同事;一个孩子

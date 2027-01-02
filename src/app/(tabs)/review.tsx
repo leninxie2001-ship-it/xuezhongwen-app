@@ -2,6 +2,7 @@ import { router } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Bear } from '../../components/Bear';
 import { allAsks, comingWords, useDue } from '../../lib/due';
+import { checkReady } from '../../lib/memory';
 import { allGrams } from '../../lib/grams';
 import { useStore } from '../../lib/store';
 import { STUDY } from '../../lib/studyText';
@@ -24,6 +25,9 @@ export default function Review() {
     <ScrollView style={S.screen} contentContainerStyle={[S.pad, wide && S.page]}>
       <Text style={S.h2}>{t.review}</Text>
       <Text style={S.sub}>{t.revS}</Text>
+      {checkReady(s.cards, s.checks, s.learn) && (
+        <Pressable testID="check" style={[S.tip, { marginTop: 0, minHeight: 48, justifyContent: 'center' }]} accessibilityRole="button" onPress={() => router.push('/check')}><Text style={S.tipT}>{x.memNow} ›</Text></Pressable>
+      )}
       <View style={wide && { flexDirection: 'row', flexWrap: 'wrap', gap: 20, alignItems: 'flex-start' }}>
         <View style={[S.panel, wide && { flex: 1, padding: 24 }]}>
           <Text style={st.head}>{t.revWords}</Text>

@@ -1,0 +1,34 @@
+D 去超市|At the supermarket|En el supermercado
+A 喂 ， 大卫 ， 你 在 哪儿 ？|Hello, David, where are you?|¿Aló? David, ¿dónde estás?
+B 我 在 家 ， 我 正在 看 电视 。|I'm at home. I'm watching TV.|Estoy en casa. Estoy viendo la tele.
+A 我 想 去 超市 买 东西 。 你 去 吗 ？|I want to go shopping at the supermarket. Are you coming?|Quiero ir al supermercado a comprar. ¿Vienes?
+B 我 去 ！ 我 想 买 一些 水果 。 我们 几 点 去 ？|Yes! I want to buy some fruit. What time shall we go?|¡Sí! Quiero comprar fruta. ¿A qué hora vamos?
+A 现在 三 点 。 我们 四 点 去 ， 怎么样 ？|It's three now. How about four?|Ahora son las tres. ¿Qué tal a las cuatro?
+B 四 点 半 可以 吗 ？ 我 还 想 看 一下 电视 。|Is half past four all right? I still want to watch a little TV.|¿Puede ser a las cuatro y media? Todavía quiero ver un poco la tele.
+A 可以 。 你 家 里 有 鸡蛋 吗 ？|Fine. Do you have any eggs at home?|Vale. ¿Tienes huevos en casa?
+B 没有 。 我 也 没有 牛奶 。|No. I don't have any milk either.|No. Tampoco tengo leche.
+A 那个 超市 的 牛奶 很 便宜 ， 一 本 书 的 钱 可以 买 五 杯 ！|Milk is cheap at that supermarket. For the price of a book you can buy five cups!|En ese supermercado la leche es barata. ¡Por el precio de un libro compras cinco vasos!
+B 太 好 了 ！ 我们 怎么 去 ？|Great! How do we get there?|¡Genial! ¿Cómo vamos?
+A 今天 下雨 ， 很 冷 。 我们 坐 出租车 去 吧 。|It's raining and cold today. Let's take a taxi.|Hoy llueve y hace frío. Vamos en taxi.
+B 好 ， 四 点 半 见 ！|OK, see you at half past four!|Vale, ¡nos vemos a las cuatro y media!
+? What is David doing when the phone rings?|¿Qué hace David cuando lo llaman?|Watching TV;Sleeping;Cooking|Ver la tele;Dormir;Cocinar
+? What time will they go?|¿A qué hora irán?|4:30;3:00;4:00|4:30;3:00;4:00
+? What does David not have at home?|¿Qué no tiene David en casa?|Eggs and milk;Bread and tea;Rice and fruit|Huevos y leche;Pan y té;Arroz y fruta
+? How will they go?|¿Cómo irán?|By taxi;On foot;By train|En taxi;A pie;En tren
+D 新同学|A new classmate|Un compañero nuevo
+A 你好 ！ 你 是 新 学生 吗 ？|Hello! Are you a new student?|¡Hola! ¿Eres un estudiante nuevo?
+B 对 ， 我 是 昨天 来 的 。 我 叫 大卫 。|Yes, I came yesterday. My name is David.|Sí, llegué ayer. Me llamo David.
+A 我 叫 安娜 。 你 是 哪 国 人 ？|I'm Anna. What country are you from?|Yo soy Ana. ¿De qué país eres?
+B 我 爸爸 是 中国 人 ， 我 会 说 一点儿 汉语 ， 不 会 写 汉字 。|My dad is Chinese. I can speak a little Chinese, but not write characters.|Mi papá es chino. Hablo un poco de chino, pero no sé escribir caracteres.
+A 没关系 ， 我们 的 老师 非常 好 。|That's all right, our teacher is very good.|No pasa nada, nuestra profesora es muy buena.
+B 我们 今天 几 点 上课 ？|What time does class start today?|¿A qué hora empieza la clase hoy?
+A 九 点 上课 。 我们 上午 学习 汉字 ， 下午 说 汉语 。|At nine. We study characters in the morning and speak Chinese in the afternoon.|A las nueve. Por la mañana estudiamos caracteres y por la tarde hablamos chino.
+B 中午 在 哪儿 吃 饭 ？|Where do we eat at noon?|¿Dónde comemos al mediodía?
+A 学校 里 有 饭店 ， 那儿 的 饺子 很 好吃 。|There's a restaurant at school. The dumplings there are delicious.|En la escuela hay un restaurante. Los ravioles son muy ricos.
+B 我 很 喜欢 吃 饺子 ！ 我们 中午 去 吧 。|I love dumplings! Let's go at noon.|¡Me encantan los ravioles! Vamos al mediodía.
+A 好 。 我 的 朋友 李明 也 去 。|OK. My friend Li Ming is coming too.|Vale. También viene mi amigo Li Ming.
+B 谢谢 你 ， 安娜 ！ 认识 你 很 高兴 。|Thank you, Anna! Nice to meet you.|¡Gracias, Ana! Encantado de conocerte.
+? When did David come?|¿Cuándo llegó David?|Yesterday;Today;Last year|Ayer;Hoy;El año pasado
+? What can David not do?|¿Qué no sabe hacer David?|Write characters;Cook;Drive|Escribir caracteres;Cocinar;Conducir
+? What do they do in the afternoon?|¿Qué hacen por la tarde?|Speak Chinese;Study characters;Go home|Hablar chino;Estudiar caracteres;Volver a casa
+? What will they eat?|¿Qué van a comer?|Dumplings;Noodles;Eggs|Ravioles;Fideos;Huevos

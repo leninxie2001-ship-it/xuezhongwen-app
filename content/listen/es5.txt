@@ -1,0 +1,34 @@
+D La memoria y el olvido（记忆与遗忘）
+A Doctor Ruiz, usted lleva veinte años investigando la memoria. ¿Por qué olvidamos tanto?|鲁伊斯博士，您研究记忆二十年了。我们为什么忘得这么多？
+B Porque olvidar es necesario. Si lo recordáramos todo, seríamos incapaces de distinguir lo importante de lo accesorio.|因为遗忘是必要的。如果什么都记得，我们就分不清什么重要、什么次要。
+A Sin embargo, a cualquier estudiante le gustaría olvidar un poco menos.|可是哪个学生都希望少忘一点。
+B Sin duda, pero suelen equivocarse de método. Releer los apuntes da una falsa sensación de dominio.|当然，但他们往往用错了方法。反复看笔记会让人误以为已经掌握了。
+A ¿Y qué propone usted en su lugar?|那您建议怎么做？
+B Cerrar el libro e intentar recordar. Ese esfuerzo, aunque resulte incómodo, es lo que fija el recuerdo.|合上书，努力回想。这种费力虽然不舒服，却正是让记忆牢固的原因。
+A O sea que equivocarse también ayuda.|也就是说，出错也有帮助。
+B Siempre y cuando se corrija el error enseguida. Y hay otro factor decisivo: dejar pasar tiempo entre un repaso y otro.|前提是马上改正。还有一个决定性的因素：两次复习之间要隔一段时间。
+A Nada de estudiar toda la noche antes del examen, entonces.|那么考试前熬夜学习就不行了。
+B Puede que apruebe, pero al cabo de una semana no quedará ni rastro. Además, sin dormir no se consolida nada.|也许能及格，可过一个星期就忘得干干净净。而且不睡觉，什么都巩固不了。
+A ¿Y usted, que lo sabe todo sobre la memoria, olvida cosas?|您对记忆这么了解，自己会忘事吗？
+B Constantemente. Esta mañana, sin ir más lejos, he venido con un zapato de cada color.|经常忘。就说今天早上吧，我穿了两只颜色不同的鞋就来了。
+? 博士认为遗忘怎么样？|是必要的;是一种病;可以避免
+? 反复看笔记有什么问题？|让人误以为掌握了;太花时间;伤眼睛
+? 他建议怎么学？|合上书努力回想;多抄几遍;考前熬夜
+? 出错什么时候有帮助？|马上改正的时候;不被发现的时候;考试的时候
+D Turismo: ¿bendición o condena?（旅游业：福还是祸？）
+A Cada verano, el centro histórico recibe diez veces más visitantes que habitantes tiene. ¿Estamos muriendo de éxito, señor Vidal?|每年夏天，老城的游客是居民的十倍。维达尔先生，我们是不是被成功压垮了？
+B Yo no sería tan dramático, pero es evidente que hemos llegado a un límite.|我不会说得那么夸张，但显然已经到极限了。
+A Usted preside la asociación de vecinos. ¿Cuál es la queja más frecuente?|您是居民协会的主席，大家抱怨最多的是什么？
+B La vivienda. Por mucho que trabaje, un joven del barrio ya no puede permitirse vivir donde nació.|住房。本地的年轻人再怎么努力工作，也住不起自己出生的地方了。
+A Los hoteleros alegan que, de no ser por el turismo, la ciudad estaría en la ruina.|酒店老板们说，要不是有旅游业，这座城市早就破产了。
+B Y no les falta razón. Nadie pide que se cierre la puerta, sino que se reparta mejor lo que se gana.|他们说得也有道理。没有人要求关上大门，只是希望赚到的钱分得更合理。
+A ¿Con medidas como la tasa turística?|用游客税这样的办法？
+B Entre otras. De poco sirve cobrar una tasa si luego se destina a atraer a más turistas.|这是其中之一。可如果收了税又拿去吸引更多游客，就没什么用了。
+A ¿En qué la invertiría usted?|您会把它花在哪儿？
+B En vivienda pública y en el comercio de toda la vida. Una ciudad sin panaderías deja de ser una ciudad.|花在公共住房和老店铺上。没有面包店的城市就不再是城市了。
+A ¿Es usted optimista?|您乐观吗？
+B Moderadamente. Hace cinco años nadie quería hablar de esto y hoy estamos aquí debatiéndolo.|有保留地乐观。五年前没人愿意谈这个，今天我们却坐在这里讨论。
+? 居民抱怨最多的是什么？|住房;噪音;垃圾
+? 维达尔先生对酒店老板的话怎么看？|有一定道理;完全错误;不想评论
+? 他认为游客税应该花在哪儿？|公共住房和老店铺;更多广告;新酒店
+? 他对未来是什么态度？|比较乐观;非常悲观;毫不关心

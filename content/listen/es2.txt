@@ -1,0 +1,35 @@
+D En el hotel（在酒店）
+A Buenas tardes. Tengo una habitación reservada a nombre de Ana López.|下午好。我用安娜·洛佩斯的名字订了一个房间。
+B Un momento, por favor. Sí, aquí está: una habitación individual, tres noches.|请稍等。有的，单人间，三晚。
+A No, perdón, reservé una habitación doble. Mi marido llega esta noche.|不对，抱歉，我订的是双人间。我丈夫今晚到。
+B ¡Vaya! Es un error nuestro. Voy a mirar si queda alguna libre.|哎呀！是我们弄错了。我看看还有没有空房。
+A Gracias. El viaje fue muy largo y estoy cansada.|谢谢。路上很久，我累了。
+B Tiene suerte. Queda una en el quinto piso, con vistas al mar.|您运气真好，五楼还有一间，能看到海。
+A ¡Qué bien! ¿Cuesta más?|太好了！要加钱吗？
+B Normalmente sí, pero hoy no le cobramos más, porque el error fue nuestro.|平时要加，但今天不多收，因为是我们的错。
+A Muy amable. ¿A qué hora es el desayuno?|您真好。早餐几点？
+B De siete a diez, en la planta baja. Y la piscina está abierta hasta las nueve.|七点到十点，在一楼。游泳池开到九点。
+A ¿Me puede recomendar un restaurante cerca?|能推荐一家附近的餐厅吗？
+B Sí, al final de la calle hay uno de pescado. Ayer cené allí y me gustó mucho.|有，街尾有一家鱼餐厅。我昨天在那儿吃的晚饭，很喜欢。
+A Perfecto. Entonces espero a mi marido y vamos juntos.|太好了。那我等丈夫来了一起去。
+? 酒店弄错了什么？|房间类型;到达日期;客人名字
+? 新房间怎么样？|能看到海;在一楼;比较小
+? 客人要多付钱吗？|不用;要;只付早餐钱
+? 服务员推荐了什么？|一家鱼餐厅;游泳池;一家咖啡馆
+D Perdí el avión（我没赶上飞机）
+A ¿Qué tal las vacaciones, Pablo?|假期怎么样，巴勃罗？
+B Al final bien, pero empezaron fatal. ¡Perdí el avión!|最后挺好，可是开头糟透了，我没赶上飞机！
+A ¿En serio? ¿Qué pasó?|真的吗？怎么回事？
+B El despertador no sonó y me levanté a las ocho. El avión salía a las nueve.|闹钟没响，我八点才起床，飞机九点起飞。
+A ¿Y no fuiste en taxi?|你没坐出租车去吗？
+B Sí, pero había mucho tráfico. Cuando llegué, la puerta ya estaba cerrada.|坐了，可是堵车。我到的时候，登机口已经关了。
+A ¡Qué mala suerte! ¿Compraste otro billete?|真倒霉！你又买了一张票吗？
+B Sí, para el día siguiente. Esa noche dormí en casa de una amiga que vive cerca del aeropuerto.|买了第二天的。那天晚上我睡在一个住机场附近的朋友家。
+A Bueno, por lo menos no dormiste en el aeropuerto.|还好，至少没睡在机场。
+B Y mi amiga me hizo una cena estupenda. Hablamos hasta las dos de la mañana.|朋友还给我做了一顿很棒的晚饭，我们聊到凌晨两点。
+A ¿Y al día siguiente te levantaste a tiempo?|第二天你按时起床了吗？
+B ¡Sí! Puse tres despertadores.|起来了！我定了三个闹钟。
+? 巴勃罗为什么没赶上飞机？|闹钟没响，又堵车;忘了带票;走错了机场
+? 他到的时候怎么样？|登机口已经关了;飞机晚点了;朋友在等他
+? 那天晚上他在哪儿睡？|朋友家;机场;酒店
+? 第二天他做了什么准备？|定了三个闹钟;很早就睡了;让朋友叫他

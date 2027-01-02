@@ -87,7 +87,7 @@ const EXTRA: Record<string, string> = { 没: 'méi', 话: 'huà', 北京: 'Běij
   喂食: 'wèishí', 聊天: 'liáotiān', 下水: 'xiàshuǐ', 不可: 'bùkě', 任凭: 'rènpíng', 非学: 'fēixué', 付款: 'fùkuǎn', 好坏: 'hǎohuài', 凡: 'fán', 年满: 'niánmǎn', 展品: 'zhǎnpǐn', 考场: 'kǎochǎng', 馆: 'guǎn', 馆长: 'guǎnzhǎng',
   而是: 'érshì', 伤人: 'shāngrén', 小事: 'xiǎoshì', 面馆: 'miànguǎn', 犯不着: 'fànbuzháo', 犯得着: 'fàndezháo', 了不得: 'liǎobude', 电影票: 'diànyǐngpiào', 何不: 'hébù', 画画: 'huàhuà', 何尝: 'hécháng', 哥: 'gē', 数学题: 'shùxuétí', 昨晚: 'zuówǎn',
   打哈欠: 'dǎ hāqian', 火车票: 'huǒchēpiào', 窗外: 'chuāngwài', 上车: 'shàngchē', 眼熟: 'yǎnshú', 下车: 'xiàchē', 星空: 'xīngkōng', 好香: 'hǎoxiāng', 绝不: 'juébù', 路灯: 'lùdēng', 上街: 'shàngjiē', 电灯: 'diàndēng', 带来: 'dàilái', 留给: 'liúgěi',
-  点灯: 'diǎndēng', 守时: 'shǒushí', 做事: 'zuòshì', 周六: 'zhōuliù', 邀请函: 'yāoqǐnghán', 地铁站: 'dìtiězhàn', 远处: 'yuǎnchù', 传来: 'chuánlái', 婚: 'hūn', 海浪: 'hǎilàng', 研究员: 'yánjiūyuán', 忍不住: 'rěnbuzhù', 颇为: 'pǒwèi', 中秋: 'Zhōngqiū',
+  点灯: 'diǎndēng', 守时: 'shǒushí', 做事: 'zuòshì', 周六: 'zhōuliù', 邀请函: 'yāoqǐnghán', 地铁站: 'dìtiězhàn', 远处: 'yuǎnchù', 传来: 'chuánlái', 婚: 'hūn', 海浪: 'hǎilàng', 研究员: 'yánjiūyuán', 忍不住: 'rěnbuzhù', 颇为: 'pōwéi', 有空: 'yǒukòng', 中秋: 'Zhōngqiū',
   爸: 'bà', 可不: 'kěbù', 玩笑: 'wánxiào', 随口: 'suíkǒu', 摄影师: 'shèyǐngshī', 点点头: 'diǎndiǎn tóu', 不该: 'bùgāi', 小偷: 'xiǎotōu', 趁热: 'chènrè', 夺得: 'duóde', 成名: 'chéngmíng', 街角: 'jiējiǎo', 店主: 'diànzhǔ', 室内: 'shìnèi',
   加薪: 'jiāxīn', 趁着: 'chènzhe', 当着: 'dāngzhe', 沿着: 'yánzhe', 可信: 'kěxìn', 全国: 'quánguó', 也罢: 'yěbà', 刮风: 'guāfēng', 村子: 'cūnzi', 邻村: 'líncūn', 忽明忽暗: 'hūmíng-hū’àn', 半推半就: 'bàntuī-bànjiù', 忽高忽低: 'hūgāo-hūdī', 时快时慢: 'shíkuài-shímàn',
   爱理不理: 'àilǐ-bùlǐ', 连说带笑: 'liánshuō-dàixiào', 鹦鹉: 'yīngwǔ', 换句话说: 'huàn jù huà shuō', 综上所述: 'zōngshàng suǒshù', 反过来说: 'fǎn guòlái shuō', 一般来说: 'yìbān lái shuō', 退一步说: 'tuì yí bù shuō', 话又说回来: 'huà yòu shuō huílái', 不瞒你说: 'bù mán nǐ shuō', 老实说: 'lǎoshi shuō', 说真的: 'shuō zhēnde', 讲讲: 'jiǎngjiang', 台下: 'táixià',
@@ -95,7 +95,7 @@ const EXTRA: Record<string, string> = { 没: 'méi', 话: 'huà', 北京: 'Běij
   刷牙: 'shuāyá', 莫过于: 'mòguòyú', 珠穆朗玛峰: 'Zhūmùlǎngmǎ Fēng', 仅次于: 'jǐncìyú', 相当于: 'xiāngdāngyú', 桂林: 'Guìlín', 鸡蛋面: 'jīdànmiàn', 小岛: 'xiǎodǎo', 躲雨: 'duǒyǔ', 视: 'shì', 异: 'yì', 之余: 'zhīyú', 致以: 'zhìyǐ', 谨: 'jǐn',
   值此: 'zhícǐ', 看在: 'kàn zài', 份上: 'fènshang', 雨天: 'yǔtiān', 等车: 'děngchē', 滑倒: 'huádào', 黑猫: 'hēimāo', 重谢: 'zhòngxiè', 观: 'guān', 放下: 'fàngxià', 消防员: 'xiāofángyuán', 走近: 'zǒujìn', 慢慢: 'mànmàn', 展厅: 'zhǎntīng',
   吸烟: 'xīyān', 坏事: 'huàishì', 数数: 'shǔshu', 屋里: 'wūli', 全校: 'quánxiào', 系好: 'jìhǎo',
-};
+  收据: 'shōujù', 咖啡店: 'kāfēidiàn', 全家: 'quánjiā', 下棋: 'xiàqí' };
 const fourthTone = (w: string) => /^[^aeiouüāáǎēéěīíǐōóǒūúǔǖǘǚ]*[aeiouü]*[àèìòùǜ]/.test(BY[w]?.p ?? EXTRA[w] ?? '');
 /** 一 before a measure word: yí or yì. */
 export const oneBefore = (next: string) => (next === '个' || fourthTone(next) ? 'yí' : 'yì');

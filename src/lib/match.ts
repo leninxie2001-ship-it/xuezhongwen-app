@@ -54,7 +54,7 @@ export function rivalUnits(a: string, b: string): { units: Unit[]; at: number } 
   return { units, at };
 }
 
-// Leaving a matched game in the middle is a loss and costs points; each game played to the end gives them back.
+// Leaving a matched game in the middle costs more points than losing it.
 export const QUIT_COST = 30;
 const QUIT_MAX = 5;
 const QUIT_SPAN = 30 * 60_000; // two or more within this time: a pause before the next match
@@ -63,13 +63,29 @@ export function pauseLeft(r: PkRecord | undefined, now: number) {
   const last = (r?.out ?? []).filter((t) => t <= now && now - t < QUIT_SPAN);
   return last.length < 2 ? 0 : Math.max(0, last[last.length - 1] + (last.length === 2 ? 3 : 10) * 60_000 - now);
 }
-export const leftGame = (r: PkRecord = { n: 0, w: 0 }): PkRecord => ({ ...r, q: Math.min(QUIT_MAX, (r.q ?? 0) + 1), out: [...(r.out ?? []), Date.now()].slice(-QUIT_MAX) });
-/** w: 1 won, 0.5 tie, 0 lost. */
-export const playedOut = (r: PkRecord = { n: 0, w: 0 }, w: number): PkRecord => ({ ...r, w: r.w + w, q: Math.max(0, (r.q ?? 0) - 1) });
 
-/** Skill for finding an even match: finished words of the open course (0 to about 1000) and share of PKs won (0 to 400, 200 without any). */
-export const pkScore = (units: string, r: PkRecord = { n: 0, w: 0 }) =>
-  Math.max(0, Math.round(100 * Math.log2(1 + wordsOf(units) / 10) + (400 * (r.w + 2)) / (r.n + 4) - QUIT_COST * (r.q ?? 0)));
+// ---- points ----
+
+// Every level of a course has its own points: "Spanish A1 · 120". They start at 100 and go up and down with PKs against people.
+// Whoever reaches the next level starts there at 100 again; the points of the level before are kept.
+export const START = 100, WIN = 20, TIE = 5, LOSS = 10, STEP = 100;
+const TOP = 999;
+const clamp = (n: number) => Math.min(TOP, Math.max(0, Math.round(n)));
+/** The level a learner plays in, such as "es1": the one of their stage. */
+export function levelOf(units: string) {
+  const c = courseOf(units);
+  return `${c}${partsOf(c)[stageAt(units)]?.lv ?? 1}`;
+}
+/** Records from before there were points: the PKs won and lost until then count in the level open now. */
+const old = (r: PkRecord) => START + WIN * r.w - LOSS * (r.n - r.w);
+export const pkScore = (units: string, r?: PkRecord) => r?.pts?.[levelOf(units)] ?? (r && !r.pts ? clamp(old(r)) : START);
+const withPts = (r: PkRecord, units: string, add: number): PkRecord => ({ ...r, pts: { ...r.pts, [levelOf(units)]: clamp(pkScore(units, r) + add) } });
+/** A game begins. Its result follows with playedOut or leftGame. */
+export const began = (r: PkRecord = { n: 0, w: 0 }, units: string): PkRecord => ({ ...withPts(r, units, 0), n: r.n + 1 });
+export const leftGame = (r: PkRecord = { n: 0, w: 0 }, units: string): PkRecord => ({ ...withPts(r, units, -QUIT_COST), out: [...(r.out ?? []), Date.now()].slice(-QUIT_MAX) });
+/** w: 1 won, 0.5 tie, 0 lost. */
+export const playedOut = (r: PkRecord = { n: 0, w: 0 }, w: number, units: string): PkRecord => ({ ...withPts(r, units, w === 1 ? WIN : w ? TIE : -LOSS), w: r.w + w });
+
 /** With too few finished words there is nothing to ask. */
 export const canMatch = (units: string) => unitCount(units) > 0 && wordsOf(units) >= ROUNDS;
 

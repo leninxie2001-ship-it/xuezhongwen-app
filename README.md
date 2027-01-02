@@ -12,7 +12,7 @@ in 29 themed units, the rest in lessons of 10 words), each word with
 pinyin, English and Spanish meaning and an example
 sentence; flashcards with audio,
 quizzes, daily spaced review of words and mock exam mistakes, weekly friends ranking, live PK, group game rooms, quiz alarm, and
-speaking practice with pronunciation scores from Azure AI Speech.
+speaking practice that hears wrong sounds and tones.
 
 ## Content
 
@@ -93,9 +93,9 @@ need a reading in `EXTRA` in `src/lib/teach.ts` or another word), words taught l
 
 ### Films of grammar points
 
-16 grammar points (13 of HSK 1 to 3, 3 of Spanish) start with a film of one to three sentences: each word lights up when the picture
-shows what it means, then the sentence is read aloud. `src/components/TeachFilm.tsx` plays them, `TeachFilms1.tsx` and `TeachFilms2.tsx`
-draw them with the things in `teachKit.tsx`, and the lists at the end of those two files say which point has which film. The sentences
+40 grammar points (25 of HSK 1 to 4, 15 of Spanish) start with a film of one to three sentences: each word lights up when the picture
+shows what it means, then the sentence is read aloud. `src/components/TeachFilm.tsx` plays them, `TeachFilms1.tsx` to `TeachFilms4.tsx`
+draw them with the things in `teachKit.tsx`, and the lists at the end of those files say which point has which film. The sentences
 are the lesson's own examples or questions, which have a translation and mostly a recording. After changing a film or a text in `content/teach/`, run
 `node scripts/check-films.mjs`. With less motion set on the phone, only the last picture is shown.
 
@@ -122,6 +122,38 @@ publish the website first. For `npx expo start --web`, run `node scripts/build-s
 
 "Tones and sounds" (`src/app/tones.tsx`, `src/lib/tones.ts`) comes before the first lesson of HSK 1: the four tones with their pitch as a moving line, then 24
 questions by ear about single words, pairs of tones and sounds such as zh and z. It uses the words of HSK 1 to 3, which nearly all have recordings of real people.
+
+## Long conversations
+
+HSK 1 to 6 and Spanish A1 to C1 have two longer conversations each (`content/listen/`, same format as the conversations in
+`content/teach/`). They open from Learn and hold no lesson up: listen with the text covered, answer four questions, then read along or
+take a part. The conversations inside the lessons start covered too. Check the words of a level with
+`node scripts/check-teach.mjs 4 listen`, then run `node scripts/build-content.mjs`.
+
+## Memory check
+
+Once 8 words have not been seen for a week, Review and Me offer a check of up to 20 of them, half to recognise and half to write
+(`src/lib/memory.ts`). Every word is asked once, and the two results are kept apart. They show what has stayed, which the score of a
+lesson does not. There is a new check at most once a week. The results are saved with the learner's progress only.
+
+## Speaking
+
+"Say it" on a lesson card, the Speak page and the role play of conversations record the learner and mark every Chinese character as right,
+wrong tone, wrong sound or not heard (`src/components/SayIt.tsx`). This runs in the browser; the recording is not sent anywhere. In `src/lib/hear/`:
+
+- The model is a 3M-parameter zipformer transducer from [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache 2.0; 5.4 MB, in
+  `public/hear/zh-1/`). Its units are pinyin initials and finals **with the tone**, so it can be asked how well "mǎ" fits compared with "má".
+  Ordinary speech recognition writes the usual characters and hides a wrong tone. `scripts/build-hear.mjs` copies ONNX Runtime Web next to it
+  (14.8 MB, about 4 MB compressed).
+- `fbank.ts` makes the same features as Kaldi, `model.ts` runs the model, `score.ts` compares what was heard with the other tones and with
+  sounds that are easy to mix up, `readings.ts` says which readings are right (the 3-3 rule, light syllables, 一 and 不).
+- Measured with Audio-CMN: 92% of the words said by a native speaker are accepted whole, another word of the same length never (0 of 221).
+  It notices about 84% of single syllables really said with a wrong tone. Learners and children have not been measured; the screen says it can be wrong.
+- The constants in `score.ts` come from these measurements. A frequent word pulls the model to its usual tone (any "ni" sounds like nǐ), so
+  part of that expectation is taken off.
+
+The Spanish and English courses record and compare by ear. So does the installed app, or it scores with Azure when
+`EXPO_PUBLIC_SPEECH_TOKEN_URL` is set: the model would need a native module there.
 
 ## Daily review
 
@@ -172,7 +204,7 @@ time in the header). The home-screen name is "Aprendoso", and "学熊" on a phon
 ## Let friends try it in a browser
 
 `npm run build:web`, then in `server/`: `firebase deploy --only hosting --project <your-project>`. Friends open the link on
-any phone. The browser version has lessons, review, PK and game rooms; recording and the alarm need the installed app. Progress is kept
+any phone. The browser version has lessons, review, speaking, PK and game rooms; the alarm needs the installed app. Progress is kept
 in that browser. Set up friends and live PK first, so its settings are in the build. (Expo Go on an iPhone only opens a project when
 phone and computer use the same Expo account, so it does not work for sharing with friends.)
 
@@ -201,12 +233,16 @@ would need push notifications. It uses Firebase Realtime Database. Guests are si
 anonymously, so without an account (next section) reinstalling the app means a new friend code.
 
 Games > Find now needs no friend (`src/lib/match.ts`). Everyone who is looking opens a room and lists it in `match/{uid}`; the
-one who came later joins the other. The score (`pkScore`) is made of the finished words of the open course and the share of PKs won
-since matching exists. It must be within 100 points at first, 250 after 8 seconds, and after 18 seconds anyone with a finished
-lesson in common will do. While it searches, the screen says why the others who are looking do not fit (`WhyNot`). After 90 seconds without anybody it stops. Leaving a matched game in the middle is a loss and costs 30 points
-(`leftGame`), given back by a game played to the end; two within half an hour mean a pause of 3 minutes, more of them 10. A lost
+one who came later joins the other. The points (`pkScore`) must be within 100 points at first, 250 after 8 seconds, and after 18 seconds anyone with a finished
+lesson in common will do. While it searches, the screen says why the others who are looking do not fit (`WhyNot`). After 90 seconds without anybody it stops. Leaving a matched game in the middle costs 30 points
+(`leftGame`); two within half an hour mean a pause of 3 minutes, more of them 10. A lost
 connection is not leaving: the game goes on, and a closed page returns to it when the app opens again before the last question. Accounts of children cannot use it, also when a parent agreed: the
-consent form does not mention strangers. Publish `server/database.rules.json` before the app.
+consent form does not mention strangers.
+
+Each level of a course has its own PK points, shown as "Spanish A1 · 120": they start at 100, +20 for a win, +5 for a tie, −10 for a loss,
+between 0 and 999. The level is the one of the last stage with a finished lesson. Games with friends count, games with the computer do not.
+They are in `games.rec.pts` of the saved progress; PKs from before there were points are converted once, into the level open then. Each
+phone counts its own, which is fine for matching but not for a public ranking. Publish `server/database.rules.json` before the app.
 
 1. In the [Firebase console](https://console.firebase.google.com), create a project and add a **Web app** to it.
 2. Authentication > Sign-in method: turn on **Anonymous**, **Email/Password** and **Google** (it asks for a support email, which

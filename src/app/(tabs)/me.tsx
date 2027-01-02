@@ -13,6 +13,7 @@ import { BY, Course, COURSES, levelsOf, levelTitle, UNITS } from '../../lib/data
 import { LOOK_TEXT, progress, readLook, tally } from '../../lib/look';
 import { pkConfigured } from '../../lib/room';
 import { today, useStore } from '../../lib/store';
+import { checkReady, checksOf, pct } from '../../lib/memory';
 import { stepOf } from '../../lib/srs';
 import { STUDY } from '../../lib/studyText';
 import { C, S } from '../../lib/theme';
@@ -28,6 +29,7 @@ export default function Me() {
   const x = LOOK_TEXT[lang];
   const n = useMemo(() => tally(s), [s.best, s.xp, s.streak, s.cards, s.games, s.got, s.duo]);
   const met = useMemo(() => Object.keys(s.cards).filter((k) => BY[k]), [s.cards]), stuck = met.filter((k) => stepOf(s.cards[k]) >= 4).length;
+  const lastCheck = checksOf(s.checks, s.learn).at(-1), ready = checkReady(s.cards, s.checks, s.learn);
   const [have, all] = progress(s.got);
   const dayXP = s.day.d === today() ? s.day.xp : 0;
 
@@ -73,6 +75,9 @@ export default function Me() {
             <Text style={st.bold}>{STUDY[lang].kept}</Text>
             <View style={[S.bar, { height: 8, marginVertical: 10 }]}><View style={[S.barFill, { backgroundColor: C.jade, width: `${(stuck / met.length) * 100}%` }]} /></View>
             <Text style={st.small}>{STUDY[lang].keptS(stuck, met.length)}</Text>
+            <Text style={[st.bold, { marginTop: 14 }]}>{STUDY[lang].memT}</Text>
+            <Text style={st.small}>{lastCheck ? STUDY[lang].memLast(pct(lastCheck.saw, lastCheck.sawOf), pct(lastCheck.wrote, lastCheck.wroteOf)) : STUDY[lang].memWhat}</Text>
+            {ready && <Pressable style={[S.btn, { marginTop: 12 }]} accessibilityRole="button" onPress={() => router.push('/check')}><Text style={S.btnT}>{STUDY[lang].memGo}</Text></Pressable>}
           </View>
         )}
 

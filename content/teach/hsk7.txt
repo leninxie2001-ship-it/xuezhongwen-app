@@ -23,7 +23,7 @@ T 修鞋的老人|The old shoe mender|El viejo zapatero
 - 老人 笑 着 摇头 ： “ 我 宁可 冻 着 ， 也 不 愿意 闲 着 。 ”|The old man shook his head and smiled: “I'd rather be cold than idle.”|El viejo negó sonriendo: «Prefiero pasar frío a estar ocioso».
 - 他 修 鞋 很 慢 ， 有时 一 双 鞋 要 修 半天 ， 收 的 钱 却 少 得 可怜 。|He works slowly; one pair may take him half a day, yet he charges pitifully little.|Trabaja despacio; un par le lleva a veces medio día, y cobra una miseria.
 - 与其 说 他 在 做 生意 ， 不如 说 他 在 等 人 ： 附近 的 孩子 放学 后 都 爱 来 听 他 讲 故事 。|He's not so much doing business as waiting for people: after school the children love to come and hear his stories.|Más que hacer negocio, espera a la gente: al salir de clase, los niños vienen a oír sus cuentos.
-- 去年 冬天 他 病 了 一 场 ， 整 条 巷子 的 人 才 发现 ， 原来 大家 的 鞋 都 没 坏 。|Last winter he fell ill, and only then did the whole lane notice that nobody's shoes were actually broken.|El invierno pasado enfermó, y todo el callejón descubrió entonces que nadie tenía los zapatos rotos.
+- 去年 冬天 他 病 了 几 天 ， 整 条 巷子 的 人 才 发现 ， 原来 大家 的 鞋 都 没 坏 。|Last winter he was ill for a few days, and only then did the whole lane notice that nobody's shoes were actually broken.|El invierno pasado estuvo unos días enfermo, y todo el callejón descubrió entonces que nadie tenía los zapatos rotos.
 ? Why does the old man keep working?|¿Por qué sigue trabajando el viejo?|He doesn't want to be idle;He needs a lot of money;His children make him|No quiere estar ocioso;Necesita mucho dinero;Lo obligan sus hijos
 ? What does the last sentence suggest?|¿Qué sugiere la última frase?|People came for his company;His work was bad;Shoes are better now|La gente venía por su compañía;Trabajaba mal;Los zapatos de ahora son mejores
 == 16|表面和真相|Looks and truth|Apariencia y verdad
@@ -799,7 +799,7 @@ e 只是 小 伤 ， 没 什么 好 担心 的 。|It's only a small injury, not
 e 大家 都 知道 了 ， 有 什么 好 保密 的 ？|Everybody knows already, so what is there to keep secret?|Ya lo sabe todo el mundo, ¿qué hay que ocultar?
 e 事情 已经 过去 了 ， 没 什么 好 后悔 的 。|It's over now, there's nothing to regret.|Ya ha pasado, no hay nada que lamentar.
 f 事实 就 在 眼前 ， ____ 好 争 的 。|没 什么;为什么;说 什么|The facts are in front of us, there's nothing to argue about.|Los hechos están a la vista, no hay nada que discutir.
-f 不 就是 一 场 雨 吗 ？ 有 什么 ____ 怕 的 ？|好;多;太|It's only rain, isn't it? What is there to be afraid of?|Solo es lluvia, ¿no? ¿Qué hay que temer?
+f 不 就是 下雨 吗 ？ 有 什么 ____ 怕 的 ？|好;多;太|It's only rain, isn't it? What is there to be afraid of?|Solo es lluvia, ¿no? ¿Qué hay que temer?
 o 这 件 事 没 什么 好 解释 的 。|There's nothing to explain about this.|No hay nada que explicar sobre esto.
 D 世界上最好吃的东西|The best food in the world|Lo más rico del mundo
 A 你 去 过 那么 多 国家 ， 觉得 什么 最 好吃 ？|You've been to so many countries. What tasted best?|Has estado en tantos países… ¿Qué es lo más rico que has comido?
@@ -963,7 +963,7 @@ o 起初 他 不 同意 ， 后来 改变 了 主意 。|At first he didn't agre
 G 复习：同一个意思，几种说法|Review: from speech to writing|Repaso: de lo hablado a lo escrito
 ! One idea, three levels. If: 要是 (spoken), 如果 (neutral), 倘若 (written). Even if: 就算, 即使, 纵然. Because: 因为, 由于, 鉴于. Don't: 别, 不要, 请勿. Know them all when you read; when you write, don't mix the levels.
 ¡ Una idea, tres registros. Si: 要是 (hablado), 如果 (neutro), 倘若 (escrito). Aunque: 就算, 即使, 纵然. Porque: 因为, 由于, 鉴于. No: 别, 不要, 请勿. Reconócelos todos al leer; al escribir, no mezcles registros.
-e 要是 你 有 空 ， 就 来 坐 坐 吧 。|If you have time, drop in. (spoken)|Si tienes un rato, pásate por aquí. (hablado)
+e 要是 你 有空 ， 就 来 坐 坐 吧 。|If you have time, drop in. (spoken)|Si tienes un rato, pásate por aquí. (hablado)
 e 倘若 贵 公司 有意 合作 ， 敬 请 回复 。|Should your company be interested, we kindly ask for a reply. (written)|Si su empresa estuviera interesada, le rogamos que responda. (escrito)
 e 就算 下雨 我 也 去 。|I'm going even if it rains. (spoken)|Aunque llueva, voy. (hablado)
 f 展厅 内 请 ____ 吸烟 。|勿;别;无|No smoking in the exhibition hall. (sign)|No fumar en la sala. (cartel)

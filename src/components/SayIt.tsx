@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Course, Word } from '../lib/data';
 import { canHear, canJudge, hear, Result, warmUp } from '../lib/hear/engine';
+import { plain } from '../lib/hear/spanish';
 import { useMic } from '../lib/hear/useMic';
 import { assess, PronResult, scoringEnabled } from '../lib/pron';
 import { hush, meaning, say } from '../lib/quiz';
@@ -75,13 +76,15 @@ export function SayIt({ c, text, pinyin, sub, size = 56, blind, onGood, onResult
 
   const right = res && !res.quiet ? res.chars.filter((k) => k.mark === 'ok').length : 0;
   const all = !!res && !res.quiet && right === res.chars.length;
-  let n = -1; // the character of the result that belongs to a character of the text
+  let n = 0; // the next entry of the result
   return (
     <View style={{ alignSelf: 'stretch', alignItems: 'center' }}>
       {!blind && <View style={st.chars} accessibilityLabel={text}>
-        {res && !res.quiet ? [...text].map((ch, k) => {
-          const r = /\p{Script=Han}/u.test(ch) ? res.chars[++n] : undefined, l = r && LOOK[r.mark];
-          return <View key={k} style={{ alignItems: 'center' }}><Text style={[st.text, { fontSize: size, color: l?.color ?? C.ink }]}>{ch}</Text>{l && <Text testID={`mark-${r.mark}`} style={{ color: l.color, fontWeight: '800', fontSize: 15 }}>{l.sign}</Text>}</View>;
+        {res && !res.quiet ? (c === 'zh' ? [...text] : text.split(/\s+/)).map((ch, k) => {
+          // A Chinese character, or a word with its punctuation; of more than one entry the first that was not right counts.
+          const size1 = c === 'zh' ? +/\p{Script=Han}/u.test(ch) : plain(ch) ? plain(ch).split(' ').length : 0;
+          const part = res.chars.slice(n, n += size1), r = part.find((z) => z.mark !== 'ok') ?? part[0], l = r && LOOK[r.mark];
+          return <View key={k} style={[{ alignItems: 'center' }, c !== 'zh' && { marginHorizontal: 4 }]}><Text style={[st.text, { fontSize: size, color: l?.color ?? C.ink }]}>{ch}</Text>{l && <Text testID={`mark-${r.mark}`} style={{ color: l.color, fontWeight: '800', fontSize: 15 }}>{l.sign}</Text>}</View>;
         }) : azure ? azure.chars.map((k, i) => <Text key={i} style={[st.text, { fontSize: size, color: k.score >= 80 ? C.jade : k.score >= 60 ? '#9a5b00' : C.bad }, c !== 'zh' && { marginHorizontal: 5 }]}>{k.ch}</Text>)
           : <Text style={[st.text, { fontSize: size }]}>{text}</Text>}
       </View>}
@@ -93,7 +96,7 @@ export function SayIt({ c, text, pinyin, sub, size = 56, blind, onGood, onResult
 
       <Pressable testID="mic" accessibilityRole="button" disabled={state !== 'idle'} onPress={mic.on ? stop : start} style={[st.mic, mic.on && { backgroundColor: C.bad, borderBottomColor: '#7d1a14' }, state !== 'idle' && { opacity: 0.75 }]}>
         {state !== 'idle' && <ActivityIndicator color="#fff" />}
-        <Text style={st.micT}>{mic.on ? x.stop : state === 'load' ? x.load : state === 'wait' ? x.wait : `🎤 ${res || azure || mine ? x.again : x.tap}`}</Text>
+        <Text style={st.micT}>{mic.on ? x.stop : state === 'load' ? x.load(c === 'es' ? 25 : 10) : state === 'wait' ? x.wait : `🎤 ${res || azure || mine ? x.again : x.tap}`}</Text>
       </Pressable>
 
       <View accessibilityLiveRegion="polite" style={{ alignSelf: 'stretch' }}>

@@ -1,4 +1,4 @@
-import { router, Stack, useLocalSearchParams } from 'expo-router';
+import { Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { BackHandler, Pressable, ScrollView, type ScrollViewInstance, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -8,6 +8,7 @@ import { Answer, Exam, examOf, isListening, isRight, isSpoken, Line, maxOf, MOCK
 import { mistakeKey } from '../lib/mistakes';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 const ICON = { L: '🎧', R: '📖', W: '✍️', T: '🔁', S: '🗣️' };
 const clock = (sec: number) => `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
@@ -107,7 +108,7 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
   if (phase === 'intro') return (
     <SafeAreaView style={S.screen}>{head}
       <ScrollView contentContainerStyle={S.pad}>
-        <Quit label={x.quit} onPress={() => router.back()} />
+        <Quit label={x.quit} onPress={() => goBack()} />
         <Text style={S.h2}>{x.title(name0)}</Text>
         <Text style={S.sub}>{x.intro}</Text>
         {sections.map(({ k, n, min }) => (
@@ -140,7 +141,7 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
           </View>
           <View style={[S.row, { marginTop: 0 }]}>
             <Btn ghost flex label={x.again} onPress={begin} />
-            <Btn flex label={x.home} onPress={() => router.back()} />
+            <Btn flex label={x.home} onPress={() => goBack()} />
           </View>
           <Text style={[S.h2, { fontSize: 22, marginTop: 24 }]}>{x.answers}</Text>
           <View style={[S.row, { marginTop: 4, marginBottom: 14 }]}>
@@ -177,7 +178,7 @@ function Mock({ c, lv, exam }: { c: Course; lv: number; exam: Exam }) {
     <View style={st.ask}>
       <Text style={[st.bold, { marginBottom: 12 }]}>{x.quitQ}</Text>
       <View style={[S.row, { marginTop: 0 }]}>
-        <Btn ghost flex label={x.quit} onPress={() => router.back()} />
+        <Btn ghost flex label={x.quit} onPress={() => goBack()} />
         <Btn flex label={x.stay} onPress={() => setAsking(false)} />
       </View>
     </View>

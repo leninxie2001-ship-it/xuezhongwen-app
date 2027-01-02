@@ -1,4 +1,3 @@
-import { router } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -8,6 +7,7 @@ import { useAccount } from '../lib/account';
 import { counted, GOALS, listed, Look, LOOK_TEXT, packLook, Part, PART_KEYS, PARTS, pieceId, progress, readLook, tally } from '../lib/look';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 /** Dressing room. A tap wears what is earned; what is locked is only shown on the bear, with what to do for it. An admin may wear everything. */
 export default function LookScreen() {
@@ -35,7 +35,7 @@ export default function LookScreen() {
   return (
     <View style={S.screen}>
       <View style={[st.head, { paddingTop: top + 8 }]}>
-        <Pressable style={st.link} accessibilityRole="button" onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}><Text style={{ color: C.red, fontWeight: '800', fontSize: 16 }}>‹ {t.goBack}</Text></Pressable>
+        <Pressable style={st.link} accessibilityRole="button" onPress={() => goBack()}><Text style={{ color: C.red, fontWeight: '800', fontSize: 16 }}>‹ {t.goBack}</Text></Pressable>
         <View style={{ alignItems: 'center', gap: 8 }}><Avatar look={shown} size={148} />{shown.title !== 'none' && <View><TitleTag look={packLook(shown)} big /></View>}</View>
         <View style={st.info} accessibilityLiveRegion="polite">
           {goal ? (<>

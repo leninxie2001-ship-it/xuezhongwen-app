@@ -1,4 +1,4 @@
-import { router, Stack } from 'expo-router';
+import { Stack } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -12,6 +12,7 @@ import { useStore } from '../lib/store';
 import { STUDY } from '../lib/studyText';
 import { C, S } from '../lib/theme';
 import { toneAsks, TONES_ID } from '../lib/tones';
+import { goBack } from '../lib/back';
 
 const QI = [['七', 'qī'], ['骑', 'qí'], ['起', 'qǐ'], ['气', 'qì']];
 const COLORS = ['#b3261e', '#9a5b00', '#0c7a58', '#1d5fb8']; // one for each tone, dark enough to read
@@ -60,7 +61,7 @@ export default function Tones() {
         <View style={[S.tip, { alignSelf: 'stretch' }]}><Text style={S.tipT}>{x.toneEnd}</Text></View>
         <View style={[S.row, { alignSelf: 'stretch' }]}>
           <Pressable style={[S.btn, S.ghost, { flex: 1 }]} accessibilityRole="button" onPress={start}><Text style={S.ghostT}>{t.retry}</Text></Pressable>
-          <Pressable style={[S.btn, { flex: 1 }]} accessibilityRole="button" onPress={() => router.back()}><Text style={S.btnT}>{t.home}</Text></Pressable>
+          <Pressable style={[S.btn, { flex: 1 }]} accessibilityRole="button" onPress={() => goBack()}><Text style={S.btnT}>{t.home}</Text></Pressable>
         </View>
       </ScrollView>
     </SafeAreaView>
@@ -100,14 +101,14 @@ export default function Tones() {
           </View>
         )}
       </View>
-      <LeaveSheet open={leaving} onStay={() => setLeaving(false)} onLeave={() => { setLeaving(false); router.back(); }} />
+      <LeaveSheet open={leaving} onStay={() => setLeaving(false)} onLeave={() => { setLeaving(false); goBack(); }} />
     </SafeAreaView>
   );
 
   return (
     <SafeAreaView style={S.screen}>
       <ScrollView contentContainerStyle={S.pad}>
-        <Pressable onPress={() => router.back()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.back} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
+        <Pressable onPress={() => goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
         <Text style={S.h2}>{x.toneH}</Text>
         <Text style={S.sub}>{x.toneI}</Text>
         {QI.map(([h, p], k) => (

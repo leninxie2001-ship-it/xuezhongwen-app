@@ -5,6 +5,7 @@ import { AccountError, KID_AGE, useAccount } from '../lib/account';
 import { CONSENT_URL } from '../lib/safety';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 /** Month and year of birth. A plain question: it does not say which answer opens what. */
 export function AgePanel({ plain }: { plain?: boolean }) {
@@ -84,7 +85,7 @@ export function SocialGate({ children, close }: { children: React.ReactNode; clo
   if (social) return <>{children}</>;
   return (
     <ScrollView style={S.screen} contentContainerStyle={S.pad} keyboardShouldPersistTaps="handled">
-      {close && <Pressable onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.back} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>}
+      {close && <Pressable onPress={() => goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>}
       {age === 'unknown' && <AgePanel />}
       {age === 'kid' && (login ? <KidStatus /> : (
         <View style={S.panel}>

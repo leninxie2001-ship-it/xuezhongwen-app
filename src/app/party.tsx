@@ -1,5 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { router, useLocalSearchParams } from 'expo-router';
+import { useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackHandler, FlatList, KeyboardAvoidingView, Platform, Pressable, ScrollView, Share, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -21,8 +21,9 @@ import { pkConfigured, roomError } from '../lib/room';
 import { mask, safeParty, useBlocked } from '../lib/safety';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
-const back = () => (router.canGoBack() ? router.back() : router.replace('/games'));
+const back = () => goBack('/games');
 
 const Close = ({ onPress, label }: { onPress: () => void; label: string }) => (
   <Pressable onPress={onPress} hitSlop={12} accessibilityRole="button" accessibilityLabel={label} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>
@@ -94,7 +95,7 @@ function Entry({ left, notice, setNotice, onSeat }: { left: boolean; notice: str
   return (
     <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
       <ScrollView contentContainerStyle={S.pad} keyboardShouldPersistTaps="handled">
-        <Close onPress={back} label={t.back} />
+        <Close onPress={back} label={t.goBack} />
         <Text style={S.h2}>{t.gmT}</Text>
         <Text style={S.sub}>{t.gmS}</Text>
         {!pkConfigured && <View style={[S.note, st.gap]}><Text style={S.noteT}>{t.frNoServer}</Text></View>}

@@ -1,4 +1,4 @@
-import { router, useLocalSearchParams } from 'expo-router';
+import { useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackHandler, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -22,6 +22,7 @@ import { addWin, dropOpen, keepOpen, leaveRoom, oppOf, pkConfigured, ptsOf, Room
 import { block, mask, readSign, report } from '../lib/safety';
 import { useStore } from '../lib/store';
 import { C, S } from '../lib/theme';
+import { goBack } from '../lib/back';
 
 const Close = ({ onPress, label }: { onPress: () => void; label: string }) => (
   <Pressable onPress={onPress} hitSlop={12} accessibilityRole="button" accessibilityLabel={label} style={{ alignSelf: 'flex-start' }}>
@@ -77,7 +78,7 @@ function Lobby() {
   return (
     <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
       <ScrollView contentContainerStyle={S.pad} keyboardShouldPersistTaps="handled">
-        <Close onPress={() => router.back()} label={t.back} />
+        <Close onPress={() => goBack('/games')} label={t.goBack} />
         <Text style={S.h2}>{t.pkT}</Text>
         <Text style={S.sub}>{t.pkRules(ROUNDS, LIMIT / 1000)} {t.pkShared}</Text>
         {!pkConfigured && <View style={[S.note, { marginTop: 0, marginBottom: 14 }]}><Text style={S.noteT}>{t.pkNoServer}</Text></View>}

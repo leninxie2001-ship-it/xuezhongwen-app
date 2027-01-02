@@ -1,18 +1,19 @@
 import { router } from 'expo-router';
 import { FlatList, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { Icon } from '../../components/Icon';
+import { Icon, type IconName } from '../../components/Icon';
 import { Almost, ShieldWaits } from '../../components/Keep';
-import { ListenEntry } from '../../components/ListenEntry';
-import { MockEntry } from '../../components/MockEntry';
-import { StoryEntry } from '../../components/StoryEntry';
+import { Tile, Tiles } from '../../components/Tiles';
 import { ToneLine } from '../../components/ToneLine';
 import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
-import { Node, nodeInfo, nodeName, openNode, pathOf } from '../../lib/path';
+import { listenId, listensOf } from '../../lib/listen';
+import { examOf, maxOf, minutesOf, MOCK_TEXT, mockId } from '../../lib/mock';
+import { nextNode, Node, nodeInfo, nodeName, openNode, pathOf } from '../../lib/path';
 import { useAccount } from '../../lib/account';
 import { pkConfigured } from '../../lib/room';
 import { canFetchOld, fetchOld } from '../../lib/move';
 import { hasProgress, today, useStore } from '../../lib/store';
 import { useDue } from '../../lib/due';
+import { storiesOf, storyId } from '../../lib/story';
 import { PASS, stagesOf, title } from '../../lib/teach';
 import { STUDY } from '../../lib/studyText';
 import { C, S } from '../../lib/theme';
@@ -30,12 +31,9 @@ export default function Learn() {
   const doneIn = idx.filter((i) => bestOf(i) != null).length;
   const wordsIn = idx.reduce((a, i) => a + UNITS[i].words.length, 0);
   const doneToday = s.last === today();
-  // The lesson to do now: not tried yet, or tried but below the 80% that opens the next one.
   const stages = stagesOf(c, lv);
   const nodes = pathOf(c, lv, s.best, lang, admin);
-  // A story counts as done with any score, and is passed over when something after it is done.
-  const lastDone = nodes.findLastIndex((n) => n.step !== 'r' && s.best[n.id] != null);
-  const next = nodes.find((n, i) => n.open && (n.step === 'r' ? s.best[n.id] == null && i > lastDone : (s.best[n.id] ?? 0) < PASS));
+  const next = nextNode(nodes, c, lv, s.best);
   const nextU = next?.unit != null ? UNITS[next.unit] : undefined;
   const started = nodes.some((n) => s.best[n.id] != null);
   const go = (n: Node) => openNode(c, lv, n);
@@ -53,14 +51,18 @@ export default function Learn() {
       </View>
   );
   const due = useDue(), left = due.words.length + due.asks.length + due.grams.length, x = STUDY[lang], tones = s.best[TONES_ID];
-  // First for those who have not done it, further down afterwards.
-  const toneEntry = (
-    <Pressable testID="tones" style={[st.rev, tones != null && tones >= PASS && { borderColor: C.line }]} accessibilityRole="button" onPress={() => router.push('/tones')}>
-      <ToneLine tone={2} size={40} />
-      <View style={{ flex: 1 }}><Text style={st.nt}>{x.toneT}</Text><Text style={st.nd}>{tones != null ? x.toneDone(tones) : x.toneS}</Text></View>
-      <Text style={{ fontWeight: '800', fontSize: 17, color: C.red }}>›</Text>
-    </Pressable>
-  );
+  const tonesNew = c === 'zh' && lv === 1 && (tones ?? 0) < PASS;
+  const listens = listensOf(c, lv), stories = storiesOf(c, lv), exam = examOf(c, lv), mock = MOCK_TEXT[lang], mockBest = s.best[mockId(c, lv)];
+  const count = (ids: string[]) => `${ids.filter((id) => s.best[id] != null).length} / ${ids.length}`;
+  // Everything beside the path, small, so that the path itself stays in sight.
+  const tiles: Tile[] = [
+    ...(listens.length ? [{ id: 'listen', icon: 'talks' as const, title: t.lisTile, sub: count(listens.map((_, k) => listenId(c, lv, k))), go: () => router.push({ pathname: '/listen', params: { c, lv } }) }] : []),
+    ...(stories.length ? [{ id: 'stories', icon: 'story' as const, title: t.stories, sub: count(stories.map((_, k) => storyId(c, lv, k))), go: () => router.push({ pathname: '/stories', params: { c, lv } }) }] : []),
+    ...(Platform.OS !== 'web' ? [{ id: 'speak', icon: 'speak' as const, title: t.spT, go: () => router.navigate('/speak') }] : []),
+    ...(c === 'zh' && !tonesNew ? [{ id: 'tones', tone: true, title: x.toneT, sub: tones != null ? x.toneDone(tones) : undefined, go: () => router.push('/tones') }] : []),
+    ...(exam ? [{ id: 'mock', icon: 'test' as const, title: mock.entry, sub: mockBest != null ? mock.best(Math.round((mockBest * maxOf(exam)) / 100), maxOf(exam)) : `${minutesOf(exam)} min`, go: () => router.push({ pathname: '/mock', params: { c, lv } }) }] : []),
+    { id: 'place', icon: 'level', title: t.place, go: () => router.push('/place') },
+  ];
   const actions = (<>
       <ShieldWaits />
       {left > 0 && (
@@ -73,7 +75,13 @@ export default function Learn() {
           <Text style={{ fontWeight: '800', fontSize: 17, color: C.red }}>›</Text>
         </Pressable>
       )}
-      {c === 'zh' && lv === 1 && (tones ?? 0) < PASS && toneEntry}
+      {tonesNew && (
+        <Pressable testID="tones" style={st.rev} accessibilityRole="button" onPress={() => router.push('/tones')}>
+          <ToneLine tone={2} size={40} />
+          <View style={{ flex: 1 }}><Text style={st.nt}>{x.toneT}</Text><Text style={st.nd}>{tones != null ? x.toneDone(tones) : x.toneS}</Text></View>
+          <Text style={{ fontWeight: '800', fontSize: 17, color: C.red }}>›</Text>
+        </Pressable>
+      )}
       {next && (
         <View style={st.next}>
           <View style={st.nextTop}>
@@ -89,7 +97,7 @@ export default function Learn() {
           </Pressable>
         </View>
       )}
-      <Almost one />
+      {wide && <Almost one />}
       {pkConfigured && ready && !login && (
         <Pressable style={[S.tip, { minHeight: 44, marginTop: 0 }]} accessibilityRole="button" onPress={() => router.push('/account')}>
           <Text style={S.tipT}>{t.acKeep} ›</Text>
@@ -100,22 +108,15 @@ export default function Learn() {
           <Text style={S.tipT}>{t.fetchOld} ›</Text>
         </Pressable>
       )}
-      <Pressable style={st.place} accessibilityRole="button" onPress={() => router.push('/place')}><Text style={{ color: C.red, fontWeight: '800' }}>{t.place}</Text></Pressable>
-      {c === 'zh' && lv === 1 && (tones ?? 0) >= PASS && toneEntry}
-      <ListenEntry c={c} lv={lv} />
-      <StoryEntry c={c} lv={lv} />
-      {Platform.OS !== 'web' && (
-        <Pressable style={[st.rev, { borderColor: C.line }]} accessibilityRole="button" onPress={() => router.navigate('/speak')}>
-          <Icon name="speak" size={40} />
-          <View style={{ flex: 1 }}><Text style={st.nt}>{t.spT}</Text><Text style={st.nd}>{t.spS0}</Text></View>
-          <Text style={{ fontWeight: '800', fontSize: 17, color: C.red }}>›</Text>
-        </Pressable>
-      )}
-      <MockEntry c={c} lv={lv} />
+      <Tiles list={tiles} />
   </>);
   const heading = (<>
       <Text style={S.h2}>{t.pathT(levelTitle(c, lv))}</Text>
       <Text style={S.sub}>{t.pathS(wordsIn, idx.length, doneIn)}</Text>
+  </>);
+  const stageHead = (n: Node) => (<>
+    <Text style={st.stageN}>{t.stageN(n.k + 1)}</Text><Text style={st.stageT}>{n.head}</Text>
+    {n.jump && <Pressable testID="jump" style={st.jump} accessibilityRole="button" onPress={() => go({ ...n, step: 't' })}><Text style={{ color: C.red, fontWeight: '700' }}>{t.jump} ›</Text></Pressable>}
   </>);
   const sealOf = (n: Node) => { const u = UNITS[n.unit!]; return c === 'zh' && u.lv === 1 ? u.words[0].h.slice(0, 1) : u.n + 1; };
 
@@ -137,7 +138,7 @@ export default function Learn() {
           initialNumToRender={12}
           windowSize={7}
           renderItem={({ item: r }) => {
-            if (r[0].head) return <View style={wd.stage}><Text style={st.stageN}>{t.stageN(r[0].k + 1)}</Text><Text style={st.stageT}>{r[0].head}</Text></View>;
+            if (r[0].head) return <View style={wd.stage}>{stageHead(r[0])}</View>;
             return (
               <View style={wd.row}>
                 {r.map((n) => {
@@ -177,7 +178,7 @@ export default function Learn() {
       initialNumToRender={12}
       windowSize={7}
       renderItem={({ item: n, index: i }) => {
-        if (n.head) return <View style={st.stage}><Text style={st.stageN}>{t.stageN(n.k + 1)}</Text><Text style={st.stageT}>{n.head}</Text></View>;
+        if (n.head) return <View style={st.stage}>{stageHead(n)}</View>;
         const u = n.unit != null ? UNITS[n.unit] : undefined;
         const open = n.open, done = s.best[n.id] != null;
         const off = Math.round((Math.sin(i * 1.1) + 1) * 14);
@@ -215,7 +216,7 @@ const wd = StyleSheet.create({
 });
 
 const st = StyleSheet.create({
-  place: { minHeight: 44, justifyContent: 'center', alignSelf: 'flex-start', marginTop: -10, marginBottom: 6 },
+  jump: { minHeight: 44, justifyContent: 'center', alignSelf: 'flex-start' },
   stage: { borderTopWidth: 2, borderTopColor: C.line, paddingTop: 14, marginTop: 6, marginBottom: 14 },
   stageN: { color: C.red, fontWeight: '800' },
   stageT: { fontSize: 22, fontWeight: '800', color: C.ink },

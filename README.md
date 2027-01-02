@@ -91,6 +91,14 @@ points of HSK 2 to 6 come from the official syllabus (November 2025); sentences 
 `node scripts/check-teach.mjs N` checks the Chinese file of level N: words that are in no list or belong to a higher level (these
 need a reading in `EXTRA` in `src/lib/teach.ts` or another word), words taught later in the level, spaces and answers.
 
+### Films of grammar points
+
+16 grammar points (13 of HSK 1 to 3, 3 of Spanish) start with a film of one to three sentences: each word lights up when the picture
+shows what it means, then the sentence is read aloud. `src/components/TeachFilm.tsx` plays them, `TeachFilms1.tsx` and `TeachFilms2.tsx`
+draw them with the things in `teachKit.tsx`, and the lists at the end of those two files say which point has which film. The sentences
+are the lesson's own examples or questions, which have a translation and mostly a recording. After changing a film or a text in `content/teach/`, run
+`node scripts/check-films.mjs`. With less motion set on the phone, only the last picture is shown.
+
 "Find my level" asks a few words of each level and suggests where to start. Nothing is locked between levels.
 
 ## Short stories

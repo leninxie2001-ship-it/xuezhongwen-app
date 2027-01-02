@@ -3,6 +3,13 @@ import type { Lang } from './i18n';
 // Texts of writing characters, tones, typed answers and grammar review.
 
 const en = {
+  hearS: 'Listen first, without the text. Play it as often as you like.', showText: 'Text', hearLine: (n: number) => `Hear line ${n}`,
+  lisT: 'Long conversations', lisS: 'Train your ear with two people talking.', lisN: (a: number, b: number) => `${a} of ${b} done`, lisHow: 'Listen without the text, answer the questions, then read along.', lisLines: (a: number, b: number) => `${a} lines · ${b} questions`,
+  lisRead: 'Now read the text and listen once more. You can also take a part and speak.', lisOpen: 'Read along', lisAgain: 'Listen again',
+  memT: 'Memory check', memS: (n: number) => `${n} words that you have not seen for a week or longer. Some you recognise, some you write. This shows what has really stayed.`, memFew: 'Not enough words yet. The check needs 8 words that you have not seen for a week.', memGo: 'Start the check', memNow: 'Memory check: what do you still know after a week?',
+  memSaw: 'Recognised', memWrote: 'Written from memory', memOf: (a: number, b: number) => `${a} of ${b} words`, memOld: (n: number) => `last time ${n}%`,
+  memTip: (a: number, b: number): string => (a < 70 ? 'Much was forgotten. Review a few minutes every day before you start new lessons. The words you missed come back today.' : b < 60 ? 'You recognise the words but cannot always produce them. That is normal: type and say them aloud in Review.' : 'Your words stay. Go on with new lessons and keep up the daily review.'),
+  memLast: (a: number, b: number) => `After a week or longer you recognised ${a}% and wrote ${b}% from memory.`, memWhat: 'Once you have not seen some words for a week, a short check here shows how many you still know.',
   check: (n: number) => `Check these ${n}`, checkS: 'Try to remember before you look.',
   qType: 'Type it from memory', qTypePy: 'Type the pinyin from memory', typeHint: 'Tones and spaces are not needed.', typePh: 'Your answer',
   near: 'Right! Look at how it is written:', also: 'Also right. This lesson has:',
@@ -24,6 +31,13 @@ const en = {
 export type StudyText = typeof en;
 
 const es: StudyText = {
+  hearS: 'Primero escucha sin el texto, las veces que quieras.', showText: 'Texto', hearLine: (n) => `Oír la frase ${n}`,
+  lisT: 'Conversaciones largas', lisS: 'Entrena el oído con dos personas hablando.', lisN: (a, b) => `${a} de ${b} hechas`, lisHow: 'Escucha sin el texto, responde a las preguntas y luego lee mientras escuchas.', lisLines: (a, b) => `${a} frases · ${b} preguntas`,
+  lisRead: 'Ahora lee el texto y escucha otra vez. También puedes hacer un papel y hablar.', lisOpen: 'Leer y escuchar', lisAgain: 'Escuchar otra vez',
+  memT: 'Prueba de memoria', memS: (n) => `${n} palabras que no has visto desde hace una semana o más. Unas las reconoces y otras las escribes. Así se ve lo que de verdad se ha quedado.`, memFew: 'Todavía no hay bastantes palabras. Hacen falta 8 que no hayas visto en una semana.', memGo: 'Empezar la prueba', memNow: 'Prueba de memoria: ¿qué recuerdas después de una semana?',
+  memSaw: 'Reconocidas', memWrote: 'Escritas de memoria', memOf: (a, b) => `${a} de ${b} palabras`, memOld: (n) => `la última vez ${n}%`,
+  memTip: (a, b) => (a < 70 ? 'Se ha olvidado bastante. Repasa unos minutos cada día antes de empezar lecciones nuevas. Las palabras falladas vuelven hoy.' : b < 60 ? 'Reconoces las palabras, pero no siempre te salen. Es normal: escríbelas y dilas en voz alta en Repasar.' : 'Tus palabras se quedan. Sigue con lecciones nuevas y con el repaso diario.'),
+  memLast: (a, b) => `Después de una semana o más reconociste el ${a}% y escribiste de memoria el ${b}%.`, memWhat: 'Cuando lleves una semana sin ver algunas palabras, una prueba corta te dirá cuántas recuerdas.',
   check: (n) => `Comprobar estas ${n}`, checkS: 'Intenta recordar antes de mirar.',
   qType: 'Escríbelo de memoria', qTypePy: 'Escribe el pinyin de memoria', typeHint: 'No hacen falta tonos ni espacios.', typePh: 'Tu respuesta',
   near: '¡Bien! Fíjate en cómo se escribe:', also: 'También es correcto. En esta lección:',
@@ -44,6 +58,13 @@ const es: StudyText = {
 };
 
 const zh: StudyText = {
+  hearS: '先不看文字，只用耳朵听，可以多听几遍。', showText: '文字', hearLine: (n) => `听第 ${n} 句`,
+  lisT: '长对话', lisS: '听两个人聊天，练耳朵。', lisN: (a, b) => `已完成 ${a} / ${b}`, lisHow: '先不看文字听一遍，回答问题，再看着文字听。', lisLines: (a, b) => `${a} 句 · ${b} 道题`,
+  lisRead: '现在看着文字再听一遍，也可以选一个角色自己说。', lisOpen: '看文字', lisAgain: '再听一遍',
+  memT: '记忆检测', memS: (n) => `这 ${n} 个词你至少一个星期没见过了。有的要认出来，有的要写出来，看看真正记住了多少。`, memFew: '词还不够。要有 8 个至少一星期没见过的词才能检测。', memGo: '开始检测', memNow: '记忆检测：一个星期后还记得多少？',
+  memSaw: '认得出', memWrote: '写得出', memOf: (a, b) => `${b} 个词里对了 ${a} 个`, memOld: (n) => `上次 ${n}%`,
+  memTip: (a, b) => (a < 70 ? '忘得比较多。先每天复习几分钟，再学新课。答错的词今天会再出现。' : b < 60 ? '你认得这些词，但不一定能自己说出来。这很正常，复习时多写、多大声说。' : '词都记住了。继续学新课，也别忘了每天复习。'),
+  memLast: (a, b) => `隔了一星期以上，你认得出 ${a}%，写得出 ${b}%。`, memWhat: '有些词一星期没见之后，这里可以做个小检测，看看还记得多少。',
   check: (n) => `考一考这 ${n} 个`, checkS: '先自己想，再看答案。',
   qType: '凭记忆写出来', qTypePy: '凭记忆打出拼音', typeHint: '不用写声调和空格。', typePh: '你的答案',
   near: '答对了！注意正确的写法：', also: '这样也对。这一课学的是：',

@@ -59,6 +59,8 @@ export default function Root() {
         <Stack.Screen name="review-mock" />
         <Stack.Screen name="review-grammar" />
         <Stack.Screen name="tones" />
+        <Stack.Screen name="listen" options={{ gestureEnabled: false }} />
+        <Stack.Screen name="check" />
         <Stack.Screen name="account" />
         <Stack.Screen name="look" />
         <Stack.Screen name="parents" />

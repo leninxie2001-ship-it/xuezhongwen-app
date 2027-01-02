@@ -1,0 +1,34 @@
+D En la cafetería（在咖啡馆）
+A Buenos días. ¿Qué quiere tomar?|早上好。您想喝点什么？
+B Buenos días. Un café con leche, por favor.|早上好。请给我一杯牛奶咖啡。
+A ¿Y para comer? Hoy tenemos pan con tomate.|吃的呢？今天有番茄面包。
+B No, gracias. ¿Tiene fruta?|不用了，谢谢。有水果吗？
+A Sí, tenemos manzanas y naranjas.|有，有苹果和橙子。
+B Una manzana, entonces. ¿Cuánto es?|那要一个苹果。一共多少钱？
+A Son tres euros. ¿Es usted de aquí?|三欧元。您是本地人吗？
+B No, soy de China. Estudio español en la universidad.|不是，我是中国人，在大学学西班牙语。
+A ¡Habla muy bien! ¿Y le gusta la ciudad?|您说得真好！喜欢这座城市吗？
+B Sí, mucho. Es bonita, pero hace frío.|很喜欢。很漂亮，就是有点冷。
+A Es verdad. En invierno siempre hace frío aquí.|是啊，这里冬天一直很冷。
+B Por eso tomo mucho café. ¡Hasta mañana!|所以我喝很多咖啡。明天见！
+? 客人要了什么吃的？|一个苹果;番茄面包;一个橙子
+? 一共多少钱？|三欧元;两欧元;十三欧元
+? 客人在这里做什么？|学西班牙语;工作;旅游
+? 客人觉得这座城市怎么样？|漂亮但是冷;又大又吵;很贵
+D ¿Quién es?（这是谁？）
+A Mira, es una foto de mi familia.|你看，这是我家的照片。
+B ¡Qué bonita! ¿Quién es esta mujer?|真好看！这位女士是谁？
+A Es mi madre. Es profesora en una escuela.|是我妈妈，她在学校当老师。
+B ¿Y el hombre alto es tu padre?|那个高个子男人是你爸爸吗？
+A No, es mi hermano Luis. Tiene veinte años.|不是，是我哥哥路易斯，他二十岁。
+B ¿Dónde está tu padre?|你爸爸在哪儿？
+A Mi padre no está en la foto. ¡Él hace la foto!|我爸爸不在照片里，照片是他拍的！
+B ¡Claro! ¿Y el perro? ¿Cómo se llama?|当然了！那只狗呢？叫什么名字？
+A Se llama Café, porque es marrón.|叫“咖啡”，因为它是棕色的。
+B ¿Vives con tu familia?|你和家人一起住吗？
+A No, ellos viven en Sevilla y yo vivo aquí con dos amigas.|不，他们住在塞维利亚，我在这里和两个朋友一起住。
+B Mi familia también vive lejos. Hablo con ellos todos los domingos.|我的家人也住得很远，我每个星期天和他们通话。
+? 妈妈做什么工作？|老师;医生;服务员
+? 那个高个子男人是谁？|哥哥路易斯;爸爸;朋友
+? 爸爸为什么不在照片里？|是他拍的照片;他在工作;他生病了
+? 狗为什么叫“咖啡”？|因为是棕色的;因为爱喝咖啡;因为住在咖啡馆

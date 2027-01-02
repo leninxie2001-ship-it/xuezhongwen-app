@@ -50,7 +50,8 @@ export function plan(cards: Cards, missed: string[], learned: string[]): Cards {
 }
 
 /** Of two phones, the one that reviewed it last is right. */
-const answered = (n: number) => dayOf(n) - (stepOf(n) < 2 ? 0 : STEPS[stepOf(n) - 2]);
+/** The day of the last answer. */
+export const answered = (n: number) => dayOf(n) - (stepOf(n) < 2 ? 0 : STEPS[stepOf(n) - 2]);
 function newer(a: number, b: number) {
   if (!stepOf(a) || !stepOf(b)) return stepOf(a) === stepOf(b) ? Math.min(a, b) : stepOf(a) ? a : b;
   return answered(a) === answered(b) ? Math.min(a, b) : answered(a) > answered(b) ? a : b;

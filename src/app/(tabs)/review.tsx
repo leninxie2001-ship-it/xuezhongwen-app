@@ -2,16 +2,21 @@ import { router } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Bear } from '../../components/Bear';
 import { allAsks, comingWords, useDue } from '../../lib/due';
+import { allGrams } from '../../lib/grams';
 import { useStore } from '../../lib/store';
+import { STUDY } from '../../lib/studyText';
 import { C, S } from '../../lib/theme';
+import { levelsWithStages } from '../../lib/teach';
 import { useWide } from '../../lib/wide';
 
 const SHOWN = 40;
 
 export default function Review() {
-  const { s, t } = useStore();
+  const { s, t, lang } = useStore();
+  const x = STUDY[lang];
   const { wide } = useWide();
-  const { words, asks } = useDue();
+  const { words, asks, grams } = useDue();
+  const points = allGrams(s.cards, s.learn), hasGrammar = levelsWithStages(s.learn).length > 0;
   const soon = comingWords(s.cards, s.learn, 1), week = comingWords(s.cards, s.learn, 7);
   const saved = allAsks(s.cards, s.learn).length;
   const btn = [S.btn, { marginTop: 14 }, wide && st.btnW];
@@ -19,7 +24,7 @@ export default function Review() {
     <ScrollView style={S.screen} contentContainerStyle={[S.pad, wide && S.page]}>
       <Text style={S.h2}>{t.review}</Text>
       <Text style={S.sub}>{t.revS}</Text>
-      <View style={wide && { flexDirection: 'row', gap: 20, alignItems: 'flex-start' }}>
+      <View style={wide && { flexDirection: 'row', flexWrap: 'wrap', gap: 20, alignItems: 'flex-start' }}>
         <View style={[S.panel, wide && { flex: 1, padding: 24 }]}>
           <Text style={st.head}>{t.revWords}</Text>
           {words.length > 0 ? (<>
@@ -37,6 +42,14 @@ export default function Review() {
           {week > 0 && <Text style={st.info}>{t.revNext(soon, week)}</Text>}
           {words.length > 0 && <Pressable accessibilityRole="button" style={btn} onPress={() => router.push('/review-quiz')}><Text style={S.btnT}>{t.revStart}</Text></Pressable>}
         </View>
+        {hasGrammar && (
+          <View style={[S.panel, wide && { flex: 1, minWidth: 280, padding: 24 }]}>
+            <Text style={st.head}>{x.gramT}</Text>
+            {grams.length > 0 && <Text style={st.due}>{x.gramDue(grams.length)}</Text>}
+            <Text style={[S.sub, { marginBottom: 0 }]}>{grams.length ? x.gramS : points ? x.gramNone(points) : x.gramFirst}</Text>
+            {grams.length > 0 && <Pressable accessibilityRole="button" style={btn} onPress={() => router.push('/review-grammar')}><Text style={S.btnT}>{x.gramGo}</Text></Pressable>}
+          </View>
+        )}
         <View style={[S.panel, wide && { flex: 1, padding: 24 }]}>
           <Text style={st.head}>{t.mkT}</Text>
           <Text style={[S.sub, { marginBottom: 0 }]}>{saved ? t.mkS : t.mkNone}</Text>

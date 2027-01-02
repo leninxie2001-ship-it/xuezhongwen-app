@@ -4,6 +4,7 @@ import { Icon } from '../../components/Icon';
 import { Almost, ShieldWaits } from '../../components/Keep';
 import { MockEntry } from '../../components/MockEntry';
 import { StoryEntry } from '../../components/StoryEntry';
+import { ToneLine } from '../../components/ToneLine';
 import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
 import { Node, nodeInfo, nodeName, openNode, pathOf } from '../../lib/path';
 import { useAccount } from '../../lib/account';
@@ -12,7 +13,9 @@ import { canFetchOld, fetchOld } from '../../lib/move';
 import { hasProgress, today, useStore } from '../../lib/store';
 import { useDue } from '../../lib/due';
 import { PASS, stagesOf, title } from '../../lib/teach';
+import { STUDY } from '../../lib/studyText';
 import { C, S } from '../../lib/theme';
+import { TONES_ID } from '../../lib/tones';
 import { useWide } from '../../lib/wide';
 
 export default function Learn() {
@@ -48,7 +51,15 @@ export default function Learn() {
         ))}
       </View>
   );
-  const due = useDue(), left = due.words.length + due.asks.length;
+  const due = useDue(), left = due.words.length + due.asks.length + due.grams.length, x = STUDY[lang], tones = s.best[TONES_ID];
+  // First for those who have not done it, further down afterwards.
+  const toneEntry = (
+    <Pressable testID="tones" style={[st.rev, tones != null && tones >= PASS && { borderColor: C.line }]} accessibilityRole="button" onPress={() => router.push('/tones')}>
+      <ToneLine tone={2} size={40} />
+      <View style={{ flex: 1 }}><Text style={st.nt}>{x.toneT}</Text><Text style={st.nd}>{tones != null ? x.toneDone(tones) : x.toneS}</Text></View>
+      <Text style={{ fontWeight: '800', fontSize: 17, color: C.red }}>›</Text>
+    </Pressable>
+  );
   const actions = (<>
       <ShieldWaits />
       {left > 0 && (
@@ -56,11 +67,12 @@ export default function Learn() {
           <Icon name="review" size={40} />
           <View style={{ flex: 1 }}>
             <Text style={st.nt}>{t.homeRev}</Text>
-            <Text style={st.nd}>{t.homeRevS(due.words.length, due.asks.length)}</Text>
+            <Text style={st.nd}>{[t.homeRevS(due.words.length, due.asks.length), due.grams.length > 0 && x.grams(due.grams.length)].filter(Boolean).join(' · ')}</Text>
           </View>
           <Text style={{ fontWeight: '800', fontSize: 17, color: C.red }}>›</Text>
         </Pressable>
       )}
+      {c === 'zh' && lv === 1 && (tones ?? 0) < PASS && toneEntry}
       {next && (
         <View style={st.next}>
           <View style={st.nextTop}>
@@ -88,6 +100,7 @@ export default function Learn() {
         </Pressable>
       )}
       <Pressable style={st.place} accessibilityRole="button" onPress={() => router.push('/place')}><Text style={{ color: C.red, fontWeight: '800' }}>{t.place}</Text></Pressable>
+      {c === 'zh' && lv === 1 && (tones ?? 0) >= PASS && toneEntry}
       <StoryEntry c={c} lv={lv} />
       {Platform.OS !== 'web' && (
         <Pressable style={[st.rev, { borderColor: C.line }]} accessibilityRole="button" onPress={() => router.navigate('/speak')}>

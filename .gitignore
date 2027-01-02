@@ -46,3 +46,6 @@ yarn-error.*
 # Python
 __pycache__/
 server/audio/files/
+
+# Copied by scripts/build-strokes.mjs
+public/strokes/

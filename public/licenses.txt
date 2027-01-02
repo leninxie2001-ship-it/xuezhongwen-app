@@ -66,3 +66,9 @@ https://xuezhongwen-audio.web.app/commons.tsv
 Computer voices (AI): the Spanish and English recordings are made with Supertonic 3 by Supertone Inc. (OpenRAIL-M,
 https://huggingface.co/Supertone/supertonic-3), the Chinese sentences with Qwen3-TTS by the Qwen team and the Chinese words
 without a native speaker with CosyVoice 3 by FunAudioLLM (both Apache License 2.0). No real person said these texts.
+
+
+Stroke order of the characters: Make Me a Hanzi (https://github.com/skishore/makemeahanzi), by way of hanzi-writer-data
+(https://github.com/chanind/hanzi-writer-data), made from fonts of Arphic Technology.
+Copyright (C) 1999 Arphic Technology Co., Ltd. Unchanged files, under the Arphic Public License:
+https://aprendoso.web.app/strokes/ARPHICPL.TXT

@@ -101,11 +101,27 @@ Review. The meanings come from the app's own word lists, or from the file for na
 else there, so no outside dictionary is needed. The format is described in `scripts/build-stories.mjs`, which stops when a word
 has no meaning and writes `src/lib/storyData.ts`. Run it after editing, and `scripts/build-pics.mjs` after adding an emoji.
 
+## How a lesson teaches
+
+Cards come in groups of about five (`GROUP` in `src/app/lesson/[unit].tsx`), each with a short check where the word is picked. At the end every
+word is asked once more in a harder way: typed from memory (pinyin in the Chinese course, `src/lib/typed.ts`), in its example sentence, or by its sound.
+Chinese examples have a gap only where the word is not a part of a longer one (`gapped` in `src/lib/quiz.ts`). Nothing here needs new recordings.
+
+"Write it" on a Chinese card shows the strokes in order; then the learner traces them and writes from memory (`src/components/WriteSheet.tsx`, the
+check is `isStroke` in `src/lib/strokes.ts`). The strokes are Make Me a Hanzi, in the npm package `hanzi-writer-data`. `npm run build:web` copies
+the 3,088 characters that the lists need to `public/strokes/`, unchanged and with their license. The installed app loads them from the website, so
+publish the website first. For `npx expo start --web`, run `node scripts/build-strokes.mjs` once.
+
+"Tones and sounds" (`src/app/tones.tsx`, `src/lib/tones.ts`) comes before the first lesson of HSK 1: the four tones with their pitch as a moving line, then 24
+questions by ear about single words, pairs of tones and sounds such as zh and z. It uses the words of HSK 1 to 3, which nearly all have recordings of real people.
+
 ## Daily review
 
 Everything learned comes back after 1, 3, 7, 14, 30, 60 and then every 120 days (`src/lib/srs.ts`). A mistake, in a lesson, a game,
 an exam or the review itself, is due the same day and starts again. A review round has up to 20 words, and a missed one is asked
-again at the end of the round. The plan is `cards` in the saved progress and follows the account.
+again at the end of the round. A word that was right twice in a row is no longer picked from four answers but typed or put in
+its sentence. Grammar points come back in the same way, one question each (`src/lib/grams.ts`). "Words that stuck" on My page counts the words that were right
+three times in a row with days in between. The plan is `cards` in the saved progress and follows the account.
 
 Questions answered wrong in a mock exam are planned the same way (`src/lib/mistakes.ts`) and practised on their own screen, with the
 explanation. Their key is a hash of the question, so an edited question drops out. Open answers and questions left empty are not saved.

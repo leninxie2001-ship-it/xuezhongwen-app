@@ -9,10 +9,12 @@ import { LangSwitch } from '../../components/LangSwitch';
 import { SignPanel } from '../../components/SignPanel';
 import { TitleTag } from '../../components/TitleTag';
 import { useAccount } from '../../lib/account';
-import { Course, COURSES, levelsOf, levelTitle, UNITS } from '../../lib/data';
+import { BY, Course, COURSES, levelsOf, levelTitle, UNITS } from '../../lib/data';
 import { LOOK_TEXT, progress, readLook, tally } from '../../lib/look';
 import { pkConfigured } from '../../lib/room';
 import { today, useStore } from '../../lib/store';
+import { stepOf } from '../../lib/srs';
+import { STUDY } from '../../lib/studyText';
 import { C, S } from '../../lib/theme';
 import { useWide } from '../../lib/wide';
 
@@ -25,6 +27,7 @@ export default function Me() {
   const [courses, setCourses] = useState(false);
   const x = LOOK_TEXT[lang];
   const n = useMemo(() => tally(s), [s.best, s.xp, s.streak, s.cards, s.games, s.got, s.duo]);
+  const met = useMemo(() => Object.keys(s.cards).filter((k) => BY[k]), [s.cards]), stuck = met.filter((k) => stepOf(s.cards[k]) >= 4).length;
   const [have, all] = progress(s.got);
   const dayXP = s.day.d === today() ? s.day.xp : 0;
 
@@ -64,6 +67,14 @@ export default function Me() {
           <Text style={[st.small, { marginBottom: 6 }]}>{t.meToday(dayXP)}</Text>
           <View style={S.bar}><View style={[S.barFill, { width: `${Math.min(100, dayXP / 3)}%` }]} /></View>
         </View>
+
+        {met.length > 0 && (
+          <View style={S.panel} testID="kept">
+            <Text style={st.bold}>{STUDY[lang].kept}</Text>
+            <View style={[S.bar, { height: 8, marginVertical: 10 }]}><View style={[S.barFill, { backgroundColor: C.jade, width: `${(stuck / met.length) * 100}%` }]} /></View>
+            <Text style={st.small}>{STUDY[lang].keptS(stuck, met.length)}</Text>
+          </View>
+        )}
 
         <Almost />
         <ShieldPanel />

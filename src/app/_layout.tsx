@@ -57,6 +57,8 @@ export default function Root() {
         <Stack.Screen name="place" />
         <Stack.Screen name="review-quiz" />
         <Stack.Screen name="review-mock" />
+        <Stack.Screen name="review-grammar" />
+        <Stack.Screen name="tones" />
         <Stack.Screen name="account" />
         <Stack.Screen name="look" />
         <Stack.Screen name="parents" />

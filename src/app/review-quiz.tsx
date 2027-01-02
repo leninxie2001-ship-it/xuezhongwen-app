@@ -5,6 +5,7 @@ import { Quiz } from '../components/Quiz';
 import { ReviewEnd } from '../components/ReviewEnd';
 import { dueWords } from '../lib/due';
 import { makeItems, reviewTypes } from '../lib/quiz';
+import { stepOf } from '../lib/srs';
 import { useStore } from '../lib/store';
 import { S } from '../lib/theme';
 
@@ -14,7 +15,7 @@ const ROUND = 20;
 export default function ReviewQuiz() {
   const { s, lang, addXP, missed, known } = useStore();
   const [run, setRun] = useState(0);
-  const items = useMemo(() => makeItems(dueWords(s.cards, s.learn).slice(0, ROUND), reviewTypes(s.learn), lang), [run]);
+  const items = useMemo(() => makeItems(dueWords(s.cards, s.learn).slice(0, ROUND), (w) => reviewTypes(w.c, stepOf(s.cards[w.key] ?? 0) >= 3), lang), [run]);
   const bad = useRef(new Set<string>());
   const gain = useRef(0);
   const [done, setDone] = useState(!items.length);

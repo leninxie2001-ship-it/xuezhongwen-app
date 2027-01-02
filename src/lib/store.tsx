@@ -8,7 +8,7 @@ import { earned, gain, Games, mergeGames, NO_GAMES } from './look';
 import { mergeShield, NO_SHIELD, savable, Shield } from './keep';
 import { isMistakeKey } from './mistakes';
 import { Cards, forgotten, mergeCards, plan, remembered } from './srs';
-import { unitOpen } from './teach';
+import { gramKey, isGramKey, levelsWithStages, stagesOf, stepId, unitOpen } from './teach';
 
 export const KEY = 'xuezhongwen-v1';
 const DAY_CAP = 300;
@@ -65,6 +65,8 @@ function migrate({ level, ...v }: Partial<State> & { level?: number }): State {
   // Mistakes and finished lessons from versions without a review plan, also when such a version still runs on another phone.
   let cards = plan(s.cards, Object.keys(s.wrong).filter((k) => BY[k]), []);
   for (const c of COURSES) cards = plan(cards, [], UNITS.filter((u) => u.c === c && best[u.id] != null).flatMap((u) => u.words.map((w) => w.key)));
+  // Grammar finished before it came back for review.
+  for (const c of COURSES) cards = plan(cards, [], levelsWithStages(c).flatMap((lv) => stagesOf(c, lv).flatMap((x, k) => (best[stepId(c, lv, k, 'g')] != null ? x.grammar.map((g) => gramKey(c, g)) : []))));
   return { ...s, course: COURSE, best, cards, wrong: {} };
 }
 
@@ -115,7 +117,7 @@ type Ctx = {
   addXP: (n: number) => number;
   /** A wrong answer: the word or exam question is due for review today. */
   missed: (key: string) => void;
-  /** A right answer: plans the next review. A word without a plan gets one, an exam question does not. */
+  /** A right answer: plans the next review. A word or grammar point without a plan gets one, an exam question does not. */
   known: (key: string) => void;
   /** Saves a result and counts it as today's lesson. Returns the bonus XP. */
   finish: (id: string, pct: number) => number;
@@ -150,10 +152,10 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
 
   const addXP = useCallback((n: number) => { const [ns, g] = withXP(ref.current, n); set(() => ns); return g; }, [set]);
   const missed = useCallback((k: string) => {
-    if (BY[k] || isMistakeKey(k)) set((x) => ({ ...x, cards: { ...x.cards, [k]: forgotten() } }));
+    if (BY[k] || isMistakeKey(k) || isGramKey(k)) set((x) => ({ ...x, cards: { ...x.cards, [k]: forgotten() } }));
   }, [set]);
   const known = useCallback((k: string) => {
-    const old = ref.current.cards[k], n = old != null || BY[k] ? remembered(old) : undefined;
+    const old = ref.current.cards[k], n = old != null || BY[k] || isGramKey(k) ? remembered(old) : undefined;
     if (n != null && n !== old) set((x) => ({ ...x, cards: { ...x.cards, [k]: n } }));
   }, [set]);
   const finish = useCallback((id: string, pct: number) => {

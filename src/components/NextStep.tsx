@@ -11,5 +11,5 @@ export function NextStep({ c, lv }: { c: Course; lv: number }) {
   const { admin } = useAccount();
   const n = nextNode(pathOf(c, lv, s.best, lang, admin), c, lv, s.best);
   if (!n) return null;
-  return <Pressable testID="next" style={[S.btn, { alignSelf: 'stretch', marginTop: 4 }]} accessibilityRole="button" onPress={() => openNode(c, lv, n, true)}><Text style={S.btnT} numberOfLines={1}>{t.nextGo(nodeName(c, lv, n, lang, t))}</Text></Pressable>;
+  return <Pressable testID="next" style={[S.btn, { alignSelf: 'stretch' }]} accessibilityRole="button" onPress={() => openNode(c, lv, n, true)}><Text style={S.btnT} numberOfLines={1}>{t.nextGo(nodeName(c, lv, n, lang, t))}</Text></Pressable>;
 }

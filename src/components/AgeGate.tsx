@@ -79,12 +79,13 @@ export function KidStatus() {
 }
 
 /** Everything where people meet: asks the age first, and keeps children out until a parent agreed and it was approved. */
-export function SocialGate({ children, close }: { children: React.ReactNode; close?: boolean }) {
+export function SocialGate({ children, close, intro }: { children: React.ReactNode; close?: boolean; /** What is behind the question: title and text. */ intro?: [string, string] }) {
   const { t } = useStore();
   const { age, social, login } = useAccount();
   if (social) return <>{children}</>;
   return (
-    <ScrollView style={S.screen} contentContainerStyle={S.pad} keyboardShouldPersistTaps="handled">
+    <ScrollView style={S.screen} contentContainerStyle={[S.pad, { width: '100%', maxWidth: 600, alignSelf: 'center' }]} keyboardShouldPersistTaps="handled">
+      {intro && <><Text style={S.h2}>{intro[0]}</Text><Text style={S.sub}>{intro[1]}</Text></>}
       {close && <Pressable onPress={() => goBack()} hitSlop={12} accessibilityRole="button" accessibilityLabel={t.goBack} style={{ alignSelf: 'flex-start' }}><Text style={{ fontSize: 30, color: C.mute }}>×</Text></Pressable>}
       {age === 'unknown' && <AgePanel />}
       {age === 'kid' && (login ? <KidStatus /> : (

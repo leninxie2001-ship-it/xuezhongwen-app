@@ -1,0 +1,37 @@
+D 准备生日|Getting ready for a birthday|Preparar un cumpleaños
+A 大卫 ， 你 记得 吗 ？ 明天 是 李明 的 生日 。|David, do you remember? Tomorrow is Li Ming's birthday.|David, ¿te acuerdas? Mañana es el cumpleaños de Li Ming.
+B 我 忘 了 ！ 我 还 没 准备 呢 。|I forgot! I haven't prepared anything yet.|¡Se me olvidó! Todavía no he preparado nada.
+A 没关系 ， 今天 还 有 时间 。 我们 一起 想 想 吧 。|That's all right, we still have time today. Let's think about it together.|No pasa nada, hoy todavía hay tiempo. Pensemos juntos.
+B 他 喜欢 什么 ？ 我 知道 他 喜欢 打 篮球 。|What does he like? I know he likes playing basketball.|¿Qué le gusta? Sé que le gusta jugar al baloncesto.
+A 对 ， 但是 他 已经 有 两 个 篮球 了 。|Right, but he already has two basketballs.|Sí, pero ya tiene dos balones.
+B 那 送 他 一 本 书 ， 怎么样 ？|Then how about giving him a book?|Entonces, ¿qué tal un libro?
+A 他 不 太 喜欢 读 书 。 他 的 书包 不 好看 了 ， 我们 送 他 一 个 新 的 吧 。|He doesn't like reading much. His schoolbag doesn't look nice any more; let's give him a new one.|No le gusta mucho leer. Su mochila ya está fea; regalémosle una nueva.
+B 好 ！ 黑色 的 还是 红色 的 ？|Good! Black or red?|¡Bien! ¿Negra o roja?
+A 他 的 衣服 都 是 黑色 的 ， 买 黑色 的 吧 。|All his clothes are black, so let's buy a black one.|Toda su ropa es negra, así que compremos una negra.
+B 我们 什么 时候 去 买 ？ 我 上午 有 考试 。|When do we go and buy it? I have an exam this morning.|¿Cuándo vamos a comprarla? Esta mañana tengo un examen.
+A 那么 我们 下午 去 ， 学校 旁边 就 有 一 个 商场 。|Then let's go this afternoon. There's a shopping centre right next to the school.|Entonces vamos por la tarde. Hay un centro comercial justo al lado de la escuela.
+B 没 问题 。 明天 我们 在 哪儿 吃 饭 ？|No problem. Where do we eat tomorrow?|Sin problema. ¿Dónde comemos mañana?
+A 在 他 家 。 他 妈妈 做 的 鱼 非常 好吃 ！|At his home. The fish his mum makes is especially good!|En su casa. ¡El pescado que hace su mamá es buenísimo!
+B 那 我 来 买 咖啡 和 奶茶 。|Then I'll buy the coffee and milk tea.|Entonces yo compro el café y el té con leche.
+? What had David forgotten?|¿Qué había olvidado David?|Li Ming's birthday;The exam;His schoolbag|El cumpleaños de Li Ming;El examen;Su mochila
+? What will they give Li Ming?|¿Qué le van a regalar?|A schoolbag;A basketball;A book|Una mochila;Un balón;Un libro
+? Why can't David go in the morning?|¿Por qué David no puede ir por la mañana?|He has an exam;He is ill;He has to work|Tiene un examen;Está enfermo;Tiene que trabajar
+? Where will they eat tomorrow?|¿Dónde comerán mañana?|At Li Ming's home;In a restaurant;At school|En casa de Li Ming;En un restaurante;En la escuela
+D 找药店|Looking for a pharmacy|Buscar una farmacia
+A 你 怎么 了 ？ 你 的 眼睛 都 是 红色 的 。|What's the matter? Your eyes are red.|¿Qué te pasa? Tienes los ojos rojos.
+B 我 的 头 很 疼 ， 昨天 晚上 没 睡 好 。|My head hurts. I didn't sleep well last night.|Me duele la cabeza. Anoche no dormí bien.
+A 你 去 医院 了 吗 ？|Did you go to the hospital?|¿Fuiste al hospital?
+B 没有 ， 医院 太 远 了 ， 人 也 多 。 我 想 去 药店 买 一些 药 。|No, it's too far and crowded. I want to buy some medicine at the pharmacy.|No, está muy lejos y hay mucha gente. Quiero comprar algo en la farmacia.
+A 我 知道 一 个 药店 ， 离 这儿 很 近 。|I know a pharmacy very close to here.|Conozco una farmacia muy cerca de aquí.
+B 怎么 走 ？|How do I get there?|¿Cómo se va?
+A 出 了 门 往 左 走 ， 在 地铁 站 旁边 。 走路 五 分钟 就 到 。|Go out and turn left. It's next to the metro station, five minutes on foot.|Sal y ve a la izquierda. Está al lado del metro, a cinco minutos a pie.
+B 是 商场 里面 的 那个 吗 ？|Is it the one inside the shopping centre?|¿Es la que está dentro del centro comercial?
+A 不 是 ， 那个 已经 没有 了 。 新 的 药店 在 咖啡 店 右边 。|No, that one is gone. The new pharmacy is to the right of the café.|No, esa ya no existe. La nueva está a la derecha de la cafetería.
+B 我 知道 了 。 现在 几 点 ？ 它 还 开 着 门 吗 ？|I see. What time is it? Is it still open?|Entiendo. ¿Qué hora es? ¿Sigue abierta?
+A 现在 八 点 ， 它 开 到 九 点 。 你 快 去 吧 。|It's eight. It's open until nine. Hurry up.|Son las ocho y está abierta hasta las nueve. Date prisa.
+B 谢谢 你 ！ 我 买 完 药 就 回去 睡觉 。|Thank you! I'll go home and sleep as soon as I've bought the medicine.|¡Gracias! En cuanto compre la medicina, me voy a dormir.
+A 我 跟 你 一起 去 吧 ， 路上 可以 帮 你 拿 东西 。|I'll come with you. I can carry things for you on the way.|Voy contigo. Por el camino puedo llevarte las cosas.
+? What is wrong with him?|¿Qué le pasa?|He has a headache;His leg hurts;He is hungry|Le duele la cabeza;Le duele la pierna;Tiene hambre
+? Why doesn't he go to the hospital?|¿Por qué no va al hospital?|It is too far;It is closed;It is expensive|Está muy lejos;Está cerrado;Es caro
+? Where is the new pharmacy?|¿Dónde está la farmacia nueva?|Next to the café;In the shopping centre;Inside the school|Al lado de la cafetería;En el centro comercial;En la escuela
+? When does it close?|¿Cuándo cierra?|At nine;At eight;At five|A las nueve;A las ocho;A las cinco

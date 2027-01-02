@@ -123,6 +123,19 @@ publish the website first. For `npx expo start --web`, run `node scripts/build-s
 "Tones and sounds" (`src/app/tones.tsx`, `src/lib/tones.ts`) comes before the first lesson of HSK 1: the four tones with their pitch as a moving line, then 24
 questions by ear about single words, pairs of tones and sounds such as zh and z. It uses the words of HSK 1 to 3, which nearly all have recordings of real people.
 
+## Long conversations
+
+HSK 1 to 6 and Spanish A1 to C1 have two longer conversations each (`content/listen/`, same format as the conversations in
+`content/teach/`). They open from Learn and hold no lesson up: listen with the text covered, answer four questions, then read along or
+take a part. The conversations inside the lessons start covered too. Check the words of a level with
+`node scripts/check-teach.mjs 4 listen`, then run `node scripts/build-content.mjs`.
+
+## Memory check
+
+Once 8 words have not been seen for a week, Review and Me offer a check of up to 20 of them, half to recognise and half to write
+(`src/lib/memory.ts`). Every word is asked once, and the two results are kept apart. They show what has stayed, which the score of a
+lesson does not. There is a new check at most once a week. The results are saved with the learner's progress only.
+
 ## Daily review
 
 Everything learned comes back after 1, 3, 7, 14, 30, 60 and then every 120 days (`src/lib/srs.ts`). A mistake, in a lesson, a game,

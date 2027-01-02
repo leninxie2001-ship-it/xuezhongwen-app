@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { FlatList, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { FlatList, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Icon } from '../../components/Icon';
 import { Almost, ShieldWaits } from '../../components/Keep';
 import { WeekLine } from '../../components/Level';
@@ -11,9 +11,11 @@ import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
 import { Node, nodeInfo, nodeName, openNode, pathOf } from '../../lib/path';
 import { useAccount } from '../../lib/account';
 import { pkConfigured } from '../../lib/room';
+import { canHear } from '../../lib/hear/engine';
 import { canFetchOld, fetchOld } from '../../lib/move';
 import { hasProgress, today, useStore } from '../../lib/store';
 import { useDue } from '../../lib/due';
+import { SPEAK } from '../../lib/speakText';
 import { PASS, stagesOf, title } from '../../lib/teach';
 import { STUDY } from '../../lib/studyText';
 import { C, S } from '../../lib/theme';
@@ -105,13 +107,11 @@ export default function Learn() {
       {c === 'zh' && lv === 1 && (tones ?? 0) >= PASS && toneEntry}
       <ListenEntry c={c} lv={lv} />
       <StoryEntry c={c} lv={lv} />
-      {Platform.OS !== 'web' && (
-        <Pressable style={[st.rev, { borderColor: C.line }]} accessibilityRole="button" onPress={() => router.navigate('/speak')}>
-          <Icon name="speak" size={40} />
-          <View style={{ flex: 1 }}><Text style={st.nt}>{t.spT}</Text><Text style={st.nd}>{t.spS0}</Text></View>
-          <Text style={{ fontWeight: '800', fontSize: 17, color: C.red }}>›</Text>
-        </Pressable>
-      )}
+      <Pressable style={[st.rev, { borderColor: C.line }]} accessibilityRole="button" onPress={() => router.navigate('/speak')}>
+        <Icon name="speak" size={40} />
+        <View style={{ flex: 1 }}><Text style={st.nt}>{t.spT}</Text><Text style={st.nd}>{canHear(c) ? SPEAK[lang].intro : t.spS0}</Text></View>
+        <Text style={{ fontWeight: '800', fontSize: 17, color: C.red }}>›</Text>
+      </Pressable>
       <MockEntry c={c} lv={lv} />
   </>);
   const heading = (<>

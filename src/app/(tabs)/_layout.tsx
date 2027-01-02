@@ -97,7 +97,7 @@ const sd = StyleSheet.create({
   statL: { fontSize: 13, color: C.mute },
 });
 
-// Five places at the bottom. Speaking opens from Learn and the alarm from my page; both need the installed app, so browsers do not show them.
+// Five places at the bottom. Speaking opens from Learn and the alarm from my page; the alarm needs the installed app.
 const EXTRA = ['speak', 'alarm'];
 
 const icon = (name: IconName) => ({ focused }: { focused: boolean }) => <Icon name={name} size={28} pale={!focused} />;

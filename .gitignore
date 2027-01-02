@@ -49,3 +49,6 @@ server/audio/files/
 
 # Copied by scripts/build-strokes.mjs
 public/strokes/
+
+# Copied by scripts/build-hear.mjs
+public/hear/ort/

@@ -7,6 +7,7 @@ import { Tile, Tiles } from '../../components/Tiles';
 import { ToneLine } from '../../components/ToneLine';
 import { levelName, levelsOf, levelTitle, UNITS } from '../../lib/data';
 import { listenId, listensOf } from '../../lib/listen';
+import { SPEAK_TEXT, speakMinutes, speakTestId, speakTests } from '../../lib/speakTest';
 import { examOf, maxOf, minutesOf, MOCK_TEXT, mockId } from '../../lib/mock';
 import { nextNode, Node, nodeInfo, nodeName, openNode, pathOf } from '../../lib/path';
 import { useAccount } from '../../lib/account';
@@ -53,6 +54,7 @@ export default function Learn() {
   const due = useDue(), left = due.words.length + due.asks.length + due.grams.length, x = STUDY[lang], tones = s.best[TONES_ID];
   const tonesNew = c === 'zh' && lv === 1 && (tones ?? 0) < PASS;
   const listens = listensOf(c, lv), stories = storiesOf(c, lv), exam = examOf(c, lv), mock = MOCK_TEXT[lang], mockBest = s.best[mockId(c, lv)];
+  const orals = speakTests(c, lv), oral = SPEAK_TEXT[lang], oralBest = orals.map((_, k) => s.best[speakTestId(lv, k)]).filter((v) => v != null);
   const inTask = kindOf(c, lv) === 'words' && !(s.day.d === today() && s.day.task); // the words of the review come in the task of the day first
   const count = (ids: string[]) => `${ids.filter((id) => s.best[id] != null).length} / ${ids.length}`;
   // Everything beside the path, small, so that the path itself stays in sight.
@@ -62,6 +64,7 @@ export default function Learn() {
     ...(stories.length ? [{ id: 'stories', icon: 'story' as const, title: t.stories, sub: count(stories.map((_, k) => storyId(c, lv, k))), go: () => router.push({ pathname: '/stories', params: { c, lv } }) }] : []),
     ...(c === 'zh' && !tonesNew ? [{ id: 'tones', tone: true, title: x.toneT, sub: tones != null ? x.toneDone(tones) : undefined, go: () => router.push('/tones') }] : []),
     ...(exam ? [{ id: 'mock', icon: 'test' as const, title: mock.entry, sub: mockBest != null ? mock.best(Math.round((mockBest * maxOf(exam)) / 100), maxOf(exam)) : `${minutesOf(exam)} min`, go: () => router.push({ pathname: '/mock', params: { c, lv } }) }] : []),
+    ...(orals.length ? [{ id: 'oral', icon: 'speak' as const, title: oral.tile, sub: oralBest.length ? oral.done(Math.round(Math.max(...oralBest))) : oral.tileS(speakMinutes(lv, orals[0])), go: () => router.push({ pathname: '/speaking', params: { lv } }) }] : []),
     { id: 'place', icon: 'level', title: t.place, go: () => router.push('/place') },
   ];
   const actions = (<>

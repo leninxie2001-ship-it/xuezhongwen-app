@@ -19,7 +19,7 @@ async function samples(blob: Blob, ctx: AudioContext) {
 
 export function useMic(onEnd: () => void): Mic {
   const [on, setOn] = useState(false);
-  const live = useRef<Live | null>(null), end = useRef(onEnd), asked = useRef(0), url = useRef('');
+  const live = useRef<Live | null>(null), end = useRef(onEnd), asked = useRef(0), url = useRef(''), kept = useRef<string[]>([]);
   end.current = onEnd;
 
   const close = (l: Live) => { clearInterval(l.timer); l.stream.getTracks().forEach((x) => x.stop()); };
@@ -33,11 +33,11 @@ export function useMic(onEnd: () => void): Mic {
     close(l);
     setOn(false);
   };
-  useEffect(() => () => { cancel(); if (url.current) URL.revokeObjectURL(url.current); }, []);
+  useEffect(() => () => { cancel(); if (url.current) URL.revokeObjectURL(url.current); kept.current.forEach((u) => URL.revokeObjectURL(u)); }, []);
 
   return {
     on, cancel,
-    start: async () => {
+    start: async (long) => {
       cancel();
       const my = asked.current;
       // Safari only lets it run when it is made during the tap, before the question about the microphone.
@@ -46,13 +46,21 @@ export function useMic(onEnd: () => void): Mic {
       let stream: MediaStream;
       try { stream = await navigator.mediaDevices.getUserMedia({ audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true } }); } catch (e) { ctx.close(); throw e; }
       if (my !== asked.current) { stream.getTracks().forEach((x) => x.stop()); ctx.close(); return false; }
-      const rec = new MediaRecorder(stream), parts: Blob[] = [];
+      const rec = new MediaRecorder(stream), parts: Blob[] = [], from = Date.now();
       rec.ondataavailable = (e) => { if (e.data.size) parts.push(e.data); };
       const take = new Promise<Take>((ok, no) => {
         rec.onerror = () => no(new Error('recording'));
         rec.onstop = async () => {
           try {
-            const blob = new Blob(parts, { type: rec.mimeType }), pcm = await samples(blob, ctx);
+            const blob = new Blob(parts, { type: rec.mimeType });
+            if (long) {
+              const uri = URL.createObjectURL(blob);
+              kept.current.push(uri);
+              // Only short recordings are checked.
+              ok({ uri, pcm: Date.now() - from < MAX + 2000 ? await samples(blob, ctx).catch(() => undefined) : undefined });
+              return;
+            }
+            const pcm = await samples(blob, ctx);
             if (url.current) URL.revokeObjectURL(url.current);
             url.current = URL.createObjectURL(blob);
             ok({ uri: url.current, pcm });
@@ -63,9 +71,9 @@ export function useMic(onEnd: () => void): Mic {
       const ear = ctx.createAnalyser(), wave = new Float32Array(1024);
       ear.fftSize = 1024;
       ctx.createMediaStreamSource(stream).connect(ear);
-      const from = Date.now();
       let floor = 0.02, spoke = 0, last = 0;
       const timer = setInterval(() => {
+        if (long) return;
         ear.getFloatTimeDomainData(wave);
         const loud = Math.sqrt(wave.reduce((n, v) => n + v * v, 0) / wave.length), now = Date.now();
         floor = Math.min(0.02, loud < floor ? loud : floor * 1.02 + 1e-5); // the room without a voice

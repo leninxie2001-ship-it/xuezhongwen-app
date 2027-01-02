@@ -12,7 +12,7 @@ in 29 themed units, the rest in lessons of 10 words), each word with
 pinyin, English and Spanish meaning and an example
 sentence; flashcards with audio,
 quizzes, daily spaced review of words and mock exam mistakes, weekly friends ranking, live PK, group game rooms, quiz alarm, and
-speaking practice with pronunciation scores from Azure AI Speech.
+speaking practice that hears wrong sounds and tones.
 
 ## Content
 
@@ -136,6 +136,25 @@ Once 8 words have not been seen for a week, Review and Me offer a check of up to
 (`src/lib/memory.ts`). Every word is asked once, and the two results are kept apart. They show what has stayed, which the score of a
 lesson does not. There is a new check at most once a week. The results are saved with the learner's progress only.
 
+## Speaking
+
+"Say it" on a lesson card, the Speak page and the role play of conversations record the learner and mark every Chinese character as right,
+wrong tone, wrong sound or not heard (`src/components/SayIt.tsx`). This runs in the browser; the recording is not sent anywhere. In `src/lib/hear/`:
+
+- The model is a 3M-parameter zipformer transducer from [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (Apache 2.0; 5.4 MB, in
+  `public/hear/zh-1/`). Its units are pinyin initials and finals **with the tone**, so it can be asked how well "mǎ" fits compared with "má".
+  Ordinary speech recognition writes the usual characters and hides a wrong tone. `scripts/build-hear.mjs` copies ONNX Runtime Web next to it
+  (14.8 MB, about 4 MB compressed).
+- `fbank.ts` makes the same features as Kaldi, `model.ts` runs the model, `score.ts` compares what was heard with the other tones and with
+  sounds that are easy to mix up, `readings.ts` says which readings are right (the 3-3 rule, light syllables, 一 and 不).
+- Measured with Audio-CMN: 92% of the words said by a native speaker are accepted whole, another word of the same length never (0 of 221).
+  It notices about 84% of single syllables really said with a wrong tone. Learners and children have not been measured; the screen says it can be wrong.
+- The constants in `score.ts` come from these measurements. A frequent word pulls the model to its usual tone (any "ni" sounds like nǐ), so
+  part of that expectation is taken off.
+
+The Spanish and English courses record and compare by ear. So does the installed app, or it scores with Azure when
+`EXPO_PUBLIC_SPEECH_TOKEN_URL` is set: the model would need a native module there.
+
 ## Daily review
 
 Everything learned comes back after 1, 3, 7, 14, 30, 60 and then every 120 days (`src/lib/srs.ts`). A mistake, in a lesson, a game,
@@ -185,7 +204,7 @@ time in the header). The home-screen name is "Aprendoso", and "学熊" on a phon
 ## Let friends try it in a browser
 
 `npm run build:web`, then in `server/`: `firebase deploy --only hosting --project <your-project>`. Friends open the link on
-any phone. The browser version has lessons, review, PK and game rooms; recording and the alarm need the installed app. Progress is kept
+any phone. The browser version has lessons, review, speaking, PK and game rooms; the alarm needs the installed app. Progress is kept
 in that browser. Set up friends and live PK first, so its settings are in the build. (Expo Go on an iPhone only opens a project when
 phone and computer use the same Expo account, so it does not work for sharing with friends.)
 

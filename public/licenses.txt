@@ -72,3 +72,9 @@ Stroke order of the characters: Make Me a Hanzi (https://github.com/skishore/mak
 (https://github.com/chanind/hanzi-writer-data), made from fonts of Arphic Technology.
 Copyright (C) 1999 Arphic Technology Co., Ltd. Unchanged files, under the Arphic Public License:
 https://aprendoso.web.app/strokes/ARPHICPL.TXT
+
+
+Speech recognition for speaking practice: the model "sherpa-onnx-kws-zipformer-zh-en-3M-2025-12-20" of the k2-fsa project
+(https://github.com/k2-fsa/sherpa-onnx, Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0). The files are unchanged apart
+from their names; the list of sounds is stored in another format.
+It runs with ONNX Runtime Web (https://github.com/microsoft/onnxruntime), Copyright (c) Microsoft Corporation, MIT License.

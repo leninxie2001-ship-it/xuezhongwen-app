@@ -13,6 +13,6 @@ export const comingWords = (cards: Cards, c: Course, days: number) => coming(car
 
 /** What the open course has for review today. */
 export function useDue() {
-  const { cards, learn } = useStore().s, day = dayNow();
-  return useMemo(() => ({ words: dueWords(cards, learn), asks: dueAsks(cards, learn), grams: dueGrams(cards, learn) }), [cards, learn, day]);
+  const { s: { cards, learn }, texts } = useStore(), day = dayNow();
+  return useMemo(() => ({ words: dueWords(cards, learn), asks: dueAsks(cards, learn), grams: dueGrams(cards, learn) }), [cards, learn, day, texts]);
 }

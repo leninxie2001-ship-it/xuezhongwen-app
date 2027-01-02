@@ -15,7 +15,7 @@ import { C, S } from '../lib/theme';
 /** The part of a stage after its words. step: g = grammar, d = conversations, t = stage test, l = test of the whole level. */
 export default function StageScreen() {
   const p = useLocalSearchParams<{ c: Course; lv: string; k: string; step: Step | 'l' }>();
-  const { t, lang, set, addXP, missed, finish, streakNow } = useStore();
+  const { t, lang, set, addXP, missed, known, finish, streakNow } = useStore();
   const c = p.c ?? 'zh', lv = Number(p.lv) || 1, k = Number(p.k) || 0, step = p.step ?? 'g';
   const stage = stagesOf(c, lv)[step === 'l' ? 0 : k]; // the level test belongs to no stage, and its k is one past the last
   const chime = useEndChime();
@@ -69,7 +69,7 @@ export default function StageScreen() {
   if (asking) return (
     <SafeAreaView style={S.screen}>
       <Exam key={`${run}-${part}`} c={c} asks={asks} onQuit={quit} onDone={done}
-        onAnswer={(a, good) => { if (good) sum.current.gain += addXP(10); else if (a.word) missed(a.word.key); }} />
+        onAnswer={(a, good) => { if (good) sum.current.gain += addXP(10); else if (a.word) missed(a.word.key); if (a.gram) (good ? known : missed)(a.gram); }} />
     </SafeAreaView>
   );
 

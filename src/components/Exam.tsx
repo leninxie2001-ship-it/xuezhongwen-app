@@ -99,6 +99,7 @@ export function Exam({ c, asks, onAnswer, onDone, onQuit, dontKnow }: Props) {
           <View style={[st.fb, { backgroundColor: good ? C.jadebg : C.badbg }]} accessibilityLiveRegion="polite">
             <View style={st.fbHead}><CheerBear good={good} row={row} /><Text style={[st.fbT, { color: good ? C.jade : C.bad }]}>{good ? t.right : t.wrong}</Text><RowBadge row={row} /></View>
             <Text style={{ color: good ? C.jade : C.bad, fontSize: 16 }}>{a.after}</Text>
+            {!good && !!a.tip && <ScrollView style={st.tip}><Text style={{ color: C.ink, fontSize: 14, lineHeight: 20 }}>{a.tip}</Text></ScrollView>}
             <Pressable style={[S.btn, { marginTop: 12 }, good && { backgroundColor: C.jade, borderBottomColor: '#08553e' }]} accessibilityRole="button" onPress={next}><Text style={S.btnT}>{t.cont}</Text></Pressable>
           </View>
         )}
@@ -134,6 +135,7 @@ const st = StyleSheet.create({
   tileT: { fontSize: 20, fontWeight: '700', color: C.ink },
   foot: { minHeight: 150, paddingHorizontal: 16, paddingBottom: 16, justifyContent: 'flex-end' },
   fb: { borderRadius: 16, padding: 14 },
+  tip: { maxHeight: 104, marginTop: 8 },
   fbHead: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginBottom: 4 },
   fbT: { fontSize: 19, fontWeight: '800', marginBottom: 2 },
 });
